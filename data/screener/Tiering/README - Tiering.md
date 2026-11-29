@@ -8,7 +8,16 @@ Every company stays on the watchlist (`data/screener/AI Watchlist (working).md`)
 2. **Review.** Review every mixed company one at a time, in batches of 10, against its Overall case and sort reason, and decide whether it stays mixed or moves to strong. Thin companies are not reviewed: a thin company's Overall case shows little growth ahead or problems that outweigh it, so it would not reach strong.
 3. **Short list.** Strong companies after the review form the short list, which is looked at manually. The top 5-10 are chosen from it for deep dives.
 
-Results go in `Tiering.md`: the sort group and reason, then the review group and reason.
+Results go in `Tiering.md`: the sort group and reason, then the review group and reason. A mixed company the review was genuinely torn on is marked **mixed (borderline)**, to revisit before the short list is final.
+
+## Review principles
+These were settled during the first review and apply to the sort and the review alike:
+- **Judge the level of growth before its change.** Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. A slowdown matters in proportion to where growth ends up.
+- **Thin coverage is missing information, not evidence against.** The news inputs cover large companies far more than small ones. For a lower-profile company, no AI story in three months of news means little; judge it on growth, price and staying power.
+- **Concentration is weighed against the price, not held against the company.** A small company growing fast usually depends on one product or a few customers; that is how it grows. It is a risk the price should compensate for, not a reason to hold it back.
+- **Stock pay and acquisitions do not exclude a company on their own.** Stock pay is a real cost to set against the growth; it decides a call only when it overwhelms free cash flow and the growth does not cover it. An acquired business's revenue counts; acquisitions matter only for estimating the organic growth rate from here.
+- **What can rule a company out** is a price that already pays for many years of its growth, too little growth ahead, or a real staying-power problem (it cannot fund itself and depends on outside money it may not get).
+- **Check unverified news that decides a call.** Where a single news item drives a company's group (a probe, a deal, a premium), verify it before relying on it.
 
 ## Sorting prompt
 The prompt to use for future runs is below. The first run (recorded in `Tiering.md`) used an earlier version, whose paragraph on timing ("Growth that the reads place still ahead counts as growth ahead... In the digital sub-sectors the upside may come quickly or slowly...") and strong definition this version replaces. Tested on 16 companies, this version gave the same groups as the earlier one for 15 of them.
