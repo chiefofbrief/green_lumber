@@ -2,15 +2,17 @@
 
 ## Overview
 
-There are three scripts which all run independently and create their own CSV file. 
+There are three scripts which all run independently and create their own CSV file, plus one that updates the AI watchlist. 
 * **master_stock_universe.py**: Captures all US stocks, including OTC, on the following exchanges: NASDAQ, NYSE, AMEX, CBOE, OTC, PNK. Each exchange is pulled in 3 type-slices (ETF / fund / common) to stay under the screener's 10,000-row-per-call cap; any slice still at the cap is re-split by isActivelyTrading (true/false). Partitioning is by type and trading state, never market cap, so null-market-cap names are never dropped.
 * **active_stock_universe.py**: Filters the master universe to exclude ETFs, mutual funds, and stocks that are not actively trading: isEtf=false, isFund=false, isActivelyTrading=true. CBOE is dropped here (only master includes it); exchanges are NASDAQ, NYSE, AMEX, OTC, PNK.
 * **large_actives_with_metrics.py**: Filters the active stock universe (marketCap ≥ $1B, dollar volume price×volume ≥ $1M/day, prior-TTM sales ≥ $10M USD) and drops non-comparable / price-driven / lottery industries before enriching (banks, insurers, REITs, asset managers, monetary metals, biotech). Each surviving name is ranked by percentile (0–100, higher = better) on every axis, with a composite score as the default sort.
+* **update_watchlist_tracking.py**: Updates the tracking columns in the summary table of `data/screener/AI Watchlist.md` (Change since update and Next earnings, plus the "Tracking columns updated" date) and prints the companies that need new reads: those that reported earnings since their Last update date, or whose price moved more than 15% either way since it. The only input is each company's Last update date in the table; nothing is stored between runs, and nothing else in the file is changed.
 
 Commands:
 * python3 "scripts/screener scripts/master_stock_universe.py"
 * python3 "scripts/screener scripts/active_stock_universe.py"
 * python3 "scripts/screener scripts/large_actives_with_metrics.py"
+* python3 "scripts/screener scripts/update_watchlist_tracking.py"
 
 -------------
 
@@ -72,6 +74,10 @@ Percentile columns (`pctl_*`): each is the name's rank of the underlying raw val
 
 -------------
 
+**update_watchlist_tracking.py** (columns rewritten in the AI watchlist summary table)
+* Change since update: latest price against the close on the company's Last update date
+* Next earnings: earliest report date on or after the run date
+
 ## Data Sources
 
 All scripts rely solely on FMP endpoints. 
@@ -91,3 +97,8 @@ All scripts rely solely on FMP endpoints.
 * **stable/cash-flow-statement?period=annual**: fcf_to_sales_vs_5yr_trough_pp
 * **stable/balance-sheet-statement?period=quarter**: total_debt_to_fcf
 * **stable/grades-consensus**: analyst_sell_pct, analyst_count
+
+**update_watchlist_tracking.py**
+* **stable/historical-price-eod/light**: the close on the Last update date (or the last close before it), for Change since update
+* **stable/quote**: the latest price, for Change since update
+* **stable/earnings**: past and upcoming report dates, for Next earnings and the earnings check

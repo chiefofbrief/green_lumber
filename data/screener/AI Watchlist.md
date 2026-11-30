@@ -7,7 +7,7 @@ All data is from November 2026.
 Tracking columns updated: 2026-11-30
 
 ## Updating the tracking columns
-- Run `python3 "data/screener/update_watchlist_tracking.py"` from the repository root, with `FMP_API_KEY` set
+- Run `python3 "scripts/screener scripts/update_watchlist_tracking.py"` from the repository root, with `FMP_API_KEY` set
 - The only input is each company's Last update date
 - For every company in the summary table, it fetches from FMP
   - `historical-price-eod/light`, for the close on the Last update date (or the last close before it)

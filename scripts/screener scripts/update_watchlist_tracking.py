@@ -4,10 +4,10 @@ Update the tracking columns in the AI watchlist summary table, and list the comp
 that need new reads.
 
 Usage (from the repository root, with FMP_API_KEY set):
-    python3 "data/screener/update_watchlist_tracking.py"
+    python3 "scripts/screener scripts/update_watchlist_tracking.py"
 
-The only input is each company's Last update date in the summary table of `AI Watchlist.md`
-(same folder): the date its reads were last written. For every company it fetches from FMP
+The only input is each company's Last update date in the summary table of
+`data/screener/AI Watchlist.md`: the date its reads were last written. For every company it fetches from FMP
 (https://financialmodelingprep.com/stable/):
     historical-price-eod/light -> the close on the Last update date (or the last close before it)
     quote                      -> the latest price
@@ -28,7 +28,8 @@ import urllib.request
 from datetime import date, timedelta
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-FILE = os.path.join(HERE, "AI Watchlist.md")
+REPO = os.path.abspath(os.path.join(HERE, "..", ".."))
+FILE = os.path.join(REPO, "data", "screener", "AI Watchlist.md")
 BASE = "https://financialmodelingprep.com/stable"
 KEY = os.environ.get("FMP_API_KEY")
 PRICE_THRESHOLD = 15.0  # percent, either direction
