@@ -60,7 +60,7 @@ Tracking columns updated: 2026-12-03
 | AVGO | Broadcom Inc. | processors, networking | Composite top 30 | 2026-11-20 | +11.8% | 2026-12-09 |
 | CIEN | Ciena Corporation | networking | Sub-sector Shortlist top 10 | 2026-11-20 | +24.3% | 2026-12-10 |
 | CLS | Celestica Inc. | racks, networking | Composite top 30 | 2026-11-20 | +14.0% | 2027-01-27 |
-| CRDO | Credo Technology Group Holding Ltd | networking | Sub-sector Shortlist top 10 | 2026-11-20 | +13.2% | 2027-03-01 |
+| CRDO | Credo Technology Group Holding Ltd | networking | Sub-sector Shortlist top 10 | 2026-12-03 | +0.0% | 2027-03-01 |
 | DOCN | DigitalOcean Holdings, Inc. | runtime | Manual add, from Candidate files | 2026-11-25 | +15.6% | 2027-02-23 |
 | ECG | Everus Construction Group, Inc. | electrical, cooling | Sub-sector Shortlist top 10 | 2026-11-20 | +21.3% | 2027-02-23 |
 | EME | EMCOR Group, Inc. | electrical, cooling | Composite top 30 | 2026-11-20 | +13.9% | 2027-02-25 |
@@ -75,7 +75,7 @@ Tracking columns updated: 2026-12-03
 | INOD | Innodata Inc. | data | Sub-sector Shortlist top 10 | 2026-11-20 | +17.7% | 2027-02-25 |
 | KVYO | Klaviyo, Inc. | data, tools | Manual add, outside Candidate files | 2026-11-20 | +10.2% | 2027-02-09 |
 | LRCX | Lam Research Corporation | wafers, memory | Composite top 30 | 2026-11-20 | +8.6% | 2027-01-27 |
-| MDB | MongoDB, Inc. | data | Scenario Shortlist | 2026-11-20 | -5.3% | 2027-03-01 |
+| MDB | MongoDB, Inc. | data | Scenario Shortlist | 2026-12-03 | +0.0% | 2027-03-01 |
 | MELI | MercadoLibre, Inc. | data, tools | Scenario Shortlist | 2026-11-20 | +12.5% | 2027-02-25 |
 | MKSI | MKS Inc. | wafers | Manual add, from Candidate files | 2026-11-25 | +14.5% | 2027-02-16 |
 | MSFT | Microsoft Corporation | runtime, processors, tools, trust, data | Composite top 30 | 2026-11-20 | -1.6% | 2027-01-27 |
@@ -98,11 +98,11 @@ Tracking columns updated: 2026-12-03
 | VRT | Vertiv Holdings Co | cooling, electrical, racks | Composite top 30 | 2026-11-20 | +22.1% | 2027-02-10 |
 | WK | Workiva Inc. | tools, trust | Manual add, from Candidate files | 2026-11-20 | +7.3% | 2027-02-18 |
 | AAON | AAON, Inc. | cooling | Composite top 30 | 2026-11-20 | +10.5% | 2027-03-01 |
-| ADSK | Autodesk, Inc. | data, tools | Manual add, from Candidate files | 2026-11-20 | +1.0% | 2027-02-25 |
+| ADSK | Autodesk, Inc. | data, tools | Manual add, from Candidate files | 2026-12-03 | +0.0% | 2027-02-25 |
 | AMPL | Amplitude, Inc. | data | Manual add, from Candidate files | 2026-11-20 | +20.9% | 2027-02-17 |
 | AXTI | AXT, Inc. | networking | Manual add, from Candidate files | 2026-11-25 | +20.3% | 2027-02-18 |
 | COHR | Coherent, Inc. | networking | Manual add, from Candidate files | 2026-11-25 | +32.9% | 2027-02-03 |
-| CRM | Salesforce, Inc. | tools, data, trust | Composite top 30 | 2026-11-20 | +6.5% | 2027-02-24 |
+| CRM | Salesforce, Inc. | tools, data, trust | Composite top 30 | 2026-12-03 | +0.0% | 2027-02-24 |
 | DT | Dynatrace, Inc. | trust | Scenario Shortlist | 2026-11-20 | +13.9% | 2027-02-08 |
 | ESTC | Elastic N.V. | data, trust, tools | Manual add, from Candidate files | 2026-11-20 | +7.6% | 2027-02-25 |
 | FSLY | Fastly, Inc. | trust, runtime | Manual add, from Candidate files | 2026-11-20 | +18.6% | 2027-02-10 |
@@ -110,7 +110,7 @@ Tracking columns updated: 2026-12-03
 | MNDY | monday.com Ltd. | tools | Manual add, from Candidate files | 2026-11-20 | +2.0% | 2027-02-08 |
 | NU | Nu Holdings Ltd. (Nubank) | data | Manual add, outside Candidate files | 2026-11-25 | +1.1% | 2027-02-24 |
 | PENG | Penguin Solutions, Inc. | memory, racks | Manual add, from Candidate files | 2026-11-25 | +22.1% | 2027-01-05 |
-| RBRK | Rubrik, Inc. | trust | Manual add, from Candidate files | 2026-11-20 | -4.4% | 2027-03-11 |
+| RBRK | Rubrik, Inc. | trust | Manual add, from Candidate files | 2026-12-03 | +0.0% | 2027-03-11 |
 | SAIL | SailPoint, Inc. | trust, tools | Manual add, from Candidate files | 2026-11-20 | +9.5% | 2026-12-08 |
 | SANM | Sanmina Corporation | racks | Scenario Shortlist | 2026-11-20 | +16.9% | 2027-02-01 |
 | SIMO | Silicon Motion Technology Corporation | memory | Manual add, from Candidate files | 2026-11-25 | +24.6% | 2027-02-02 |
@@ -130,7 +130,7 @@ Tracking columns updated: 2026-12-03
 | CDNS | Cadence Design Systems, Inc. | processors | Manual add, outside Candidate files | 2026-11-20 | +9.1% | 2027-02-16 |
 | CRWD | CrowdStrike Holdings, Inc. | trust | Manual add, from Candidate files | 2026-11-25 | +14.3% | 2027-03-02 |
 | DDOG | Datadog, Inc. | trust | Composite top 30 | 2026-11-20 | +19.5% | 2027-02-09 |
-| DELL | Dell Technologies Inc. | racks, networking | Composite top 30 | 2026-11-20 | +28.5% | 2027-02-25 |
+| DELL | Dell Technologies Inc. | racks, networking | Composite top 30 | 2026-12-03 | +0.0% | 2027-02-25 |
 | ENTG | Entegris, Inc. | memory, wafers | Manual add, from Candidate files | 2026-11-25 | +19.7% | 2027-02-09 |
 | EXLS | ExlService Holdings, Inc. | data | Manual add, from Candidate files | 2026-11-20 | +7.2% | 2027-02-23 |
 | FFIV | F5, Inc. | trust, runtime, tools | Composite top 30 | 2026-11-20 | +9.1% | 2027-01-26 |
@@ -138,26 +138,26 @@ Tracking columns updated: 2026-12-03
 | FROG | JFrog Ltd. | trust | Manual add, from Candidate files | 2026-11-20 | +15.5% | 2027-02-11 |
 | FTNT | Fortinet, Inc. | trust | Composite top 30 | 2026-11-20 | +18.7% | 2027-02-04 |
 | GLW | Corning Inc | networking | Manual add, from Candidate files | 2026-11-25 | +15.5% | 2027-01-27 |
-| GTLB | GitLab Inc. | tools | Manual add, from Candidate files | 2026-11-20 | +24.4% | 2027-03-02 |
+| GTLB | GitLab Inc. | tools | Manual add, from Candidate files | 2026-12-03 | +0.0% | 2027-03-02 |
 | GWRE | Guidewire Software, Inc. | data, tools | Manual add, from Candidate files | 2026-11-20 | +14.5% | 2026-12-03 |
 | ICHR | Ichor Holdings, Ltd. | wafers | Manual add, from Candidate files | 2026-11-25 | +9.3% | 2027-02-08 |
 | INTA | Intapp, Inc. | data, tools, trust | Manual add, from Candidate files | 2026-11-20 | +7.5% | 2027-02-02 |
 | INTU | Intuit Inc. | data, tools | Composite top 30 | 2026-11-20 | +2.3% | 2027-02-25 |
 | IOT | Samsara Inc. | data, tools | Manual add, from Candidate files | 2026-11-20 | +10.0% | 2026-12-03 |
-| KC | Kingsoft Cloud Holdings Limited | runtime | Scenario Shortlist | 2026-11-20 | +29.6% | 2027-03-24 |
+| KC | Kingsoft Cloud Holdings Limited | runtime | Scenario Shortlist | 2026-12-03 | +0.0% | 2027-03-24 |
 | KLAC | KLA Corporation | wafers, memory | Composite top 30 | 2026-11-20 | +15.8% | 2027-02-04 |
 | KLIC | Kulicke and Soffa Industries, Inc. | wafers, memory | Sub-sector Shortlist top 10 | 2026-11-20 | +14.8% | 2027-02-04 |
 | LITE | Lumentum Holdings Inc. | networking | Sub-sector Shortlist top 10 | 2026-11-20 | +27.5% | 2027-02-02 |
 | LSCC | Lattice Semiconductor Corporation | processors | Sub-sector Shortlist top 10 | 2026-11-20 | +24.0% | 2027-02-09 |
 | META | Meta Platforms, Inc. | data | Composite top 30 | 2026-11-20 | +15.2% | 2027-01-27 |
 | MOD | Modine Manufacturing Company | cooling | Scenario Shortlist | 2026-11-20 | +14.8% | 2027-02-03 |
-| MRVL | Marvell Technology, Inc. | processors, networking | Scenario Shortlist | 2026-11-20 | +25.9% | 2027-03-04 |
+| MRVL | Marvell Technology, Inc. | processors, networking | Scenario Shortlist | 2026-12-03 | +0.0% | 2027-03-04 |
 | MTSI | MACOM Technology Solutions Holdings, Inc. | networking | Manual add, from Candidate files | 2026-11-25 | +17.2% | 2027-02-04 |
 | MYRG | MYR Group Inc. | electrical | Sub-sector Shortlist top 10 | 2026-11-20 | +22.4% | 2027-02-24 |
 | NET | Cloudflare, Inc. | runtime, tools, trust | Manual add, from Candidate files | 2026-11-25 | +16.5% | 2027-02-09 |
-| NTAP | NetApp, Inc. | data | Manual add, from Candidate files | 2026-11-20 | +6.3% | 2027-03-04 |
-| NTSK | Netskope, Inc. Class A Common Stock | trust | Manual add, from Candidate files | 2026-11-20 | +18.3% | 2027-03-10 |
-| OKTA | Okta, Inc. | trust, tools | Sub-sector Shortlist top 10 | 2026-11-20 | +9.9% | 2027-03-03 |
+| NTAP | NetApp, Inc. | data | Manual add, from Candidate files | 2026-12-03 | +0.0% | 2027-03-04 |
+| NTSK | Netskope, Inc. Class A Common Stock | trust | Manual add, from Candidate files | 2026-12-03 | +0.0% | 2027-03-10 |
+| OKTA | Okta, Inc. | trust, tools | Sub-sector Shortlist top 10 | 2026-12-03 | +0.0% | 2027-03-03 |
 | ONTO | Onto Innovation Inc. | wafers, memory | Composite top 30 | 2026-11-20 | +14.4% | 2027-02-18 |
 | PANW | Palo Alto Networks, Inc. | trust | Composite top 30 | 2026-11-20 | +17.8% | 2027-02-16 |
 | PCOR | Procore Technologies, Inc. | data, tools | Manual add, from Candidate files | 2026-11-20 | +12.4% | 2027-02-11 |
@@ -174,7 +174,7 @@ Tracking columns updated: 2026-12-03
 | SHOP | Shopify Inc. | tools, data | Sub-sector Shortlist top 10 | 2026-11-20 | +15.2% | 2027-02-10 |
 | SMTC | Semtech Corporation | networking | Manual add, from Candidate files | 2026-11-25 | +15.2% | 2027-03-15 |
 | SNDK | Sandisk Corporation | memory | Composite top 30 | 2026-11-20 | +13.7% | 2027-02-04 |
-| SNOW | Snowflake Inc. | data | Scenario Shortlist | 2026-11-20 | +17.2% | 2027-02-24 |
+| SNOW | Snowflake Inc. | data | Scenario Shortlist | 2026-12-03 | +0.0% | 2027-02-24 |
 | SNPS | Synopsys, Inc. | processors | Manual add, outside Candidate files | 2026-11-20 | +7.9% | 2026-12-08 |
 | SPXC | SPX Technologies, Inc. | cooling | Sub-sector Shortlist top 10 | 2026-11-20 | +9.2% | 2027-02-25 |
 | TEM | Tempus AI, Inc. | data | Manual add, from Candidate files | 2026-11-20 | +16.8% | 2027-02-23 |
@@ -204,7 +204,7 @@ Tracking columns updated: 2026-12-03
 | LSEGY | London Stock Exchange Group plc | data | Composite top 30 | 2026-11-20 | +11.3% | 2027-03-04 |
 | NLST | Netlist, Inc. | memory | Manual add, from Candidate files | 2026-11-25 | +40.9% | 2027-03-02 |
 | NRG | NRG Energy, Inc. | power | Manual add, from Candidate files | 2026-11-25 | +10.7% | 2027-02-23 |
-| NTNX | Nutanix, Inc. | runtime | Scenario Shortlist | 2026-11-20 | -13.5% | 2027-02-24 |
+| NTNX | Nutanix, Inc. | runtime | Scenario Shortlist | 2026-12-03 | +0.0% | 2027-02-24 |
 | OKE | ONEOK, Inc. | power | Sub-sector Shortlist top 10 | 2026-11-20 | +8.3% | 2027-02-22 |
 | ORA | Ormat Technologies, Inc. | power | Manual add, from Candidate files | 2026-11-25 | +4.3% | 2027-02-24 |
 | QLYS | Qualys, Inc. | trust | Composite top 30 | 2026-11-20 | +13.6% | 2027-02-04 |
