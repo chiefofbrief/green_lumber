@@ -62,6 +62,7 @@ Where revenue by segment is given, say which segments are driving the growth, no
 
 ### Inputs
 - The company's row in `AI Watchlist/scratch/Current growth.md`: Sales growth TTM, Sales growth latest Q (YoY), TTM growth accel, 4Q growth accel, Gross margin vs 5-yr low, Revenue by segment.
+- `AI Watchlist/scratch/{SYMBOL}_statements.json`: the full statements. Read them when a figure needs explaining.
 
 ### Output
 Write **Current growth** into the company's row in `AI Watchlist/scratch/Current growth.md`: a short paragraph, about 150-250 words, on the level of growth and its change, read together, stating each figure, and on what the gross margin gap may say about where the growth is coming from.

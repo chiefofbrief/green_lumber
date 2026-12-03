@@ -18,7 +18,7 @@ Searches:
   - customer concentration;
   - shortage, pricing and backlog (extraction search 6);
   - AI investments (extraction search 7).
-Context around each match is half the extraction prompt's window.
+Context around each match is half the extraction prompt's window, widened to whole sentences.
 
 EDGAR fetching uses the existing script (scripts/stock scripts/sec_filings.py), unchanged.
 """
@@ -37,6 +37,7 @@ import sec_filings as sec  # noqa: E402
 
 WINDOW = 0.5   # share of the extraction prompt's context window
 CAP = 2000     # max characters per passage
+SNAP = 600     # max characters a passage is widened to reach a sentence boundary
 
 # name: (pattern, extraction window in characters)
 S = {
@@ -92,7 +93,15 @@ def passages(text, names):
         pat, w = S[name]
         w = int(w * WINDOW)
         for m in re.finditer(pat, t, re.I):
-            hits.append((max(0, m.start() - w), min(len(t), m.end() + w), name))
+            s, e = max(0, m.start() - w), min(len(t), m.end() + w)
+            # Widen to whole sentences, unless the sentence boundary is more than SNAP characters away.
+            sb = t.rfind(". ", 0, s)
+            if sb >= 0 and s - sb <= SNAP:
+                s = sb + 2
+            se = t.find(". ", e)
+            if 0 <= se and se - e <= SNAP:
+                e = se + 1
+            hits.append((s, e, name))
     hits.sort()
     regions = []
     for a, b, name in hits:

@@ -6,6 +6,7 @@ A watchlist of publicly traded AI companies. The full reads for each company are
 - `Watchlist.md`: the deep dive priorities, then the summary table
 - `Full Profiles.md`: the full reads for each company
 - `Refresh Prompts.md`: the prompts that write the reads
+- `Prioritization Prompt.md`: the prompt that sets the deep dive priorities
 - `scripts/`: `watchlist_refresh.py`, which runs a refresh; `watchlist_numbers.py`, `watchlist_news.py` and `watchlist_filings.py`, which fetch the data; and `update_watchlist_tracking.py`, which updates the tracking columns
 - `scratch/`: working files during a refresh, committed between steps and cleared by the merge
 - `archive/`: earlier versions of `Full Profiles.md` and `Watchlist.md`, and earlier prompts, kept for reference
@@ -74,7 +75,7 @@ Can the company sustain its growth from the cash its business generates, in good
 ## Watchlist
 
 ### Deep dive priorities
-Current holdings are ordered by how likely a deep dive is to end in trimming or selling, to free up cash. New positions are ordered by the gap between the company's growth and financial strength and what the price already pays for, whether that gap is already visible or depends on something a deep dive can verify.
+The companies worth a deep dive, in priority order. Set by running `Prioritization Prompt.md` (see Prioritization below).
 
 ### Summary table
 
@@ -165,6 +166,7 @@ Fetched by `watchlist_filings.py`, using the EDGAR fetch in the stock script `se
   - Shortage, pricing and backlog
   - AI investments
 - Each passage is labeled with the filing it came from and the searches that found it
+- Each passage is widened to whole sentences
 
 ### Context files
 These are reference documents the reads drew on for context, not data.
@@ -233,6 +235,18 @@ Reads that other reads were built on. They are kept only in their tables in `scr
 - In the summary table in `Watchlist.md`, it updates Sub-sectors (full refresh only), sets Last update to that date and resets Change since update to +0.0%
 - It deletes the files in `scratch/`
 - Commit
+
+## Prioritization
+
+- Run it whenever you want the deep dive priorities redone
+- Point a session at `Prioritization Prompt.md`. It goes through every company in `Full Profiles.md` in batches of 10, lists the companies worth a deep dive after each batch, then suggests a priority list of up to 10 and asks for your thoughts
+- The agreed list goes in the Deep dive priorities section of `Watchlist.md`
+
+## Finding new companies
+
+Not yet designed. The current list came from a discovery pipeline built on the screener:
+- `prompts/AI Sub-Sector Shortlist Prompt (Shortlist 1).md` picked the companies in each sub-sector from the screener, producing the candidate files and the sub-sector shortlists. A rerun of discovery would start here.
+- `prompts/AI Sub-Sector Scenario Shortlist Prompt (Shortlist 2).md` and `prompts/AI Composite Shortlist Prompt (Shortlist 3).md` produced the scenario and composite shortlists.
 
 ## Archived fields (first run, November 2026)
 
@@ -303,9 +317,3 @@ Fetched at a set closing date.
 - Calculated from the above
   - EV/sales and P/E recomputed at that price, using the screener's sales, net income, debt and cash
   - Distance from the 52-week high
-
-## Finding new companies
-
-Not yet designed. The current list came from a discovery pipeline built on the screener:
-- `prompts/AI Sub-Sector Shortlist Prompt (Shortlist 1).md` picked the companies in each sub-sector from the screener, producing the candidate files and the sub-sector shortlists. A rerun of discovery would start here.
-- `prompts/AI Sub-Sector Scenario Shortlist Prompt (Shortlist 2).md` and `prompts/AI Composite Shortlist Prompt (Shortlist 3).md` produced the scenario and composite shortlists.

@@ -150,6 +150,10 @@ def figures(sym, raw, profile, change):
     f["chg_1y"] = sf(change.get("1Y")) if change else None
     f["vs_high"] = (price / hi - 1) if price and hi else None
     f["seg"], f["seg_fy"], f["seg_prior_fy"] = fmp.segmentation(raw.get("seg"))
+    segs = [x for x in (raw.get("seg") or []) if isinstance(x, dict) and x.get("date")]
+    if segs:
+        d = date.fromisoformat(max(segs, key=lambda x: x.get("fiscalYear", 0))["date"][:10])
+        f["seg_end"] = d.strftime("%B %Y")
     f["description"] = (profile or {}).get("description") or ""
     f["name"] = (profile or {}).get("companyName") or sym
     return f
@@ -223,7 +227,7 @@ def write(sym, f):
          f"| vs 52-week high | {pct(f.get('vs_high'))} | Price vs the 52-week high |",
          "", "## Revenue by segment", ""]
     if f["seg"]:
-        L += [f"Fiscal year {f['seg_fy']} (prior: {f['seg_prior_fy'] or '-'}), as the company reports its product segments.", "",
+        L += [f"Fiscal year ended {f.get('seg_end') or f['seg_fy']} (prior year: fiscal {f['seg_prior_fy'] or '-'}), as the company reports its product segments.", "",
               "| Segment | Revenue | % of total | Prior FY | YoY |", "|---|---|---|---|---|"]
         for name, val, p, pv, yoy in f["seg"]:
             L.append(f"| {name} | {seg_amt(val, f.get('currency'))} | {pct(p)} | {seg_amt(pv, f.get('currency'))} | {pct(yoy)} |")
@@ -242,7 +246,7 @@ def write(sym, f):
     vals["Description"] = f["description"] or "-"
     vals["Revenue by segment"] = "; ".join(
         f"{name} {seg_amt(val, f.get('currency'))} ({pct(p)} of total, {pct(yoy)} YoY)" for name, val, p, pv, yoy in f["seg"]
-    ) + (f" (fiscal year {f['seg_fy']})" if f["seg"] else "") if f["seg"] else "-"
+    ) + (f" (fiscal year ended {f.get('seg_end') or f['seg_fy']})" if f["seg"] else "") if f["seg"] else "-"
     with open(os.path.join(OUT, f"{sym}_figures.json"), "w", encoding="utf-8") as fh:
         json.dump(vals, fh, indent=1)
 
