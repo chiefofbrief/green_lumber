@@ -1,12 +1,12 @@
 # AI Watchlist Refresh Prompts
 
-The prompts for refreshing a company's reads, in the order they run; `README.md` says which prompts to run for each kind of refresh. Every read is written to the company's scratch file, `AI Watchlist/scratch/{SYMBOL}_reads.md`; never edit `Full Profiles.md` directly.
+The prompts for refreshing a company's reads, in the order they run; `README.md` says which prompts to run for each kind of refresh. Every read is written into the company's row in that read's table in `AI Watchlist/scratch/`, with paragraphs separated by `<br><br>`; never edit `Full Profiles.md` directly.
 
 ---
 
 ## News
 
-Read the company's news file, `AI Watchlist/scratch/{SYMBOL}_news.md`, in full, and write two reads to `AI Watchlist/scratch/{SYMBOL}_reads.md`:
+For each row in `AI Watchlist/scratch/News.md`, read the company's news file, `AI Watchlist/scratch/{SYMBOL}_news.md`, in full, and write two reads into its row:
 - **News AI:** what the company is actually doing in AI and what it is known for in AI, according to the news: products, customers, deals, AI-related revenue or demand. If there are no AI stories or headlines, say so plainly.
 - **News Sentiment:** what people are saying about the company: the tone (excited, worried, mixed, indifferent) and why.
 
@@ -20,6 +20,7 @@ For each read:
 - Flag thin coverage (few articles). Thin coverage is missing information, not evidence against the company.
 - Write in complete sentences.
 - Do not judge whether the company belongs on the watchlist.
+- Do not use the `|` character in a cell.
 
 ---
 
@@ -27,7 +28,7 @@ For each read:
 
 Before the first company of a session, read `AI Sub-Sectors.md` (repository root) in full. It describes the twelve sub-sectors and the kinds of companies in each.
 
-For each company, read its Sub-sectors (summary table), its Description and revenue by segment (`AI Watchlist/scratch/{SYMBOL}_numbers.md`), its News AI (`AI Watchlist/scratch/{SYMBOL}_reads.md`) and its filing passages (`AI Watchlist/scratch/{SYMBOL}_filings.md`), then write to `AI Watchlist/scratch/{SYMBOL}_reads.md`:
+For each row in `AI Watchlist/scratch/AI Role.md`, read its Current sub-sectors, Description, Revenue by segment and News AI, and the company's filing passages (`AI Watchlist/scratch/{SYMBOL}_filings.md`), then write into its row:
 - **Sub-sectors:** the sub-sectors from `AI Sub-Sectors.md` the company belongs to, as a plain comma-separated list using these names: networking, power, electrical, wafers, cooling, data, trust, runtime, processors, racks, memory, tools. Start from the current sub-sectors, then add, drop or keep each based on the description and the news. No tiers. If none fit, write "none".
 - **AI Role:** a short paragraph or two, about 150-250 words, on what the company does in AI: its products or services and its customers, citing the evidence (figures, named products, customers, dates) and whether it comes from the description, the news, the 10-K or the 10-Q. Where the inputs show how much of the business this is (for example, segment revenue or growth) or how significant a player it is (for example, named customers, customer concentration, partners or market share), include it. Do not comment on what the inputs leave out.
 
@@ -36,6 +37,7 @@ For each company, read its Sub-sectors (summary table), its Description and reve
 - Where the inputs are thin or conflict, say so.
 - Write in complete sentences.
 - Do not assess growth, valuation or whether the company belongs on the watchlist.
+- Do not use the `|` character in a cell.
 
 ---
 
@@ -59,10 +61,10 @@ A fifth figure speaks to where the growth is coming from:
 Where revenue by segment is given, say which segments are driving the growth, noting that these figures are for the latest fiscal year and can lag the quarterly figures.
 
 ### Inputs
-- `AI Watchlist/scratch/{SYMBOL}_numbers.md`: Sales growth TTM, Sales growth latest Q (YoY), TTM growth accel, 4Q growth accel, Gross margin vs 5-yr low, revenue by segment.
+- The company's row in `AI Watchlist/scratch/Current growth.md`: Sales growth TTM, Sales growth latest Q (YoY), TTM growth accel, 4Q growth accel, Gross margin vs 5-yr low, Revenue by segment.
 
 ### Output
-Write **Current growth** to `AI Watchlist/scratch/{SYMBOL}_reads.md`: a short paragraph, about 150-250 words, on the level of growth and its change, read together, stating each figure, and on what the gross margin gap may say about where the growth is coming from.
+Write **Current growth** into the company's row in `AI Watchlist/scratch/Current growth.md`: a short paragraph, about 150-250 words, on the level of growth and its change, read together, stating each figure, and on what the gross margin gap may say about where the growth is coming from.
 
 ### Common mistakes to avoid
 - Treating a slowdown as weakness without looking at the level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. A slowdown matters in proportion to where growth ends up.
@@ -73,6 +75,7 @@ Write **Current growth** to `AI Watchlist/scratch/{SYMBOL}_reads.md`: a short pa
 - A dash means the figure is not available, not zero. For the gross margin gap it usually means fewer than five years of data. Say so where it matters.
 - Write in complete sentences.
 - Do not compare the company with others, and do not assess potential growth, valuation, financial status or whether the company belongs on the watchlist.
+- Do not use the `|` character in a cell.
 
 ---
 
@@ -88,13 +91,11 @@ The read should say how much of the potential growth is already visible in curre
 
 ### Inputs
 - `AI Sub-Sectors.md` (repository root): read in full before the first company of a session.
-- Summary table: Sub-sectors.
-- `AI Watchlist/scratch/{SYMBOL}_reads.md`: AI Role, Current growth.
-- `AI Watchlist/scratch/{SYMBOL}_numbers.md`: Sales TTM, Market cap.
+- The company's row in `AI Watchlist/scratch/Potential growth.md`: Sub-sectors, AI Role, Current growth, Sales TTM, Market cap.
 - `AI Watchlist/scratch/{SYMBOL}_filings.md`: filing passages.
 
 ### Output
-Write **Potential growth** to `AI Watchlist/scratch/{SYMBOL}_reads.md`: a paragraph or two, usually about 200-300 words (longer if the company genuinely needs it), weighing the four things above, ending with how much of the potential growth is already visible in current growth and how much is still ahead.
+Write **Potential growth** into the company's row in `AI Watchlist/scratch/Potential growth.md`: a paragraph or two, usually about 200-300 words (longer if the company genuinely needs it), weighing the four things above, ending with how much of the potential growth is already visible in current growth and how much is still ahead.
 
 ### Common mistakes to avoid
 - Treating a slowdown as weakness without looking at the level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. A slowdown matters in proportion to where growth ends up.
@@ -112,6 +113,7 @@ Write **Potential growth** to `AI Watchlist/scratch/{SYMBOL}_reads.md`: a paragr
 - A dash means the figure is not available, not zero.
 - Write in complete sentences, without a summary rating or label.
 - Do not compare the company with others, and do not assess valuation, financial status or whether the company belongs on the watchlist.
+- Do not use the `|` character in a cell.
 
 ---
 
@@ -137,12 +139,12 @@ Write **Potential growth** to `AI Watchlist/scratch/{SYMBOL}_reads.md`: a paragr
 **End with the overall judgment,** covering the three parts: how much the company reinvests and whether it pays for that itself, how dependable that cash is, and what fills any gap and how well it would hold up in a downturn, and why.
 
 ### Inputs
-- `AI Watchlist/scratch/{SYMBOL}_numbers.md`: OCF margin (TTM), FCF margin (TTM), Capex (% of sales, TTM), SBC (% of sales, TTM), FCF margin (last 5 FY), Share count change (YoY), Debt / OCF, Net debt or net cash, Gross margin vs 5-yr low. The file says how each is calculated.
+- The company's row in `AI Watchlist/scratch/Financial status.md`: OCF margin (TTM), FCF margin (TTM), Capex (% of sales, TTM), SBC (% of sales, TTM), FCF margin (last 5 FY), Share count change (YoY), Debt / OCF, Net debt or net cash, Gross margin vs 5-yr low. `AI Watchlist/scratch/{SYMBOL}_numbers.md` says how each is calculated.
 - `AI Watchlist/scratch/{SYMBOL}_filings.md`: filing passages.
 - `AI Watchlist/scratch/{SYMBOL}_statements.json`: the full income statements, balance sheets and cash flow statements (annual and quarterly), including acquisition spending and deferred revenue. Read them when a figure needs explaining, such as an unexplained change in share count or debt.
 
 ### Output
-Write **Financial status** to `AI Watchlist/scratch/{SYMBOL}_reads.md`: a paragraph or two, usually about 200-300 words (longer if the company genuinely needs it), working through the three parts above and ending with the overall judgment. State the figures you rely on.
+Write **Financial status** into the company's row in `AI Watchlist/scratch/Financial status.md`: a paragraph or two, usually about 200-300 words (longer if the company genuinely needs it), working through the three parts above and ending with the overall judgment. State the figures you rely on.
 
 ### Common mistakes to avoid
 - Judging financial status on the company's size rather than its figures.
@@ -157,6 +159,7 @@ Write **Financial status** to `AI Watchlist/scratch/{SYMBOL}_reads.md`: a paragr
 - Net debt or net cash is in the company's reporting currency, shown in brackets; do not convert it.
 - Write in complete sentences, without a summary rating or label.
 - Do not compare the company with others, and do not assess growth, valuation or whether the company belongs on the watchlist.
+- Do not use the `|` character in a cell.
 
 ---
 
@@ -178,12 +181,11 @@ Write **Financial status** to `AI Watchlist/scratch/{SYMBOL}_reads.md`: a paragr
 **End with the overall judgment:** how much of the expected growth appears to be in the price, and why.
 
 ### Inputs
-- `AI Watchlist/scratch/{SYMBOL}_numbers.md`: EV/sales, P/E, 1-yr price change, vs 52-week high, Gross margin vs 5-yr low.
-- `AI Watchlist/scratch/{SYMBOL}_reads.md`: News Sentiment, Potential growth.
+- The company's row in `AI Watchlist/scratch/Valuation.md`: EV/sales, P/E, 1-yr price change, vs 52-week high, Gross margin vs 5-yr low, News Sentiment, Potential growth.
 - `AI Watchlist/scratch/{SYMBOL}_statements.json`: the full statements. Read them when a figure needs explaining.
 
 ### Output
-Write **Valuation** to `AI Watchlist/scratch/{SYMBOL}_reads.md`: a paragraph or two, usually about 200-300 words (longer if the company genuinely needs it), working through the guidance above and ending with the overall judgment. State the figures you rely on.
+Write **Valuation** into the company's row in `AI Watchlist/scratch/Valuation.md`: a paragraph or two, usually about 200-300 words (longer if the company genuinely needs it), working through the guidance above and ending with the overall judgment. State the figures you rely on.
 
 ### Common mistakes to avoid
 - Judging a multiple without regard to the kind of business. Software usually trades at higher multiples than hardware or construction, so a multiple that is high for one can be ordinary for the other.
@@ -197,6 +199,7 @@ Write **Valuation** to `AI Watchlist/scratch/{SYMBOL}_reads.md`: a paragraph or 
 - Multiples worked out from the inputs, such as EV/sales on annualized latest-quarter revenue, are fine alongside the given figures if you say how you got them. They do not replace the given figures.
 - Write in complete sentences, without a summary rating or label.
 - Do not compare the company with others, and do not assess financial status or whether the company belongs on the watchlist.
+- Do not use the `|` character in a cell.
 
 ---
 
@@ -216,10 +219,10 @@ Write three paragraphs:
 - **What it hinges on:** a short third paragraph beginning "What it hinges on", naming the one or two things the decision turns on. Do not make the decision itself.
 
 ### Inputs
-- `AI Watchlist/scratch/{SYMBOL}_reads.md`: Potential growth, Valuation, Financial status.
+- The company's row in `AI Watchlist/scratch/Overall case.md`: Potential growth, Valuation, Financial status.
 
 ### Output
-Write **Overall case** to `AI Watchlist/scratch/{SYMBOL}_reads.md`: three paragraphs, about 200-300 words in all: the case for, the case against, and what it hinges on.
+Write **Overall case** into the company's row in `AI Watchlist/scratch/Overall case.md`: three paragraphs, about 200-300 words in all: the case for, the case against, and what it hinges on.
 
 ### Common mistakes to avoid
 - Treating a slowdown as weakness without looking at the level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. A slowdown matters in proportion to where growth ends up.
@@ -237,3 +240,4 @@ Write **Overall case** to `AI Watchlist/scratch/{SYMBOL}_reads.md`: three paragr
 - Do not say whether the company should be prioritized, and do not give a rating or label.
 - Write in complete sentences.
 - Do not compare the company with others.
+- Do not use the `|` character in a cell.

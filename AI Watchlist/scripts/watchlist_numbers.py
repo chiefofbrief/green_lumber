@@ -228,6 +228,18 @@ def write(sym, f):
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, f"{sym}_numbers.md"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(L) + "\n")
+    # The same figures as data, for watchlist_refresh.py to build the read tables from.
+    vals = {}
+    for line in L:
+        c = [x.strip() for x in line.strip().strip("|").split("|")]
+        if line.startswith("| ") and len(c) == 3 and c[0] not in ("Figure", "Segment") and not c[0].startswith("---"):
+            vals[c[0]] = c[1]
+    vals["Description"] = f["description"] or "-"
+    vals["Revenue by segment"] = "; ".join(
+        f"{name} {bn(val)} ({pct(p)} of total, {pct(yoy)} YoY)" for name, val, p, pv, yoy in f["seg"]
+    ) + (f" (fiscal year {f['seg_fy']})" if f["seg"] else "") if f["seg"] else "-"
+    with open(os.path.join(OUT, f"{sym}_figures.json"), "w", encoding="utf-8") as fh:
+        json.dump(vals, fh, indent=1)
 
 
 def main():
