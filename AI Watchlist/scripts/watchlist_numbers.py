@@ -167,6 +167,11 @@ def bn(v):
     return "-" if v is None else f"${v / 1e9:,.2f}B"
 
 
+def seg_amt(v, cur):
+    """Segment revenue is in the reporting currency, so it carries the currency code, not $."""
+    return "-" if v is None else f"{v / 1e9:,.2f}B {cur or ''}".rstrip()
+
+
 def write(sym, f):
     per = "last two half-years" if f["semi"] else "last four quarters"
     latest = "latest half-year" if f["semi"] else "latest quarter"
@@ -221,7 +226,7 @@ def write(sym, f):
         L += [f"Fiscal year {f['seg_fy']} (prior: {f['seg_prior_fy'] or '-'}), as the company reports its product segments.", "",
               "| Segment | Revenue | % of total | Prior FY | YoY |", "|---|---|---|---|---|"]
         for name, val, p, pv, yoy in f["seg"]:
-            L.append(f"| {name} | {bn(val)} | {pct(p)} | {bn(pv)} | {pct(yoy)} |")
+            L.append(f"| {name} | {seg_amt(val, f.get('currency'))} | {pct(p)} | {seg_amt(pv, f.get('currency'))} | {pct(yoy)} |")
         L += ["", "Segment revenue is in the reporting currency."]
     else:
         L.append("Not available from FMP.")
@@ -236,7 +241,7 @@ def write(sym, f):
             vals[c[0]] = c[1]
     vals["Description"] = f["description"] or "-"
     vals["Revenue by segment"] = "; ".join(
-        f"{name} {bn(val)} ({pct(p)} of total, {pct(yoy)} YoY)" for name, val, p, pv, yoy in f["seg"]
+        f"{name} {seg_amt(val, f.get('currency'))} ({pct(p)} of total, {pct(yoy)} YoY)" for name, val, p, pv, yoy in f["seg"]
     ) + (f" (fiscal year {f['seg_fy']})" if f["seg"] else "") if f["seg"] else "-"
     with open(os.path.join(OUT, f"{sym}_figures.json"), "w", encoding="utf-8") as fh:
         json.dump(vals, fh, indent=1)

@@ -39,7 +39,7 @@ Kingsoft Cloud Holdings Limited provides cloud services to businesses and organi
 | Price | 7.09 | Latest quote |
 | EV/sales | 1.42x | (Market cap + total debt - cash) / sales TTM, in USD |
 | P/E | - | Market cap / net income TTM, in USD (blank when net income is zero or negative) |
-| 1-yr price change | -38.7% | From stock-price-change |
+| 1-yr price change | -38.3% | From stock-price-change |
 | vs 52-week high | -61.7% | Price vs the 52-week high |
 
 ## Revenue by segment
@@ -48,6 +48,6 @@ Fiscal year 2025 (prior: 2024), as the company reports its product segments.
 
 | Segment | Revenue | % of total | Prior FY | YoY |
 |---|---|---|---|---|
-| Enterprise Cloud Services | $2.93B | 100.0% | $2.78B | 5.3% |
+| Enterprise Cloud Services | 2.93B CNY | 100.0% | 2.78B CNY | 5.3% |
 
 Segment revenue is in the reporting currency.
