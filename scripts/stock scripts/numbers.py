@@ -359,9 +359,31 @@ def quarterly_accel(qr):
 # Segmentation
 # ============================================================================
 
-def segmentation(seg):
+def _annual_revenue(inc_a, seg_row):
+    """Revenue from the annual income statement for the same fiscal year as a segment row."""
+    if not inc_a or not seg_row:
+        return None
+    for x in inc_a:
+        if (seg_row.get("date") and x.get("date") == seg_row.get("date")) or \
+           (str(x.get("fiscalYear")) == str(seg_row.get("fiscalYear"))):
+            return sf(x.get("revenue"))
+    return None
+
+def segment_coverage(seg, inc_a):
+    """Share of the latest fiscal year's total revenue that FMP's product segments add up to,
+    or None when it cannot be worked out. Well below 1 means the segment list is incomplete."""
+    if not seg or not isinstance(seg, list):
+        return None
+    latest = sorted(seg, key=lambda x: x.get("fiscalYear", 0), reverse=True)[0]
+    data = latest.get("data", {}) or {}
+    seg_sum = sum(v for v in data.values() if isinstance(v, (int, float)))
+    return div(seg_sum, _annual_revenue(inc_a, latest))
+
+def segmentation(seg, inc_a=None):
     """Latest FY product segments: list of (name, revenue, pct_of_total, prior_revenue, yoy),
-    plus the latest and prior fiscal-year labels."""
+    plus the latest and prior fiscal-year labels. pct_of_total is against the company's total
+    revenue for that year from the annual income statement (inc_a) when given, so an incomplete
+    segment list does not show as 100%; otherwise against the sum of the segments."""
     if not seg or not isinstance(seg, list):
         return [], None, None
     rows = sorted(seg, key=lambda x: x.get("fiscalYear", 0), reverse=True)
@@ -369,7 +391,7 @@ def segmentation(seg):
     prior = rows[1] if len(rows) > 1 else None
     data = latest.get("data", {}) or {}
     prior_data = (prior.get("data", {}) if prior else {}) or {}
-    total = sum(v for v in data.values() if isinstance(v, (int, float)))
+    total = _annual_revenue(inc_a, latest) or sum(v for v in data.values() if isinstance(v, (int, float)))
     out = []
     for name, val in sorted(data.items(), key=lambda kv: kv[1] if isinstance(kv[1], (int, float)) else 0, reverse=True):
         p = div(val, total)
@@ -466,7 +488,8 @@ def build_bundle(ticker, raw):
     quote = raw.get("quote")
     price = sf(quote[0].get("price")) if isinstance(quote, list) and quote else None
 
-    segs, seg_fy, seg_prior_fy = segmentation(raw.get("seg"))
+    segs, seg_fy, seg_prior_fy = segmentation(raw.get("seg"), raw.get("inc_a"))
+    seg_cov = segment_coverage(raw.get("seg"), raw.get("inc_a"))
     mcloses = monthly_closes(raw.get("price"))
     trough_price = min([c for _, c in mcloses], default=None) if mcloses else None
 
@@ -477,7 +500,7 @@ def build_bundle(ticker, raw):
         "ttm": ttm, "ttm_yoy": ttm_yoy,
         "annual_accel": annual_accel(qr), "quarterly_accel": quarterly_accel(qr),
         "gm_trough": gm_trough, "fcfs_trough": fcfs_trough,
-        "segs": segs, "seg_fy": seg_fy, "seg_prior_fy": seg_prior_fy,
+        "segs": segs, "seg_fy": seg_fy, "seg_prior_fy": seg_prior_fy, "seg_cov": seg_cov,
         "price": price, "monthly_closes": mcloses, "trough_price": trough_price,
         "ev_sales": ev_to_sales(quote, ttm, raw.get("bal_q")),
         "gaap_pe": gaap_pe(raw["inc_q"], price),
@@ -656,6 +679,10 @@ def full_report(bundle):
         for name, val, p, pv, yoy in bundle["segs"]:
             md.append(f"| {name} | {f_b(val)} | {f_pct_abs(p)} | {f_b(pv)} | {f_pct(yoy)} |")
         md.append("")
+        cov = bundle.get("seg_cov")
+        if cov is not None and cov < 0.9:
+            md.append(f"*Incomplete: these segments add up to {cov * 100:.0f}% of FY{fy} total revenue, so FMP is missing part of the company's segments. % of Total is against total revenue. Check the 10-K for the full segment breakdown.*")
+            md.append("")
     else:
         md.append("*Product segmentation: not reported by FMP for this ticker.*")
         md.append("")

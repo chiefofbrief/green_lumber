@@ -149,7 +149,8 @@ def figures(sym, raw, profile, change):
         f["pe"] = mc / (f["ni_ttm"] * fx)
     f["chg_1y"] = sf(change.get("1Y")) if change else None
     f["vs_high"] = (price / hi - 1) if price and hi else None
-    f["seg"], f["seg_fy"], f["seg_prior_fy"] = fmp.segmentation(raw.get("seg"))
+    f["seg"], f["seg_fy"], f["seg_prior_fy"] = fmp.segmentation(raw.get("seg"), raw.get("inc_a"))
+    f["seg_cov"] = fmp.segment_coverage(raw.get("seg"), raw.get("inc_a"))
     segs = [x for x in (raw.get("seg") or []) if isinstance(x, dict) and x.get("date")]
     if segs:
         d = date.fromisoformat(max(segs, key=lambda x: x.get("fiscalYear", 0))["date"][:10])
@@ -232,6 +233,8 @@ def write(sym, f):
         for name, val, p, pv, yoy in f["seg"]:
             L.append(f"| {name} | {seg_amt(val, f.get('currency'))} | {pct(p)} | {seg_amt(pv, f.get('currency'))} | {pct(yoy)} |")
         L += ["", "Segment revenue is in the reporting currency."]
+        if f.get("seg_cov") is not None and f["seg_cov"] < 0.9:
+            L += ["", f"Incomplete: these segments add up to {f['seg_cov'] * 100:.0f}% of total revenue for the year, so FMP is missing part of the company's segments. % of total is against total revenue."]
     else:
         L.append("Not available from FMP.")
     os.makedirs(OUT, exist_ok=True)
@@ -246,7 +249,9 @@ def write(sym, f):
     vals["Description"] = f["description"] or "-"
     vals["Revenue by segment"] = "; ".join(
         f"{name} {seg_amt(val, f.get('currency'))} ({pct(p)} of total, {pct(yoy)} YoY)" for name, val, p, pv, yoy in f["seg"]
-    ) + (f" (fiscal year ended {f.get('seg_end') or f['seg_fy']})" if f["seg"] else "") if f["seg"] else "-"
+    ) + (f" (fiscal year ended {f.get('seg_end') or f['seg_fy']})" if f["seg"] else "") + (
+        f" (incomplete: these segments add up to {f['seg_cov'] * 100:.0f}% of total revenue)"
+        if f["seg"] and f.get("seg_cov") is not None and f["seg_cov"] < 0.9 else "") if f["seg"] else "-"
     with open(os.path.join(OUT, f"{sym}_figures.json"), "w", encoding="utf-8") as fh:
         json.dump(vals, fh, indent=1)
 
