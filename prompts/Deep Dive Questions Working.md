@@ -93,3 +93,12 @@ Everything revolves around growth. Financial status is whether the growth is sus
    - How significant a player is it in those sub-sectors?
    - How much of the business is AI, and is AI core to its products and growth or an add-on? If not disclosed, say so.
    - What are its businesses outside AI, how large are they, and what drives their demand?
+
+### Growth: upside
+
+2. How fast are sales growing now, and is the pace speeding up or slowing down?
+   - What is the annual growth rate, and is it speeding up or slowing down?
+   - What is the quarterly growth rate, and is it speeding up or slowing down? Does it agree with the annual picture?
+   - Which segments are driving the growth, and how much of it is AI? Where the AI figures differ from total growth, which better reflects the AI business?
+   - How much of the growth is organic, and how much comes from acquisitions or an easy comparison with a weak period?
+   - Is gross margin far above its history, suggesting part of the growth comes from higher prices rather than more volume?
