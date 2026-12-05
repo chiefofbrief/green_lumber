@@ -83,6 +83,23 @@ Everything revolves around growth. Financial status is whether the growth is sus
 - **Valuation** — how much of the growth and strength the price already reflects: whether the price is running ahead of or behind sales growth, EV/sales, P/E, price history, sentiment, and what the price implies at normal margins.
 - **Verdict** — how big the gap is between the price and the company's growth and strength, and what it hinges on.
 
+## Drafting rules
+
+- Each question gets at most five sub-questions.
+- Each sub-question asks one thing and names its subject in full, so it makes sense read on its own. No shorthand and no pronouns that point back to an earlier bullet ("capture it", "that growth", "what does management project").
+- Before drafting a section, check every source for it (the refresh prompts, `AI Sub-Sectors.md`, `AI Scenarios.md`, the prioritization prompt, the existing question), then keep only what serves the question's purpose.
+- Do not restate guidance that already lives in the context files; name the file and the section instead.
+- Upside and downside stay apart: nothing about risk goes in the upside questions.
+
+## Carried forward
+
+- Growth already visible versus still ahead: decide at the valuation question.
+- Whether backlog can be cancelled: question 4.
+- The challenges management names, and how credible and transparent it is: question 4.
+- Businesses outside AI, as a cushion or a risk: question 4.
+- "Do not assume the upside in the digital sub-sectors comes later than in the physical ones": a common-mistakes list at the end.
+- The deep dive may estimate growth, tagged [ESTIMATED] with the math shown, under its existing rules.
+
 ## New questions (written from scratch)
 
 ### AI role
@@ -102,3 +119,10 @@ Everything revolves around growth. Financial status is whether the growth is sus
    - Which segments are driving the growth, and how much of it is AI? Where the AI figures differ from total growth, which better reflects the AI business?
    - How much of the growth is organic, and how much comes from acquisitions or an easy comparison with a weak period?
    - Is gross margin far above its history, suggesting part of the growth comes from higher prices rather than more volume?
+
+3. How much could the company's sales grow over the next one to two years?
+   - Where is demand growing in the company's sub-sectors, according to the Upside sections of `AI Sub-Sectors.md`?
+   - Do the company's products and customers sit where that demand is growing?
+   - How much could that demand add to the company's sales growth, given the size of the company and the share of its sales that comes from each sub-sector?
+   - What backlog, remaining performance obligations, multiyear agreements, or new capacity does the company report? How large are they relative to sales, and how much will turn into sales within a year?
+   - What sales growth does management project, and over what period?
