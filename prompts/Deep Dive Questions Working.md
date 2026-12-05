@@ -182,3 +182,11 @@ Everything revolves around growth. Financial status is whether the growth is sus
     - What sales growth and margins does the analysis support, given the company's potential growth, the risks to that growth, and its ability to fund the growth from its own cash?
     - How big is the gap between what the price implies and what the analysis supports (none, small, moderate, or large), and is the price ahead of or behind the company?
     - How confident is that read, given how solid the evidence behind it is?
+
+### Follow-up
+
+11. How certain is this analysis, and what would make it clearer?
+    - What are the key facts and assumptions this analysis rests on?
+    - How certain is each key fact and assumption, given the evidence behind it?
+    - Which key facts and assumptions are still unclear, and which of those unclear items could a targeted search of the company's filings and transcripts, or a web search, resolve now?
+    - Beyond the regular earnings releases, what specific future figure, disclosure, or event would clarify the unclear items that research cannot resolve now, or move the price toward the company's growth?
