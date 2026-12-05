@@ -14,7 +14,7 @@ Everything revolves around growth. Financial status is whether the growth is sus
 
 ## Context
 
-Required context for each section. The agent reads each required file in full.
+Required context for each section. The agent reads each required file in full, and reads only its required context: no searches while answering. Where the required context leaves a gap, the agent flags it. Question 12 collects the gaps, and a follow-up step at the end runs targeted searches for those items only, with a cap.
 
 - **AI role (question 1):** `AI Sub-Sectors.md`, `{TICKER}_ai_extracts.md`, `{TICKER}_data_summary.md`.
 
