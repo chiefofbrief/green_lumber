@@ -94,9 +94,7 @@ Everything revolves around growth. Financial status is whether the growth is sus
 ## Carried forward
 
 - Growth already visible versus still ahead: decide at the valuation question.
-- Whether backlog can be cancelled: question 4.
-- The challenges management names, and how credible and transparent it is: question 4.
-- Businesses outside AI, as a cushion or a risk: question 4.
+- AI investments: how large they are, how they are paid for, and whether they are earning a return or just burning cash: financial status.
 - "Do not assume the upside in the digital sub-sectors comes later than in the physical ones": a common-mistakes list at the end.
 - The deep dive may estimate growth, tagged [ESTIMATED] with the math shown, under its existing rules.
 
@@ -126,3 +124,12 @@ Everything revolves around growth. Financial status is whether the growth is sus
    - How much could that demand add to the company's sales growth, given the size of the company and the share of its sales that comes from each sub-sector?
    - What backlog, remaining performance obligations, multiyear agreements, or new capacity does the company report? How large are they relative to sales, and how much will turn into sales within a year?
    - What sales growth does management project, and over what period?
+
+### Growth: downside
+
+4. What could hold the company's sales growth below its potential over the next one to two years?
+   - Which downsides in `AI Sub-Sectors.md` apply to the company's sub-sectors, and how exposed is the company's business to each of them?
+   - How would the company's sales fare in the pessimistic scenario in `AI Scenarios.md`?
+   - How much of the company's sales depends on a few customers or suppliers, and could those customers cancel or delay the backlog the company reports?
+   - What challenges to the company's growth does management discuss, and does it discuss them openly or focus only on the upside?
+   - Could the company's businesses outside AI cushion a slowdown in its AI sales? Are they in markets growing on their own, or exposed to risks of their own, such as an industrial cycle or commodity prices?
