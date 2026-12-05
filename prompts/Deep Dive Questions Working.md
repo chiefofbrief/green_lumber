@@ -90,11 +90,17 @@ Everything revolves around growth. Financial status is whether the growth is sus
 - Before drafting a section, check every source for it (the refresh prompts, `AI Sub-Sectors.md`, `AI Scenarios.md`, the prioritization prompt, the existing question), then keep only what serves the question's purpose.
 - Do not restate guidance that already lives in the context files; name the file and the section instead.
 - Upside and downside stay apart: nothing about risk goes in the upside questions.
+- Build each question from the simplest facts up: the level first, then the trend, then the level against its own history, then the cause. Do not skip the baseline because the sources only discuss how to interpret it.
+- Sub-questions are questions, not instructions. Do not paste guidance or file pointers into them.
+- No question refers to peers.
 
 ## Carried forward
 
 - Growth already visible versus still ahead: decide at the valuation question.
-- AI investments: how large they are, how they are paid for, and whether they are earning a return or just burning cash: financial status.
+- How the AI investment is paid for, and whether it is earning a return or just burning cash: question 7.
+- If margins are far above history, could the company still afford its investment once they fall back: question 7.
+- What the price implies at normal margins: the valuation question.
+- The five-year low may have been an unusually weak year, so a large gap is a sign, not proof: "Reading the numbers", in the final sweep.
 - "Do not assume the upside in the digital sub-sectors comes later than in the physical ones": a common-mistakes list at the end.
 - The deep dive may estimate growth, tagged [ESTIMATED] with the math shown, under its existing rules.
 
@@ -141,3 +147,9 @@ Everything revolves around growth. Financial status is whether the growth is sus
    - What are the company's AI investments bringing to the business so far, such as capacity coming online, new products, or sales from acquired businesses?
    - How much of the company's spending goes to AI? If the company does not break it out, say so.
    - How has the company's investment changed against its own history, including capital spending (as a share of sales and compared with depreciation) and research and development?
+
+6. How healthy are the company's margins, and what is AI doing to them?
+   - What are the company's gross margin and operating margin, and are they high or low for the kind of business it is?
+   - How have the company's gross margin and operating margin changed over the last several years, and are they widening or narrowing?
+   - Where is the company's gross margin relative to its five-year low? If it is far above, what is driving the gap, and is it likely to last?
+   - Is the cost of AI squeezing the company's margins, whether from serving AI (such as inference) or from its AI investments (such as depreciation on new capacity and research and development)?
