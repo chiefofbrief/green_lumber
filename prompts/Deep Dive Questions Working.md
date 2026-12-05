@@ -127,7 +127,7 @@ Everything revolves around growth. Financial status is whether the growth is sus
    - Where is demand growing in the company's sub-sectors, according to the Upside sections of `AI Sub-Sectors.md`?
    - Do the company's products and customers sit where that demand is growing?
    - How much could that demand add to the company's sales growth, given the size of the company and the share of its sales that comes from each sub-sector?
-   - What backlog, remaining performance obligations, multiyear agreements, or new capacity does the company report? How large are they relative to sales, and how much will turn into sales within a year?
+   - What backlog, remaining performance obligations, multiyear agreements, or new capacity does the company report? How large are they relative to sales, how much will turn into sales within a year, and can customers cancel or delay them?
    - What sales growth does management project, and over what period?
 
 ### Growth: downside
@@ -135,7 +135,7 @@ Everything revolves around growth. Financial status is whether the growth is sus
 4. What could hold the company's sales growth below its potential over the next one to two years?
    - Which downsides in `AI Sub-Sectors.md` apply to the company's sub-sectors, and how exposed is the company's business to each of them?
    - How would the company's sales fare in the pessimistic scenario in `AI Scenarios.md`?
-   - How much of the company's sales depends on a few customers or suppliers, and could those customers cancel or delay the backlog the company reports?
+   - How much of the company's sales depends on a few customers or suppliers, and is any of that demand circular, coming from customers that the company invests in or finances, or that invest in the company?
    - What challenges to the company's growth does management discuss, and does it discuss them openly or focus only on the upside?
    - Could the company's businesses outside AI cushion a slowdown in its AI sales? Are they in markets growing on their own, or exposed to risks of their own, such as an industrial cycle or commodity prices?
 
@@ -156,7 +156,7 @@ Everything revolves around growth. Financial status is whether the growth is sus
 7. Can the company fund its growth and its AI investment from its own cash, and keep doing so in a downturn?
    - How much cash does the company's business generate, measured as operating cash flow, free cash flow, and free cash flow after stock-based compensation?
    - How dependable is that cash: has free cash flow been consistent over the last five years, and does today's cash flow rest on margins far above history or on customer prepayments?
-   - How is the company paying for its AI investment: from its own cash, or with debt or new shares?
+   - How is the company paying for its AI investment: from its own cash, or with debt or new shares, and how has that changed its debt and share count?
    - Is the company's AI investment earning a return yet, or is the company burning cash?
    - In a downturn such as the pessimistic scenario in `AI Scenarios.md`, could the company carry its debt and keep investing?
 
