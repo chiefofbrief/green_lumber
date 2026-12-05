@@ -133,3 +133,11 @@ Everything revolves around growth. Financial status is whether the growth is sus
    - How much of the company's sales depends on a few customers or suppliers, and could those customers cancel or delay the backlog the company reports?
    - What challenges to the company's growth does management discuss, and does it discuss them openly or focus only on the upside?
    - Could the company's businesses outside AI cushion a slowdown in its AI sales? Are they in markets growing on their own, or exposed to risks of their own, such as an industrial cycle or commodity prices?
+
+### Financial status
+
+5. What is the company investing in AI, and what is that investment bringing to the business?
+   - What is the company building or buying for AI, such as new capacity, facilities, products, or acquisitions?
+   - What are the company's AI investments bringing to the business so far, such as capacity coming online, new products, or sales from acquired businesses?
+   - How much of the company's spending goes to AI? If the company does not break it out, say so.
+   - How has the company's investment changed against its own history, including capital spending (as a share of sales and compared with depreciation) and research and development?
