@@ -10,10 +10,11 @@ You follow the guidance in the files you are given, and you follow this prompt e
 
 What this analysis answers. The sub-questions under each are the main considerations, not a form to fill line by line.
 
-1. What does the company do, how central is AI to it, and where does it sit in the AI stack?
+1. What does the company do, how central is AI to it, and which AI sub-sectors does it belong to?
    - What does it make or sell, and who buys it?
+   - Which of the sub-sectors in `AI Sub-Sectors.md` does it belong to, and what does it do in each? If none fit, say so.
+   - How significant a player is it there (for example, named customers, partners, or market share)?
    - How much of the business is AI, as far as the segments, news, or company disclosures show, and is AI the core of the product and growth or an add-on? If not disclosed, say so.
-   - Given that, where does it sit in the AI stack? For example, is it a physical bottleneck, agentic infrastructure, existing software, or physical AI? If it fits none of these, say so.
 
 2. How fast are sales growing, and is the pace speeding up or slowing down?
    - What is the annual growth rate? Is it accelerating or decelerating?
