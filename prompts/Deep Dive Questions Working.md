@@ -97,7 +97,7 @@ Everything revolves around growth. Financial status is whether the growth is sus
 ## Carried forward
 
 - If the user says they own the stock, how the prompt takes that in at the start: the final sweep.
-- A follow-up step in the Flow that chases the unresolved items from question 11 in the sources or by web search: the final sweep.
+- A follow-up step in the Flow that chases the unresolved items from question 12 in the sources or by web search: the final sweep.
 - "Count each concern once" and "flag a single unverified news item that decides the case": the rules, in the final sweep.
 - The five-year low may have been an unusually weak year, so a large gap is a sign, not proof: "Reading the numbers", in the final sweep.
 - "Do not assume the upside in the digital sub-sectors comes later than in the physical ones": a common-mistakes list at the end.
@@ -136,7 +136,7 @@ Everything revolves around growth. Financial status is whether the growth is sus
    - Which downsides in `AI Sub-Sectors.md` apply to the company's sub-sectors, and how exposed is the company's business to each of them?
    - How would the company's sales fare in the pessimistic scenario in `AI Scenarios.md`?
    - How much of the company's sales depends on a few customers or suppliers, and is any of that demand circular, coming from customers that the company invests in or finances, or that invest in the company?
-   - What challenges to the company's growth does management discuss, and does it discuss them openly or focus only on the upside?
+   - What challenges to the company's growth does management discuss?
    - Could the company's businesses outside AI cushion a slowdown in its AI sales? Are they in markets growing on their own, or exposed to risks of their own, such as an industrial cycle or commodity prices?
 
 ### Financial status
@@ -175,9 +175,14 @@ Everything revolves around growth. Financial status is whether the growth is sus
    - If the company's margins are far above its own history, what would its multiples be if margins fell back to normal?
    - Does the stock's price move reflect a change in mood or a real change in the business?
 
-### Verdict
+### Wrap-up
 
-10. How big is the gap between what the price already pays for and the company's growth and financial strength?
+10. How credible is management's account of the company's AI opportunity?
+    - How transparent is management about AI: does it give figures and specifics, and answer analysts' questions directly, or speak in general terms and deflect?
+    - Has management's account of the AI opportunity stayed consistent between the two most recent earnings calls, or have its guidance, emphasis, or confidence shifted?
+    - Do management's statements about AI match the company's actions, in what the company is spending on AI and what that spending is returning?
+
+11. How big is the gap between what the price already pays for and the company's growth and financial strength?
     - What sales growth and margins does the current price imply over the next one to two years?
     - What sales growth and margins does the analysis support, given the company's potential growth, the risks to that growth, and its ability to fund the growth from its own cash?
     - How big is the gap between what the price implies and what the analysis supports (none, small, moderate, or large), and is the price ahead of or behind the company?
@@ -185,7 +190,7 @@ Everything revolves around growth. Financial status is whether the growth is sus
 
 ### Follow-up
 
-11. How certain is this analysis, and what would make it clearer?
+12. How certain is this analysis, and what would make it clearer?
     - What are the key facts and assumptions this analysis rests on?
     - How certain is each key fact and assumption, given the evidence behind it?
     - Which key facts and assumptions are still unclear, and which of those unclear items could a targeted search of the company's filings and transcripts, or a web search, resolve now?
