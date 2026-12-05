@@ -17,7 +17,7 @@ Everything revolves around growth. Financial status is whether the growth is sus
 Required context for each section. The agent reads each required file in full, and reads only its required context: no searches while answering. Where the required context leaves a gap, the agent flags it. Question 12 collects the gaps, and a follow-up step at the end runs targeted searches for those items only, with a cap.
 
 - **AI role (question 1):** `AI Sub-Sectors.md`, `{TICKER}_ai_extracts.md`, `{TICKER}_data_summary.md`.
-- **Growth (questions 2–4):** `AI Sub-Sectors.md`, `AI Scenarios.md`, `{TICKER}_ai_extracts.md`, `{TICKER}_data_summary.md`.
+- **Growth (questions 2–4):** `AI Sub-Sectors.md`, `{TICKER}_ai_extracts.md`, `{TICKER}_data_summary.md`. `AI Scenarios.md` is read only on reaching question 4, after questions 2 and 3 are written, so the pessimistic scenario does not color the upside.
 
 - **Financial status (questions 5–7):** `AI Scenarios.md`, `{TICKER}_ai_extracts.md`, `{TICKER}_data_summary.md`. Not required, but available whenever a figure needs verifying or the data summary is incomplete: the full financial statements, annual and quarterly, in `data/companies/{TICKER}/raw/` (`{TICKER}_inc_a.json`, `_inc_q`, `_bal_a`, `_bal_q`, `_cf_a`, `_cf_q`).
 
