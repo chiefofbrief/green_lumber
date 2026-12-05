@@ -158,3 +158,12 @@ Everything revolves around growth. Financial status is whether the growth is sus
    - How is the company paying for its AI investment: from its own cash, or with debt or new shares?
    - Is the company's AI investment earning a return yet, or is the company burning cash?
    - In a downturn such as the pessimistic scenario in `AI Scenarios.md`, could the company carry its debt and keep investing?
+
+### Valuation
+
+8. Where do the company's valuation and stock price stand now?
+   - What is the company's EV/sales, and, where its earnings are meaningful, its P/E?
+   - Are those multiples high or low for the kind of business the company is?
+   - How far has the stock price moved over the past 24 months, and how far is it from its 52-week high?
+   - How does that price move compare with the growth in the company's sales over the same period?
+   - What does the news say is behind the price move, and what do analyst ratings say about the company?
