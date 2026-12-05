@@ -75,7 +75,13 @@ Working file for rebuilding the question list in `prompts/AI Stock Analysis Prom
 
 ## What the deep dive must answer
 
-(to agree before drafting any question)
+Everything revolves around growth. Financial status is whether the growth is sustainable; valuation is how much of it the price already reflects.
+
+- **AI role** — the baseline for growth: what the company makes or sells and to whom, which sub-sectors it belongs to and what it does in each, how significant a player it is there, and how much of the business is AI and whether AI is core.
+- **Growth** — current growth and the segments driving it; potential growth over the next one to two years (where its sub-sectors' upside is, whether the company sits there, its size relative to the opportunity, and how much is already visible versus still ahead); what management says about the AI opportunity and how realistic it sounds; how durable the constraint or need it addresses is; and the risks to the growth. Do not assume the upside in the digital sub-sectors comes later than in the physical ones.
+- **Financial status** — whether the growth is sustainable: margins and what AI is doing to them; whether it funds its growth from its own cash, and how real that cash is; what it is investing in AI and what that costs; how it pays for it; whether it can service its debt; whether it is earning a return on the investment or just burning cash; and whether it could hold up in a downturn.
+- **Valuation** — how much of the growth and strength the price already reflects: whether the price is running ahead of or behind sales growth, EV/sales, P/E, price history, sentiment, and what the price implies at normal margins.
+- **Verdict** — how big the gap is between the price and the company's growth and strength, and what it hinges on.
 
 ## New questions (written from scratch)
 
