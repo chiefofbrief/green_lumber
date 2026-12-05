@@ -191,6 +191,8 @@ def period_metrics(inc, bal, cf, use_sm):
     capex = g(cf, "capitalExpenditure")
     da = g(cf, "depreciationAndAmortization")
     sbc = g(cf, "stockBasedCompensation")
+    shares = g(inc, "weightedAverageShsOut")
+    acq = g(cf, "acquisitionsNet")
 
     # S&M vs SG&A: single ticker-wide choice (see decide_use_sm)
     sm, sm_src = (sm_mkt, "S&M") if use_sm else (sga, "SG&A")
@@ -221,8 +223,10 @@ def period_metrics(inc, bal, cf, use_sm):
         "ocf_to_ni": div(ocf, ni),
         "sbc": sbc,
         "sbc_to_sales": div(sbc, rev),
+        "shares": shares,
         "working_capital": (ca - cl) if ca is not None and cl is not None else None,
         "capex": capex,
+        "acquisitions": acq,
         "da": da,
         "capex_to_da": div(abs_capex, da),
         "da_to_sales": div(da, rev),
@@ -283,6 +287,7 @@ def ttm_metrics(inc_q, bal_q, cf_q, use_sm):
     sm_mkt = s(inc, "sellingAndMarketingExpenses"); sga = s(inc, "sellingGeneralAndAdministrativeExpenses")
     ocf = s(cf, "operatingCashFlow"); fcf = s(cf, "freeCashFlow")
     capex = s(cf, "capitalExpenditure"); da = s(cf, "depreciationAndAmortization"); sbc = s(cf, "stockBasedCompensation")
+    acq = s(cf, "acquisitionsNet"); shares = sf(inc[0].get("weightedAverageShsOut"))
     debt = b("totalDebt"); cash = b("cashAndCashEquivalents"); equity = b("totalEquity")
     assets = b("totalAssets"); ca = b("totalCurrentAssets"); cl = b("totalCurrentLiabilities")
     goodwill = b("goodwill")
@@ -298,9 +303,9 @@ def ttm_metrics(inc_q, bal_q, cf_q, use_sm):
         "revenue": rev, "gross_margin": div(gp, rev), "operating_margin": div(oi, rev),
         "rd": rd, "rd_to_sales": div(rd, rev), "sm": sm, "sm_to_sales": div(sm, rev), "sm_src": sm_src,
         "ocf": ocf, "fcf": fcf, "fcf_to_sales": div(fcf, rev), "ocf_to_ni": div(ocf, ni),
-        "sbc": sbc, "sbc_to_sales": div(sbc, rev),
+        "sbc": sbc, "sbc_to_sales": div(sbc, rev), "shares": shares,
         "working_capital": (ca - cl) if ca is not None and cl is not None else None,
-        "capex": capex, "da": da, "capex_to_da": div(abs(capex) if capex else None, da),
+        "capex": capex, "acquisitions": acq, "da": da, "capex_to_da": div(abs(capex) if capex else None, da),
         "da_to_sales": div(da, rev),
         "total_debt": debt, "cash": cash, "net_debt": (debt - cash) if debt is not None and cash is not None else None,
         "debt_to_sales": div(debt, rev), "debt_to_assets": div(debt, assets), "debt_to_ocf": div(debt, ocf),
@@ -559,12 +564,14 @@ def detail_table(bundle):
         ("OCF / Net Income", "ocf_to_ni", "{:.2f}x", 1),
         ("SBC ($B)", "sbc", "${:,.2f}", 1e9),
         ("  ↳ SBC / Sales", "sbc_to_sales", "{:.1%}", 1),
+        ("Shares Out (M)", "shares", "{:,.1f}", 1e6),
         ("Working Capital ($B)", "working_capital", "${:,.2f}", 1e9),
         ("Operating Leverage", "operating_leverage", "{:.2f}", 1),
         ("CapEx ($B)", "capex", "${:,.2f}", 1e9),
         ("D&A ($B)", "da", "${:,.2f}", 1e9),
         ("  ↳ CapEx / D&A", "capex_to_da", "{:.1%}", 1),
         ("  ↳ D&A / Sales", "da_to_sales", "{:.1%}", 1),
+        ("Acquisitions ($B)", "acquisitions", "${:,.2f}", 1e9),
         ("Total Debt ($B)", "total_debt", "${:,.2f}", 1e9),
         ("Cash ($B)", "cash", "${:,.2f}", 1e9),
         ("Net Debt ($B)", "net_debt", "${:,.2f}", 1e9),
@@ -598,8 +605,8 @@ def detail_table(bundle):
     lines = [hdr, sep]
     for label, key, fmt, dv in rows_def:
         vals, tval = metric_series(key)
-        show = [abs(v) if (key == "capex" and v is not None) else v for v in vals]
-        tshow = abs(tval) if (key == "capex" and tval is not None) else tval
+        show = [abs(v) if (key in ("capex", "acquisitions") and v is not None) else v for v in vals]
+        tshow = abs(tval) if (key in ("capex", "acquisitions") and tval is not None) else tval
         row = f"| {label} | {cell(show[0], fmt, dv)} |"
         for i in range(1, 5):
             row += f" {cell(show[i], fmt, dv)} |"
@@ -608,7 +615,7 @@ def detail_table(bundle):
             else:
                 row += " - |"
         clean = [v for v in vals if v is not None]
-        avg = statistics.mean([abs(v) if key == "capex" else v for v in clean]) if clean else None
+        avg = statistics.mean([abs(v) if key in ("capex", "acquisitions") else v for v in clean]) if clean else None
         row += f" {cell(tshow, fmt, dv)} |"
         row += f" {cell(avg, fmt, dv)} |"
         row += f" {f_pct_abs(cagr(vals)) if cagr(vals) is not None else '-'} |"
@@ -629,7 +636,7 @@ def detail_table(bundle):
         else:
             qv = [m.get(key) for m in bundle["qtr"]]
         qv = [None] * (5 - len(qv)) + qv
-        qshow = [abs(v) if (key == "capex" and v is not None) else v for v in qv]
+        qshow = [abs(v) if (key in ("capex", "acquisitions") and v is not None) else v for v in qv]
         row = f"| {label} |"
         for i in range(1, 5):
             row += f" {cell(qshow[i], fmt, dv)} |"

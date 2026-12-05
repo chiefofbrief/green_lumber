@@ -19,6 +19,8 @@ Required context for each section. The agent reads each required file in full, a
 - **AI role (question 1):** `AI Sub-Sectors.md`, `{TICKER}_ai_extracts.md`, `{TICKER}_data_summary.md`.
 - **Growth (questions 2–4):** `AI Sub-Sectors.md`, `AI Scenarios.md`, `{TICKER}_ai_extracts.md`, `{TICKER}_data_summary.md`.
 
+- **Financial status (questions 5–7):** `AI Scenarios.md`, `{TICKER}_ai_extracts.md`, `{TICKER}_data_summary.md`. Not required, but available whenever a figure needs verifying or the data summary is incomplete: the full financial statements, annual and quarterly, in `data/companies/{TICKER}/raw/` (`{TICKER}_inc_a.json`, `_inc_q`, `_bal_a`, `_bal_q`, `_cf_a`, `_cf_q`).
+
 Every section after the first also reads the answers already written in the output file before it starts.
 
 ## Questions
