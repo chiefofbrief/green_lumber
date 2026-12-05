@@ -97,8 +97,6 @@ Everything revolves around growth. Financial status is whether the growth is sus
 ## Carried forward
 
 - Growth already visible versus still ahead: decide at the valuation question.
-- How the AI investment is paid for, and whether it is earning a return or just burning cash: question 7.
-- If margins are far above history, could the company still afford its investment once they fall back: question 7.
 - What the price implies at normal margins: the valuation question.
 - The five-year low may have been an unusually weak year, so a large gap is a sign, not proof: "Reading the numbers", in the final sweep.
 - "Do not assume the upside in the digital sub-sectors comes later than in the physical ones": a common-mistakes list at the end.
@@ -153,3 +151,10 @@ Everything revolves around growth. Financial status is whether the growth is sus
    - How have the company's gross margin and operating margin changed over the last several years, and are they widening or narrowing?
    - Where is the company's gross margin relative to its five-year low? If it is far above, what is driving the gap, and is it likely to last?
    - Is the cost of AI squeezing the company's margins, whether from serving AI (such as inference) or from its AI investments (such as depreciation on new capacity and research and development)?
+
+7. Can the company fund its growth and its AI investment from its own cash, and keep doing so in a downturn?
+   - How much cash does the company's business generate, measured as operating cash flow, free cash flow, and free cash flow after stock-based compensation?
+   - How dependable is that cash: has free cash flow been consistent over the last five years, and does today's cash flow rest on margins far above history or on customer prepayments?
+   - How is the company paying for its AI investment: from its own cash, or with debt or new shares?
+   - Is the company's AI investment earning a return yet, or is the company burning cash?
+   - In a downturn such as the pessimistic scenario in `AI Scenarios.md`, could the company carry its debt and keep investing?
