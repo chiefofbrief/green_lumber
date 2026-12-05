@@ -12,6 +12,12 @@ Everything revolves around growth. Financial status is whether the growth is sus
 - **Valuation** — how much of the growth and strength the price already reflects: whether the price is running ahead of or behind sales growth, EV/sales, P/E, price history, sentiment, and what the price implies at normal margins.
 - **Verdict** — how big the gap is between the price and the company's growth and strength, and what it hinges on.
 
+## Context
+
+Required context for each section. The agent reads each required file in full.
+
+- **AI role (question 1):** `AI Sub-Sectors.md`, `{TICKER}_ai_extracts.md`, `{TICKER}_data_summary.md`.
+
 ## Questions
 
 ### AI role
