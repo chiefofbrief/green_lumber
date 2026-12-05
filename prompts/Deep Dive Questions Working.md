@@ -85,4 +85,11 @@ Everything revolves around growth. Financial status is whether the growth is sus
 
 ## New questions (written from scratch)
 
-(to draft one at a time, after the section above is agreed)
+### AI role
+
+1. What does the company do, and what is its role in AI?
+   - What does it make or sell, and who buys it?
+   - What does it do in AI, and which sub-sectors in `AI Sub-Sectors.md` does that place it in? If none fit, say so.
+   - How significant a player is it in those sub-sectors?
+   - How much of the business is AI, and is AI core to its products and growth or an add-on? If not disclosed, say so.
+   - What are its businesses outside AI, how large are they, and what drives their demand?
