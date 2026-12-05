@@ -96,6 +96,9 @@ Everything revolves around growth. Financial status is whether the growth is sus
 
 ## Carried forward
 
+- If the user says they own the stock, how the prompt takes that in at the start: the final sweep.
+- A follow-up step in the Flow that chases the unresolved items from question 11 in the sources or by web search: the final sweep.
+- "Count each concern once" and "flag a single unverified news item that decides the case": the rules, in the final sweep.
 - The five-year low may have been an unusually weak year, so a large gap is a sign, not proof: "Reading the numbers", in the final sweep.
 - "Do not assume the upside in the digital sub-sectors comes later than in the physical ones": a common-mistakes list at the end.
 - The deep dive may estimate growth, tagged [ESTIMATED] with the math shown, under its existing rules.
@@ -171,3 +174,11 @@ Everything revolves around growth. Financial status is whether the growth is sus
    - Do the company's multiples fit the growth still ahead, or do they leave little room if growth falls short?
    - If the company's margins are far above its own history, what would its multiples be if margins fell back to normal?
    - Does the stock's price move reflect a change in mood or a real change in the business?
+
+### Verdict
+
+10. How big is the gap between what the price already pays for and the company's growth and financial strength?
+    - What sales growth and margins does the current price imply over the next one to two years?
+    - What sales growth and margins does the analysis support, given the company's potential growth, the risks to that growth, and its ability to fund the growth from its own cash?
+    - How big is the gap between what the price implies and what the analysis supports (none, small, moderate, or large), and is the price ahead of or behind the company?
+    - How confident is that read, given how solid the evidence behind it is?
