@@ -1,0 +1,82 @@
+# Deep Dive Questions — Working Document
+
+Working file for rebuilding the question list in `prompts/AI Stock Analysis Prompt.md`. The existing list is copied exactly from the original prompt. The new list is written from scratch, then the two are compared.
+
+## Existing questions (copied exactly from the original prompt)
+
+1. What does the company do, how central is AI to it, and where does it sit in the AI stack?
+   - What does it make or sell, and who buys it?
+   - How much of the business is AI, as far as the segments, news, or company disclosures show, and is AI the core of the product and growth or an add-on? If not disclosed, say so.
+   - Given that, where does it sit in the AI stack? For example, is it a physical bottleneck, agentic infrastructure, existing software, or physical AI? If it fits none of these, say so.
+
+2. How fast are sales growing, and is the pace speeding up or slowing down?
+   - What is the annual growth rate? Is it accelerating or decelerating?
+   - What is the quarterly growth rate? Is it accelerating or decelerating? Does it agree with the annual picture?
+   - Which segments are driving the growth?
+
+3. Which infrastructure constraint does it address, and how durable is that constraint over the next one to two years?
+   - Which constraint does it address (for example, memory, networking, power, or the controls agents need to be trusted)? If none, say so.
+   - Which levers are working against that constraint (getting more of it, using less of it, or using something else), and how many are there?
+   - Given those levers, how durable is the constraint over the next one to two years?
+
+4. Are margins worthwhile, and what is AI doing to them?
+   - Is gross margin worthwhile, and where does it sit against its own history and trough?
+   - Is operating margin moving the same way, and is it widening or narrowing?
+   - Are current margins unusually high or low for this company, and is AI part of the reason?
+
+5. Is the business generating real cash?
+   - How much operating cash flow is the company generating, and how does that compare with its own history?
+   - How much of that operating cash flow is left as free cash flow after capital spending, and how does free cash flow compare with its own history and trough?
+   - Does the cash flow look strong enough to be real, or is something such as stock-based compensation or acquisition-related charges inflating it?
+
+6. What investments is the company making in AI, and how much do they cost?
+   - What is the company building or buying for AI (for example, plants, capacity, infrastructure, acquisitions, or new products)?
+   - Does the company disclose how much it is spending on AI? If not, say so.
+   - How has the company’s spending changed against its own history, especially in the areas an AI push would most likely show up in, such as capex and R&D?
+
+7. How is the company paying for its AI investments?
+   - Does the company’s free cash flow cover its AI investments?
+   - Where it doesn’t, what else is covering the shortfall (for example, cash on hand or debt)?
+   - How does that choice affect the company’s total debt, its interest coverage, and the dilution of existing shareholders?
+
+8. What return is the company earning on its AI investments?
+   - What return, or growth, does the company attribute to its AI investments? If none is disclosed, say so.
+   - If none is disclosed, what does ROIC suggest about the return on the company’s spending as a rough proxy, and is it rising or falling?
+   - Is the return so far large enough to justify what the company has spent on AI and how it has paid for it?
+
+9. What is management saying about the AI opportunity, and how realistic does it sound?
+   - How committed is management to the AI opportunity, as shown by what it says about its plans and priorities?
+   - Does management’s language match its actions on spending and investment, or does it say more than it does?
+   - How openly does management discuss the challenges and risks to the AI opportunity, or does it focus only on the upside?
+
+10. What are the risks to its growth?
+    - What does the company’s growth depend on (for example, data center construction, hyperscaler budgets, or agent adoption)?
+    - How exposed is that to a small number of customers, suppliers, or sources of demand (for example, a few hyperscalers)?
+    - What could cause that demand or supply to weaken or be replaced, according to the framework’s risks (for example, circular demand, more expensive funding, or a bigger layer absorbing what it sells)?
+
+11. How much of the growth opportunity is still ahead over the next one to two years?
+    - What growth is still ahead over the next one to two years (for example, guidance, customer commitments, or capacity coming online)?
+    - How much of the growth has already shown up in sales, and is the pace holding?
+    - Based on both, how much runway is left compared with what has already happened?
+
+12. Is the price running ahead of or behind sales growth?
+    - How far has the stock price moved over the past 24 months, and how does that compare with the growth in sales over the same period?
+    - Is the company growing fast enough to justify its EV/Sales and P/E, and how do those compare with the peer’s?
+    - For the current price to hold over the next one to two years, what would sales growth and margins need to look like, and is that realistic given the company’s growth trend, constraint, and margins?
+
+13. Could it withstand a downturn?
+    - What could a downturn look like for it (for example, sales falling, margins compressing, hyperscaler spending slowing, or a major customer cancelling orders)?
+    - What would that do to the company’s cash flow, debt, and interest coverage?
+    - Could the company keep investing through it?
+
+14. Which investment implications does it line up with?
+    - Which of the framework’s investment implications fit it best, and why?
+    - If none fit, what does that say about it?
+
+## What the deep dive must answer
+
+(to agree before drafting any question)
+
+## New questions (written from scratch)
+
+(to draft one at a time, after the section above is agreed)
