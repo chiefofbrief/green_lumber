@@ -14,7 +14,7 @@ Everything revolves around growth. Financial status is whether the growth is sus
 
 ## Context
 
-Required context for each section. The agent reads each required file in full, and reads only its required context: no searches while answering. Where the required context leaves a gap, the agent flags it. Question 12 collects the gaps, and a follow-up step at the end runs targeted searches for those items only, with a cap.
+Required context is set by section; where a file is needed only at one question, the section says so. Files listed as available are not required, and the agent may read them when it needs to verify something or the required context is incomplete. The agent reads each required file in full, and reads only its required context: no searches while answering. Where the required context leaves a gap, the agent flags it. Question 12 collects the gaps, and a follow-up step at the end runs targeted searches for those items only, with a cap.
 
 - **AI role (question 1):** `AI Sub-Sectors.md`, `{TICKER}_ai_extracts.md`, `{TICKER}_data_summary.md`.
 - **Growth (questions 2–4):** `AI Sub-Sectors.md`, `{TICKER}_ai_extracts.md`, `{TICKER}_data_summary.md`. `AI Scenarios.md` is read only on reaching question 4, after questions 2 and 3 are written, so the pessimistic scenario does not color the upside.
@@ -22,6 +22,8 @@ Required context for each section. The agent reads each required file in full, a
 - **Financial status (questions 5–7):** `AI Scenarios.md`, `{TICKER}_ai_extracts.md`, `{TICKER}_data_summary.md`. Not required, but available whenever a figure needs verifying or the data summary is incomplete: the full financial statements, annual and quarterly, in `data/companies/{TICKER}/raw/` (`{TICKER}_inc_a.json`, `_inc_q`, `_bal_a`, `_bal_q`, `_cf_a`, `_cf_q`).
 
 - **Valuation (questions 8–9):** `{TICKER}_data_summary.md`. The full financial statements are available as in financial status. Not `AI Scenarios.md`: the downside is already in the earlier answers, and the pessimistic scenario can anchor the model toward fear where it is not needed.
+
+- **Wrap-up and follow-up (questions 10–12):** the earnings call transcripts, `{TICKER}_earnings_*.md`, read in full. Available: `{TICKER}_data_summary.md`, `{TICKER}_ai_extracts.md`, and the full financial statements. Questions 11 and 12 rest on the earlier answers.
 
 Every section after the first also reads the answers already written in the output file before it starts.
 
