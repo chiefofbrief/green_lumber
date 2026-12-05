@@ -96,8 +96,6 @@ Everything revolves around growth. Financial status is whether the growth is sus
 
 ## Carried forward
 
-- Growth already visible versus still ahead: decide at the valuation question.
-- What the price implies at normal margins: the valuation question.
 - The five-year low may have been an unusually weak year, so a large gap is a sign, not proof: "Reading the numbers", in the final sweep.
 - "Do not assume the upside in the digital sub-sectors comes later than in the physical ones": a common-mistakes list at the end.
 - The deep dive may estimate growth, tagged [ESTIMATED] with the math shown, under its existing rules.
@@ -167,3 +165,9 @@ Everything revolves around growth. Financial status is whether the growth is sus
    - How far has the stock price moved over the past 24 months, and how far is it from its 52-week high?
    - How does that price move compare with the growth in the company's sales over the same period?
    - What does the news say is behind the price move, and what do analyst ratings say about the company?
+
+9. Is the stock price running ahead of or behind the company's growth?
+   - How much of the company's potential growth is already showing in its sales, and how much is still ahead?
+   - Do the company's multiples fit the growth still ahead, or do they leave little room if growth falls short?
+   - If the company's margins are far above its own history, what would its multiples be if margins fell back to normal?
+   - Does the stock's price move reflect a change in mood or a real change in the business?
