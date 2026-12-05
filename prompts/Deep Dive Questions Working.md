@@ -21,6 +21,8 @@ Required context for each section. The agent reads each required file in full, a
 
 - **Financial status (questions 5–7):** `AI Scenarios.md`, `{TICKER}_ai_extracts.md`, `{TICKER}_data_summary.md`. Not required, but available whenever a figure needs verifying or the data summary is incomplete: the full financial statements, annual and quarterly, in `data/companies/{TICKER}/raw/` (`{TICKER}_inc_a.json`, `_inc_q`, `_bal_a`, `_bal_q`, `_cf_a`, `_cf_q`).
 
+- **Valuation (questions 8–9):** `{TICKER}_data_summary.md`. The full financial statements are available as in financial status. Not `AI Scenarios.md`: the downside is already in the earlier answers, and the pessimistic scenario can anchor the model toward fear where it is not needed.
+
 Every section after the first also reads the answers already written in the output file before it starts.
 
 ## Questions

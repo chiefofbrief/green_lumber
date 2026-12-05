@@ -492,6 +492,7 @@ def build_bundle(ticker, raw):
 
     quote = raw.get("quote")
     price = sf(quote[0].get("price")) if isinstance(quote, list) and quote else None
+    year_high = sf(quote[0].get("yearHigh")) if isinstance(quote, list) and quote else None
 
     segs, seg_fy, seg_prior_fy = segmentation(raw.get("seg"), raw.get("inc_a"))
     seg_cov = segment_coverage(raw.get("seg"), raw.get("inc_a"))
@@ -506,7 +507,7 @@ def build_bundle(ticker, raw):
         "annual_accel": annual_accel(qr), "quarterly_accel": quarterly_accel(qr),
         "gm_trough": gm_trough, "fcfs_trough": fcfs_trough,
         "segs": segs, "seg_fy": seg_fy, "seg_prior_fy": seg_prior_fy, "seg_cov": seg_cov,
-        "price": price, "monthly_closes": mcloses, "trough_price": trough_price,
+        "price": price, "year_high": year_high, "monthly_closes": mcloses, "trough_price": trough_price,
         "ev_sales": ev_to_sales(quote, ttm, raw.get("bal_q")),
         "gaap_pe": gaap_pe(raw["inc_q"], price),
         "adj_pe": adj_pe(raw.get("earn"), price),
@@ -718,6 +719,10 @@ def full_report(bundle):
     cur_p = bundle["price"]; tr = bundle["trough_price"]
     delta = pct(cur_p, tr) if (cur_p is not None and tr is not None) else None
     md.append(f"**Price:** {f_price(cur_p)}  |  **24mo Trough:** {f_price(tr)}  |  **Δ vs Trough:** {f_pct(delta)}")
+    hi = bundle.get("year_high")
+    vs_hi = pct(cur_p, hi) if (cur_p is not None and hi) else None
+    md.append("")
+    md.append(f"**52-wk High:** {f_price(hi)}  |  **Δ vs 52-wk High:** {f_pct(vs_hi)}")
     md.append("")
     if bundle["monthly_closes"]:
         md.append("| Month | Close |")
