@@ -214,14 +214,18 @@ Read `AI Deep Dive/AI Deep Dive Shared Instructions.md` in full first. It holds 
 The output file already has a header for each of questions 8 and 9. Write each answer under its header, in order. When you finish, commit and push the output file.
 
 ### Considerations
-- EV/sales and P/E show how much investors pay for each dollar of sales and of earnings. EV/sales leads, because every company has it. P/E is blank when earnings are zero or negative, and can be very high when earnings are thin or a company has only just turned profitable, so use it alongside EV/sales where earnings are meaningful. On their own, the multiples only describe the price. What matters is what that price is buying.
-- The data summary shows two P/Es. GAAP P/E is the price over the last four quarters’ reported earnings per share, so acquisition costs or one-off charges can push it up. Adjusted P/E is the price over the last four quarters’ adjusted earnings per share, the figure the company reports against analysts’ estimates, which leaves out items the company chooses to exclude. Either can be the higher.
-- Multiples differ by the kind of business. Software usually trades at higher multiples than hardware or construction, so a multiple that is high for one can be ordinary for the other.
-- A high multiple can be justified when exceptional growth is still ahead. When the growth is modest, or is already showing in sales with little more ahead, the same multiple means the price already counts most of that growth. Extreme multiples leave little room for a shortfall, even when growth is strong.
-- The multiples are measured at current margins. The gross margin’s Δ vs Trough in Key Metrics shows how far the last four quarters’ gross margin is above its lowest yearly level of the last five years; a negative figure means it is below every one of them. Where margins are far above that low, the multiples look cheaper than they would at normal margins. The market can read this either way: a low P/E may mean investors already expect margins to fall, perhaps by more than they will, or the price may not reflect the risk at all. The five-year low can itself be an unusually weak year. The full statements go back further, so check whether it was.
-- How far the price has already moved, read together with the growth, shows whether a move reflects mood or a real change in the business. The news and analyst ratings give the market’s explanation for a move, not necessarily its cause.
-  - A large fall with growth still intact and pessimistic sentiment may mean the price has fallen behind the business.
-  - A large fall that comes with weakening growth may be justified.
-  - A large rise with optimistic sentiment may mean much is already priced in.
-- The news may predate the prices in the data summary. Where they differ, use the data summary’s figures for anything priced, and the news for context and reasons.
-- Multiples worked out from the figures, such as EV/sales on annualized latest-quarter revenue, are fine alongside the given figures if you say how you got them. They do not replace the given figures.
+
+**The multiples**
+- EV/sales and P/E show how much investors pay for each dollar of sales and of earnings. EV/sales leads, because every company has it. P/E is blank when earnings are zero or negative, and can be very high when earnings are thin, so use it only where earnings are meaningful.
+- The data summary shows two P/Es. GAAP P/E uses reported earnings, which acquisition costs or one-off charges can lower. Adjusted P/E uses the adjusted earnings the company reports against analysts' estimates, which leave out items the company chooses to exclude. Either can be the higher.
+- Multiples differ by the kind of business. Software usually trades at higher multiples than hardware or construction.
+- Multiples you work out yourself, such as EV/sales on annualized latest-quarter revenue, are fine alongside the given figures if you say how you got them.
+
+**What the price is buying**
+- A high multiple can be justified when exceptional growth is still ahead. When most of the growth already shows in sales, the same multiple means the price already counts it. Extreme multiples leave little room for a shortfall.
+- The multiples are measured at current margins. Where margins are far above their history, the multiples look cheaper than they would at normal margins, though a low P/E may mean the market already expects margins to fall. The gross margin's Δ vs Trough shows how far margins are above their lowest year of the last five. That year can itself be unusually weak; the full statements go back further, so check whether it was.
+
+**The price move**
+- Compare the price move with the growth in sales over the same period. A move the growth does not explain more likely reflects mood than a change in the business.
+- The news and analyst ratings give the market's explanation for a move, not necessarily its cause.
+- The news may predate the prices in the data summary. Use the data summary's figures for anything priced.
