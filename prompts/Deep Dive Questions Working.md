@@ -127,5 +127,5 @@ Set aside while drafting `AI Deep Dive/`, to come back to once the other pieces 
 - **Searches beyond the required context (grep).** None while answering for now; the Next steps plan handles gaps.
 - **Extraction prompt greps.** Could be revised from the sub-sectors vocabulary or the new questions.
 - **Financial Metric Interpretation Guide.** Address in the financial status prompt.
-- **Summary.** Whether the output still needs one, or question 11 replaces it.
+- **Summary.** Keep it: a short summary at the top of the output, written last by the wrap-up session, drawing only from the answers. Settle the details in the wrap-up prompt.
 - **The user owns the stock.** How the prompts take that in.
