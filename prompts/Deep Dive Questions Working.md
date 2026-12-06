@@ -128,4 +128,3 @@ Set aside while drafting `AI Deep Dive/`, to come back to once the other pieces 
 - **Extraction prompt greps.** Could be revised from the sub-sectors vocabulary or the new questions.
 - **Financial Metric Interpretation Guide.** Address in the financial status prompt.
 - **Summary.** Keep it: a short summary at the top of the output, written last by the wrap-up session, drawing only from the answers. Settle the details in the wrap-up prompt.
-- **The user owns the stock.** How the prompts take that in.
