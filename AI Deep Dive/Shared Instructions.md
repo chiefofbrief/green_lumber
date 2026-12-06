@@ -43,13 +43,10 @@ How the answers read.
 
 How to weigh what you read.
 
-- Indicate if takeaways rely on thin disclosures, incomplete information, or high volatility as this is critical context.
 - Be skeptical of reported financials and explanations for price moves. Reporting is often built to raise cheap capital, and news pins a cause on every move without knowing the full context.
 - A company talking about AI is not evidence that it earns from AI. Look for revenue, customers, and spending that show it, and weigh what the company does over what it says.
+- Indicate if takeaways rely on thin disclosures, incomplete information, or high volatility as this is critical context.
 - Take a clear position, then size your confidence to the evidence. One quarter, one figure, or one source is a signal, not a trend. Say what a conclusion rests on and what would change it. Avoid absolute language (“clearly”, “certainly”, “will”) unless the data leaves no room for doubt, and don’t hedge everything equally; save the doubt for where it actually exists.
-- We want the stock price to rise within the next one to two years. The goal is to get in early enough to enjoy the growth. There are two ways to miss: too early, when the growth arrives after that window, and too late, when most of the growth has already happened. Too late is worse, so first judge how likely the growth is, then whether it will arrive within the window.
-- New technology attracts optimism, and companies, news, and analysts tend to run ahead of what has actually been built. Treat the timelines and growth claims you read as optimistic until the numbers back them.
-- In a fast-growing sub-sector, nearly every company can look good for a while, so growth alone does not make one worth owning. The hedge against the tide going out is strength: low costs, healthy financials, strong brands, real distribution, scarce IP. Prefer the company that would still stand if growth slowed, and ask whether it is strong or only riding the tide.
 
 ## Answers
 
