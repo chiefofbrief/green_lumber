@@ -20,7 +20,7 @@ Required context is set by section; where a file is needed only at one question,
 - **Growth (questions 2–4):** `AI Sub-Sectors.md`, `{TICKER}_ai_extracts.md`, `{TICKER}_data_summary.md`. `AI Scenarios.md` is read only on reaching question 4, after questions 2 and 3 are written, so the pessimistic scenario does not color the upside.
 - **Financial status (questions 5–7):** `AI Scenarios.md`, `{TICKER}_ai_extracts.md`, `{TICKER}_data_summary.md`. Not required, but available whenever a figure needs verifying or the data summary is incomplete: the full financial statements, annual and quarterly, in `data/companies/{TICKER}/raw/` (`{TICKER}_inc_a.json`, `_inc_q`, `_bal_a`, `_bal_q`, `_cf_a`, `_cf_q`).
 - **Valuation (questions 8–9):** `{TICKER}_data_summary.md`. The full financial statements are available as in financial status. Not `AI Scenarios.md`: the downside is already in the earlier answers, and the pessimistic scenario can anchor the model toward fear where it is not needed.
-- **Wrap-up and follow-up (questions 10–13):** the earnings call transcripts, `{TICKER}_earnings_*.md`, read in full. Available: `{TICKER}_data_summary.md`, `{TICKER}_ai_extracts.md`, and the full financial statements. Questions 12 and 13 rest on the earlier answers.
+- **Wrap-up and follow-up (questions 10–13):** the earnings call transcripts, `{TICKER}_earnings_*.md`, read in full. Available: `{TICKER}_data_summary.md`, `{TICKER}_ai_extracts.md`, and the full financial statements. Questions 11 and 13 rest on the earlier answers.
 
 Every section after the first also reads the answers already written in the output file before it starts.
 
@@ -103,16 +103,16 @@ Every section after the first also reads the answers already written in the outp
     - Has management's account of the AI opportunity stayed consistent between the two most recent earnings calls, or have its guidance, emphasis, or confidence shifted?
     - Do management's statements about AI match the company's actions, in what the company is spending on AI and what that spending is returning?
 
-11. How does the market's view of the company compare with this analysis?
-    - What are analysts most concerned about on the earnings calls?
-    - What are analysts most excited about on the earnings calls?
-    - Do those concerns and hopes match the risks and growth this analysis found, or do analysts see something this analysis missed, or miss something it found?
-
-12. How big is the gap between what the price already pays for and the company's growth and financial strength?
+11. How big is the gap between what the price already pays for and the company's growth and financial strength?
     - What sales growth and margins does the current price imply over the next one to two years?
     - What sales growth and margins does the analysis support, given the company's potential growth, the risks to that growth, and its ability to fund the growth from its own cash?
     - How big is the gap between what the price implies and what the analysis supports (none, small, moderate, or large), and is the price ahead of or behind the company?
     - How confident is that read, given how solid the evidence behind it is?
+
+12. How does the market's view of the company compare with this analysis?
+    - What are analysts most concerned about on the earnings calls?
+    - What are analysts most excited about on the earnings calls?
+    - Do those concerns and hopes match the risks and growth this analysis found, or do analysts see something this analysis missed, or miss something it found?
 
 ### Follow-up
 
