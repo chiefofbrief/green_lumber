@@ -91,11 +91,9 @@ The output file already has a header for each of questions 2 to 4. Write each an
 - The five-year low in gross margin can be an unusually weak year, so treat a large gap above it as a possible sign, not proof.
 
 ### Common mistakes to avoid
-- Reading the level of growth and its change separately. Read them together, not mechanically: high growth that is slowing can still be strong growth, sharp acceleration from a low level can still be modest growth, and the strongest picture is high growth that is also speeding up.
-- Treating a slowdown as weakness without looking at the level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. A slowdown matters in proportion to where growth ends up.
-- Judging the size of the opportunity against market cap instead of sales. The same opportunity adds far more to a small company’s growth than to a large one’s. Market cap is useful context, but judge the effect on growth against sales.
+- Treating a slowdown as weakness without looking at the level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. A slowdown matters in proportion to where growth ends up. Likewise, sharp acceleration from a low level can still be modest growth.
+- Judging the opportunity without regard to the size of the company. A large company needs far more new sales to grow at the same rate, so the same opportunity adds far more to a small company’s growth than to a large one’s.
 - Taking the timelines and growth claims you read at face value. New technology attracts optimism, and companies, news, and analysts tend to run ahead of what has actually been built. Treat them as optimistic until the numbers back them.
-- Putting the sub-sectors’ downsides in question 3. They belong in question 4. Points about the quality of the growth figures, such as acquisitions or an easy comparison with a weak period, belong in question 2.
 - Treating thin coverage as evidence against. For a lower-profile company, no AI story in the news is missing information.
 - Excluding acquired revenue. An acquired business’s revenue counts; acquisitions matter only for estimating the organic growth rate from here.
 - Assuming the upside in the digital sub-sectors comes later than in the physical sub-sectors. It may come quickly or slowly; do not mark a company down on that assumption.
