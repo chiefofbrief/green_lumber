@@ -74,10 +74,12 @@ peer manually, run `numbers.py --peers`. The rest can run in any order.
   3. **Valuation** — EV/Sales, GAAP P/E, Adjusted P/E; current price, 24-month trough, Δ-vs-trough;
      24-row monthly close table.
   4. **Detailed Financials** — Annual wide table (last 5 fiscal years with Δ%, TTM, 5yr avg, 5yr
-     CAGR, CV) and Recent Quarterly table. Rows: Revenue, Gross Margin, Operating Margin, R&D,
-     R&D/Sales, S&M or SG&A, S&M/Sales, Op Cash Flow, Free Cash Flow, FCF/Sales, OCF/Net Income,
-     SBC, SBC/Sales, Working Capital, Operating Leverage, CapEx, D&A, CapEx/D&A, D&A/Sales, Total
-     Debt, Cash, Net Debt, Debt/Sales, Debt/Assets, Debt/OCF, Interest Coverage, Goodwill/Sales, ROIC.
+     CAGR, CV) and Recent Quarterly table, each split into two tables. **Core figures:** Revenue,
+     Gross Margin, Operating Margin, Op Cash Flow, Free Cash Flow, R&D, S&M or SG&A, SBC, CapEx,
+     D&A, Acquisitions, Shares Out, Working Capital, Total Debt, Cash, Net Debt. **Computed
+     figures:** OCF/Sales, FCF/Sales, FCF after SBC, OCF/Net Income, R&D/Sales, S&M/Sales,
+     SBC/Sales, CapEx/Sales, CapEx/D&A, D&A/Sales, Operating Leverage, Debt/Sales, Debt/Assets,
+     Debt/OCF, Interest Coverage, Goodwill/Sales, ROIC.
   - **Peer Comparison** table (target vs peers: TTM Sales, TTM Sales Growth, Gross Margin,
     FCF/Sales, R&D/Sales, ROIC, Debt/Sales, EV/Sales, GAAP P/E, Adjusted P/E), followed by each
     peer's full Annual + Quarterly detailed tables.

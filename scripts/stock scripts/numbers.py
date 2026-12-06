@@ -220,6 +220,8 @@ def period_metrics(inc, bal, cf, use_sm):
         "ocf": ocf,
         "fcf": fcf,
         "fcf_to_sales": div(fcf, rev),
+        "ocf_to_sales": div(ocf, rev),
+        "fcf_after_sbc": (fcf - sbc) if fcf is not None and sbc is not None else None,
         "ocf_to_ni": div(ocf, ni),
         "sbc": sbc,
         "sbc_to_sales": div(sbc, rev),
@@ -229,6 +231,7 @@ def period_metrics(inc, bal, cf, use_sm):
         "acquisitions": acq,
         "da": da,
         "capex_to_da": div(abs_capex, da),
+        "capex_to_sales": div(abs_capex, rev),
         "da_to_sales": div(da, rev),
         "total_debt": debt,
         "cash": cash,
@@ -303,9 +306,12 @@ def ttm_metrics(inc_q, bal_q, cf_q, use_sm):
         "revenue": rev, "gross_margin": div(gp, rev), "operating_margin": div(oi, rev),
         "rd": rd, "rd_to_sales": div(rd, rev), "sm": sm, "sm_to_sales": div(sm, rev), "sm_src": sm_src,
         "ocf": ocf, "fcf": fcf, "fcf_to_sales": div(fcf, rev), "ocf_to_ni": div(ocf, ni),
+        "ocf_to_sales": div(ocf, rev),
+        "fcf_after_sbc": (fcf - sbc) if fcf is not None and sbc is not None else None,
         "sbc": sbc, "sbc_to_sales": div(sbc, rev), "shares": shares,
         "working_capital": (ca - cl) if ca is not None and cl is not None else None,
         "capex": capex, "acquisitions": acq, "da": da, "capex_to_da": div(abs(capex) if capex else None, da),
+        "capex_to_sales": div(abs(capex) if capex is not None else None, rev),
         "da_to_sales": div(da, rev),
         "total_debt": debt, "cash": cash, "net_debt": (debt - cash) if debt is not None and cash is not None else None,
         "debt_to_sales": div(debt, rev), "debt_to_assets": div(debt, assets), "debt_to_ocf": div(debt, ocf),
@@ -551,31 +557,38 @@ def cell(val, fmt, div_by=1):
 def detail_table(bundle):
     """Full annual (with deltas/TTM/avg/CAGR/CV) + quarterly tables."""
     sm = bundle["sm_label"]
-    rows_def = [
+    # Core figures: the reported amounts and the two margins. Computed figures: ratios and
+    # figures derived from the core ones. Each group is its own table.
+    core_rows = [
         ("Revenue ($B)", "revenue", "${:,.2f}", 1e9),
         ("Gross Margin", "gross_margin", "{:.1%}", 1),
         ("Operating Margin", "operating_margin", "{:.1%}", 1),
-        ("R&D ($B)", "rd", "${:,.2f}", 1e9),
-        ("  ↳ R&D / Sales", "rd_to_sales", "{:.1%}", 1),
-        (f"{sm} ($B)", "sm", "${:,.2f}", 1e9),
-        (f"  ↳ {sm} / Sales", "sm_to_sales", "{:.1%}", 1),
         ("Op Cash Flow ($B)", "ocf", "${:,.2f}", 1e9),
         ("Free Cash Flow ($B)", "fcf", "${:,.2f}", 1e9),
-        ("  ↳ FCF / Sales", "fcf_to_sales", "{:.1%}", 1),
-        ("OCF / Net Income", "ocf_to_ni", "{:.2f}x", 1),
+        ("R&D ($B)", "rd", "${:,.2f}", 1e9),
+        (f"{sm} ($B)", "sm", "${:,.2f}", 1e9),
         ("SBC ($B)", "sbc", "${:,.2f}", 1e9),
-        ("  ↳ SBC / Sales", "sbc_to_sales", "{:.1%}", 1),
-        ("Shares Out (M)", "shares", "{:,.1f}", 1e6),
-        ("Working Capital ($B)", "working_capital", "${:,.2f}", 1e9),
-        ("Operating Leverage", "operating_leverage", "{:.2f}", 1),
         ("CapEx ($B)", "capex", "${:,.2f}", 1e9),
         ("D&A ($B)", "da", "${:,.2f}", 1e9),
-        ("  ↳ CapEx / D&A", "capex_to_da", "{:.1%}", 1),
-        ("  ↳ D&A / Sales", "da_to_sales", "{:.1%}", 1),
         ("Acquisitions ($B)", "acquisitions", "${:,.2f}", 1e9),
+        ("Shares Out (M)", "shares", "{:,.1f}", 1e6),
+        ("Working Capital ($B)", "working_capital", "${:,.2f}", 1e9),
         ("Total Debt ($B)", "total_debt", "${:,.2f}", 1e9),
         ("Cash ($B)", "cash", "${:,.2f}", 1e9),
         ("Net Debt ($B)", "net_debt", "${:,.2f}", 1e9),
+    ]
+    computed_rows = [
+        ("OCF / Sales", "ocf_to_sales", "{:.1%}", 1),
+        ("FCF / Sales", "fcf_to_sales", "{:.1%}", 1),
+        ("FCF after SBC ($B)", "fcf_after_sbc", "${:,.2f}", 1e9),
+        ("OCF / Net Income", "ocf_to_ni", "{:.2f}x", 1),
+        ("R&D / Sales", "rd_to_sales", "{:.1%}", 1),
+        (f"{sm} / Sales", "sm_to_sales", "{:.1%}", 1),
+        ("SBC / Sales", "sbc_to_sales", "{:.1%}", 1),
+        ("CapEx / Sales", "capex_to_sales", "{:.1%}", 1),
+        ("CapEx / D&A", "capex_to_da", "{:.1%}", 1),
+        ("D&A / Sales", "da_to_sales", "{:.1%}", 1),
+        ("Operating Leverage", "operating_leverage", "{:.2f}", 1),
         ("Debt / Sales", "debt_to_sales", "{:.1%}", 1),
         ("Debt / Assets", "debt_to_assets", "{:.1%}", 1),
         ("Debt / OCF", "debt_to_ocf", "{:.2f}x", 1),
@@ -603,26 +616,29 @@ def detail_table(bundle):
         vals = [None] * (5 - len(vals)) + vals
         return vals, tval
 
-    lines = [hdr, sep]
-    for label, key, fmt, dv in rows_def:
-        vals, tval = metric_series(key)
-        show = [abs(v) if (key in ("capex", "acquisitions") and v is not None) else v for v in vals]
-        tshow = abs(tval) if (key in ("capex", "acquisitions") and tval is not None) else tval
-        row = f"| {label} | {cell(show[0], fmt, dv)} |"
-        for i in range(1, 5):
-            row += f" {cell(show[i], fmt, dv)} |"
-            if key != "operating_leverage" and show[i] is not None and show[i-1] not in (None, 0):
-                row += f" {f_pct((show[i]-show[i-1])/abs(show[i-1]))} |"
-            else:
-                row += " - |"
-        clean = [v for v in vals if v is not None]
-        avg = statistics.mean([abs(v) if key in ("capex", "acquisitions") else v for v in clean]) if clean else None
-        row += f" {cell(tshow, fmt, dv)} |"
-        row += f" {cell(avg, fmt, dv)} |"
-        row += f" {f_pct_abs(cagr(vals)) if cagr(vals) is not None else '-'} |"
-        row += f" {cv(vals):.2f} |" if cv(vals) is not None else " - |"
-        lines.append(row)
-    annual_md = "\n".join(lines)
+    def annual_table(rows_def):
+        lines = [hdr, sep]
+        for label, key, fmt, dv in rows_def:
+            vals, tval = metric_series(key)
+            show = [abs(v) if (key in ("capex", "acquisitions") and v is not None) else v for v in vals]
+            tshow = abs(tval) if (key in ("capex", "acquisitions") and tval is not None) else tval
+            row = f"| {label} | {cell(show[0], fmt, dv)} |"
+            for i in range(1, 5):
+                row += f" {cell(show[i], fmt, dv)} |"
+                if key != "operating_leverage" and show[i] is not None and show[i-1] not in (None, 0):
+                    row += f" {f_pct((show[i]-show[i-1])/abs(show[i-1]))} |"
+                else:
+                    row += " - |"
+            clean = [v for v in vals if v is not None]
+            avg = statistics.mean([abs(v) if key in ("capex", "acquisitions") else v for v in clean]) if clean else None
+            row += f" {cell(tshow, fmt, dv)} |"
+            row += f" {cell(avg, fmt, dv)} |"
+            row += f" {f_pct_abs(cagr(vals)) if cagr(vals) is not None else '-'} |"
+            row += f" {cv(vals):.2f} |" if cv(vals) is not None else " - |"
+            lines.append(row)
+        return "\n".join(lines)
+    annual_md = ("**Core figures**\n\n" + annual_table(core_rows) +
+                 "\n\n**Computed figures**\n\n" + annual_table(computed_rows))
 
     # quarterly table
     qdates = list(bundle["qtr_labels"])
@@ -630,23 +646,26 @@ def detail_table(bundle):
     disp = ["-"] * (4 - len(disp)) + disp
     qhdr = "| Metric | " + " | ".join(f"{d} | Δ%" for d in disp) + " |"
     qsep = "|" + "---|" * (1 + 2 * 4)
-    qlines = [qhdr, qsep]
-    for label, key, fmt, dv in rows_def:
-        if key == "operating_leverage":
-            qv = list(bundle["qtr_oplev"])
-        else:
-            qv = [m.get(key) for m in bundle["qtr"]]
-        qv = [None] * (5 - len(qv)) + qv
-        qshow = [abs(v) if (key in ("capex", "acquisitions") and v is not None) else v for v in qv]
-        row = f"| {label} |"
-        for i in range(1, 5):
-            row += f" {cell(qshow[i], fmt, dv)} |"
-            if key != "operating_leverage" and qshow[i] is not None and qshow[i-1] not in (None, 0):
-                row += f" {f_pct((qshow[i]-qshow[i-1])/abs(qshow[i-1]))} |"
+    def quarterly_table(rows_def):
+        qlines = [qhdr, qsep]
+        for label, key, fmt, dv in rows_def:
+            if key == "operating_leverage":
+                qv = list(bundle["qtr_oplev"])
             else:
-                row += " - |"
-        qlines.append(row)
-    quarterly_md = "\n".join(qlines)
+                qv = [m.get(key) for m in bundle["qtr"]]
+            qv = [None] * (5 - len(qv)) + qv
+            qshow = [abs(v) if (key in ("capex", "acquisitions") and v is not None) else v for v in qv]
+            row = f"| {label} |"
+            for i in range(1, 5):
+                row += f" {cell(qshow[i], fmt, dv)} |"
+                if key != "operating_leverage" and qshow[i] is not None and qshow[i-1] not in (None, 0):
+                    row += f" {f_pct((qshow[i]-qshow[i-1])/abs(qshow[i-1]))} |"
+                else:
+                    row += " - |"
+            qlines.append(row)
+        return "\n".join(qlines)
+    quarterly_md = ("**Core figures**\n\n" + quarterly_table(core_rows) +
+                    "\n\n**Computed figures**\n\n" + quarterly_table(computed_rows))
     return annual_md, quarterly_md
 
 def full_report(bundle):
