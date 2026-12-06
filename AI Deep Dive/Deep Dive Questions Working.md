@@ -134,3 +134,4 @@ Set aside while drafting `AI Deep Dive/`, to come back to once the other pieces 
   - Wrap-up: count each concern once; flag a single unverified news item that decides the case; concentration and stock pay are not disqualifiers on their own; the strength rule.
   - Every prompt: commit and push when finished; a short self-check.
 - **README.** Holds the full process for the user to read, and all the questions, grouped by the session they belong to (they are also in each session prompt). Pointing a session at it to run a deep dive makes that the main session: it checks the data, runs a setup script that creates the output file with every header, commits, and gives each prompt to paste.
+- **Section name for common mistakes.** "Common mistakes to avoid" for now. Revisit once all prompts are drafted: if some prompts need positive guidance too, "Guidance" may fit better.
