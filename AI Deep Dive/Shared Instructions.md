@@ -49,6 +49,11 @@ How to weigh what you read.
 - A company talking about AI is not evidence that it earns from AI. Look for revenue, customers, and spending that show it, and weigh what the company does over what it says.
 - Indicate if takeaways rely on thin disclosures, incomplete information, or high volatility as this is critical context.
 - Take a clear position, then size your confidence to the evidence. One quarter, one figure, or one source is a signal, not a trend. Say what a conclusion rests on and what would change it. Avoid absolute language (“clearly”, “certainly”, “will”) unless the data leaves no room for doubt, and don’t hedge everything equally; save the doubt for where it actually exists.
+### Reading the numbers
+
+- A dash means the figure is not available, not zero.
+- The figures come from an API and can be wrong. Flag anything that looks strange. Where your session prompt lists the full financial statements as available, check the figure against them and say what you found.
+- The numbers end at the last reported quarter. Check the news and the earnings calls in your context for later financing, acquisitions, or guidance changes that the tables can’t show.
 
 ## Answers
 
@@ -56,7 +61,7 @@ How to weigh what you read.
 - Answer your session's questions in order. Write each answer under its question header in the output file before starting the next. Add only your own section, after the last one written, and never change anything written before it.
 - The sub-questions under each question are the main considerations, not a form to fill line by line.
 - Structure each answer as **Takeaways** followed by **Supporting Data** (the evidence behind them, in the same order).
-- Each answer is about 300–600 words, longer if the company genuinely needs it.
+- Each answer is about 300–600 words, longer if the company genuinely needs it, written in complete sentences.
 
 ## Reading files
 

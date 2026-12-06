@@ -127,3 +127,10 @@ Set aside while drafting `AI Deep Dive/`, to come back to once the other pieces 
 - **Extraction prompt greps.** Could be revised from the sub-sectors vocabulary or the new questions.
 - **Financial Metric Interpretation Guide.** Address in the financial status prompt.
 - **Summary.** Keep it: a short summary at the top of the output, written last by the wrap-up session, drawing only from the answers. Settle the details in the wrap-up prompt.
+- **Items for the section prompts.** Collected while drafting the shared instructions, to consider when each prompt is drafted:
+  - Growth: judge acceleration from the actual sequence of periods; the % change columns are sequential; judge a slowdown by its level; acquired revenue counts; don't assume digital upside comes later; the optimism rule.
+  - Financial status: CapEx/D&A is shown as a percentage; quarterly debt and ROIC are not annualized; total debt includes leases; a low gross margin is the business model; don't judge on size; the Financial Metric Interpretation Guide.
+  - Valuation: judge multiples by the kind of business; the news may predate the prices; multiples worked out from the inputs are fine if shown.
+  - Wrap-up: count each concern once; flag a single unverified news item that decides the case; concentration and stock pay are not disqualifiers on their own; the strength rule.
+  - Every prompt: commit and push when finished; a short self-check.
+- **README.** Holds the full process for the user to read, and all the questions, grouped by the session they belong to (they are also in each session prompt). Pointing a session at it to run a deep dive makes that the main session: it checks the data, runs a setup script that creates the output file with every header, commits, and gives each prompt to paste.
