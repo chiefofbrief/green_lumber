@@ -104,7 +104,7 @@ The output file already has a header for each of questions 2 to 4. Write each an
 
 ## Financial status
 
-This session answers questions 5 to 7 of a deep dive on {TICKER}. Together they answer one question: is the company’s growth sustainable, given its finances? Question 5 covers what it is investing in AI, question 6 how healthy its margins are, and question 7 whether it can fund its growth and its AI investment from its own cash, including in a downturn. The answers go in the output file, `{OUTPUT_FILE}`.
+This session answers questions 5 to 7 of a deep dive on {TICKER}: what the company is investing in AI, how healthy its margins are, and whether it can fund its growth and its AI investment from its own cash, including in a downturn. Together they answer one question: is the company’s growth sustainable, given its finances? The answers go in the output file, `{OUTPUT_FILE}`.
 
 ### Context
 
@@ -148,9 +148,9 @@ The output file already has a header for each of questions 5 to 7. Write each an
 
 **Cash generation**
 - OCF margin is the cash the business generates from operations as a share of sales. It is harder to dress up than earnings: a company can flatter its profits with accounting choices, but not its cash. Negative OCF means the business itself is consuming cash and has to be funded from cash on hand, new debt or new shares.
-- FCF margin is what remains after capital spending, so the gap between OCF and FCF is how much the company is reinvesting in equipment, facilities and capacity. Heavy investment funded by strong operating cash is very different from operating cash burn: a company with strong OCF and negative FCF is choosing to invest from a position of strength, while a company with negative OCF has no such choice.
+- FCF margin is what remains after capital spending, so the gap between OCF and FCF is how much the company is reinvesting in equipment, facilities and capacity. Heavy investment funded by strong operating cash is very different from operating cash burn: a company with strong OCF and negative FCF is choosing to invest from a position of strength, while a company with negative OCF has no such choice. Spending on research and development is already taken out of OCF, and acquisitions do not appear in the gap, so a small gap does not mean a company is not investing.
 - Capital intensity differs by industry. A manufacturer or infrastructure company has to spend more on equipment to grow than a software company, so a thin FCF margin is not weakness on its own if OCF is healthy.
-- The gap between OCF and FCF shows capital spending only. Spending on research and development is already taken out of OCF, and acquisitions do not appear in it, so a small gap does not mean a company is not investing.
+- CapEx/D&A is displayed as a percentage (150% means 1.5x).
 
 **How real the cash is**
 - Stock-based compensation pays employees in shares instead of cash, so it is a real cost that OCF and FCF do not show: it is added back to operating cash flow. SBC as a share of sales is how much of the cash flow depends on paying people in stock. Where it is large compared with FCF, FCF minus SBC is a truer measure of what the business generates for its owners, and it may be small or negative even when FCF looks strong. A company can keep its share count flat by spending cash on buybacks to offset the dilution, in which case the dilution does not show in the share count but the cash is still spent.
@@ -167,15 +167,12 @@ The output file already has a header for each of questions 5 to 7. Write each an
 **Debt**
 - Debt / OCF is how many years of operating cash flow would repay all its debt: under 3 years is strong, 3 to 6 moderate, over 6 weak. Net debt or net cash shows whether its cash would cover the debt anyway; a company with net cash is protected even if its cash flow falls. When OCF is negative, Debt / OCF cannot be calculated, so the cash on hand, and how long it would last, become the question.
 - Interest coverage is how many times operating profit covers the interest on the debt. The lower it is, the less room the company has if profits fall.
+- Total debt includes lease liabilities, so a company with large leases can show debt without having borrowed.
+- Quarterly Debt/Sales, Debt/OCF, and ROIC are not annualized. Read them from the annual and trailing twelve month columns.
 - Debt matters more in a downturn, because the payments continue while revenue falls. Where a few customers account for a large share of sales, losing one would hit cash flow and the ability to carry the debt.
 
 **Return**
 - Where the company reports no return on its AI investment, ROIC is a rough measure of the return on its spending as a whole. Whether it is rising or falling says more than a single year’s figure.
-
-### Reading the numbers
-- Total debt includes lease liabilities, so a company with large leases can show debt without having borrowed.
-- Quarterly Debt/Sales, Debt/OCF, and ROIC are not annualized. Read them from the annual and trailing twelve month columns.
-- CapEx/D&A is displayed as a percentage (150% means 1.5x).
 
 ### Common mistakes to avoid
 - Judging financial status on the company's size rather than its figures.
