@@ -89,7 +89,7 @@ The output file already has a header for each of questions 2 to 4. Write each an
 - Judge acceleration from the actual sequence of periods, and don’t assume a direction just because growth is fast, or because it’s rising. Growth can accelerate every period while the acceleration itself is shrinking: +5pp, then +19pp, then +7pp is positive (accelerating) each time, but the pace of acceleration peaked in the second period and has since cooled.
 - The % change columns in Detailed Financials are sequential (quarter over quarter) or fiscal year over fiscal year. They are not the sales growth figures in the Sales section.
 - The segment figures are for the latest fiscal year and can lag the quarterly figures.
-- The five-year low in gross margin can be an unusually weak year, so treat a large gap above it as a possible sign, not proof.
+- The five-year low in gross margin can be an unusually weak year, so treat a large gap above it as a possible sign, not proof. The full statements go back further, so check whether it was.
 
 ### Common mistakes to avoid
 - Reading a change in growth without its level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. Speeding up from 3% to 8% is still modest growth. A change matters in proportion to where growth ends up.
@@ -151,6 +151,8 @@ The output file already has a header for each of questions 5 to 7. Write each an
 - FCF margin is what remains after capital spending, so the gap between OCF and FCF is how much the company is reinvesting in equipment, facilities and capacity. Heavy investment funded by strong operating cash is very different from operating cash burn: a company with strong OCF and negative FCF is choosing to invest from a position of strength, while a company with negative OCF has no such choice. Spending on research and development is already taken out of OCF, and acquisitions do not appear in the gap, so a small gap does not mean a company is not investing.
 - Capital intensity differs by industry. A manufacturer or infrastructure company has to spend more on equipment to grow than a software company, so a thin FCF margin is not weakness on its own if OCF is healthy.
 - CapEx/D&A compares capital spending with depreciation, and is displayed as a percentage (150% means 1.5x). Below 1.0x, the company is spending less than its assets are depreciating: either an asset-light business model or underinvestment that will eventually impair competitiveness. Around 1.0x is maintenance mode, replacing assets roughly as they wear out. Above 1.5x is active growth investment beyond replacement: acceptable, even desirable, if returns on that investment are strong, and concerning if sustained high capital spending isn’t translating into revenue or margin growth. Large acquisitions raise D&A through the amortization of acquired intangibles, which makes the ratio appear artificially low; capital spending as a share of sales is then the cleaner measure.
+- A low gross margin reflects the business model, so it is not a reason to mark a company down.
+- Financial status is judged on the company’s figures, not its size.
 
 **How real the cash is**
 - Stock-based compensation pays employees in shares instead of cash, so it is a real cost that OCF and FCF do not show: it is added back to operating cash flow. SBC as a share of sales is how much of the cash flow depends on paying people in stock. Where it is large compared with FCF, FCF minus SBC is a truer measure of what the business generates for its owners, and it may be small or negative even when FCF looks strong. A company can keep its share count flat by spending cash on buybacks to offset the dilution, in which case the dilution does not show in the share count but the cash is still spent.
@@ -158,7 +160,7 @@ The output file already has a header for each of questions 5 to 7. Write each an
 
 **How dependable the cash is**
 - The last five fiscal years of FCF margin show whether today’s figure is typical, improving, or an unusual year. Steady positive FCF is the sign of a self-funding business. A single year can be distorted by a one-off, such as a large settlement or a termination fee received, so read the history as a pattern. Fewer than five years usually means a recent listing.
-- The gross margin’s Δ vs Trough in Key Metrics shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. If it is far above, part of today’s cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back; what matters then is whether it could still afford its current level of investment. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. A negative figure means margins are below every recent yearly level.
+- The gross margin’s Δ vs Trough in Key Metrics shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. If it is far above, part of today’s cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back; what matters then is whether it could still afford its current level of investment. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. The full statements go back further, so check whether it was. A negative figure means margins are below every recent yearly level.
 - If deferred revenue on the balance sheet has risen sharply over the year, part of today’s operating cash may be customers paying in advance. For a business that sells equipment or builds projects, these prepayments can reverse as the orders are delivered, so today’s cash flow may overstate what is normal. For a software or subscription business, deferred revenue grows normally as it bills customers in advance, and a rise is not a warning sign. Deferred revenue in the full statements can be missing or wrong, so customer deposits or advance payments in the extracts are worth checking too.
 
 **Funding**
@@ -174,10 +176,6 @@ The output file already has a header for each of questions 5 to 7. Write each an
 
 **Return**
 - ROIC measures how many cents of after-tax operating profit the business generates for every dollar of debt and equity deployed in it. Above 20% is strong; 10 to 20% is moderate; below 10% is weak, and growth may destroy value. The trend is as informative as the level. Where the company reports no return on its AI investment, ROIC is a rough measure of the return on its spending as a whole. A business can boost ROIC by underinvesting, because fully depreciated assets shrink the capital base, so read it alongside CapEx/D&A.
-
-### Common mistakes to avoid
-- Judging financial status on the company's size rather than its figures.
-- Treating a low gross margin as weakness. A low gross margin reflects the business model, so it is not a reason to mark a company down.
 
 ---
 
@@ -216,16 +214,14 @@ Read `AI Deep Dive/AI Deep Dive Shared Instructions.md` in full first. It holds 
 The output file already has a header for each of questions 8 and 9. Write each answer under its header, in order. When you finish, commit and push the output file.
 
 ### Considerations
-- EV/sales and P/E show how much investors pay for each dollar of sales and of earnings. EV/sales leads, because every company has it. P/E is blank when net income is zero or negative, and can be very high when earnings are thin or a company has only just turned profitable, so use it alongside EV/sales where earnings are meaningful. P/E uses reported (GAAP) net income over the last four quarters, so acquisition costs or one-off charges can push it up. On their own, the multiples only describe the price. What matters is what that price is buying.
-- A high multiple can be justified when exceptional growth is still ahead. The same multiple for growth that is modest or already fully visible means much of it is already priced in. Extreme multiples leave little room for a shortfall, even when growth is strong.
-- The multiples are measured at current margins. The gross margin’s Δ vs Trough in Key Metrics shows how far the last four quarters’ gross margin is above its lowest yearly level of the last five years. A negative figure means the last four quarters are below every yearly level of the last five years, so margins are not flattering the multiples. If it is far above, the multiples look cheaper than they would at normal margins, which raises the question of what the price implies if margins fall back. A low P/E may mean the market is already pricing that fall.
-- How far the price has already moved, and the news on why, read together with the growth, show whether a move reflects mood or a real change in the business:
+- EV/sales and P/E show how much investors pay for each dollar of sales and of earnings. EV/sales leads, because every company has it. P/E is blank when earnings are zero or negative, and can be very high when earnings are thin or a company has only just turned profitable, so use it alongside EV/sales where earnings are meaningful. On their own, the multiples only describe the price. What matters is what that price is buying.
+- The data summary shows two P/Es. GAAP P/E is the price over the last four quarters’ reported earnings per share, so acquisition costs or one-off charges can push it up. Adjusted P/E is the price over the last four quarters’ adjusted earnings per share, the figure the company reports against analysts’ estimates, which leaves out items the company chooses to exclude. Either can be the higher.
+- Multiples differ by the kind of business. Software usually trades at higher multiples than hardware or construction, so a multiple that is high for one can be ordinary for the other.
+- A high multiple can be justified when exceptional growth is still ahead. When the growth is modest, or is already showing in sales with little more ahead, the same multiple means the price already counts most of that growth. Extreme multiples leave little room for a shortfall, even when growth is strong.
+- The multiples are measured at current margins. The gross margin’s Δ vs Trough in Key Metrics shows how far the last four quarters’ gross margin is above its lowest yearly level of the last five years; a negative figure means it is below every one of them. Where margins are far above that low, the multiples look cheaper than they would at normal margins. The market can read this either way: a low P/E may mean investors already expect margins to fall, perhaps by more than they will, or the price may not reflect the risk at all. The five-year low can itself be an unusually weak year. The full statements go back further, so check whether it was.
+- How far the price has already moved, read together with the growth, shows whether a move reflects mood or a real change in the business. The news and analyst ratings give the market’s explanation for a move, not necessarily its cause.
   - A large fall with growth still intact and pessimistic sentiment may mean the price has fallen behind the business.
   - A large fall that comes with weakening growth may be justified.
   - A large rise with optimistic sentiment may mean much is already priced in.
 - The news may predate the prices in the data summary. Where they differ, use the data summary’s figures for anything priced, and the news for context and reasons.
 - Multiples worked out from the figures, such as EV/sales on annualized latest-quarter revenue, are fine alongside the given figures if you say how you got them. They do not replace the given figures.
-
-### Common mistakes to avoid
-- Judging a multiple without regard to the kind of business. Software usually trades at higher multiples than hardware or construction, so a multiple that is high for one can be ordinary for the other.
-
