@@ -274,21 +274,16 @@ Read `AI Deep Dive/AI Deep Dive Shared Instructions.md` in full first. It holds 
 
 The output file already has a header for each of questions 10 to 13, and a Summary header at the top. Write each answer under its header, in order.
 
-Then write the Summary under its header, for a reader who may read only that part. Give each of these four parts a `###` header, and keep each to one or two paragraphs at most. Draw only from the answers, and introduce no new figures or claims.
-- **Overall.** The return potential, valuation included: can the stock deliver over the next one to two years?
-- **Growth Potential.** Where the company sits in the AI ecosystem, and how well placed it is for future growth.
-- **Financial Health.** Whether the company's financials can support its position.
-- **Flags.** Metrics moving in opposite directions, and which divergence matters most. Anything strange in the data. Where the evidence is thin. Items to verify.
+Then write the Summary under its header, for a reader who may read only that part. Give each of these six parts a `###` header, and keep each to one or two paragraphs at most. Draw only from the answers, and introduce no new figures or claims.
+- **Overall.** The verdict: how big the gap is between the price and the company, from question 11.
+- **AI role.** From question 1.
+- **Growth.** From questions 2 to 4.
+- **Financial status.** From questions 5 to 7.
+- **Valuation.** From questions 8 and 9.
+- **Unresolved items.** From question 13.
 
 When you finish, commit and push the output file.
 
 ### Considerations
 - Read the earlier answers together, not as a checklist. None is a filter on its own, and weakness in one can be outweighed by strength in the others, but without meaningful growth still ahead there is no case. Count each concern once: a margin far above history, for example, may appear in several answers, but it is one concern.
-- Where a single unverified news item decides the case (a probe, a deal, a premium), say so, so it can be verified.
-- Analysts' concerns and hopes are a view, not evidence. Where they differ from this analysis, neither side is right by default.
-- A stock price that has been depressed or inflated for a long time, or harsh or glowing press, can feed back into the business: it can make raising money through debt or new shares harder or easier, and it can change the company's decisions. It matters most for a company that needs to raise money.
-
-### Common mistakes to avoid
-- Taking the timelines and growth claims you read at face value. New technology attracts optimism, and companies, news, and analysts tend to run ahead of what has actually been built. Treat them as optimistic until the numbers back them.
-- Holding concentration against a company. A small company growing fast usually depends on one product or a few customers; that is how it grows. It is a risk the price should compensate for, not a reason to hold it back.
-- Marking a company down for stock pay alone. Stock pay is a real cost to set against the growth; it decides a call only when it overwhelms free cash flow and the growth does not cover it.
+- The market's view can feed back into the business. Where the price has fallen far or stayed low, or the press is harsh, look for signs that raising money has become harder or costlier, or that the company has changed its plans: investment delayed, or shares sold at a low price. Where the price has run up, look for the opposite: shares sold or acquisitions paid for in stock while the price is high. This matters most for a company that relies on outside money to fund its growth.
