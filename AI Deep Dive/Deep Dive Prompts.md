@@ -171,6 +171,7 @@ The output file already has a header for each of questions 5 to 7. Write each an
 - Debt / OCF is how many years of operating cash flow would repay all its debt: under 3 years is strong, 3 to 6 moderate, over 6 weak. Net debt or net cash shows whether its cash would cover the debt anyway; a company with net cash is protected even if its cash flow falls. When OCF is negative, Debt / OCF cannot be calculated, so the cash on hand, and how long it would last, become the question.
 - Interest coverage is how many times operating profit covers the interest on the debt. The lower it is, the less room the company has if profits fall.
 - Total debt includes lease liabilities, so a company with large leases can show debt without having borrowed.
+- The data summary marks every amount with a dollar sign, but the amounts are in the company’s reporting currency, which the full statements name (reportedCurrency). For a company that does not report in US dollars, read them in that currency and do not convert them.
 - Quarterly Debt/Sales, Debt/OCF, and ROIC are not annualized. Read them from the annual and trailing twelve month columns.
 - Debt matters more in a downturn, because the payments continue while revenue falls. Where a few customers account for a large share of sales, losing one would hit cash flow and the ability to carry the debt.
 
