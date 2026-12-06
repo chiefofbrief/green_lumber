@@ -14,13 +14,13 @@ Everything revolves around growth. Financial status is whether the growth is sus
 
 ## Context
 
-Required context is set by section; where a file is needed only at one question, the section says so. Files listed as available are not required, and the agent may read them when it needs to verify something or the required context is incomplete. The agent reads each required file in full, and reads only its required context: no searches while answering. Where the required context leaves a gap, the agent flags it. Question 12 collects the gaps, and a follow-up step at the end runs targeted searches for those items only, with a cap.
+Required context is set by section; where a file is needed only at one question, the section says so. Files listed as available are not required, and the agent may read them when it needs to verify something or the required context is incomplete. The agent reads each required file in full, and reads only its required context: no searches while answering. Where the required context leaves a gap, the agent flags it. Question 13 collects the gaps, and a follow-up step at the end runs targeted searches for those items only, with a cap.
 
 - **AI role (question 1):** `AI Sub-Sectors.md`, `{TICKER}_ai_extracts.md`, `{TICKER}_data_summary.md`.
 - **Growth (questions 2–4):** `AI Sub-Sectors.md`, `{TICKER}_ai_extracts.md`, `{TICKER}_data_summary.md`. `AI Scenarios.md` is read only on reaching question 4, after questions 2 and 3 are written, so the pessimistic scenario does not color the upside.
 - **Financial status (questions 5–7):** `AI Scenarios.md`, `{TICKER}_ai_extracts.md`, `{TICKER}_data_summary.md`. Not required, but available whenever a figure needs verifying or the data summary is incomplete: the full financial statements, annual and quarterly, in `data/companies/{TICKER}/raw/` (`{TICKER}_inc_a.json`, `_inc_q`, `_bal_a`, `_bal_q`, `_cf_a`, `_cf_q`).
 - **Valuation (questions 8–9):** `{TICKER}_data_summary.md`. The full financial statements are available as in financial status. Not `AI Scenarios.md`: the downside is already in the earlier answers, and the pessimistic scenario can anchor the model toward fear where it is not needed.
-- **Wrap-up and follow-up (questions 10–12):** the earnings call transcripts, `{TICKER}_earnings_*.md`, read in full. Available: `{TICKER}_data_summary.md`, `{TICKER}_ai_extracts.md`, and the full financial statements. Questions 11 and 12 rest on the earlier answers.
+- **Wrap-up and follow-up (questions 10–13):** the earnings call transcripts, `{TICKER}_earnings_*.md`, read in full. Available: `{TICKER}_data_summary.md`, `{TICKER}_ai_extracts.md`, and the full financial statements. Questions 12 and 13 rest on the earlier answers.
 
 Every section after the first also reads the answers already written in the output file before it starts.
 
@@ -103,7 +103,12 @@ Every section after the first also reads the answers already written in the outp
     - Has management's account of the AI opportunity stayed consistent between the two most recent earnings calls, or have its guidance, emphasis, or confidence shifted?
     - Do management's statements about AI match the company's actions, in what the company is spending on AI and what that spending is returning?
 
-11. How big is the gap between what the price already pays for and the company's growth and financial strength?
+11. How does the market's view of the company compare with this analysis?
+    - What are analysts most concerned about on the earnings calls?
+    - What are analysts most excited about on the earnings calls?
+    - Do those concerns and hopes match the risks and growth this analysis found, or do analysts see something this analysis missed, or miss something it found?
+
+12. How big is the gap between what the price already pays for and the company's growth and financial strength?
     - What sales growth and margins does the current price imply over the next one to two years?
     - What sales growth and margins does the analysis support, given the company's potential growth, the risks to that growth, and its ability to fund the growth from its own cash?
     - How big is the gap between what the price implies and what the analysis supports (none, small, moderate, or large), and is the price ahead of or behind the company?
@@ -111,7 +116,7 @@ Every section after the first also reads the answers already written in the outp
 
 ### Follow-up
 
-12. How certain is this analysis, and what would make it clearer?
+13. How certain is this analysis, and what would make it clearer?
     - What are the key facts and assumptions this analysis rests on?
     - How certain is each key fact and assumption, given the evidence behind it?
     - Which key facts and assumptions are still unclear, and which of those unclear items could a targeted search of the company's filings and transcripts, or a web search, resolve now?
@@ -136,4 +141,4 @@ Set aside while drafting `AI Deep Dive/`, to come back to once the other pieces 
 - **README.** Holds the full process for the user to read, and all the questions, grouped by the session they belong to (they are also in each session prompt). Pointing a session at it to run a deep dive makes that the main session: it checks the data, runs a setup script that creates the output file with every header, commits, and gives each prompt to paste.
 - **Section name for common mistakes.** "Common mistakes to avoid" for now. Revisit once all prompts are drafted: if some prompts need positive guidance too, "Guidance" may fit better.
 - **Session prompt frame.** Every session prompt follows the same sections: the opening (what the session answers, and where the answers go), Context (the shared instructions first, then Required, then Available), Question(s), Output (write under the headers, then commit and push), Considerations where the prompt needs them, and Common mistakes to avoid where it needs them. Considerations explain how to read something; mistakes correct a bias the model has.
-- **New wrap-up question.** Agreed in principle, to settle when drafting the wrap-up prompt: "How does the market's view compare with this analysis?", placed after management credibility and before the gap question (renumbering gap and follow-up to 12 and 13). It would cover what analysts are most concerned about and most excited about on the calls, whether those concerns match the risks this analysis found, and reflexivity: whether the price or the press is affecting the company's ability to raise debt or equity, or its decisions. Source: `prompts/Stock Data Analysis Prompt.md`, Pass 3.
+- **Reflexivity.** Whether the stock price or the press coverage is affecting the company's decisions, or its ability to raise money through debt or new shares. Not a sub-question, since it only matters for some companies: it goes in the wrap-up prompt's considerations. Source: `prompts/Stock Data Analysis Prompt.md`, Pass 3.
