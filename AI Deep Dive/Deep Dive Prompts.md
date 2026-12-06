@@ -85,14 +85,16 @@ Read this one only after the answers to questions 2 and 3 are written, before yo
 The output file already has a header for each of questions 2 to 4. Write each answer under its header, in order. When you finish, commit and push the output file.
 
 ### Reading the numbers
+- Read the level of growth and its change together, not mechanically. High growth that is slowing can still be strong growth. Sharp acceleration from a low level can still be modest growth. The strongest picture is high growth that is also speeding up.
 - Judge acceleration from the actual sequence of periods, and don’t assume a direction just because growth is fast, or because it’s rising. Growth can accelerate every period while the acceleration itself is shrinking: +5pp, then +19pp, then +7pp is positive (accelerating) each time, but the pace of acceleration peaked in the second period and has since cooled.
 - The % change columns in Detailed Financials are sequential (quarter over quarter) or fiscal year over fiscal year. They are not the sales growth figures in the Sales section.
 - The segment figures are for the latest fiscal year and can lag the quarterly figures.
 - The five-year low in gross margin can be an unusually weak year, so treat a large gap above it as a possible sign, not proof.
 
 ### Common mistakes to avoid
-- Treating a slowdown as weakness without looking at the level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. A slowdown matters in proportion to where growth ends up. Likewise, sharp acceleration from a low level can still be modest growth.
-- Judging the opportunity without regard to the size of the company. A large company needs far more new sales to grow at the same rate, so the same opportunity adds far more to a small company’s growth than to a large one’s.
+- Reading a change in growth without its level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. Speeding up from 3% to 8% is still modest growth. A change matters in proportion to where growth ends up.
+- Taking an acceleration at face value when it comes from an easy comparison. Growth measured against a weak period a year earlier looks faster than the business is.
+- Weighing the upside without the size of the company. All else equal, the same opportunity adds more to a smaller company’s growth than to a larger one’s, because it starts from a smaller base.
 - Taking the timelines and growth claims you read at face value. New technology attracts optimism, and companies, news, and analysts tend to run ahead of what has actually been built. Treat them as optimistic until the numbers back them.
 - Treating thin coverage as evidence against. For a lower-profile company, no AI story in the news is missing information.
 - Excluding acquired revenue. An acquired business’s revenue counts; acquisitions matter only for estimating the organic growth rate from here.
