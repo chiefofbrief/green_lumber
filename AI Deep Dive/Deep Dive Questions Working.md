@@ -126,19 +126,9 @@ Every section after the first also reads the answers already written in the outp
 
 Set aside while drafting `AI Deep Dive/`, to come back to once the other pieces are final.
 
-- **Optimism rule.** "New technology attracts optimism, and companies, news, and analysts tend to run ahead of what has actually been built. Treat the timelines and growth claims you read as optimistic until the numbers back them." Address in the growth and wrap-up prompts.
-- **Strength rule.** "In a fast-growing sub-sector, nearly every company can look good for a while, so growth alone does not make one worth owning. The hedge against the tide going out is strength: low costs, healthy financials, strong brands, real distribution, scarce IP. Prefer the company that would still stand if growth slowed, and ask whether it is strong or only riding the tide." Address in the relevant prompts, without making the analysis over-index on it.
 - **Searches beyond the required context (grep).** None while answering for now; the Next steps plan handles gaps.
 - **Extraction prompt greps.** Could be revised from the sub-sectors vocabulary or the new questions.
-- **Financial Metric Interpretation Guide.** Address in the financial status prompt.
-- **Summary.** Keep it: a short summary at the top of the output, written last by the wrap-up session, drawing only from the answers. Settle the details in the wrap-up prompt.
-- **Items for the section prompts.** Collected while drafting the shared instructions, to consider when each prompt is drafted:
-  - Growth: judge acceleration from the actual sequence of periods; the % change columns are sequential; judge a slowdown by its level; acquired revenue counts; don't assume digital upside comes later; the optimism rule.
-  - Financial status: CapEx/D&A is shown as a percentage; quarterly debt and ROIC are not annualized; total debt includes leases; a low gross margin is the business model; don't judge on size; the Financial Metric Interpretation Guide.
-  - Valuation: judge multiples by the kind of business; the news may predate the prices; multiples worked out from the inputs are fine if shown.
-  - Wrap-up: keep the weighing neutral on company size, neither favoring large companies as safer in a downturn (the anchoring `AI Scenarios.md` caused) nor small ones for their upside; weigh it together with the strength rule; count each concern once; flag a single unverified news item that decides the case; concentration and stock pay are not disqualifiers on their own; the strength rule.
-  - Every prompt: commit and push when finished; a short self-check.
 - **README.** Holds the full process for the user to read, and all the questions, grouped by the session they belong to (they are also in each session prompt). Pointing a session at it to run a deep dive makes that the main session: it checks the data, runs a setup script that creates the output file with every header, commits, and gives each prompt to paste.
+- **Self-check.** Whether every session prompt ends with a short self-check, adapted from the old prompt's Step 6. Decide once for all five prompts.
 - **Section name for common mistakes.** "Common mistakes to avoid" for now. Revisit once all prompts are drafted: if some prompts need positive guidance too, "Guidance" may fit better.
 - **Session prompt frame.** Every session prompt follows the same sections: the opening (what the session answers, and where the answers go), Context (the shared instructions first, then Required, then Available), Question(s), Output (write under the headers, then commit and push), Considerations where the prompt needs them, and Common mistakes to avoid where it needs them. Considerations explain how to read something; mistakes correct a bias the model has.
-- **Reflexivity.** Whether the stock price or the press coverage is affecting the company's decisions, or its ability to raise money through debt or new shares. Not a sub-question, since it only matters for some companies: it goes in the wrap-up prompt's considerations. Source: `prompts/Stock Data Analysis Prompt.md`, Pass 3.
