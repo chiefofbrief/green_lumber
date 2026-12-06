@@ -31,7 +31,7 @@ Every section after the first also reads the answers already written in the outp
 1. What does the company do, and what is its role in AI?
    - What does it make or sell, and who buys it?
    - What does it do in AI, and which sub-sectors in `AI Sub-Sectors.md` does that place it in? If none fit, say so.
-   - How significant a player is it in those sub-sectors?
+   - How significant a player is it in those sub-sectors, and what gives it an edge there that would be hard to copy, such as low costs, scarce IP, real distribution, or a strong brand?
    - How much of the business is AI, and is AI core to its products and growth or an add-on? If not disclosed, say so.
    - What are its businesses outside AI, how large are they, and what drives their demand?
 
@@ -122,11 +122,10 @@ Every section after the first also reads the answers already written in the outp
 Set aside while drafting `AI Deep Dive/`, to come back to once the other pieces are final.
 
 - **Window rule.** From the old prompt's Judgment: "We want the stock price to rise within the next one to two years. The goal is to get in early enough to enjoy the growth. There are two ways to miss: too early, when the growth arrives after that window, and too late, when most of the growth has already happened. Too late is worse, so first judge how likely the growth is, then whether it will arrive within the window." Decide what value it adds now that the questions exist, and where, if anywhere, it goes (growth prompt, wrap-up prompt, Role).
-- **Optimism rule.** "New technology attracts optimism, and companies, news, and analysts tend to run ahead of what has actually been built. Treat the timelines and growth claims you read as optimistic until the numbers back them." Leaning: growth prompt and wrap-up prompt.
-- **Strength rule.** "In a fast-growing sub-sector, nearly every company can look good for a while, so growth alone does not make one worth owning. The hedge against the tide going out is strength: low costs, healthy financials, strong brands, real distribution, scarce IP. Prefer the company that would still stand if growth slowed, and ask whether it is strong or only riding the tide." Unsure: risk of over-indexing on the wrong things.
-- **Competitive advantage in question 1.** Leaning option A: "How significant a player is it in those sub-sectors, and what gives it an edge there that would be hard to copy, such as low costs, scarce IP, real distribution, or a strong brand?"
+- **Optimism rule.** "New technology attracts optimism, and companies, news, and analysts tend to run ahead of what has actually been built. Treat the timelines and growth claims you read as optimistic until the numbers back them." Address in the growth and wrap-up prompts.
+- **Strength rule.** "In a fast-growing sub-sector, nearly every company can look good for a while, so growth alone does not make one worth owning. The hedge against the tide going out is strength: low costs, healthy financials, strong brands, real distribution, scarce IP. Prefer the company that would still stand if growth slowed, and ask whether it is strong or only riding the tide." Address in the relevant prompts, without making the analysis over-index on it.
 - **Searches beyond the required context (grep).** None while answering for now; the Next steps plan handles gaps.
 - **Extraction prompt greps.** Could be revised from the sub-sectors vocabulary or the new questions.
-- **Financial Metric Interpretation Guide.** Whether it stays, and for which sessions.
+- **Financial Metric Interpretation Guide.** Address in the financial status prompt.
 - **Summary.** Whether the output still needs one, or question 11 replaces it.
 - **The user owns the stock.** How the prompts take that in.
