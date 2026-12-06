@@ -84,7 +84,7 @@ Read this one only after the answers to questions 2 and 3 are written, before yo
 
 The output file already has a header for each of questions 2 to 4. Write each answer under its header, in order. When you finish, commit and push the output file.
 
-### Reading the numbers
+### Considerations
 - Read the level of growth and its change together, not mechanically. High growth that is slowing can still be strong growth. Sharp acceleration from a low level can still be modest growth. The strongest picture is high growth that is also speeding up.
 - Judge acceleration from the actual sequence of periods, and don’t assume a direction just because growth is fast, or because it’s rising. Growth can accelerate every period while the acceleration itself is shrinking: +5pp, then +19pp, then +7pp is positive (accelerating) each time, but the pace of acceleration peaked in the second period and has since cooled.
 - The % change columns in Detailed Financials are sequential (quarter over quarter) or fiscal year over fiscal year. They are not the sales growth figures in the Sales section.
@@ -178,3 +178,54 @@ The output file already has a header for each of questions 5 to 7. Write each an
 ### Common mistakes to avoid
 - Judging financial status on the company's size rather than its figures.
 - Treating a low gross margin as weakness. A low gross margin reflects the business model, so it is not a reason to mark a company down.
+
+---
+
+## Valuation
+
+This session answers questions 8 and 9 of a deep dive on {TICKER}: where the company’s valuation and stock price stand now, and whether the price is running ahead of or behind the company’s growth. Together they answer one question: how much of the potential growth is already in the price? The answers go in the output file, `{OUTPUT_FILE}`.
+
+### Context
+
+Read `AI Deep Dive/AI Deep Dive Shared Instructions.md` in full first. It holds the instructions for every session, including the reader script.
+
+**Required.** Then read each of these in full, through the reader script:
+- `{OUTPUT_FILE}` — The answers to questions 1 to 7, on the company’s role in AI, its growth, and its financial status. Build on them instead of restating them.
+- `data/companies/{TICKER}/{TICKER}_data_summary.md` — The company’s fetched data: profile, numbers (sales growth and acceleration, key metrics, valuation and 24-month price, detailed annual and quarterly financials), analyst ratings, news, management and insider trading, an earnings call index, and a filings report. It does not contain the full earnings call transcripts or filing texts.
+
+**Available.** You do not have to read these. Read one, in full through the reader script, only when a figure needs verifying or the required context is incomplete:
+- The full financial statements, annual and quarterly, in `data/companies/{TICKER}/raw/`: `{TICKER}_inc_a.json`, `{TICKER}_inc_q.json`, `{TICKER}_bal_a.json`, `{TICKER}_bal_q.json`, `{TICKER}_cf_a.json`, `{TICKER}_cf_q.json`.
+
+### Questions
+
+8. Where do the company's valuation and stock price stand now?
+   - What is the company's EV/sales, and, where its earnings are meaningful, its P/E?
+   - Are those multiples high or low for the kind of business the company is?
+   - How far has the stock price moved over the past 24 months, and how far is it from its 52-week high?
+   - How does that price move compare with the growth in the company's sales over the same period?
+   - What does the news say is behind the price move, and what do analyst ratings say about the company?
+
+9. Is the stock price running ahead of or behind the company's growth?
+   - How much of the company's potential growth is already showing in its sales, and how much is still ahead?
+   - Do the company's multiples fit the growth still ahead, or do they leave little room if growth falls short?
+   - If the company's margins are far above its own history, what would its multiples be if margins fell back to normal?
+   - Does the stock's price move reflect a change in mood or a real change in the business?
+
+### Output
+
+The output file already has a header for each of questions 8 and 9. Write each answer under its header, in order. When you finish, commit and push the output file.
+
+### Considerations
+- EV/sales and P/E show how much investors pay for each dollar of sales and of earnings. EV/sales leads, because every company has it. P/E is blank when net income is zero or negative, and can be very high when earnings are thin or a company has only just turned profitable, so use it alongside EV/sales where earnings are meaningful. P/E uses reported (GAAP) net income over the last four quarters, so acquisition costs or one-off charges can push it up. On their own, the multiples only describe the price. What matters is what that price is buying.
+- A high multiple can be justified when exceptional growth is still ahead. The same multiple for growth that is modest or already fully visible means much of it is already priced in. Extreme multiples leave little room for a shortfall, even when growth is strong.
+- The multiples are measured at current margins. The gross margin’s Δ vs Trough in Key Metrics shows how far the last four quarters’ gross margin is above its lowest yearly level of the last five years. A negative figure means the last four quarters are below every yearly level of the last five years, so margins are not flattering the multiples. If it is far above, the multiples look cheaper than they would at normal margins, which raises the question of what the price implies if margins fall back. A low P/E may mean the market is already pricing that fall.
+- How far the price has already moved, and the news on why, read together with the growth, show whether a move reflects mood or a real change in the business:
+  - A large fall with growth still intact and pessimistic sentiment may mean the price has fallen behind the business.
+  - A large fall that comes with weakening growth may be justified.
+  - A large rise with optimistic sentiment may mean much is already priced in.
+- The news may predate the prices in the data summary. Where they differ, use the data summary’s figures for anything priced, and the news for context and reasons.
+- Multiples worked out from the figures, such as EV/sales on annualized latest-quarter revenue, are fine alongside the given figures if you say how you got them. They do not replace the given figures.
+
+### Common mistakes to avoid
+- Judging a multiple without regard to the kind of business. Software usually trades at higher multiples than hardware or construction, so a multiple that is high for one can be ordinary for the other.
+
