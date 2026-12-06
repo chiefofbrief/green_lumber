@@ -226,3 +226,69 @@ The output file already has a header for each of questions 8 and 9. Write each a
   - A large rise with optimistic sentiment may mean much is already priced in.
 - The news may predate the prices in the data summary. Where they differ, use the data summary’s figures for anything priced, and the news for context and reasons.
 - Multiples worked out from the figures, such as EV/sales on annualized latest-quarter revenue, are fine alongside the given figures if you say how you got them. They do not replace the given figures.
+
+---
+
+## Wrap-up
+
+This session answers questions 10 to 13 of a deep dive on {TICKER}: how credible management's account of the AI opportunity is, how big the gap is between what the price already pays for and the company's growth and financial strength, how the market's view compares with this analysis, and how certain the analysis is. It finishes this analysis first, with management's credibility and the gap, so that outside opinion does not steer the verdict. Only then does it compare the verdict with the market's view and set out what would make the analysis clearer. Last, it writes the Summary. The answers go in the output file, `{OUTPUT_FILE}`.
+
+### Context
+
+Read `AI Deep Dive/AI Deep Dive Shared Instructions.md` in full first. It holds the instructions for every session, including the reader script.
+
+**Required.** Then read each of these in full, through the reader script:
+- `{OUTPUT_FILE}` — The answers to questions 1 to 9, on the company's role in AI, its growth, its financial status, and its valuation. Build on them instead of restating them.
+- `data/companies/{TICKER}/{TICKER}_earnings_*.md` — The full transcripts of the company's two most recent earnings calls: management's prepared remarks, and the analysts' questions with management's answers.
+
+**Available.** You do not have to read these. Read one, in full through the reader script, only when a figure needs verifying or the required context is incomplete:
+- `data/companies/{TICKER}/{TICKER}_ai_extracts.md` — Verbatim passages from the company's 10-K, 10-Q, earnings calls, news, and profile, selected for what they say about AI, growth, risks, investment, and funding. Each passage is one line that begins with a tag in square brackets naming its source file. Passages can start or end mid-sentence. This is a selection, not the full documents.
+- `data/companies/{TICKER}/{TICKER}_data_summary.md` — The company's fetched data: profile, numbers (sales growth and acceleration, key metrics, valuation and 24-month price, detailed annual and quarterly financials), analyst ratings, news, management and insider trading, an earnings call index, and a filings report. It does not contain the full earnings call transcripts or filing texts.
+- The full financial statements, annual and quarterly, in `data/companies/{TICKER}/raw/`: `{TICKER}_inc_a.json`, `{TICKER}_inc_q.json`, `{TICKER}_bal_a.json`, `{TICKER}_bal_q.json`, `{TICKER}_cf_a.json`, `{TICKER}_cf_q.json`.
+
+### Questions
+
+10. How credible is management's account of the company's AI opportunity?
+    - How transparent is management about AI: does it give figures and specifics, and answer analysts' questions directly, or speak in general terms and deflect?
+    - Has management's account of the AI opportunity stayed consistent between the two most recent earnings calls, or have its guidance, emphasis, or confidence shifted?
+    - Do management's statements about AI match the company's actions, in what the company is spending on AI and what that spending is returning?
+
+11. How big is the gap between what the price already pays for and the company's growth and financial strength?
+    - What sales growth and margins does the current price imply over the next one to two years?
+    - What sales growth and margins does the analysis support, given the company's potential growth, the risks to that growth, and its ability to fund the growth from its own cash?
+    - How big is the gap between what the price implies and what the analysis supports (none, small, moderate, or large), and is the price ahead of or behind the company?
+    - How confident is that read, given how solid the evidence behind it is?
+
+12. How does the market's view of the company compare with this analysis?
+    - What are analysts most concerned about on the earnings calls?
+    - What are analysts most excited about on the earnings calls?
+    - Do those concerns and hopes match the risks and growth this analysis found, or do analysts see something this analysis missed, or miss something it found?
+
+13. How certain is this analysis, and what would make it clearer?
+    - What are the key facts and assumptions this analysis rests on?
+    - How certain is each key fact and assumption, given the evidence behind it?
+    - Which key facts and assumptions are still unclear, and which of those unclear items could a targeted search of the company's filings and transcripts, or a web search, resolve now?
+    - Beyond the regular earnings releases, what specific future figure, disclosure, or event would clarify the unclear items that research cannot resolve now, or move the price toward the company's growth?
+
+### Output
+
+The output file already has a header for each of questions 10 to 13, and a Summary header at the top. Write each answer under its header, in order.
+
+Then write the Summary under its header, for a reader who may read only that part. Give each of these four parts a `###` header, and keep each to one or two paragraphs at most. Draw only from the answers, and introduce no new figures or claims.
+- **Overall.** The return potential, valuation included: can the stock deliver over the next one to two years?
+- **Growth Potential.** Where the company sits in the AI ecosystem, and how well placed it is for future growth.
+- **Financial Health.** Whether the company's financials can support its position.
+- **Flags.** Metrics moving in opposite directions, and which divergence matters most. Anything strange in the data. Where the evidence is thin. Items to verify.
+
+When you finish, commit and push the output file.
+
+### Considerations
+- Read the earlier answers together, not as a checklist. None is a filter on its own, and weakness in one can be outweighed by strength in the others, but without meaningful growth still ahead there is no case. Count each concern once: a margin far above history, for example, may appear in several answers, but it is one concern.
+- Where a single unverified news item decides the case (a probe, a deal, a premium), say so, so it can be verified.
+- Analysts' concerns and hopes are a view, not evidence. Where they differ from this analysis, neither side is right by default.
+- A stock price that has been depressed or inflated for a long time, or harsh or glowing press, can feed back into the business: it can make raising money through debt or new shares harder or easier, and it can change the company's decisions. It matters most for a company that needs to raise money.
+
+### Common mistakes to avoid
+- Taking the timelines and growth claims you read at face value. New technology attracts optimism, and companies, news, and analysts tend to run ahead of what has actually been built. Treat them as optimistic until the numbers back them.
+- Holding concentration against a company. A small company growing fast usually depends on one product or a few customers; that is how it grows. It is a risk the price should compensate for, not a reason to hold it back.
+- Marking a company down for stock pay alone. Stock pay is a real cost to set against the growth; it decides a call only when it overwhelms free cash flow and the growth does not cover it.
