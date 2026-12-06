@@ -1,12 +1,12 @@
 # AI Deep Dive Prompts
 
-The prompts for a deep dive, one per session, in the order they run. `README.md` says how to run them. Every session reads `AI Deep Dive/Shared Instructions.md` in full before its prompt.
+The prompts for a deep dive, one per session, in the order they run. `README.md` says how to run them. Every session reads `AI Deep Dive/AI Deep Dive Shared Instructions.md` in full before its prompt.
 
 ---
 
 ## AI role
 
-This is the first session of a deep dive on {TICKER}. Read `AI Deep Dive/Shared Instructions.md` in full first. Then answer question 1 and write the answer into the output file, `{OUTPUT_FILE}`.
+This is the first session of a deep dive on {TICKER}. Read `AI Deep Dive/AI Deep Dive Shared Instructions.md` in full first. Then answer question 1 and write the answer into the output file, `{OUTPUT_FILE}`.
 
 ### Question
 
