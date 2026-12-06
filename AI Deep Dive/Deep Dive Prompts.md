@@ -239,7 +239,7 @@ Read `AI Deep Dive/AI Deep Dive Shared Instructions.md` in full first. It holds 
 
 **Required.** Then read each of these in full, through the reader script:
 - `{OUTPUT_FILE}` — The answers to questions 1 to 9, on the company's role in AI, its growth, its financial status, and its valuation. Build on them instead of restating them.
-- `data/companies/{TICKER}/{TICKER}_earnings_*.md` — The full transcripts of the company's two most recent earnings calls: management's prepared remarks, and the analysts' questions with management's answers.
+- `{TRANSCRIPT_1}` and `{TRANSCRIPT_2}` — The full transcripts of the company's two most recent earnings calls: management's prepared remarks, and the analysts' questions with management's answers.
 
 **Available.** You do not have to read these. Read one, in full through the reader script, only when a figure needs verifying or the required context is incomplete:
 - `data/companies/{TICKER}/{TICKER}_ai_extracts.md` — Verbatim passages from the company's 10-K, 10-Q, earnings calls, news, and profile, selected for what they say about AI, growth, risks, investment, and funding. Each passage is one line that begins with a tag in square brackets naming its source file. Passages can start or end mid-sentence. This is a selection, not the full documents.
