@@ -94,7 +94,7 @@ The output file already has a header for each of questions 2 to 4. Write each an
 ### Common mistakes to avoid
 - Reading a change in growth without its level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. Speeding up from 3% to 8% is still modest growth. A change matters in proportion to where growth ends up.
 - Taking an acceleration at face value when it comes from an easy comparison. Growth measured against a weak period a year earlier looks faster than the business is.
-- Weighing the upside without the size of the company. All else equal, the same opportunity adds more to a smaller company’s growth than to a larger one’s, because it starts from a smaller base.
+- Judging the opportunity without regard to the size of the company. The same opportunity adds far more to a small company’s growth than to a large one’s, so weigh it against the company’s sales (TTM Sales). Market cap is useful context alongside it, since it is how investors usually gauge a company’s size, but judge the effect on growth against sales.
 - Taking the timelines and growth claims you read at face value. New technology attracts optimism, and companies, news, and analysts tend to run ahead of what has actually been built. Treat them as optimistic until the numbers back them.
 - Treating thin coverage as evidence against. For a lower-profile company, no AI story in the news is missing information.
 - Excluding acquired revenue. An acquired business’s revenue counts; acquisitions matter only for estimating the organic growth rate from here.
