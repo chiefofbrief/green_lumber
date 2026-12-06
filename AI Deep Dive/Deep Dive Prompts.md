@@ -104,7 +104,7 @@ The output file already has a header for each of questions 2 to 4. Write each an
 
 ## Financial status
 
-This session answers questions 5 to 7 of a deep dive on {TICKER}: what the company is investing in AI, how healthy its margins are, and whether it can fund its growth and its AI investment from its own cash, including in a downturn. The answers go in the output file, `{OUTPUT_FILE}`.
+This session answers questions 5 to 7 of a deep dive on {TICKER}. Together they answer one question: is the company’s growth sustainable, given its finances? Question 5 covers what it is investing in AI, question 6 how healthy its margins are, and question 7 whether it can fund its growth and its AI investment from its own cash, including in a downturn. The answers go in the output file, `{OUTPUT_FILE}`.
 
 ### Context
 
@@ -144,17 +144,35 @@ Read `AI Deep Dive/AI Deep Dive Shared Instructions.md` in full first. It holds 
 
 The output file already has a header for each of questions 5 to 7. Write each answer under its header, in order. When you finish, commit and push the output file.
 
+### Considerations
+
+**Cash generation**
+- OCF margin is the cash the business generates from operations as a share of sales. It is harder to dress up than earnings: a company can flatter its profits with accounting choices, but not its cash. Negative OCF means the business itself is consuming cash and has to be funded from cash on hand, new debt or new shares.
+- FCF margin is what remains after capital spending, so the gap between OCF and FCF is how much the company is reinvesting in equipment, facilities and capacity. Heavy investment funded by strong operating cash is very different from operating cash burn: a company with strong OCF and negative FCF is choosing to invest from a position of strength, while a company with negative OCF has no such choice.
+- Capital intensity differs by industry. A manufacturer or infrastructure company has to spend more on equipment to grow than a software company, so a thin FCF margin is not weakness on its own if OCF is healthy.
+- The gap between OCF and FCF shows capital spending only. Spending on research and development is already taken out of OCF, and acquisitions do not appear in it, so a small gap does not mean a company is not investing.
+
+**How real the cash is**
+- Stock-based compensation pays employees in shares instead of cash, so it is a real cost that OCF and FCF do not show: it is added back to operating cash flow. SBC as a share of sales is how much of the cash flow depends on paying people in stock. Where it is large compared with FCF, FCF minus SBC is a truer measure of what the business generates for its owners, and it may be small or negative even when FCF looks strong. A company can keep its share count flat by spending cash on buybacks to offset the dilution, in which case the dilution does not show in the share count but the cash is still spent.
+
+**How dependable the cash is**
+- The last five fiscal years of FCF margin show whether today’s figure is typical, improving, or an unusual year. Steady positive FCF is the sign of a self-funding business. A single year can be distorted by a one-off, such as a large settlement or a termination fee received, so read the history as a pattern. Fewer than five years usually means a recent listing.
+- The gross margin’s Δ vs Trough in Key Metrics shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. If it is far above, part of today’s cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back; what matters then is whether it could still afford its current level of investment. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. A negative figure means margins are below every recent yearly level.
+- If deferred revenue on the balance sheet has risen sharply over the year, part of today’s operating cash may be customers paying in advance. For a business that sells equipment or builds projects, these prepayments can reverse as the orders are delivered, so today’s cash flow may overstate what is normal. For a software or subscription business, deferred revenue grows normally as it bills customers in advance, and a rise is not a warning sign. Deferred revenue in the full statements can be missing or wrong, so customer deposits or advance payments in the extracts are worth checking too.
+
+**Funding**
+- The Shares Out row shows basic weighted shares. A clear rise over the year while cash flow is weak suggests the company is funding itself by selling shares. A rise while cash flow is strong more likely comes from stock compensation, which the SBC figure shows, or an acquisition paid in stock. A large jump around an IPO in the past year reflects the listing, not ongoing dilution. A fall means buybacks.
+- Spending on acquisitions, and whether it was paid for from cash, with new debt, or with new shares, often explains a jump in debt or share count.
+
+**Debt**
+- Debt / OCF is how many years of operating cash flow would repay all its debt: under 3 years is strong, 3 to 6 moderate, over 6 weak. Net debt or net cash shows whether its cash would cover the debt anyway; a company with net cash is protected even if its cash flow falls. When OCF is negative, Debt / OCF cannot be calculated, so the cash on hand, and how long it would last, become the question.
+- Interest coverage is how many times operating profit covers the interest on the debt. The lower it is, the less room the company has if profits fall.
+- Debt matters more in a downturn, because the payments continue while revenue falls. Where a few customers account for a large share of sales, losing one would hit cash flow and the ability to carry the debt.
+
+**Return**
+- Where the company reports no return on its AI investment, ROIC is a rough measure of the return on its spending as a whole. Whether it is rising or falling says more than a single year’s figure.
+
 ### Reading the numbers
-- No single figure answers these questions alone, and each one changes how the others should be read.
-- **Start with whether operations generate cash.** OCF margin is the cash the business generates from operations as a share of sales. It is harder to dress up than earnings: a company can flatter its profits with accounting choices, but not its cash. Negative OCF means the business itself is consuming cash and has to be funded from cash on hand, new debt or new shares.
-- **Then see how much of it goes back into the business.** FCF margin is what remains after capital spending, so the gap between OCF and FCF is how much the company is reinvesting in equipment, facilities and capacity. Heavy investment funded by strong operating cash is very different from operating cash burn: a company with strong OCF and negative FCF is choosing to invest from a position of strength, while a company with negative OCF has no such choice. Capital intensity differs by industry. A manufacturer or infrastructure company has to spend more on equipment to grow than a software company, so a thin FCF margin is not weakness on its own if OCF is healthy. The gap shows capital spending only. Spending on research and development is already taken out of OCF, and acquisitions do not appear in it, so a small gap does not mean a company is not investing. Where the extracts say what the capital spending is for, say so.
-- **Then see how much of that cash is real.** Stock-based compensation pays employees in shares instead of cash, so it is a real cost that OCF and FCF do not show: it is added back to operating cash flow. SBC as a share of sales is how much of the cash flow depends on paying people in stock. Where it is large compared with FCF, FCF minus SBC is a truer measure of what the business generates for its owners, and it may be small or negative even when FCF looks strong. A company can keep its share count flat by spending cash on buybacks to offset the dilution, in which case the dilution does not show in the share count but the cash is still spent.
-- **Check whether it is consistent.** The last five fiscal years of FCF margin show whether today's figure is typical, improving, or an unusual year. Steady positive FCF is the sign of a self-funding business. A single year can be distorted by a one-off, such as a large settlement or a termination fee received, so read the history as a pattern. Fewer than five years usually means a recent listing.
-- **Then ask whether today's cash flow rests on temporary margins.** The gross margin's Δ vs Trough in Key Metrics shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. If it is far above, part of today's cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back. Ask whether it could still afford its current level of investment then. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. A negative figure means margins are below every recent yearly level.
-- **Then ask whether today's cash flow rests on customer prepayments.** If deferred revenue on the balance sheet has risen sharply over the year, part of today's operating cash may be customers paying in advance. For a business that sells equipment or builds projects, these prepayments can reverse as the orders are delivered, so today's cash flow may overstate what is normal. For a software or subscription business, deferred revenue grows normally as it bills customers in advance, and a rise is not a warning sign. Deferred revenue in the full statements can be missing or wrong, so also look for customer deposits or advance payments in the extracts.
-- **See whether the gap is filled by issuing stock.** The Shares Out row shows basic weighted shares; compare the latest figure with a year earlier. A clear rise while cash flow is weak suggests the company is funding itself by selling shares. A rise while cash flow is strong more likely comes from stock compensation, which the SBC figure shows, or an acquisition paid in stock. A large jump around an IPO in the past year reflects the listing, not ongoing dilution. A fall means buybacks.
-- **See whether acquisitions explain a change in debt or shares.** Where the data summary or the statements show spending on acquisitions, say how much and how it was paid for: from cash, with new debt, or with new shares. This often explains a jump in debt or share count.
-- **Then judge whether it could carry its debt in a downturn.** Debt / OCF is how many years of operating cash flow would repay all its debt: under 3 years is strong, 3 to 6 moderate, over 6 weak. Net debt or net cash shows whether its cash would cover the debt anyway; a company with net cash is protected even if its cash flow falls. Debt matters more in a downturn, because the payments continue while revenue falls. When OCF is negative, Debt / OCF cannot be calculated, so the cash on hand, and how long it would last, become the question. Where the extracts show that a few customers account for a large share of sales, say how losing one would affect cash flow and the ability to carry the debt.
 - Total debt includes lease liabilities, so a company with large leases can show debt without having borrowed.
 - Quarterly Debt/Sales, Debt/OCF, and ROIC are not annualized. Read them from the annual and trailing twelve month columns.
 - CapEx/D&A is displayed as a percentage (150% means 1.5x).
@@ -162,4 +180,3 @@ The output file already has a header for each of questions 5 to 7. Write each an
 ### Common mistakes to avoid
 - Judging financial status on the company's size rather than its figures.
 - Treating a low gross margin as weakness. A low gross margin reflects the business model, so it is not a reason to mark a company down.
-
