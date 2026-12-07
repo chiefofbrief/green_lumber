@@ -193,9 +193,9 @@ The analysis is one file, `{TICKER} AI Deep Dive {MM-DD-YY}.md`, saved in `analy
 
 The company's data is saved in `data/companies/{TICKER}/`. Two prompts build it, in this order.
 
-`AI Data Fetch Prompt.md` runs seven scripts, kept in `scripts/stock scripts/`, then combines their reports into `{TICKER}_data_summary.md`. The scripts need `FMP_API_KEY`, `PERIGON_API_KEY` (for the news) and `ALPHAVANTAGE_API_KEY` (for the transcripts).
-- `profile.py`: the company profile
-- `numbers.py`: sales growth, key metrics, valuation and price, and detailed financials. It also saves the full financial statements, `{TICKER}_inc_a.json` and the five others.
+`AI Data Fetch Prompt.md` runs seven scripts, kept in `scripts/stock scripts/`, then combines their reports into `{TICKER}_data_summary.md`. `profile.py` runs first and suggests peers; the user approves one before the other scripts run. The scripts need `FMP_API_KEY`, `PERIGON_API_KEY` (for the news) and `ALPHAVANTAGE_API_KEY` (for the transcripts).
+- `profile.py`: the company profile and suggested peers
+- `numbers.py`: sales growth, key metrics, valuation and price, and detailed financials, with a comparison against the peer and the peer's detailed financials. It also saves the full financial statements, `{TICKER}_inc_a.json` and the five others.
 - `analyst.py`: analyst ratings
 - `news.py`: recent news
 - `management.py`: executives and insider trading

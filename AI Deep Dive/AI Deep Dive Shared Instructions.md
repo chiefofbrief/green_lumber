@@ -53,7 +53,7 @@ How to weigh what you read.
 
 - A dash means the figure is not available, not zero.
 - The figures come from an API and can be wrong. Flag anything that looks strange. Where your session prompt lists the full financial statements as available, check the figure against them and say what you found.
-- The data summary includes a peer you approved, with its figures alongside the company's. Use it as context where it helps judge whether a figure is specific to the company or shared across its sub-sector, such as margins far above history or fast sales growth. The analysis is about the company, not a comparison with the peer.
+- The data summary includes a peer, chosen when the data was fetched, with its figures alongside the company's. Use it as context where it helps judge whether a figure is specific to the company or shared across its sub-sector, such as margins far above history or fast sales growth. The analysis is about the company, not a comparison with the peer.
 - The numbers end at the last reported quarter. Check the news and the earnings calls in your context for later financing, acquisitions, or guidance changes that the tables can’t show.
 
 ## Answers
