@@ -188,3 +188,20 @@ Available, read only when a figure needs verifying or the required context is in
 The analysis is one file, `{TICKER} AI Deep Dive {MM-DD-YY}.md`, saved in `analysis/stock analysis/`, where `{MM-DD-YY}` is the date the deep dive starts.
 
 `deep_dive_setup.py` creates it before the first session runs, with a Summary header followed by a header for each of the 13 questions. Each session writes its answers under its questions' headers, and the wrap-up session writes the Summary last.
+
+## Data sources
+
+The company's data is saved in `data/companies/{TICKER}/`. Two prompts build it, in this order.
+
+`AI Data Fetch Prompt.md` runs seven scripts, kept in `scripts/stock scripts/`, then combines their reports into `{TICKER}_data_summary.md`. The scripts need `FMP_API_KEY`, `PERIGON_API_KEY` (for the news) and `ALPHAVANTAGE_API_KEY` (for the transcripts).
+- `profile.py`: the company profile
+- `numbers.py`: sales growth, key metrics, valuation and price, and detailed financials. It also saves the full financial statements, `{TICKER}_inc_a.json` and the five others.
+- `analyst.py`: analyst ratings
+- `news.py`: recent news
+- `management.py`: executives and insider trading
+- `earnings_calls.py`: `{TICKER}_earnings_{QUARTER}.md`, the transcripts of the two most recent earnings calls, and the earnings call index
+- `sec_filings.py`: the latest annual filing and, for US companies, the latest 10-Q, and the filings report
+
+`AI Data Extraction Prompt.md` then builds `{TICKER}_ai_extracts.md` from the 10-K, 10-Q, earnings call transcripts, news and profile.
+
+The context files, `AI Sub-Sectors.md` and `AI Scenarios.md`, are at the root of the repository.
