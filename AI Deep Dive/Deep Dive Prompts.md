@@ -1,6 +1,6 @@
 # AI Deep Dive Prompts
 
-The prompts for a deep dive, one per session, in the order they run. `README.md` says how to run them. Every session reads `AI Deep Dive Shared Instructions.md` in full before its prompt.
+The prompts for a deep dive, one per session, in the order they run. `AI Deep Dive README.md` says how to run them. Every session reads `AI Deep Dive Shared Instructions.md` in full before its prompt.
 
 ---
 

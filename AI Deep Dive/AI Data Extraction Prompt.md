@@ -10,7 +10,7 @@ Get the `{TICKER}`. If none is given, ask for one before starting.
 
 Read these in full before Step 2, through the reader script below, run as Step 2 describes. If a read stops short, continue until the entire file has been read. Truncation is not allowed.
 - `AI Sub-Sectors.md` — The AI sub-sectors: what each covers, where its growth is, and what could hold it back. Use it to judge what counts as AI-related.
-- `AI Deep Dive/README.md` — How the deep dive runs. Its 13 questions, under Sessions, are what the analysis of the company needs to answer. Use them as context for what to keep. They are not output sections.
+- `AI Deep Dive README.md` — How the deep dive runs. Its 13 questions, under Sessions, are what the analysis of the company needs to answer. Use them as context for what to keep. They are not output sections.
 
 ## Steps
 

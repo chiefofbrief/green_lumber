@@ -1,6 +1,6 @@
 # AI Watchlist Refresh Prompts
 
-The prompts for refreshing a company's reads, in the order they run; `README.md` says which prompts to run for each kind of refresh. Every read is written into the company's row in that read's table in `AI Watchlist/scratch/`, with paragraphs separated by `<br><br>`; never edit `Full Profiles.md` directly.
+The prompts for refreshing a company's reads, in the order they run; `AI Watchlist README.md` says which prompts to run for each kind of refresh. Every read is written into the company's row in that read's table in `AI Watchlist/scratch/`, with paragraphs separated by `<br><br>`; never edit `Full Profiles.md` directly.
 
 ---
 

@@ -1,6 +1,6 @@
 # Watchlist
 
-The deep dive priorities, then every company on the watchlist. How the reads are built and refreshed is in `README.md`; each company's full reads are in `Full Profiles.md`.
+The deep dive priorities, then every company on the watchlist. How the reads are built and refreshed is in `AI Watchlist README.md`; each company's full reads are in `Full Profiles.md`.
 
 ## Deep dive priorities
 
