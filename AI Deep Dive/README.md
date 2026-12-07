@@ -187,7 +187,7 @@ Available, read only when a figure needs verifying or the required context is in
 
 The analysis is one file, `{TICKER} AI Deep Dive {MM-DD-YY}.md`, saved in `analysis/stock analysis/`, where `{MM-DD-YY}` is the date the deep dive starts.
 
-`deep_dive_setup.py` creates it before the first session runs, with a Summary header followed by a header for each of the 13 questions. Each session writes its answers under its questions' headers, and the wrap-up session writes the Summary last.
+`deep_dive_setup.py` creates it before the first session runs, with a Summary header, a header for each of the 13 questions, and a Next steps header at the end. Each session writes its answers under its questions' headers, and the wrap-up session writes the Summary last.
 
 ## Data sources
 
@@ -195,7 +195,7 @@ The company's data is in `data/companies/{TICKER}/`. Two prompts build it: `AI D
 
 ### Fetched data
 
-`AI Data Fetch Prompt.md` suggests one peer from the companies listed in the profile, and the user approves it. It then runs seven scripts and combines their seven reports, each in full, into `{TICKER}_data_summary.md`. The financial data, prices, ratings, executives and part of the news come from Financial Modeling Prep (FMP).
+`AI Data Fetch Prompt.md` suggests one peer from the companies listed in the profile, and the user approves it. It then runs the other six scripts, checks that each script's report is complete, stopping if one is missing or incomplete, and combines the seven reports, each in full, into `{TICKER}_data_summary.md`. The transcripts and filing texts are not in the data summary. The financial data, prices, ratings, executives and part of the news come from Financial Modeling Prep (FMP).
 
 - `profile.py`: FMP `/profile` and `/stock-peers`. Writes `{TICKER}_profile.md`: exchange, sector, industry, country, whether the stock is an ADR, market cap, currency, employees, CEO, IPO date and years public, a description of the business, and suggested peers.
 - `numbers.py`: FMP `income-statement`, `balance-sheet-statement`, `cash-flow-statement`, `revenue-product-segmentation`, `earnings`, `quote` and `historical-price-eod/dividend-adjusted`, for the company and the peer. Writes `{TICKER}_numbers.md`:
@@ -220,7 +220,7 @@ The company's data is in `data/companies/{TICKER}/`. Two prompts build it: `AI D
 
 ### AI extracts
 
-`AI Data Extraction Prompt.md` builds `{TICKER}_ai_extracts.md`, a file of passages copied word for word from the company's filings, earnings call transcripts, news and other fetched reports.
+`AI Data Extraction Prompt.md` builds `{TICKER}_ai_extracts.md`, a file of passages copied word for word from the company's fetched files: the annual filing and 10-Q, the earnings call transcripts, the news, the profile, the analyst ratings, the management report, the earnings call index and the filings report. It does not search `{TICKER}_numbers.md` or the data summary.
 
 A script runs 23 searches over those files and collects every match with the text around it. The searches cover:
 - the business and its segments
