@@ -21,7 +21,7 @@ Required:
 - `AI Deep Dive Shared Instructions.md`: the instructions every session follows. Read first.
 - `AI Sub-Sectors.md`: the AI sub-sectors, what each covers, where its growth is, and what could hold it back
 - `{TICKER}_ai_extracts.md`: verbatim passages from the company's 10-K, 10-Q, earnings calls, news and profile, selected for what they say about AI, growth, risks, investment and funding
-- `{TICKER}_data_summary.md`: the company's fetched data: profile, sales growth, key metrics, valuation and price, detailed financials, analyst ratings, news, management, an earnings call index and a filings report
+- `{TICKER}_data_summary.md`: the company's fetched data: profile, sales growth, key metrics, valuation and price, detailed financials, a peer comparison, analyst ratings, news, management, an earnings call index and a filings report
 
 #### Questions
 
@@ -41,7 +41,7 @@ Required:
 - `{TICKER} AI Deep Dive {MM-DD-YY}.md`: the answer to question 1
 - `AI Sub-Sectors.md`: the AI sub-sectors, what each covers, where its growth is, and what could hold it back
 - `{TICKER}_ai_extracts.md`: verbatim passages from the company's 10-K, 10-Q, earnings calls, news and profile, selected for what they say about AI, growth, risks, investment and funding
-- `{TICKER}_data_summary.md`: the company's fetched data: profile, sales growth, key metrics, valuation and price, detailed financials, analyst ratings, news, management, an earnings call index and a filings report
+- `{TICKER}_data_summary.md`: the company's fetched data: profile, sales growth, key metrics, valuation and price, detailed financials, a peer comparison, analyst ratings, news, management, an earnings call index and a filings report
 - `AI Scenarios.md`: a base and a pessimistic scenario for the AI buildout over the next one to two years, and how each sub-sector fares in them
   - Read only after the answers to questions 2 and 3 are written
 
@@ -83,7 +83,7 @@ Required:
 - `{TICKER} AI Deep Dive {MM-DD-YY}.md`: the answers to questions 1 to 4
 - `AI Scenarios.md`: a base and a pessimistic scenario for the AI buildout over the next one to two years, and how each sub-sector fares in them
 - `{TICKER}_ai_extracts.md`: verbatim passages from the company's 10-K, 10-Q, earnings calls, news and profile, selected for what they say about AI, growth, risks, investment and funding
-- `{TICKER}_data_summary.md`: the company's fetched data: profile, sales growth, key metrics, valuation and price, detailed financials, analyst ratings, news, management, an earnings call index and a filings report
+- `{TICKER}_data_summary.md`: the company's fetched data: profile, sales growth, key metrics, valuation and price, detailed financials, a peer comparison, analyst ratings, news, management, an earnings call index and a filings report
 
 Available, read only when a figure needs verifying or the required context is incomplete:
 - The full financial statements, annual and quarterly:
@@ -119,7 +119,7 @@ Available, read only when a figure needs verifying or the required context is in
 Required:
 - `AI Deep Dive Shared Instructions.md`: the instructions every session follows. Read first.
 - `{TICKER} AI Deep Dive {MM-DD-YY}.md`: the answers to questions 1 to 7
-- `{TICKER}_data_summary.md`: the company's fetched data: profile, sales growth, key metrics, valuation and price, detailed financials, analyst ratings, news, management, an earnings call index and a filings report
+- `{TICKER}_data_summary.md`: the company's fetched data: profile, sales growth, key metrics, valuation and price, detailed financials, a peer comparison, analyst ratings, news, management, an earnings call index and a filings report
 
 Available, read only when a figure needs verifying or the required context is incomplete:
 - The full financial statements, annual and quarterly:
@@ -153,7 +153,7 @@ Required:
 
 Available, read only when a figure needs verifying or the required context is incomplete:
 - `{TICKER}_ai_extracts.md`: verbatim passages from the company's 10-K, 10-Q, earnings calls, news and profile, selected for what they say about AI, growth, risks, investment and funding
-- `{TICKER}_data_summary.md`: the company's fetched data: profile, sales growth, key metrics, valuation and price, detailed financials, analyst ratings, news, management, an earnings call index and a filings report
+- `{TICKER}_data_summary.md`: the company's fetched data: profile, sales growth, key metrics, valuation and price, detailed financials, a peer comparison, analyst ratings, news, management, an earnings call index and a filings report
 - The full financial statements, annual and quarterly:
   - `{TICKER}_inc_a.json` and `{TICKER}_inc_q.json`: income statements
   - `{TICKER}_bal_a.json` and `{TICKER}_bal_q.json`: balance sheets
