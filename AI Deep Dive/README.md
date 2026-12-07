@@ -7,11 +7,11 @@ An in-depth analysis of one company's stock: whether it can deliver a return ove
 - `Deep Dive Prompts.md`: the five session prompts, in the order they run
 - `AI Data Fetch Prompt.md`: fetches the company's data by running `profile.py`, `numbers.py`, `analyst.py`, `news.py`, `management.py`, `earnings_calls.py` and `sec_filings.py`, then combines their reports into `{TICKER}_data_summary.md`
 - `AI Data Extraction Prompt.md`: builds `{TICKER}_ai_extracts.md` from the company's 10-K, 10-Q, earnings calls, news and profile, with three scripts written into the prompt: one that runs the searches and stages the passages, a reader script, and one that applies the removals
-- `scripts/deep_dive_setup.py`: creates the output file with every header
+- `scripts/deep_dive_setup.py`: creates the output file, `{TICKER} AI Deep Dive {MM-DD-YY}.md`, with every header
 
 ## Sessions
 
-The analysis runs as five sessions, in order. Each one answers its questions in the output file, building on the answers before it.
+The analysis runs as five sessions, in order. Each one writes its answers in `{TICKER} AI Deep Dive {MM-DD-YY}.md`, building on the answers before it.
 
 ### AI role
 
@@ -38,7 +38,7 @@ Required:
 
 Required:
 - `AI Deep Dive Shared Instructions.md`: the instructions every session follows. Read first.
-- `{TICKER} AI Deep Dive {MM-DD-YY}.md`: the answers to question 1
+- `{TICKER} AI Deep Dive {MM-DD-YY}.md`: the answer to question 1
 - `AI Sub-Sectors.md`: the AI sub-sectors, what each covers, where its growth is, and what could hold it back
 - `{TICKER}_ai_extracts.md`: verbatim passages from the company's 10-K, 10-Q, earnings calls, news and profile, selected for what they say about AI, growth, risks, investment and funding
 - `{TICKER}_data_summary.md`: the company's fetched data: profile, sales growth, key metrics, valuation and price, detailed financials, analyst ratings, news, management, an earnings call index and a filings report
