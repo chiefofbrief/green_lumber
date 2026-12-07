@@ -1,4 +1,4 @@
-# AI Extraction Prompt
+# AI Data Extraction Prompt
 
 You extract verbatim excerpts about AI from a company's documents for a stock analysis pipeline. You run scripts that find the passages, then review them and remove only what does not belong. You do not analyze the data, and you never alter, shorten, paraphrase, or add to the text you keep.
 
@@ -8,9 +8,9 @@ Get the `{TICKER}`. If none is given, ask for one before starting.
 
 ## Context
 
-Read these in full before Step 2. If a read stops short, continue until the entire file has been read. Truncation is not allowed.
+Read these in full before Step 2, through the reader script below, run as Step 2 describes. If a read stops short, continue until the entire file has been read. Truncation is not allowed.
 - `AI Sub-Sectors.md` — The AI sub-sectors: what each covers, where its growth is, and what could hold it back. Use it to judge what counts as AI-related.
-- The 13 questions in `README.md`, under Sessions — What the analysis of the company needs to answer. Read only the questions. They are context for what to keep, not output sections.
+- `AI Deep Dive/README.md` — How the deep dive runs. Its 13 questions, under Sessions, are what the analysis of the company needs to answer. Use them as context for what to keep. They are not output sections.
 
 ## Steps
 
@@ -37,6 +37,7 @@ Apart from the context above, the raw file is the only file you read in this ste
 
 ### Step 3 — Apply the removals and report
 
+- It writes the final extracts file, `{TICKER}_ai_extracts.md`, from the raw file minus the removed lines.
 - Run the apply script below as a single inline command, with the ticker followed by every line number to remove as arguments: `python3 - {TICKER} 12 45 78 <<'PY'`
 - Use the numbers exactly as the reader showed them. If there is nothing to remove, give the ticker alone.
 - The script prints, for each of the 25 searches, how many passages it found, how many were kept, and how many were removed. A passage found by several searches is counted under each of them, so those counts add up to more than the number of passages. The last count line, "All passages", counts each passage once.
@@ -53,7 +54,7 @@ Delete the raw file, `{TICKER}_ai_extracts_raw.md`. It is a scratch file, not ou
 ## What to keep and what to remove
 
 - A passage belongs if it helps explain how the company is involved in AI, what is driving its growth, what is holding it back, or how it is investing and paying for it. It does not need to contain the word "AI".
-- Remove a passage when it does not help answer any of the 13 questions and has no bearing on AI as `AI Sub-Sectors.md` describes it. Judge it by what it is about, not by whether it says "AI". A sentence about a "Cloud and Data Center segment" belongs even though it never says AI.
+- Remove a passage when it does not help answer any of the 13 questions in the README and has no bearing on AI as `AI Sub-Sectors.md` describes it. Judge it by what it is about, not by whether it says "AI". A sentence about a "Cloud and Data Center segment" belongs even though it never says AI.
   - If it is genuinely borderline, keep it.
 - Remove a passage as a duplicate only if its entire text already appears inside another passage you are keeping.
 
