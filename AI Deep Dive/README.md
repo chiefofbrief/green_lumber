@@ -6,7 +6,7 @@ An in-depth analysis of one company's stock: whether it can deliver a return ove
 - `AI Deep Dive Shared Instructions.md`: the instructions every session follows: its role, the rules, how the answers are written, and the reader script for reading files
 - `Deep Dive Prompts.md`: the five session prompts, in the order they run
 - `AI Data Fetch Prompt.md`: fetches the company's data by running `profile.py`, `numbers.py`, `analyst.py`, `news.py`, `management.py`, `earnings_calls.py` and `sec_filings.py`, then combines their reports into `{TICKER}_data_summary.md`
-- `AI Data Extraction Prompt.md`: builds `{TICKER}_ai_extracts.md` from the company's 10-K, 10-Q, earnings calls, news and profile, with three scripts written into the prompt: one that runs the searches and stages the passages, a reader script, and one that applies the removals
+- `AI Data Extraction Prompt.md`: builds `{TICKER}_ai_extracts.md` from the company's fetched files, with three scripts written into the prompt: one that runs the searches and stages the passages, a reader script, and one that applies the removals
 - `scripts/deep_dive_setup.py`: creates the output file, `{TICKER} AI Deep Dive {MM-DD-YY}.md`, with every header
 
 ## Sessions
