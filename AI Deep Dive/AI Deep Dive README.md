@@ -66,11 +66,11 @@ The seven fetch scripts, run by `AI Data Fetch Prompt.md`:
 Built from those files:
 
 - `{TICKER}_data_summary.md`: the seven reports above combined, each in full: `{TICKER}_profile.md`, `{TICKER}_numbers.md`, `{TICKER}_analyst.md`, `{TICKER}_news.md`, `{TICKER}_management.md`, `{TICKER}_earnings_report.md` and `{TICKER}_filings_report.md`. It does not contain the transcripts or the filing texts.
-- `{TICKER}_ai_extracts.md`: passages copied word for word from the company's fetched files, selected for what they say about AI, growth, risks, investment and funding. It draws on the annual filing and 10-Q, the earnings call transcripts, the news, the profile, the analyst ratings, the management report, the earnings call index and the filings report, but not on `{TICKER}_numbers.md` or the data summary. A script runs 23 searches over those files and collects every match with the text around it. The searches cover:
+- `{TICKER}_ai_extracts.md`: passages copied word for word from the company's fetched files, selected for what they say about AI, growth, risks, investment and funding. It draws on the annual filing and 10-Q, the earnings call transcripts, the news, the profile, the analyst ratings, the management report, the earnings call index and the filings report, but not on `{TICKER}_numbers.md` or the data summary. A script runs 25 searches over those files and collects every match with the text around it. The searches cover:
   - the business and its segments
   - AI exposure, revenue and customers
-  - physical infrastructure: chips, memory, foundry and packaging, networking, CPUs, cooling, power, and data center buildout
-  - digital infrastructure: models and inference, agents, trust and security, protocols, and data and proprietary IP
+  - physical infrastructure, following `AI Sub-Sectors.md`: processors (accelerators and CPUs), wafers and advanced packaging, memory, networking, cooling, racks and servers, power, electrical equipment, and data center buildout
+  - digital infrastructure, following `AI Sub-Sectors.md`: models and inference, data, tools, trust, and runtime
   - physical AI
   - shortages, pricing and backlog
   - AI investments and how they are funded

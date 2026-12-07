@@ -8,7 +8,7 @@ Get the `{TICKER}`. If none is given, ask for one before starting.
 
 ## Context
 
-Read these in full before Step 2, through the reader script below, run as Step 2 describes. If a read stops short, continue until the entire file has been read. Truncation is not allowed.
+Read these in full before Step 2, as set out under Reading files. If a read stops short, continue until the entire file has been read. Truncation is not allowed.
 - `AI Sub-Sectors.md` — The AI sub-sectors: what each covers, where its growth is, and what could hold it back. Use it to judge what counts as AI-related.
 - `AI Deep Dive README.md` — How the deep dive runs. Its 13 questions, under Sessions, are what the analysis of the company needs to answer. Use them as context for what to keep. They are not output sections.
 
@@ -28,8 +28,7 @@ Run the stage script below as a single inline command, with the ticker as the ar
 ### Step 2 — Read the raw file and choose what to remove
 
 Apart from the context above, the raw file is the only file you read in this step.
-- Read the raw file in full, using the reader script below, and only through it. Do not use the Read tool on it, and do not run `head`, `cat`, `tail`, `grep`, or `ls` on it. The reader prints one numbered chunk of a file at a time, and every line carries its real line number.
-- Run it as `python3 - "<path>" <chunk number> <<'PY'`, starting at chunk 1 and continuing in sequence. Each chunk's header says which chunk it is and how many there are in total. Never assume a chunk's contents or skip ahead; read every chunk through the last one, the one marked "end of file." Truncation is not allowed.
+- Read the raw file in full, as set out under Reading files.
 - Note the line numbers to remove as you finish each chunk, and combine them into one list at the end. Do not edit, shorten, or add to any line.
 - Decide what to remove as set out under What to keep and what to remove, below.
 
@@ -71,6 +70,11 @@ Delete the raw file, `{TICKER}_ai_extracts_raw.md`. It is a scratch file, not ou
   - Do not paraphrase, compress, or restate — not even one sentence.
   - Do not add commentary or transitions between passages.
   - Do not write process notes, coverage summaries, self-assessments, or any commentary about the extraction itself into the extracts file — the file contains excerpts and nothing else.
+
+## Reading files
+
+- Read every file through the reader script below: `AI Sub-Sectors.md`, `AI Deep Dive README.md`, and the raw file. Do not use the Read tool, and do not run `head`, `cat`, `tail`, `grep`, or `ls` on any file you read. The reader prints one numbered chunk of a file at a time, and every line carries its real line number.
+- Run it as `python3 - "<path>" <chunk number> <<'PY'`, starting at chunk 1 and continuing in sequence. Each chunk's header says which chunk it is and how many there are in total. Never assume a chunk's contents or skip ahead; read every chunk through the last one, the one marked "end of file." Truncation is not allowed.
 
 ## Scripts
 
@@ -171,7 +175,7 @@ print("Raw file size (bytes):", os.path.getsize(RAW))
 PY
 ```
 
-### Reader script (Step 2)
+### Reader script
 ```bash
 python3 - "<path>" <chunk number> <<'PY'
 import sys
