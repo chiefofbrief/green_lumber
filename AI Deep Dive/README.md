@@ -3,19 +3,27 @@
 An in-depth analysis of one company's stock: whether it can deliver a return over the next one to two years through its position in AI.
 
 ## Files
-- `AI Deep Dive Shared Instructions.md`: what every session reads first: its role, the rules, how the answers are written, and the reader script
+- `AI Deep Dive Shared Instructions.md`: the instructions every session follows: its role, the rules, how the answers are written, and the reader script for reading files
 - `Deep Dive Prompts.md`: the five session prompts, in the order they run
-- `AI Data Fetch Prompt.md`: fetches the company's data by running `profile.py`, `numbers.py`, `analyst.py`, `news.py`, `management.py`, `earnings_calls.py` and `sec_filings.py`, then combines their reports into the data summary
-- `AI Data Extraction Prompt.md`: builds the company's AI extracts from its 10-K, 10-Q, earnings calls, news and profile, with three scripts written into the prompt: one that runs the searches and stages the passages, a reader script, and one that applies the removals
+- `AI Data Fetch Prompt.md`: fetches the company's data by running `profile.py`, `numbers.py`, `analyst.py`, `news.py`, `management.py`, `earnings_calls.py` and `sec_filings.py`, then combines their reports into `{TICKER}_data_summary.md`
+- `AI Data Extraction Prompt.md`: builds `{TICKER}_ai_extracts.md` from the company's 10-K, 10-Q, earnings calls, news and profile, with three scripts written into the prompt: one that runs the searches and stages the passages, a reader script, and one that applies the removals
 - `scripts/deep_dive_setup.py`: creates the output file with every header
 
 ## Sessions
 
-Each session reads the shared instructions first, then its own context: required files in full, and available files only when a figure needs verifying or the required context is incomplete. It answers its questions, then commits and pushes. The questions below are the same, word for word, as in each session's prompt.
+The analysis runs as five sessions, in order. Each one answers its questions in the output file, building on the answers before it.
 
 ### AI role
 
-- Required: `AI Sub-Sectors.md`, the extracts, the data summary
+#### Context
+
+Required:
+- `AI Deep Dive Shared Instructions.md`: the instructions every session follows. Read first.
+- `AI Sub-Sectors.md`: the AI sub-sectors, what each covers, where its growth is, and what could hold it back
+- `{TICKER}_ai_extracts.md`: verbatim passages from the company's 10-K, 10-Q, earnings calls, news and profile, selected for what they say about AI, growth, risks, investment and funding
+- `{TICKER}_data_summary.md`: the company's fetched data: profile, sales growth, key metrics, valuation and price, detailed financials, analyst ratings, news, management, an earnings call index and a filings report
+
+#### Questions
 
 1. What does the company do, and what is its role in AI?
    - What does it make or sell, and who buys it?
@@ -26,8 +34,24 @@ Each session reads the shared instructions first, then its own context: required
 
 ### Growth
 
-- Required: the answer to question 1, `AI Sub-Sectors.md`, the extracts, the data summary; `AI Scenarios.md`, read only after questions 2 and 3 are written
-- Available: the full financial statements
+#### Context
+
+Required:
+- `AI Deep Dive Shared Instructions.md`: the instructions every session follows. Read first.
+- `{TICKER} AI Deep Dive {MM-DD-YY}.md`: the answers to question 1
+- `AI Sub-Sectors.md`: the AI sub-sectors, what each covers, where its growth is, and what could hold it back
+- `{TICKER}_ai_extracts.md`: verbatim passages from the company's 10-K, 10-Q, earnings calls, news and profile, selected for what they say about AI, growth, risks, investment and funding
+- `{TICKER}_data_summary.md`: the company's fetched data: profile, sales growth, key metrics, valuation and price, detailed financials, analyst ratings, news, management, an earnings call index and a filings report
+- `AI Scenarios.md`: a base and a pessimistic scenario for the AI buildout over the next one to two years, and how each sub-sector fares in them
+  - Read only after the answers to questions 2 and 3 are written
+
+Available, read only when a figure needs verifying or the required context is incomplete:
+- The full financial statements, annual and quarterly:
+  - `{TICKER}_inc_a.json` and `{TICKER}_inc_q.json`: income statements
+  - `{TICKER}_bal_a.json` and `{TICKER}_bal_q.json`: balance sheets
+  - `{TICKER}_cf_a.json` and `{TICKER}_cf_q.json`: cash flow statements
+
+#### Questions
 
 2. How fast are sales growing now, and is the pace speeding up or slowing down?
    - What is the annual growth rate, and is it speeding up or slowing down?
@@ -52,8 +76,22 @@ Each session reads the shared instructions first, then its own context: required
 
 ### Financial status
 
-- Required: the answers to questions 1 to 4, `AI Scenarios.md`, the extracts, the data summary
-- Available: the full financial statements
+#### Context
+
+Required:
+- `AI Deep Dive Shared Instructions.md`: the instructions every session follows. Read first.
+- `{TICKER} AI Deep Dive {MM-DD-YY}.md`: the answers to questions 1 to 4
+- `AI Scenarios.md`: a base and a pessimistic scenario for the AI buildout over the next one to two years, and how each sub-sector fares in them
+- `{TICKER}_ai_extracts.md`: verbatim passages from the company's 10-K, 10-Q, earnings calls, news and profile, selected for what they say about AI, growth, risks, investment and funding
+- `{TICKER}_data_summary.md`: the company's fetched data: profile, sales growth, key metrics, valuation and price, detailed financials, analyst ratings, news, management, an earnings call index and a filings report
+
+Available, read only when a figure needs verifying or the required context is incomplete:
+- The full financial statements, annual and quarterly:
+  - `{TICKER}_inc_a.json` and `{TICKER}_inc_q.json`: income statements
+  - `{TICKER}_bal_a.json` and `{TICKER}_bal_q.json`: balance sheets
+  - `{TICKER}_cf_a.json` and `{TICKER}_cf_q.json`: cash flow statements
+
+#### Questions
 
 5. What is the company investing in AI, and what is that investment bringing to the business?
    - What is the company building or buying for AI, such as new capacity, facilities, products, or acquisitions?
@@ -76,8 +114,20 @@ Each session reads the shared instructions first, then its own context: required
 
 ### Valuation
 
-- Required: the answers to questions 1 to 7, the data summary
-- Available: the full financial statements
+#### Context
+
+Required:
+- `AI Deep Dive Shared Instructions.md`: the instructions every session follows. Read first.
+- `{TICKER} AI Deep Dive {MM-DD-YY}.md`: the answers to questions 1 to 7
+- `{TICKER}_data_summary.md`: the company's fetched data: profile, sales growth, key metrics, valuation and price, detailed financials, analyst ratings, news, management, an earnings call index and a filings report
+
+Available, read only when a figure needs verifying or the required context is incomplete:
+- The full financial statements, annual and quarterly:
+  - `{TICKER}_inc_a.json` and `{TICKER}_inc_q.json`: income statements
+  - `{TICKER}_bal_a.json` and `{TICKER}_bal_q.json`: balance sheets
+  - `{TICKER}_cf_a.json` and `{TICKER}_cf_q.json`: cash flow statements
+
+#### Questions
 
 8. Where do the company's valuation and stock price stand now?
    - What is the company's EV/sales, and, where its earnings are meaningful, its P/E?
@@ -94,8 +144,22 @@ Each session reads the shared instructions first, then its own context: required
 
 ### Wrap-up
 
-- Required: the answers to questions 1 to 9, the two most recent earnings call transcripts
-- Available: the extracts, the data summary, the full financial statements
+#### Context
+
+Required:
+- `AI Deep Dive Shared Instructions.md`: the instructions every session follows. Read first.
+- `{TICKER} AI Deep Dive {MM-DD-YY}.md`: the answers to questions 1 to 9
+- `{TICKER}_earnings_{QUARTER}.md`, for each of the two most recent quarters: the full earnings call transcripts, with management's prepared remarks and the analysts' questions and answers
+
+Available, read only when a figure needs verifying or the required context is incomplete:
+- `{TICKER}_ai_extracts.md`: verbatim passages from the company's 10-K, 10-Q, earnings calls, news and profile, selected for what they say about AI, growth, risks, investment and funding
+- `{TICKER}_data_summary.md`: the company's fetched data: profile, sales growth, key metrics, valuation and price, detailed financials, analyst ratings, news, management, an earnings call index and a filings report
+- The full financial statements, annual and quarterly:
+  - `{TICKER}_inc_a.json` and `{TICKER}_inc_q.json`: income statements
+  - `{TICKER}_bal_a.json` and `{TICKER}_bal_q.json`: balance sheets
+  - `{TICKER}_cf_a.json` and `{TICKER}_cf_q.json`: cash flow statements
+
+#### Questions
 
 10. How credible is management's account of the company's AI opportunity?
     - How transparent is management about AI: does it give figures and specifics, and answer analysts' questions directly, or speak in general terms and deflect?
