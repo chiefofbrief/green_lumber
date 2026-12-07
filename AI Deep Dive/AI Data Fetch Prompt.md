@@ -29,3 +29,6 @@ Stop and flag the user if any file is missing, empty, or shows failed or incompl
 
 ### Step 5 — Data Summary
 Combine the seven summary files above into one `{TICKER}_data_summary.md` — one section per script, each copied in full. The full transcripts and filing texts stay on disk for the extraction phase.
+
+### Step 6 — Commit
+Commit everything in `data/companies/{TICKER}/` and push it to the main branch.

@@ -28,7 +28,7 @@ Read `AI Deep Dive/AI Deep Dive Shared Instructions.md` in full first. It holds 
 
 ### Output
 
-The output file already has a header for question 1. Write the answer under it. When you finish, commit and push the output file.
+The output file already has a header for question 1. Write the answer under it. When you finish, commit the output file and push it to the main branch.
 
 ### Common mistakes to avoid
 - Treating thin coverage as evidence against. For a lower-profile company, no AI story in the news is missing information.
@@ -82,7 +82,7 @@ Read this one only after the answers to questions 2 and 3 are written, before yo
 
 ### Output
 
-The output file already has a header for each of questions 2 to 4. Write each answer under its header, in order. When you finish, commit and push the output file.
+The output file already has a header for each of questions 2 to 4. Write each answer under its header, in order. When you finish, commit the output file and push it to the main branch.
 
 ### Considerations
 - Read the level of growth and its change together, not mechanically. High growth that is slowing can still be strong growth. Sharp acceleration from a low level can still be modest growth. The strongest picture is high growth that is also speeding up.
@@ -142,7 +142,7 @@ Read `AI Deep Dive/AI Deep Dive Shared Instructions.md` in full first. It holds 
 
 ### Output
 
-The output file already has a header for each of questions 5 to 7. Write each answer under its header, in order. When you finish, commit and push the output file.
+The output file already has a header for each of questions 5 to 7. Write each answer under its header, in order. When you finish, commit the output file and push it to the main branch.
 
 ### Considerations
 
@@ -212,7 +212,7 @@ Read `AI Deep Dive/AI Deep Dive Shared Instructions.md` in full first. It holds 
 
 ### Output
 
-The output file already has a header for each of questions 8 and 9. Write each answer under its header, in order. When you finish, commit and push the output file.
+The output file already has a header for each of questions 8 and 9. Write each answer under its header, in order. When you finish, commit the output file and push it to the main branch.
 
 ### Considerations
 - EV/sales and P/E show how much investors pay for each dollar of sales and of earnings. EV/sales leads, because every company has it. P/E is blank when earnings are zero or negative, and can be very high when earnings are thin or a company has only just turned profitable, so use it alongside EV/sales where earnings are meaningful. On their own, the multiples only describe the price. What matters is what that price is buying.
@@ -282,7 +282,7 @@ Then write the Summary under its header, for a reader who may read only that par
 - **Valuation.** From questions 8 and 9.
 - **Unresolved items.** From question 13.
 
-When you finish, commit and push the output file.
+When you finish, commit the output file and push it to the main branch.
 
 ### Considerations
 - Read the earlier answers together, not as a checklist. None is a filter on its own, and weakness in one can be outweighed by strength in the others, but without meaningful growth still ahead there is no case. Count each concern once: a margin far above history, for example, may appear in several answers, but it is one concern.

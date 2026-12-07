@@ -278,3 +278,6 @@ PY
 
 ### Step 5 — Clean up
 Delete the raw file `/workspaces/green_lumber/data/companies/{TICKER}/{TICKER}_ai_extracts_raw.md`. It is a scratch file, not output. Do not delete the final extracts file.
+
+### Step 6 — Commit
+Commit the final extracts file and push it to the main branch.

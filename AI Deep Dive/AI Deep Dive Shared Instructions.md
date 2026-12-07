@@ -59,7 +59,7 @@ How to weigh what you read.
 ## Answers
 
 - The output file holds the answers from earlier sessions. Read them before you start, and build on them instead of restating them.
-- Answer your session's questions in order. Write each answer under its question header in the output file before starting the next. Add only your own section, after the last one written, and never change anything written before it.
+- Answer your session's questions in order. Write each answer under its question header in the output file before starting the next. Write only under the headers your session prompt names, and never change anything an earlier session wrote.
 - The sub-questions under each question are the main considerations, not a form to fill line by line.
 - Structure each answer as **Takeaways** followed by **Supporting Data** (the evidence behind them, in the same order).
 - Each answer is about 300–600 words, longer if the company genuinely needs it, written in complete sentences.
