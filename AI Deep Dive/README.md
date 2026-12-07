@@ -239,28 +239,61 @@ The model then reads every passage and removes those that don't help explain how
 
 ## Running a deep dive
 
-To start a deep dive, point a session at this README and give it a ticker. That session becomes the main session. It runs the setup but does no analysis itself.
+### How the sessions work together
 
-Every other step runs in its own new session. For each one, the main session gives the user a short prompt to paste. The short prompt names the prompt to run and the values that prompt needs, for example:
+A deep dive uses one main session and a new session for each other step: the data fetch, the AI extraction, and the five analysis sessions.
 
-> Run the Growth prompt in `AI Deep Dive/Deep Dive Prompts.md` for AVGO. Output file: `analysis/stock analysis/AVGO AI Deep Dive 12-07-26.md`.
+The main session is the session the user points at this README, with a ticker. It does only three things itself:
+- It checks whether the company's data already exists.
+- It runs `deep_dive_setup.py`.
+- It checks each other session's work.
 
-> Run the Wrap-up prompt in `AI Deep Dive/Deep Dive Prompts.md` for AVGO. Output file: `analysis/stock analysis/AVGO AI Deep Dive 12-07-26.md`. Transcripts: `data/companies/AVGO/AVGO_earnings_2026Q3.md` and `data/companies/AVGO/AVGO_earnings_2026Q2.md`.
+It does not run the fetch, the extraction or the analysis.
 
-Every session pushes its work to the main branch. Before giving the next prompt, the main session pulls main and checks that the last session's work is there. If it isn't, it tells the user instead of moving on.
+Each other step goes like this:
+1. The main session gives the user a short prompt for the step.
+2. The user pastes the short prompt into a new session and runs it.
+3. That session pushes its work to the main branch.
+4. The user goes back to the main session and says the step is done.
+5. The main session pulls the main branch and checks that the work is there. If it is, the main session gives the short prompt for the next step. If it is not, the main session tells the user what is missing and does not give the next prompt.
 
-### 1. Data
+### Short prompts
 
-- If `data/companies/{TICKER}/` already has the company's data, report when it was fetched (the Generated date in `{TICKER}_data_summary.md`) and the latest quarter it covers (in `{TICKER}_earnings_report.md`). The user decides whether to reuse it or fetch it again.
-- To fetch it, give the prompt for `AI Data Fetch Prompt.md`. The user approves the peer in that session. Then check that `{TICKER}_data_summary.md` is on main.
-- If the data was fetched, or `{TICKER}_ai_extracts.md` is missing, give the prompt for `AI Data Extraction Prompt.md`. Then check that `{TICKER}_ai_extracts.md` is on main.
+A short prompt tells the new session which prompt to run, for which ticker, and any file names that prompt needs. These are the short prompts, with AVGO as the ticker:
 
-### 2. Setup
+- Fetch:
+  > Run `AI Deep Dive/AI Data Fetch Prompt.md` for AVGO.
+- Extraction:
+  > Run `AI Deep Dive/AI Data Extraction Prompt.md` for AVGO.
+- AI role, Growth, Financial status and Valuation, each with its own session name:
+  > Run the Growth prompt in `AI Deep Dive/Deep Dive Prompts.md` for AVGO. Output file: `analysis/stock analysis/AVGO AI Deep Dive 12-07-26.md`.
+- Wrap-up:
+  > Run the Wrap-up prompt in `AI Deep Dive/Deep Dive Prompts.md` for AVGO. Output file: `analysis/stock analysis/AVGO AI Deep Dive 12-07-26.md`. Transcripts: `data/companies/AVGO/AVGO_earnings_2026Q3.md` and `data/companies/AVGO/AVGO_earnings_2026Q2.md`.
 
-Run `deep_dive_setup.py` with the ticker. It creates the output file with every header and prints its name. Commit the file and push it to main.
+The output file is the file `deep_dive_setup.py` created in Step 4.
 
-### 3. Analysis
+The wrap-up session reads the transcripts of the company's two most recent earnings calls. Their file names contain the quarter, so the wrap-up prompt has two blanks for them, `{TRANSCRIPT_1}` and `{TRANSCRIPT_2}`. The main session fills the blanks by writing the two file names into the wrap-up's short prompt. To get the names, it reads the two quarters listed in `{TICKER}_earnings_report.md`, and the file for each quarter is `{TICKER}_earnings_{QUARTER}.md`.
 
-Give the prompts for the five sessions in `Deep Dive Prompts.md`, in order: AI role, Growth, Financial status, Valuation, Wrap-up. Each short prompt names the ticker and the output file. For the wrap-up, add the two transcript files: the `{TICKER}_earnings_{QUARTER}.md` files for the two quarters listed in `{TICKER}_earnings_report.md`. After each session, check that its answers are under its headers on main.
+### Step 1: Check the data (main session)
 
-The deep dive is done when the wrap-up session has written the Summary and pushed it.
+Look in `data/companies/{TICKER}/`.
+- If the folder has no `{TICKER}_data_summary.md`, go to Step 2.
+- If it has one, tell the user when the data was fetched, which is the Generated date in `{TICKER}_data_summary.md`, and the latest quarter it covers, which is the first quarter listed in `{TICKER}_earnings_report.md`. Ask the user whether to reuse the data or fetch it again. To fetch it again, go to Step 2. To reuse it, go to Step 3 if `{TICKER}_ai_extracts.md` is missing, and to Step 4 if it exists.
+
+### Step 2: Fetch the data (new session)
+
+Give the user the fetch short prompt. In that session, the user approves a peer. When the user says it is done, check that `{TICKER}_data_summary.md` is on the main branch.
+
+### Step 3: Extract the AI passages (new session)
+
+Give the user the extraction short prompt. Always run this step after Step 2. When the user says it is done, check that `{TICKER}_ai_extracts.md` is on the main branch.
+
+### Step 4: Create the output file (main session)
+
+Run `deep_dive_setup.py` with the ticker. It creates the output file with a Summary header and a header for each of the 13 questions, and prints the file's name. Commit the file and push it to the main branch.
+
+### Step 5: Run the analysis (five new sessions)
+
+The five session prompts are in `Deep Dive Prompts.md`. Give the user their short prompts one at a time, in this order: AI role, Growth, Financial status, Valuation, Wrap-up. After each session, check that its answers are on the main branch, under its questions' headers in the output file. After the wrap-up, also check that the Summary is written.
+
+The deep dive is done when the wrap-up session has pushed its answers and the Summary.
