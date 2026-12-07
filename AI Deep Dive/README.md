@@ -185,4 +185,6 @@ Available, read only when a figure needs verifying or the required context is in
 
 ## Output
 
-The analysis is one file, `{TICKER} AI Deep Dive {MM-DD-YY}.md`, saved in `analysis/stock analysis/`, where `{MM-DD-YY}` is the date the deep dive starts. `deep_dive_setup.py` creates it before the first session runs, with a Summary header followed by a header for each of the 13 questions. Each session writes its answers under its questions' headers, and the wrap-up session writes the Summary last.
+The analysis is one file, `{TICKER} AI Deep Dive {MM-DD-YY}.md`, saved in `analysis/stock analysis/`, where `{MM-DD-YY}` is the date the deep dive starts.
+
+`deep_dive_setup.py` creates it before the first session runs, with a Summary header followed by a header for each of the 13 questions. Each session writes its answers under its questions' headers, and the wrap-up session writes the Summary last.
