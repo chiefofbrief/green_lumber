@@ -265,7 +265,7 @@ A short prompt tells the new session which prompt to run, for which ticker, and 
   > Run `AI Deep Dive/AI Data Fetch Prompt.md` for AVGO.
 - Extraction:
   > Run `AI Deep Dive/AI Data Extraction Prompt.md` for AVGO.
-- AI role, Growth, Financial status and Valuation, each with its own session name:
+- AI role, Growth, Financial status and Valuation. Replace Growth with the session's name: AI role, Financial status or Valuation.
   > Run the Growth prompt in `AI Deep Dive/Deep Dive Prompts.md` for AVGO. Output file: `analysis/stock analysis/AVGO AI Deep Dive 12-07-26.md`.
 - Wrap-up:
   > Run the Wrap-up prompt in `AI Deep Dive/Deep Dive Prompts.md` for AVGO. Output file: `analysis/stock analysis/AVGO AI Deep Dive 12-07-26.md`. Transcripts: `data/companies/AVGO/AVGO_earnings_2026Q3.md` and `data/companies/AVGO/AVGO_earnings_2026Q2.md`.
