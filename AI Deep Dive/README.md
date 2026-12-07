@@ -195,7 +195,7 @@ The company's data is in `data/companies/{TICKER}/`. Two prompts build it: `AI D
 
 ### Fetched data
 
-`AI Data Fetch Prompt.md` suggests one peer from the companies listed in the profile, and the user approves it. It then runs the other six scripts, checks that each script's report is complete, stopping if one is missing or incomplete, and combines the seven reports, each in full, into `{TICKER}_data_summary.md`. The transcripts and filing texts are not in the data summary. The financial data, prices, ratings, executives and part of the news come from Financial Modeling Prep (FMP).
+`AI Data Fetch Prompt.md` suggests one peer from the companies listed in the profile, and the user approves it. It then runs the other six scripts and checks that each report is complete, stopping if one is missing or incomplete. It combines the seven reports, each in full, into `{TICKER}_data_summary.md`; the transcripts and filing texts are not in it. The financial data, prices, ratings, executives and part of the news come from Financial Modeling Prep (FMP).
 
 - `profile.py`: FMP `/profile` and `/stock-peers`. Writes `{TICKER}_profile.md`: exchange, sector, industry, country, whether the stock is an ADR, market cap, currency, employees, CEO, IPO date and years public, a description of the business, and suggested peers.
 - `numbers.py`: FMP `income-statement`, `balance-sheet-statement`, `cash-flow-statement`, `revenue-product-segmentation`, `earnings`, `quote` and `historical-price-eod/dividend-adjusted`, for the company and the peer. Writes `{TICKER}_numbers.md`:
