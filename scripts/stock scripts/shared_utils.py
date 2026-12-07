@@ -26,7 +26,10 @@ REQUEST_TIMEOUT = 10
 RETRY_DELAY = 5
 API_CALL_DELAY = 1
 
-OUTPUT_ROOT = "/workspaces/green_lumber/data/companies"
+# data/companies at the repository root, found from this file's place in scripts/stock scripts/,
+# so the scripts save to the repository wherever it is cloned (a Codespace, Claude Code, etc.).
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+OUTPUT_ROOT = os.path.join(REPO_ROOT, "data", "companies")
 
 # ============================================================================
 # DIRECTORY & FILE MANAGEMENT
