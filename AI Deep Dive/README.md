@@ -182,3 +182,20 @@ Available, read only when a figure needs verifying or the required context is in
     - How certain is each key fact and assumption, given the evidence behind it?
     - Which key facts and assumptions are still unclear, and which of those unclear items could a targeted search of the company's filings and transcripts, or a web search, resolve now?
     - Beyond the regular earnings releases, what specific future figure, disclosure, or event would clarify the unclear items that research cannot resolve now, or move the price toward the company's growth?
+
+## Output
+
+The analysis is one file, `{TICKER} AI Deep Dive {MM-DD-YY}.md`, saved in `analysis/stock analysis/`. `{MM-DD-YY}` is the date the deep dive starts.
+
+`deep_dive_setup.py` creates it with every header before the first session runs, in this order:
+- `## Summary`
+- One `##` header for each session, in the order they run: AI role, Growth, Financial status, Valuation, Wrap-up
+- Under each session's header, one `###` header for each of its questions, numbered, with the question's full text
+
+Each session writes its answers under its own question headers, each answer as Takeaways followed by Supporting Data, and never changes what an earlier session wrote. The wrap-up session writes the Summary last, in six parts, each with its own `###` header:
+- Overall: the verdict, from question 11
+- AI role: from question 1
+- Growth: from questions 2 to 4
+- Financial status: from questions 5 to 7
+- Valuation: from questions 8 and 9
+- Unresolved items: from question 13
