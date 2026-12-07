@@ -51,7 +51,7 @@ The seven fetch scripts, run by `AI Data Fetch Prompt.md`:
   - detailed financials, as core figures and computed figures: the last five fiscal years, with the change each year, the last four quarters combined, the five-year average, growth rate and variability; and the last four quarters, with the change each quarter
   - a peer comparison table and the peer's detailed financials
 
-  It also saves everything it fetched as JSON in `raw/`, including the full statements, for the company (`{TICKER}_inc_a.json`, `_inc_q`, `_bal_a`, `_bal_q`, `_cf_a`, `_cf_q`) and for the peer (the same names under the peer's ticker). The statements cover ten fiscal years, the last 20 quarters of the income statement, and the last 8 quarters of the balance sheet and cash flow.
+  It also saves everything it fetched as JSON in `raw/`, including the full statements (income statement, balance sheet and cash flow, annual and quarterly), for the company (`{TICKER}_inc_a.json`, `_inc_q`, `_bal_a`, `_bal_q`, `_cf_a`, `_cf_q`) and for the peer (the same names under the peer's ticker). The statements cover ten fiscal years, the last 20 quarters of the income statement, and the last 8 quarters of the balance sheet and cash flow.
 - `analyst.py`: FMP `/grades-consensus` and `/grades`. Writes `{TICKER}_analyst.md`: how many analysts rate the stock Strong Buy, Buy, Hold, Sell or Strong Sell, the share rating it Sell, the consensus, and the upgrades, downgrades and initiations of the last 90 days.
 - `news.py`: Perigon `/v1/stories/all` and FMP `/news/stock`. Writes `{TICKER}_news.md`: news about the company over the last three months, fetched in 30-day windows so that each month is covered. Perigon stories come with a summary and key points; FMP articles come with their text.
 - `management.py`: FMP `/key-executives` and `/insider-trading/search`. Writes `{TICKER}_management.md`: the IPO date and years public, the executives with their titles and pay, and insiders' open-market purchases and sales over the last six months.
@@ -66,7 +66,20 @@ The seven fetch scripts, run by `AI Data Fetch Prompt.md`:
 Built from those files:
 
 - `{TICKER}_data_summary.md`: the seven reports above combined, each in full: `{TICKER}_profile.md`, `{TICKER}_numbers.md`, `{TICKER}_analyst.md`, `{TICKER}_news.md`, `{TICKER}_management.md`, `{TICKER}_earnings_report.md` and `{TICKER}_filings_report.md`. It does not contain the transcripts or the filing texts.
-- `{TICKER}_ai_extracts.md`: passages copied word for word from the company's fetched files, selected for what they say about AI, growth, risks, investment and funding. It draws on the annual filing and 10-Q, the earnings call transcripts, the news, the profile, the analyst ratings, the management report, the earnings call index and the filings report, but not on `{TICKER}_numbers.md` or the data summary. A script runs 23 searches over those files and collects every match with the text around it. The model then reads every passage and removes those that don't help explain how the company is involved in AI, what drives its growth, what holds it back, or how it invests and pays for it. It also removes exact duplicates. Each passage keeps a tag that names its source file, the searches that found it and the terms that matched.
+- `{TICKER}_ai_extracts.md`: passages copied word for word from the company's fetched files, selected for what they say about AI, growth, risks, investment and funding. It draws on the annual filing and 10-Q, the earnings call transcripts, the news, the profile, the analyst ratings, the management report, the earnings call index and the filings report, but not on `{TICKER}_numbers.md` or the data summary. A script runs 23 searches over those files and collects every match with the text around it. The searches cover:
+  - the business and its segments
+  - AI exposure, revenue and customers
+  - physical infrastructure: chips, memory, foundry and packaging, networking, CPUs, cooling, power, and data center buildout
+  - digital infrastructure: models and inference, agents, trust and security, protocols, and data and proprietary IP
+  - physical AI
+  - shortages, pricing and backlog
+  - AI investments and how they are funded
+  - management's commentary on AI
+  - AI's effect on the financials
+  - growth drivers and outlook
+  - headwinds
+
+  The model then reads every passage and removes those that don't help explain how the company is involved in AI, what drives its growth, what holds it back, or how it invests and pays for it. It also removes exact duplicates. Each passage keeps a tag that names its source file, the searches that found it and the terms that matched.
 
 ### Output file
 
