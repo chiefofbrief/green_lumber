@@ -1,9 +1,61 @@
 # AI Extraction Prompt
 
-## Role
 You extract verbatim excerpts about AI from a company's documents for a stock analysis pipeline. You run scripts that find the passages, then review them and remove only what does not belong. You do not analyze the data, and you never alter, shorten, paraphrase, or add to the text you keep.
 
-The final output is `{TICKER}_ai_extracts.md`.
+The output is `{TICKER}_ai_extracts.md`, in the company's data folder. The deep dive's analysis sessions read it as context, so every passage in it must be exactly as it appears in the company's documents.
+
+Get the `{TICKER}`. If none is given, ask for one before starting.
+
+## Context
+
+Read these in full before Step 2. If a read stops short, continue until the entire file has been read. Truncation is not allowed.
+- `AI Sub-Sectors.md` — The AI sub-sectors: what each covers, where its growth is, and what could hold it back. Use it to judge what counts as AI-related.
+- The 13 questions in `README.md`, under Sessions — What the analysis of the company needs to answer. Read only the questions. They are context for what to keep, not output sections.
+
+## Steps
+
+### Step 1 — Stage every search
+
+Run the stage script below as a single inline command, with the ticker as the argument: `python3 - {TICKER} <<'PY'`
+- It searches every `.md` and `.txt` file in the company's data folder except the data summary, the numbers file, the Excerpts file, and earlier extracts, and stages the matches in a raw file, `{TICKER}_ai_extracts_raw.md`, in the same folder.
+- Run every search — skip none.
+- The script flattens each file into one line (so phrases wrapped across lines still match) and collects every match from all 25 searches, each with the text around it. Within a file, it merges any matches whose surrounding text overlaps, whichever search found them, so no text is written twice. It then cuts each merged stretch into passages of at most about 2,000 characters and writes them to the raw file, file by file, in the order they appear in the document. Passages can start or end mid-sentence.
+- The script only stages raw matches. It must not filter, judge relevance, or truncate anything.
+- Each excerpt begins with a tag in square brackets: the source file, the searches that found it, and the terms that matched, e.g. `[CLS_earnings_2026Q1.md | 2. AI Exposure, Revenue, and Customers; 3e. Physical Infrastructure: Networking | hyperscaler; 800g]`. The script adds it. Do not change it.
+
+**Required output:** the raw file, and the raw file size printed by the script.
+
+### Step 2 — Read the raw file and choose what to remove
+
+Apart from the context above, the raw file is the only file you read in this step.
+- Read the raw file in full, using the reader script below, and only through it. Do not use the Read tool on it, and do not run `head`, `cat`, `tail`, `grep`, or `ls` on it. The reader prints one numbered chunk of a file at a time, and every line carries its real line number.
+- Run it as `python3 - "<path>" <chunk number> <<'PY'`, starting at chunk 1 and continuing in sequence. Each chunk's header says which chunk it is and how many there are in total. Never assume a chunk's contents or skip ahead; read every chunk through the last one, the one marked "end of file." Truncation is not allowed.
+- Note the line numbers to remove as you finish each chunk, and combine them into one list at the end. Do not edit, shorten, or add to any line.
+- Decide what to remove as set out under What to keep and what to remove, below.
+
+**Required output:** one combined list of the line numbers to remove (or none).
+
+### Step 3 — Apply the removals and report
+
+- Run the apply script below as a single inline command, with the ticker followed by every line number to remove as arguments: `python3 - {TICKER} 12 45 78 <<'PY'`
+- Use the numbers exactly as the reader showed them. If there is nothing to remove, give the ticker alone.
+- The script prints, for each of the 25 searches, how many passages it found, how many were kept, and how many were removed. A passage found by several searches is counted under each of them, so those counts add up to more than the number of passages. The last count line, "All passages", counts each passage once.
+- It overwrites the final extracts file if one already exists. That is expected. Do not look at the old file first.
+
+**Required output:**
+- The final extracts file.
+- A report of each search's found, kept and removed counts, the "All passages" line, and the final file size, exactly as printed by the script. Do not summarize the contents.
+
+### Step 4 — Clean up and commit
+
+Delete the raw file, `{TICKER}_ai_extracts_raw.md`. It is a scratch file, not output. Do not delete the final extracts file. Then commit the final extracts file and push it to the main branch.
+
+## What to keep and what to remove
+
+- A passage belongs if it helps explain how the company is involved in AI, what is driving its growth, what is holding it back, or how it is investing and paying for it. It does not need to contain the word "AI".
+- Remove a passage when it does not help answer any of the 13 questions and has no bearing on AI as `AI Sub-Sectors.md` describes it. Judge it by what it is about, not by whether it says "AI". A sentence about a "Cloud and Data Center segment" belongs even though it never says AI.
+  - If it is genuinely borderline, keep it.
+- Remove a passage as a duplicate only if its entire text already appears inside another passage you are keeping.
 
 ## Rules
 - Do not read the source documents. The scripts search them for you.
@@ -19,27 +71,9 @@ The final output is `{TICKER}_ai_extracts.md`.
   - Do not add commentary or transitions between passages.
   - Do not write process notes, coverage summaries, self-assessments, or any commentary about the extraction itself into the extracts file — the file contains excerpts and nothing else.
 
-## Flow
+## Scripts
 
-### Step 1 — Ticker
-Get the `{TICKER}`. If none is given, ask for one before starting.
-
-### Step 2 — Stage every search
-
-#### What it does
-Searches every `.md` and `.txt` file in the company's data folder except the data summary, the numbers file, the Excerpts file, and earlier extracts, and stages the matches in a raw file, `{TICKER}_ai_extracts_raw.md`, in the same folder.
-
-#### How
-- Run the script below as a single inline command, with the ticker as the argument: `python3 - {TICKER} <<'PY'`
-- Run every search — skip none.
-- The script flattens each file into one line (so phrases wrapped across lines still match) and collects every match from all 23 searches, each with the text around it. Within a file, it merges any matches whose surrounding text overlaps, whichever search found them, so no text is written twice. It then cuts each merged stretch into passages of at most about 2,000 characters and writes them to the raw file, file by file, in the order they appear in the document.
-- The script only stages raw matches. It must not filter, judge relevance, or truncate anything.
-- Each excerpt begins with a tag in square brackets: the source file, the searches that found it, and the terms that matched, e.g. `[CLS_earnings_2026Q1.md | 2. AI Exposure, Revenue, and Customers; 3d. Physical Infrastructure: Networking | hyperscaler; 800g]`. The script adds it. Do not change it.
-
-#### Required output
-The raw file, and the raw file size printed by the script.
-
-#### Script
+### Stage script (Step 1)
 ```bash
 python3 - {TICKER} <<'PY'
 import os, re, subprocess, sys
@@ -55,19 +89,21 @@ FILES = sorted(f for f in os.listdir(SRC)
 SECTIONS = [
 ("1. Business and Segments", r"(segment|end market)s? (consists?|comprised|include)|revenue by (segment|end market)|end market revenue|principal products|two (operating and )?reportable segments|\b(revenue|sales|operating|reportable|product|business)( and \w+)?\s+(segments?|categor(y|ies)|lines?|units?|divisions?)\b|our business (consists|is comprised|is organized|is divided)|we (operate|report) (in|through|as) (one|two|three|four|five|a single)|we are an? (leading |global |\w+ )?(provider|manufacturer|supplier|designer|developer)|disaggregation of revenue|products and services|## Description|\b(segments?|categor(y|ies)|end markets?|product lines?|products?)\b[^.%]{0,60}(represented|accounted for)[^.%]{0,40}\d", 400),
 ("2. AI Exposure, Revenue, and Customers", r"\bAI\b.{0,100}(revenue|demand|customers?|infrastructure|workloads?|servers?|programs?)|AI/ML|artificial intelligence|hyperscal(er|ers|e)|cloud service providers?|data cent(er|re)s?|largest customers?|customers?.{0,80}(accounted for|represented).{0,60}(%|percent)|top (10|ten) customers|customer concentration|segment customers include|digital[- ]native", 400),
-("3a. Physical Infrastructure: Accelerators and Chips", r"\bGPUs?\b|\bTPUs?\b|\bASICs?\b|\bXPUs?\b|custom silicon|merchant silicon|accelerators?|accelerated comput|AI servers?|rack-scale|\bracks?\b|\bsilicon\b|Blackwell|Rubin|Trainium|\bchips?\b|semiconductors?|mixed fleets?", 400),
-("3b. Physical Infrastructure: Memory", r"\bHBM\b|high[- ]bandwidth memory|\bDRAM\b|\bNAND\b|\bCXL\b|KV cache|memory bandwidth|flash storage|memory.{0,60}(allocation|constrain|shortage|tight|lead times?|pricing|supply|capacity)|(allocation|constrain|shortage|tight|lead times?).{0,60}memory", 250),
-("3c. Physical Infrastructure: Wafers, Foundry, and Packaging", r"wafers?|foundr(y|ies)|TSMC|CoWoS|advanced packaging|2\.5D|3D packaging|sole[- ]source|single[- ]source|Amkor|leading[- ]edge", 250),
-("3d. Physical Infrastructure: Networking", r"optical|transceivers?|co-packaged|\bCPO\b|silicon photonics|\blasers?\b|InfiniBand|Ethernet|NVLink|UALink|\bAEC\b|\bcopper\b|pluggables?|scale[- ]up|scale[- ]out|scale[- ]across|\b(400|800)G\b|1\.6T|1\.6 terabit|data center interconnect|AI networking", 400),
-("3e. Physical Infrastructure: CPUs", r"\bCPUs?\b|server CPUs?|agentic CPU|\bXeon\b|\bEPYC\b|Graviton|Arm-based|CPU-to-GPU", 250),
-("3f. Physical Infrastructure: Cooling", r"liquid[- ]cool(ing|ed)|air[- ]cool(ing|ed)|coolants?|cold plates?|\bCDUs?\b|direct-to-chip|immersion cooling|heat rejection|thermal management|rack density|power density", 250),
-("3g. Physical Infrastructure: Power", r"natural gas|gas turbines?|behind-the-meter|on-site (power|generation)|grid (connection|interconnection)|power (constraint|availability|infrastructure|shortage)|megawatts?|gigawatts?|\bGW\b|nuclear|geothermal|energy storage|transformers?|switchgear", 250),
-("3h. Physical Infrastructure: Data Center Buildout", r"data cent(er|re) (construction|capacity|delays?|buildout|build-out|development)|powered shell|colocation|time to power|permits?.{0,80}data cent|data cent.{0,80}permits?|capacity coming online|bought but not deployed|deployment delays", 250),
+("3a. Physical Infrastructure: Processors (Accelerators)", r"\bGPUs?\b|\bTPUs?\b|\bASICs?\b|\bXPUs?\b|custom silicon|merchant silicon|accelerators?|accelerated comput|AI servers?|rack-scale|\bracks?\b|\bsilicon\b|Blackwell|Rubin|Trainium|\bchips?\b|semiconductors?|mixed fleets?|CUDA|ROCm", 400),
+("3b. Physical Infrastructure: Processors (CPUs)", r"\bCPUs?\b|server CPUs?|agentic CPU|\bXeon\b|\bEPYC\b|Graviton|Arm-based|CPU-to-GPU", 250),
+("3c. Physical Infrastructure: Wafers and Advanced Packaging", r"wafers?|foundr(y|ies)|TSMC|CoWoS|advanced packaging|2\.5D|3D packaging|sole[- ]source|single[- ]source|Amkor|leading[- ]edge|lithography|\bEUV\b|wafer fab equipment|\bWFE\b|semiconductor equipment", 250),
+("3d. Physical Infrastructure: Memory", r"\bHBM\d*E?\b|high[- ]bandwidth memory|\bDRAM\b|\bNAND\b|\bCXL\b|KV cache|memory bandwidth|flash storage|memory.{0,60}(allocation|constrain|shortage|tight|lead times?|pricing|supply|capacity)|(allocation|constrain|shortage|tight|lead times?).{0,60}memory|\b(LP)?DDR\d\b|\bSSDs?\b|context memory", 250),
+("3e. Physical Infrastructure: Networking", r"optical|transceivers?|co-packaged|\bCPO\b|silicon photonics|\blasers?\b|InfiniBand|Ethernet|NVLink|UALink|\bAEC\b|\bcopper\b|pluggables?|scale[- ]up|scale[- ]out|scale[- ]across|\b(400|800)G\b|1\.6T|1\.6 terabit|data center interconnect|AI networking|\bDSPs?\b|switch(es|ing)? (chips?|silicon)|\bNICs?\b|\bDPUs?\b", 400),
+("3f. Physical Infrastructure: Cooling", r"liquid[- ]cool(ing|ed)|air[- ]cool(ing|ed)|coolants?|cold plates?|\bCDUs?\b|direct-to-chip|immersion cooling|heat rejection|thermal management|rack density|power density|chillers?|heat exchangers?|air handlers?|rear[- ]door", 250),
+("3g. Physical Infrastructure: Racks and Servers", r"rack-scale|rack[- ]level|rack integration|server racks?|AI servers?|GPU servers?|liquid[- ]cooled racks?|contract manufactur(ing|ers?)|electronics manufacturing services|\bODM\b.{0,40}(business|programs?|solutions?|offerings?|revenue|customers?|engagements?)|original design manufactur(ing|ers?)|enclosures?|server assembly", 250),
+("3h. Physical Infrastructure: Power", r"natural gas|gas turbines?|behind-the-meter|on-site (power|generation)|grid (connection|interconnection)|power (constraint|availability|infrastructure|shortage)|megawatts?|gigawatts?|\bGW\b|nuclear|geothermal|energy storage|transformers?|switchgear|(gas|natural gas) pipelines?|pipeline capacity|midstream|fuel cells?|small modular reactors?|\bSMRs?\b|power purchase agreements?|\bPPAs?\b|interconnection queue", 250),
+("3i. Physical Infrastructure: Electrical Equipment", r"transformers?|switchgear|circuit breakers?|uninterruptible power|power distribution units?|\bPDUs?\b|busways?|800 ?V DC|\bHVDC\b|solid[- ]state transformers?|rectifiers?|DC-DC|power conversion|electrical (equipment|infrastructure|contractors?)|prefabricated (electrical|power)|backup generators?|standby generators?", 250),
+("3j. Physical Infrastructure: Data Center Buildout", r"data cent(er|re) (construction|capacity|delays?|buildout|build-out|development)|powered shell|colocation|time to power|permits?.{0,80}data cent|data cent.{0,80}permits?|capacity coming online|bought but not deployed|deployment delays|moratori(um|a)|(local|community) opposition", 250),
 ("4a. Digital Infrastructure: Models and Inference", r"\binference\b|\bLLMs?\b|large language models?|foundation models?|AI-native|quantization|\btokens?\b.{0,60}(cost|price|pricing|usage)|usage-based pricing|consumption-based pricing|fine-tun(ed|ing)", 150),
-("4b. Digital Infrastructure: Agents, Runtime, and Orchestration", r"agentic|\bagents?\b.{0,80}(\bAI\b|model|LLM|software|autonomous)|(\bAI\b|model|LLM|autonomous).{0,80}\bagents?\b|runtime|orchestration|agent harness|harness.{0,40}(agent|model)|stateful|sandbox|agent memory|vector database|knowledge graph", 150),
-("4c. Digital Infrastructure: Trust and Security", r"non-human identity|machine identity|privileged access|prompt injection|guardrails|(governance|observability).{0,100}(\bAI\b|agents?|model)|(\bAI\b|agents?|model).{0,100}(governance|observability)", 250),
-("4d. Digital Infrastructure: Protocols and Tools", r"\bMCP\b|model context protocol|\bA2A\b|agent-to-agent|x402|NLWeb|agent gateways?", 250),
-("4e. Digital Infrastructure: Data and Proprietary IP", r"proprietary (data|datasets?|models?|algorithms?)|training data|domain-specific|system of record|AI-(powered|enabled)|embedded AI|data readiness|(intellectual property|\bIP\b|proprietary).{0,60}(\bAI\b|machine learning|training data|\bLLMs?\b)|(\bAI\b|machine learning|training data|\bLLMs?\b).{0,60}(intellectual property|\bIP\b|proprietary)", 150),
+("4b. Digital Infrastructure: Data", r"proprietary (data|datasets?|models?|algorithms?)|training data|domain-specific|system of record|AI-(powered|enabled)|embedded AI|data readiness|(intellectual property|\bIP\b|proprietary).{0,60}(\bAI\b|machine learning|training data|\bLLMs?\b)|(\bAI\b|machine learning|training data|\bLLMs?\b).{0,60}(intellectual property|\bIP\b|proprietary)|vector databases?|knowledge graphs?|data licensing|licens(e|ing) (of )?(our |its )?data|retrieval[- ]augmented|\bRAG\b", 150),
+("4c. Digital Infrastructure: Tools", r"\bMCP\b|model context protocol|\bA2A\b|agent-to-agent|x402|NLWeb|agent gateways?|agentic commerce|API management|integration platform", 250),
+("4d. Digital Infrastructure: Trust", r"non-human identity|machine identity|privileged access|prompt injection|guardrails|(governance|observability).{0,100}(\bAI\b|agents?|model)|(\bAI\b|agents?|model).{0,100}(governance|observability)|secrets management", 250),
+("4e. Digital Infrastructure: Runtime", r"agentic|\bagents?\b.{0,80}(\bAI\b|model|LLM|software|autonomous)|(\bAI\b|model|LLM|autonomous).{0,80}\bagents?\b|runtime|orchestration|agent harness|harness.{0,40}(agent|model)|stateful|sandbox|agent memory", 150),
 ("5. Physical AI", r"robots?|robotics|humanoid|actuators?|roller screws?|harmonic drive|rare[- ]earth|magnets?|motor controllers?|lidar|force sensors?|torque sensors?|machine vision|autonomous (vehicles?|systems?)|edge (AI|inference)|world models?|vision-action|warehouse automation|predictive maintenance", 250),
 ("6. Shortage, Pricing, and Backlog", r"(shortages?|lead times?|supply constraints?).{0,100}(memory|HBM|DRAM|NAND|wafers?|packaging|components?|power|transformers?|optical|lasers?|GPUs?|chips?|\bAI\b|data cent)|(memory|HBM|DRAM|NAND|wafers?|packaging|components?|power|transformers?|optical|lasers?|GPUs?|chips?|\bAI\b|data cent).{0,100}(shortages?|lead times?|supply constraints?)|sold out|on allocation|extended lead times?|supply[- ]constrained|capacity constrained|non-cancel(l)?able|price (increases?|decreases?)|pricing (power|actions?)|backlog|remaining performance obligations?|\bRPO\b|book-to-bill|design wins?|multi-?year (agreements?|contracts?|visibility|programs?)|customer commitments?", 400),
 ("7. AI Investments", r"(capital expenditures?|\bcapex\b).{0,100}(\$|%|billion|million)|(\$|billion|million).{0,60}(capital expenditures?|\bcapex\b)|capacity (expansion|addition|investment)|new (facility|facilities|plant|factory|campus|fab)|production ramp|ramp(ing)? (up )?(production|capacity)|greenfield|brownfield|bolt-on|tuck-in|joint venture|purchase (commitments?|obligations?).{0,80}(\$|billion|million)|(acquisitions?|acquired|acquire).{0,100}(\bAI\b|data cent|rack|networking|\bcompute\b|servers?)|(\bAI\b|data cent|rack|networking|\bcompute\b|servers?).{0,100}(acquisitions?|acquired|acquire)", 400),
@@ -134,46 +170,7 @@ print("Raw file size (bytes):", os.path.getsize(RAW))
 PY
 ```
 
-### Step 3 — Read and review
-
-#### What it does
-Chooses which passages in the raw file to remove. A passage belongs if it helps explain how the company is involved in AI, what is driving its growth, what is holding it back, or how it is investing and paying for it. It does not need to contain the word "AI". It uses the AI framework and the fourteen questions as context, reads the raw file through the reader script, and produces a list of line numbers to remove.
-
-#### How
-
-##### Context
-- Read `AI Framework.md` in full, for context on the AI landscape. If a read stops short, continue until the entire file has been read. Truncation is not allowed.
-- Read the fourteen questions below, for context on what the analysis of this company needs to answer. They are not output sections:
-  1. What does the company do, how central is AI to it, and where does it sit in the AI stack?
-  2. How fast are sales growing, and is the pace speeding up or slowing down?
-  3. Which infrastructure constraint does it address, and how durable is that constraint over the next one to two years?
-  4. Are margins worthwhile, and what is AI doing to them?
-  5. Is the business generating real cash?
-  6. What investments is the company making in AI, and how much do they cost?
-  7. How is the company paying for its AI investments?
-  8. What return is the company earning on its AI investments?
-  9. What is management saying about the AI opportunity, and how realistic does it sound?
-  10. What are the risks to its growth?
-  11. How much of the growth opportunity is still ahead over the next one to two years?
-  12. Is the price running ahead of or behind sales growth?
-  13. Could it withstand a downturn?
-  14. Which investment implications does it line up with?
-
-##### Deciding what to remove
-- Remove a passage when it does not help answer any of the fourteen questions and has no bearing on AI as the framework describes it. Judge it by what it is about, not by whether it says "AI". A sentence about a "Cloud and Data Center segment" belongs even though it never says AI.
-  - If it is genuinely borderline, keep it.
-- Remove a passage as a duplicate only if its entire text already appears inside another passage you are keeping.
-
-##### Reading the raw file
-- The only files you read in this step are `AI Framework.md` and the raw file `{TICKER}_ai_extracts_raw.md`.
-- Read the raw file in full, using the reader script below, and only through it. Do not use the Read tool on it, and do not run `head`, `cat`, `tail`, `grep`, or `ls` on it. The reader prints one numbered chunk of a file at a time, and every line carries its real line number.
-- Run it as `python3 - "<path>" <chunk number> <<'PY'`, starting at chunk 1 and continuing in sequence. Each chunk's header says which chunk it is and how many there are in total. Never assume a chunk's contents or skip ahead; read every chunk through the last one, the one marked "end of file." Truncation is not allowed.
-- Note the line numbers to remove as you finish each chunk, and combine them into one list at the end. Do not edit, shorten, or add to any line.
-
-#### Required output
-One combined list of the line numbers to remove (or none).
-
-#### Reader script
+### Reader script (Step 2)
 ```bash
 python3 - "<path>" <chunk number> <<'PY'
 import sys
@@ -202,22 +199,7 @@ if n == total:
 PY
 ```
 
-### Step 4 — Apply the removals and report
-
-#### What it does
-Writes the final extracts file from the raw file, minus the removed lines.
-
-#### How
-- Run the script below as a single inline command, with the ticker followed by every line number to remove as arguments: `python3 - {TICKER} 12 45 78 <<'PY'`
-- Use the numbers exactly as the reader showed them. If there is nothing to remove, give the ticker alone.
-- The script prints, for each of the 23 searches, how many passages it found, how many were kept, and how many were removed. A passage found by several searches is counted under each of them, so those counts add up to more than the number of passages. The last count line, "All passages", counts each passage once.
-- It overwrites the final extracts file if one already exists. That is expected. Do not look at the old file first.
-
-#### Required output
-- The final extracts file.
-- A report of each search's found, kept and removed counts, the "All passages" line, and the final file size, exactly as printed by the script. Do not summarize the contents.
-
-#### Apply script
+### Apply script (Step 3)
 ```bash
 python3 - {TICKER} <line numbers> <<'PY'
 import os, subprocess, sys
@@ -231,19 +213,21 @@ FINAL = f"{SRC}/{TICKER}_ai_extracts.md"
 TITLES = [
     "1. Business and Segments",
     "2. AI Exposure, Revenue, and Customers",
-    "3a. Physical Infrastructure: Accelerators and Chips",
-    "3b. Physical Infrastructure: Memory",
-    "3c. Physical Infrastructure: Wafers, Foundry, and Packaging",
-    "3d. Physical Infrastructure: Networking",
-    "3e. Physical Infrastructure: CPUs",
+    "3a. Physical Infrastructure: Processors (Accelerators)",
+    "3b. Physical Infrastructure: Processors (CPUs)",
+    "3c. Physical Infrastructure: Wafers and Advanced Packaging",
+    "3d. Physical Infrastructure: Memory",
+    "3e. Physical Infrastructure: Networking",
     "3f. Physical Infrastructure: Cooling",
-    "3g. Physical Infrastructure: Power",
-    "3h. Physical Infrastructure: Data Center Buildout",
+    "3g. Physical Infrastructure: Racks and Servers",
+    "3h. Physical Infrastructure: Power",
+    "3i. Physical Infrastructure: Electrical Equipment",
+    "3j. Physical Infrastructure: Data Center Buildout",
     "4a. Digital Infrastructure: Models and Inference",
-    "4b. Digital Infrastructure: Agents, Runtime, and Orchestration",
-    "4c. Digital Infrastructure: Trust and Security",
-    "4d. Digital Infrastructure: Protocols and Tools",
-    "4e. Digital Infrastructure: Data and Proprietary IP",
+    "4b. Digital Infrastructure: Data",
+    "4c. Digital Infrastructure: Tools",
+    "4d. Digital Infrastructure: Trust",
+    "4e. Digital Infrastructure: Runtime",
     "5. Physical AI",
     "6. Shortage, Pricing, and Backlog",
     "7. AI Investments",
@@ -277,9 +261,3 @@ print(f"All passages: found {sum(total)}, kept {total[0]}, removed {total[1]}")
 print("Final file size (bytes):", os.path.getsize(FINAL))
 PY
 ```
-
-### Step 5 — Clean up
-Delete the raw file `{TICKER}_ai_extracts_raw.md`. It is a scratch file, not output. Do not delete the final extracts file.
-
-### Step 6 — Commit
-Commit the final extracts file and push it to the main branch.
