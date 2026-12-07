@@ -14,7 +14,7 @@ Everything revolves around growth. Financial status is whether the growth is sus
 
 ## Context
 
-Required context is set by section; where a file is needed only at one question, the section says so. Files listed as available are not required, and the agent may read them when it needs to verify something or the required context is incomplete. The agent reads each required file in full, and reads only its required context: no searches while answering. Where the required context leaves a gap, the agent flags it. Question 13 collects the gaps, and a follow-up step at the end runs targeted searches for those items only, with a cap.
+Required context is set by section; where a file is needed only at one question, the section says so. Files listed as available are not required, and the agent may read them when it needs to verify something or the required context is incomplete. The agent reads each required file in full, and reads only its required context: no searches while answering. Where the required context leaves a gap, the agent flags it. Question 13 collects the gaps and says how a targeted search could resolve them; any follow-up is ad hoc, outside the sessions.
 
 - **AI role (question 1):** `AI Sub-Sectors.md`, `{TICKER}_ai_extracts.md`, `{TICKER}_data_summary.md`.
 - **Growth (questions 2–4):** `AI Sub-Sectors.md`, `{TICKER}_ai_extracts.md`, `{TICKER}_data_summary.md`. `AI Scenarios.md` is read only on reaching question 4, after questions 2 and 3 are written, so the pessimistic scenario does not color the upside.
@@ -119,17 +119,16 @@ Every section after the first also reads the answers already written in the outp
 13. How certain is this analysis, and what would make it clearer?
     - What are the key facts and assumptions this analysis rests on?
     - How certain is each key fact and assumption, given the evidence behind it?
-    - Which key facts and assumptions are still unclear, and which of those unclear items could a targeted search of the company's filings and transcripts, or a web search, resolve now?
+    - Which key facts and assumptions are still unclear, and which of those unclear items could a targeted search of the company's filings and transcripts, or a web search, resolve now, and how: which file or terms to search, or which document to find?
     - Beyond the regular earnings releases, what specific future figure, disclosure, or event would clarify the unclear items that research cannot resolve now, or move the price toward the company's growth?
 
 ## Open items
 
 Set aside while drafting `AI Deep Dive/`, to come back to once the other pieces are final.
 
-- **Searches beyond the required context (grep).** None while answering for now; the Next steps plan handles gaps.
+- **Searches beyond the required context (grep).** None while answering; question 13 names the gaps and how to search for them, and any follow-up is ad hoc.
 - **Extraction prompt greps.** Could be revised from the sub-sectors vocabulary or the new questions.
 - **Extraction prompt fixes, after the README.** Step 3 gives the old fourteen questions as context instead of the thirteen, and reads `AI Framework.md` rather than `AI Sub-Sectors.md`. Its paths start with `/workspaces/green_lumber/`.
-- **Next steps section.** The README's Output section names its header, at the end of the output file. Still to decide: what goes in it and who writes it. `deep_dive_setup.py` creates its header.
 - **README.** Holds the full process for the user to read, and all the questions, grouped by the session they belong to (they are also in each session prompt). Pointing a session at it to run a deep dive makes that the main session: it checks the data, runs a setup script that creates the output file with every header, commits, and gives each prompt to paste.
 - **Section name for common mistakes.** "Common mistakes to avoid" for now. Revisit once all prompts are drafted: if some prompts need positive guidance too, "Guidance" may fit better.
 - **Session prompt frame.** Every session prompt follows the same sections: the opening (what the session answers, and where the answers go), Context (the shared instructions first, then Required, then Available), Question(s), Output (write under the headers, then commit and push), Considerations where the prompt needs them, and Common mistakes to avoid where it needs them. Considerations explain how to read something; mistakes correct a bias the model has.

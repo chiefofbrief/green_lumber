@@ -180,14 +180,14 @@ Available, read only when a figure needs verifying or the required context is in
 13. How certain is this analysis, and what would make it clearer?
     - What are the key facts and assumptions this analysis rests on?
     - How certain is each key fact and assumption, given the evidence behind it?
-    - Which key facts and assumptions are still unclear, and which of those unclear items could a targeted search of the company's filings and transcripts, or a web search, resolve now?
+    - Which key facts and assumptions are still unclear, and which of those unclear items could a targeted search of the company's filings and transcripts, or a web search, resolve now, and how: which file or terms to search, or which document to find?
     - Beyond the regular earnings releases, what specific future figure, disclosure, or event would clarify the unclear items that research cannot resolve now, or move the price toward the company's growth?
 
 ## Output
 
 The analysis is one file, `{TICKER} AI Deep Dive {MM-DD-YY}.md`, saved in `analysis/stock analysis/`, where `{MM-DD-YY}` is the date the deep dive starts.
 
-`deep_dive_setup.py` creates it before the first session runs, with a Summary header, a header for each of the 13 questions, and a Next steps header at the end. Each session writes its answers under its questions' headers, and the wrap-up session writes the Summary last.
+`deep_dive_setup.py` creates it before the first session runs, with a Summary header followed by a header for each of the 13 questions. Each session writes its answers under its questions' headers, and the wrap-up session writes the Summary last.
 
 ## Data sources
 

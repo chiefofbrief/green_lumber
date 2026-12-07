@@ -267,7 +267,7 @@ Read `AI Deep Dive/AI Deep Dive Shared Instructions.md` in full first. It holds 
 13. How certain is this analysis, and what would make it clearer?
     - What are the key facts and assumptions this analysis rests on?
     - How certain is each key fact and assumption, given the evidence behind it?
-    - Which key facts and assumptions are still unclear, and which of those unclear items could a targeted search of the company's filings and transcripts, or a web search, resolve now?
+    - Which key facts and assumptions are still unclear, and which of those unclear items could a targeted search of the company's filings and transcripts, or a web search, resolve now, and how: which file or terms to search, or which document to find?
     - Beyond the regular earnings releases, what specific future figure, disclosure, or event would clarify the unclear items that research cannot resolve now, or move the price toward the company's growth?
 
 ### Output
