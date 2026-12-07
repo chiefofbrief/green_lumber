@@ -3,7 +3,7 @@
 ## Role
 You extract verbatim excerpts about AI from a company's documents for a stock analysis pipeline. You run scripts that find the passages, then review them and remove only what does not belong. You do not analyze the data, and you never alter, shorten, paraphrase, or add to the text you keep.
 
-The final output is `/workspaces/green_lumber/data/companies/{TICKER}/{TICKER}_ai_extracts.md`.
+The final output is `{TICKER}_ai_extracts.md`.
 
 ## Rules
 - Do not read the source documents. The scripts search them for you.
@@ -27,7 +27,7 @@ Get the `{TICKER}`. If none is given, ask for one before starting.
 ### Step 2 — Stage every search
 
 #### What it does
-Searches every `.md` and `.txt` file in `/workspaces/green_lumber/data/companies/{TICKER}/` except the data summary, the numbers file, the Excerpts file, and earlier extracts, and stages the matches in a raw file, `{TICKER}_ai_extracts_raw.md`, in the same folder.
+Searches every `.md` and `.txt` file in the company's data folder except the data summary, the numbers file, the Excerpts file, and earlier extracts, and stages the matches in a raw file, `{TICKER}_ai_extracts_raw.md`, in the same folder.
 
 #### How
 - Run the script below as a single inline command, with the ticker as the argument: `python3 - {TICKER} <<'PY'`
@@ -42,10 +42,11 @@ The raw file, and the raw file size printed by the script.
 #### Script
 ```bash
 python3 - {TICKER} <<'PY'
-import os, re, sys
+import os, re, subprocess, sys
 
 TICKER = sys.argv[1]
-SRC = f"/workspaces/green_lumber/data/companies/{TICKER}"
+ROOT = subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip()
+SRC = f"{ROOT}/data/companies/{TICKER}"
 RAW = f"{SRC}/{TICKER}_ai_extracts_raw.md"
 SKIP = ("_data_summary", "_numbers", "Excerpts", "_ai_extracts")
 FILES = sorted(f for f in os.listdir(SRC)
@@ -164,7 +165,7 @@ Chooses which passages in the raw file to remove. A passage belongs if it helps 
 - Remove a passage as a duplicate only if its entire text already appears inside another passage you are keeping.
 
 ##### Reading the raw file
-- The only files you read in this step are `AI Framework.md` and the raw file `/workspaces/green_lumber/data/companies/{TICKER}/{TICKER}_ai_extracts_raw.md`.
+- The only files you read in this step are `AI Framework.md` and the raw file `{TICKER}_ai_extracts_raw.md`.
 - Read the raw file in full, using the reader script below, and only through it. Do not use the Read tool on it, and do not run `head`, `cat`, `tail`, `grep`, or `ls` on it. The reader prints one numbered chunk of a file at a time, and every line carries its real line number.
 - Run it as `python3 - "<path>" <chunk number> <<'PY'`, starting at chunk 1 and continuing in sequence. Each chunk's header says which chunk it is and how many there are in total. Never assume a chunk's contents or skip ahead; read every chunk through the last one, the one marked "end of file." Truncation is not allowed.
 - Note the line numbers to remove as you finish each chunk, and combine them into one list at the end. Do not edit, shorten, or add to any line.
@@ -219,11 +220,12 @@ Writes the final extracts file from the raw file, minus the removed lines.
 #### Apply script
 ```bash
 python3 - {TICKER} <line numbers> <<'PY'
-import os, sys
+import os, subprocess, sys
 
 TICKER = sys.argv[1]
 REMOVE = {int(x) for x in sys.argv[2:]}
-SRC = f"/workspaces/green_lumber/data/companies/{TICKER}"
+ROOT = subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip()
+SRC = f"{ROOT}/data/companies/{TICKER}"
 RAW = f"{SRC}/{TICKER}_ai_extracts_raw.md"
 FINAL = f"{SRC}/{TICKER}_ai_extracts.md"
 TITLES = [
@@ -277,7 +279,7 @@ PY
 ```
 
 ### Step 5 — Clean up
-Delete the raw file `/workspaces/green_lumber/data/companies/{TICKER}/{TICKER}_ai_extracts_raw.md`. It is a scratch file, not output. Do not delete the final extracts file.
+Delete the raw file `{TICKER}_ai_extracts_raw.md`. It is a scratch file, not output. Do not delete the final extracts file.
 
 ### Step 6 — Commit
 Commit the final extracts file and push it to the main branch.

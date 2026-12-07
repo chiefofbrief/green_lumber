@@ -6,13 +6,13 @@ An in-depth analysis of one company's stock: whether it can deliver a return ove
 
 A deep dive runs as one main session, the session pointed at this README with a ticker, and a new session for each other step. The main session does no analysis itself. Everything the deep dive uses is described under Components below.
 
-1. **Data.** The main session checks whether `data/companies/{TICKER}/` already has the company's data. If it does, it tells the user when the data was fetched and the latest quarter it covers, and the user decides whether to reuse it or fetch it again. To fetch it, `AI Data Fetch Prompt.md` runs in its own session, and then `AI Data Extraction Prompt.md` runs in another.
+1. **Data.** The main session checks whether the company's data already exists. If it does, it tells the user when the data was fetched and the latest quarter it covers, and the user decides whether to reuse it or fetch it again. To fetch it, `AI Data Fetch Prompt.md` runs in its own session, and then `AI Data Extraction Prompt.md` runs in another.
 2. **Setup.** The main session runs `deep_dive_setup.py`, which creates the output file, and pushes the file to the main branch.
 3. **Analysis.** The five session prompts in `Deep Dive Prompts.md` run in order, each in its own session: AI role, Growth, Financial status, Valuation, Wrap-up.
 
 For each step that runs in its own session, the main session gives the user a short prompt to paste into a new session, for example:
 
-> Run the Growth prompt in `AI Deep Dive/Deep Dive Prompts.md` for AVGO. Output file: `analysis/stock analysis/AVGO AI Deep Dive 12-07-26.md`.
+> Run the Growth prompt in `Deep Dive Prompts.md` for AVGO. Output file: `AVGO AI Deep Dive 12-07-26.md`.
 
 The wrap-up's short prompt also gives the file names of the two transcripts, for the two quarters listed in `{TICKER}_earnings_report.md`.
 
@@ -29,7 +29,7 @@ Every session pushes its work to the main branch. Before giving the next short p
 
 ### Setup script
 
-- `scripts/deep_dive_setup.py`: creates the output file with a Summary header followed by a header for each of the 13 questions, taken from `Deep Dive Prompts.md`. It stops without writing anything if the file already exists.
+- `deep_dive_setup.py`: creates the output file with a Summary header followed by a header for each of the 13 questions, taken from `Deep Dive Prompts.md`. It stops without writing anything if the file already exists.
 
 ### Context files
 
@@ -51,7 +51,7 @@ The seven fetch scripts, run by `AI Data Fetch Prompt.md`:
   - detailed financials, as core figures and computed figures: the last five fiscal years, with the change each year, the last four quarters combined, the five-year average, growth rate and variability; and the last four quarters, with the change each quarter
   - a peer comparison table and the peer's detailed financials
 
-  It also saves everything it fetched as JSON in `raw/`, including the full statements (income statement, balance sheet and cash flow, annual and quarterly), for the company (`{TICKER}_inc_a.json`, `_inc_q`, `_bal_a`, `_bal_q`, `_cf_a`, `_cf_q`) and for the peer (the same names under the peer's ticker). The statements cover ten fiscal years, the last 20 quarters of the income statement, and the last 8 quarters of the balance sheet and cash flow.
+  It also saves everything it fetched as JSON, including the full statements (income statement, balance sheet and cash flow, annual and quarterly), for the company (`{TICKER}_inc_a.json`, `_inc_q`, `_bal_a`, `_bal_q`, `_cf_a`, `_cf_q`) and for the peer (the same names under the peer's ticker). The statements cover ten fiscal years, the last 20 quarters of the income statement, and the last 8 quarters of the balance sheet and cash flow.
 - `analyst.py`: FMP `/grades-consensus` and `/grades`. Writes `{TICKER}_analyst.md`: how many analysts rate the stock Strong Buy, Buy, Hold, Sell or Strong Sell, the share rating it Sell, the consensus, and the upgrades, downgrades and initiations of the last 90 days.
 - `news.py`: Perigon `/v1/stories/all` and FMP `/news/stock`. Writes `{TICKER}_news.md`: news about the company over the last three months, fetched in 30-day windows so that each month is covered. Perigon stories come with a summary and key points; FMP articles come with their text.
 - `management.py`: FMP `/key-executives` and `/insider-trading/search`. Writes `{TICKER}_management.md`: the IPO date and years public, the executives with their titles and pay, and insiders' open-market purchases and sales over the last six months.

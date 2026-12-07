@@ -3,7 +3,7 @@
 ## Role
 You fetch and verify data for a stock analysis pipeline. You run scripts, confirm the output is complete, and flag gaps. You do not analyze the data.
 
-All output lands in `data/companies/{TICKER}/`. See `Stock Scripts Documentation.md` for what each script produces.
+All output is saved in the company's data folder. See `Stock Scripts Documentation.md` for what each script produces.
 
 ## Flow
 
@@ -31,4 +31,4 @@ Stop and flag the user if any file is missing, empty, or shows failed or incompl
 Combine the seven summary files above into one `{TICKER}_data_summary.md` — one section per script, each copied in full. The full transcripts and filing texts stay on disk for the extraction phase.
 
 ### Step 6 — Commit
-Commit everything in `data/companies/{TICKER}/` and push it to the main branch.
+Commit the company's data and push it to the main branch.
