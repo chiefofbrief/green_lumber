@@ -236,3 +236,31 @@ A script runs 23 searches over those files and collects every match with the tex
 - headwinds
 
 The model then reads every passage and removes those that don't help explain how the company is involved in AI, what drives its growth, what holds it back, or how it invests and pays for it. It also removes exact duplicates. Each passage keeps a tag that names its source file, the searches that found it and the terms that matched.
+
+## Running a deep dive
+
+To start a deep dive, point a session at this README and give it a ticker. That session becomes the main session. It runs the setup but does no analysis itself.
+
+Every other step runs in its own new session. For each one, the main session gives the user a short prompt to paste. The short prompt names the prompt to run and the values that prompt needs, for example:
+
+> Run the Growth prompt in `AI Deep Dive/Deep Dive Prompts.md` for AVGO. Output file: `analysis/stock analysis/AVGO AI Deep Dive 12-07-26.md`.
+
+> Run the Wrap-up prompt in `AI Deep Dive/Deep Dive Prompts.md` for AVGO. Output file: `analysis/stock analysis/AVGO AI Deep Dive 12-07-26.md`. Transcripts: `data/companies/AVGO/AVGO_earnings_2026Q3.md` and `data/companies/AVGO/AVGO_earnings_2026Q2.md`.
+
+Every session pushes its work to the main branch. Before giving the next prompt, the main session pulls main and checks that the last session's work is there. If it isn't, it tells the user instead of moving on.
+
+### 1. Data
+
+- If `data/companies/{TICKER}/` already has the company's data, report when it was fetched (the Generated date in `{TICKER}_data_summary.md`) and the latest quarter it covers (in `{TICKER}_earnings_report.md`). The user decides whether to reuse it or fetch it again.
+- To fetch it, give the prompt for `AI Data Fetch Prompt.md`. The user approves the peer in that session. Then check that `{TICKER}_data_summary.md` is on main.
+- If the data was fetched, or `{TICKER}_ai_extracts.md` is missing, give the prompt for `AI Data Extraction Prompt.md`. Then check that `{TICKER}_ai_extracts.md` is on main.
+
+### 2. Setup
+
+Run `deep_dive_setup.py` with the ticker. It creates the output file with every header and prints its name. Commit the file and push it to main.
+
+### 3. Analysis
+
+Give the prompts for the five sessions in `Deep Dive Prompts.md`, in order: AI role, Growth, Financial status, Valuation, Wrap-up. Each short prompt names the ticker and the output file. For the wrap-up, add the two transcript files: the `{TICKER}_earnings_{QUARTER}.md` files for the two quarters listed in `{TICKER}_earnings_report.md`. After each session, check that its answers are under its headers on main.
+
+The deep dive is done when the wrap-up session has written the Summary and pushed it.
