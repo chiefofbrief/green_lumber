@@ -14,7 +14,7 @@ Read `AI Deep Dive Shared Instructions.md` in full first. It holds the instructi
 
 **Required.** Then read each of these in full, through the reader script:
 - `AI Sub-Sectors.md` — The AI sub-sectors: what each covers and the kinds of companies in it, where its growth is, and what could hold it back. Use it to place the company in its sub-sectors. It is context, not data about the company.
-- `{TICKER}_ai_extracts.md` — Verbatim passages from the company’s 10-K, 10-Q, earnings calls, news, and profile, selected for what they say about AI, growth, risks, investment, and funding. Each passage is one line that begins with a tag in square brackets naming its source file. Passages can start or end mid-sentence. This is a selection, not the full documents.
+- `{TICKER}_ai_extracts.md` — Verbatim passages from the company’s fetched files, selected for what they say about AI, growth, risks, investment, and funding. Each passage is one line that begins with a tag in square brackets naming its source file. Passages can start or end mid-sentence. This is a selection, not the full documents.
 - `{TICKER}_data_summary.md` — The company’s fetched data: profile, numbers (sales growth and acceleration, key metrics, valuation and 24-month price, detailed annual and quarterly financials, peer comparison), analyst ratings, news, management and insider trading, an earnings call index, and a filings report. It does not contain the full earnings call transcripts or filing texts.
 
 ### Question
@@ -48,7 +48,7 @@ Read `AI Deep Dive Shared Instructions.md` in full first. It holds the instructi
 **Required.** Then read each of these in full, through the reader script:
 - `{OUTPUT_FILE}` — The answer to question 1, on what the company does and its role in AI. Build on it instead of restating it.
 - `AI Sub-Sectors.md` — The AI sub-sectors: what each covers and the kinds of companies in it, where its growth is (Upside), and what could hold it back (How the downsides apply, and any downside specific to it). It is context, not data about the company.
-- `{TICKER}_ai_extracts.md` — Verbatim passages from the company’s 10-K, 10-Q, earnings calls, news, and profile, selected for what they say about AI, growth, risks, investment, and funding. Each passage is one line that begins with a tag in square brackets naming its source file. Passages can start or end mid-sentence. This is a selection, not the full documents.
+- `{TICKER}_ai_extracts.md` — Verbatim passages from the company’s fetched files, selected for what they say about AI, growth, risks, investment, and funding. Each passage is one line that begins with a tag in square brackets naming its source file. Passages can start or end mid-sentence. This is a selection, not the full documents.
 - `{TICKER}_data_summary.md` — The company’s fetched data: profile, numbers (sales growth and acceleration, key metrics, valuation and 24-month price, detailed annual and quarterly financials, peer comparison), analyst ratings, news, management and insider trading, an earnings call index, and a filings report. It does not contain the full earnings call transcripts or filing texts.
 
 Read this one only after the answers to questions 2 and 3 are written, before you start question 4, so the pessimistic scenario does not color the upside:
@@ -113,7 +113,7 @@ Read `AI Deep Dive Shared Instructions.md` in full first. It holds the instructi
 **Required.** Then read each of these in full, through the reader script:
 - `{OUTPUT_FILE}` — The answers to questions 1 to 4, on the company’s role in AI and its growth. Build on them instead of restating them.
 - `AI Scenarios.md` — Two scenarios for the AI buildout over the next one to two years, base and pessimistic: what each assumes, how each sub-sector is likely to fare in it, and the considerations for judging a company in each. It is context, not data about the company.
-- `{TICKER}_ai_extracts.md` — Verbatim passages from the company’s 10-K, 10-Q, earnings calls, news, and profile, selected for what they say about AI, growth, risks, investment, and funding. Each passage is one line that begins with a tag in square brackets naming its source file. Passages can start or end mid-sentence. This is a selection, not the full documents.
+- `{TICKER}_ai_extracts.md` — Verbatim passages from the company’s fetched files, selected for what they say about AI, growth, risks, investment, and funding. Each passage is one line that begins with a tag in square brackets naming its source file. Passages can start or end mid-sentence. This is a selection, not the full documents.
 - `{TICKER}_data_summary.md` — The company’s fetched data: profile, numbers (sales growth and acceleration, key metrics, valuation and 24-month price, detailed annual and quarterly financials, peer comparison), analyst ratings, news, management and insider trading, an earnings call index, and a filings report. It does not contain the full earnings call transcripts or filing texts.
 
 **Available.** You do not have to read these. Read one, in full through the reader script, only when a figure needs verifying or the required context is incomplete:
@@ -242,7 +242,7 @@ Read `AI Deep Dive Shared Instructions.md` in full first. It holds the instructi
 - `{TRANSCRIPT_1}` and `{TRANSCRIPT_2}` — The full transcripts of the company's two most recent earnings calls: management's prepared remarks, and the analysts' questions with management's answers.
 
 **Available.** You do not have to read these. Read one, in full through the reader script, only when a figure needs verifying or the required context is incomplete:
-- `{TICKER}_ai_extracts.md` — Verbatim passages from the company's 10-K, 10-Q, earnings calls, news, and profile, selected for what they say about AI, growth, risks, investment, and funding. Each passage is one line that begins with a tag in square brackets naming its source file. Passages can start or end mid-sentence. This is a selection, not the full documents.
+- `{TICKER}_ai_extracts.md` — Verbatim passages from the company's fetched files, selected for what they say about AI, growth, risks, investment, and funding. Each passage is one line that begins with a tag in square brackets naming its source file. Passages can start or end mid-sentence. This is a selection, not the full documents.
 - `{TICKER}_data_summary.md` — The company's fetched data: profile, numbers (sales growth and acceleration, key metrics, valuation and 24-month price, detailed annual and quarterly financials, peer comparison), analyst ratings, news, management and insider trading, an earnings call index, and a filings report. It does not contain the full earnings call transcripts or filing texts.
 - The full financial statements, annual and quarterly: `{TICKER}_inc_a.json`, `{TICKER}_inc_q.json`, `{TICKER}_bal_a.json`, `{TICKER}_bal_q.json`, `{TICKER}_cf_a.json`, `{TICKER}_cf_q.json`.
 
