@@ -152,7 +152,7 @@ Fetched by `watchlist_numbers.py`, using the fetch in the stock script `numbers.
 - `quote-short`
   - Exchange rates, to convert sales, net income, debt and cash to USD
 - Calculated from the above, in USD
-  - EV/sales, market cap plus total debt minus cash, divided by trailing sales
+  - EV/sales, market cap plus total debt minus cash and short-term investments, divided by trailing sales
   - P/E, market cap divided by trailing net income
   - Distance from the 52-week high
 

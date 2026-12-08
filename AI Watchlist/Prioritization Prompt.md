@@ -24,7 +24,7 @@ The agreed list goes in the Deep dive priorities section of `AI Watchlist/Watchl
 - Holding concentration against a company. A small company growing fast usually depends on one product or a few customers; that is how it grows. It is a risk the price should compensate for, not a reason to hold it back.
 - Excluding a company for stock pay alone. Stock pay is a real cost to set against the growth; it decides a call only when it overwhelms free cash flow and the growth does not cover it.
 - Excluding a company for acquisitions alone. An acquired business's revenue counts; acquisitions matter only for estimating the organic growth rate from here.
-- Judging a multiple without regard to the kind of business. Software usually trades at higher multiples than hardware or construction, so a multiple that is high for one can be ordinary for the other.
+- Judging a multiple without regard to the kind of business. A multiple that is high for one kind can be ordinary for another. Software, for example, often trades at higher multiples than hardware or construction.
 
 ### Rules
 - Judge each company on its own reads while going through the batches; compare companies only when suggesting the priority list.

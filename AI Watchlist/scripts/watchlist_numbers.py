@@ -244,7 +244,7 @@ def write(sym, f):
          "", "## Valuation", "",
          "| Figure | Value | Definition |", "|---|---|---|",
          f"| Price | {price} | Latest quote |",
-         f"| EV/sales | {evs} | (Market cap + total debt - cash) / sales TTM, in USD |",
+         f"| EV/sales | {evs} | (Market cap + total debt - cash and short-term investments) / sales TTM, in USD |",
          f"| P/E | {pe} | Market cap / net income TTM, in USD (blank when net income is zero or negative) |",
          f"| 1-yr price change | {chg} | From stock-price-change |",
          f"| vs 52-week high | {pct(f.get('vs_high'))} | Price vs the 52-week high |",

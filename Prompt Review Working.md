@@ -5,7 +5,8 @@ Comparing the watchlist's prompts with the deep dive's, one read at a time, and 
 ## Where things stand (read this first)
 
 - **Piece 1 (Overall case and wrap-up) is done** and applied, with the earlier items 1 to 15 and item 9. Record: "Applied (record)" below.
-- **Piece 2 (Financial status): all agreed changes applied and tested** on the branch (record: "Piece 2 record" below), including the metrics and guidance comparison the user asked for (cash runway added; other deep dive metrics left out with reasons). **The user approved all piece 2 changes; piece 2 is complete. Next: piece 3, Valuation.**
+- **Piece 2 (Financial status): all agreed changes applied and tested** on the branch (record: "Piece 2 record" below), including the metrics and guidance comparison the user asked for (cash runway added; other deep dive metrics left out with reasons). **The user approved all piece 2 changes; piece 2 is complete.**
+- **Piece 3 (Valuation): approved edits applied** (record: "Piece 3 record" below). Remaining: the user asked what else, if anything, would make the valuation more reliable; that review is next. Piece 4 also takes the margins-sentence alignment noted below.
 - **Nothing is on main.** The branch is `claude/blissful-pascal-z15w4b`. Push to main (`git push origin HEAD:main`) only when the user says so.
 - **`Prompt Edits Before and After.md`** shows every change on the branch against main, file by file, for the user's final review. Regenerate it after further changes (compare each file on `origin/main` with the branch). Delete it and this doc when the review is done.
 - **Open items:** see Held and Notes for the later pieces.
@@ -406,10 +407,19 @@ All tested on real data. Watchlist = `Refresh Prompts.md` and its scripts; deep 
    - `Prompt Edits Before and After.md` regenerated to include items 7 and 8.
 9. **Left out of the watchlist, with reasons:** OCF / Net Income (raise under P/E in piece 3), interest coverage (Debt / OCF and net cash cover it), ROIC (a deep dive question).
 
+## Piece 3 record (Valuation), applied on the branch
+
+Lessons from this piece (the user's feedback): test every candidate against "is the read misleading or weaker without it?" before drafting; respect the prompt's weighting (EV/sales leads, P/E is secondary); one idea per sentence; check what the user actually said before drafting anything with a history; copying the other workflow's approved wording is often the right answer, not all-or-nothing.
+
+1. **Kind-of-business mistake** (watchlist Valuation Common mistakes, and `Prioritization Prompt.md`): now uses the deep dive's approved wording after the mistake line: "Judging a multiple without regard to the kind of business. A multiple that is high for one kind can be ordinary for another. Software, for example, often trades at higher multiples than hardware or construction." The deep dive bullet is unchanged (it is the version the user approved earlier). Resolves held item 11.
+2. **Watchlist P/E sentence** copied from the deep dive: "P/E is the market cap over the last four quarters' reported (GAAP) net income, both in US dollars, so acquisition costs or one-off charges can push it up." The watchlist keeps one P/E (GAAP); adjusted P/E needs earnings data it doesn't fetch.
+3. **OCF / Net Income:** a sub-bullet under the deep dive's P/E bullet only, as nuance within P/E: "OCF / Net Income in the detailed financials checks the earnings behind GAAP P/E. Below 0.8, earnings run well ahead of cash, so the P/E looks cheaper than the business is; above 1.1, costs that use no cash, such as depreciation, may be holding earnings down, so it looks more expensive." Left out of the watchlist: the Valuation read isn't misleading without it, and it would give a secondary figure too much weight.
+4. **The margins point, two-way, same core in both** (watchlist step "Then check whether today's margins make the multiples misleading."; deep dive consideration with "The gross margin’s Δ vs Trough in Key Metrics"): margins far from their usual level can mislead either way; what the figure measures; the five-year low may itself be abnormally low or high, so check the ten years of statements. "A low P/E may mean the market is already pricing that fall" was dropped as a separate, one-way idea. Resolves held item 2.
+5. **EV/sales label:** `watchlist_numbers.py` definition and `AI Watchlist README.md` now say "minus cash and short-term investments", matching the calculation. Wording only; the archived first-run section is left as it was.
+
 ## Held
 
-- **Item 2, watchlist Valuation.** The watchlist's Valuation margins paragraph has no "treat a large gap as a possible sign, not proof" sentence to anchor the statements check. Settle it in piece 3, together with the margins point.
-- **Item 11, deep dive part.** The deep dive's Valuation consideration ("Multiples differ by the kind of business, so a multiple that is high for one kind can be ordinary for another. Software, for example, often trades at higher multiples than hardware or construction.") should match the watchlist wording ("Software usually trades at higher multiples than hardware or construction, so a multiple that is high for one can be ordinary for the other."). The exact consideration wording isn't drafted yet; settle it in piece 3.
+- **Margins sentence in Current growth and Financial status (both workflows):** those stay one-directional on purpose, but their "unusually low or high" check is worded differently from the new Valuation text. Settle in piece 4.
 
 ## Decided against
 
@@ -418,7 +428,8 @@ All tested on real data. Watchlist = `Refresh Prompts.md` and its scripts; deep 
 - **An edge that's hard to copy, in watchlist AI Role:** the data is too thin to judge a moat without guessing.
 - **Plain English for a reader with little finance background, in the watchlist reads:** the user said no.
 - **Opening with "No single figure answers it alone", in the deep dive's Financial status and Valuation:** not needed.
-- **Rewriting the margins bullets as I drafted them:** rejected as long and confusing. The margins point is redone in piece 3.
+- **Rewriting the margins bullets as I drafted them:** rejected as long and confusing. The margins point was redone in piece 3.
+- **OCF / net income in the watchlist** (a Valuation column and step): the read isn't misleading without it (piece 3).
 
 ## Pieces
 
@@ -426,7 +437,7 @@ Each piece compares one read with its counterpart and covers only the difference
 
 1. **Done (items 13 and 14).** Overall case and the deep dive wrap-up.
 2. **Done: Financial status and Financial status.** See "Piece 2 record".
-3. **Valuation and Valuation,** including the margins point (the same core in both, worded concisely; in the deep dive a consideration, in the watchlist a step), item 2 for Valuation, and item 11's deep dive wording.
+3. **Valuation and Valuation: approved edits applied.** See "Piece 3 record". Final review of what else would make the valuation more reliable is in progress.
 4. **Growth and Current growth plus Potential growth.**
 5. **AI role and AI Role.**
 6. **Whether the watchlist needs its own shared instructions,** decided last, once the pieces show what every read has in common.
@@ -438,12 +449,9 @@ Each piece compares one read with its counterpart and covers only the difference
   - **Only the deep dive has:** the two earnings call transcripts; the filings searched in depth (25 searches over the full texts, against the watchlist's four: own sub-sectors, customer concentration, shortage/pricing/backlog, AI investments); Perigon news on top of FMP's; analyst ratings; executives and insider trading; a peer's figures; the 8-K report; adjusted P/E; 24 months of prices; and more computed figures (ROIC, debt to sales and others).
   - **Only the watchlist computes:** a 1-year price change. (EV/sales and GAAP P/E are now in USD in both.)
 - **Wording that should match where the idea is the same.** The user wants the wording literally the same unless a difference is necessary. Resolved in piece 2: Debt / OCF when OCF is negative, the currency notes, cash and short-term investments. Still to resolve:
-  - one P/E against two (piece 3; the deep dive's GAAP P/E is now computed the watchlist's way)
-  - the margins point (piece 3)
   - thin coverage: the deep dive's AI role and Growth sessions use the short version; align them with the long version used in the verdict prompts
 
   For each, decide whether to align the wording only, or the data too.
 - **Customer-deposits test: done** (see Piece 2 record, item 1).
-- **For piece 3:** OCF / Net Income (inflated earnings make P/E look cheap); the deep dive's two P/Es against the watchlist's one.
 - **Background knowledge.** The deep dive's Shared Instructions say to keep the "(background knowledge)" marking when using an earlier answer. In the watchlist only the Overall case says so; Potential growth and Valuation, which also build on earlier reads, don't. Decide in piece 6.
 - **The wrap-up doesn't redo the analysis.** It combines the earlier answers into the verdict, the same job as the Overall case, which is why both now carry the same guards against skewing the verdict.
