@@ -25,7 +25,7 @@ Every session pushes its work to the main branch. Before giving the next short p
 - `AI Deep Dive Shared Instructions.md`: the instructions every session follows: its role, the rules, how the answers are written, and the reader script for reading files
 - `Deep Dive Prompts.md`: the five session prompts, in the order they run. Each holds its session's context, questions, output and considerations. They use the placeholders `{TICKER}` and `{OUTPUT_FILE}`, and the wrap-up prompt also uses `{TRANSCRIPT_1}` and `{TRANSCRIPT_2}`, for the two transcripts.
 - `AI Data Fetch Prompt.md`: runs the seven fetch scripts, starting with `profile.py`, from whose suggested peers the user approves one before the others run. It checks that each report is complete and combines the reports into `{TICKER}_data_summary.md`. The scripts and what they write are under Company data.
-- `AI Data Extraction Prompt.md`: builds `{TICKER}_ai_extracts.md` from the company's fetched files, with three scripts written into the prompt: one that runs the searches and stages the passages, a reader script, and one that applies the removals
+- `AI Data Extraction Prompt.md`: builds `{TICKER}_ai_extracts.md` from the company's fetched files, with three scripts written into the prompt: one that runs the searches and stages the passages, a reader script, and one that applies the removals. It uses the questions under Sessions to decide which passages to keep.
 
 ### Setup script
 

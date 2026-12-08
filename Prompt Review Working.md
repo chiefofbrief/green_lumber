@@ -7,7 +7,7 @@ Comparing the watchlist's prompts with the deep dive's, one read at a time, and 
 - **Piece 1 (Overall case and wrap-up) is done** and applied, with the earlier items 1 to 15 and item 9. Record: "Applied (record)" below.
 - **Piece 2 (Financial status): all agreed changes applied and tested** on the branch (record: "Piece 2 record" below), including the metrics and guidance comparison the user asked for (cash runway added; other deep dive metrics left out with reasons). **The user approved all piece 2 changes; piece 2 is complete.**
 - **Piece 3 (Valuation): approved edits applied** (record: "Piece 3 record" below). The reliability review found two more items (6 and 7), both applied. **The user confirmed piece 3 is complete.**
-- **Piece 4 (Growth) is complete** (record: "Piece 4 record" below). **Piece 5 (AI role) is complete** (record below). **Piece 6 (shared instructions) is complete** (record below). **Next: piece 7, a holistic, thorough, line-by-line review of `AI Watchlist README.md` and `AI Deep Dive README.md`** against the final prompts, scripts and shared instructions: anything stale, missing, inconsistent or unclear. Same way of working: findings and recommendations first, drafts only after the user agrees, one item at a time if the user asks.
+- **Piece 4 (Growth) is complete** (record: "Piece 4 record" below). **Piece 5 (AI role) is complete** (record below). **Piece 6 (shared instructions) is complete** (record below). **Piece 7 (README review) is complete** (record below). Next: the user reviews the tracker; push to main only when told; then delete this doc and the tracker.
 - **Nothing is on main.** The branch is `claude/blissful-pascal-z15w4b`. Push to main (`git push origin HEAD:main`) only when the user says so.
 - **`Prompt Edits Before and After.md`** shows every change on the branch against main, file by file, for the user's final review. Regenerate it after further changes (compare each file on `origin/main` with the branch). Delete it and this doc when the review is done.
 - **Open items:** see Held and Notes for the later pieces.
@@ -484,3 +484,25 @@ Each piece compares one read with its counterpart and covers only the difference
 - **Customer-deposits test: done** (see Piece 2 record, item 1).
 - **Background knowledge.** The deep dive's Shared Instructions say to keep the "(background knowledge)" marking when using an earlier answer. In the watchlist only the Overall case says so; Potential growth, Valuation and the Prioritization prompt, which also build on earlier reads, don't. Earlier reads are not background knowledge themselves; the point is only to carry a marking over. Being decided in piece 6.
 - **The wrap-up doesn't redo the analysis.** It combines the earlier answers into the verdict, the same job as the Overall case, which is why both now carry the same guards against skewing the verdict.
+
+## Piece 7 record (README review)
+
+**The test for a README (the user's rule):** it documents every component, where it fits and what it does, so that a model starting from scratch can run a task. It is not a list of every instruction. Name files only; use a path only where two files share a name. Anything below the root can move.
+
+**Applied, `AI Watchlist README.md`:**
+1. Sub-sectors inputs add "Filing passages (filings)".
+2. Current growth: built also from "the full financial statements when a figure needs explaining".
+3. Financial status question now uses the prompt's wording: "Can the company keep funding its own growth from the cash its business generates, in good times and in a downturn?"
+4. Context files: "draw on", not "drew on".
+5. Start step names the data files each fetch script writes: `SYMBOL_numbers.md`, `SYMBOL_figures.json`, `SYMBOL_statements.json`, `SYMBOL_news.md`, `SYMBOL_filings.md`.
+6. Run commands give the script name and arguments only, without the folder.
+7. Shortlist prompts are named without `prompts/`.
+8. The archive is no longer mentioned: the Files line and the whole "Archived fields (first run, November 2026)" section are removed. The `archive/` folder and its files stay: they are the user's reference files from the first run.
+
+**Applied, `AI Deep Dive README.md`:**
+1. "It also removes duplicates." (was "exact duplicates").
+2. The statements' location is given in full, `data/companies/{TICKER}/raw/`: the one shared-name case, since a company's statement files also appear in other companies' folders when it was fetched as a peer.
+3. The output file's folder is no longer named.
+4. The extraction prompt's Components entry adds: "It uses the questions under Sessions to decide which passages to keep."
+
+**Dropped:** current sub-sectors as an input (it's an instruction); the incomplete-segment note (too detailed); filing searches using the pre-refresh sub-sectors (rarely matters); the `watchlist_filings.py` docstring wording; the deep dive's script documentation and API keys (too descriptive); the `raw/` and stock-script folder notes (paths). Current holdings in `Watchlist.md` are ignored completely.
