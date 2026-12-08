@@ -54,7 +54,7 @@ SPEC = {
                         "Gross margin vs 5-yr low", "Revenue by segment", "Statements file"], ["Current growth"]),
     "Potential growth": (["Sub-sectors", "AI Role", "Current growth", "Sales TTM", "Market cap", "Filings file"],
                          ["Potential growth"]),
-    "Financial status": (["OCF margin (TTM)", "FCF margin (TTM)", "Capex (% of sales, TTM)", "SBC (% of sales, TTM)",
+    "Financial status": (["OCF margin (TTM)", "FCF margin (TTM)", "Capex (% of sales, TTM)", "CapEx / D&A", "SBC (% of sales, TTM)",
                           "FCF margin (last 5 FY)", "Share count change (YoY)", "Debt / OCF", "Net debt or net cash",
                           "Gross margin vs 5-yr low", "Filings file", "Statements file"], ["Financial status"]),
     "Valuation": (["EV/sales", "P/E", "1-yr price change", "vs 52-week high", "Gross margin vs 5-yr low",

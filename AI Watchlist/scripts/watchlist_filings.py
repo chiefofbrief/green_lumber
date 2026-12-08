@@ -17,7 +17,8 @@ Searches:
     Shortlist prompt for racks and electrical, which the extraction patterns lack;
   - customer concentration;
   - shortage, pricing and backlog (extraction search 6);
-  - AI investments (extraction search 7).
+  - AI investments (extraction search 7);
+  - customer deposits and advance payments (the deep dive's terms from extraction search 8).
 Context around each match is half the extraction prompt's window, widened to whole sentences.
 
 EDGAR fetching uses the existing script (scripts/stock scripts/sec_filings.py), unchanged.
@@ -58,6 +59,7 @@ S = {
     "Data and proprietary IP": (r"proprietary (data|datasets?|models?|algorithms?)|training data|domain-specific|system of record|AI-(powered|enabled)|embedded AI|data readiness|(intellectual property|\bIP\b|proprietary).{0,60}(\bAI\b|machine learning|training data|\bLLMs?\b)|(\bAI\b|machine learning|training data|\bLLMs?\b).{0,60}(intellectual property|\bIP\b|proprietary)", 150),
     "Customer concentration": (r"customers?.{0,80}(accounted for|represented).{0,60}(%|percent)|top (10|ten) customers|customer concentration|largest customers?", 250),
     "Shortage, pricing and backlog": (r"(shortages?|lead times?|supply constraints?).{0,100}(memory|HBM|DRAM|NAND|wafers?|packaging|components?|power|transformers?|optical|lasers?|GPUs?|chips?|\bAI\b|data cent)|(memory|HBM|DRAM|NAND|wafers?|packaging|components?|power|transformers?|optical|lasers?|GPUs?|chips?|\bAI\b|data cent).{0,100}(shortages?|lead times?|supply constraints?)|sold out|on allocation|extended lead times?|supply[- ]constrained|capacity constrained|non-cancel(l)?able|price (increases?|decreases?)|pricing (power|actions?)|backlog|remaining performance obligations?|\bRPO\b|book-to-bill|design wins?|multi-?year (agreements?|contracts?|visibility|programs?)|customer commitments?", 400),
+    "Customer deposits": (r"customer (cash )?deposits|customer advances?|advances? from customers|advance payments?", 250),
     "AI investments": (r"(capital expenditures?|\bcapex\b).{0,100}(\$|%|billion|million)|(\$|billion|million).{0,60}(capital expenditures?|\bcapex\b)|capacity (expansion|addition|investment)|new (facility|facilities|plant|factory|campus|fab)|production ramp|ramp(ing)? (up )?(production|capacity)|greenfield|brownfield|bolt-on|tuck-in|joint venture|purchase (commitments?|obligations?).{0,80}(\$|billion|million)|(acquisitions?|acquired|acquire).{0,100}(\bAI\b|data cent|rack|networking|\bcompute\b|servers?)|(\bAI\b|data cent|rack|networking|\bcompute\b|servers?).{0,100}(acquisitions?|acquired|acquire)", 400),
 }
 
@@ -75,7 +77,7 @@ SUBSECTOR_SEARCHES = {
     "tools": ["Protocols and tools"],
     "data": ["Data and proprietary IP"],
 }
-ALWAYS = ["Customer concentration", "Shortage, pricing and backlog", "AI investments"]
+ALWAYS = ["Customer concentration", "Shortage, pricing and backlog", "AI investments", "Customer deposits"]
 
 
 def subsectors(sym):

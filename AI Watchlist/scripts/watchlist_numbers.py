@@ -116,8 +116,9 @@ def figures(sym, raw, profile, change):
         fcf = s([c for _, c in rows], "freeCashFlow")
         sbc = s([c for _, c in rows], "stockBasedCompensation")
         capex = s([c for _, c in rows], "capitalExpenditure")
+        da = s([c for _, c in rows], "depreciationAndAmortization")
         f.update(ocf=ocf, ocf_m=div(ocf, r), fcf_m=div(fcf, r), capex_m=div(abs(capex), r),
-                 sbc_m=div(sbc, r) if sbc else None)
+                 sbc_m=div(sbc, r) if sbc else None, capex_da=div(abs(capex), da) if da else None)
     if bal:
         b = bal[0]
         debt = sf(b.get("totalDebt"))
@@ -214,6 +215,7 @@ def write(sym, f):
          f"| OCF margin (TTM) | {pct(f.get('ocf_m'))} | Operating cash flow / sales |",
          f"| FCF margin (TTM) | {pct(f.get('fcf_m'))} | Free cash flow (OCF minus capital spending) / sales |",
          f"| Capex (% of sales, TTM) | {pct(f.get('capex_m'))} | Capital spending / sales |",
+         f"| CapEx / D&A | {pct(f.get('capex_da'))} | Capital spending / depreciation and amortization, TTM (150% means 1.5x) |",
          f"| SBC (% of sales, TTM) | {pct(f.get('sbc_m'))} | Stock-based compensation / sales (dash where not broken out) |",
          f"| FCF margin (last 5 FY) | {hist} | Free cash flow / sales, each fiscal year |",
          f"| Share count change (YoY) | {sc} | Basic weighted shares, latest period vs a year earlier |",

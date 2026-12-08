@@ -63,6 +63,7 @@ Can the company sustain its growth from the cash its business generates, in good
 - Raw data
   - OCF margin and FCF margin (figures)
   - Capex as % of sales (figures)
+  - CapEx / D&A (figures)
   - SBC as % of sales (figures)
   - FCF margin for each of the last five fiscal years (figures)
   - Share count change (figures)
@@ -131,6 +132,7 @@ Fetched by `watchlist_numbers.py`, using the fetch in the stock script `numbers.
   - OCF margin, operating cash flow over sales
   - FCF margin, free cash flow over sales
   - Capex as % of sales, capital expenditure over sales
+  - CapEx / D&A, capital expenditure over depreciation and amortization
   - SBC as % of sales, stock-based compensation over sales
   - FCF margin for each of the last five fiscal years
   - Share count change, basic weighted shares in the latest quarter against the same quarter a year earlier
@@ -165,6 +167,7 @@ Fetched by `watchlist_filings.py`, using the EDGAR fetch in the stock script `se
   - Customer concentration
   - Shortage, pricing and backlog
   - AI investments
+  - Customer deposits and advance payments
 - Each passage is labeled with the filing it came from and the searches that found it
 - Each passage is widened to whole sentences
 
