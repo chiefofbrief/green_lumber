@@ -518,6 +518,8 @@ def build_bundle(ticker, raw):
         "gaap_pe": gaap_pe(raw["inc_q"], price),
         "adj_pe": adj_pe(raw.get("earn"), price),
         "sm_label": (ttm or {}).get("sm_src", "S&M"),
+        "currency": (sorted([x for x in (raw["inc_q"] or []) if x.get("date")], key=lambda x: x["date"],
+                            reverse=True) or [{}])[0].get("reportedCurrency"),
     }
 
 # ============================================================================
@@ -533,8 +535,12 @@ def f_pct_abs(v, dec=1):
 def f_pp(v):
     return f"{v*100:+.1f}pp" if v is not None else "-"
 
-def f_b(v):
-    return f"${v/1e9:,.2f}B" if v is not None else "-"
+def f_b(v, cur=None):
+    """An amount in billions. Statement amounts are in the reporting currency: "$" for US dollars,
+    otherwise the currency code (e.g. 1.23B TWD)."""
+    if v is None:
+        return "-"
+    return f"${v/1e9:,.2f}B" if cur in (None, "USD") else f"{v/1e9:,.2f}B {cur}"
 
 def f_x(v):
     return f"{v:.2f}x" if v is not None else "-"
@@ -557,6 +563,7 @@ def cell(val, fmt, div_by=1):
 def detail_table(bundle):
     """Full annual (with deltas/TTM/avg/CAGR/CV) + quarterly tables."""
     sm = bundle["sm_label"]
+    cur = bundle.get("currency")
     # Core figures: the reported amounts and the two margins. Computed figures: ratios and
     # figures derived from the core ones. Each group is its own table.
     core_rows = [
@@ -596,6 +603,10 @@ def detail_table(bundle):
         ("Goodwill / Sales", "goodwill_to_sales", "{:.1%}", 1),
         ("ROIC", "roic", "{:.1%}", 1),
     ]
+    # Statement amounts are in the reporting currency: show its code instead of "$" when it is not USD.
+    if cur and cur != "USD":
+        relabel = lambda rows: [(l.replace("($B)", f"(B {cur})"), k, f.replace("$", ""), d) for l, k, f, d in rows]
+        core_rows, computed_rows = relabel(core_rows), relabel(computed_rows)
 
     ann, ttm = bundle["ann"], bundle["ttm"]
     dates = list(bundle["ann_labels"])
@@ -676,7 +687,7 @@ def full_report(bundle):
     # --- 1. Sales ---
     md.append("## 1. Sales")
     md.append("")
-    md.append(f"**TTM Sales:** {f_b(ttm.get('revenue'))}  |  **TTM YoY Growth:** {f_pct(bundle['ttm_yoy'])}")
+    md.append(f"**TTM Sales:** {f_b(ttm.get('revenue'), bundle.get('currency'))}  |  **TTM YoY Growth:** {f_pct(bundle['ttm_yoy'])}")
     md.append("")
     md.append("**Annual acceleration.** *Growth = trailing 12 months (sum of the last 4 quarters) "
               "vs the prior TTM. Accel = the pp change in that growth rate vs the year before "
@@ -704,7 +715,7 @@ def full_report(bundle):
         md.append(f"| Segment | FY{fy} Revenue | % of Total | {prior_hdr} | YoY |")
         md.append("|---|---|---|---|---|")
         for name, val, p, pv, yoy in bundle["segs"]:
-            md.append(f"| {name} | {f_b(val)} | {f_pct_abs(p)} | {f_b(pv)} | {f_pct(yoy)} |")
+            md.append(f"| {name} | {f_b(val, bundle.get('currency'))} | {f_pct_abs(p)} | {f_b(pv, bundle.get('currency'))} | {f_pct(yoy)} |")
         md.append("")
         cov = bundle.get("seg_cov")
         if cov is not None and cov < 0.9:
@@ -770,7 +781,7 @@ def peer_comparison(bundles):
           "|---|" + "---|" * len(bundles)]
     def ttm(b, k): return (b["ttm"] or {}).get(k)
     rows = [
-        ("TTM Sales", lambda b: f_b(ttm(b, "revenue"))),
+        ("TTM Sales", lambda b: f_b(ttm(b, "revenue"), b.get("currency"))),
         ("TTM Sales Growth", lambda b: f_pct(b["ttm_yoy"])),
         ("Gross Margin", lambda b: f_pct_abs(ttm(b, "gross_margin"))),
         ("FCF / Sales", lambda b: f_pct_abs(ttm(b, "fcf_to_sales"))),
