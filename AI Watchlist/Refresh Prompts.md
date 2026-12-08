@@ -1,10 +1,12 @@
 # AI Watchlist Refresh Prompts
 
-The prompts for refreshing a company's reads, in the order they run; `AI Watchlist README.md` says which prompts to run for each kind of refresh. Every read is written into the company's row in that read's table in `AI Watchlist/scratch/`, with paragraphs separated by `<br><br>`; never edit `Full Profiles.md` directly.
+The prompts for refreshing a company's reads, in the order they run; `AI Watchlist README.md` says which prompts to run for each kind of refresh. Every read follows `AI Watchlist Shared Instructions.md`, which also says how each read is written into its table.
 
 ---
 
 ## News
+
+Read `AI Watchlist Shared Instructions.md` in full first. It holds the rules for every read, including the reader script.
 
 For each row in `AI Watchlist/scratch/News.md`, read the company's news file, `AI Watchlist/scratch/{SYMBOL}_news.md`, in full, and write two reads into its row:
 - **News AI:** what the company is actually doing in AI and what it is known for in AI, according to the news: products, customers, deals, AI-related revenue or demand. If there are no AI stories or headlines, say so plainly.
@@ -18,13 +20,13 @@ For each read:
 - Describe only what the news says, and attribute it ("Q3 coverage reported...", "William Blair said...", "headlines frame it as..."). Do not state facts about the company in your own voice, and do not add inferences or conclusions the news does not make.
 - Cite concrete evidence from the file: figures, named products or customers, dates.
 - Flag thin coverage (few articles). Thin coverage is missing information, not evidence against the company.
-- Write in complete sentences.
 - Do not judge whether the company belongs on the watchlist.
-- Do not use the `|` character in a cell.
 
 ---
 
 ## AI Role
+
+Read `AI Watchlist Shared Instructions.md` in full first. It holds the rules for every read, including the reader script.
 
 Before the first company of a session, read `AI Sub-Sectors.md` (repository root) in full. It describes the twelve sub-sectors and the kinds of companies in each.
 
@@ -38,14 +40,13 @@ For each row in `AI Watchlist/scratch/AI Role.md`, read its Current sub-sectors,
 
 ### Rules
 - The reads should be primarily based on the source data/inputs. Your knowledge can be incorporated, or even dispute the source data, where it adds value, but it must be labeled as '(background knowledge)'.
-- Where the inputs are thin or conflict, say so.
-- Write in complete sentences.
 - Do not assess growth, valuation or whether the company belongs on the watchlist.
-- Do not use the `|` character in a cell.
 
 ---
 
 ## Current growth
+
+Read `AI Watchlist Shared Instructions.md` in full first. It holds the rules for every read, including the reader script.
 
 **Current growth** is how fast sales are growing now, and whether the pace is speeding up or slowing down. It is the starting point and an indicator of what comes next, but a company growing fast now may not keep doing it.
 
@@ -79,15 +80,13 @@ Write **Current growth** into the company's row in `AI Watchlist/scratch/Current
 ### Rules
 - The reads should be primarily based on the source data/inputs. Your knowledge can be incorporated, or even dispute the source data, where it adds value, but it must be labeled as '(background knowledge)'.
 - Interpreting what the figures show together is wanted, such as whether a speed-up is recent; one quarter is a signal, not a trend. Inferences are fine if they are reasonable, supported by the figures and worded as inferences.
-- The figures come from an API and can be wrong. Flag anything that looks strange, check it against the full statements, and say what you found.
-- A dash means the figure is not available, not zero. Say so where it matters.
-- Write in complete sentences.
 - Do not compare the company with others, and do not assess potential growth, valuation, financial status or whether the company belongs on the watchlist.
-- Do not use the `|` character in a cell.
 
 ---
 
 ## Potential growth
+
+Read `AI Watchlist Shared Instructions.md` in full first. It holds the rules for every read, including the reader script.
 
 **Potential growth** is the growth expected over the next 1 to 2 years. It rests on four things, read together:
 - **Where the growth is in the company's sub-sectors.** Take this from the Upside subsection of each of its sub-sectors in `AI Sub-Sectors.md`, with the description above it as context.
@@ -112,20 +111,19 @@ Write **Potential growth** into the company's row in `AI Watchlist/scratch/Poten
 - Assuming the upside in the digital sub-sectors comes later than in the physical sub-sectors. It may come quickly or slowly; do not mark a company down on that assumption.
 
 ### Rules
-- The reads should be primarily based on the source data/inputs. Your knowledge can be incorporated, or even dispute the source data, where it adds value, but it must be labeled as '(background knowledge)'.
+- The reads should be primarily based on the source data/inputs. Your knowledge can be incorporated, or even dispute the source data, where it adds value, but it must be labeled as '(background knowledge)'. Where an input read marks a point as background knowledge, keep the marking when you use it.
 - Inferences are fine if they are reasonable, supported by the inputs and worded as inferences.
 - Leave out the sub-sectors' downsides, meaning the risks listed under each sub-sector's "How the downsides apply". Points about the quality of the growth figures, such as acquisitions or an easy comparison with a weak period, belong in the read.
 - When an AI Role figure differs from the company's total growth figures, explain the difference and say which better reflects the AI business.
 - Weight each sub-sector by how much of the business it is; a minor one gets a brief mention.
 - Numbers worked out from the inputs are fine if you say how you got them; do not make your own forecasts.
-- A dash means the figure is not available, not zero.
-- Write in complete sentences, without a summary rating or label.
 - Do not compare the company with others, and do not assess valuation, financial status or whether the company belongs on the watchlist.
-- Do not use the `|` character in a cell.
 
 ---
 
 ## Financial status
+
+Read `AI Watchlist Shared Instructions.md` in full first. It holds the rules for every read, including the reader script.
 
 **Financial status** asks one question: can the company keep funding its own growth from the cash its business generates, in good times and in a downturn? Answer it in three parts, each built on the one before: how much the company reinvests and whether its own cash pays for it; how dependable that cash is; and when the cash falls short, what fills the gap and whether it could hold up in a downturn. No single figure answers any part alone, and each one changes how the others should be read.
 
@@ -162,17 +160,15 @@ Write **Financial status** into the company's row in `AI Watchlist/scratch/Finan
 ### Rules
 - The reads should be primarily based on the source data/inputs. Your knowledge can be incorporated, or even dispute the source data, where it adds value, but it must be labeled as '(background knowledge)'.
 - Inferences are fine if they are reasonable, supported by the inputs and worded as inferences.
-- The figures come from an API and can be wrong. Flag anything that looks strange, check it against the full statements, and say what you found.
-- A dash means the figure is not available, not zero.
 - Total debt includes lease liabilities, so a company with large leases can show debt without having borrowed.
 - Net debt or net cash is in the company's reporting currency, shown in brackets with the split between cash and short-term investments; do not convert it.
-- Write in complete sentences, without a summary rating or label.
 - Do not compare the company with others, and do not assess growth, valuation or whether the company belongs on the watchlist.
-- Do not use the `|` character in a cell.
 
 ---
 
 ## Valuation
+
+Read `AI Watchlist Shared Instructions.md` in full first. It holds the rules for every read, including the reader script.
 
 **Valuation** asks one question: how much of the expected growth is already in the price? We want companies where the price does not already reflect all of it. Answer it by working through the figures together. No single figure answers it alone, and each one changes how the others should be read.
 
@@ -200,19 +196,17 @@ Write **Valuation** into the company's row in `AI Watchlist/scratch/Valuation.md
 - Judging a multiple without regard to the kind of business. A multiple that is high for one kind can be ordinary for another. Software, for example, often trades at higher multiples than hardware or construction.
 
 ### Rules
-- The reads should be primarily based on the source data/inputs. Your knowledge can be incorporated, or even dispute the source data, where it adds value, but it must be labeled as '(background knowledge)'.
+- The reads should be primarily based on the source data/inputs. Your knowledge can be incorporated, or even dispute the source data, where it adds value, but it must be labeled as '(background knowledge)'. Where an input read marks a point as background knowledge, keep the marking when you use it.
 - Inferences are fine if they are reasonable, supported by the inputs and worded as inferences.
-- The figures come from an API and can be wrong. Flag anything that looks strange, check it against the full statements, and say what you found.
-- A dash means the figure is not available, not zero.
 - The news may predate the prices in the numbers file. Where they differ, use the input figures for anything priced, and the news for context and reasons.
 - Multiples worked out from the inputs, such as EV/sales on annualized latest-quarter revenue, are fine alongside the given figures if you say how you got them. They do not replace the given figures.
-- Write in complete sentences, without a summary rating or label.
 - Do not compare the company with others, and do not assess financial status or whether the company belongs on the watchlist.
-- Do not use the `|` character in a cell.
 
 ---
 
 ## Overall case
+
+Read `AI Watchlist Shared Instructions.md` in full first. It holds the rules for every read, including the reader script.
 
 **Overall case** asks one question: is this company worth prioritizing as a candidate for a deep dive, and why?
 
@@ -250,6 +244,3 @@ Write **Overall case** into the company's row in `AI Watchlist/scratch/Overall c
 - Where a single unverified news item decides the case (a probe, a deal, a premium), say so, so it can be verified.
 - If the reads show little growth still ahead, say so plainly as a description, for example "the reads show little growth still ahead, so the case for is thin." Do not go further and say whether the company should be prioritized.
 - Do not say whether the company should be prioritized, and do not give a rating or label.
-- Write in complete sentences.
-- Do not compare the company with others.
-- Do not use the `|` character in a cell.
