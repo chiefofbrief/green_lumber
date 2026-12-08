@@ -76,8 +76,11 @@ Each answer ends with the edits this message would need to pass any check it fai
 
 ## Pieces still to do, in order
 
-1. **The margins bullet (was item 5).**
-2. **The deep dive wrap-up (was item 6):** a full Considerations and Common mistakes section for the verdict, built from the deep dive's own AI role, Growth, Financial status and Valuation prompts, plus what only the watchlist has, copied word for word, and the Prioritization bullet on two kinds of growth.
-3. **Financial status, both workflows:** what the deep dive has that the watchlist would gain from, at low cost; CapEx/D&A (item 12); the customer-deposits search test.
-4. **Literal alignment of shared wording** across the other reads (AI role, growth, valuation): identical where the point is the same; a stated reason where the data differs (one P/E against two, Debt / OCF when OCF is negative, currency).
-5. **Whether the watchlist needs its own shared instructions,** decided last, once the alignment shows what is common to every read.
+Each piece compares one read with its counterpart and covers only the differences that add real value. Shared wording is worth aligning because the deep dive is the later framing, but it's not essential where both already work the same way.
+
+1. **Overall case and the deep dive wrap-up.** A full Considerations and Common mistakes section for the verdict, built from the deep dive's own AI role, Growth, Financial status and Valuation prompts, plus what only the watchlist has, copied word for word, and the Prioritization bullet on two kinds of growth.
+2. **Financial status and Financial status.** What the deep dive's figures and guidance would add to a lightweight check, so the watchlist doesn't let in or keep out companies wrongly; CapEx/D&A with the deep dive's guidance word for word (item 12); the customer-deposits search test.
+3. **Valuation and Valuation,** including the margins point: the same core in both, presented as a consideration in the deep dive and as a step in the watchlist.
+4. **Growth and Current growth plus Potential growth.**
+5. **AI role and AI Role.**
+6. **Whether the watchlist needs its own shared instructions,** decided last, once the pieces show what's common to every read.
