@@ -172,6 +172,7 @@ Fetched by `watchlist_filings.py`, using the EDGAR fetch in the stock script `se
   - Customer deposits and advance payments
 - Each passage is labeled with the filing it came from and the searches that found it
 - Each passage is widened to whole sentences
+- Broad terms that name a company's own core business, such as "nuclear" or "DRAM", count only where AI or data centers are mentioned within two sentences, so a company's own business doesn't flood its passages
 
 ### Context files
 These are reference documents the reads drew on for context, not data.
