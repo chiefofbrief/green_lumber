@@ -34,7 +34,7 @@ Files changed:
 - **AI Role:** a short paragraph or two, about 150-250 words, on what the company does in AI: its products or services and its customers, citing the evidence (figures, named products, customers, dates) and whether it comes from the description, the news, the 10-K or the 10-Q. Where the inputs show how much of the business this is (for example, segment revenue or growth) or how significant a player it is (for example, named customers, customer concentration, partners or market share), include it. Where the inputs show businesses outside AI, say what they are and how large they are. Where News AI or the filing passages report management's guidance, say what it is and over what period. Do not comment on what the inputs leave out.
 
 ### Common mistakes to avoid
-- Taking Revenue by segment as the whole business when it is marked incomplete. The note says what share of total revenue the listed segments cover; say so, and do not treat the missing part as zero.
+- Taking Revenue by segment as the whole business when it is marked incomplete. Take the full segment breakdown from the filing passages. Where they don't give it, the note says what share of total revenue the listed segments cover; say so, and do not treat the missing part as zero.
 - Giving a minor sub-sector as much weight as a major one. Weight each sub-sector by how much of the business it is; a minor one gets a brief mention.
 ````
 
@@ -631,10 +631,22 @@ How the company entered the watchlist in the first run. A record, not a judgment
 **After:**
 
 ````text
-  - Customer deposits and advance payments
+  - Business and segments
 ````
 
 ### Change 9: Data sources > Filings
+
+**Before:**
+
+*(nothing: new text added)*
+
+**After:**
+
+````text
+  - Customer deposits and advance payments
+````
+
+### Change 10: Data sources > Filings
 
 **Before:**
 
@@ -703,7 +715,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
 ## AI Watchlist/scripts/watchlist_filings.py
 
 ```diff
-@@ -13,10 +13,16 @@
+@@ -13,10 +13,19 @@
  
  Searches:
 -  - the company's own sub-sectors (from the summary table in AI Watchlist/Watchlist.md), using the
@@ -717,14 +729,18 @@ How the company entered the watchlist in the first run. A record, not a judgment
 +    keep the watchlist's own, narrower terms, with the extraction prompt's targeted additions.
 +    Broad terms that name a company's own core business (GATED below) count only with AI or
 +    data center context within two sentences;
++  - business and segments (the segment-specific terms of extraction search 1), so AI Role has the
++    full segment breakdown where FMP's segment data is incomplete;
    - customer concentration;
-   - shortage, pricing and backlog (extraction search 6);
+-  - shortage, pricing and backlog (extraction search 6);
 -  - AI investments (extraction search 7).
-+  - AI investments (extraction search 7);
++  - shortage, pricing and backlog (extraction search 6; "non-cancelable" only before orders,
++    backlog or commitments, so lease wording doesn't match);
++  - AI investments (extraction search 7; "joint venture" is gated like the broad terms);
 +  - customer deposits and advance payments (the deep dive's terms from extraction search 8).
  Context around each match is half the extraction prompt's window, widened to whole sentences.
  
-@@ -42,39 +48,53 @@
+@@ -42,39 +51,55 @@
  # name: (pattern, extraction window in characters)
  S = {
 -    "Accelerators and chips": (r"\bGPUs?\b|\bTPUs?\b|\bASICs?\b|\bXPUs?\b|custom silicon|merchant silicon|accelerators?|accelerated comput|AI servers?|rack-scale|\bracks?\b|\bsilicon\b|Blackwell|Rubin|Trainium|\bchips?\b|semiconductors?|mixed fleets?", 400),
@@ -733,6 +749,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
 -    "Memory": (r"\bHBM\b|high[- ]bandwidth memory|\bDRAM\b|\bNAND\b|\bCXL\b|KV cache|memory bandwidth|flash storage|memory.{0,60}(allocation|constrain|shortage|tight|lead times?|pricing|supply|capacity)|(allocation|constrain|shortage|tight|lead times?).{0,60}memory", 250),
 -    "Wafers, foundry and packaging": (r"wafers?|foundr(y|ies)|TSMC|CoWoS|advanced packaging|2\.5D|3D packaging|sole[- ]source|single[- ]source|Amkor|leading[- ]edge", 250),
 -    "Networking": (r"optical|transceivers?|co-packaged|\bCPO\b|silicon photonics|\blasers?\b|InfiniBand|Ethernet|NVLink|UALink|\bAEC\b|\bcopper\b|pluggables?|scale[- ]up|scale[- ]out|scale[- ]across|\b(400|800)G\b|1\.6T|1\.6 terabit|data center interconnect|AI networking", 400),
++    "Business and Segments": (r"revenue by (segment|end market)|disaggregation of revenue|(segment|end market)s? (consists?|comprised|include)|\b(segments?|end markets?|product lines?)\b[^.%]{0,60}(represented|accounted for)[^.%]{0,40}\d", 400),
 +    "Processors (Accelerators)": (r"\bGPUs?\b|\bTPUs?\b|\bASICs?\b|\bXPUs?\b|custom silicon|merchant silicon|accelerators?|accelerated comput|AI servers?|rack-scale|\bracks?\b|\bsilicon\b|Blackwell|Rubin|Trainium|\bchips?\b|semiconductors?|mixed fleets?|CUDA|ROCm", 400),
 +    "Processors (CPUs)": (r"\bCPUs?\b|server CPUs?|agentic CPU|\bXeon\b|\bEPYC\b|Graviton|Arm-based|CPU-to-GPU", 250),
 +    "Racks and Servers": (r"\bAI servers?\b|rack[- ]scale|rack[- ]level|\brack (servers?|systems?|integration|solutions?)\b|integrated rack|full[- ]rack|hyperscale (servers?|infrastructure)|rack integration|(server|network|data ?cent(er|re)|rack)s? enclosures?", 250),
@@ -759,7 +776,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
 +    "Tools": (r"\bMCP\b|model context protocol|\bA2A\b|agent-to-agent|x402|NLWeb|agent gateways?|agentic commerce|API management|integration platform", 250),
 +    "Data": (r"proprietary (data|datasets?|models?|algorithms?)|training data|domain-specific|system of record|AI-(powered|enabled)|embedded AI|data readiness|(intellectual property|\bIP\b|proprietary).{0,60}(\bAI\b|machine learning|training data|\bLLMs?\b)|(\bAI\b|machine learning|training data|\bLLMs?\b).{0,60}(intellectual property|\bIP\b|proprietary)|vector databases?|knowledge graphs?|data licensing|licens(e|ing) (of )?(our |its )?data|retrieval[- ]augmented|\bRAG\b", 150),
 +    "Customer Concentration": (r"customers?.{0,80}(accounted for|represented).{0,60}(%|percent)|top (10|ten) customers|customer concentration|largest customers?", 250),
-+    "Shortage, Pricing, and Backlog": (r"(shortages?|lead times?|supply constraints?).{0,100}(memory|HBM|DRAM|NAND|wafers?|packaging|components?|power|transformers?|optical|lasers?|GPUs?|chips?|\bAI\b|data cent)|(memory|HBM|DRAM|NAND|wafers?|packaging|components?|power|transformers?|optical|lasers?|GPUs?|chips?|\bAI\b|data cent).{0,100}(shortages?|lead times?|supply constraints?)|sold out|on allocation|extended lead times?|supply[- ]constrained|capacity constrained|non-cancel(l)?able|price (increases?|decreases?)|pricing (power|actions?)|backlog|remaining performance obligations?|\bRPO\b|book-to-bill|design wins?|multi-?year (agreements?|contracts?|visibility|programs?)|customer commitments?", 400),
++    "Shortage, Pricing, and Backlog": (r"(shortages?|lead times?|supply constraints?).{0,100}(memory|HBM|DRAM|NAND|wafers?|packaging|components?|power|transformers?|optical|lasers?|GPUs?|chips?|\bAI\b|data cent)|(memory|HBM|DRAM|NAND|wafers?|packaging|components?|power|transformers?|optical|lasers?|GPUs?|chips?|\bAI\b|data cent).{0,100}(shortages?|lead times?|supply constraints?)|sold out|on allocation|extended lead times?|supply[- ]constrained|capacity constrained|non-cancel(l)?able (customer )?(orders?|backlog|commitments?)|price (increases?|decreases?)|pricing (power|actions?)|backlog|remaining performance obligations?|\bRPO\b|book-to-bill|design wins?|multi-?year (agreements?|contracts?|visibility|programs?)|customer commitments?", 400),
 +    "Customer Deposits": (r"customer (cash )?deposits|customer advances?|advances? from customers|advance payments?", 250),
 +    "AI Investments": (r"(capital expenditures?|\bcapex\b).{0,100}(\$|%|billion|million)|(\$|billion|million).{0,60}(capital expenditures?|\bcapex\b)|capacity (expansion|addition|investment)|new (facility|facilities|plant|factory|campus|fab)|production ramp|ramp(ing)? (up )?(production|capacity)|greenfield|brownfield|bolt-on|tuck-in|joint venture|purchase (commitments?|obligations?).{0,80}(\$|billion|million)|(acquisitions?|acquired|acquire).{0,100}(\bAI\b|data cent|rack|networking|\bcompute\b|servers?)|(\bAI\b|data cent|rack|networking|\bcompute\b|servers?).{0,100}(acquisitions?|acquired|acquire)", 400),
  }
@@ -787,7 +804,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
 +    "data": ["Data"],
  }
 -ALWAYS = ["Customer concentration", "Shortage, pricing and backlog", "AI investments"]
-+ALWAYS = ["Customer Concentration", "Shortage, Pricing, and Backlog", "AI Investments", "Customer Deposits"]
++ALWAYS = ["Business and Segments", "Customer Concentration", "Shortage, Pricing, and Backlog", "AI Investments", "Customer Deposits"]
 +
 +# Broad terms that name a company's own core business (a nuclear operator's "nuclear", a memory maker's "DRAM")
 +# match in nearly every paragraph of its filings. A match on one of these counts only when AI or data center
@@ -798,12 +815,13 @@ How the company entered the watchlist in the first run. A record, not a judgment
 +    "Processors (Accelerators)": r"\bGPUs?\b|accelerated comput|semiconductors?|\bchips?\b",
 +    "Networking": r"optical|Ethernet",
 +    "Cooling": r"thermal management",
++    "AI Investments": r"joint venture",
 +}
 +CONTEXT = (r"\bAI\b|artificial intelligence|data ?cent(er|re)s?|hyperscal|cloud (service )?providers?|"
 +           r"generative|\binference\b|large language|\bLLMs?\b|machine learning")
  
  
-@@ -93,5 +113,22 @@
+@@ -93,5 +118,22 @@
          pat, w = S[name]
          w = int(w * WINDOW)
 +        gate = GATED.get(name)
