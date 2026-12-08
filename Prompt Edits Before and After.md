@@ -14,6 +14,7 @@ Files changed:
 - `AI Watchlist/scripts/watchlist_numbers.py`
 - `AI Watchlist/scripts/watchlist_refresh.py`
 - `scripts/stock scripts/numbers.py`
+- `AI Deep Dive/AI Deep Dive README.md`
 
 ## AI Watchlist/Refresh Prompts.md
 
@@ -1059,3 +1060,19 @@ How the company entered the watchlist in the first run. A record, not a judgment
          ("TTM Sales Growth", lambda b: f_pct(b["ttm_yoy"])),
          ("Gross Margin", lambda b: f_pct_abs(ttm(b, "gross_margin"))),
 ```
+
+## AI Deep Dive/AI Deep Dive README.md
+
+### Change 1: Components > Company data
+
+**Before:**
+
+````text
+  - key metrics: gross margin and free cash flow to sales against their five-year lows, return on invested capital, and debt to sales
+````
+
+**After:**
+
+````text
+  - key metrics: gross margin and free cash flow to sales against their five-year lows, return on invested capital, debt to sales, and cash runway
+````
