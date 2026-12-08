@@ -198,16 +198,30 @@ The read should say how much of the potential growth is already visible in curre
 **Before:**
 
 ````text
+**Start with what the market is paying.** EV/sales and P/E show how much investors pay for each dollar of sales and of earnings. EV/sales leads, because every company has it. P/E is blank when net income is zero or negative, and can be very high when earnings are thin or a company has only just turned profitable, so use it alongside EV/sales where earnings are meaningful. P/E uses reported (GAAP) net income over the last four quarters, so acquisition costs or one-off charges can push it up. On their own, the multiples only describe the price. What matters is what that price is buying.
+````
+
+**After:**
+
+````text
+**Start with what the market is paying.** EV/sales and P/E show how much investors pay for each dollar of sales and of earnings. EV/sales leads, because every company has it. P/E is blank when net income is zero or negative, and can be very high when earnings are thin or a company has only just turned profitable, so use it alongside EV/sales where earnings are meaningful. P/E is the market cap over the last four quarters' reported (GAAP) net income, both in US dollars, so acquisition costs or one-off charges can push it up. On their own, the multiples only describe the price. What matters is what that price is buying.
+````
+
+### Change 14: Valuation
+
+**Before:**
+
+````text
 **Then check whether today's margins flatter the multiples.** They are measured at current margins. Gross margin vs 5-yr low shows how far the last four quarters' gross margin is above its lowest yearly level of the last five years. A negative figure means the last four quarters are below every yearly level of the last five years, so margins are not flattering the multiples. If it is far above, the multiples look cheaper than they would at normal margins, so ask what the price implies if margins fall back. A low P/E may mean the market is already pricing that fall.
 ````
 
 **After:**
 
 ````text
-**Then check whether today's margins flatter the multiples.** They are measured at current margins. Gross margin vs 5-yr low shows how far the last four quarters' gross margin is above its lowest yearly level of the last five years. Where fewer than five years are available, the figure says how many it covers. A negative figure means the last four quarters are below every yearly level of the last five years, so margins are not flattering the multiples. If it is far above, the multiples look cheaper than they would at normal margins, so ask what the price implies if margins fall back. A low P/E may mean the market is already pricing that fall.
+**Then check whether today's margins make the multiples misleading.** The multiples are measured at today's margins, so where margins are far from their usual level, the multiples can mislead: well above it, they look cheaper than they would at normal margins; well below it, more expensive. Gross margin vs 5-yr low shows how far the last four quarters' gross margin is above its lowest yearly level of the last five years; a negative figure means it is below all of them. Where fewer than five years are available, the figure says how many it covers. The five-year low may itself have been an unusual year, abnormally low or high, so check today's margin against the longer history in the full statements, which go back about ten years.
 ````
 
-### Change 14: Valuation
+### Change 15: Valuation
 
 **Before:**
 
@@ -221,7 +235,21 @@ The read should say how much of the potential growth is already visible in curre
 **Then look at how the market got here.** The 1-year price change and the distance from the 52-week high show how far the price has already moved, and News Sentiment gives the market's explanation, which is not necessarily the cause. Read together with the growth, they show whether a move reflects mood or a real change in the business:
 ````
 
-### Change 15: Overall case
+### Change 16: Valuation > Common mistakes to avoid
+
+**Before:**
+
+````text
+- Judging a multiple without regard to the kind of business. Software usually trades at higher multiples than hardware or construction, so a multiple that is high for one can be ordinary for the other.
+````
+
+**After:**
+
+````text
+- Judging a multiple without regard to the kind of business. A multiple that is high for one kind can be ordinary for another. Software, for example, often trades at higher multiples than hardware or construction.
+````
+
+### Change 17: Overall case
 
 **Before:**
 
@@ -233,7 +261,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 
 *(deleted)*
 
-### Change 16: Overall case > Considerations
+### Change 18: Overall case > Considerations
 
 **Before:**
 
@@ -247,7 +275,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 - Look for growth ahead that the price does not already believe in. That can come two ways: growth already visible in sales, backlog or orders that the price assumes will fade sooner than the reads suggest; or growth not yet visible that the reads give good grounds for, such as a position demand has to pass through, proprietary data or models, or early adoption, and that the price gives little credit for. Weigh both the same way: by how strong the grounds are and how much of the growth the price already pays for. Neither counts more for being visible or for being early, and do not assume growth that is not yet visible arrives later.
 ````
 
-### Change 17: Overall case > Common mistakes to avoid
+### Change 19: Overall case > Common mistakes to avoid
 
 **Before:**
 
@@ -261,7 +289,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 - Reading a change in growth without its level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. Speeding up from 3% to 8% is still modest growth. A change matters in proportion to where growth ends up.
 ````
 
-### Change 18: Overall case > Common mistakes to avoid
+### Change 20: Overall case > Common mistakes to avoid
 
 **Before:**
 
@@ -300,7 +328,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 **After:**
 
 ````text
-- Judging a multiple without regard to the kind of business. Software usually trades at higher multiples than hardware or construction, so a multiple that is high for one can be ordinary for the other.
+- Judging a multiple without regard to the kind of business. A multiple that is high for one kind can be ordinary for another. Software, for example, often trades at higher multiples than hardware or construction.
 ````
 
 ## AI Deep Dive/Deep Dive Prompts.md
@@ -375,6 +403,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 
 ````text
 - The data summary shows two P/Es. GAAP P/E is the market cap over the last four quarters’ reported net income, both in US dollars, so acquisition costs or one-off charges can push it up. Adjusted P/E is the price over the last four quarters’ adjusted earnings per share, the figure the company reports against analysts’ estimates, which leaves out items the company chooses to exclude. Either can be the higher.
+  - OCF / Net Income in the detailed financials checks the earnings behind GAAP P/E. Below 0.8, earnings run well ahead of cash, so the P/E looks cheaper than the business is; above 1.1, costs that use no cash, such as depreciation, may be holding earnings down, so it looks more expensive.
 ````
 
 ### Change 6: Valuation > Considerations
@@ -388,7 +417,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 **After:**
 
 ````text
-- The multiples are measured at current margins, so where margins are far above their usual level, the multiples look cheaper than they would at normal margins. The gross margin’s Δ vs Trough in Key Metrics shows how the last four quarters compare with the lowest year of the last five. Where fewer than five years are available, the figure says how many it covers. Where the gap is large, the full statements show how today’s margin compares with a longer history and whether the five-year low was unusually low or high.
+- The multiples are measured at today’s margins, so where margins are far from their usual level, the multiples can mislead: well above it, they look cheaper than they would at normal margins; well below it, more expensive. The gross margin’s Δ vs Trough in Key Metrics shows how far the last four quarters’ gross margin is above its lowest yearly level of the last five years; a negative figure means it is below all of them. Where fewer than five years are available, the figure says how many it covers. The five-year low may itself have been an unusual year, abnormally low or high, so check today’s margin against the longer history in the full statements, which go back about ten years.
 ````
 
 ### Change 7: Wrap-up > Considerations
@@ -519,7 +548,21 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - Cash runway, cash and short-term investments over trailing free cash outflow, in years, when free cash flow is negative
 ````
 
-### Change 7: Data sources > Filings
+### Change 7: Data sources > Figures
+
+**Before:**
+
+````text
+  - EV/sales, market cap plus total debt minus cash, divided by trailing sales
+````
+
+**After:**
+
+````text
+  - EV/sales, market cap plus total debt minus cash and short-term investments, divided by trailing sales
+````
+
+### Change 8: Data sources > Filings
 
 **Before:**
 
@@ -681,7 +724,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
 +         f"| Gross margin vs 5-yr low | {pp(f.get('gm_vs_low'))}{yrs(f.get('gm_years')) if f.get('gm_vs_low') is not None else ''} | TTM gross margin minus the lowest of the last five fiscal years (the number of years is shown when fewer than five) |",
           "", "## Financial status", "",
           "| Figure | Value | Definition |", "|---|---|---|",
-@@ -215,9 +235,11 @@
+@@ -215,13 +235,15 @@
           f"| FCF margin (TTM) | {pct(f.get('fcf_m'))} | Free cash flow (OCF minus capital spending) / sales |",
           f"| Capex (% of sales, TTM) | {pct(f.get('capex_m'))} | Capital spending / sales |",
 +         f"| CapEx / D&A | {pct(f.get('capex_da'))} | Capital spending / depreciation and amortization, TTM (150% means 1.5x) |",
@@ -694,6 +737,11 @@ How the company entered the watchlist in the first run. A record, not a judgment
 +         f"| Net debt or net cash | {netdebt} | Total debt minus cash and short-term investments, latest balance sheet; each shown in brackets |",
           "", "## Valuation", "",
           "| Figure | Value | Definition |", "|---|---|---|",
+          f"| Price | {price} | Latest quote |",
+-         f"| EV/sales | {evs} | (Market cap + total debt - cash) / sales TTM, in USD |",
++         f"| EV/sales | {evs} | (Market cap + total debt - cash and short-term investments) / sales TTM, in USD |",
+          f"| P/E | {pe} | Market cap / net income TTM, in USD (blank when net income is zero or negative) |",
+          f"| 1-yr price change | {chg} | From stock-price-change |",
 ```
 
 ## AI Watchlist/scripts/watchlist_refresh.py
