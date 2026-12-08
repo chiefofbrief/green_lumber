@@ -6,7 +6,9 @@ Comparing the watchlist's prompts with the deep dive's, one read at a time, and 
 
 - **Piece 1 is done and approved.** Pieces 2 to 6 are still to do (see Pieces, below).
 - **Edits E1 to E15 are applied** on the working branch, not on main, and checked: only the approved passages changed. `Prompt Edits Before and After.md` shows each one; delete it when the review is done. They're kept below as a record.
-- **Next step:** piece 2, Financial status, once the user says go. Nothing goes to main until the user says so.
+- **Piece 2 (Financial status) is applied** on the branch: the customer-deposits filing search (watchlist, plus "customer advances" in deep dive extraction search 8), CapEx/D&A as a watchlist figure with the deep dive's guidance word for word, the five-year-low sentence in five places ("show how today's margin compares with a longer history and whether the five-year low was unusually low or high"), and `numbers.py` showing the currency code on statement amounts for non-USD reporters, with the deep dive's currency note to match.
+- **Next step:** the user has one more point to raise; then piece 3. Nothing goes to main until the user says so.
+- **For piece 3:** in the deep dive's data, EV/sales and both P/Es mix a USD market cap or price with statement figures in the reporting currency, so they are wrong for non-USD reporters (the watchlist converts to USD). Also raise OCF / Net Income there: inflated earnings make P/E look cheap.
 - **Held:** items that are approved in principle but need a script change or a later piece first (see Held, below).
 
 ## The user's working rules
@@ -373,7 +375,6 @@ No new inputs and no script change; the user ruled out adding inputs to reads. A
 
 - **Item 2, watchlist Valuation.** The watchlist's Valuation margins paragraph has no "treat a large gap as a possible sign, not proof" sentence to anchor the statements check. Settle it in piece 3, together with the margins point.
 - **Item 11, deep dive part.** The deep dive's Valuation consideration ("Multiples differ by the kind of business, so a multiple that is high for one kind can be ordinary for another. Software, for example, often trades at higher multiples than hardware or construction.") should match the watchlist wording ("Software usually trades at higher multiples than hardware or construction, so a multiple that is high for one can be ordinary for the other."). The exact consideration wording isn't drafted yet; settle it in piece 3.
-- **Item 12, CapEx/D&A in the watchlist.** Approved: the watchlist numbers script computes CapEx/D&A as a new Financial status input, and the prompt gets the deep dive's CapEx/D&A guidance word for word, never shortened. Settle placement in piece 2.
 
 ## Decided against
 
