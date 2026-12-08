@@ -5,7 +5,7 @@ Comparing the watchlist's prompts with the deep dive's, one read at a time, and 
 ## Where things stand (read this first)
 
 - **Piece 1 (Overall case and wrap-up) is done** and applied, with the earlier items 1 to 15 and item 9. Record: "Applied (record)" below.
-- **Piece 2 (Financial status): all agreed changes applied and tested** on the branch (record: "Piece 2 record" below), including the metrics and guidance comparison the user asked for (cash runway added; other deep dive metrics left out with reasons). **Ask the user whether piece 2 is complete before starting piece 3.**
+- **Piece 2 (Financial status): all agreed changes applied and tested** on the branch (record: "Piece 2 record" below), including the metrics and guidance comparison the user asked for (cash runway added; other deep dive metrics left out with reasons). **The user approved all piece 2 changes; piece 2 is complete. Next: piece 3, Valuation.**
 - **Nothing is on main.** The branch is `claude/blissful-pascal-z15w4b`. Push to main (`git push origin HEAD:main`) only when the user says so.
 - **`Prompt Edits Before and After.md`** shows every change on the branch against main, file by file, for the user's final review. Regenerate it after further changes (compare each file on `origin/main` with the branch). Delete it and this doc when the review is done.
 - **Open items:** see Held and Notes for the later pieces.
@@ -425,7 +425,7 @@ All tested on real data. Watchlist = `Refresh Prompts.md` and its scripts; deep 
 Each piece compares one read with its counterpart and covers only the differences that add real value, in both directions: what the deep dive has that the watchlist should get, and the reverse. Either side can gain a Considerations or Common mistakes section. Where the same idea appears in both, use the deep dive's wording, since it is the later framing; what only the watchlist has moves over word for word. Shared wording is worth having, but not essential where both already work the same way.
 
 1. **Done (items 13 and 14).** Overall case and the deep dive wrap-up.
-2. **In progress: Financial status and Financial status.** Applied so far: see "Piece 2 record". The user has more to raise on piece 2 before piece 3.
+2. **Done: Financial status and Financial status.** See "Piece 2 record".
 3. **Valuation and Valuation,** including the margins point (the same core in both, worded concisely; in the deep dive a consideration, in the watchlist a step), item 2 for Valuation, and item 11's deep dive wording.
 4. **Growth and Current growth plus Potential growth.**
 5. **AI role and AI Role.**

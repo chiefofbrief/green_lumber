@@ -46,7 +46,7 @@ The seven fetch scripts, run by `AI Data Fetch Prompt.md`:
 - `numbers.py`: FMP `income-statement`, `balance-sheet-statement`, `cash-flow-statement`, `revenue-product-segmentation`, `earnings`, `quote` and `historical-price-eod/dividend-adjusted`, for the company and the peer. Writes `{TICKER}_numbers.md`:
   - sales over the last four quarters, and annual and quarterly sales growth with whether it is speeding up or slowing down
   - sales by segment for the last two fiscal years
-  - key metrics: gross margin and free cash flow to sales against their five-year lows, return on invested capital, and debt to sales
+  - key metrics: gross margin and free cash flow to sales against their five-year lows, return on invested capital, debt to sales, and cash runway
   - valuation: EV/sales, GAAP and adjusted P/E, the monthly closing price over 24 months against its 24-month low, and the 52-week high
   - detailed financials, as core figures and computed figures: the last five fiscal years, with the change each year, the last four quarters combined, the five-year average, growth rate and variability; and the last four quarters, with the change each quarter
   - a peer comparison table and the peer's detailed financials
