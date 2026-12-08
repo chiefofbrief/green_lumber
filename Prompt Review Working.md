@@ -69,6 +69,23 @@ Each answer ends with the edits this message would need to pass any check it fai
 
 12. **CapEx/D&A in the watchlist.** The numbers script computes it as a new column for Financial status, and the prompt gets the deep dive's guidance word for word. Settle the exact placement in the Financial status piece.
 
+13. **Deep dive, Wrap-up: Considerations and Common mistakes.** Replace the wrap-up's Considerations section with:
+    > ### Considerations
+    > - Read the earlier answers together, not as a checklist. None is a filter on its own, and weakness in one can be outweighed by strength in the others, but without meaningful growth still ahead there is no case. Count each concern once: a margin far above history, for example, may appear in several answers, but it is one concern.
+    > - Look for growth ahead that the price does not already believe in. That can come two ways: growth already visible in sales, backlog or orders that the price assumes will fade sooner than the answers suggest; or growth not yet visible that the answers give good grounds for, such as a position demand has to pass through, proprietary data or models, or early adoption, and that the price gives little credit for. Weigh both the same way: by how strong the grounds are and how much of the growth the price already pays for. Neither counts more for being visible or for being early, and do not assume growth that is not yet visible arrives later.
+    > - The market's view can feed back into the business. Where the price has fallen far or stayed low, or the press is harsh, look for signs that raising money has become harder or costlier, or that the company has changed its plans: investment delayed, or shares sold at a low price. Where the price has run up, look for the opposite: shares sold or acquisitions paid for in stock while the price is high. This matters most for a company that relies on outside money to fund its growth.
+    >
+    > ### Common mistakes to avoid
+    > - Reading a change in growth without its level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. Speeding up from 3% to 8% is still modest growth. A change matters in proportion to where growth ends up.
+    > - Treating thin coverage as evidence against. The answers draw on three months of news, which covers large companies far more than small ones. For a lower-profile company, no AI story in the news is missing information; judge it on growth, price and staying power.
+    > - Holding concentration against a company. A small company growing fast usually depends on one product or a few customers; that is how it grows. It is a risk the price should compensate for, not a reason to hold it back.
+    > - Marking a company down for stock pay alone. Stock pay is a real cost to set against the growth; it decides the verdict only when it overwhelms free cash flow and the growth does not cover it.
+    > - Marking a company down for acquisitions alone. An acquired business's revenue counts; acquisitions matter only for estimating the organic growth rate from here.
+    > - Assuming the upside in the digital sub-sectors comes later than in the physical sub-sectors. It may come quickly or slowly; do not mark a company down on that assumption.
+    > - Taking the timelines and growth claims you read at face value. New technology attracts optimism, and companies, news, and analysts tend to run ahead of what has actually been built. Treat them as optimistic until the numbers back them.
+
+    Only guards against what could skew the verdict; the earlier sessions already apply the guidance on reading figures. The deep dive's AI role and Growth sessions use a shorter thin-coverage wording: align them with this one in pieces 4 and 5.
+
 ## Decided against
 
 - **A demand-side downside read in the watchlist.** Deliberately left out so the watchlist does not lean pessimistic; its downside rests on financial status and valuation. Could be reconsidered later.
