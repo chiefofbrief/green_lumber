@@ -115,12 +115,14 @@ The read should say how much of the potential growth is already visible in curre
 
 ````text
 - Treating a slowdown as weakness without looking at the level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. A slowdown matters in proportion to where growth ends up.
+- Treating thin coverage as evidence against. For a lower-profile company, no AI story in the news is missing information.
 ````
 
 **After:**
 
 ````text
 - Reading a change in growth without its level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. Speeding up from 3% to 8% is still modest growth. A change matters in proportion to where growth ends up.
+- Treating thin coverage as evidence against. The news covers three months, and covers large companies far more than small ones. For a lower-profile company, no AI story in the news is missing information.
 ````
 
 ### Change 8: Financial status
@@ -361,7 +363,21 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 - The five-year low in gross margin can be an unusually weak year, so treat a large gap above it as a possible sign, not proof. Where fewer than five years are available, the figure says how many it covers. The full statements, which go back about ten years, show how today’s margin compares with a longer history and whether the five-year low was unusually low or high.
 ````
 
-### Change 2: Financial status > Considerations
+### Change 2: Growth > Common mistakes to avoid
+
+**Before:**
+
+````text
+- Treating thin coverage as evidence against. For a lower-profile company, no AI story in the news is missing information.
+````
+
+**After:**
+
+````text
+- Treating thin coverage as evidence against. The news covers three months, and covers large companies far more than small ones. For a lower-profile company, no AI story in the news is missing information.
+````
+
+### Change 3: Financial status > Considerations
 
 **Before:**
 
@@ -375,7 +391,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 - The gross margin’s Δ vs Trough in Key Metrics shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. Where fewer than five years are available, the figure says how many it covers. If it is far above, part of today’s cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back; what matters then is whether it could still afford its current level of investment. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. The full statements, which go back about ten years, show how today’s margin compares with a longer history and whether the five-year low was unusually low or high. A negative figure means margins are below every recent yearly level.
 ````
 
-### Change 3: Financial status > Considerations
+### Change 4: Financial status > Considerations
 
 **Before:**
 
@@ -391,7 +407,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 - Net debt counts cash and short-term investments together, and the detailed financials show each separately. Short-term investments are usually bonds and bills that can be turned into cash quickly, but they can include stakes in public companies, whose value can swing. Where they are large, look at how much of the cushion is cash and how much is short-term investments.
 ````
 
-### Change 4: Financial status > Considerations
+### Change 5: Financial status > Considerations
 
 **Before:**
 
@@ -405,7 +421,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 - Amounts from the financial statements are in the company’s reporting currency, shown by its currency code (for example, 39.47B EUR) where it is not US dollars; do not convert them.
 ````
 
-### Change 5: Valuation > Questions
+### Change 6: Valuation > Questions
 
 **Before:**
 
@@ -419,7 +435,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
    - If the company's margins are far from their usual level, based on its own history, what would its multiples be at normal margins?
 ````
 
-### Change 6: Valuation > Considerations
+### Change 7: Valuation > Considerations
 
 **Before:**
 
@@ -434,7 +450,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
   - OCF / Net Income in the detailed financials checks the earnings behind GAAP P/E. Below 0.8, earnings run well ahead of cash, so the P/E looks cheaper than the business is; above 1.1, costs that use no cash, such as depreciation, may be holding earnings down, so it looks more expensive.
 ````
 
-### Change 7: Valuation > Considerations
+### Change 8: Valuation > Considerations
 
 **Before:**
 
@@ -448,7 +464,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 - The multiples are measured at today’s margins, so where margins are far from their usual level, the multiples can mislead: well above it, they look cheaper than they would at normal margins; well below it, more expensive. The gross margin’s Δ vs Trough in Key Metrics shows how far the last four quarters’ gross margin is above its lowest yearly level of the last five years; a negative figure means it is below all of them. Where fewer than five years are available, the figure says how many it covers. The five-year low may itself have been an unusual year, abnormally low or high, so check today’s margin against the longer history in the full statements, which go back about ten years.
 ````
 
-### Change 8: Wrap-up > Considerations
+### Change 9: Wrap-up > Considerations
 
 **Before:**
 
@@ -460,7 +476,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 - Look for growth ahead that the price does not already believe in. That can come two ways: growth already visible in sales, backlog or orders that the price assumes will fade sooner than the answers suggest; or growth not yet visible that the answers give good grounds for, such as a position demand has to pass through, proprietary data or models, or early adoption, and that the price gives little credit for. Weigh both the same way: by how strong the grounds are and how much of the growth the price already pays for. Neither counts more for being visible or for being early, and do not assume growth that is not yet visible arrives later.
 ````
 
-### Change 9: Wrap-up > Common mistakes to avoid
+### Change 10: Wrap-up > Common mistakes to avoid
 
 **Before:**
 
