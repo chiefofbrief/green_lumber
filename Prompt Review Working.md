@@ -437,6 +437,13 @@ Lessons from this piece (the user's feedback): test every candidate against "is 
 7. **Extraction prompt (deep dive), applied and tested** (`AI Data Extraction Prompt.md`): search 6's "non-cancel(l)?able" now matches only before orders, backlog or commitments, as in the watchlist; search 7's "joint venture" now needs AI, artificial intelligence, data center or hyperscaler wording within 100 characters (the deep dive's own proximity style; its script has no context gate). Test on the fetched files of CLS, FN, JBL and SANM: non-cancelable matches 5/4/4/4 -> 0 (all leases and purchase obligations), joint venture 0/5/0/17 -> 0 (none AI-related). Left as is, with reasons: broad core-business terms (the deep dive reads one company and its model removal step clears excess) and the watchlist's narrower rack/electrical terms (low value).
 8. **Piece 5 complete.** All five comparison pieces are done; next is piece 6.
 
+## Piece 6 record (shared instructions), in progress
+
+Decided: a shared instructions file for the seven refresh reads only; `Prioritization Prompt.md` stays self-contained (its own rules and reader script). Rules that would mislead a read (background knowledge and inferences for News; worked-out figures) stay in the reads, not the shared file. The user's rule for removals: take a rule out of a read only where it moved to the shared file more or less verbatim as a standalone rule; where it is part of a larger rule, it stays, and repeating it is fine.
+
+1. **`AI Watchlist Shared Instructions.md` created (item 1, approved):** Purpose; Reading files (with the deep dive's reader script, word for word); Sources (API caveat, dash, inputs are a selection / never "does not disclose", thin or conflicting inputs and two sources disagreeing); Judgment (signal not trend; size confidence); Writing (complete sentences without rating or label; figures support the point; don't restate; spend words where they matter; no comparisons); Writing into the tables. One deep dive sentence trimmed: "note the gap and move on" became "move on", since AI Role says not to comment on what the inputs leave out.
+2. **Next:** item 2 (`Refresh Prompts.md`: the pointer line in each read and the intro, and removals per the user's rule), then item 3 (Prioritization: carry-over sentence and its own reader script) and item 4 (README), each shown again in full.
+
 ## Held
 
 None.
