@@ -5,8 +5,8 @@ Comparing the watchlist's prompts with the deep dive's, one read at a time, and 
 ## Where things stand (read this first)
 
 - **Piece 1 is done and approved.** Pieces 2 to 6 are still to do (see Pieces, below).
-- **Approved edits ready to apply:** every edit under "Ready to apply". None has been applied yet. The user asked for this doc to be complete enough to copy and paste after the session compacts.
-- **Next step:** wait for the user's instructions. When told to apply the edits: apply each one exactly as written, check that each find text occurs the stated number of times before replacing it, commit on the working branch, and show the user the full diff. Nothing goes to main until the user says so.
+- **Edits E1 to E15 are applied** on the working branch, not on main, and checked: only the approved passages changed. `Prompt Edits Before and After.md` shows each one; delete it when the review is done. They're kept below as a record.
+- **Next step:** piece 2, Financial status, once the user says go. Nothing goes to main until the user says so.
 - **Held:** items that are approved in principle but need a script change or a later piece first (see Held, below).
 
 ## The user's working rules
@@ -42,7 +42,7 @@ Comparing the watchlist's prompts with the deep dive's, one read at a time, and 
 
 Each answer ends with the edits this message would need to pass any check it fails.
 
-## Ready to apply
+## Applied (record)
 
 Apply in this order. Each find text was checked against the current files, and the whole set was checked to apply cleanly in this order. Item numbers are the ones used in discussion. Each find and replace text is everything inside its code block, blank lines included: where a block ends in blank lines, they are part of the text. Item 9 is held (see Held), so there is no E9; there is no E12 for the same reason.
 

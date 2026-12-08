@@ -89,7 +89,7 @@ The AI sub-sectors the company belongs to.
   - `AI Sub-Sectors.md`
 
 #### Origin
-How the company entered the watchlist, before tiering. A record, not a judgment of quality.
+How the company entered the watchlist in the first run. A record, not a judgment of quality.
 - **Composite top 30**, **Scenario Shortlist**, **Sub-sector Shortlist top 10**
   - From the shortlists of an earlier screening pipeline
 - **Manual add, from Candidate files**

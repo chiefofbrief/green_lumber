@@ -29,8 +29,12 @@ For each read:
 Before the first company of a session, read `AI Sub-Sectors.md` (repository root) in full. It describes the twelve sub-sectors and the kinds of companies in each.
 
 For each row in `AI Watchlist/scratch/AI Role.md`, read its Current sub-sectors, Description, Revenue by segment and News AI, and the company's filing passages (`AI Watchlist/scratch/{SYMBOL}_filings.md`), then write into its row:
-- **Sub-sectors:** the sub-sectors from `AI Sub-Sectors.md` the company belongs to, as a plain comma-separated list using these names: networking, power, electrical, wafers, cooling, data, trust, runtime, processors, racks, memory, tools. Start from the current sub-sectors, then add, drop or keep each based on the description and the news. No tiers. If none fit, write "none".
-- **AI Role:** a short paragraph or two, about 150-250 words, on what the company does in AI: its products or services and its customers, citing the evidence (figures, named products, customers, dates) and whether it comes from the description, the news, the 10-K or the 10-Q. Where the inputs show how much of the business this is (for example, segment revenue or growth) or how significant a player it is (for example, named customers, customer concentration, partners or market share), include it. Do not comment on what the inputs leave out.
+- **Sub-sectors:** the sub-sectors from `AI Sub-Sectors.md` the company belongs to, as a plain comma-separated list using these names: networking, power, electrical, wafers, cooling, data, trust, runtime, processors, racks, memory, tools. Start from the current sub-sectors, then add, drop or keep each based on what the company sells, as the description, the filing passages and the news show it, not on how often it mentions AI. No tiers. If none fit, write "none".
+- **AI Role:** a short paragraph or two, about 150-250 words, on what the company does in AI: its products or services and its customers, citing the evidence (figures, named products, customers, dates) and whether it comes from the description, the news, the 10-K or the 10-Q. Where the inputs show how much of the business this is (for example, segment revenue or growth) or how significant a player it is (for example, named customers, customer concentration, partners or market share), include it. Where the inputs show businesses outside AI, say what they are and how large they are. Do not comment on what the inputs leave out.
+
+### Common mistakes to avoid
+- Taking Revenue by segment as the whole business when it is marked incomplete. The note says what share of total revenue the listed segments cover; say so, and do not treat the missing part as zero.
+- Giving a minor sub-sector as much weight as a major one. Weight each sub-sector by how much of the business it is; a minor one gets a brief mention.
 
 ### Rules
 - The reads should be primarily based on the source data/inputs. Your knowledge can be incorporated, or even dispute the source data, where it adds value, but it must be labeled as '(background knowledge)'.
@@ -56,9 +60,11 @@ Two figures give the change in growth:
 Read the level and the change together, not mechanically. High growth that is slowing can still be strong growth. Sharp acceleration from a low level can still be modest growth. The strongest picture is high growth that is also speeding up.
 
 A fifth figure speaks to where the growth is coming from:
-- **Gross margin vs 5-yr low:** how far gross margin, what the company keeps from each sale after the direct cost of making it, is above its lowest annual level of the last five years, in percentage points. The current gross margin is the last four quarters (TTM); a negative figure means it is below every yearly level of the last five years. A gap far above history may mean part of the growth is coming from higher prices rather than more volume, and that it may be temporary if prices fall back. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof.
+- **Gross margin vs 5-yr low:** how far gross margin, what the company keeps from each sale after the direct cost of making it, is above its lowest annual level of the last five years, in percentage points. The current gross margin is the last four quarters (TTM); a negative figure means it is below every yearly level of the last five years. A gap far above history may mean part of the growth is coming from higher prices rather than more volume, and that it may be temporary if prices fall back. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. The full statements, which go back about ten years, show whether that year was unusually weak.
 
 Where revenue by segment is given, say which segments are driving the growth, noting that these figures are for the latest fiscal year and can lag the quarterly figures.
+
+Where the full statements show that part of the growth comes from an acquisition, or from an easy comparison with a weak period a year earlier, say so.
 
 ### Inputs
 - The company's row in `AI Watchlist/scratch/Current growth.md`: Sales growth TTM, Sales growth latest Q (YoY), TTM growth accel, 4Q growth accel, Gross margin vs 5-yr low, Revenue by segment.
@@ -68,11 +74,12 @@ Where revenue by segment is given, say which segments are driving the growth, no
 Write **Current growth** into the company's row in `AI Watchlist/scratch/Current growth.md`: a short paragraph, about 150-250 words, on the level of growth and its change, read together, stating each figure, and on what the gross margin gap may say about where the growth is coming from.
 
 ### Common mistakes to avoid
-- Treating a slowdown as weakness without looking at the level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. A slowdown matters in proportion to where growth ends up.
+- Reading a change in growth without its level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. Speeding up from 3% to 8% is still modest growth. A change matters in proportion to where growth ends up.
 
 ### Rules
 - The reads should be primarily based on the source data/inputs. Your knowledge can be incorporated, or even dispute the source data, where it adds value, but it must be labeled as '(background knowledge)'.
-- Interpreting what the figures show together is wanted, such as whether a speed-up is recent. Inferences are fine if they are reasonable, supported by the figures and worded as inferences.
+- Interpreting what the figures show together is wanted, such as whether a speed-up is recent; one quarter is a signal, not a trend. Inferences are fine if they are reasonable, supported by the figures and worded as inferences.
+- The figures come from an API and can be wrong. Flag anything that looks strange, check it against the full statements, and say what you found.
 - A dash means the figure is not available, not zero. For the gross margin gap it usually means fewer than five years of data. Say so where it matters.
 - Write in complete sentences.
 - Do not compare the company with others, and do not assess potential growth, valuation, financial status or whether the company belongs on the watchlist.
@@ -88,7 +95,7 @@ Write **Current growth** into the company's row in `AI Watchlist/scratch/Current
 - **Its size relative to the opportunity.** The same opportunity adds far more to a small company's growth than to a large one's, so weigh it against the company's sales (Sales TTM). Market cap is useful context alongside it, since it is how investors usually gauge a company's size, but judge the effect on growth against sales.
 - **Its current growth.** From the Current growth read: whether the company is already capturing the upside. Strong current growth in a well-placed company suggests it is. Weak current growth may mean it isn't, or that the upside hasn't arrived yet. If the read notes margins far above history, part of the growth may be temporary.
 
-The read should say how much of the potential growth is already visible in current growth and how much is still ahead. Where the filing passages give backlog, remaining performance obligations, multiyear agreements or new capacity, use them for this: say how much it is relative to sales and, where stated, how much converts within a year and whether it can be cancelled.
+The read should say how much of the potential growth is already visible in current growth and how much is still ahead. Where the filing passages give backlog, remaining performance obligations, multiyear agreements or new capacity, use them for this: say how much it is relative to sales and, where stated, how much converts within a year and whether it can be cancelled or delayed.
 
 ### Inputs
 - `AI Sub-Sectors.md` (repository root): read in full before the first company of a session.
@@ -99,7 +106,7 @@ The read should say how much of the potential growth is already visible in curre
 Write **Potential growth** into the company's row in `AI Watchlist/scratch/Potential growth.md`: a paragraph or two, usually about 200-300 words (longer if the company genuinely needs it), weighing the four things above, ending with how much of the potential growth is already visible in current growth and how much is still ahead.
 
 ### Common mistakes to avoid
-- Treating a slowdown as weakness without looking at the level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. A slowdown matters in proportion to where growth ends up.
+- Reading a change in growth without its level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. Speeding up from 3% to 8% is still modest growth. A change matters in proportion to where growth ends up.
 - Treating thin coverage as evidence against. For a lower-profile company, no AI story in the news is missing information.
 - Excluding acquired revenue. An acquired business's revenue counts; acquisitions matter only for estimating the organic growth rate from here.
 - Assuming the upside in the digital sub-sectors comes later than in the physical sub-sectors. It may come quickly or slowly; do not mark a company down on that assumption.
@@ -129,7 +136,7 @@ Write **Potential growth** into the company's row in `AI Watchlist/scratch/Poten
 
 **How dependable that cash is**
 - **Check whether it is consistent.** The last five fiscal years of FCF margin show whether today's figure is typical, improving, or an unusual year. Steady positive FCF is the sign of a self-funding business. A single year can be distorted by a one-off, such as a large settlement or a termination fee received, so read the history as a pattern. Fewer than five years usually means a recent listing.
-- **Then ask whether today's cash flow rests on temporary margins.** Gross margin vs 5-yr low shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. If it is far above, part of today's cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back. Ask whether it could still afford its current level of investment then. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. A negative figure means margins are below every recent yearly level.
+- **Then ask whether today's cash flow rests on temporary margins.** Gross margin vs 5-yr low shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. If it is far above, part of today's cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back. Ask whether it could still afford its current level of investment then. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. The full statements, which go back about ten years, show whether that year was unusually weak. A negative figure means margins are below every recent yearly level.
 - **Then ask whether today's cash flow rests on customer prepayments.** If deferred revenue on the balance sheet has risen sharply over the year, part of today's operating cash may be customers paying in advance. For a business that sells equipment or builds projects, these prepayments can reverse as the orders are delivered, so today's cash flow may overstate what is normal. For a software or subscription business, deferred revenue grows normally as it bills customers in advance, and a rise is not a warning sign.
 
 **When the cash falls short, what fills the gap, and whether it could hold up in a downturn**
@@ -174,7 +181,7 @@ Write **Financial status** into the company's row in `AI Watchlist/scratch/Finan
 
 **Then check whether today's margins flatter the multiples.** They are measured at current margins. Gross margin vs 5-yr low shows how far the last four quarters' gross margin is above its lowest yearly level of the last five years. A negative figure means the last four quarters are below every yearly level of the last five years, so margins are not flattering the multiples. If it is far above, the multiples look cheaper than they would at normal margins, so ask what the price implies if margins fall back. A low P/E may mean the market is already pricing that fall.
 
-**Then look at how the market got here.** The 1-year price change and the distance from the 52-week high show how far the price has already moved, and News Sentiment shows why. Read together with the growth, they show whether a move reflects mood or a real change in the business:
+**Then look at how the market got here.** The 1-year price change and the distance from the 52-week high show how far the price has already moved, and News Sentiment gives the market's explanation, which is not necessarily the cause. Read together with the growth, they show whether a move reflects mood or a real change in the business:
 - **A large fall with growth still intact and pessimistic sentiment** may mean the price has fallen behind the business.
 - **A large fall that comes with weakening growth** may be justified.
 - **A large rise with optimistic sentiment** may mean much is already priced in.
@@ -212,8 +219,6 @@ Everything revolves around growth. Potential growth is the growth itself: how mu
 - **Valuation** is what the price already pays for it. A price above average is acceptable only when the growth still ahead clearly supports it.
 - **Financial status** is whether the company can sustain it, funding it from the cash its business generates.
 
-Read the three together, not as a checklist. None is a filter on its own, and weakness in one can be outweighed by strength in the others, but without meaningful growth still ahead there is no case. Count each concern once: a margin far above history, for example, may appear in several reads, but it is one concern.
-
 Write three paragraphs:
 - **The case for:** what in the reads makes the company worth prioritizing, if anything.
 - **The case against:** what holds it back.
@@ -225,12 +230,17 @@ Write three paragraphs:
 ### Output
 Write **Overall case** into the company's row in `AI Watchlist/scratch/Overall case.md`: three paragraphs, about 200-300 words in all: the case for, the case against, and what it hinges on.
 
+### Considerations
+- Read Potential growth, Valuation and Financial status together, not as a checklist. None is a filter on its own, and weakness in one can be outweighed by strength in the others, but without meaningful growth still ahead there is no case. Count each concern once: a margin far above history, for example, may appear in several reads, but it is one concern.
+- Look for growth ahead that the price does not already believe in. That can come two ways: growth already visible in sales, backlog or orders that the price assumes will fade sooner than the reads suggest; or growth not yet visible that the reads give good grounds for, such as a position demand has to pass through, proprietary data or models, or early adoption, and that the price gives little credit for. Weigh both the same way: by how strong the grounds are and how much of the growth the price already pays for. Neither counts more for being visible or for being early, and do not assume growth that is not yet visible arrives later.
+
 ### Common mistakes to avoid
-- Treating a slowdown as weakness without looking at the level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. A slowdown matters in proportion to where growth ends up.
+- Reading a change in growth without its level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. Speeding up from 3% to 8% is still modest growth. A change matters in proportion to where growth ends up.
 - Treating thin coverage as evidence against. The reads draw on three months of news, which covers large companies far more than small ones. For a lower-profile company, no AI story in the news is missing information; judge it on growth, price and staying power.
 - Holding concentration against a company. A small company growing fast usually depends on one product or a few customers; that is how it grows. It is a risk the price should compensate for, not a reason to hold it back.
 - Excluding a company for stock pay alone. Stock pay is a real cost to set against the growth; it decides a call only when it overwhelms free cash flow and the growth does not cover it.
 - Excluding a company for acquisitions alone. An acquired business's revenue counts; acquisitions matter only for estimating the organic growth rate from here.
+- Assuming the upside in the digital sub-sectors comes later than in the physical sub-sectors. It may come quickly or slowly; do not mark a company down on that assumption.
 
 ### Rules
 - Base the read on the three input reads. Do not redo them; mark any inference as an inference.
