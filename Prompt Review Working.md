@@ -7,7 +7,7 @@ Comparing the watchlist's prompts with the deep dive's, one read at a time, and 
 - **Piece 1 (Overall case and wrap-up) is done** and applied, with the earlier items 1 to 15 and item 9. Record: "Applied (record)" below.
 - **Piece 2 (Financial status): all agreed changes applied and tested** on the branch (record: "Piece 2 record" below), including the metrics and guidance comparison the user asked for (cash runway added; other deep dive metrics left out with reasons). **The user approved all piece 2 changes; piece 2 is complete.**
 - **Piece 3 (Valuation): approved edits applied** (record: "Piece 3 record" below). The reliability review found two more items (6 and 7), both applied. **The user confirmed piece 3 is complete.**
-- **Piece 4 (Growth) is complete** (record: "Piece 4 record" below). **Piece 5 (AI role) in progress** (record below).
+- **Piece 4 (Growth) is complete** (record: "Piece 4 record" below). **Piece 5 (AI role) is complete** (record below). Next: piece 6, shared instructions for the watchlist and the background-knowledge rule; then piece 7, the final README review.
 - **Nothing is on main.** The branch is `claude/blissful-pascal-z15w4b`. Push to main (`git push origin HEAD:main`) only when the user says so.
 - **`Prompt Edits Before and After.md`** shows every change on the branch against main, file by file, for the user's final review. Regenerate it after further changes (compare each file on `origin/main` with the branch). Delete it and this doc when the review is done.
 - **Open items:** see Held and Notes for the later pieces.
@@ -426,7 +426,7 @@ Lessons from this piece (the user's feedback): test every candidate against "is 
 2. **Margins check sentence, applied** (in deep dive Growth the years sentence comes first, as "Where fewer than five years are available, the gross margin’s five-year low says how many it covers."): in watchlist Current growth and Financial status and deep dive Growth and Financial status, replace the "unusually weak year ... unusually low or high" sentences with the Valuation check sentence; the one-way claim in each read stays.
 3. **Acceleration: left as is (user's decision).** The watchlist's two acceleration figures come from the screener (`Screener Scripts Documentation.md`) and are year-scale by design; the yearly view matters most for a one-to-two-year horizon. The deep dive also has a recent view (each quarter's YoY growth against the quarter before). The watchlist misses only a turn in the last quarter or two, which the deep dive tests.
 
-## Piece 5 record (AI role), in progress
+## Piece 5 record (AI role), applied on the branch
 
 1. **Thin coverage, applied:** deep dive AI role (Common mistakes, 1st bullet) now has the same reason sentence as the growth prompts.
 2. **Incomplete segments, applied:** the deep dive AI role bullet keeps "Take the full segment breakdown from the 10-K and 10-Q passages in the extracts." and adds: "Where they don’t give it, say what share of total revenue the listed segments cover, and do not treat the missing part as zero."
@@ -434,6 +434,8 @@ Lessons from this piece (the user's feedback): test every candidate against "is 
 4. **Broad terms gated, applied and tested** (user chose option 2, with two sentences of leeway): in `watchlist_filings.py`, these count only with AI or data center context within two sentences (GATED/CONTEXT): Power: nuclear, natural gas, geothermal; Memory: DRAM, NAND, SSDs; Processors (Accelerators): GPUs, accelerated computing, semiconductors, chips; Networking: optical, Ethernet; Cooling: thermal management. Context: AI, artificial intelligence, data center, hyperscaler, cloud service provider, generative, inference, large language model/LLM, machine learning. Test on 15 companies: average 10,255 -> 7,761 words, median 6,904 -> 6,525; Constellation 30,022 -> 4,291, Micron -4,381, Bloom -2,703, NVIDIA -2,496; mentions of HBM, AI, data centers, Blackwell, hyperscalers and Microsoft all kept. README filings list notes it. For comparison, watchlist news files average about 2,740 words (15 companies).
 5. **Joint venture and non-cancelable narrowed, applied and tested:** "joint venture" (AI Investments) is gated like the broad terms; "non-cancelable" (Shortage, Pricing, and Backlog) now matches only before orders, backlog or commitments ("non-cancel(l)?able (customer )?(orders?|backlog|commitments?)"), so lease wording doesn't match.
 6. **Business and Segments search, applied and tested** (user chose to run it for every company): the segment-specific terms of extraction search 1, window 400, added to the always-on searches. AI Role's incomplete-segments mistake now reads: "Taking Revenue by segment as the whole business when it is marked incomplete. Take the full segment breakdown from the filing passages. Where they don't give it, the note says what share of total revenue the listed segments cover; say so, and do not treat the missing part as zero." README filings list adds "Business and segments". Test with items 5 and 6 together, 15 companies: average 7,761 -> 7,191 words, median 6,525 -> 6,387; Celestica +1,018 (16 segment passages; FMP's segments cover 26% of its revenue).
+7. **Extraction prompt (deep dive), applied and tested** (`AI Data Extraction Prompt.md`): search 6's "non-cancel(l)?able" now matches only before orders, backlog or commitments, as in the watchlist; search 7's "joint venture" now needs AI, artificial intelligence, data center or hyperscaler wording within 100 characters (the deep dive's own proximity style; its script has no context gate). Test on the fetched files of CLS, FN, JBL and SANM: non-cancelable matches 5/4/4/4 -> 0 (all leases and purchase obligations), joint venture 0/5/0/17 -> 0 (none AI-related). Left as is, with reasons: broad core-business terms (the deep dive reads one company and its model removal step clears excess) and the watchlist's narrower rack/electrical terms (low value).
+8. **Piece 5 complete.** All five comparison pieces are done; next is piece 6.
 
 ## Held
 
@@ -457,7 +459,7 @@ Each piece compares one read with its counterpart and covers only the difference
 2. **Done: Financial status and Financial status.** See "Piece 2 record".
 3. **Done: Valuation and Valuation.** See "Piece 3 record".
 4. **Done: Growth and Current growth plus Potential growth.** See "Piece 4 record".
-5. **AI role and AI Role.**
+5. **Done: AI role and AI Role,** including the watchlist's filing searches. See "Piece 5 record".
 6. **Whether the watchlist needs its own shared instructions,** decided last, once the pieces show what every read has in common.
 7. **Final README review.** Check `AI Watchlist README.md` and `AI Deep Dive README.md` in full against the final prompts and scripts, for anything stale, missing or inconsistent. READMEs were updated alongside each edit so far; this is the end-to-end check.
 
