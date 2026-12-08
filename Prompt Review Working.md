@@ -36,15 +36,48 @@ Each answer ends with the edits this message would need to pass any check it fai
 3. **Watchlist, the growth mistake, worded as in the deep dive.** In Current growth, Potential growth and Overall case, replace the slowdown mistake with:
    > - Reading a change in growth without its level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. Speeding up from 3% to 8% is still modest growth. A change matters in proportion to where growth ends up.
 
-   `AI Watchlist/Prioritization Prompt.md` has the old wording too; decide when that file is reviewed.
+   It also goes in `Prioritization Prompt.md` (item 11).
 
 4. **Watchlist, Valuation: the news.** Replace "and News Sentiment shows why" with:
    > and News Sentiment gives the market's explanation, which is not necessarily the cause.
 
-## To rework
+5. **Watchlist, AI Role: sub-sectors from what the company sells.** Replace "Start from the current sub-sectors, then add, drop or keep each based on the description and the news." with:
+   > Start from the current sub-sectors, then add, drop or keep each based on what the company sells, as the description, the filing passages and the news show it, not on how often it mentions AI.
 
-5. **Deep dive, Valuation: the bullet on margins far above history.** Rework the whole bullet rather than add a sentence. It should cover both sides of a low P/E: cheap at today's margins, or the market already pricing margins falling back.
+6. **Watchlist, AI Role: businesses outside AI.** Add to the AI Role bullet:
+   > Where the inputs show businesses outside AI, say what they are and how large they are.
 
-## Noted for the wrap-up, pending the structural review
+7. **Watchlist, AI Role: a Common mistakes section.**
+   > ### Common mistakes to avoid
+   > - Taking Revenue by segment as the whole business when it is marked incomplete. The note says what share of total revenue the listed segments cover; say so, and do not treat the missing part as zero.
+   > - Giving a minor sub-sector as much weight as a major one. Weight each sub-sector by how much of the business it is; a minor one gets a brief mention.
 
-6. Two possible common mistakes for the deep dive wrap-up, from the watchlist's Overall case: holding concentration against a company, and marking a company down for stock pay alone. To be decided as part of the review of what the wrap-up needs as a whole.
+8. **Watchlist, Current growth: two rules.**
+   - Add: "The figures come from an API and can be wrong. Flag anything that looks strange, check it against the full statements, and say what you found."
+   - Change the interpretation rule to: "Interpreting what the figures show together is wanted, such as whether a speed-up is recent; one quarter is a signal, not a trend."
+
+9. **Watchlist, Potential growth: management's guidance.** Add News AI to Potential growth's inputs (a change to the build step in `watchlist_refresh.py`), and add to the backlog paragraph:
+   > Where News AI or the filing passages report management's guidance, say what it is and over what period.
+
+   Not adding the deep dive's "taking timelines and growth claims at face value" mistake: the watchlist leans toward potential growth, and the deep dive is where it gets tested.
+
+10. **Watchlist, Potential growth: backlog.** "whether it can be cancelled" becomes "whether it can be cancelled or delayed".
+
+11. **Same idea, same wording.**
+    - The kind-of-business multiple: use the watchlist Valuation wording ("Judging a multiple without regard to the kind of business. Software usually trades at higher multiples than hardware or construction, so a multiple that is high for one can be ordinary for the other.") in Valuation, the Prioritization prompt, and the deep dive's Valuation considerations.
+    - The growth mistake (item 3) also goes in the Prioritization prompt.
+
+12. **CapEx/D&A in the watchlist.** The numbers script computes it as a new column for Financial status, and the prompt gets the deep dive's guidance word for word. Settle the exact placement in the Financial status piece.
+
+## Decided against
+
+- **A demand-side downside read in the watchlist.** Deliberately left out so the watchlist does not lean pessimistic; its downside rests on financial status and valuation. Could be reconsidered later.
+- **The "timelines and growth claims" mistake in the watchlist.** See item 9.
+
+## Pieces still to do, in order
+
+1. **The margins bullet (was item 5).**
+2. **The deep dive wrap-up (was item 6):** a full Considerations and Common mistakes section for the verdict, built from the deep dive's own AI role, Growth, Financial status and Valuation prompts, plus what only the watchlist has, copied word for word, and the Prioritization bullet on two kinds of growth.
+3. **Financial status, both workflows:** what the deep dive has that the watchlist would gain from, at low cost; CapEx/D&A (item 12); the customer-deposits search test.
+4. **Literal alignment of shared wording** across the other reads (AI role, growth, valuation): identical where the point is the same; a stated reason where the data differs (one P/E against two, Debt / OCF when OCF is negative, currency).
+5. **Whether the watchlist needs its own shared instructions,** decided last, once the alignment shows what is common to every read.
