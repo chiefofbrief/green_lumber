@@ -1,28 +1,43 @@
 # Prompt Edits: Before and After
 
-Each approved edit, showing the original passage and the new one. Generated from the files before and after the edits were applied. Delete this file when the review is done.
+Every change on the working branch, compared with main, file by file. Prompt and README changes show the original passage and the new one, under the section they're in; script changes show the code diff. `Prompt Review Working.md` says which decision each change comes from. Delete this file when the review is done.
 
-## E1 (item 1). Watchlist Current growth: where the growth comes from
+Files changed:
 
-**File:** `Refresh Prompts.md`, in Current growth.
+- `AI Watchlist/Refresh Prompts.md`
+- `AI Watchlist/Prioritization Prompt.md`
+- `AI Deep Dive/Deep Dive Prompts.md`
+- `AI Deep Dive/AI Data Extraction Prompt.md`
+- `AI Watchlist/AI Watchlist README.md`
+- `scripts/docs/Stock Scripts Documentation.md`
+- `AI Watchlist/scripts/watchlist_filings.py`
+- `AI Watchlist/scripts/watchlist_numbers.py`
+- `AI Watchlist/scripts/watchlist_refresh.py`
+- `scripts/stock scripts/numbers.py`
+
+## AI Watchlist/Refresh Prompts.md
+
+### Change 1: AI Role
 
 **Before:**
 
 ````text
-Where revenue by segment is given, say which segments are driving the growth, noting that these figures are for the latest fiscal year and can lag the quarterly figures.
+- **Sub-sectors:** the sub-sectors from `AI Sub-Sectors.md` the company belongs to, as a plain comma-separated list using these names: networking, power, electrical, wafers, cooling, data, trust, runtime, processors, racks, memory, tools. Start from the current sub-sectors, then add, drop or keep each based on the description and the news. No tiers. If none fit, write "none".
+- **AI Role:** a short paragraph or two, about 150-250 words, on what the company does in AI: its products or services and its customers, citing the evidence (figures, named products, customers, dates) and whether it comes from the description, the news, the 10-K or the 10-Q. Where the inputs show how much of the business this is (for example, segment revenue or growth) or how significant a player it is (for example, named customers, customer concentration, partners or market share), include it. Do not comment on what the inputs leave out.
 ````
 
 **After:**
 
 ````text
-Where revenue by segment is given, say which segments are driving the growth, noting that these figures are for the latest fiscal year and can lag the quarterly figures.
+- **Sub-sectors:** the sub-sectors from `AI Sub-Sectors.md` the company belongs to, as a plain comma-separated list using these names: networking, power, electrical, wafers, cooling, data, trust, runtime, processors, racks, memory, tools. Start from the current sub-sectors, then add, drop or keep each based on what the company sells, as the description, the filing passages and the news show it, not on how often it mentions AI. No tiers. If none fit, write "none".
+- **AI Role:** a short paragraph or two, about 150-250 words, on what the company does in AI: its products or services and its customers, citing the evidence (figures, named products, customers, dates) and whether it comes from the description, the news, the 10-K or the 10-Q. Where the inputs show how much of the business this is (for example, segment revenue or growth) or how significant a player it is (for example, named customers, customer concentration, partners or market share), include it. Where the inputs show businesses outside AI, say what they are and how large they are. Where News AI or the filing passages report management's guidance, say what it is and over what period. Do not comment on what the inputs leave out.
 
-Where the full statements show that part of the growth comes from an acquisition, or from an easy comparison with a weak period a year earlier, say so.
+### Common mistakes to avoid
+- Taking Revenue by segment as the whole business when it is marked incomplete. The note says what share of total revenue the listed segments cover; say so, and do not treat the missing part as zero.
+- Giving a minor sub-sector as much weight as a major one. Weight each sub-sector by how much of the business it is; a minor one gets a brief mention.
 ````
 
-## E2a (item 2). Watchlist Current growth: checking the five-year low
-
-**File:** `Refresh Prompts.md`, in Current growth.
+### Change 2: Current growth
 
 **Before:**
 
@@ -33,28 +48,22 @@ Where the full statements show that part of the growth comes from an acquisition
 **After:**
 
 ````text
-- **Gross margin vs 5-yr low:** how far gross margin, what the company keeps from each sale after the direct cost of making it, is above its lowest annual level of the last five years, in percentage points. The current gross margin is the last four quarters (TTM); a negative figure means it is below every yearly level of the last five years. A gap far above history may mean part of the growth is coming from higher prices rather than more volume, and that it may be temporary if prices fall back. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. The full statements, which go back about ten years, show whether that year was unusually weak.
+- **Gross margin vs 5-yr low:** how far gross margin, what the company keeps from each sale after the direct cost of making it, is above its lowest annual level of the last five years, in percentage points. The current gross margin is the last four quarters (TTM); a negative figure means it is below every yearly level of the last five years. A gap far above history may mean part of the growth is coming from higher prices rather than more volume, and that it may be temporary if prices fall back. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. The full statements, which go back about ten years, show how today's margin compares with a longer history and whether the five-year low was unusually low or high.
 ````
 
-## E2b (item 2). Watchlist Financial status: checking the five-year low
-
-**File:** `Refresh Prompts.md`, in Financial status.
+### Change 3: Current growth
 
 **Before:**
 
-````text
-- **Then ask whether today's cash flow rests on temporary margins.** Gross margin vs 5-yr low shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. If it is far above, part of today's cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back. Ask whether it could still afford its current level of investment then. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. A negative figure means margins are below every recent yearly level.
-````
+*(nothing: new text added)*
 
 **After:**
 
 ````text
-- **Then ask whether today's cash flow rests on temporary margins.** Gross margin vs 5-yr low shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. If it is far above, part of today's cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back. Ask whether it could still afford its current level of investment then. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. The full statements, which go back about ten years, show whether that year was unusually weak. A negative figure means margins are below every recent yearly level.
+Where the full statements show that part of the growth comes from an acquisition, or from an easy comparison with a weak period a year earlier, say so.
 ````
 
-## E3 (item 3). Watchlist Current growth, Potential growth and Overall case: the growth mistake (replace all 3 occurrences)
-
-**File:** `Refresh Prompts.md`. Changed in 3 places: Current growth, Potential growth, Overall case.
+### Change 4: Current growth > Common mistakes to avoid
 
 **Before:**
 
@@ -68,81 +77,7 @@ Where the full statements show that part of the growth comes from an acquisition
 - Reading a change in growth without its level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. Speeding up from 3% to 8% is still modest growth. A change matters in proportion to where growth ends up.
 ````
 
-## E4 (item 4). Watchlist Valuation: the news
-
-**File:** `Refresh Prompts.md`, in Valuation.
-
-**Before:**
-
-````text
-**Then look at how the market got here.** The 1-year price change and the distance from the 52-week high show how far the price has already moved, and News Sentiment shows why. Read together with the growth, they show whether a move reflects mood or a real change in the business:
-````
-
-**After:**
-
-````text
-**Then look at how the market got here.** The 1-year price change and the distance from the 52-week high show how far the price has already moved, and News Sentiment gives the market's explanation, which is not necessarily the cause. Read together with the growth, they show whether a move reflects mood or a real change in the business:
-````
-
-## E5 (item 5). Watchlist AI Role: sub-sectors from what the company sells
-
-**File:** `Refresh Prompts.md`, in AI Role.
-
-**Before:**
-
-````text
-- **Sub-sectors:** the sub-sectors from `AI Sub-Sectors.md` the company belongs to, as a plain comma-separated list using these names: networking, power, electrical, wafers, cooling, data, trust, runtime, processors, racks, memory, tools. Start from the current sub-sectors, then add, drop or keep each based on the description and the news. No tiers. If none fit, write "none".
-````
-
-**After:**
-
-````text
-- **Sub-sectors:** the sub-sectors from `AI Sub-Sectors.md` the company belongs to, as a plain comma-separated list using these names: networking, power, electrical, wafers, cooling, data, trust, runtime, processors, racks, memory, tools. Start from the current sub-sectors, then add, drop or keep each based on what the company sells, as the description, the filing passages and the news show it, not on how often it mentions AI. No tiers. If none fit, write "none".
-````
-
-## E6 (item 6). Watchlist AI Role: businesses outside AI
-
-**File:** `Refresh Prompts.md`, in AI Role.
-
-**Before:**
-
-````text
-- **AI Role:** a short paragraph or two, about 150-250 words, on what the company does in AI: its products or services and its customers, citing the evidence (figures, named products, customers, dates) and whether it comes from the description, the news, the 10-K or the 10-Q. Where the inputs show how much of the business this is (for example, segment revenue or growth) or how significant a player it is (for example, named customers, customer concentration, partners or market share), include it. Do not comment on what the inputs leave out.
-````
-
-**After:**
-
-````text
-- **AI Role:** a short paragraph or two, about 150-250 words, on what the company does in AI: its products or services and its customers, citing the evidence (figures, named products, customers, dates) and whether it comes from the description, the news, the 10-K or the 10-Q. Where the inputs show how much of the business this is (for example, segment revenue or growth) or how significant a player it is (for example, named customers, customer concentration, partners or market share), include it. Where the inputs show businesses outside AI, say what they are and how large they are. Do not comment on what the inputs leave out.
-````
-
-## E7 (item 7). Watchlist AI Role: a Common mistakes section, before its Rules
-
-**File:** `Refresh Prompts.md`, in AI Role.
-
-**Before:**
-
-````text
-### Rules
-- The reads should be primarily based on the source data/inputs. Your knowledge can be incorporated, or even dispute the source data, where it adds value, but it must be labeled as '(background knowledge)'.
-- Where the inputs are thin or conflict, say so.
-````
-
-**After:**
-
-````text
-### Common mistakes to avoid
-- Taking Revenue by segment as the whole business when it is marked incomplete. The note says what share of total revenue the listed segments cover; say so, and do not treat the missing part as zero.
-- Giving a minor sub-sector as much weight as a major one. Weight each sub-sector by how much of the business it is; a minor one gets a brief mention.
-
-### Rules
-- The reads should be primarily based on the source data/inputs. Your knowledge can be incorporated, or even dispute the source data, where it adds value, but it must be labeled as '(background knowledge)'.
-- Where the inputs are thin or conflict, say so.
-````
-
-## E8 (item 8). Watchlist Current growth: two rules
-
-**File:** `Refresh Prompts.md`, in Current growth.
+### Change 5: Current growth > Rules
 
 **Before:**
 
@@ -157,39 +92,7 @@ Where the full statements show that part of the growth comes from an acquisition
 - The figures come from an API and can be wrong. Flag anything that looks strange, check it against the full statements, and say what you found.
 ````
 
-## E9 (item 9). Watchlist AI Role and Potential growth: management's guidance
-
-**File:** `Refresh Prompts.md`, in AI Role.
-
-**Before:**
-
-````text
-- **AI Role:** a short paragraph or two, about 150-250 words, on what the company does in AI: its products or services and its customers, citing the evidence (figures, named products, customers, dates) and whether it comes from the description, the news, the 10-K or the 10-Q. Where the inputs show how much of the business this is (for example, segment revenue or growth) or how significant a player it is (for example, named customers, customer concentration, partners or market share), include it. Where the inputs show businesses outside AI, say what they are and how large they are. Do not comment on what the inputs leave out.
-````
-
-**After:**
-
-````text
-- **AI Role:** a short paragraph or two, about 150-250 words, on what the company does in AI: its products or services and its customers, citing the evidence (figures, named products, customers, dates) and whether it comes from the description, the news, the 10-K or the 10-Q. Where the inputs show how much of the business this is (for example, segment revenue or growth) or how significant a player it is (for example, named customers, customer concentration, partners or market share), include it. Where the inputs show businesses outside AI, say what they are and how large they are. Where News AI or the filing passages report management's guidance, say what it is and over what period. Do not comment on what the inputs leave out.
-````
-
-**File:** `Refresh Prompts.md`, in Potential growth.
-
-**Before:**
-
-````text
-The read should say how much of the potential growth is already visible in current growth and how much is still ahead. Where the filing passages give backlog, remaining performance obligations, multiyear agreements or new capacity, use them for this: say how much it is relative to sales and, where stated, how much converts within a year and whether it can be cancelled or delayed.
-````
-
-**After:**
-
-````text
-The read should say how much of the potential growth is already visible in current growth and how much is still ahead. Where the filing passages give backlog, remaining performance obligations, multiyear agreements or new capacity, use them for this: say how much it is relative to sales and, where stated, how much converts within a year and whether it can be cancelled or delayed. Where AI Role or the filing passages report management's guidance, say what it is and over what period.
-````
-
-## E10 (item 10). Watchlist Potential growth: backlog cancelled or delayed
-
-**File:** `Refresh Prompts.md`, in Potential growth.
+### Change 6: Potential growth
 
 **Before:**
 
@@ -200,12 +103,10 @@ The read should say how much of the potential growth is already visible in curre
 **After:**
 
 ````text
-The read should say how much of the potential growth is already visible in current growth and how much is still ahead. Where the filing passages give backlog, remaining performance obligations, multiyear agreements or new capacity, use them for this: say how much it is relative to sales and, where stated, how much converts within a year and whether it can be cancelled or delayed.
+The read should say how much of the potential growth is already visible in current growth and how much is still ahead. Where the filing passages give backlog, remaining performance obligations, multiyear agreements or new capacity, use them for this: say how much it is relative to sales and, where stated, how much converts within a year and whether it can be cancelled or delayed. Where AI Role or the filing passages report management's guidance, say what it is and over what period.
 ````
 
-## E11a (item 11). Prioritization: the growth mistake
-
-**File:** `Prioritization Prompt.md`, in Prioritization.
+### Change 7: Potential growth > Common mistakes to avoid
 
 **Before:**
 
@@ -219,9 +120,159 @@ The read should say how much of the potential growth is already visible in curre
 - Reading a change in growth without its level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. Speeding up from 3% to 8% is still modest growth. A change matters in proportion to where growth ends up.
 ````
 
-## E11b (item 11). Prioritization: the kind-of-business multiple, worded as in watchlist Valuation
+### Change 8: Financial status
 
-**File:** `Prioritization Prompt.md`, in Prioritization.
+**Before:**
+
+*(nothing: new text added)*
+
+**After:**
+
+````text
+- **Then see whether it is investing to grow or to maintain.** CapEx/D&A compares capital spending with depreciation, and is displayed as a percentage (150% means 1.5x). Below 1.0x, the company is spending less than its assets are depreciating: either an asset-light business model or underinvestment that will eventually impair competitiveness. Around 1.0x is maintenance mode, replacing assets roughly as they wear out. Above 1.5x is active growth investment beyond replacement: acceptable, even desirable, if returns on that investment are strong, and concerning if sustained high capital spending isn't translating into revenue or margin growth. Large acquisitions raise D&A through the amortization of acquired intangibles, which makes the ratio appear artificially low; capital spending as a share of sales is then the cleaner measure.
+````
+
+### Change 9: Financial status
+
+**Before:**
+
+````text
+- **Then ask whether today's cash flow rests on temporary margins.** Gross margin vs 5-yr low shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. If it is far above, part of today's cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back. Ask whether it could still afford its current level of investment then. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. A negative figure means margins are below every recent yearly level.
+- **Then ask whether today's cash flow rests on customer prepayments.** If deferred revenue on the balance sheet has risen sharply over the year, part of today's operating cash may be customers paying in advance. For a business that sells equipment or builds projects, these prepayments can reverse as the orders are delivered, so today's cash flow may overstate what is normal. For a software or subscription business, deferred revenue grows normally as it bills customers in advance, and a rise is not a warning sign.
+````
+
+**After:**
+
+````text
+- **Then ask whether today's cash flow rests on temporary margins.** Gross margin vs 5-yr low shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. If it is far above, part of today's cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back. Ask whether it could still afford its current level of investment then. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. The full statements, which go back about ten years, show how today's margin compares with a longer history and whether the five-year low was unusually low or high. A negative figure means margins are below every recent yearly level.
+- **Then ask whether today's cash flow rests on customer prepayments.** If deferred revenue on the balance sheet has risen sharply over the year, part of today's operating cash may be customers paying in advance. For a business that sells equipment or builds projects, these prepayments can reverse as the orders are delivered, so today's cash flow may overstate what is normal. For a software or subscription business, deferred revenue grows normally as it bills customers in advance, and a rise is not a warning sign. Deferred revenue in the full statements can be missing or wrong, so customer deposits or advance payments in the filing passages are worth checking too.
+````
+
+### Change 10: Financial status
+
+**Before:**
+
+````text
+- **Then judge whether it could carry its debt in a downturn.** Debt / OCF is how many years of operating cash flow would repay all its debt: under 3 years is strong, 3 to 6 moderate, over 6 weak. Net debt or net cash shows whether its cash would cover the debt anyway; a company with net cash is protected even if its cash flow falls. Debt matters more in a downturn, because the payments continue while revenue falls. When OCF is negative, Debt / OCF cannot be calculated, so the cash on hand, and how long it would last, become the question. Where the filing passages show that a few customers account for a large share of sales, say how losing one would affect cash flow and the ability to carry the debt.
+````
+
+**After:**
+
+````text
+- **Then judge whether it could carry its debt in a downturn.** Debt / OCF is how many years of operating cash flow would repay all its debt: under 3 years is strong, 3 to 6 moderate, over 6 weak. Net debt or net cash shows whether its cash would cover the debt anyway; a company with net cash is protected even if its cash flow falls. Net debt counts cash and short-term investments together, and the figure shows each separately. Short-term investments are usually bonds and bills that can be turned into cash quickly, but they can include stakes in public companies, whose value can swing. Where they are large, look at how much of the cushion is cash and how much is short-term investments. Debt matters more in a downturn, because the payments continue while revenue falls. When OCF is negative, Debt / OCF cannot be calculated, so the cash on hand, and how long it would last, become the question. Where the filing passages show that a few customers account for a large share of sales, say how losing one would affect cash flow and the ability to carry the debt.
+````
+
+### Change 11: Financial status > Inputs
+
+**Before:**
+
+````text
+- The company's row in `AI Watchlist/scratch/Financial status.md`: OCF margin (TTM), FCF margin (TTM), Capex (% of sales, TTM), SBC (% of sales, TTM), FCF margin (last 5 FY), Share count change (YoY), Debt / OCF, Net debt or net cash, Gross margin vs 5-yr low. `AI Watchlist/scratch/{SYMBOL}_numbers.md` says how each is calculated.
+````
+
+**After:**
+
+````text
+- The company's row in `AI Watchlist/scratch/Financial status.md`: OCF margin (TTM), FCF margin (TTM), Capex (% of sales, TTM), CapEx / D&A, SBC (% of sales, TTM), FCF margin (last 5 FY), Share count change (YoY), Debt / OCF, Net debt or net cash, Gross margin vs 5-yr low. `AI Watchlist/scratch/{SYMBOL}_numbers.md` says how each is calculated.
+````
+
+### Change 12: Financial status > Rules
+
+**Before:**
+
+````text
+- Net debt or net cash is in the company's reporting currency, shown in brackets; do not convert it.
+````
+
+**After:**
+
+````text
+- Net debt or net cash is in the company's reporting currency, shown in brackets with the split between cash and short-term investments; do not convert it.
+````
+
+### Change 13: Valuation
+
+**Before:**
+
+````text
+**Then look at how the market got here.** The 1-year price change and the distance from the 52-week high show how far the price has already moved, and News Sentiment shows why. Read together with the growth, they show whether a move reflects mood or a real change in the business:
+````
+
+**After:**
+
+````text
+**Then look at how the market got here.** The 1-year price change and the distance from the 52-week high show how far the price has already moved, and News Sentiment gives the market's explanation, which is not necessarily the cause. Read together with the growth, they show whether a move reflects mood or a real change in the business:
+````
+
+### Change 14: Overall case
+
+**Before:**
+
+````text
+Read the three together, not as a checklist. None is a filter on its own, and weakness in one can be outweighed by strength in the others, but without meaningful growth still ahead there is no case. Count each concern once: a margin far above history, for example, may appear in several reads, but it is one concern.
+````
+
+**After:**
+
+*(deleted)*
+
+### Change 15: Overall case > Considerations
+
+**Before:**
+
+*(nothing: new text added)*
+
+**After:**
+
+````text
+### Considerations
+- Read Potential growth, Valuation and Financial status together, not as a checklist. None is a filter on its own, and weakness in one can be outweighed by strength in the others, but without meaningful growth still ahead there is no case. Count each concern once: a margin far above history, for example, may appear in several reads, but it is one concern.
+- Look for growth ahead that the price does not already believe in. That can come two ways: growth already visible in sales, backlog or orders that the price assumes will fade sooner than the reads suggest; or growth not yet visible that the reads give good grounds for, such as a position demand has to pass through, proprietary data or models, or early adoption, and that the price gives little credit for. Weigh both the same way: by how strong the grounds are and how much of the growth the price already pays for. Neither counts more for being visible or for being early, and do not assume growth that is not yet visible arrives later.
+````
+
+### Change 16: Overall case > Common mistakes to avoid
+
+**Before:**
+
+````text
+- Treating a slowdown as weakness without looking at the level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. A slowdown matters in proportion to where growth ends up.
+````
+
+**After:**
+
+````text
+- Reading a change in growth without its level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. Speeding up from 3% to 8% is still modest growth. A change matters in proportion to where growth ends up.
+````
+
+### Change 17: Overall case > Common mistakes to avoid
+
+**Before:**
+
+*(nothing: new text added)*
+
+**After:**
+
+````text
+- Assuming the upside in the digital sub-sectors comes later than in the physical sub-sectors. It may come quickly or slowly; do not mark a company down on that assumption.
+````
+
+## AI Watchlist/Prioritization Prompt.md
+
+### Change 1: Prioritization > Common mistakes to avoid
+
+**Before:**
+
+````text
+- Treating a slowdown as weakness without looking at the level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. A slowdown matters in proportion to where growth ends up.
+````
+
+**After:**
+
+````text
+- Reading a change in growth without its level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. Speeding up from 3% to 8% is still modest growth. A change matters in proportion to where growth ends up.
+````
+
+### Change 2: Prioritization > Common mistakes to avoid
 
 **Before:**
 
@@ -235,26 +286,114 @@ The read should say how much of the potential growth is already visible in curre
 - Judging a multiple without regard to the kind of business. Software usually trades at higher multiples than hardware or construction, so a multiple that is high for one can be ordinary for the other.
 ````
 
-## E13 (item 13). Deep dive Wrap-up: replace the whole Considerations section (it runs to the end of the file)
+## AI Deep Dive/Deep Dive Prompts.md
 
-**File:** `Deep Dive Prompts.md`, in Wrap-up.
+### Change 1: Growth > Considerations
 
 **Before:**
 
 ````text
-### Considerations
-- Read the earlier answers together, not as a checklist. None is a filter on its own, and weakness in one can be outweighed by strength in the others, but without meaningful growth still ahead there is no case. Count each concern once: a margin far above history, for example, may appear in several answers, but it is one concern.
-- The market's view can feed back into the business. Where the price has fallen far or stayed low, or the press is harsh, look for signs that raising money has become harder or costlier, or that the company has changed its plans: investment delayed, or shares sold at a low price. Where the price has run up, look for the opposite: shares sold or acquisitions paid for in stock while the price is high. This matters most for a company that relies on outside money to fund its growth.
+- The five-year low in gross margin can be an unusually weak year, so treat a large gap above it as a possible sign, not proof. The full statements, which go back about ten years, are available for reference.
 ````
 
 **After:**
 
 ````text
-### Considerations
-- Read the earlier answers together, not as a checklist. None is a filter on its own, and weakness in one can be outweighed by strength in the others, but without meaningful growth still ahead there is no case. Count each concern once: a margin far above history, for example, may appear in several answers, but it is one concern.
-- Look for growth ahead that the price does not already believe in. That can come two ways: growth already visible in sales, backlog or orders that the price assumes will fade sooner than the answers suggest; or growth not yet visible that the answers give good grounds for, such as a position demand has to pass through, proprietary data or models, or early adoption, and that the price gives little credit for. Weigh both the same way: by how strong the grounds are and how much of the growth the price already pays for. Neither counts more for being visible or for being early, and do not assume growth that is not yet visible arrives later.
-- The market's view can feed back into the business. Where the price has fallen far or stayed low, or the press is harsh, look for signs that raising money has become harder or costlier, or that the company has changed its plans: investment delayed, or shares sold at a low price. Where the price has run up, look for the opposite: shares sold or acquisitions paid for in stock while the price is high. This matters most for a company that relies on outside money to fund its growth.
+- The five-year low in gross margin can be an unusually weak year, so treat a large gap above it as a possible sign, not proof. The full statements, which go back about ten years, show how today’s margin compares with a longer history and whether the five-year low was unusually low or high.
+````
 
+### Change 2: Financial status > Considerations
+
+**Before:**
+
+````text
+- The gross margin’s Δ vs Trough in Key Metrics shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. If it is far above, part of today’s cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back; what matters then is whether it could still afford its current level of investment. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. The full statements, which go back about ten years, are available for reference. A negative figure means margins are below every recent yearly level.
+````
+
+**After:**
+
+````text
+- The gross margin’s Δ vs Trough in Key Metrics shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. If it is far above, part of today’s cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back; what matters then is whether it could still afford its current level of investment. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. The full statements, which go back about ten years, show how today’s margin compares with a longer history and whether the five-year low was unusually low or high. A negative figure means margins are below every recent yearly level.
+````
+
+### Change 3: Financial status > Considerations
+
+**Before:**
+
+````text
+- Debt / OCF is how many years of operating cash flow would repay all its debt: under 3 years is strong, 3 to 6 moderate, over 6 weak. Net debt or net cash shows whether its cash would cover the debt anyway; a company with net cash is protected even if its cash flow falls. When OCF is negative, Debt / OCF shows a negative figure that has no meaning, so the cash on hand, and how long it would last, become the question.
+````
+
+**After:**
+
+````text
+- Debt / OCF is how many years of operating cash flow would repay all its debt: under 3 years is strong, 3 to 6 moderate, over 6 weak. Net debt or net cash shows whether its cash would cover the debt anyway; a company with net cash is protected even if its cash flow falls. When OCF is negative, Debt / OCF cannot be calculated, so the cash on hand, and how long it would last, become the question.
+- Net debt counts cash and short-term investments together, and the detailed financials show each separately. Short-term investments are usually bonds and bills that can be turned into cash quickly, but they can include stakes in public companies, whose value can swing. Where they are large, look at how much of the cushion is cash and how much is short-term investments.
+````
+
+### Change 4: Financial status > Considerations
+
+**Before:**
+
+````text
+- The data summary marks every amount with a dollar sign, but the amounts are in the company’s reporting currency, which the full statements name (reportedCurrency). For a company that does not report in US dollars, read them in that currency and do not convert them.
+````
+
+**After:**
+
+````text
+- Amounts from the financial statements are in the company’s reporting currency, shown by its currency code (for example, 39.47B EUR) where it is not US dollars; do not convert them.
+````
+
+### Change 5: Valuation > Considerations
+
+**Before:**
+
+````text
+- The data summary shows two P/Es. GAAP P/E is the price over the last four quarters’ reported earnings per share, so acquisition costs or one-off charges can push it up. Adjusted P/E is the price over the last four quarters’ adjusted earnings per share, the figure the company reports against analysts’ estimates, which leaves out items the company chooses to exclude. Either can be the higher.
+````
+
+**After:**
+
+````text
+- The data summary shows two P/Es. GAAP P/E is the market cap over the last four quarters’ reported net income, both in US dollars, so acquisition costs or one-off charges can push it up. Adjusted P/E is the price over the last four quarters’ adjusted earnings per share, the figure the company reports against analysts’ estimates, which leaves out items the company chooses to exclude. Either can be the higher.
+````
+
+### Change 6: Valuation > Considerations
+
+**Before:**
+
+````text
+- The multiples are measured at current margins, so where margins are far above their usual level, the multiples look cheaper than they would at normal margins. The gross margin’s Δ vs Trough in Key Metrics shows how the last four quarters compare with the lowest year of the last five. Where the gap is large, the full statements show whether that year was unusually weak.
+````
+
+**After:**
+
+````text
+- The multiples are measured at current margins, so where margins are far above their usual level, the multiples look cheaper than they would at normal margins. The gross margin’s Δ vs Trough in Key Metrics shows how the last four quarters compare with the lowest year of the last five. Where the gap is large, the full statements show how today’s margin compares with a longer history and whether the five-year low was unusually low or high.
+````
+
+### Change 7: Wrap-up > Considerations
+
+**Before:**
+
+*(nothing: new text added)*
+
+**After:**
+
+````text
+- Look for growth ahead that the price does not already believe in. That can come two ways: growth already visible in sales, backlog or orders that the price assumes will fade sooner than the answers suggest; or growth not yet visible that the answers give good grounds for, such as a position demand has to pass through, proprietary data or models, or early adoption, and that the price gives little credit for. Weigh both the same way: by how strong the grounds are and how much of the growth the price already pays for. Neither counts more for being visible or for being early, and do not assume growth that is not yet visible arrives later.
+````
+
+### Change 8: Wrap-up > Common mistakes to avoid
+
+**Before:**
+
+*(nothing: new text added)*
+
+**After:**
+
+````text
 ### Common mistakes to avoid
 - Reading a change in growth without its level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. Speeding up from 3% to 8% is still modest growth. A change matters in proportion to where growth ends up.
 - Treating thin coverage as evidence against. The answers draw on three months of news, which covers large companies far more than small ones. For a lower-profile company, no AI story in the news is missing information; judge it on growth, price and staying power.
@@ -265,72 +404,37 @@ The read should say how much of the potential growth is already visible in curre
 - Taking the timelines and growth claims you read at face value. New technology attracts optimism, and companies, news, and analysts tend to run ahead of what has actually been built. Treat them as optimistic until the numbers back them.
 ````
 
-## E14a (item 14). Watchlist Overall case: remove the paragraph from the body (it moves to Considerations)
+## AI Deep Dive/AI Data Extraction Prompt.md
 
-**File:** `Refresh Prompts.md`, in Overall case.
-
-**Before:**
-
-````text
-Read the three together, not as a checklist. None is a filter on its own, and weakness in one can be outweighed by strength in the others, but without meaningful growth still ahead there is no case. Count each concern once: a margin far above history, for example, may appear in several reads, but it is one concern.
-````
-
-**After:**
-
-*(deleted)*
-
-## E14b (item 14). Watchlist Overall case: add a Considerations section after Output
-
-**File:** `Refresh Prompts.md`, in Overall case.
+### Change 1: Scripts > Stage script (Step 1)
 
 **Before:**
 
 ````text
-### Output
-Write **Overall case** into the company's row in `AI Watchlist/scratch/Overall case.md`: three paragraphs, about 200-300 words in all: the case for, the case against, and what it hinges on.
-
-### Common mistakes to avoid
+("8. Funding for AI Investments", r"equity offerings?|public offerings?|capital raise|bought deal|follow-on|at-the-market|underwritten|proceeds from (the )?(issuance|offering)|net proceeds|common shares offered|underwriting agreement|senior notes|convertible (notes|debt)|(notes|bonds) offering|(amend|upsiz|increas|extend|refinanc|new).{0,100}(credit (facility|agreement)|revolver|term (a |b )?loan)|(credit (facility|agreement)|revolver|term (a |b )?loan).{0,100}(amend|upsiz|increas|extend|refinanc)|available liquidity|liquidity of|vendor financing|customer financing|customer (cash )?deposits|advance payments?|(customers?|suppliers?).{0,80}(equity investment|invest(s|ed|ing) in)|special purpose (vehicle|entity)|off-balance", 400),
 ````
 
 **After:**
 
 ````text
-### Output
-Write **Overall case** into the company's row in `AI Watchlist/scratch/Overall case.md`: three paragraphs, about 200-300 words in all: the case for, the case against, and what it hinges on.
-
-### Considerations
-- Read Potential growth, Valuation and Financial status together, not as a checklist. None is a filter on its own, and weakness in one can be outweighed by strength in the others, but without meaningful growth still ahead there is no case. Count each concern once: a margin far above history, for example, may appear in several reads, but it is one concern.
-- Look for growth ahead that the price does not already believe in. That can come two ways: growth already visible in sales, backlog or orders that the price assumes will fade sooner than the reads suggest; or growth not yet visible that the reads give good grounds for, such as a position demand has to pass through, proprietary data or models, or early adoption, and that the price gives little credit for. Weigh both the same way: by how strong the grounds are and how much of the growth the price already pays for. Neither counts more for being visible or for being early, and do not assume growth that is not yet visible arrives later.
-
-### Common mistakes to avoid
+("8. Funding for AI Investments", r"equity offerings?|public offerings?|capital raise|bought deal|follow-on|at-the-market|underwritten|proceeds from (the )?(issuance|offering)|net proceeds|common shares offered|underwriting agreement|senior notes|convertible (notes|debt)|(notes|bonds) offering|(amend|upsiz|increas|extend|refinanc|new).{0,100}(credit (facility|agreement)|revolver|term (a |b )?loan)|(credit (facility|agreement)|revolver|term (a |b )?loan).{0,100}(amend|upsiz|increas|extend|refinanc)|available liquidity|liquidity of|vendor financing|customer financing|customer (cash )?deposits|customer advances?|advances? from customers|advance payments?|(customers?|suppliers?).{0,80}(equity investment|invest(s|ed|ing) in)|special purpose (vehicle|entity)|off-balance", 400),
 ````
 
-## E14c (item 14). Watchlist Overall case: add the digital-timing mistake after the acquisitions mistake
+## AI Watchlist/AI Watchlist README.md
 
-**File:** `Refresh Prompts.md`, in Overall case.
+### Change 1: Full profiles > Financial status
 
 **Before:**
 
-````text
-- Excluding a company for acquisitions alone. An acquired business's revenue counts; acquisitions matter only for estimating the organic growth rate from here.
-
-### Rules
-- Base the read on the three input reads. Do not redo them; mark any inference as an inference.
-````
+*(nothing: new text added)*
 
 **After:**
 
 ````text
-- Excluding a company for acquisitions alone. An acquired business's revenue counts; acquisitions matter only for estimating the organic growth rate from here.
-- Assuming the upside in the digital sub-sectors comes later than in the physical sub-sectors. It may come quickly or slowly; do not mark a company down on that assumption.
-
-### Rules
-- Base the read on the three input reads. Do not redo them; mark any inference as an inference.
+  - CapEx / D&A (figures)
 ````
 
-## E15 (README fix agreed at the start of the review). Watchlist README: the Origin field
-
-**File:** `AI Watchlist README.md`, in Watchlist.
+### Change 2: Watchlist > Summary table
 
 **Before:**
 
@@ -343,3 +447,505 @@ How the company entered the watchlist, before tiering. A record, not a judgment 
 ````text
 How the company entered the watchlist in the first run. A record, not a judgment of quality.
 ````
+
+### Change 3: Data sources > Figures
+
+**Before:**
+
+*(nothing: new text added)*
+
+**After:**
+
+````text
+  - CapEx / D&A, capital expenditure over depreciation and amortization
+````
+
+### Change 4: Data sources > Figures
+
+**Before:**
+
+````text
+  - Net debt or net cash, total debt minus cash and short-term investments, in the company's reporting currency
+````
+
+**After:**
+
+````text
+  - Net debt or net cash, total debt minus cash and short-term investments, in the company's reporting currency, with cash and short-term investments each shown
+````
+
+### Change 5: Data sources > Filings
+
+**Before:**
+
+*(nothing: new text added)*
+
+**After:**
+
+````text
+  - Customer deposits and advance payments
+````
+
+## scripts/docs/Stock Scripts Documentation.md
+
+### Change 1: numbers.py
+
+**Before:**
+
+*(nothing: new text added)*
+
+**After:**
+
+````text
+- `GET /quote-short?symbol={CUR}USD`  (exchange rate, for a company that does not report in USD: EV/Sales and GAAP P/E are in USD)
+````
+
+### Change 2: numbers.py
+
+**Before:**
+
+*(nothing: new text added)*
+
+**After:**
+
+````text
+  TTM is the last four quarters, or the last two half-years for a company that reports half-yearly (the report says so). Statement amounts are in the reporting currency, shown by its code where it is not USD.
+````
+
+### Change 3: numbers.py
+
+**Before:**
+
+````text
+     D&A, Acquisitions, Shares Out, Working Capital, Total Debt, Cash, Net Debt. **Computed
+````
+
+**After:**
+
+````text
+     D&A, Acquisitions, Shares Out, Working Capital, Total Debt, Cash, Short-Term Investments, Net Debt (total debt minus cash and short-term investments, which EV/Sales and ROIC also use). **Computed
+````
+
+## AI Watchlist/scripts/watchlist_filings.py
+
+```diff
+@@ -18,5 +18,6 @@
+   - customer concentration;
+   - shortage, pricing and backlog (extraction search 6);
+-  - AI investments (extraction search 7).
++  - AI investments (extraction search 7);
++  - customer deposits and advance payments (the deep dive's terms from extraction search 8).
+ Context around each match is half the extraction prompt's window, widened to whole sentences.
+ 
+@@ -59,4 +60,5 @@
+     "Customer concentration": (r"customers?.{0,80}(accounted for|represented).{0,60}(%|percent)|top (10|ten) customers|customer concentration|largest customers?", 250),
+     "Shortage, pricing and backlog": (r"(shortages?|lead times?|supply constraints?).{0,100}(memory|HBM|DRAM|NAND|wafers?|packaging|components?|power|transformers?|optical|lasers?|GPUs?|chips?|\bAI\b|data cent)|(memory|HBM|DRAM|NAND|wafers?|packaging|components?|power|transformers?|optical|lasers?|GPUs?|chips?|\bAI\b|data cent).{0,100}(shortages?|lead times?|supply constraints?)|sold out|on allocation|extended lead times?|supply[- ]constrained|capacity constrained|non-cancel(l)?able|price (increases?|decreases?)|pricing (power|actions?)|backlog|remaining performance obligations?|\bRPO\b|book-to-bill|design wins?|multi-?year (agreements?|contracts?|visibility|programs?)|customer commitments?", 400),
++    "Customer deposits": (r"customer (cash )?deposits|customer advances?|advances? from customers|advance payments?", 250),
+     "AI investments": (r"(capital expenditures?|\bcapex\b).{0,100}(\$|%|billion|million)|(\$|billion|million).{0,60}(capital expenditures?|\bcapex\b)|capacity (expansion|addition|investment)|new (facility|facilities|plant|factory|campus|fab)|production ramp|ramp(ing)? (up )?(production|capacity)|greenfield|brownfield|bolt-on|tuck-in|joint venture|purchase (commitments?|obligations?).{0,80}(\$|billion|million)|(acquisitions?|acquired|acquire).{0,100}(\bAI\b|data cent|rack|networking|\bcompute\b|servers?)|(\bAI\b|data cent|rack|networking|\bcompute\b|servers?).{0,100}(acquisitions?|acquired|acquire)", 400),
+ }
+@@ -76,5 +78,5 @@
+     "data": ["Data and proprietary IP"],
+ }
+-ALWAYS = ["Customer concentration", "Shortage, pricing and backlog", "AI investments"]
++ALWAYS = ["Customer concentration", "Shortage, pricing and backlog", "AI investments", "Customer deposits"]
+ 
+ 
+```
+
+## AI Watchlist/scripts/watchlist_numbers.py
+
+```diff
+@@ -117,10 +117,12 @@
+         sbc = s([c for _, c in rows], "stockBasedCompensation")
+         capex = s([c for _, c in rows], "capitalExpenditure")
++        da = s([c for _, c in rows], "depreciationAndAmortization")
+         f.update(ocf=ocf, ocf_m=div(ocf, r), fcf_m=div(fcf, r), capex_m=div(abs(capex), r),
+-                 sbc_m=div(sbc, r) if sbc else None)
++                 sbc_m=div(sbc, r) if sbc else None, capex_da=div(abs(capex), da) if da else None)
+     if bal:
+         b = bal[0]
+         debt = sf(b.get("totalDebt"))
+         cash = sf(b.get("cashAndShortTermInvestments")) or sf(b.get("cashAndCashEquivalents"))
++        f.update(cash_only=sf(b.get("cashAndCashEquivalents")), sti=sf(b.get("shortTermInvestments")))
+         f.update(debt=debt, cash=cash,
+                  net_debt=(debt - cash) if debt is not None and cash is not None else None,
+@@ -183,5 +185,8 @@
+     nd = f.get("net_debt")
+     netdebt = "-" if nd is None else (f"net cash {abs(nd) / 1e9:,.1f}B" if nd < 0 else f"net debt {nd / 1e9:,.1f}B")
+-    if f.get("currency"):
++    if nd is not None and f.get("cash_only") is not None:
++        split = f"cash {f['cash_only'] / 1e9:,.1f}B, short-term investments {(f.get('sti') or 0) / 1e9:,.1f}B"
++        netdebt += f" ({f['currency']}; {split})" if f.get("currency") else f" ({split})"
++    elif f.get("currency"):
+         netdebt += f" ({f['currency']})"
+     if f.get("debt_ocf") is not None:
+@@ -215,9 +220,10 @@
+          f"| FCF margin (TTM) | {pct(f.get('fcf_m'))} | Free cash flow (OCF minus capital spending) / sales |",
+          f"| Capex (% of sales, TTM) | {pct(f.get('capex_m'))} | Capital spending / sales |",
++         f"| CapEx / D&A | {pct(f.get('capex_da'))} | Capital spending / depreciation and amortization, TTM (150% means 1.5x) |",
+          f"| SBC (% of sales, TTM) | {pct(f.get('sbc_m'))} | Stock-based compensation / sales (dash where not broken out) |",
+          f"| FCF margin (last 5 FY) | {hist} | Free cash flow / sales, each fiscal year |",
+          f"| Share count change (YoY) | {sc} | Basic weighted shares, latest period vs a year earlier |",
+          f"| Debt / OCF | {dto} | Total debt (including leases) / TTM operating cash flow |",
+-         f"| Net debt or net cash | {netdebt} | Total debt minus cash and short-term investments, latest balance sheet |",
++         f"| Net debt or net cash | {netdebt} | Total debt minus cash and short-term investments, latest balance sheet; each shown in brackets |",
+          "", "## Valuation", "",
+          "| Figure | Value | Definition |", "|---|---|---|",
+```
+
+## AI Watchlist/scripts/watchlist_refresh.py
+
+```diff
+@@ -55,5 +55,5 @@
+     "Potential growth": (["Sub-sectors", "AI Role", "Current growth", "Sales TTM", "Market cap", "Filings file"],
+                          ["Potential growth"]),
+-    "Financial status": (["OCF margin (TTM)", "FCF margin (TTM)", "Capex (% of sales, TTM)", "SBC (% of sales, TTM)",
++    "Financial status": (["OCF margin (TTM)", "FCF margin (TTM)", "Capex (% of sales, TTM)", "CapEx / D&A", "SBC (% of sales, TTM)",
+                           "FCF margin (last 5 FY)", "Share count change (YoY)", "Debt / OCF", "Net debt or net cash",
+                           "Gross margin vs 5-yr low", "Filings file", "Statements file"], ["Financial status"]),
+```
+
+## scripts/stock scripts/numbers.py
+
+```diff
+@@ -103,7 +103,26 @@
+     return None if any(x is None for x in part) else sum(part)
+ 
++def periods_per_year(inc_q):
++    """4 for quarterly reporters, 2 for half-yearly ones (latest two periods more than 120 days apart).
++    TTM is then the last 4 quarters or the last 2 half-years."""
++    ds = sorted([x["date"] for x in (inc_q or []) if x.get("date")], reverse=True)[:2]
++    if len(ds) == 2 and (datetime.fromisoformat(ds[0]) - datetime.fromisoformat(ds[1])).days > 120:
++        return 2
++    return 4
++
+ # ============================================================================
+ # Fetch
+ # ============================================================================
++
++def fx_rate(cur):
++    """USD per unit of the reporting currency, from FMP quote-short (same method as the watchlist)."""
++    if not cur or cur == "USD":
++        return 1.0
++    for sym, inv in ((f"{cur}USD", False), (f"USD{cur}", True)):
++        time.sleep(API_DELAY)
++        d = _get(f"{FMP_BASE}/quote-short?symbol={sym}&apikey={FMP_API_KEY}", "fx", cur)
++        if isinstance(d, list) and d and d[0].get("price"):
++            return 1.0 / d[0]["price"] if inv else d[0]["price"]
++    return None
+ 
+ def _get(url, label, ticker):
+@@ -185,4 +204,7 @@
+     equity = g(bal, "totalEquity")
+     cash = g(bal, "cashAndCashEquivalents")
++    sti = g(bal, "shortTermInvestments")
++    # Net debt, EV and ROIC count cash and short-term investments together (as the watchlist does).
++    cash_sti = g(bal, "cashAndShortTermInvestments") or ((cash or 0) + (sti or 0) if cash is not None else None)
+     goodwill = g(bal, "goodwill")
+ 
+@@ -203,8 +225,8 @@
+     if ni is not None and tax_rate is not None and equity is not None and debt is not None:
+         nopat = ni + (abs(int_exp) if int_exp else 0) * (1 - tax_rate)
+-        inv_cap = equity + debt - (cash or 0)
++        inv_cap = equity + debt - (cash_sti or 0)
+         roic = div(nopat, inv_cap)
+ 
+-    net_debt = (debt - cash) if debt is not None and cash is not None else None
++    net_debt = (debt - cash_sti) if debt is not None and cash_sti is not None else None
+     abs_capex = abs(capex) if capex is not None else None
+ 
+@@ -236,8 +258,10 @@
+         "total_debt": debt,
+         "cash": cash,
++        "sti": sti,
++        "cash_sti": cash_sti,
+         "net_debt": net_debt,
+         "debt_to_sales": div(debt, rev),
+         "debt_to_assets": div(debt, assets),
+-        "debt_to_ocf": div(debt, ocf),
++        "debt_to_ocf": div(debt, ocf) if ocf is not None and ocf > 0 else None,
+         "interest_coverage": div(ebit, abs(int_exp)) if int_exp else None,
+         "goodwill_to_sales": div(goodwill, rev),
+@@ -275,9 +299,10 @@
+ 
+ def ttm_metrics(inc_q, bal_q, cf_q, use_sm):
+-    """TTM: sum last 4 quarters of flows, latest quarter of balance-sheet stocks."""
+-    inc = sorted([x for x in (inc_q or []) if x.get("date")], key=lambda x: x["date"], reverse=True)[:4]
+-    cf = sorted([x for x in (cf_q or []) if x.get("date")], key=lambda x: x["date"], reverse=True)[:4]
++    """TTM: sum the last 4 quarters (or last 2 half-years) of flows, latest period of balance-sheet stocks."""
++    n = periods_per_year(inc_q)
++    inc = sorted([x for x in (inc_q or []) if x.get("date")], key=lambda x: x["date"], reverse=True)[:n]
++    cf = sorted([x for x in (cf_q or []) if x.get("date")], key=lambda x: x["date"], reverse=True)[:n]
+     bal = sorted([x for x in (bal_q or []) if x.get("date")], key=lambda x: x["date"], reverse=True)
+-    if len(inc) < 4 or len(cf) < 4:
++    if len(inc) < n or len(cf) < n:
+         return None
+     s = lambda lst, k: (lambda vals: None if any(v is None for v in vals) else sum(vals))(
+@@ -293,4 +318,6 @@
+     acq = s(cf, "acquisitionsNet"); shares = sf(inc[0].get("weightedAverageShsOut"))
+     debt = b("totalDebt"); cash = b("cashAndCashEquivalents"); equity = b("totalEquity")
++    sti = b("shortTermInvestments")
++    cash_sti = b("cashAndShortTermInvestments") or ((cash or 0) + (sti or 0) if cash is not None else None)
+     assets = b("totalAssets"); ca = b("totalCurrentAssets"); cl = b("totalCurrentLiabilities")
+     goodwill = b("goodwill")
+@@ -301,5 +328,5 @@
+     if ni is not None and tax_rate is not None and equity is not None and debt is not None:
+         nopat = ni + (abs(int_exp) if int_exp else 0) * (1 - tax_rate)
+-        roic = div(nopat, equity + debt - (cash or 0))
++        roic = div(nopat, equity + debt - (cash_sti or 0))
+ 
+     return {
+@@ -314,8 +341,10 @@
+         "capex_to_sales": div(abs(capex) if capex is not None else None, rev),
+         "da_to_sales": div(da, rev),
+-        "total_debt": debt, "cash": cash, "net_debt": (debt - cash) if debt is not None and cash is not None else None,
+-        "debt_to_sales": div(debt, rev), "debt_to_assets": div(debt, assets), "debt_to_ocf": div(debt, ocf),
++        "total_debt": debt, "cash": cash, "sti": sti, "cash_sti": cash_sti,
++        "net_debt": (debt - cash_sti) if debt is not None and cash_sti is not None else None,
++        "debt_to_sales": div(debt, rev), "debt_to_assets": div(debt, assets),
++        "debt_to_ocf": div(debt, ocf) if ocf is not None and ocf > 0 else None,
+         "interest_coverage": div(ebit, abs(int_exp)) if int_exp else None,
+-        "goodwill_to_sales": div(goodwill, rev), "roic": roic, "_oi": oi,
++        "goodwill_to_sales": div(goodwill, rev), "roic": roic, "_oi": oi, "net_income": ni,
+     }
+ 
+@@ -329,36 +358,36 @@
+     return [(x["date"], period_label(x), sf(x.get("revenue"))) for x in rows]
+ 
+-def annual_accel(qr):
+-    """TTM 4-quarter-sum basis. Returns up to 3 rows: (label, yoy_growth, accel_pp)."""
++def annual_accel(qr, n=4):
++    """TTM basis (last 4 quarters, or last 2 half-years when n=2). Returns up to 3 rows: (label, yoy_growth, accel_pp)."""
+     rev = [r for _, _, r in qr]
+     labels = [l for _, l, _ in qr]
+     def ttm(a):
+-        return ssum(rev, a, a + 4)
+-    # growth at window-start s: TTM(s)/TTM(s+4) - 1 ; windows Y0,Y-1,Y-2,Y-3 at s=0,4,8,12
++        return ssum(rev, a, a + n)
++    # growth at window-start s: TTM(s)/TTM(s+n) - 1 ; windows Y0,Y-1,Y-2,Y-3 at s=0,n,2n,3n
+     growth = {}
+-    for s in (0, 4, 8, 12):
+-        cur, prev = ttm(s), ttm(s + 4)
++    for s in (0, n, 2 * n, 3 * n):
++        cur, prev = ttm(s), ttm(s + n)
+         growth[s] = (cur / prev - 1) if (cur and prev) else None
+     rows = []
+-    for s in (0, 4, 8):
+-        if len(rev) < s + 8:
++    for s in (0, n, 2 * n):
++        if len(rev) < s + 2 * n:
+             break
+         g = growth[s]
+-        a = (g - growth[s + 4]) if (g is not None and growth.get(s + 4) is not None) else None
++        a = (g - growth[s + n]) if (g is not None and growth.get(s + n) is not None) else None
+         label = f"TTM to {labels[s]}" if s < len(labels) else "-"
+         rows.append((label, g, a))
+     return rows
+ 
+-def quarterly_accel(qr):
+-    """Single-quarter YoY. Returns up to 4 rows: (quarter_label, yoy_growth, accel_pp)."""
++def quarterly_accel(qr, n=4):
++    """Single-period YoY (quarters, or half-years when n=2). Returns up to 4 rows: (label, yoy_growth, accel_pp)."""
+     rev = [r for _, _, r in qr]
+     labels = [l for _, l, _ in qr]
+     def yoy(i):
+-        if i + 4 < len(rev) and rev[i] is not None and rev[i + 4] not in (None, 0):
+-            return rev[i] / rev[i + 4] - 1
++        if i + n < len(rev) and rev[i] is not None and rev[i + n] not in (None, 0):
++            return rev[i] / rev[i + n] - 1
+         return None
+     rows = []
+     for i in range(4):
+-        if i + 4 >= len(rev):
++        if i + n >= len(rev):
+             break
+         g = yoy(i)
+@@ -417,34 +446,36 @@
+ # ============================================================================
+ 
+-def gaap_pe(inc_q, price):
+-    eps = [sf(x.get("eps")) for x in sorted([y for y in (inc_q or []) if y.get("date")],
+-                                            key=lambda x: x["date"], reverse=True)[:4]]
+-    eps = [e for e in eps if e is not None]
+-    if len(eps) < 4 or price is None:
+-        return None
+-    tot = sum(eps)
+-    return div(price, tot) if tot > 0 else None
+-
+-def adj_pe(earn, price):
++def gaap_pe(quote, ttm, fx):
++    """Market cap / TTM net income, both in USD (same as the watchlist). Using market cap rather
++    than price / EPS avoids mixing a USD ADR price with per-share earnings in another currency."""
++    mc = sf(quote[0].get("marketCap")) if isinstance(quote, list) and quote else None
++    ni = (ttm or {}).get("net_income")
++    if mc is None or fx is None or ni is None or ni <= 0:
++        return None
++    return mc / (ni * fx)
++
++def adj_pe(earn, price, n=4):
+     if not earn or price is None:
+         return None
+     acts = [sf(x.get("epsActual")) for x in sorted([y for y in earn if y.get("date")],
+                                                    key=lambda x: x["date"], reverse=True)]
+-    acts = [a for a in acts if a is not None][:4]
+-    if len(acts) < 4:
++    acts = [a for a in acts if a is not None][:n]
++    if len(acts) < n:
+         return None
+     tot = sum(acts)
+     return div(price, tot) if tot > 0 else None
+ 
+-def ev_to_sales(quote, ttm, bal_q):
+-    if not quote or not ttm:
++def ev_to_sales(quote, ttm, fx):
++    """(Market cap + total debt - cash and short-term investments) / TTM sales, in USD (same as the watchlist): debt, cash
++    and sales are in the reporting currency, so they are converted before combining with market cap."""
++    if not quote or not ttm or fx is None:
+         return None
+     mc = sf(quote[0].get("marketCap")) if isinstance(quote, list) and quote else None
+     rev = ttm.get("revenue")
+     debt = ttm.get("total_debt")
+-    cash = ttm.get("cash")
++    cash = ttm.get("cash_sti")
+     if mc is None or rev in (None, 0) or debt is None or cash is None:
+         return None
+-    return (mc + debt - cash) / rev
++    return (mc + (debt - cash) * fx) / (rev * fx)
+ 
+ def monthly_closes(price):
+@@ -472,4 +503,8 @@
+     qtr, qtr_dates, qtr_labels = qtr[-5:], qtr_dates[-5:], qtr_labels[-5:]    # last 5 quarters
+     ttm = ttm_metrics(raw["inc_q"], raw["bal_q"], raw["cf_q"], use_sm)
++    n = periods_per_year(raw["inc_q"])
++    currency = (sorted([x for x in (raw["inc_q"] or []) if x.get("date")], key=lambda x: x["date"],
++                       reverse=True) or [{}])[0].get("reportedCurrency")
++    fx = fx_rate(currency)
+ 
+     # operating leverage series (annual + quarterly)
+@@ -487,5 +522,5 @@
+     ttm_yoy = None
+     _rev = [r for _, _, r in qr]
+-    cur, prev = ssum(_rev, 0, 4), ssum(_rev, 4, 8)
++    cur, prev = ssum(_rev, 0, n), ssum(_rev, n, 2 * n)
+     if cur and prev:
+         ttm_yoy = cur / prev - 1
+@@ -496,4 +531,6 @@
+     gm_trough = min([v for v in gm_series if v is not None], default=None)
+     fcfs_trough = min([v for v in fcfs_series if v is not None], default=None)
++    gm_years = len([v for v in gm_series if v is not None])
++    fcfs_years = len([v for v in fcfs_series if v is not None])
+ 
+     quote = raw.get("quote")
+@@ -511,12 +548,14 @@
+         "qtr": qtr, "qtr_dates": qtr_dates, "qtr_labels": qtr_labels, "qtr_oplev": qtr_oplev,
+         "ttm": ttm, "ttm_yoy": ttm_yoy,
+-        "annual_accel": annual_accel(qr), "quarterly_accel": quarterly_accel(qr),
+-        "gm_trough": gm_trough, "fcfs_trough": fcfs_trough,
++        "annual_accel": annual_accel(qr, n), "quarterly_accel": quarterly_accel(qr, n),
++        "gm_trough": gm_trough, "fcfs_trough": fcfs_trough, "gm_years": gm_years, "fcfs_years": fcfs_years,
++        "semi": n == 2,
+         "segs": segs, "seg_fy": seg_fy, "seg_prior_fy": seg_prior_fy, "seg_cov": seg_cov,
+         "price": price, "year_high": year_high, "monthly_closes": mcloses, "trough_price": trough_price,
+-        "ev_sales": ev_to_sales(quote, ttm, raw.get("bal_q")),
+-        "gaap_pe": gaap_pe(raw["inc_q"], price),
+-        "adj_pe": adj_pe(raw.get("earn"), price),
++        "ev_sales": ev_to_sales(quote, ttm, fx),
++        "gaap_pe": gaap_pe(quote, ttm, fx),
++        "adj_pe": adj_pe(raw.get("earn"), price, n),
+         "sm_label": (ttm or {}).get("sm_src", "S&M"),
++        "currency": currency,
+     }
+ 
+@@ -534,6 +573,10 @@
+     return f"{v*100:+.1f}pp" if v is not None else "-"
+ 
+-def f_b(v):
+-    return f"${v/1e9:,.2f}B" if v is not None else "-"
++def f_b(v, cur=None):
++    """An amount in billions. Statement amounts are in the reporting currency: "$" for US dollars,
++    otherwise the currency code (e.g. 1.23B TWD)."""
++    if v is None:
++        return "-"
++    return f"${v/1e9:,.2f}B" if cur in (None, "USD") else f"{v/1e9:,.2f}B {cur}"
+ 
+ def f_x(v):
+@@ -558,4 +601,5 @@
+     """Full annual (with deltas/TTM/avg/CAGR/CV) + quarterly tables."""
+     sm = bundle["sm_label"]
++    cur = bundle.get("currency")
+     # Core figures: the reported amounts and the two margins. Computed figures: ratios and
+     # figures derived from the core ones. Each group is its own table.
+@@ -576,5 +620,6 @@
+         ("Total Debt ($B)", "total_debt", "${:,.2f}", 1e9),
+         ("Cash ($B)", "cash", "${:,.2f}", 1e9),
+-        ("Net Debt ($B)", "net_debt", "${:,.2f}", 1e9),
++        ("Short-Term Investments ($B)", "sti", "${:,.2f}", 1e9),
++        ("Net Debt: Debt − Cash − ST Inv. ($B)", "net_debt", "${:,.2f}", 1e9),
+     ]
+     computed_rows = [
+@@ -597,4 +642,8 @@
+         ("ROIC", "roic", "{:.1%}", 1),
+     ]
++    # Statement amounts are in the reporting currency: show its code instead of "$" when it is not USD.
++    if cur and cur != "USD":
++        relabel = lambda rows: [(l.replace("($B)", f"(B {cur})"), k, f.replace("$", ""), d) for l, k, f, d in rows]
++        core_rows, computed_rows = relabel(core_rows), relabel(computed_rows)
+ 
+     ann, ttm = bundle["ann"], bundle["ttm"]
+@@ -673,9 +722,12 @@
+     ttm = bundle["ttm"] or {}
+     md = [f"# Numbers: {t}", f"*Generated: {datetime.now().strftime('%Y-%m-%d')}*", ""]
++    if bundle.get("semi"):
++        md += ["*This company reports half-yearly: TTM is the last two half-years, and the quarterly "
++               "acceleration and quarterly tables show half-years.*", ""]
+ 
+     # --- 1. Sales ---
+     md.append("## 1. Sales")
+     md.append("")
+-    md.append(f"**TTM Sales:** {f_b(ttm.get('revenue'))}  |  **TTM YoY Growth:** {f_pct(bundle['ttm_yoy'])}")
++    md.append(f"**TTM Sales:** {f_b(ttm.get('revenue'), bundle.get('currency'))}  |  **TTM YoY Growth:** {f_pct(bundle['ttm_yoy'])}")
+     md.append("")
+     md.append("**Annual acceleration.** *Growth = trailing 12 months (sum of the last 4 quarters) "
+@@ -705,5 +757,5 @@
+         md.append("|---|---|---|---|---|")
+         for name, val, p, pv, yoy in bundle["segs"]:
+-            md.append(f"| {name} | {f_b(val)} | {f_pct_abs(p)} | {f_b(pv)} | {f_pct(yoy)} |")
++            md.append(f"| {name} | {f_b(val, bundle.get('currency'))} | {f_pct_abs(p)} | {f_b(pv, bundle.get('currency'))} | {f_pct(yoy)} |")
+         md.append("")
+         cov = bundle.get("seg_cov")
+@@ -718,13 +770,15 @@
+     md.append("## 2. Key Metrics")
+     md.append("")
+-    md.append("*5yr Trough = the worst single fiscal year for the metric over the last 5 years. "
++    md.append("*5yr Trough = the worst single fiscal year for the metric over the last 5 years; "
++              "where fewer than five years are available, the number of years it covers is shown. "
+               "Δ vs Trough = current TTM minus that trough, in percentage points — how far above "
+-              "(or below) the 5-year low it sits. Troughs apply to gross margin and FCF/Sales.*")
++              "(or below) the low it sits. Troughs apply to gross margin and FCF/Sales.*")
+     md.append("")
+     md.append("| Metric | TTM / Current | 5yr Trough | Δ vs Trough |")
+     md.append("|---|---|---|---|")
+     gm = ttm.get("gross_margin"); fcfs = ttm.get("fcf_to_sales")
+-    md.append(f"| Gross Margin | {f_pct_abs(gm)} | {f_pct_abs(bundle['gm_trough'])} | {f_pp(gm - bundle['gm_trough']) if gm is not None and bundle['gm_trough'] is not None else '-'} |")
+-    md.append(f"| FCF / Sales | {f_pct_abs(fcfs)} | {f_pct_abs(bundle['fcfs_trough'])} | {f_pp(fcfs - bundle['fcfs_trough']) if fcfs is not None and bundle['fcfs_trough'] is not None else '-'} |")
++    yrs = lambda k: f" ({bundle[k]} yrs)" if bundle["gm_trough" if k == "gm_years" else "fcfs_trough"] is not None and bundle[k] < 5 else ""
++    md.append(f"| Gross Margin | {f_pct_abs(gm)} | {f_pct_abs(bundle['gm_trough'])}{yrs('gm_years')} | {f_pp(gm - bundle['gm_trough']) if gm is not None and bundle['gm_trough'] is not None else '-'} |")
++    md.append(f"| FCF / Sales | {f_pct_abs(fcfs)} | {f_pct_abs(bundle['fcfs_trough'])}{yrs('fcfs_years')} | {f_pp(fcfs - bundle['fcfs_trough']) if fcfs is not None and bundle['fcfs_trough'] is not None else '-'} |")
+     md.append(f"| ROIC | {f_pct_abs(ttm.get('roic'))} | — | — |")
+     md.append(f"| Debt / Sales | {f_pct_abs(ttm.get('debt_to_sales'))} | — | — |")
+@@ -761,5 +815,6 @@
+     md.append(quarterly_md)
+     md.append("")
+-    md.append("---\n*TTM = Trailing Twelve Months. CV = Coefficient of Variation. Accel = pp change in YoY growth.*")
++    md.append("---\n*TTM = Trailing Twelve Months. CV = Coefficient of Variation. Accel = pp change in YoY growth. "
++              "Net Debt = total debt minus cash and short-term investments; a negative figure is net cash. EV/Sales uses the same.*")
+     return "\n".join(md)
+ 
+@@ -771,5 +826,5 @@
+     def ttm(b, k): return (b["ttm"] or {}).get(k)
+     rows = [
+-        ("TTM Sales", lambda b: f_b(ttm(b, "revenue"))),
++        ("TTM Sales", lambda b: f_b(ttm(b, "revenue"), b.get("currency"))),
+         ("TTM Sales Growth", lambda b: f_pct(b["ttm_yoy"])),
+         ("Gross Margin", lambda b: f_pct_abs(ttm(b, "gross_margin"))),
+```

@@ -4,14 +4,11 @@ Comparing the watchlist's prompts with the deep dive's, one read at a time, and 
 
 ## Where things stand (read this first)
 
-- **Piece 1 is done and approved.** Pieces 2 to 6 are still to do (see Pieces, below).
-- **Edits E1 to E15 are applied** on the working branch, not on main, and checked: only the approved passages changed. `Prompt Edits Before and After.md` shows each one; delete it when the review is done. They're kept below as a record.
-- **Piece 2 (Financial status) is applied** on the branch: the customer-deposits filing search (watchlist, plus "customer advances" in deep dive extraction search 8), CapEx/D&A as a watchlist figure with the deep dive's guidance word for word, the five-year-low sentence in five places ("show how today's margin compares with a longer history and whether the five-year low was unusually low or high"), and `numbers.py` showing the currency code on statement amounts for non-USD reporters, with the deep dive's currency note to match.
-- **Next step:** the user has one more point to raise; then piece 3. Nothing goes to main until the user says so.
-- **numbers.py fixes applied** (deep dive data): EV/sales and GAAP P/E in USD (GAAP P/E is now market cap / TTM net income, as in the watchlist), half-yearly TTM, the number of years shown when a trough covers fewer than five, and Debt / OCF blank when OCF is negative. The deep dive's Debt / OCF and GAAP P/E sentences now match.
-- **Cash and short-term investments: applied.** The deep dive's net debt, EV and ROIC now count both, as the watchlist does, with Cash and Short-Term Investments shown as separate rows and a note in Financial status. ROIC keeps subtracting short-term investments (the user deferred to Claude; it is the standard measure). The watchlist's net debt figure now shows the split too, with the same note in its Financial status.
-- **For piece 3:** raise OCF / Net Income there: inflated earnings make P/E look cheap.
-- **Held:** items that are approved in principle but need a script change or a later piece first (see Held, below).
+- **Piece 1 (Overall case and wrap-up) is done** and applied, with the earlier items 1 to 15 and item 9. Record: "Applied (record)" below.
+- **Piece 2 (Financial status) is in progress.** Everything agreed so far is applied and tested on the branch (record: "Piece 2 record" below). **The user says there is more to do on piece 2; wait for their points before starting piece 3.**
+- **Nothing is on main.** The branch is `claude/blissful-pascal-z15w4b`. Push to main (`git push origin HEAD:main`) only when the user says so.
+- **`Prompt Edits Before and After.md`** shows every change on the branch against main, file by file, for the user's final review. Regenerate it after further changes (compare each file on `origin/main` with the branch). Delete it and this doc when the review is done.
+- **Open items:** see Held and Notes for the later pieces.
 
 ## The user's working rules
 
@@ -23,6 +20,10 @@ Comparing the watchlist's prompts with the deep dive's, one read at a time, and 
 - One piece at a time, and say clearly what's done and what's next.
 - Answer the self-checks (below) at the end of every message, with the edits needed to pass any that fail.
 - Use file names, not paths, unless a script needs the path or two files share a name.
+- **Lead every message with what's needed from the user:** the biggest action items, questions, gaps and issues first; then what was done. Never bury a problem found along the way at the end.
+- **Propose anything that isn't working, in either workflow,** even if it wasn't asked about, and say which workflow does it better. Use common sense.
+- **Inputs:** adding a new document or input to a read is off the table. Adding a figure (a metric or column) to an existing table is fine if it's worth it.
+- **Scripts may change** as long as each change is necessary, is only what was agreed, and is tested and shown to work.
 - The watchlist is the lightweight version (20 to 50 companies per run). It leans toward potential growth, with financial status and valuation as a sanity check, and must not be skewed pessimistic. The deep dive's job is to test whether the growth is real.
 
 ## Scope and approach
@@ -373,6 +374,31 @@ No new inputs and no script change; the user ruled out adding inputs to reads. A
 - **AI Role bullet:** after "Where the inputs show businesses outside AI, say what they are and how large they are." add "Where News AI or the filing passages report management's guidance, say what it is and over what period."
 - **Potential growth, backlog paragraph:** after "whether it can be cancelled or delayed." add "Where AI Role or the filing passages report management's guidance, say what it is and over what period."
 
+## Piece 2 record (Financial status), applied on the branch
+
+All tested on real data. Watchlist = `Refresh Prompts.md` and its scripts; deep dive = `Deep Dive Prompts.md` and `scripts/stock scripts/numbers.py` (which builds the numbers section of the deep dive's data summary, and is shared with the older stock workflow).
+
+1. **Customer deposits.** Test on CLS, FN, JBL, SANM: FMP shows deferred revenue of 0 for Celestica ($481M customer deposits in the filings) and Fabrinet ($58.8M advance payments); Sanmina's $944M is captured; Jabil has none. Cost about 300 words per filing on average.
+   - `watchlist_filings.py`: new always-on search "Customer deposits": `customer (cash )?deposits|customer advances?|advances? from customers|advance payments?`, window 250; docstring updated.
+   - Watchlist Financial status, prepayments bullet, new last sentence: "Deferred revenue in the full statements can be missing or wrong, so customer deposits or advance payments in the filing passages are worth checking too."
+   - Deep dive `AI Data Extraction Prompt.md`, search 8: added `customer advances?|advances? from customers`.
+   - Watchlist README: the search is listed.
+2. **CapEx/D&A in the watchlist.** `watchlist_numbers.py` computes it (TTM capital spending / depreciation and amortization, shown as a percentage); `watchlist_refresh.py` adds "CapEx / D&A" to Financial status's inputs; the prompt gets a new step after "Then see how much of it goes back into the business", with the bold lead "Then see whether it is investing to grow or to maintain." and the deep dive's CapEx/D&A consideration word for word; the Inputs line lists it; README updated.
+3. **Five-year-low sentence, same in five places** (watchlist Current growth and Financial status; deep dive Growth, Financial status and Valuation): "The full statements, which go back about ten years, show how today's margin compares with a longer history and whether the five-year low was unusually low or high." (In deep dive Valuation: "Where the gap is large, the full statements show how today's margin compares with a longer history and whether the five-year low was unusually low or high.")
+4. **Currency labels in `numbers.py`.** Statement amounts show the reporting currency code for non-USD reporters (e.g. "39.47B EUR", "Revenue (B TWD)"); USD reporters unchanged; prices stay in USD. Deep dive Financial status note: "Amounts from the financial statements are in the company's reporting currency, shown by its currency code (for example, 39.47B EUR) where it is not US dollars; do not convert them."
+5. **Fixes in `numbers.py`,** each using the watchlist's method, tested against the watchlist's figures on TSM, ASML, BHP, NVDA, CLS, PLUG, CRWV:
+   - EV/sales in USD (debt, cash and sales converted with the FMP quote-short rate). TSMC was −0.16, now 11.2.
+   - GAAP P/E = market cap / TTM net income, in USD (was price / EPS, which broke for ADRs and non-USD reporters: TSMC 0.7, now 23.1). Deep dive Valuation sentence now: "GAAP P/E is the market cap over the last four quarters' reported net income, both in US dollars, so acquisition costs or one-off charges can push it up."
+   - Half-yearly reporters: TTM is the last two half-years (BHP's trailing sales were doubled), acceleration compares like periods, and the report says the company reports half-yearly.
+   - A trough covering fewer than five years shows the number of years, e.g. "23.4% (4 yrs)". The watchlist still leaves it blank (its prompts explain the dash).
+   - Debt / OCF is blank when OCF is negative. Deep dive sentence now matches the watchlist: "When OCF is negative, Debt / OCF cannot be calculated, so the cash on hand, and how long it would last, become the question."
+   - Script docs (`Stock Scripts Documentation.md`) updated.
+6. **Cash and short-term investments.** Short-term investments are mostly bonds and bills; private stakes are not in them (they're long-term assets), though stakes in public companies can be (NVIDIA holds $42.8B of public stock there). Decision: net debt, EV/sales and ROIC count cash plus short-term investments in both workflows, and each workflow shows the split.
+   - Deep dive: rows Cash, Short-Term Investments, and "Net Debt: Debt − Cash − ST Inv."; the report says a negative figure is net cash. Alphabet went from $86B net debt to $123B net cash. ROIC rises for cash-rich companies (NVIDIA 82% to 109%); kept, as the standard measure.
+   - Watchlist: the figure reads e.g. "net cash 123.2B (USD; cash 56.3B, short-term investments 208.8B)"; the currency rule mentions the split.
+   - Note in both Financial status prompts (watchlist: in the debt step, "the figure shows each separately"; deep dive: a Debt consideration, "the detailed financials show each separately"): "Net debt counts cash and short-term investments together, and [the figure / the detailed financials] show[s] each separately. Short-term investments are usually bonds and bills that can be turned into cash quickly, but they can include stakes in public companies, whose value can swing. Where they are large, look at how much of the cushion is cash and how much is short-term investments."
+7. **Left out of the watchlist, with reasons:** OCF / Net Income (raise under P/E in piece 3), interest coverage (Debt / OCF and net cash cover it), ROIC (a deep dive question).
+
 ## Held
 
 - **Item 2, watchlist Valuation.** The watchlist's Valuation margins paragraph has no "treat a large gap as a possible sign, not proof" sentence to anchor the statements check. Settle it in piece 3, together with the margins point.
@@ -392,7 +418,7 @@ No new inputs and no script change; the user ruled out adding inputs to reads. A
 Each piece compares one read with its counterpart and covers only the differences that add real value, in both directions: what the deep dive has that the watchlist should get, and the reverse. Either side can gain a Considerations or Common mistakes section. Where the same idea appears in both, use the deep dive's wording, since it is the later framing; what only the watchlist has moves over word for word. Shared wording is worth having, but not essential where both already work the same way.
 
 1. **Done (items 13 and 14).** Overall case and the deep dive wrap-up.
-2. **Financial status and Financial status.** The user's main focus next. Both have the same data, but the deep dive's guidance is much richer. Decide which of its figures, guidance and considerations would add real value to the watchlist's lightweight check, so it doesn't let in or keep out companies wrongly, without bloating it. Includes CapEx/D&A (item 12) and the customer-deposits search test.
+2. **In progress: Financial status and Financial status.** Applied so far: see "Piece 2 record". The user has more to raise on piece 2 before piece 3.
 3. **Valuation and Valuation,** including the margins point (the same core in both, worded concisely; in the deep dive a consideration, in the watchlist a step), item 2 for Valuation, and item 11's deep dive wording.
 4. **Growth and Current growth plus Potential growth.**
 5. **AI role and AI Role.**
@@ -403,15 +429,14 @@ Each piece compares one read with its counterpart and covers only the difference
 - **What each workflow gets.** From the two READMEs:
   - **The same in both:** the FMP statements (10 years annual, 20 quarters of income statement, 8 quarters of balance sheet and cash flow), revenue by segment for two years, the profile description, quote, market cap and the 52-week high, three months of FMP news, and the latest 10-K (or 20-F/40-F) and 10-Q.
   - **Only the deep dive has:** the two earnings call transcripts; the filings searched in depth (25 searches over the full texts, against the watchlist's four: own sub-sectors, customer concentration, shortage/pricing/backlog, AI investments); Perigon news on top of FMP's; analyst ratings; executives and insider trading; a peer's figures; the 8-K report; adjusted P/E; 24 months of prices; and more computed figures (ROIC, debt to sales and others).
-  - **Only the watchlist computes:** a 1-year price change, and EV/sales and P/E in USD.
-- **Wording that should match where the idea is the same.** The user wants the wording literally the same unless a difference is necessary. To resolve in the pieces where each appears:
-  - Debt / OCF when OCF is negative (watchlist: "cannot be calculated"; deep dive: "shows a negative figure that has no meaning")
-  - one P/E against two
-  - the currency notes
-  - the margins point
+  - **Only the watchlist computes:** a 1-year price change. (EV/sales and GAAP P/E are now in USD in both.)
+- **Wording that should match where the idea is the same.** The user wants the wording literally the same unless a difference is necessary. Resolved in piece 2: Debt / OCF when OCF is negative, the currency notes, cash and short-term investments. Still to resolve:
+  - one P/E against two (piece 3; the deep dive's GAAP P/E is now computed the watchlist's way)
+  - the margins point (piece 3)
   - thin coverage: the deep dive's AI role and Growth sessions use the short version; align them with the long version used in the verdict prompts
 
   For each, decide whether to align the wording only, or the data too.
-- **Customer-deposits test (piece 2).** Before proposing a watchlist filing search for customer deposits or advance payments, test narrow terms ("customer deposits", "customer advances", "advance payments from customers"; not "contract liabilities") on the companies we have data for. The user expects boilerplate and is wary of bloating a 30-company run; the deep dive can absorb more.
+- **Customer-deposits test: done** (see Piece 2 record, item 1).
+- **For piece 3:** OCF / Net Income (inflated earnings make P/E look cheap); the deep dive's two P/Es against the watchlist's one.
 - **Background knowledge.** The deep dive's Shared Instructions say to keep the "(background knowledge)" marking when using an earlier answer. In the watchlist only the Overall case says so; Potential growth and Valuation, which also build on earlier reads, don't. Decide in piece 6.
 - **The wrap-up doesn't redo the analysis.** It combines the earlier answers into the verdict, the same job as the Overall case, which is why both now carry the same guards against skewing the verdict.
