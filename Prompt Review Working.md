@@ -6,7 +6,7 @@ Comparing the watchlist's prompts with the deep dive's, one read at a time, and 
 
 - **Piece 1 (Overall case and wrap-up) is done** and applied, with the earlier items 1 to 15 and item 9. Record: "Applied (record)" below.
 - **Piece 2 (Financial status): all agreed changes applied and tested** on the branch (record: "Piece 2 record" below), including the metrics and guidance comparison the user asked for (cash runway added; other deep dive metrics left out with reasons). **The user approved all piece 2 changes; piece 2 is complete.**
-- **Piece 3 (Valuation): approved edits applied** (record: "Piece 3 record" below). The reliability review found two more items (6 and 7), both applied. Piece 3 is complete pending the user's confirmation; next is piece 4. Piece 4 also takes the margins-sentence alignment noted below.
+- **Piece 3 (Valuation): approved edits applied** (record: "Piece 3 record" below). The reliability review found two more items (6 and 7), both applied. **The user confirmed piece 3 is complete.** Next: piece 4, Growth. Piece 4 also takes the margins-sentence alignment noted below.
 - **Nothing is on main.** The branch is `claude/blissful-pascal-z15w4b`. Push to main (`git push origin HEAD:main`) only when the user says so.
 - **`Prompt Edits Before and After.md`** shows every change on the branch against main, file by file, for the user's final review. Regenerate it after further changes (compare each file on `origin/main` with the branch). Delete it and this doc when the review is done.
 - **Open items:** see Held and Notes for the later pieces.
@@ -439,10 +439,11 @@ Each piece compares one read with its counterpart and covers only the difference
 
 1. **Done (items 13 and 14).** Overall case and the deep dive wrap-up.
 2. **Done: Financial status and Financial status.** See "Piece 2 record".
-3. **Valuation and Valuation: approved edits applied.** See "Piece 3 record". Reliability review done; items 6 and 7 applied.
+3. **Done: Valuation and Valuation.** See "Piece 3 record".
 4. **Growth and Current growth plus Potential growth.**
 5. **AI role and AI Role.**
 6. **Whether the watchlist needs its own shared instructions,** decided last, once the pieces show what every read has in common.
+7. **Final README review.** Check `AI Watchlist README.md` and `AI Deep Dive README.md` in full against the final prompts and scripts, for anything stale, missing or inconsistent. READMEs were updated alongside each edit so far; this is the end-to-end check.
 
 ## Notes for the later pieces
 
