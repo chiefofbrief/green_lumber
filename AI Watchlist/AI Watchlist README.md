@@ -166,6 +166,7 @@ Fetched by `watchlist_filings.py`, using the EDGAR fetch in the stock script `se
 - The latest annual filing (10-K, or 20-F or 40-F for foreign filers) and, for US filers, the latest 10-Q
 - Searched for passages on
   - The company's own sub-sectors
+  - Business and segments
   - Customer concentration
   - Shortage, pricing and backlog
   - AI investments

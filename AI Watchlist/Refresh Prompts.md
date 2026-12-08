@@ -33,7 +33,7 @@ For each row in `AI Watchlist/scratch/AI Role.md`, read its Current sub-sectors,
 - **AI Role:** a short paragraph or two, about 150-250 words, on what the company does in AI: its products or services and its customers, citing the evidence (figures, named products, customers, dates) and whether it comes from the description, the news, the 10-K or the 10-Q. Where the inputs show how much of the business this is (for example, segment revenue or growth) or how significant a player it is (for example, named customers, customer concentration, partners or market share), include it. Where the inputs show businesses outside AI, say what they are and how large they are. Where News AI or the filing passages report management's guidance, say what it is and over what period. Do not comment on what the inputs leave out.
 
 ### Common mistakes to avoid
-- Taking Revenue by segment as the whole business when it is marked incomplete. The note says what share of total revenue the listed segments cover; say so, and do not treat the missing part as zero.
+- Taking Revenue by segment as the whole business when it is marked incomplete. Take the full segment breakdown from the filing passages. Where they don't give it, the note says what share of total revenue the listed segments cover; say so, and do not treat the missing part as zero.
 - Giving a minor sub-sector as much weight as a major one. Weight each sub-sector by how much of the business it is; a minor one gets a brief mention.
 
 ### Rules
