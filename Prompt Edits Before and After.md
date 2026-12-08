@@ -49,7 +49,7 @@ Files changed:
 **After:**
 
 ````text
-- **Gross margin vs 5-yr low:** how far gross margin, what the company keeps from each sale after the direct cost of making it, is above its lowest annual level of the last five years, in percentage points. Where fewer than five years are available, the figure says how many it covers. The current gross margin is the last four quarters (TTM); a negative figure means it is below every yearly level of the last five years. A gap far above history may mean part of the growth is coming from higher prices rather than more volume, and that it may be temporary if prices fall back. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. The full statements, which go back about ten years, show how today's margin compares with a longer history and whether the five-year low was unusually low or high.
+- **Gross margin vs 5-yr low:** how far gross margin, what the company keeps from each sale after the direct cost of making it, is above its lowest annual level of the last five years, in percentage points. Where fewer than five years are available, the figure says how many it covers. The current gross margin is the last four quarters (TTM); a negative figure means it is below every yearly level of the last five years. A gap far above history may mean part of the growth is coming from higher prices rather than more volume, and that it may be temporary if prices fall back. The five-year low may itself have been an unusual year, abnormally low or high, so check today's margin against the longer history in the full statements, which go back about ten years.
 ````
 
 ### Change 3: Current growth
@@ -149,7 +149,7 @@ The read should say how much of the potential growth is already visible in curre
 **After:**
 
 ````text
-- **Then ask whether today's cash flow rests on temporary margins.** Gross margin vs 5-yr low shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. Where fewer than five years are available, the figure says how many it covers. If it is far above, part of today's cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back. Ask whether it could still afford its current level of investment then. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. The full statements, which go back about ten years, show how today's margin compares with a longer history and whether the five-year low was unusually low or high. A negative figure means margins are below every recent yearly level.
+- **Then ask whether today's cash flow rests on temporary margins.** Gross margin vs 5-yr low shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. Where fewer than five years are available, the figure says how many it covers. If it is far above, part of today's cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back. Ask whether it could still afford its current level of investment then. The five-year low may itself have been an unusual year, abnormally low or high, so check today's margin against the longer history in the full statements, which go back about ten years. A negative figure means margins are below every recent yearly level.
 - **Then ask whether today's cash flow rests on customer prepayments.** If deferred revenue on the balance sheet has risen sharply over the year, part of today's operating cash may be customers paying in advance. For a business that sells equipment or builds projects, these prepayments can reverse as the orders are delivered, so today's cash flow may overstate what is normal. For a software or subscription business, deferred revenue grows normally as it bills customers in advance, and a rise is not a warning sign. Deferred revenue in the full statements can be missing or wrong, so customer deposits or advance payments in the filing passages are worth checking too.
 ````
 
@@ -360,7 +360,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 **After:**
 
 ````text
-- The five-year low in gross margin can be an unusually weak year, so treat a large gap above it as a possible sign, not proof. Where fewer than five years are available, the figure says how many it covers. The full statements, which go back about ten years, show how today’s margin compares with a longer history and whether the five-year low was unusually low or high.
+- The five-year low in gross margin may itself have been an unusual year, abnormally low or high, so check today’s margin against the longer history in the full statements, which go back about ten years. Where fewer than five years are available, the figure says how many it covers.
 ````
 
 ### Change 2: Growth > Common mistakes to avoid
@@ -388,7 +388,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 **After:**
 
 ````text
-- The gross margin’s Δ vs Trough in Key Metrics shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. Where fewer than five years are available, the figure says how many it covers. If it is far above, part of today’s cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back; what matters then is whether it could still afford its current level of investment. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. The full statements, which go back about ten years, show how today’s margin compares with a longer history and whether the five-year low was unusually low or high. A negative figure means margins are below every recent yearly level.
+- The gross margin’s Δ vs Trough in Key Metrics shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. Where fewer than five years are available, the figure says how many it covers. If it is far above, part of today’s cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back; what matters then is whether it could still afford its current level of investment. The five-year low may itself have been an unusual year, abnormally low or high, so check today’s margin against the longer history in the full statements, which go back about ten years. A negative figure means margins are below every recent yearly level.
 ````
 
 ### Change 4: Financial status > Considerations
