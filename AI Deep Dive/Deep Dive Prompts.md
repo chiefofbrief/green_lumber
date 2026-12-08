@@ -31,8 +31,8 @@ Read `AI Deep Dive Shared Instructions.md` in full first. It holds the instructi
 The output file already has a header for question 1. Write the answer under it. When you finish, commit the output file and push it to the main branch.
 
 ### Common mistakes to avoid
-- Treating thin coverage as evidence against. For a lower-profile company, no AI story in the news is missing information.
-- Taking the segment table in the data summary as complete when it is marked incomplete. Take the full segment breakdown from the 10-K and 10-Q passages in the extracts.
+- Treating thin coverage as evidence against. The news covers three months, and covers large companies far more than small ones. For a lower-profile company, no AI story in the news is missing information.
+- Taking the segment table in the data summary as complete when it is marked incomplete. Take the full segment breakdown from the 10-K and 10-Q passages in the extracts. Where they don’t give it, say what share of total revenue the listed segments cover, and do not treat the missing part as zero.
 - Giving a minor sub-sector as much weight as a major one. Weight each sub-sector by how much of the business it is; a minor one gets a brief mention.
 
 ---

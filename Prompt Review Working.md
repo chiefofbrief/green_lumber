@@ -7,7 +7,7 @@ Comparing the watchlist's prompts with the deep dive's, one read at a time, and 
 - **Piece 1 (Overall case and wrap-up) is done** and applied, with the earlier items 1 to 15 and item 9. Record: "Applied (record)" below.
 - **Piece 2 (Financial status): all agreed changes applied and tested** on the branch (record: "Piece 2 record" below), including the metrics and guidance comparison the user asked for (cash runway added; other deep dive metrics left out with reasons). **The user approved all piece 2 changes; piece 2 is complete.**
 - **Piece 3 (Valuation): approved edits applied** (record: "Piece 3 record" below). The reliability review found two more items (6 and 7), both applied. **The user confirmed piece 3 is complete.**
-- **Piece 4 (Growth) is complete** (record: "Piece 4 record" below). Next: piece 5, AI role (watchlist AI Role and News; deep dive AI role, including its thin-coverage bullet).
+- **Piece 4 (Growth) is complete** (record: "Piece 4 record" below). **Piece 5 (AI role) in progress** (record below).
 - **Nothing is on main.** The branch is `claude/blissful-pascal-z15w4b`. Push to main (`git push origin HEAD:main`) only when the user says so.
 - **`Prompt Edits Before and After.md`** shows every change on the branch against main, file by file, for the user's final review. Regenerate it after further changes (compare each file on `origin/main` with the branch). Delete it and this doc when the review is done.
 - **Open items:** see Held and Notes for the later pieces.
@@ -425,6 +425,11 @@ Lessons from this piece (the user's feedback): test every candidate against "is 
 1. **Thin coverage, applied:** watchlist Potential growth (Common mistakes, 2nd bullet) and deep dive Growth (Common mistakes, 5th bullet) now read: "Treating thin coverage as evidence against. The news covers three months, and covers large companies far more than small ones. For a lower-profile company, no AI story in the news is missing information." The deep dive AI role bullet follows in piece 5.
 2. **Margins check sentence, applied** (in deep dive Growth the years sentence comes first, as "Where fewer than five years are available, the gross margin’s five-year low says how many it covers."): in watchlist Current growth and Financial status and deep dive Growth and Financial status, replace the "unusually weak year ... unusually low or high" sentences with the Valuation check sentence; the one-way claim in each read stays.
 3. **Acceleration: left as is (user's decision).** The watchlist's two acceleration figures come from the screener (`Screener Scripts Documentation.md`) and are year-scale by design; the yearly view matters most for a one-to-two-year horizon. The deep dive also has a recent view (each quarter's YoY growth against the quarter before). The watchlist misses only a turn in the last quarter or two, which the deep dive tests.
+
+## Piece 5 record (AI role), in progress
+
+1. **Thin coverage, applied:** deep dive AI role (Common mistakes, 1st bullet) now has the same reason sentence as the growth prompts.
+2. **Incomplete segments, applied:** the deep dive AI role bullet keeps "Take the full segment breakdown from the 10-K and 10-Q passages in the extracts." and adds: "Where they don’t give it, say what share of total revenue the listed segments cover, and do not treat the missing part as zero."
 
 ## Held
 
