@@ -6,6 +6,7 @@ A watchlist of publicly traded AI companies. The full reads for each company are
 - `Watchlist.md`: the deep dive priorities, then the summary table
 - `Full Profiles.md`: the full reads for each company
 - `Refresh Prompts.md`: the prompts that write the reads
+- `AI Watchlist Shared Instructions.md`: the rules for every read in `Refresh Prompts.md`, including the reader script for reading files. It does not apply to `Prioritization Prompt.md`, which is self-contained and has its own rules and reader script.
 - `Prioritization Prompt.md`: the prompt that sets the deep dive priorities
 - `scripts/`: `watchlist_refresh.py`, which runs a refresh; `watchlist_numbers.py`, `watchlist_news.py` and `watchlist_filings.py`, which fetch the data; and `update_watchlist_tracking.py`, which updates the tracking columns
 - `scratch/`: working files during a refresh, committed between steps and cleared by the merge
@@ -218,7 +219,7 @@ Refresh only the companies you are asked to refresh. If you are given the compan
 ### One step per read
 For each read, in order:
 1. Run `python3 "AI Watchlist/scripts/watchlist_refresh.py" build "READ"`, with the read's name, for example `build "Potential growth"`. It writes `scratch/READ.md`: one row per company that needs the read, holding only the inputs its prompt names, and an empty output column. For valuation-refresh companies, Potential growth and Financial status are taken from `Full Profiles.md`.
-2. Run that read's prompt in `Refresh Prompts.md` for every row, writing each row's output into the table as you finish it.
+2. Read `AI Watchlist Shared Instructions.md` in full, then run that read's prompt in `Refresh Prompts.md` for every row, writing each row's output into the table as you finish it.
 3. Commit.
 
 Full-refresh companies appear in all seven tables; valuation-refresh companies appear only in the News, Valuation and Overall case tables.
@@ -248,6 +249,7 @@ Reads that other reads were built on. They are kept only in their tables in `scr
 - Run it whenever you want the deep dive priorities redone
 - Point a session at `Prioritization Prompt.md`. It goes through every company in `Full Profiles.md` in batches of 10, lists the companies worth a deep dive after each batch, then suggests a priority list of up to 10 and asks for your thoughts
 - The agreed list goes in the Deep dive priorities section of `Watchlist.md`
+- The prompt is self-contained: `AI Watchlist Shared Instructions.md` does not apply to it.
 
 ## Finding new companies
 
