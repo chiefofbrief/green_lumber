@@ -634,6 +634,18 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - Customer deposits and advance payments
 ````
 
+### Change 9: Data sources > Filings
+
+**Before:**
+
+*(nothing: new text added)*
+
+**After:**
+
+````text
+- Broad terms that name a company's own core business, such as "nuclear" or "DRAM", count only where AI or data centers are mentioned within two sentences, so a company's own business doesn't flood its passages
+````
+
 ## scripts/docs/Stock Scripts Documentation.md
 
 ### Change 1: numbers.py
@@ -691,7 +703,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
 ## AI Watchlist/scripts/watchlist_filings.py
 
 ```diff
-@@ -13,10 +13,14 @@
+@@ -13,10 +13,16 @@
  
  Searches:
 -  - the company's own sub-sectors (from the summary table in AI Watchlist/Watchlist.md), using the
@@ -702,7 +714,9 @@ How the company entered the watchlist in the first run. A record, not a judgment
 +    core product (fuel cells, PPAs, contract manufacturing/EMS/ODM, heat exchangers, chillers,
 +    air handlers, semiconductor equipment, DSPs), which flood that company's filings, and the
 +    data center buildout downside terms (moratoriums, local opposition); racks and electrical
-+    keep the watchlist's own, narrower terms, with the extraction prompt's targeted additions;
++    keep the watchlist's own, narrower terms, with the extraction prompt's targeted additions.
++    Broad terms that name a company's own core business (GATED below) count only with AI or
++    data center context within two sentences;
    - customer concentration;
    - shortage, pricing and backlog (extraction search 6);
 -  - AI investments (extraction search 7).
@@ -710,7 +724,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
 +  - customer deposits and advance payments (the deep dive's terms from extraction search 8).
  Context around each match is half the extraction prompt's window, widened to whole sentences.
  
-@@ -42,39 +46,40 @@
+@@ -42,39 +48,53 @@
  # name: (pattern, extraction window in characters)
  S = {
 -    "Accelerators and chips": (r"\bGPUs?\b|\bTPUs?\b|\bASICs?\b|\bXPUs?\b|custom silicon|merchant silicon|accelerators?|accelerated comput|AI servers?|rack-scale|\bracks?\b|\bsilicon\b|Blackwell|Rubin|Trainium|\bchips?\b|semiconductors?|mixed fleets?", 400),
@@ -774,8 +788,44 @@ How the company entered the watchlist in the first run. A record, not a judgment
  }
 -ALWAYS = ["Customer concentration", "Shortage, pricing and backlog", "AI investments"]
 +ALWAYS = ["Customer Concentration", "Shortage, Pricing, and Backlog", "AI Investments", "Customer Deposits"]
++
++# Broad terms that name a company's own core business (a nuclear operator's "nuclear", a memory maker's "DRAM")
++# match in nearly every paragraph of its filings. A match on one of these counts only when AI or data center
++# context appears within two sentences of it.
++GATED = {
++    "Power": r"nuclear|natural gas|geothermal",
++    "Memory": r"\bDRAM\b|\bNAND\b|\bSSDs?\b",
++    "Processors (Accelerators)": r"\bGPUs?\b|accelerated comput|semiconductors?|\bchips?\b",
++    "Networking": r"optical|Ethernet",
++    "Cooling": r"thermal management",
++}
++CONTEXT = (r"\bAI\b|artificial intelligence|data ?cent(er|re)s?|hyperscal|cloud (service )?providers?|"
++           r"generative|\binference\b|large language|\bLLMs?\b|machine learning")
  
  
+@@ -93,5 +113,22 @@
+         pat, w = S[name]
+         w = int(w * WINDOW)
++        gate = GATED.get(name)
+         for m in re.finditer(pat, t, re.I):
++            if gate and re.fullmatch(gate, m.group(0), re.I):
++                a = m.start()
++                for _ in range(3):
++                    a = t.rfind(". ", 0, a)
++                    if a < 0:
++                        break
++                a = max(a, 0)
++                b = m.end()
++                for _ in range(3):
++                    nb = t.find(". ", b + 1)
++                    if nb < 0:
++                        b = len(t)
++                        break
++                    b = nb
++                if not re.search(CONTEXT, t[a:b], re.I):
++                    continue
+             s, e = max(0, m.start() - w), min(len(t), m.end() + w)
+             # Widen to whole sentences, unless the sentence boundary is more than SNAP characters away.
 ```
 
 ## AI Watchlist/scripts/watchlist_numbers.py
