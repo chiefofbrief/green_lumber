@@ -891,7 +891,19 @@ PY
 - `AI Watchlist Shared Instructions.md`: the rules for every read in `Refresh Prompts.md`, including the reader script for reading files. It does not apply to `Prioritization Prompt.md`, which is self-contained and has its own rules and reader script.
 ````
 
-### Change 2: Full profiles > Financial status
+### Change 2: Files
+
+**Before:**
+
+````text
+- `archive/`: earlier versions of `Full Profiles.md` and `Watchlist.md`, and earlier prompts, kept for reference
+````
+
+**After:**
+
+*(deleted)*
+
+### Change 3: Full profiles > Financial status
 
 **Before:**
 
@@ -905,7 +917,7 @@ Can the company sustain its growth from the cash its business generates, in good
 Can the company keep funding its own growth from the cash its business generates, in good times and in a downturn?
 ````
 
-### Change 3: Full profiles > Financial status
+### Change 4: Full profiles > Financial status
 
 **Before:**
 
@@ -917,7 +929,7 @@ Can the company keep funding its own growth from the cash its business generates
   - CapEx / D&A (figures)
 ````
 
-### Change 4: Full profiles > Financial status
+### Change 5: Full profiles > Financial status
 
 **Before:**
 
@@ -929,7 +941,7 @@ Can the company keep funding its own growth from the cash its business generates
   - Cash runway (figures)
 ````
 
-### Change 5: Watchlist > Summary table
+### Change 6: Watchlist > Summary table
 
 **Before:**
 
@@ -941,7 +953,7 @@ Can the company keep funding its own growth from the cash its business generates
   - Filing passages (filings)
 ````
 
-### Change 6: Watchlist > Summary table
+### Change 7: Watchlist > Summary table
 
 **Before:**
 
@@ -955,7 +967,7 @@ How the company entered the watchlist, before tiering. A record, not a judgment 
 How the company entered the watchlist in the first run. A record, not a judgment of quality.
 ````
 
-### Change 7: Data sources > Figures
+### Change 8: Data sources > Figures
 
 **Before:**
 
@@ -969,7 +981,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - Gross margin vs 5-year low, the last four quarters' gross margin minus the lowest yearly gross margin of the last five years (the number of years is shown when fewer than five)
 ````
 
-### Change 8: Data sources > Figures
+### Change 9: Data sources > Figures
 
 **Before:**
 
@@ -981,7 +993,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - CapEx / D&A, capital expenditure over depreciation and amortization
 ````
 
-### Change 9: Data sources > Figures
+### Change 10: Data sources > Figures
 
 **Before:**
 
@@ -996,7 +1008,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - Cash runway, cash and short-term investments over trailing free cash outflow, in years, when free cash flow is negative
 ````
 
-### Change 10: Data sources > Figures
+### Change 11: Data sources > Figures
 
 **Before:**
 
@@ -1010,7 +1022,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - EV/sales, market cap plus total debt minus cash and short-term investments, divided by trailing sales
 ````
 
-### Change 11: Data sources > Filings
+### Change 12: Data sources > Filings
 
 **Before:**
 
@@ -1022,7 +1034,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - Business and segments
 ````
 
-### Change 12: Data sources > Filings
+### Change 13: Data sources > Filings
 
 **Before:**
 
@@ -1034,7 +1046,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - Customer deposits and advance payments
 ````
 
-### Change 13: Data sources > Filings
+### Change 14: Data sources > Filings
 
 **Before:**
 
@@ -1046,7 +1058,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
 - Broad terms that name a company's own core business, such as "nuclear" or "DRAM", count only where AI or data centers are mentioned within two sentences, so a company's own business doesn't flood its passages
 ````
 
-### Change 14: Data sources > Context files
+### Change 15: Data sources > Context files
 
 **Before:**
 
@@ -1060,7 +1072,7 @@ These are reference documents the reads drew on for context, not data.
 These are reference documents the reads draw on for context, not data.
 ````
 
-### Change 15: Refresh process > Updating the tracking columns
+### Change 16: Refresh process > Updating the tracking columns
 
 **Before:**
 
@@ -1074,7 +1086,7 @@ These are reference documents the reads draw on for context, not data.
 - Run `update_watchlist_tracking.py` from the repository root, with `FMP_API_KEY` set
 ````
 
-### Change 16: Refresh process > Start
+### Change 17: Refresh process > Start
 
 **Before:**
 
@@ -1088,7 +1100,7 @@ These are reference documents the reads draw on for context, not data.
 - Run `watchlist_refresh.py start --full SYMBOL [SYMBOL ...] --valuation SYMBOL [SYMBOL ...]`
 ````
 
-### Change 17: Refresh process > Start
+### Change 18: Refresh process > Start
 
 **Before:**
 
@@ -1106,7 +1118,7 @@ These are reference documents the reads draw on for context, not data.
   - `watchlist_filings.py`, for full-refresh companies: `SYMBOL_filings.md`
 ````
 
-### Change 18: Refresh process > One step per read
+### Change 19: Refresh process > One step per read
 
 **Before:**
 
@@ -1122,7 +1134,7 @@ These are reference documents the reads draw on for context, not data.
 2. Read `AI Watchlist Shared Instructions.md` in full, then run that read's prompt in `Refresh Prompts.md` for every row, writing each row's output into the table as you finish it.
 ````
 
-### Change 19: Refresh process > Intermediate reads
+### Change 20: Refresh process > Intermediate reads
 
 **Before:**
 
@@ -1136,7 +1148,7 @@ These are reference documents the reads draw on for context, not data.
   - Built from the four growth figures, the gross margin vs 5-year low, revenue by segment, and the full financial statements when a figure needs explaining (figures)
 ````
 
-### Change 20: Refresh process > Merge
+### Change 21: Refresh process > Merge
 
 **Before:**
 
@@ -1150,7 +1162,7 @@ These are reference documents the reads draw on for context, not data.
 - Run `watchlist_refresh.py merge`
 ````
 
-### Change 21: Prioritization
+### Change 22: Prioritization
 
 **Before:**
 
@@ -1162,7 +1174,7 @@ These are reference documents the reads draw on for context, not data.
 - The prompt is self-contained: `AI Watchlist Shared Instructions.md` does not apply to it.
 ````
 
-### Change 22: Finding new companies
+### Change 23: Finding new companies
 
 **Before:**
 
@@ -1177,6 +1189,86 @@ These are reference documents the reads draw on for context, not data.
 - `AI Sub-Sector Shortlist Prompt (Shortlist 1).md` picked the companies in each sub-sector from the screener, producing the candidate files and the sub-sector shortlists. A rerun of discovery would start here.
 - `AI Sub-Sector Scenario Shortlist Prompt (Shortlist 2).md` and `AI Composite Shortlist Prompt (Shortlist 3).md` produced the scenario and composite shortlists.
 ````
+
+### Change 24: Finding new companies
+
+**Before:**
+
+````text
+## Archived fields (first run, November 2026)
+
+These fields, context files and sources belong to the first run. They appear only in the files in `archive/`, are kept for reference, and are not part of the refresh.
+
+### Downturn exposure (in `archive/Full Profiles 2026-11.md`)
+If the pessimistic scenario comes to pass, how much of the company's demand and earnings is at risk, and what cushions it?
+- Raw data
+  - Gross margin vs 5-year low (screener)
+- Earlier reads
+  - Sub-sectors
+  - AI Role
+  - Current growth
+- Context
+  - The pessimistic scenario in `AI Scenarios.md`
+
+### Tier (in `archive/Watchlist 2026-11.md`)
+Which companies to prioritize.
+- **Strong**
+  - Meaningful growth still ahead that the price does not already fully believe in, with nothing seriously undercutting it
+- **Borderline**
+  - Close to strong, held back by one problem
+- **Mixed**
+  - A real case for growth, with at least one real problem
+- **Thin**
+  - Little growth ahead, or problems that outweigh the case
+- There is no cap on the number of companies in any tier
+- Earlier reads
+  - Overall case
+  - Potential growth, Valuation, Financial status and Downturn exposure, where they helped
+
+### Tier reason (in `archive/Watchlist 2026-11.md`)
+Why the company is in its tier, naming both sides.
+- Earlier reads
+  - The same as Tier
+
+### Context file
+- `AI Scenarios.md`
+  - A base and a pessimistic scenario for the AI buildout, with how each sub-sector fares in them
+
+### Sources used in the first run
+#### Screener
+Built by the screener script `large_actives_with_metrics.py`.
+- `company-screener`
+  - The universe of companies, with market cap and industry
+- `profile`
+  - The company description
+- `income-statement`, quarterly, last 12 quarters
+  - Trailing sales, gross profit and net income (last four quarters)
+  - Sales growth over the trailing twelve months, the last four quarters against the four before
+  - Sales growth in the latest quarter, against the same quarter a year earlier
+  - Trailing growth acceleration, this year's trailing growth minus last year's
+  - Quarterly growth acceleration, the latest quarter's year-on-year growth minus the same figure four quarters earlier
+- `income-statement`, annual
+  - Gross margin vs 5-year low, the last four quarters' gross margin minus the lowest yearly gross margin of the last five years
+- `balance-sheet-statement`, quarterly
+  - Total debt and cash, from the latest quarter
+- Calculated from the above, in USD
+  - EV/sales, market cap plus total debt minus cash, divided by trailing sales
+  - P/E, market cap divided by trailing net income
+
+#### Prices
+Fetched at a set closing date.
+- `quote`
+  - Price, market cap and 52-week high
+- `stock-price-change`
+  - 1-year price change
+- Calculated from the above
+  - EV/sales and P/E recomputed at that price, using the screener's sales, net income, debt and cash
+  - Distance from the 52-week high
+````
+
+**After:**
+
+*(deleted)*
 
 ## scripts/docs/Stock Scripts Documentation.md
 
@@ -1823,7 +1915,21 @@ These are reference documents the reads draw on for context, not data.
 
 ## AI Deep Dive/AI Deep Dive README.md
 
-### Change 1: Components > Company data
+### Change 1: Components > Prompts and instructions
+
+**Before:**
+
+````text
+- `AI Data Extraction Prompt.md`: builds `{TICKER}_ai_extracts.md` from the company's fetched files, with three scripts written into the prompt: one that runs the searches and stages the passages, a reader script, and one that applies the removals
+````
+
+**After:**
+
+````text
+- `AI Data Extraction Prompt.md`: builds `{TICKER}_ai_extracts.md` from the company's fetched files, with three scripts written into the prompt: one that runs the searches and stages the passages, a reader script, and one that applies the removals. It uses the questions under Sessions to decide which passages to keep.
+````
+
+### Change 2: Components > Company data
 
 **Before:**
 
@@ -1837,7 +1943,7 @@ These are reference documents the reads draw on for context, not data.
   - key metrics: gross margin and free cash flow to sales against their five-year lows, return on invested capital, debt to sales, and cash runway
 ````
 
-### Change 2: Components > Company data
+### Change 3: Components > Company data
 
 **Before:**
 
@@ -1851,7 +1957,7 @@ These are reference documents the reads draw on for context, not data.
   It also saves everything it fetched as JSON in `data/companies/{TICKER}/raw/`, including the full statements (income statement, balance sheet and cash flow, annual and quarterly), for the company (`{TICKER}_inc_a.json`, `_inc_q`, `_bal_a`, `_bal_q`, `_cf_a`, `_cf_q`) and for the peer (the same names under the peer's ticker). The statements cover ten fiscal years, the last 20 quarters of the income statement, and the last 8 quarters of the balance sheet and cash flow.
 ````
 
-### Change 3: Components > Company data
+### Change 4: Components > Company data
 
 **Before:**
 
@@ -1865,7 +1971,7 @@ These are reference documents the reads draw on for context, not data.
   The model then reads every passage and removes those that don't help explain how the company is involved in AI, what drives its growth, what holds it back, or how it invests and pays for it. It also removes duplicates. Each passage keeps a tag that names its source file, the searches that found it and the terms that matched.
 ````
 
-### Change 4: Components > Output file
+### Change 5: Components > Output file
 
 **Before:**
 
@@ -1879,7 +1985,7 @@ These are reference documents the reads draw on for context, not data.
 - `{TICKER} AI Deep Dive {MM-DD-YY}.md`, where `{MM-DD-YY}` is the date `deep_dive_setup.py` creates it. It has a Summary header followed by a header for each of the 13 questions. Each session writes its answers under its questions' headers, and the wrap-up session writes the Summary last.
 ````
 
-### Change 5: Sessions > Valuation
+### Change 6: Sessions > Valuation
 
 **Before:**
 
