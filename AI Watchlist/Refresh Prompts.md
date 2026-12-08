@@ -107,7 +107,7 @@ Write **Potential growth** into the company's row in `AI Watchlist/scratch/Poten
 
 ### Common mistakes to avoid
 - Reading a change in growth without its level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. Speeding up from 3% to 8% is still modest growth. A change matters in proportion to where growth ends up.
-- Treating thin coverage as evidence against. For a lower-profile company, no AI story in the news is missing information.
+- Treating thin coverage as evidence against. The news covers three months, and covers large companies far more than small ones. For a lower-profile company, no AI story in the news is missing information.
 - Excluding acquired revenue. An acquired business's revenue counts; acquisitions matter only for estimating the organic growth rate from here.
 - Assuming the upside in the digital sub-sectors comes later than in the physical sub-sectors. It may come quickly or slowly; do not mark a company down on that assumption.
 

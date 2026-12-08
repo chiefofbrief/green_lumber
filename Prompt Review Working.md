@@ -419,6 +419,12 @@ Lessons from this piece (the user's feedback): test every candidate against "is 
 6. **Deep dive question 9's margins sub-question** (prompt and README), now two-way: "If the company's margins are far from their usual level, based on its own history, what would its multiples be at normal margins?"
 7. **Watchlist "already priced in" sentence** now uses the deep dive's wording: "When the growth is modest, or is already showing in sales with little more ahead, the same multiple means the price already counts most of that growth."
 
+## Piece 4 record (Growth), in progress
+
+1. **Thin coverage, applied:** watchlist Potential growth (Common mistakes, 2nd bullet) and deep dive Growth (Common mistakes, 5th bullet) now read: "Treating thin coverage as evidence against. The news covers three months, and covers large companies far more than small ones. For a lower-profile company, no AI story in the news is missing information." The deep dive AI role bullet follows in piece 5.
+2. **Margins check sentence, approved in principle:** in watchlist Current growth and Financial status and deep dive Growth and Financial status, replace the "unusually weak year ... unusually low or high" sentences with the Valuation check sentence; the one-way claim in each read stays. Drafts shown; awaiting approval of the wording.
+3. **Acceleration, under discussion:** the watchlist's two acceleration figures come from the screener (`Screener Scripts Documentation.md`): TTM growth accel and 4Q growth accel ("net change in quarterly growth over the last year"), both year-scale by design. The deep dive has a yearly view (same as TTM accel) and a recent view (each quarter's YoY growth, with the change from the quarter before). The watchlist has no recent view, so a turn in the last quarter or two doesn't show (NVIDIA: 4Q accel +41pp, latest quarter -3pp). The user built the screener figures deliberately and is hesitant to change them; options are leave as is, or add a five-quarter YoY row as context.
+
 ## Held
 
 - **Margins sentence in Current growth and Financial status (both workflows):** those stay one-directional on purpose, but their "unusually low or high" check is worded differently from the new Valuation text. Settle in piece 4.

@@ -96,7 +96,7 @@ The output file already has a header for each of questions 2 to 4. Write each an
 - Taking an acceleration at face value when it comes from an easy comparison. Growth measured against a weak period a year earlier looks faster than the business is.
 - Judging the opportunity without regard to the size of the company. The same opportunity adds far more to a small company’s growth than to a large one’s, so weigh it against the company’s sales (TTM Sales). Market cap is useful context alongside it, since it is how investors usually gauge a company’s size, but judge the effect on growth against sales.
 - Taking the timelines and growth claims you read at face value. New technology attracts optimism, and companies, news, and analysts tend to run ahead of what has actually been built. Treat them as optimistic until the numbers back them.
-- Treating thin coverage as evidence against. For a lower-profile company, no AI story in the news is missing information.
+- Treating thin coverage as evidence against. The news covers three months, and covers large companies far more than small ones. For a lower-profile company, no AI story in the news is missing information.
 - Excluding acquired revenue. An acquired business’s revenue counts; acquisitions matter only for estimating the organic growth rate from here.
 - Assuming the upside in the digital sub-sectors comes later than in the physical sub-sectors. It may come quickly or slowly; do not mark a company down on that assumption.
 
