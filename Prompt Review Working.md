@@ -346,11 +346,29 @@ Write **Overall case** into the company's row in `AI Watchlist/scratch/Overall c
 - Base the read on the three input reads.
 ```
 
+### E15 (README fix agreed at the start of the review). Watchlist README: the Origin field
+
+**File:** `AI Watchlist/AI Watchlist README.md`. **Occurrences of the find text:** 1.
+
+**Find:**
+
+```text
+How the company entered the watchlist, before tiering.
+```
+
+**Replace with:**
+
+```text
+How the company entered the watchlist in the first run.
+```
+
 ## Held
 
 - **Item 2, watchlist Valuation.** The watchlist's Valuation margins paragraph has no "treat a large gap as a possible sign, not proof" sentence to anchor the statements check. Settle it in piece 3, together with the margins point.
 - **Item 9, watchlist Potential growth: management's guidance.** Approved: add News AI to Potential growth's inputs, and add after the backlog sentence ("…whether it can be cancelled or delayed."):
   > Where News AI or the filing passages report management's guidance, say what it is and over what period.
+
+  The user approved the version with News AI only, then pointed out that guidance can also come from the filings. "Or the filing passages" is added for that reason. Show the user this sentence to confirm before applying it.
 
   The Inputs line must also list News AI. This needs the build step in `watchlist_refresh.py` to put News AI in the Potential growth table: read that script in full, and show the user the code change before making it. Deliberately not adding the deep dive's "taking timelines and growth claims at face value" mistake to the watchlist.
 - **Item 11, deep dive part.** The deep dive's Valuation consideration ("Multiples differ by the kind of business, so a multiple that is high for one kind can be ordinary for another. Software, for example, often trades at higher multiples than hardware or construction.") should match the watchlist wording ("Software usually trades at higher multiples than hardware or construction, so a multiple that is high for one can be ordinary for the other."). The exact consideration wording isn't drafted yet; settle it in piece 3.
