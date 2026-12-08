@@ -60,7 +60,7 @@ How much of the expected growth is already in the price?
   - Potential growth
 
 ### Financial status
-Can the company sustain its growth from the cash its business generates, in good times and in a downturn?
+Can the company keep funding its own growth from the cash its business generates, in good times and in a downturn?
 - Raw data
   - OCF margin and FCF margin (figures)
   - Capex as % of sales (figures)
@@ -86,6 +86,7 @@ The companies worth a deep dive, in priority order. Set by running `Prioritizati
 The AI sub-sectors the company belongs to.
 - Raw data
   - Company description (figures)
+  - Filing passages (filings)
 - Earlier reads
   - News AI
 - Context
@@ -177,7 +178,7 @@ Fetched by `watchlist_filings.py`, using the EDGAR fetch in the stock script `se
 - Broad terms that name a company's own core business, such as "nuclear" or "DRAM", count only where AI or data centers are mentioned within two sentences, so a company's own business doesn't flood its passages
 
 ### Context files
-These are reference documents the reads drew on for context, not data.
+These are reference documents the reads draw on for context, not data.
 - `AI Sub-Sectors.md`
   - The AI sub-sectors, what each covers, and where its growth (Upside) and risks lie
 
@@ -193,7 +194,7 @@ Commit after each step. The steps can all run in one session, or each in its own
 Never edit `Full Profiles.md` directly.
 
 ### Updating the tracking columns
-- Run `python3 "AI Watchlist/scripts/update_watchlist_tracking.py"` from the repository root, with `FMP_API_KEY` set
+- Run `update_watchlist_tracking.py` from the repository root, with `FMP_API_KEY` set
 - The only input is each company's Last update date
 - It checks every company in the summary table, so it takes several minutes
 - For every company in the summary table, it fetches from FMP
@@ -208,17 +209,17 @@ Never edit `Full Profiles.md` directly.
 Refresh only the companies you are asked to refresh. If you are given the companies, you do not need to run `update_watchlist_tracking.py`.
 
 ### Start
-- Run `python3 "AI Watchlist/scripts/watchlist_refresh.py" start --full SYMBOL [SYMBOL ...] --valuation SYMBOL [SYMBOL ...]`
+- Run `watchlist_refresh.py start --full SYMBOL [SYMBOL ...] --valuation SYMBOL [SYMBOL ...]`
 - It writes `scratch/Refresh list.md`, listing each company and its kind of refresh
 - It then fetches the data into `scratch/`
-  - `watchlist_numbers.py`, for every company
-  - `watchlist_news.py`, for every company
-  - `watchlist_filings.py`, for full-refresh companies
+  - `watchlist_numbers.py`, for every company: `SYMBOL_numbers.md` (the figures, each with its definition), `SYMBOL_figures.json` (the same figures as data, for building the read tables) and `SYMBOL_statements.json` (the full statements)
+  - `watchlist_news.py`, for every company: `SYMBOL_news.md`
+  - `watchlist_filings.py`, for full-refresh companies: `SYMBOL_filings.md`
 - It ends by listing any company whose data is missing
 
 ### One step per read
 For each read, in order:
-1. Run `python3 "AI Watchlist/scripts/watchlist_refresh.py" build "READ"`, with the read's name, for example `build "Potential growth"`. It writes `scratch/READ.md`: one row per company that needs the read, holding only the inputs its prompt names, and an empty output column. For valuation-refresh companies, Potential growth and Financial status are taken from `Full Profiles.md`.
+1. Run `watchlist_refresh.py build "READ"`, with the read's name, for example `build "Potential growth"`. It writes `scratch/READ.md`: one row per company that needs the read, holding only the inputs its prompt names, and an empty output column. For valuation-refresh companies, Potential growth and Financial status are taken from `Full Profiles.md`.
 2. Read `AI Watchlist Shared Instructions.md` in full, then run that read's prompt in `Refresh Prompts.md` for every row, writing each row's output into the table as you finish it.
 3. Commit.
 
@@ -234,10 +235,10 @@ Reads that other reads were built on. They are kept only in their tables in `scr
   - Built from the news articles
 - **Current growth**
   - How fast sales are growing now, and whether growth is speeding up or slowing down
-  - Built from the four growth figures, the gross margin vs 5-year low and revenue by segment (figures)
+  - Built from the four growth figures, the gross margin vs 5-year low, revenue by segment, and the full financial statements when a figure needs explaining (figures)
 
 ### Merge
-- Run `python3 "AI Watchlist/scripts/watchlist_refresh.py" merge`
+- Run `watchlist_refresh.py merge`
 - It stops without changing anything if any output in the tables is empty
 - It replaces each company's reads in `Full Profiles.md`: AI Role, Overall case, Potential growth, Valuation and Financial status for a full refresh; Valuation and Overall case for a valuation refresh
 - In the summary table in `Watchlist.md`, it updates Sub-sectors (full refresh only), sets Last update to that date and resets Change since update to +0.0%
@@ -254,8 +255,8 @@ Reads that other reads were built on. They are kept only in their tables in `scr
 ## Finding new companies
 
 Not yet designed. The current list came from a discovery pipeline built on the screener:
-- `prompts/AI Sub-Sector Shortlist Prompt (Shortlist 1).md` picked the companies in each sub-sector from the screener, producing the candidate files and the sub-sector shortlists. A rerun of discovery would start here.
-- `prompts/AI Sub-Sector Scenario Shortlist Prompt (Shortlist 2).md` and `prompts/AI Composite Shortlist Prompt (Shortlist 3).md` produced the scenario and composite shortlists.
+- `AI Sub-Sector Shortlist Prompt (Shortlist 1).md` picked the companies in each sub-sector from the screener, producing the candidate files and the sub-sector shortlists. A rerun of discovery would start here.
+- `AI Sub-Sector Scenario Shortlist Prompt (Shortlist 2).md` and `AI Composite Shortlist Prompt (Shortlist 3).md` produced the scenario and composite shortlists.
 
 ## Archived fields (first run, November 2026)
 
