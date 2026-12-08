@@ -9,7 +9,7 @@ Comparing the watchlist's prompts with the deep dive's, one read at a time, and 
 - **Piece 2 (Financial status) is applied** on the branch: the customer-deposits filing search (watchlist, plus "customer advances" in deep dive extraction search 8), CapEx/D&A as a watchlist figure with the deep dive's guidance word for word, the five-year-low sentence in five places ("show how today's margin compares with a longer history and whether the five-year low was unusually low or high"), and `numbers.py` showing the currency code on statement amounts for non-USD reporters, with the deep dive's currency note to match.
 - **Next step:** the user has one more point to raise; then piece 3. Nothing goes to main until the user says so.
 - **numbers.py fixes applied** (deep dive data): EV/sales and GAAP P/E in USD (GAAP P/E is now market cap / TTM net income, as in the watchlist), half-yearly TTM, the number of years shown when a trough covers fewer than five, and Debt / OCF blank when OCF is negative. The deep dive's Debt / OCF and GAAP P/E sentences now match.
-- **Open: cash and short-term investments.** The deep dive counts cash only; the watchlist counts cash plus short-term investments. Awaiting the user's decision.
+- **Cash and short-term investments: applied.** The deep dive's net debt, EV and ROIC now count both, as the watchlist does, with Cash and Short-Term Investments shown as separate rows and a note in Financial status. Open: whether ROIC should keep subtracting short-term investments, and whether the watchlist's net debt should show the split too.
 - **For piece 3:** raise OCF / Net Income there: inflated earnings make P/E look cheap.
 - **Held:** items that are approved in principle but need a script change or a later piece first (see Held, below).
 
