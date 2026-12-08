@@ -89,7 +89,7 @@ The output file already has a header for each of questions 2 to 4. Write each an
 - Judge acceleration from the actual sequence of periods, and don’t assume a direction just because growth is fast, or because it’s rising. Growth can accelerate every period while the acceleration itself is shrinking: +5pp, then +19pp, then +7pp is positive (accelerating) each time, but the pace of acceleration peaked in the second period and has since cooled.
 - The % change columns in Detailed Financials are sequential (quarter over quarter) or fiscal year over fiscal year. They are not the sales growth figures in the Sales section.
 - The segment figures are for the latest fiscal year and can lag the quarterly figures.
-- The five-year low in gross margin may itself have been an unusual year, abnormally low or high, so check today’s margin against the longer history in the full statements, which go back about ten years. Where fewer than five years are available, the figure says how many it covers.
+- Where fewer than five years are available, the gross margin’s five-year low says how many it covers. The five-year low in gross margin may itself have been an unusual year, abnormally low or high, so check today’s margin against the longer history in the full statements, which go back about ten years.
 
 ### Common mistakes to avoid
 - Reading a change in growth without its level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. Speeding up from 3% to 8% is still modest growth. A change matters in proportion to where growth ends up.

@@ -6,7 +6,8 @@ Comparing the watchlist's prompts with the deep dive's, one read at a time, and 
 
 - **Piece 1 (Overall case and wrap-up) is done** and applied, with the earlier items 1 to 15 and item 9. Record: "Applied (record)" below.
 - **Piece 2 (Financial status): all agreed changes applied and tested** on the branch (record: "Piece 2 record" below), including the metrics and guidance comparison the user asked for (cash runway added; other deep dive metrics left out with reasons). **The user approved all piece 2 changes; piece 2 is complete.**
-- **Piece 3 (Valuation): approved edits applied** (record: "Piece 3 record" below). The reliability review found two more items (6 and 7), both applied. **The user confirmed piece 3 is complete.** Next: piece 4, Growth. Piece 4 also takes the margins-sentence alignment noted below.
+- **Piece 3 (Valuation): approved edits applied** (record: "Piece 3 record" below). The reliability review found two more items (6 and 7), both applied. **The user confirmed piece 3 is complete.**
+- **Piece 4 (Growth) is complete** (record: "Piece 4 record" below). Next: piece 5, AI role (watchlist AI Role and News; deep dive AI role, including its thin-coverage bullet).
 - **Nothing is on main.** The branch is `claude/blissful-pascal-z15w4b`. Push to main (`git push origin HEAD:main`) only when the user says so.
 - **`Prompt Edits Before and After.md`** shows every change on the branch against main, file by file, for the user's final review. Regenerate it after further changes (compare each file on `origin/main` with the branch). Delete it and this doc when the review is done.
 - **Open items:** see Held and Notes for the later pieces.
@@ -419,15 +420,15 @@ Lessons from this piece (the user's feedback): test every candidate against "is 
 6. **Deep dive question 9's margins sub-question** (prompt and README), now two-way: "If the company's margins are far from their usual level, based on its own history, what would its multiples be at normal margins?"
 7. **Watchlist "already priced in" sentence** now uses the deep dive's wording: "When the growth is modest, or is already showing in sales with little more ahead, the same multiple means the price already counts most of that growth."
 
-## Piece 4 record (Growth), in progress
+## Piece 4 record (Growth), applied on the branch
 
 1. **Thin coverage, applied:** watchlist Potential growth (Common mistakes, 2nd bullet) and deep dive Growth (Common mistakes, 5th bullet) now read: "Treating thin coverage as evidence against. The news covers three months, and covers large companies far more than small ones. For a lower-profile company, no AI story in the news is missing information." The deep dive AI role bullet follows in piece 5.
-2. **Margins check sentence, applied:** in watchlist Current growth and Financial status and deep dive Growth and Financial status, replace the "unusually weak year ... unusually low or high" sentences with the Valuation check sentence; the one-way claim in each read stays.
+2. **Margins check sentence, applied** (in deep dive Growth the years sentence comes first, as "Where fewer than five years are available, the gross margin’s five-year low says how many it covers."): in watchlist Current growth and Financial status and deep dive Growth and Financial status, replace the "unusually weak year ... unusually low or high" sentences with the Valuation check sentence; the one-way claim in each read stays.
 3. **Acceleration: left as is (user's decision).** The watchlist's two acceleration figures come from the screener (`Screener Scripts Documentation.md`) and are year-scale by design; the yearly view matters most for a one-to-two-year horizon. The deep dive also has a recent view (each quarter's YoY growth against the quarter before). The watchlist misses only a turn in the last quarter or two, which the deep dive tests.
 
 ## Held
 
-- **Margins sentence in Current growth and Financial status (both workflows):** those stay one-directional on purpose, but their "unusually low or high" check is worded differently from the new Valuation text. Settle in piece 4.
+None.
 
 ## Decided against
 
@@ -446,7 +447,7 @@ Each piece compares one read with its counterpart and covers only the difference
 1. **Done (items 13 and 14).** Overall case and the deep dive wrap-up.
 2. **Done: Financial status and Financial status.** See "Piece 2 record".
 3. **Done: Valuation and Valuation.** See "Piece 3 record".
-4. **Growth and Current growth plus Potential growth.**
+4. **Done: Growth and Current growth plus Potential growth.** See "Piece 4 record".
 5. **AI role and AI Role.**
 6. **Whether the watchlist needs its own shared instructions,** decided last, once the pieces show what every read has in common.
 7. **Final README review.** Check `AI Watchlist README.md` and `AI Deep Dive README.md` in full against the final prompts and scripts, for anything stale, missing or inconsistent. READMEs were updated alongside each edit so far; this is the end-to-end check.
