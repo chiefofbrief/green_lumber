@@ -86,6 +86,15 @@ Each answer ends with the edits this message would need to pass any check it fai
 
     Only guards against what could skew the verdict; the earlier sessions already apply the guidance on reading figures. The deep dive's AI role and Growth sessions use a shorter thin-coverage wording: align them with this one in pieces 4 and 5.
 
+14. **Watchlist, Overall case: Considerations and Common mistakes.**
+    - Remove the paragraph "Read the three together, not as a checklist. …" from the body.
+    - After Output, add a Considerations section:
+      > ### Considerations
+      > - Read Potential growth, Valuation and Financial status together, not as a checklist. None is a filter on its own, and weakness in one can be outweighed by strength in the others, but without meaningful growth still ahead there is no case. Count each concern once: a margin far above history, for example, may appear in several reads, but it is one concern.
+      > - Look for growth ahead that the price does not already believe in. That can come two ways: growth already visible in sales, backlog or orders that the price assumes will fade sooner than the reads suggest; or growth not yet visible that the reads give good grounds for, such as a position demand has to pass through, proprietary data or models, or early adoption, and that the price gives little credit for. Weigh both the same way: by how strong the grounds are and how much of the growth the price already pays for. Neither counts more for being visible or for being early, and do not assume growth that is not yet visible arrives later.
+    - In Common mistakes to avoid: replace the slowdown mistake (item 3), and add at the end, word for word from Potential growth:
+      > - Assuming the upside in the digital sub-sectors comes later than in the physical sub-sectors. It may come quickly or slowly; do not mark a company down on that assumption.
+
 ## Decided against
 
 - **A demand-side downside read in the watchlist.** Deliberately left out so the watchlist does not lean pessimistic; its downside rests on financial status and valuation. Could be reconsidered later.
@@ -95,7 +104,7 @@ Each answer ends with the edits this message would need to pass any check it fai
 
 Each piece compares one read with its counterpart and covers only the differences that add real value. Shared wording is worth aligning because the deep dive is the later framing, but it's not essential where both already work the same way.
 
-1. **Overall case and the deep dive wrap-up.** A full Considerations and Common mistakes section for the verdict, built from the deep dive's own AI role, Growth, Financial status and Valuation prompts, plus what only the watchlist has, copied word for word, and the Prioritization bullet on two kinds of growth.
+1. **Done (items 13 and 14).** Overall case and the deep dive wrap-up. A full Considerations and Common mistakes section for the verdict, built from the deep dive's own AI role, Growth, Financial status and Valuation prompts, plus what only the watchlist has, copied word for word, and the Prioritization bullet on two kinds of growth.
 2. **Financial status and Financial status.** What the deep dive's figures and guidance would add to a lightweight check, so the watchlist doesn't let in or keep out companies wrongly; CapEx/D&A with the deep dive's guidance word for word (item 12); the customer-deposits search test.
 3. **Valuation and Valuation,** including the margins point: the same core in both, presented as a consideration in the deep dive and as a step in the watchlist.
 4. **Growth and Current growth plus Potential growth.**
