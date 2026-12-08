@@ -6,7 +6,7 @@ Comparing the watchlist's prompts with the deep dive's, one read at a time, and 
 
 - **Piece 1 (Overall case and wrap-up) is done** and applied, with the earlier items 1 to 15 and item 9. Record: "Applied (record)" below.
 - **Piece 2 (Financial status): all agreed changes applied and tested** on the branch (record: "Piece 2 record" below), including the metrics and guidance comparison the user asked for (cash runway added; other deep dive metrics left out with reasons). **The user approved all piece 2 changes; piece 2 is complete.**
-- **Piece 3 (Valuation): approved edits applied** (record: "Piece 3 record" below). Remaining: the user asked what else, if anything, would make the valuation more reliable; that review is next. Piece 4 also takes the margins-sentence alignment noted below.
+- **Piece 3 (Valuation): approved edits applied** (record: "Piece 3 record" below). The reliability review found two more items (6 and 7), both applied. Piece 3 is complete pending the user's confirmation; next is piece 4. Piece 4 also takes the margins-sentence alignment noted below.
 - **Nothing is on main.** The branch is `claude/blissful-pascal-z15w4b`. Push to main (`git push origin HEAD:main`) only when the user says so.
 - **`Prompt Edits Before and After.md`** shows every change on the branch against main, file by file, for the user's final review. Regenerate it after further changes (compare each file on `origin/main` with the branch). Delete it and this doc when the review is done.
 - **Open items:** see Held and Notes for the later pieces.
@@ -416,6 +416,8 @@ Lessons from this piece (the user's feedback): test every candidate against "is 
 3. **OCF / Net Income:** a sub-bullet under the deep dive's P/E bullet only, as nuance within P/E: "OCF / Net Income in the detailed financials checks the earnings behind GAAP P/E. Below 0.8, earnings run well ahead of cash, so the P/E looks cheaper than the business is; above 1.1, costs that use no cash, such as depreciation, may be holding earnings down, so it looks more expensive." Left out of the watchlist: the Valuation read isn't misleading without it, and it would give a secondary figure too much weight.
 4. **The margins point, two-way, same core in both** (watchlist step "Then check whether today's margins make the multiples misleading."; deep dive consideration with "The gross margin’s Δ vs Trough in Key Metrics"): margins far from their usual level can mislead either way; what the figure measures; the five-year low may itself be abnormally low or high, so check the ten years of statements. "A low P/E may mean the market is already pricing that fall" was dropped as a separate, one-way idea. Resolves held item 2.
 5. **EV/sales label:** `watchlist_numbers.py` definition and `AI Watchlist README.md` now say "minus cash and short-term investments", matching the calculation. Wording only; the archived first-run section is left as it was.
+6. **Deep dive question 9's margins sub-question** (prompt and README), now two-way: "If the company's margins are far from their usual level, based on its own history, what would its multiples be at normal margins?"
+7. **Watchlist "already priced in" sentence** now uses the deep dive's wording: "When the growth is modest, or is already showing in sales with little more ahead, the same multiple means the price already counts most of that growth."
 
 ## Held
 
@@ -437,7 +439,7 @@ Each piece compares one read with its counterpart and covers only the difference
 
 1. **Done (items 13 and 14).** Overall case and the deep dive wrap-up.
 2. **Done: Financial status and Financial status.** See "Piece 2 record".
-3. **Valuation and Valuation: approved edits applied.** See "Piece 3 record". Final review of what else would make the valuation more reliable is in progress.
+3. **Valuation and Valuation: approved edits applied.** See "Piece 3 record". Reliability review done; items 6 and 7 applied.
 4. **Growth and Current growth plus Potential growth.**
 5. **AI role and AI Role.**
 6. **Whether the watchlist needs its own shared instructions,** decided last, once the pieces show what every read has in common.

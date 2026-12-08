@@ -205,7 +205,7 @@ Available, read only when a figure needs verifying or the required context is in
 9. Is the stock price running ahead of or behind the company's growth?
    - How much of the company's potential growth is already showing in its sales, and how much is still ahead?
    - Do the company's multiples fit the growth still ahead, or do they leave little room if growth falls short?
-   - If the company's margins are far above its own history, what would its multiples be if margins fell back to normal?
+   - If the company's margins are far from their usual level, based on its own history, what would its multiples be at normal margins?
    - Does the stock's price move reflect a change in mood or a real change in the business?
 
 ### Wrap-up
