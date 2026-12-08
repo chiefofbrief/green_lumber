@@ -1,6 +1,6 @@
 # Prompt Edits: Before and After
 
-Every change on the working branch, compared with main, file by file. Prompt and README changes show the original passage and the new one, under the section they're in; script changes show the code diff. `Prompt Review Working.md` says which decision each change comes from. Delete this file when the review is done.
+Every change on the working branch, compared with main, file by file. Prompt and README changes show the original passage and the new one, under the read and section they're in; script changes show the code diff. `Prompt Review Working.md` says which decision each change comes from. Regenerated after each round of changes. Delete this file when the review is done.
 
 Files changed:
 
@@ -48,7 +48,7 @@ Files changed:
 **After:**
 
 ````text
-- **Gross margin vs 5-yr low:** how far gross margin, what the company keeps from each sale after the direct cost of making it, is above its lowest annual level of the last five years, in percentage points. The current gross margin is the last four quarters (TTM); a negative figure means it is below every yearly level of the last five years. A gap far above history may mean part of the growth is coming from higher prices rather than more volume, and that it may be temporary if prices fall back. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. The full statements, which go back about ten years, show how today's margin compares with a longer history and whether the five-year low was unusually low or high.
+- **Gross margin vs 5-yr low:** how far gross margin, what the company keeps from each sale after the direct cost of making it, is above its lowest annual level of the last five years, in percentage points. Where fewer than five years are available, the figure says how many it covers. The current gross margin is the last four quarters (TTM); a negative figure means it is below every yearly level of the last five years. A gap far above history may mean part of the growth is coming from higher prices rather than more volume, and that it may be temporary if prices fall back. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. The full statements, which go back about ten years, show how today's margin compares with a longer history and whether the five-year low was unusually low or high.
 ````
 
 ### Change 3: Current growth
@@ -83,6 +83,7 @@ Where the full statements show that part of the growth comes from an acquisition
 
 ````text
 - Interpreting what the figures show together is wanted, such as whether a speed-up is recent. Inferences are fine if they are reasonable, supported by the figures and worded as inferences.
+- A dash means the figure is not available, not zero. For the gross margin gap it usually means fewer than five years of data. Say so where it matters.
 ````
 
 **After:**
@@ -90,6 +91,7 @@ Where the full statements show that part of the growth comes from an acquisition
 ````text
 - Interpreting what the figures show together is wanted, such as whether a speed-up is recent; one quarter is a signal, not a trend. Inferences are fine if they are reasonable, supported by the figures and worded as inferences.
 - The figures come from an API and can be wrong. Flag anything that looks strange, check it against the full statements, and say what you found.
+- A dash means the figure is not available, not zero. Say so where it matters.
 ````
 
 ### Change 6: Potential growth
@@ -144,7 +146,7 @@ The read should say how much of the potential growth is already visible in curre
 **After:**
 
 ````text
-- **Then ask whether today's cash flow rests on temporary margins.** Gross margin vs 5-yr low shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. If it is far above, part of today's cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back. Ask whether it could still afford its current level of investment then. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. The full statements, which go back about ten years, show how today's margin compares with a longer history and whether the five-year low was unusually low or high. A negative figure means margins are below every recent yearly level.
+- **Then ask whether today's cash flow rests on temporary margins.** Gross margin vs 5-yr low shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. Where fewer than five years are available, the figure says how many it covers. If it is far above, part of today's cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back. Ask whether it could still afford its current level of investment then. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. The full statements, which go back about ten years, show how today's margin compares with a longer history and whether the five-year low was unusually low or high. A negative figure means margins are below every recent yearly level.
 - **Then ask whether today's cash flow rests on customer prepayments.** If deferred revenue on the balance sheet has risen sharply over the year, part of today's operating cash may be customers paying in advance. For a business that sells equipment or builds projects, these prepayments can reverse as the orders are delivered, so today's cash flow may overstate what is normal. For a software or subscription business, deferred revenue grows normally as it bills customers in advance, and a rise is not a warning sign. Deferred revenue in the full statements can be missing or wrong, so customer deposits or advance payments in the filing passages are worth checking too.
 ````
 
@@ -159,7 +161,7 @@ The read should say how much of the potential growth is already visible in curre
 **After:**
 
 ````text
-- **Then judge whether it could carry its debt in a downturn.** Debt / OCF is how many years of operating cash flow would repay all its debt: under 3 years is strong, 3 to 6 moderate, over 6 weak. Net debt or net cash shows whether its cash would cover the debt anyway; a company with net cash is protected even if its cash flow falls. Net debt counts cash and short-term investments together, and the figure shows each separately. Short-term investments are usually bonds and bills that can be turned into cash quickly, but they can include stakes in public companies, whose value can swing. Where they are large, look at how much of the cushion is cash and how much is short-term investments. Debt matters more in a downturn, because the payments continue while revenue falls. When OCF is negative, Debt / OCF cannot be calculated, so the cash on hand, and how long it would last, become the question. Where the filing passages show that a few customers account for a large share of sales, say how losing one would affect cash flow and the ability to carry the debt.
+- **Then judge whether it could carry its debt in a downturn.** Debt / OCF is how many years of operating cash flow would repay all its debt: under 3 years is strong, 3 to 6 moderate, over 6 weak. Net debt or net cash shows whether its cash would cover the debt anyway; a company with net cash is protected even if its cash flow falls. Net debt counts cash and short-term investments together, and the figure shows each separately. Short-term investments are usually bonds and bills that can be turned into cash quickly, but they can include stakes in public companies, whose value can swing. Where they are large, look at how much of the cushion is cash and how much is short-term investments. Debt matters more in a downturn, because the payments continue while revenue falls. When OCF is negative, Debt / OCF cannot be calculated, so the cash on hand, and how long it would last, become the question. Cash runway is how many years cash and short-term investments would cover the current rate of free cash outflow, where FCF is negative; where FCF is positive it shows n/a. A short runway means the company will need to raise money or slow its investment. For a company investing heavily from strong OCF, raising money is usually a choice rather than a strain; for one with negative OCF, it is a dependence. It assumes the last four quarters' cash outflow continues, which can change quickly in a fast-growing company, and it leaves out credit lines the company has not drawn, so treat it as a rough guide. Where the filing passages show that a few customers account for a large share of sales, say how losing one would affect cash flow and the ability to carry the debt.
 ````
 
 ### Change 11: Financial status > Inputs
@@ -173,7 +175,7 @@ The read should say how much of the potential growth is already visible in curre
 **After:**
 
 ````text
-- The company's row in `AI Watchlist/scratch/Financial status.md`: OCF margin (TTM), FCF margin (TTM), Capex (% of sales, TTM), CapEx / D&A, SBC (% of sales, TTM), FCF margin (last 5 FY), Share count change (YoY), Debt / OCF, Net debt or net cash, Gross margin vs 5-yr low. `AI Watchlist/scratch/{SYMBOL}_numbers.md` says how each is calculated.
+- The company's row in `AI Watchlist/scratch/Financial status.md`: OCF margin (TTM), FCF margin (TTM), Capex (% of sales, TTM), CapEx / D&A, SBC (% of sales, TTM), FCF margin (last 5 FY), Share count change (YoY), Debt / OCF, Net debt or net cash, Cash runway, Gross margin vs 5-yr low. `AI Watchlist/scratch/{SYMBOL}_numbers.md` says how each is calculated.
 ````
 
 ### Change 12: Financial status > Rules
@@ -195,6 +197,20 @@ The read should say how much of the potential growth is already visible in curre
 **Before:**
 
 ````text
+**Then check whether today's margins flatter the multiples.** They are measured at current margins. Gross margin vs 5-yr low shows how far the last four quarters' gross margin is above its lowest yearly level of the last five years. A negative figure means the last four quarters are below every yearly level of the last five years, so margins are not flattering the multiples. If it is far above, the multiples look cheaper than they would at normal margins, so ask what the price implies if margins fall back. A low P/E may mean the market is already pricing that fall.
+````
+
+**After:**
+
+````text
+**Then check whether today's margins flatter the multiples.** They are measured at current margins. Gross margin vs 5-yr low shows how far the last four quarters' gross margin is above its lowest yearly level of the last five years. Where fewer than five years are available, the figure says how many it covers. A negative figure means the last four quarters are below every yearly level of the last five years, so margins are not flattering the multiples. If it is far above, the multiples look cheaper than they would at normal margins, so ask what the price implies if margins fall back. A low P/E may mean the market is already pricing that fall.
+````
+
+### Change 14: Valuation
+
+**Before:**
+
+````text
 **Then look at how the market got here.** The 1-year price change and the distance from the 52-week high show how far the price has already moved, and News Sentiment shows why. Read together with the growth, they show whether a move reflects mood or a real change in the business:
 ````
 
@@ -204,7 +220,7 @@ The read should say how much of the potential growth is already visible in curre
 **Then look at how the market got here.** The 1-year price change and the distance from the 52-week high show how far the price has already moved, and News Sentiment gives the market's explanation, which is not necessarily the cause. Read together with the growth, they show whether a move reflects mood or a real change in the business:
 ````
 
-### Change 14: Overall case
+### Change 15: Overall case
 
 **Before:**
 
@@ -216,7 +232,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 
 *(deleted)*
 
-### Change 15: Overall case > Considerations
+### Change 16: Overall case > Considerations
 
 **Before:**
 
@@ -230,7 +246,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 - Look for growth ahead that the price does not already believe in. That can come two ways: growth already visible in sales, backlog or orders that the price assumes will fade sooner than the reads suggest; or growth not yet visible that the reads give good grounds for, such as a position demand has to pass through, proprietary data or models, or early adoption, and that the price gives little credit for. Weigh both the same way: by how strong the grounds are and how much of the growth the price already pays for. Neither counts more for being visible or for being early, and do not assume growth that is not yet visible arrives later.
 ````
 
-### Change 16: Overall case > Common mistakes to avoid
+### Change 17: Overall case > Common mistakes to avoid
 
 **Before:**
 
@@ -244,7 +260,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 - Reading a change in growth without its level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. Speeding up from 3% to 8% is still modest growth. A change matters in proportion to where growth ends up.
 ````
 
-### Change 17: Overall case > Common mistakes to avoid
+### Change 18: Overall case > Common mistakes to avoid
 
 **Before:**
 
@@ -299,7 +315,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 **After:**
 
 ````text
-- The five-year low in gross margin can be an unusually weak year, so treat a large gap above it as a possible sign, not proof. The full statements, which go back about ten years, show how today’s margin compares with a longer history and whether the five-year low was unusually low or high.
+- The five-year low in gross margin can be an unusually weak year, so treat a large gap above it as a possible sign, not proof. Where fewer than five years are available, the figure says how many it covers. The full statements, which go back about ten years, show how today’s margin compares with a longer history and whether the five-year low was unusually low or high.
 ````
 
 ### Change 2: Financial status > Considerations
@@ -313,7 +329,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 **After:**
 
 ````text
-- The gross margin’s Δ vs Trough in Key Metrics shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. If it is far above, part of today’s cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back; what matters then is whether it could still afford its current level of investment. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. The full statements, which go back about ten years, show how today’s margin compares with a longer history and whether the five-year low was unusually low or high. A negative figure means margins are below every recent yearly level.
+- The gross margin’s Δ vs Trough in Key Metrics shows how far gross margin over the last four quarters is above its lowest yearly level of the last five years. Where fewer than five years are available, the figure says how many it covers. If it is far above, part of today’s cash flow may come from conditions such as a shortage, and the company may look stronger than it would be once margins fall back; what matters then is whether it could still afford its current level of investment. The five-year low can be an unusually weak year, so treat a large gap as a possible sign, not proof. The full statements, which go back about ten years, show how today’s margin compares with a longer history and whether the five-year low was unusually low or high. A negative figure means margins are below every recent yearly level.
 ````
 
 ### Change 3: Financial status > Considerations
@@ -328,6 +344,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 
 ````text
 - Debt / OCF is how many years of operating cash flow would repay all its debt: under 3 years is strong, 3 to 6 moderate, over 6 weak. Net debt or net cash shows whether its cash would cover the debt anyway; a company with net cash is protected even if its cash flow falls. When OCF is negative, Debt / OCF cannot be calculated, so the cash on hand, and how long it would last, become the question.
+- Cash Runway in Key Metrics is how many years cash and short-term investments would cover the current rate of free cash outflow, where FCF is negative; where FCF is positive it shows n/a. A short runway means the company will need to raise money or slow its investment. For a company investing heavily from strong OCF, raising money is usually a choice rather than a strain; for one with negative OCF, it is a dependence. It assumes the last four quarters’ cash outflow continues, which can change quickly in a fast-growing company, and it leaves out credit lines the company has not drawn, so treat it as a rough guide.
 - Net debt counts cash and short-term investments together, and the detailed financials show each separately. Short-term investments are usually bonds and bills that can be turned into cash quickly, but they can include stakes in public companies, whose value can swing. Where they are large, look at how much of the cushion is cash and how much is short-term investments.
 ````
 
@@ -370,7 +387,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 **After:**
 
 ````text
-- The multiples are measured at current margins, so where margins are far above their usual level, the multiples look cheaper than they would at normal margins. The gross margin’s Δ vs Trough in Key Metrics shows how the last four quarters compare with the lowest year of the last five. Where the gap is large, the full statements show how today’s margin compares with a longer history and whether the five-year low was unusually low or high.
+- The multiples are measured at current margins, so where margins are far above their usual level, the multiples look cheaper than they would at normal margins. The gross margin’s Δ vs Trough in Key Metrics shows how the last four quarters compare with the lowest year of the last five. Where fewer than five years are available, the figure says how many it covers. Where the gap is large, the full statements show how today’s margin compares with a longer history and whether the five-year low was unusually low or high.
 ````
 
 ### Change 7: Wrap-up > Considerations
@@ -434,7 +451,19 @@ Read the three together, not as a checklist. None is a filter on its own, and we
   - CapEx / D&A (figures)
 ````
 
-### Change 2: Watchlist > Summary table
+### Change 2: Full profiles > Financial status
+
+**Before:**
+
+*(nothing: new text added)*
+
+**After:**
+
+````text
+  - Cash runway (figures)
+````
+
+### Change 3: Watchlist > Summary table
 
 **Before:**
 
@@ -448,7 +477,21 @@ How the company entered the watchlist, before tiering. A record, not a judgment 
 How the company entered the watchlist in the first run. A record, not a judgment of quality.
 ````
 
-### Change 3: Data sources > Figures
+### Change 4: Data sources > Figures
+
+**Before:**
+
+````text
+  - Gross margin vs 5-year low, the last four quarters' gross margin minus the lowest yearly gross margin of the last five years
+````
+
+**After:**
+
+````text
+  - Gross margin vs 5-year low, the last four quarters' gross margin minus the lowest yearly gross margin of the last five years (the number of years is shown when fewer than five)
+````
+
+### Change 5: Data sources > Figures
 
 **Before:**
 
@@ -460,7 +503,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - CapEx / D&A, capital expenditure over depreciation and amortization
 ````
 
-### Change 4: Data sources > Figures
+### Change 6: Data sources > Figures
 
 **Before:**
 
@@ -472,9 +515,10 @@ How the company entered the watchlist in the first run. A record, not a judgment
 
 ````text
   - Net debt or net cash, total debt minus cash and short-term investments, in the company's reporting currency, with cash and short-term investments each shown
+  - Cash runway, cash and short-term investments over trailing free cash outflow, in years, when free cash flow is negative
 ````
 
-### Change 5: Data sources > Filings
+### Change 7: Data sources > Filings
 
 **Before:**
 
@@ -517,6 +561,20 @@ How the company entered the watchlist in the first run. A record, not a judgment
 **Before:**
 
 ````text
+  2. **Key Metrics** — Gross Margin, FCF/Sales, ROIC, Debt/Sales, each with the 5-year trough and
+````
+
+**After:**
+
+````text
+  2. **Key Metrics** — Gross Margin, FCF/Sales, ROIC, Debt/Sales, Cash Runway (cash and short-term investments over TTM free cash outflow, in years, when FCF is negative), each with the 5-year trough and
+````
+
+### Change 4: numbers.py
+
+**Before:**
+
+````text
      D&A, Acquisitions, Shares Out, Working Capital, Total Debt, Cash, Net Debt. **Computed
 ````
 
@@ -555,12 +613,21 @@ How the company entered the watchlist in the first run. A record, not a judgment
 ## AI Watchlist/scripts/watchlist_numbers.py
 
 ```diff
-@@ -117,10 +117,12 @@
+@@ -105,5 +105,6 @@
+           if sf(x.get("grossProfit")) is not None and sf(x.get("revenue"))]
+     f["gm"] = gm
+-    f["gm_vs_low"] = (gm - min(ms)) if gm is not None and len(ms) >= 5 else None
++    f["gm_vs_low"] = (gm - min(ms)) if gm is not None and ms else None
++    f["gm_years"] = len(ms)
+ 
+     # Financial status (Strength pass definitions)
+@@ -117,13 +118,18 @@
          sbc = s([c for _, c in rows], "stockBasedCompensation")
          capex = s([c for _, c in rows], "capitalExpenditure")
-+        da = s([c for _, c in rows], "depreciationAndAmortization")
-         f.update(ocf=ocf, ocf_m=div(ocf, r), fcf_m=div(fcf, r), capex_m=div(abs(capex), r),
+-        f.update(ocf=ocf, ocf_m=div(ocf, r), fcf_m=div(fcf, r), capex_m=div(abs(capex), r),
 -                 sbc_m=div(sbc, r) if sbc else None)
++        da = s([c for _, c in rows], "depreciationAndAmortization")
++        f.update(ocf=ocf, fcf=fcf, ocf_m=div(ocf, r), fcf_m=div(fcf, r), capex_m=div(abs(capex), r),
 +                 sbc_m=div(sbc, r) if sbc else None, capex_da=div(abs(capex), da) if da else None)
      if bal:
          b = bal[0]
@@ -569,7 +636,23 @@ How the company entered the watchlist in the first run. A record, not a judgment
 +        f.update(cash_only=sf(b.get("cashAndCashEquivalents")), sti=sf(b.get("shortTermInvestments")))
          f.update(debt=debt, cash=cash,
                   net_debt=(debt - cash) if debt is not None and cash is not None else None,
-@@ -183,5 +185,8 @@
+                  debt_ocf=div(debt, f.get("ocf")) if f.get("ocf") and f["ocf"] > 0 else None)
++        # Cash runway: years of cash and short-term investments at the current rate of free cash outflow.
++        if f.get("fcf") is not None and f["fcf"] < 0 and cash is not None:
++            f["runway"] = cash / -f["fcf"]
+     if len(inc) > n:
+         cur = sf(inc[0].get("weightedAverageShsOut")) or sf(inc[0].get("weightedAverageShsOutDil"))
+@@ -169,4 +175,9 @@
+ 
+ 
++def yrs(n):
++    """Shown after a five-year figure that covers fewer than five years, e.g. " (4 yrs)"."""
++    return f" ({n} yr{'s' if n != 1 else ''})" if n and n < 5 else ""
++
++
+ def bn(v):
+     return "-" if v is None else f"${v / 1e9:,.2f}B"
+@@ -183,5 +194,8 @@
      nd = f.get("net_debt")
      netdebt = "-" if nd is None else (f"net cash {abs(nd) / 1e9:,.1f}B" if nd < 0 else f"net debt {nd / 1e9:,.1f}B")
 -    if f.get("currency"):
@@ -579,7 +662,25 @@ How the company entered the watchlist in the first run. A record, not a judgment
 +    elif f.get("currency"):
          netdebt += f" ({f['currency']})"
      if f.get("debt_ocf") is not None:
-@@ -215,9 +220,10 @@
+@@ -191,4 +205,10 @@
+     else:
+         dto = "-"
++    if f.get("runway") is not None:
++        runway = f"{f['runway']:.1f} yrs"
++    elif f.get("fcf") is not None and f["fcf"] >= 0:
++        runway = "n/a (FCF positive)"
++    else:
++        runway = "-"
+     hist = " / ".join(f"{lbl} {pct(v)}" for lbl, v in f["fcf_hist"]) or "-"
+     sc = "-" if f.get("shares") is None else f"{f['shares'] * 100:+.1f}%"
+@@ -209,5 +229,5 @@
+          f"| 4Q growth accel | {pp(f.get('acc_q'))} | Latest-period YoY growth minus the same figure a year earlier |",
+          f"| Gross margin (TTM) | {pct(f.get('gm'))} | Gross profit / sales, TTM |",
+-         f"| Gross margin vs 5-yr low | {pp(f.get('gm_vs_low'))} | TTM gross margin minus the lowest of the last five fiscal years (blank with fewer than five) |",
++         f"| Gross margin vs 5-yr low | {pp(f.get('gm_vs_low'))}{yrs(f.get('gm_years')) if f.get('gm_vs_low') is not None else ''} | TTM gross margin minus the lowest of the last five fiscal years (the number of years is shown when fewer than five) |",
+          "", "## Financial status", "",
+          "| Figure | Value | Definition |", "|---|---|---|",
+@@ -215,9 +235,11 @@
           f"| FCF margin (TTM) | {pct(f.get('fcf_m'))} | Free cash flow (OCF minus capital spending) / sales |",
           f"| Capex (% of sales, TTM) | {pct(f.get('capex_m'))} | Capital spending / sales |",
 +         f"| CapEx / D&A | {pct(f.get('capex_da'))} | Capital spending / depreciation and amortization, TTM (150% means 1.5x) |",
@@ -588,6 +689,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
           f"| Share count change (YoY) | {sc} | Basic weighted shares, latest period vs a year earlier |",
           f"| Debt / OCF | {dto} | Total debt (including leases) / TTM operating cash flow |",
 -         f"| Net debt or net cash | {netdebt} | Total debt minus cash and short-term investments, latest balance sheet |",
++         f"| Cash runway | {runway} | Cash and short-term investments / TTM free cash outflow, in years (n/a when FCF is positive) |",
 +         f"| Net debt or net cash | {netdebt} | Total debt minus cash and short-term investments, latest balance sheet; each shown in brackets |",
           "", "## Valuation", "",
           "| Figure | Value | Definition |", "|---|---|---|",
@@ -596,13 +698,15 @@ How the company entered the watchlist in the first run. A record, not a judgment
 ## AI Watchlist/scripts/watchlist_refresh.py
 
 ```diff
-@@ -55,5 +55,5 @@
+@@ -55,6 +55,6 @@
      "Potential growth": (["Sub-sectors", "AI Role", "Current growth", "Sales TTM", "Market cap", "Filings file"],
                           ["Potential growth"]),
 -    "Financial status": (["OCF margin (TTM)", "FCF margin (TTM)", "Capex (% of sales, TTM)", "SBC (% of sales, TTM)",
+-                          "FCF margin (last 5 FY)", "Share count change (YoY)", "Debt / OCF", "Net debt or net cash",
 +    "Financial status": (["OCF margin (TTM)", "FCF margin (TTM)", "Capex (% of sales, TTM)", "CapEx / D&A", "SBC (% of sales, TTM)",
-                           "FCF margin (last 5 FY)", "Share count change (YoY)", "Debt / OCF", "Net debt or net cash",
++                          "FCF margin (last 5 FY)", "Share count change (YoY)", "Debt / OCF", "Net debt or net cash", "Cash runway",
                            "Gross margin vs 5-yr low", "Filings file", "Statements file"], ["Financial status"]),
+     "Valuation": (["EV/sales", "P/E", "1-yr price change", "vs 52-week high", "Gross margin vs 5-yr low",
 ```
 
 ## scripts/stock scripts/numbers.py
@@ -913,7 +1017,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
 +            md.append(f"| {name} | {f_b(val, bundle.get('currency'))} | {f_pct_abs(p)} | {f_b(pv, bundle.get('currency'))} | {f_pct(yoy)} |")
          md.append("")
          cov = bundle.get("seg_cov")
-@@ -718,13 +770,15 @@
+@@ -718,14 +770,21 @@
      md.append("## 2. Key Metrics")
      md.append("")
 -    md.append("*5yr Trough = the worst single fiscal year for the metric over the last 5 years. "
@@ -928,12 +1032,18 @@ How the company entered the watchlist in the first run. A record, not a judgment
      gm = ttm.get("gross_margin"); fcfs = ttm.get("fcf_to_sales")
 -    md.append(f"| Gross Margin | {f_pct_abs(gm)} | {f_pct_abs(bundle['gm_trough'])} | {f_pp(gm - bundle['gm_trough']) if gm is not None and bundle['gm_trough'] is not None else '-'} |")
 -    md.append(f"| FCF / Sales | {f_pct_abs(fcfs)} | {f_pct_abs(bundle['fcfs_trough'])} | {f_pp(fcfs - bundle['fcfs_trough']) if fcfs is not None and bundle['fcfs_trough'] is not None else '-'} |")
-+    yrs = lambda k: f" ({bundle[k]} yrs)" if bundle["gm_trough" if k == "gm_years" else "fcfs_trough"] is not None and bundle[k] < 5 else ""
++    yrs = lambda k: f" ({bundle[k]} yr{'s' if bundle[k] != 1 else ''})" if bundle["gm_trough" if k == "gm_years" else "fcfs_trough"] is not None and bundle[k] < 5 else ""
 +    md.append(f"| Gross Margin | {f_pct_abs(gm)} | {f_pct_abs(bundle['gm_trough'])}{yrs('gm_years')} | {f_pp(gm - bundle['gm_trough']) if gm is not None and bundle['gm_trough'] is not None else '-'} |")
 +    md.append(f"| FCF / Sales | {f_pct_abs(fcfs)} | {f_pct_abs(bundle['fcfs_trough'])}{yrs('fcfs_years')} | {f_pp(fcfs - bundle['fcfs_trough']) if fcfs is not None and bundle['fcfs_trough'] is not None else '-'} |")
      md.append(f"| ROIC | {f_pct_abs(ttm.get('roic'))} | — | — |")
++    # Cash runway: years of cash and short-term investments at the current rate of free cash outflow.
++    fcf_t, cash_t = ttm.get("fcf"), ttm.get("cash_sti")
++    runway = (f"{cash_t / -fcf_t:.1f} yrs" if fcf_t is not None and fcf_t < 0 and cash_t is not None
++              else "n/a (FCF positive)" if fcf_t is not None and fcf_t >= 0 else "-")
++    md.append(f"| Cash Runway | {runway} | — | — |")
      md.append(f"| Debt / Sales | {f_pct_abs(ttm.get('debt_to_sales'))} | — | — |")
-@@ -761,5 +815,6 @@
+     md.append("")
+@@ -761,5 +820,6 @@
      md.append(quarterly_md)
      md.append("")
 -    md.append("---\n*TTM = Trailing Twelve Months. CV = Coefficient of Variation. Accel = pp change in YoY growth.*")
@@ -941,7 +1051,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
 +              "Net Debt = total debt minus cash and short-term investments; a negative figure is net cash. EV/Sales uses the same.*")
      return "\n".join(md)
  
-@@ -771,5 +826,5 @@
+@@ -771,5 +831,5 @@
      def ttm(b, k): return (b["ttm"] or {}).get(k)
      rows = [
 -        ("TTM Sales", lambda b: f_b(ttm(b, "revenue"))),
