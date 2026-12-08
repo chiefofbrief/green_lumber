@@ -128,7 +128,7 @@ Fetched by `watchlist_numbers.py`, using the fetch in the stock script `numbers.
   - Sales growth in the latest quarter, against the same quarter a year earlier
   - Trailing growth acceleration, this year's trailing growth minus last year's
   - Quarterly growth acceleration, the latest quarter's year-on-year growth minus the same figure four quarters earlier
-  - Gross margin vs 5-year low, the last four quarters' gross margin minus the lowest yearly gross margin of the last five years
+  - Gross margin vs 5-year low, the last four quarters' gross margin minus the lowest yearly gross margin of the last five years (the number of years is shown when fewer than five)
   - OCF margin, operating cash flow over sales
   - FCF margin, free cash flow over sales
   - Capex as % of sales, capital expenditure over sales

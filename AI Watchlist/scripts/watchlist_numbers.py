@@ -104,7 +104,8 @@ def figures(sym, raw, profile, change):
     ms = [sf(x.get("grossProfit")) / sf(x.get("revenue")) for x in ia
           if sf(x.get("grossProfit")) is not None and sf(x.get("revenue"))]
     f["gm"] = gm
-    f["gm_vs_low"] = (gm - min(ms)) if gm is not None and len(ms) >= 5 else None
+    f["gm_vs_low"] = (gm - min(ms)) if gm is not None and ms else None
+    f["gm_years"] = len(ms)
 
     # Financial status (Strength pass definitions)
     cf_by = {x["date"]: x for x in cf}
@@ -170,6 +171,11 @@ def pp(v):
     return "-" if v is None else f"{v * 100:+.1f}pp"
 
 
+def yrs(n):
+    """Shown after a five-year figure that covers fewer than five years, e.g. " (4 yrs)"."""
+    return f" ({n} yr{'s' if n != 1 else ''})" if n and n < 5 else ""
+
+
 def bn(v):
     return "-" if v is None else f"${v / 1e9:,.2f}B"
 
@@ -213,7 +219,7 @@ def write(sym, f):
          f"| TTM growth accel | {pp(f.get('acc_ttm'))} | TTM growth now minus TTM growth a year ago |",
          f"| 4Q growth accel | {pp(f.get('acc_q'))} | Latest-period YoY growth minus the same figure a year earlier |",
          f"| Gross margin (TTM) | {pct(f.get('gm'))} | Gross profit / sales, TTM |",
-         f"| Gross margin vs 5-yr low | {pp(f.get('gm_vs_low'))} | TTM gross margin minus the lowest of the last five fiscal years (blank with fewer than five) |",
+         f"| Gross margin vs 5-yr low | {pp(f.get('gm_vs_low'))}{yrs(f.get('gm_years')) if f.get('gm_vs_low') is not None else ''} | TTM gross margin minus the lowest of the last five fiscal years (the number of years is shown when fewer than five) |",
          "", "## Financial status", "",
          "| Figure | Value | Definition |", "|---|---|---|",
          f"| OCF margin (TTM) | {pct(f.get('ocf_m'))} | Operating cash flow / sales |",

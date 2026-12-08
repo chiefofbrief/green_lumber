@@ -777,7 +777,7 @@ def full_report(bundle):
     md.append("| Metric | TTM / Current | 5yr Trough | Δ vs Trough |")
     md.append("|---|---|---|---|")
     gm = ttm.get("gross_margin"); fcfs = ttm.get("fcf_to_sales")
-    yrs = lambda k: f" ({bundle[k]} yrs)" if bundle["gm_trough" if k == "gm_years" else "fcfs_trough"] is not None and bundle[k] < 5 else ""
+    yrs = lambda k: f" ({bundle[k]} yr{'s' if bundle[k] != 1 else ''})" if bundle["gm_trough" if k == "gm_years" else "fcfs_trough"] is not None and bundle[k] < 5 else ""
     md.append(f"| Gross Margin | {f_pct_abs(gm)} | {f_pct_abs(bundle['gm_trough'])}{yrs('gm_years')} | {f_pp(gm - bundle['gm_trough']) if gm is not None and bundle['gm_trough'] is not None else '-'} |")
     md.append(f"| FCF / Sales | {f_pct_abs(fcfs)} | {f_pct_abs(bundle['fcfs_trough'])}{yrs('fcfs_years')} | {f_pp(fcfs - bundle['fcfs_trough']) if fcfs is not None and bundle['fcfs_trough'] is not None else '-'} |")
     md.append(f"| ROIC | {f_pct_abs(ttm.get('roic'))} | — | — |")
