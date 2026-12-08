@@ -879,7 +879,7 @@ PY
 
 ## AI Watchlist/AI Watchlist README.md
 
-### Change 1: Full profiles > Financial status
+### Change 1: Files
 
 **Before:**
 
@@ -888,7 +888,7 @@ PY
 **After:**
 
 ````text
-  - CapEx / D&A (figures)
+- `AI Watchlist Shared Instructions.md`: the rules for every read in `Refresh Prompts.md`, including the reader script for reading files. It does not apply to `Prioritization Prompt.md`, which is self-contained and has its own rules and reader script.
 ````
 
 ### Change 2: Full profiles > Financial status
@@ -900,10 +900,22 @@ PY
 **After:**
 
 ````text
+  - CapEx / D&A (figures)
+````
+
+### Change 3: Full profiles > Financial status
+
+**Before:**
+
+*(nothing: new text added)*
+
+**After:**
+
+````text
   - Cash runway (figures)
 ````
 
-### Change 3: Watchlist > Summary table
+### Change 4: Watchlist > Summary table
 
 **Before:**
 
@@ -917,7 +929,7 @@ How the company entered the watchlist, before tiering. A record, not a judgment 
 How the company entered the watchlist in the first run. A record, not a judgment of quality.
 ````
 
-### Change 4: Data sources > Figures
+### Change 5: Data sources > Figures
 
 **Before:**
 
@@ -931,7 +943,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - Gross margin vs 5-year low, the last four quarters' gross margin minus the lowest yearly gross margin of the last five years (the number of years is shown when fewer than five)
 ````
 
-### Change 5: Data sources > Figures
+### Change 6: Data sources > Figures
 
 **Before:**
 
@@ -943,7 +955,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - CapEx / D&A, capital expenditure over depreciation and amortization
 ````
 
-### Change 6: Data sources > Figures
+### Change 7: Data sources > Figures
 
 **Before:**
 
@@ -958,7 +970,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - Cash runway, cash and short-term investments over trailing free cash outflow, in years, when free cash flow is negative
 ````
 
-### Change 7: Data sources > Figures
+### Change 8: Data sources > Figures
 
 **Before:**
 
@@ -972,7 +984,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - EV/sales, market cap plus total debt minus cash and short-term investments, divided by trailing sales
 ````
 
-### Change 8: Data sources > Filings
+### Change 9: Data sources > Filings
 
 **Before:**
 
@@ -984,7 +996,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - Business and segments
 ````
 
-### Change 9: Data sources > Filings
+### Change 10: Data sources > Filings
 
 **Before:**
 
@@ -996,7 +1008,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - Customer deposits and advance payments
 ````
 
-### Change 10: Data sources > Filings
+### Change 11: Data sources > Filings
 
 **Before:**
 
@@ -1006,6 +1018,32 @@ How the company entered the watchlist in the first run. A record, not a judgment
 
 ````text
 - Broad terms that name a company's own core business, such as "nuclear" or "DRAM", count only where AI or data centers are mentioned within two sentences, so a company's own business doesn't flood its passages
+````
+
+### Change 12: Refresh process > One step per read
+
+**Before:**
+
+````text
+2. Run that read's prompt in `Refresh Prompts.md` for every row, writing each row's output into the table as you finish it.
+````
+
+**After:**
+
+````text
+2. Read `AI Watchlist Shared Instructions.md` in full, then run that read's prompt in `Refresh Prompts.md` for every row, writing each row's output into the table as you finish it.
+````
+
+### Change 13: Prioritization
+
+**Before:**
+
+*(nothing: new text added)*
+
+**After:**
+
+````text
+- The prompt is self-contained: `AI Watchlist Shared Instructions.md` does not apply to it.
 ````
 
 ## scripts/docs/Stock Scripts Documentation.md
