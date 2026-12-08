@@ -608,7 +608,50 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 
 ## AI Watchlist/Prioritization Prompt.md
 
-### Change 1: Prioritization > Common mistakes to avoid
+### Change 1: Prioritization > Reading files
+
+**Before:**
+
+*(nothing: new text added)*
+
+**After:**
+
+````text
+### Reading files
+- Read `AI Watchlist/Full Profiles.md`, and any other file you read, through the reader script below. Do not use the Read tool, and do not run `head`, `cat`, `tail`, `grep`, or `ls` on any file you read. The reader prints one numbered chunk of a file at a time, and every line carries its real line number. A batch of 10 companies can span more than one chunk.
+- Run the script exactly as written, as a single inline command, every time. Paste it into the command itself. Do not save it to a file (including `/tmp`), do not run a saved copy from an earlier run, and do not edit it. The only things you supply are the file path and the chunk number.
+- Run it as `python3 - "<path>" <chunk number> <<'PY'`, starting at chunk 1 and continuing in sequence. Each chunk’s header says which chunk it is and how many there are in total. Never assume a chunk’s contents or skip ahead; read every chunk through the last one, the one marked “end of file.” Truncation is not allowed.
+
+```bash
+python3 - "<path>" <chunk number> <<'PY'
+import sys
+
+path, n = sys.argv[1], int(sys.argv[2])
+LIMIT = 20000
+lines = open(path, encoding="utf-8", errors="ignore").read().split("\n")
+chunks, cur, size = [], [], 0
+for i, line in enumerate(lines, 1):
+    s = f"{i}: {line}"
+    if cur and size + len(s) + 1 > LIMIT:
+        chunks.append(cur)
+        cur, size = [], 0
+    cur.append(s)
+    size += len(s) + 1
+if cur:
+    chunks.append(cur)
+total = len(chunks)
+if n < 1 or n > total:
+    print(f"No chunk {n}. This file has {total} chunks.")
+    sys.exit()
+print(f"=== chunk {n} of {total} ===")
+print("\n".join(chunks[n - 1]))
+if n == total:
+    print("=== end of file ===")
+PY
+```
+````
+
+### Change 2: Prioritization > Common mistakes to avoid
 
 **Before:**
 
@@ -622,7 +665,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 - Reading a change in growth without its level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. Speeding up from 3% to 8% is still modest growth. A change matters in proportion to where growth ends up.
 ````
 
-### Change 2: Prioritization > Common mistakes to avoid
+### Change 3: Prioritization > Common mistakes to avoid
 
 **Before:**
 
@@ -634,6 +677,20 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 
 ````text
 - Judging a multiple without regard to the kind of business. A multiple that is high for one kind can be ordinary for another. Software, for example, often trades at higher multiples than hardware or construction.
+````
+
+### Change 4: Prioritization > Rules
+
+**Before:**
+
+````text
+- The reads should be primarily based on the source data/inputs. Your knowledge can be incorporated, or even dispute the source data, where it adds value, but it must be labeled as '(background knowledge)'.
+````
+
+**After:**
+
+````text
+- The reads should be primarily based on the source data/inputs. Your knowledge can be incorporated, or even dispute the source data, where it adds value, but it must be labeled as '(background knowledge)'. Where a read marks a point as background knowledge, keep the marking when you use it.
 ````
 
 ## AI Deep Dive/Deep Dive Prompts.md
