@@ -123,6 +123,7 @@ def figures(sym, raw, profile, change):
         b = bal[0]
         debt = sf(b.get("totalDebt"))
         cash = sf(b.get("cashAndShortTermInvestments")) or sf(b.get("cashAndCashEquivalents"))
+        f.update(cash_only=sf(b.get("cashAndCashEquivalents")), sti=sf(b.get("shortTermInvestments")))
         f.update(debt=debt, cash=cash,
                  net_debt=(debt - cash) if debt is not None and cash is not None else None,
                  debt_ocf=div(debt, f.get("ocf")) if f.get("ocf") and f["ocf"] > 0 else None)
@@ -183,7 +184,10 @@ def write(sym, f):
     latest = "latest half-year" if f["semi"] else "latest quarter"
     nd = f.get("net_debt")
     netdebt = "-" if nd is None else (f"net cash {abs(nd) / 1e9:,.1f}B" if nd < 0 else f"net debt {nd / 1e9:,.1f}B")
-    if f.get("currency"):
+    if nd is not None and f.get("cash_only") is not None:
+        split = f"cash {f['cash_only'] / 1e9:,.1f}B, short-term investments {(f.get('sti') or 0) / 1e9:,.1f}B"
+        netdebt += f" ({f['currency']}; {split})" if f.get("currency") else f" ({split})"
+    elif f.get("currency"):
         netdebt += f" ({f['currency']})"
     if f.get("debt_ocf") is not None:
         dto = f"{f['debt_ocf']:.1f} yrs"
@@ -220,7 +224,7 @@ def write(sym, f):
          f"| FCF margin (last 5 FY) | {hist} | Free cash flow / sales, each fiscal year |",
          f"| Share count change (YoY) | {sc} | Basic weighted shares, latest period vs a year earlier |",
          f"| Debt / OCF | {dto} | Total debt (including leases) / TTM operating cash flow |",
-         f"| Net debt or net cash | {netdebt} | Total debt minus cash and short-term investments, latest balance sheet |",
+         f"| Net debt or net cash | {netdebt} | Total debt minus cash and short-term investments, latest balance sheet; each shown in brackets |",
          "", "## Valuation", "",
          "| Figure | Value | Definition |", "|---|---|---|",
          f"| Price | {price} | Latest quote |",

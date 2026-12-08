@@ -620,7 +620,7 @@ def detail_table(bundle):
         ("Total Debt ($B)", "total_debt", "${:,.2f}", 1e9),
         ("Cash ($B)", "cash", "${:,.2f}", 1e9),
         ("Short-Term Investments ($B)", "sti", "${:,.2f}", 1e9),
-        ("Net Debt ($B)", "net_debt", "${:,.2f}", 1e9),
+        ("Net Debt: Debt − Cash − ST Inv. ($B)", "net_debt", "${:,.2f}", 1e9),
     ]
     computed_rows = [
         ("OCF / Sales", "ocf_to_sales", "{:.1%}", 1),
@@ -815,7 +815,7 @@ def full_report(bundle):
     md.append(quarterly_md)
     md.append("")
     md.append("---\n*TTM = Trailing Twelve Months. CV = Coefficient of Variation. Accel = pp change in YoY growth. "
-              "Net Debt = total debt minus cash and short-term investments; EV/Sales uses the same.*")
+              "Net Debt = total debt minus cash and short-term investments; a negative figure is net cash. EV/Sales uses the same.*")
     return "\n".join(md)
 
 def peer_comparison(bundles):

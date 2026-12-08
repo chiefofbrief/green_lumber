@@ -137,7 +137,7 @@ Fetched by `watchlist_numbers.py`, using the fetch in the stock script `numbers.
   - FCF margin for each of the last five fiscal years
   - Share count change, basic weighted shares in the latest quarter against the same quarter a year earlier
   - Debt / OCF, total debt in the latest quarter over trailing operating cash flow
-  - Net debt or net cash, total debt minus cash and short-term investments, in the company's reporting currency
+  - Net debt or net cash, total debt minus cash and short-term investments, in the company's reporting currency, with cash and short-term investments each shown
   - Also saved as data, for `watchlist_refresh.py` to build the read tables from
 - `revenue-product-segmentation`
   - Revenue by segment, for the latest fiscal year and the year before
