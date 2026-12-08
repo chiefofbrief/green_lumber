@@ -895,12 +895,14 @@ PY
 
 **Before:**
 
-*(nothing: new text added)*
+````text
+Can the company sustain its growth from the cash its business generates, in good times and in a downturn?
+````
 
 **After:**
 
 ````text
-  - CapEx / D&A (figures)
+Can the company keep funding its own growth from the cash its business generates, in good times and in a downturn?
 ````
 
 ### Change 3: Full profiles > Financial status
@@ -912,10 +914,34 @@ PY
 **After:**
 
 ````text
+  - CapEx / D&A (figures)
+````
+
+### Change 4: Full profiles > Financial status
+
+**Before:**
+
+*(nothing: new text added)*
+
+**After:**
+
+````text
   - Cash runway (figures)
 ````
 
-### Change 4: Watchlist > Summary table
+### Change 5: Watchlist > Summary table
+
+**Before:**
+
+*(nothing: new text added)*
+
+**After:**
+
+````text
+  - Filing passages (filings)
+````
+
+### Change 6: Watchlist > Summary table
 
 **Before:**
 
@@ -929,7 +955,7 @@ How the company entered the watchlist, before tiering. A record, not a judgment 
 How the company entered the watchlist in the first run. A record, not a judgment of quality.
 ````
 
-### Change 5: Data sources > Figures
+### Change 7: Data sources > Figures
 
 **Before:**
 
@@ -943,7 +969,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - Gross margin vs 5-year low, the last four quarters' gross margin minus the lowest yearly gross margin of the last five years (the number of years is shown when fewer than five)
 ````
 
-### Change 6: Data sources > Figures
+### Change 8: Data sources > Figures
 
 **Before:**
 
@@ -955,7 +981,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - CapEx / D&A, capital expenditure over depreciation and amortization
 ````
 
-### Change 7: Data sources > Figures
+### Change 9: Data sources > Figures
 
 **Before:**
 
@@ -970,7 +996,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - Cash runway, cash and short-term investments over trailing free cash outflow, in years, when free cash flow is negative
 ````
 
-### Change 8: Data sources > Figures
+### Change 10: Data sources > Figures
 
 **Before:**
 
@@ -984,7 +1010,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - EV/sales, market cap plus total debt minus cash and short-term investments, divided by trailing sales
 ````
 
-### Change 9: Data sources > Filings
+### Change 11: Data sources > Filings
 
 **Before:**
 
@@ -996,7 +1022,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - Business and segments
 ````
 
-### Change 10: Data sources > Filings
+### Change 12: Data sources > Filings
 
 **Before:**
 
@@ -1008,7 +1034,7 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - Customer deposits and advance payments
 ````
 
-### Change 11: Data sources > Filings
+### Change 13: Data sources > Filings
 
 **Before:**
 
@@ -1020,21 +1046,111 @@ How the company entered the watchlist in the first run. A record, not a judgment
 - Broad terms that name a company's own core business, such as "nuclear" or "DRAM", count only where AI or data centers are mentioned within two sentences, so a company's own business doesn't flood its passages
 ````
 
-### Change 12: Refresh process > One step per read
+### Change 14: Data sources > Context files
 
 **Before:**
 
 ````text
+These are reference documents the reads drew on for context, not data.
+````
+
+**After:**
+
+````text
+These are reference documents the reads draw on for context, not data.
+````
+
+### Change 15: Refresh process > Updating the tracking columns
+
+**Before:**
+
+````text
+- Run `python3 "AI Watchlist/scripts/update_watchlist_tracking.py"` from the repository root, with `FMP_API_KEY` set
+````
+
+**After:**
+
+````text
+- Run `update_watchlist_tracking.py` from the repository root, with `FMP_API_KEY` set
+````
+
+### Change 16: Refresh process > Start
+
+**Before:**
+
+````text
+- Run `python3 "AI Watchlist/scripts/watchlist_refresh.py" start --full SYMBOL [SYMBOL ...] --valuation SYMBOL [SYMBOL ...]`
+````
+
+**After:**
+
+````text
+- Run `watchlist_refresh.py start --full SYMBOL [SYMBOL ...] --valuation SYMBOL [SYMBOL ...]`
+````
+
+### Change 17: Refresh process > Start
+
+**Before:**
+
+````text
+  - `watchlist_numbers.py`, for every company
+  - `watchlist_news.py`, for every company
+  - `watchlist_filings.py`, for full-refresh companies
+````
+
+**After:**
+
+````text
+  - `watchlist_numbers.py`, for every company: `SYMBOL_numbers.md` (the figures, each with its definition), `SYMBOL_figures.json` (the same figures as data, for building the read tables) and `SYMBOL_statements.json` (the full statements)
+  - `watchlist_news.py`, for every company: `SYMBOL_news.md`
+  - `watchlist_filings.py`, for full-refresh companies: `SYMBOL_filings.md`
+````
+
+### Change 18: Refresh process > One step per read
+
+**Before:**
+
+````text
+1. Run `python3 "AI Watchlist/scripts/watchlist_refresh.py" build "READ"`, with the read's name, for example `build "Potential growth"`. It writes `scratch/READ.md`: one row per company that needs the read, holding only the inputs its prompt names, and an empty output column. For valuation-refresh companies, Potential growth and Financial status are taken from `Full Profiles.md`.
 2. Run that read's prompt in `Refresh Prompts.md` for every row, writing each row's output into the table as you finish it.
 ````
 
 **After:**
 
 ````text
+1. Run `watchlist_refresh.py build "READ"`, with the read's name, for example `build "Potential growth"`. It writes `scratch/READ.md`: one row per company that needs the read, holding only the inputs its prompt names, and an empty output column. For valuation-refresh companies, Potential growth and Financial status are taken from `Full Profiles.md`.
 2. Read `AI Watchlist Shared Instructions.md` in full, then run that read's prompt in `Refresh Prompts.md` for every row, writing each row's output into the table as you finish it.
 ````
 
-### Change 13: Prioritization
+### Change 19: Refresh process > Intermediate reads
+
+**Before:**
+
+````text
+  - Built from the four growth figures, the gross margin vs 5-year low and revenue by segment (figures)
+````
+
+**After:**
+
+````text
+  - Built from the four growth figures, the gross margin vs 5-year low, revenue by segment, and the full financial statements when a figure needs explaining (figures)
+````
+
+### Change 20: Refresh process > Merge
+
+**Before:**
+
+````text
+- Run `python3 "AI Watchlist/scripts/watchlist_refresh.py" merge`
+````
+
+**After:**
+
+````text
+- Run `watchlist_refresh.py merge`
+````
+
+### Change 21: Prioritization
 
 **Before:**
 
@@ -1044,6 +1160,22 @@ How the company entered the watchlist in the first run. A record, not a judgment
 
 ````text
 - The prompt is self-contained: `AI Watchlist Shared Instructions.md` does not apply to it.
+````
+
+### Change 22: Finding new companies
+
+**Before:**
+
+````text
+- `prompts/AI Sub-Sector Shortlist Prompt (Shortlist 1).md` picked the companies in each sub-sector from the screener, producing the candidate files and the sub-sector shortlists. A rerun of discovery would start here.
+- `prompts/AI Sub-Sector Scenario Shortlist Prompt (Shortlist 2).md` and `prompts/AI Composite Shortlist Prompt (Shortlist 3).md` produced the scenario and composite shortlists.
+````
+
+**After:**
+
+````text
+- `AI Sub-Sector Shortlist Prompt (Shortlist 1).md` picked the companies in each sub-sector from the screener, producing the candidate files and the sub-sector shortlists. A rerun of discovery would start here.
+- `AI Sub-Sector Scenario Shortlist Prompt (Shortlist 2).md` and `AI Composite Shortlist Prompt (Shortlist 3).md` produced the scenario and composite shortlists.
 ````
 
 ## scripts/docs/Stock Scripts Documentation.md
@@ -1705,7 +1837,49 @@ How the company entered the watchlist in the first run. A record, not a judgment
   - key metrics: gross margin and free cash flow to sales against their five-year lows, return on invested capital, debt to sales, and cash runway
 ````
 
-### Change 2: Sessions > Valuation
+### Change 2: Components > Company data
+
+**Before:**
+
+````text
+  It also saves everything it fetched as JSON, including the full statements (income statement, balance sheet and cash flow, annual and quarterly), for the company (`{TICKER}_inc_a.json`, `_inc_q`, `_bal_a`, `_bal_q`, `_cf_a`, `_cf_q`) and for the peer (the same names under the peer's ticker). The statements cover ten fiscal years, the last 20 quarters of the income statement, and the last 8 quarters of the balance sheet and cash flow.
+````
+
+**After:**
+
+````text
+  It also saves everything it fetched as JSON in `data/companies/{TICKER}/raw/`, including the full statements (income statement, balance sheet and cash flow, annual and quarterly), for the company (`{TICKER}_inc_a.json`, `_inc_q`, `_bal_a`, `_bal_q`, `_cf_a`, `_cf_q`) and for the peer (the same names under the peer's ticker). The statements cover ten fiscal years, the last 20 quarters of the income statement, and the last 8 quarters of the balance sheet and cash flow.
+````
+
+### Change 3: Components > Company data
+
+**Before:**
+
+````text
+  The model then reads every passage and removes those that don't help explain how the company is involved in AI, what drives its growth, what holds it back, or how it invests and pays for it. It also removes exact duplicates. Each passage keeps a tag that names its source file, the searches that found it and the terms that matched.
+````
+
+**After:**
+
+````text
+  The model then reads every passage and removes those that don't help explain how the company is involved in AI, what drives its growth, what holds it back, or how it invests and pays for it. It also removes duplicates. Each passage keeps a tag that names its source file, the searches that found it and the terms that matched.
+````
+
+### Change 4: Components > Output file
+
+**Before:**
+
+````text
+- `{TICKER} AI Deep Dive {MM-DD-YY}.md`, in `analysis/stock analysis/`, where `{MM-DD-YY}` is the date `deep_dive_setup.py` creates it. It has a Summary header followed by a header for each of the 13 questions. Each session writes its answers under its questions' headers, and the wrap-up session writes the Summary last.
+````
+
+**After:**
+
+````text
+- `{TICKER} AI Deep Dive {MM-DD-YY}.md`, where `{MM-DD-YY}` is the date `deep_dive_setup.py` creates it. It has a Summary header followed by a header for each of the 13 questions. Each session writes its answers under its questions' headers, and the wrap-up session writes the Summary last.
+````
+
+### Change 5: Sessions > Valuation
 
 **Before:**
 
