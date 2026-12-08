@@ -212,6 +212,20 @@ The read should say how much of the potential growth is already visible in curre
 **Before:**
 
 ````text
+**Then set the price against the growth.** The Potential growth read says how much growth is expected and how much is still ahead. A high multiple can be justified when exceptional growth is still ahead. The same multiple for growth that is modest or already fully visible means much of it is already priced in. Extreme multiples leave little room for a shortfall, even when growth is strong.
+````
+
+**After:**
+
+````text
+**Then set the price against the growth.** The Potential growth read says how much growth is expected and how much is still ahead. A high multiple can be justified when exceptional growth is still ahead. When the growth is modest, or is already showing in sales with little more ahead, the same multiple means the price already counts most of that growth. Extreme multiples leave little room for a shortfall, even when growth is strong.
+````
+
+### Change 15: Valuation
+
+**Before:**
+
+````text
 **Then check whether today's margins flatter the multiples.** They are measured at current margins. Gross margin vs 5-yr low shows how far the last four quarters' gross margin is above its lowest yearly level of the last five years. A negative figure means the last four quarters are below every yearly level of the last five years, so margins are not flattering the multiples. If it is far above, the multiples look cheaper than they would at normal margins, so ask what the price implies if margins fall back. A low P/E may mean the market is already pricing that fall.
 ````
 
@@ -221,7 +235,7 @@ The read should say how much of the potential growth is already visible in curre
 **Then check whether today's margins make the multiples misleading.** The multiples are measured at today's margins, so where margins are far from their usual level, the multiples can mislead: well above it, they look cheaper than they would at normal margins; well below it, more expensive. Gross margin vs 5-yr low shows how far the last four quarters' gross margin is above its lowest yearly level of the last five years; a negative figure means it is below all of them. Where fewer than five years are available, the figure says how many it covers. The five-year low may itself have been an unusual year, abnormally low or high, so check today's margin against the longer history in the full statements, which go back about ten years.
 ````
 
-### Change 15: Valuation
+### Change 16: Valuation
 
 **Before:**
 
@@ -235,7 +249,7 @@ The read should say how much of the potential growth is already visible in curre
 **Then look at how the market got here.** The 1-year price change and the distance from the 52-week high show how far the price has already moved, and News Sentiment gives the market's explanation, which is not necessarily the cause. Read together with the growth, they show whether a move reflects mood or a real change in the business:
 ````
 
-### Change 16: Valuation > Common mistakes to avoid
+### Change 17: Valuation > Common mistakes to avoid
 
 **Before:**
 
@@ -249,7 +263,7 @@ The read should say how much of the potential growth is already visible in curre
 - Judging a multiple without regard to the kind of business. A multiple that is high for one kind can be ordinary for another. Software, for example, often trades at higher multiples than hardware or construction.
 ````
 
-### Change 17: Overall case
+### Change 18: Overall case
 
 **Before:**
 
@@ -261,7 +275,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 
 *(deleted)*
 
-### Change 18: Overall case > Considerations
+### Change 19: Overall case > Considerations
 
 **Before:**
 
@@ -275,7 +289,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 - Look for growth ahead that the price does not already believe in. That can come two ways: growth already visible in sales, backlog or orders that the price assumes will fade sooner than the reads suggest; or growth not yet visible that the reads give good grounds for, such as a position demand has to pass through, proprietary data or models, or early adoption, and that the price gives little credit for. Weigh both the same way: by how strong the grounds are and how much of the growth the price already pays for. Neither counts more for being visible or for being early, and do not assume growth that is not yet visible arrives later.
 ````
 
-### Change 19: Overall case > Common mistakes to avoid
+### Change 20: Overall case > Common mistakes to avoid
 
 **Before:**
 
@@ -289,7 +303,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 - Reading a change in growth without its level. Slowing from 50% to 40% is still very fast growth; slowing from 15% to 9% is not. Speeding up from 3% to 8% is still modest growth. A change matters in proportion to where growth ends up.
 ````
 
-### Change 20: Overall case > Common mistakes to avoid
+### Change 21: Overall case > Common mistakes to avoid
 
 **Before:**
 
@@ -391,7 +405,21 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 - Amounts from the financial statements are in the company’s reporting currency, shown by its currency code (for example, 39.47B EUR) where it is not US dollars; do not convert them.
 ````
 
-### Change 5: Valuation > Considerations
+### Change 5: Valuation > Questions
+
+**Before:**
+
+````text
+   - If the company's margins are far above its own history, what would its multiples be if margins fell back to normal?
+````
+
+**After:**
+
+````text
+   - If the company's margins are far from their usual level, based on its own history, what would its multiples be at normal margins?
+````
+
+### Change 6: Valuation > Considerations
 
 **Before:**
 
@@ -406,7 +434,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
   - OCF / Net Income in the detailed financials checks the earnings behind GAAP P/E. Below 0.8, earnings run well ahead of cash, so the P/E looks cheaper than the business is; above 1.1, costs that use no cash, such as depreciation, may be holding earnings down, so it looks more expensive.
 ````
 
-### Change 6: Valuation > Considerations
+### Change 7: Valuation > Considerations
 
 **Before:**
 
@@ -420,7 +448,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 - The multiples are measured at today’s margins, so where margins are far from their usual level, the multiples can mislead: well above it, they look cheaper than they would at normal margins; well below it, more expensive. The gross margin’s Δ vs Trough in Key Metrics shows how far the last four quarters’ gross margin is above its lowest yearly level of the last five years; a negative figure means it is below all of them. Where fewer than five years are available, the figure says how many it covers. The five-year low may itself have been an unusual year, abnormally low or high, so check today’s margin against the longer history in the full statements, which go back about ten years.
 ````
 
-### Change 7: Wrap-up > Considerations
+### Change 8: Wrap-up > Considerations
 
 **Before:**
 
@@ -432,7 +460,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 - Look for growth ahead that the price does not already believe in. That can come two ways: growth already visible in sales, backlog or orders that the price assumes will fade sooner than the answers suggest; or growth not yet visible that the answers give good grounds for, such as a position demand has to pass through, proprietary data or models, or early adoption, and that the price gives little credit for. Weigh both the same way: by how strong the grounds are and how much of the growth the price already pays for. Neither counts more for being visible or for being early, and do not assume growth that is not yet visible arrives later.
 ````
 
-### Change 8: Wrap-up > Common mistakes to avoid
+### Change 9: Wrap-up > Common mistakes to avoid
 
 **Before:**
 
@@ -1123,4 +1151,18 @@ How the company entered the watchlist in the first run. A record, not a judgment
 
 ````text
   - key metrics: gross margin and free cash flow to sales against their five-year lows, return on invested capital, debt to sales, and cash runway
+````
+
+### Change 2: Sessions > Valuation
+
+**Before:**
+
+````text
+   - If the company's margins are far above its own history, what would its multiples be if margins fell back to normal?
+````
+
+**After:**
+
+````text
+   - If the company's margins are far from their usual level, based on its own history, what would its multiples be at normal margins?
 ````
