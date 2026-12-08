@@ -157,6 +157,36 @@ Where the full statements show that part of the growth comes from an acquisition
 - The figures come from an API and can be wrong. Flag anything that looks strange, check it against the full statements, and say what you found.
 ````
 
+## E9 (item 9). Watchlist AI Role and Potential growth: management's guidance
+
+**File:** `Refresh Prompts.md`, in AI Role.
+
+**Before:**
+
+````text
+- **AI Role:** a short paragraph or two, about 150-250 words, on what the company does in AI: its products or services and its customers, citing the evidence (figures, named products, customers, dates) and whether it comes from the description, the news, the 10-K or the 10-Q. Where the inputs show how much of the business this is (for example, segment revenue or growth) or how significant a player it is (for example, named customers, customer concentration, partners or market share), include it. Where the inputs show businesses outside AI, say what they are and how large they are. Do not comment on what the inputs leave out.
+````
+
+**After:**
+
+````text
+- **AI Role:** a short paragraph or two, about 150-250 words, on what the company does in AI: its products or services and its customers, citing the evidence (figures, named products, customers, dates) and whether it comes from the description, the news, the 10-K or the 10-Q. Where the inputs show how much of the business this is (for example, segment revenue or growth) or how significant a player it is (for example, named customers, customer concentration, partners or market share), include it. Where the inputs show businesses outside AI, say what they are and how large they are. Where News AI or the filing passages report management's guidance, say what it is and over what period. Do not comment on what the inputs leave out.
+````
+
+**File:** `Refresh Prompts.md`, in Potential growth.
+
+**Before:**
+
+````text
+The read should say how much of the potential growth is already visible in current growth and how much is still ahead. Where the filing passages give backlog, remaining performance obligations, multiyear agreements or new capacity, use them for this: say how much it is relative to sales and, where stated, how much converts within a year and whether it can be cancelled or delayed.
+````
+
+**After:**
+
+````text
+The read should say how much of the potential growth is already visible in current growth and how much is still ahead. Where the filing passages give backlog, remaining performance obligations, multiyear agreements or new capacity, use them for this: say how much it is relative to sales and, where stated, how much converts within a year and whether it can be cancelled or delayed. Where AI Role or the filing passages report management's guidance, say what it is and over what period.
+````
+
 ## E10 (item 10). Watchlist Potential growth: backlog cancelled or delayed
 
 **File:** `Refresh Prompts.md`, in Potential growth.

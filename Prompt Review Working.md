@@ -44,7 +44,7 @@ Each answer ends with the edits this message would need to pass any check it fai
 
 ## Applied (record)
 
-Apply in this order. Each find text was checked against the current files, and the whole set was checked to apply cleanly in this order. Item numbers are the ones used in discussion. Each find and replace text is everything inside its code block, blank lines included: where a block ends in blank lines, they are part of the text. Item 9 is held (see Held), so there is no E9; there is no E12 for the same reason.
+Apply in this order. Each find text was checked against the current files, and the whole set was checked to apply cleanly in this order. Item numbers are the ones used in discussion. Each find and replace text is everything inside its code block, blank lines included: where a block ends in blank lines, they are part of the text. E9 was applied separately (see below). Item 12 is held (see Held), so there is no E12.
 
 ### E1 (item 1). Watchlist Current growth: where the growth comes from
 
@@ -362,15 +362,16 @@ How the company entered the watchlist, before tiering.
 How the company entered the watchlist in the first run.
 ```
 
+### E9 (item 9). Watchlist AI Role and Potential growth: management's guidance (applied)
+
+No new inputs and no script change; the user ruled out adding inputs to reads. AI Role, which already gets News AI and the filing passages, reports the guidance; Potential growth picks it up from AI Role.
+
+- **AI Role bullet:** after "Where the inputs show businesses outside AI, say what they are and how large they are." add "Where News AI or the filing passages report management's guidance, say what it is and over what period."
+- **Potential growth, backlog paragraph:** after "whether it can be cancelled or delayed." add "Where AI Role or the filing passages report management's guidance, say what it is and over what period."
+
 ## Held
 
 - **Item 2, watchlist Valuation.** The watchlist's Valuation margins paragraph has no "treat a large gap as a possible sign, not proof" sentence to anchor the statements check. Settle it in piece 3, together with the margins point.
-- **Item 9, watchlist Potential growth: management's guidance.** Approved: add News AI to Potential growth's inputs, and add after the backlog sentence ("…whether it can be cancelled or delayed."):
-  > Where News AI or the filing passages report management's guidance, say what it is and over what period.
-
-  The user approved the version with News AI only, then pointed out that guidance can also come from the filings. "Or the filing passages" is added for that reason. Show the user this sentence to confirm before applying it.
-
-  The Inputs line must also list News AI. This needs the build step in `watchlist_refresh.py` to put News AI in the Potential growth table: read that script in full, and show the user the code change before making it. Deliberately not adding the deep dive's "taking timelines and growth claims at face value" mistake to the watchlist.
 - **Item 11, deep dive part.** The deep dive's Valuation consideration ("Multiples differ by the kind of business, so a multiple that is high for one kind can be ordinary for another. Software, for example, often trades at higher multiples than hardware or construction.") should match the watchlist wording ("Software usually trades at higher multiples than hardware or construction, so a multiple that is high for one can be ordinary for the other."). The exact consideration wording isn't drafted yet; settle it in piece 3.
 - **Item 12, CapEx/D&A in the watchlist.** Approved: the watchlist numbers script computes CapEx/D&A as a new Financial status input, and the prompt gets the deep dive's CapEx/D&A guidance word for word, never shortened. Settle placement in piece 2.
 
