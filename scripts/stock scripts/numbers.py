@@ -781,6 +781,11 @@ def full_report(bundle):
     md.append(f"| Gross Margin | {f_pct_abs(gm)} | {f_pct_abs(bundle['gm_trough'])}{yrs('gm_years')} | {f_pp(gm - bundle['gm_trough']) if gm is not None and bundle['gm_trough'] is not None else '-'} |")
     md.append(f"| FCF / Sales | {f_pct_abs(fcfs)} | {f_pct_abs(bundle['fcfs_trough'])}{yrs('fcfs_years')} | {f_pp(fcfs - bundle['fcfs_trough']) if fcfs is not None and bundle['fcfs_trough'] is not None else '-'} |")
     md.append(f"| ROIC | {f_pct_abs(ttm.get('roic'))} | — | — |")
+    # Cash runway: years of cash and short-term investments at the current rate of free cash outflow.
+    fcf_t, cash_t = ttm.get("fcf"), ttm.get("cash_sti")
+    runway = (f"{cash_t / -fcf_t:.1f} yrs" if fcf_t is not None and fcf_t < 0 and cash_t is not None
+              else "n/a (FCF positive)" if fcf_t is not None and fcf_t >= 0 else "-")
+    md.append(f"| Cash Runway | {runway} | — | — |")
     md.append(f"| Debt / Sales | {f_pct_abs(ttm.get('debt_to_sales'))} | — | — |")
     md.append("")
 

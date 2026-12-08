@@ -118,7 +118,7 @@ def figures(sym, raw, profile, change):
         sbc = s([c for _, c in rows], "stockBasedCompensation")
         capex = s([c for _, c in rows], "capitalExpenditure")
         da = s([c for _, c in rows], "depreciationAndAmortization")
-        f.update(ocf=ocf, ocf_m=div(ocf, r), fcf_m=div(fcf, r), capex_m=div(abs(capex), r),
+        f.update(ocf=ocf, fcf=fcf, ocf_m=div(ocf, r), fcf_m=div(fcf, r), capex_m=div(abs(capex), r),
                  sbc_m=div(sbc, r) if sbc else None, capex_da=div(abs(capex), da) if da else None)
     if bal:
         b = bal[0]
@@ -128,6 +128,9 @@ def figures(sym, raw, profile, change):
         f.update(debt=debt, cash=cash,
                  net_debt=(debt - cash) if debt is not None and cash is not None else None,
                  debt_ocf=div(debt, f.get("ocf")) if f.get("ocf") and f["ocf"] > 0 else None)
+        # Cash runway: years of cash and short-term investments at the current rate of free cash outflow.
+        if f.get("fcf") is not None and f["fcf"] < 0 and cash is not None:
+            f["runway"] = cash / -f["fcf"]
     if len(inc) > n:
         cur = sf(inc[0].get("weightedAverageShsOut")) or sf(inc[0].get("weightedAverageShsOutDil"))
         ago = sf(inc[n].get("weightedAverageShsOut")) or sf(inc[n].get("weightedAverageShsOutDil"))
@@ -201,6 +204,12 @@ def write(sym, f):
         dto = "n/a (OCF negative)"
     else:
         dto = "-"
+    if f.get("runway") is not None:
+        runway = f"{f['runway']:.1f} yrs"
+    elif f.get("fcf") is not None and f["fcf"] >= 0:
+        runway = "n/a (FCF positive)"
+    else:
+        runway = "-"
     hist = " / ".join(f"{lbl} {pct(v)}" for lbl, v in f["fcf_hist"]) or "-"
     sc = "-" if f.get("shares") is None else f"{f['shares'] * 100:+.1f}%"
     pe = "-" if f.get("pe") is None else f"{f['pe']:.1f}"
@@ -230,6 +239,7 @@ def write(sym, f):
          f"| FCF margin (last 5 FY) | {hist} | Free cash flow / sales, each fiscal year |",
          f"| Share count change (YoY) | {sc} | Basic weighted shares, latest period vs a year earlier |",
          f"| Debt / OCF | {dto} | Total debt (including leases) / TTM operating cash flow |",
+         f"| Cash runway | {runway} | Cash and short-term investments / TTM free cash outflow, in years (n/a when FCF is positive) |",
          f"| Net debt or net cash | {netdebt} | Total debt minus cash and short-term investments, latest balance sheet; each shown in brackets |",
          "", "## Valuation", "",
          "| Figure | Value | Definition |", "|---|---|---|",

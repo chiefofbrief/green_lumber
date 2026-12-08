@@ -69,6 +69,7 @@ Can the company sustain its growth from the cash its business generates, in good
   - Share count change (figures)
   - Debt / OCF (figures)
   - Net debt or net cash (figures)
+  - Cash runway (figures)
   - Gross margin vs 5-year low (figures)
   - Filing passages (filings)
   - The full financial statements, including acquisitions and deferred revenue (figures)
@@ -138,6 +139,7 @@ Fetched by `watchlist_numbers.py`, using the fetch in the stock script `numbers.
   - Share count change, basic weighted shares in the latest quarter against the same quarter a year earlier
   - Debt / OCF, total debt in the latest quarter over trailing operating cash flow
   - Net debt or net cash, total debt minus cash and short-term investments, in the company's reporting currency, with cash and short-term investments each shown
+  - Cash runway, cash and short-term investments over trailing free cash outflow, in years, when free cash flow is negative
   - Also saved as data, for `watchlist_refresh.py` to build the read tables from
 - `revenue-product-segmentation`
   - Revenue by segment, for the latest fiscal year and the year before

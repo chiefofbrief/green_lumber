@@ -71,7 +71,7 @@ peer manually, run `numbers.py --peers`. The rest can run in any order.
      4-quarter-sum basis: YoY growth + pp acceleration); Quarterly acceleration table (4 quarters,
      single-quarter YoY: YoY growth + pp acceleration); Product segmentation table (segment,
      latest-FY revenue, % of total, prior-FY revenue, YoY).
-  2. **Key Metrics** — Gross Margin, FCF/Sales, ROIC, Debt/Sales, each with the 5-year trough and
+  2. **Key Metrics** — Gross Margin, FCF/Sales, ROIC, Debt/Sales, Cash Runway (cash and short-term investments over TTM free cash outflow, in years, when FCF is negative), each with the 5-year trough and
      Δ-vs-trough (troughs computed for Gross Margin and FCF/Sales).
   3. **Valuation** — EV/Sales, GAAP P/E, Adjusted P/E; current price, 24-month trough, Δ-vs-trough;
      24-row monthly close table.
