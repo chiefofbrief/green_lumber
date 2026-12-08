@@ -61,10 +61,12 @@ peer manually, run `numbers.py --peers`. The rest can run in any order.
 - `GET /revenue-product-segmentation?symbol={T}`  (annual FY segments)
 - `GET /earnings?symbol={T}&limit=8`  (epsActual → adjusted P/E)
 - `GET /quote?symbol={T}`  (current price + market cap)
+- `GET /quote-short?symbol={CUR}USD`  (exchange rate, for a company that does not report in USD: EV/Sales and GAAP P/E are in USD)
 - `GET /historical-price-eod/dividend-adjusted?symbol={T}&from={today-760d}`  (→ 24 monthly closes)
 
 **Output:**
 - `Stock Data/{TICKER}/{TICKER}_numbers.md` — one report, four sections plus peer comparison:
+  TTM is the last four quarters, or the last two half-years for a company that reports half-yearly (the report says so). Statement amounts are in the reporting currency, shown by its code where it is not USD.
   1. **Sales** — TTM sales and TTM YoY growth; Annual acceleration table (3 years, TTM
      4-quarter-sum basis: YoY growth + pp acceleration); Quarterly acceleration table (4 quarters,
      single-quarter YoY: YoY growth + pp acceleration); Product segmentation table (segment,

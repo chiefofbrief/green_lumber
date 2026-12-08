@@ -102,9 +102,28 @@ def ssum(seq, a, b):
     part = seq[a:b]
     return None if any(x is None for x in part) else sum(part)
 
+def periods_per_year(inc_q):
+    """4 for quarterly reporters, 2 for half-yearly ones (latest two periods more than 120 days apart).
+    TTM is then the last 4 quarters or the last 2 half-years."""
+    ds = sorted([x["date"] for x in (inc_q or []) if x.get("date")], reverse=True)[:2]
+    if len(ds) == 2 and (datetime.fromisoformat(ds[0]) - datetime.fromisoformat(ds[1])).days > 120:
+        return 2
+    return 4
+
 # ============================================================================
 # Fetch
 # ============================================================================
+
+def fx_rate(cur):
+    """USD per unit of the reporting currency, from FMP quote-short (same method as the watchlist)."""
+    if not cur or cur == "USD":
+        return 1.0
+    for sym, inv in ((f"{cur}USD", False), (f"USD{cur}", True)):
+        time.sleep(API_DELAY)
+        d = _get(f"{FMP_BASE}/quote-short?symbol={sym}&apikey={FMP_API_KEY}", "fx", cur)
+        if isinstance(d, list) and d and d[0].get("price"):
+            return 1.0 / d[0]["price"] if inv else d[0]["price"]
+    return None
 
 def _get(url, label, ticker):
     try:
@@ -238,7 +257,7 @@ def period_metrics(inc, bal, cf, use_sm):
         "net_debt": net_debt,
         "debt_to_sales": div(debt, rev),
         "debt_to_assets": div(debt, assets),
-        "debt_to_ocf": div(debt, ocf),
+        "debt_to_ocf": div(debt, ocf) if ocf is not None and ocf > 0 else None,
         "interest_coverage": div(ebit, abs(int_exp)) if int_exp else None,
         "goodwill_to_sales": div(goodwill, rev),
         "roic": roic,
@@ -274,11 +293,12 @@ def align(inc_list, bal_list, cf_list, use_sm):
     return metrics, dates, labels
 
 def ttm_metrics(inc_q, bal_q, cf_q, use_sm):
-    """TTM: sum last 4 quarters of flows, latest quarter of balance-sheet stocks."""
-    inc = sorted([x for x in (inc_q or []) if x.get("date")], key=lambda x: x["date"], reverse=True)[:4]
-    cf = sorted([x for x in (cf_q or []) if x.get("date")], key=lambda x: x["date"], reverse=True)[:4]
+    """TTM: sum the last 4 quarters (or last 2 half-years) of flows, latest period of balance-sheet stocks."""
+    n = periods_per_year(inc_q)
+    inc = sorted([x for x in (inc_q or []) if x.get("date")], key=lambda x: x["date"], reverse=True)[:n]
+    cf = sorted([x for x in (cf_q or []) if x.get("date")], key=lambda x: x["date"], reverse=True)[:n]
     bal = sorted([x for x in (bal_q or []) if x.get("date")], key=lambda x: x["date"], reverse=True)
-    if len(inc) < 4 or len(cf) < 4:
+    if len(inc) < n or len(cf) < n:
         return None
     s = lambda lst, k: (lambda vals: None if any(v is None for v in vals) else sum(vals))(
         [sf(x.get(k)) for x in lst])
@@ -314,9 +334,10 @@ def ttm_metrics(inc_q, bal_q, cf_q, use_sm):
         "capex_to_sales": div(abs(capex) if capex is not None else None, rev),
         "da_to_sales": div(da, rev),
         "total_debt": debt, "cash": cash, "net_debt": (debt - cash) if debt is not None and cash is not None else None,
-        "debt_to_sales": div(debt, rev), "debt_to_assets": div(debt, assets), "debt_to_ocf": div(debt, ocf),
+        "debt_to_sales": div(debt, rev), "debt_to_assets": div(debt, assets),
+        "debt_to_ocf": div(debt, ocf) if ocf is not None and ocf > 0 else None,
         "interest_coverage": div(ebit, abs(int_exp)) if int_exp else None,
-        "goodwill_to_sales": div(goodwill, rev), "roic": roic, "_oi": oi,
+        "goodwill_to_sales": div(goodwill, rev), "roic": roic, "_oi": oi, "net_income": ni,
     }
 
 # ============================================================================
@@ -328,38 +349,38 @@ def quarterly_rev(inc_q):
     rows = sorted([x for x in (inc_q or []) if x.get("date")], key=lambda x: x["date"], reverse=True)
     return [(x["date"], period_label(x), sf(x.get("revenue"))) for x in rows]
 
-def annual_accel(qr):
-    """TTM 4-quarter-sum basis. Returns up to 3 rows: (label, yoy_growth, accel_pp)."""
+def annual_accel(qr, n=4):
+    """TTM basis (last 4 quarters, or last 2 half-years when n=2). Returns up to 3 rows: (label, yoy_growth, accel_pp)."""
     rev = [r for _, _, r in qr]
     labels = [l for _, l, _ in qr]
     def ttm(a):
-        return ssum(rev, a, a + 4)
-    # growth at window-start s: TTM(s)/TTM(s+4) - 1 ; windows Y0,Y-1,Y-2,Y-3 at s=0,4,8,12
+        return ssum(rev, a, a + n)
+    # growth at window-start s: TTM(s)/TTM(s+n) - 1 ; windows Y0,Y-1,Y-2,Y-3 at s=0,n,2n,3n
     growth = {}
-    for s in (0, 4, 8, 12):
-        cur, prev = ttm(s), ttm(s + 4)
+    for s in (0, n, 2 * n, 3 * n):
+        cur, prev = ttm(s), ttm(s + n)
         growth[s] = (cur / prev - 1) if (cur and prev) else None
     rows = []
-    for s in (0, 4, 8):
-        if len(rev) < s + 8:
+    for s in (0, n, 2 * n):
+        if len(rev) < s + 2 * n:
             break
         g = growth[s]
-        a = (g - growth[s + 4]) if (g is not None and growth.get(s + 4) is not None) else None
+        a = (g - growth[s + n]) if (g is not None and growth.get(s + n) is not None) else None
         label = f"TTM to {labels[s]}" if s < len(labels) else "-"
         rows.append((label, g, a))
     return rows
 
-def quarterly_accel(qr):
-    """Single-quarter YoY. Returns up to 4 rows: (quarter_label, yoy_growth, accel_pp)."""
+def quarterly_accel(qr, n=4):
+    """Single-period YoY (quarters, or half-years when n=2). Returns up to 4 rows: (label, yoy_growth, accel_pp)."""
     rev = [r for _, _, r in qr]
     labels = [l for _, l, _ in qr]
     def yoy(i):
-        if i + 4 < len(rev) and rev[i] is not None and rev[i + 4] not in (None, 0):
-            return rev[i] / rev[i + 4] - 1
+        if i + n < len(rev) and rev[i] is not None and rev[i + n] not in (None, 0):
+            return rev[i] / rev[i + n] - 1
         return None
     rows = []
     for i in range(4):
-        if i + 4 >= len(rev):
+        if i + n >= len(rev):
             break
         g = yoy(i)
         a = (g - yoy(i + 1)) if (g is not None and yoy(i + 1) is not None) else None
@@ -416,28 +437,30 @@ def segmentation(seg, inc_a=None):
 # Valuation + price
 # ============================================================================
 
-def gaap_pe(inc_q, price):
-    eps = [sf(x.get("eps")) for x in sorted([y for y in (inc_q or []) if y.get("date")],
-                                            key=lambda x: x["date"], reverse=True)[:4]]
-    eps = [e for e in eps if e is not None]
-    if len(eps) < 4 or price is None:
+def gaap_pe(quote, ttm, fx):
+    """Market cap / TTM net income, both in USD (same as the watchlist). Using market cap rather
+    than price / EPS avoids mixing a USD ADR price with per-share earnings in another currency."""
+    mc = sf(quote[0].get("marketCap")) if isinstance(quote, list) and quote else None
+    ni = (ttm or {}).get("net_income")
+    if mc is None or fx is None or ni is None or ni <= 0:
         return None
-    tot = sum(eps)
-    return div(price, tot) if tot > 0 else None
+    return mc / (ni * fx)
 
-def adj_pe(earn, price):
+def adj_pe(earn, price, n=4):
     if not earn or price is None:
         return None
     acts = [sf(x.get("epsActual")) for x in sorted([y for y in earn if y.get("date")],
                                                    key=lambda x: x["date"], reverse=True)]
-    acts = [a for a in acts if a is not None][:4]
-    if len(acts) < 4:
+    acts = [a for a in acts if a is not None][:n]
+    if len(acts) < n:
         return None
     tot = sum(acts)
     return div(price, tot) if tot > 0 else None
 
-def ev_to_sales(quote, ttm, bal_q):
-    if not quote or not ttm:
+def ev_to_sales(quote, ttm, fx):
+    """(Market cap + total debt - cash) / TTM sales, in USD (same as the watchlist): debt, cash
+    and sales are in the reporting currency, so they are converted before combining with market cap."""
+    if not quote or not ttm or fx is None:
         return None
     mc = sf(quote[0].get("marketCap")) if isinstance(quote, list) and quote else None
     rev = ttm.get("revenue")
@@ -445,7 +468,7 @@ def ev_to_sales(quote, ttm, bal_q):
     cash = ttm.get("cash")
     if mc is None or rev in (None, 0) or debt is None or cash is None:
         return None
-    return (mc + debt - cash) / rev
+    return (mc + (debt - cash) * fx) / (rev * fx)
 
 def monthly_closes(price):
     """Last 24 monthly closes as (YYYY-MM, close). Newest last."""
@@ -471,6 +494,10 @@ def build_bundle(ticker, raw):
     qtr, qtr_dates, qtr_labels = align(raw["inc_q"], raw["bal_q"], raw["cf_q"], use_sm)
     qtr, qtr_dates, qtr_labels = qtr[-5:], qtr_dates[-5:], qtr_labels[-5:]    # last 5 quarters
     ttm = ttm_metrics(raw["inc_q"], raw["bal_q"], raw["cf_q"], use_sm)
+    n = periods_per_year(raw["inc_q"])
+    currency = (sorted([x for x in (raw["inc_q"] or []) if x.get("date")], key=lambda x: x["date"],
+                       reverse=True) or [{}])[0].get("reportedCurrency")
+    fx = fx_rate(currency)
 
     # operating leverage series (annual + quarterly)
     def op_lev(series):
@@ -486,7 +513,7 @@ def build_bundle(ticker, raw):
     qr = quarterly_rev(raw["inc_q"])
     ttm_yoy = None
     _rev = [r for _, _, r in qr]
-    cur, prev = ssum(_rev, 0, 4), ssum(_rev, 4, 8)
+    cur, prev = ssum(_rev, 0, n), ssum(_rev, n, 2 * n)
     if cur and prev:
         ttm_yoy = cur / prev - 1
 
@@ -495,6 +522,8 @@ def build_bundle(ticker, raw):
     fcfs_series = [m["fcf_to_sales"] for m in ann]
     gm_trough = min([v for v in gm_series if v is not None], default=None)
     fcfs_trough = min([v for v in fcfs_series if v is not None], default=None)
+    gm_years = len([v for v in gm_series if v is not None])
+    fcfs_years = len([v for v in fcfs_series if v is not None])
 
     quote = raw.get("quote")
     price = sf(quote[0].get("price")) if isinstance(quote, list) and quote else None
@@ -510,16 +539,16 @@ def build_bundle(ticker, raw):
         "ann": ann, "ann_dates": ann_dates, "ann_labels": ann_labels, "ann_oplev": ann_oplev,
         "qtr": qtr, "qtr_dates": qtr_dates, "qtr_labels": qtr_labels, "qtr_oplev": qtr_oplev,
         "ttm": ttm, "ttm_yoy": ttm_yoy,
-        "annual_accel": annual_accel(qr), "quarterly_accel": quarterly_accel(qr),
-        "gm_trough": gm_trough, "fcfs_trough": fcfs_trough,
+        "annual_accel": annual_accel(qr, n), "quarterly_accel": quarterly_accel(qr, n),
+        "gm_trough": gm_trough, "fcfs_trough": fcfs_trough, "gm_years": gm_years, "fcfs_years": fcfs_years,
+        "semi": n == 2,
         "segs": segs, "seg_fy": seg_fy, "seg_prior_fy": seg_prior_fy, "seg_cov": seg_cov,
         "price": price, "year_high": year_high, "monthly_closes": mcloses, "trough_price": trough_price,
-        "ev_sales": ev_to_sales(quote, ttm, raw.get("bal_q")),
-        "gaap_pe": gaap_pe(raw["inc_q"], price),
-        "adj_pe": adj_pe(raw.get("earn"), price),
+        "ev_sales": ev_to_sales(quote, ttm, fx),
+        "gaap_pe": gaap_pe(quote, ttm, fx),
+        "adj_pe": adj_pe(raw.get("earn"), price, n),
         "sm_label": (ttm or {}).get("sm_src", "S&M"),
-        "currency": (sorted([x for x in (raw["inc_q"] or []) if x.get("date")], key=lambda x: x["date"],
-                            reverse=True) or [{}])[0].get("reportedCurrency"),
+        "currency": currency,
     }
 
 # ============================================================================
@@ -683,6 +712,9 @@ def full_report(bundle):
     t = bundle["ticker"]
     ttm = bundle["ttm"] or {}
     md = [f"# Numbers: {t}", f"*Generated: {datetime.now().strftime('%Y-%m-%d')}*", ""]
+    if bundle.get("semi"):
+        md += ["*This company reports half-yearly: TTM is the last two half-years, and the quarterly "
+               "acceleration and quarterly tables show half-years.*", ""]
 
     # --- 1. Sales ---
     md.append("## 1. Sales")
@@ -728,15 +760,17 @@ def full_report(bundle):
     # --- 2. Key Metrics ---
     md.append("## 2. Key Metrics")
     md.append("")
-    md.append("*5yr Trough = the worst single fiscal year for the metric over the last 5 years. "
+    md.append("*5yr Trough = the worst single fiscal year for the metric over the last 5 years; "
+              "where fewer than five years are available, the number of years it covers is shown. "
               "Δ vs Trough = current TTM minus that trough, in percentage points — how far above "
-              "(or below) the 5-year low it sits. Troughs apply to gross margin and FCF/Sales.*")
+              "(or below) the low it sits. Troughs apply to gross margin and FCF/Sales.*")
     md.append("")
     md.append("| Metric | TTM / Current | 5yr Trough | Δ vs Trough |")
     md.append("|---|---|---|---|")
     gm = ttm.get("gross_margin"); fcfs = ttm.get("fcf_to_sales")
-    md.append(f"| Gross Margin | {f_pct_abs(gm)} | {f_pct_abs(bundle['gm_trough'])} | {f_pp(gm - bundle['gm_trough']) if gm is not None and bundle['gm_trough'] is not None else '-'} |")
-    md.append(f"| FCF / Sales | {f_pct_abs(fcfs)} | {f_pct_abs(bundle['fcfs_trough'])} | {f_pp(fcfs - bundle['fcfs_trough']) if fcfs is not None and bundle['fcfs_trough'] is not None else '-'} |")
+    yrs = lambda k: f" ({bundle[k]} yrs)" if bundle["gm_trough" if k == "gm_years" else "fcfs_trough"] is not None and bundle[k] < 5 else ""
+    md.append(f"| Gross Margin | {f_pct_abs(gm)} | {f_pct_abs(bundle['gm_trough'])}{yrs('gm_years')} | {f_pp(gm - bundle['gm_trough']) if gm is not None and bundle['gm_trough'] is not None else '-'} |")
+    md.append(f"| FCF / Sales | {f_pct_abs(fcfs)} | {f_pct_abs(bundle['fcfs_trough'])}{yrs('fcfs_years')} | {f_pp(fcfs - bundle['fcfs_trough']) if fcfs is not None and bundle['fcfs_trough'] is not None else '-'} |")
     md.append(f"| ROIC | {f_pct_abs(ttm.get('roic'))} | — | — |")
     md.append(f"| Debt / Sales | {f_pct_abs(ttm.get('debt_to_sales'))} | — | — |")
     md.append("")
