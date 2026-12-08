@@ -78,7 +78,7 @@ peer manually, run `numbers.py --peers`. The rest can run in any order.
   4. **Detailed Financials** — Annual wide table (last 5 fiscal years with Δ%, TTM, 5yr avg, 5yr
      CAGR, CV) and Recent Quarterly table, each split into two tables. **Core figures:** Revenue,
      Gross Margin, Operating Margin, Op Cash Flow, Free Cash Flow, R&D, S&M or SG&A, SBC, CapEx,
-     D&A, Acquisitions, Shares Out, Working Capital, Total Debt, Cash, Net Debt. **Computed
+     D&A, Acquisitions, Shares Out, Working Capital, Total Debt, Cash, Short-Term Investments, Net Debt (total debt minus cash and short-term investments, which EV/Sales and ROIC also use). **Computed
      figures:** OCF/Sales, FCF/Sales, FCF after SBC, OCF/Net Income, R&D/Sales, S&M/Sales,
      SBC/Sales, CapEx/Sales, CapEx/D&A, D&A/Sales, Operating Leverage, Debt/Sales, Debt/Assets,
      Debt/OCF, Interest Coverage, Goodwill/Sales, ROIC.

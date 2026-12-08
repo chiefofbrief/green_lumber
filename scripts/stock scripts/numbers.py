@@ -203,6 +203,9 @@ def period_metrics(inc, bal, cf, use_sm):
     debt = g(bal, "totalDebt")
     equity = g(bal, "totalEquity")
     cash = g(bal, "cashAndCashEquivalents")
+    sti = g(bal, "shortTermInvestments")
+    # Net debt, EV and ROIC count cash and short-term investments together (as the watchlist does).
+    cash_sti = g(bal, "cashAndShortTermInvestments") or ((cash or 0) + (sti or 0) if cash is not None else None)
     goodwill = g(bal, "goodwill")
 
     ocf = g(cf, "operatingCashFlow")
@@ -221,10 +224,10 @@ def period_metrics(inc, bal, cf, use_sm):
     roic = None
     if ni is not None and tax_rate is not None and equity is not None and debt is not None:
         nopat = ni + (abs(int_exp) if int_exp else 0) * (1 - tax_rate)
-        inv_cap = equity + debt - (cash or 0)
+        inv_cap = equity + debt - (cash_sti or 0)
         roic = div(nopat, inv_cap)
 
-    net_debt = (debt - cash) if debt is not None and cash is not None else None
+    net_debt = (debt - cash_sti) if debt is not None and cash_sti is not None else None
     abs_capex = abs(capex) if capex is not None else None
 
     return {
@@ -254,6 +257,8 @@ def period_metrics(inc, bal, cf, use_sm):
         "da_to_sales": div(da, rev),
         "total_debt": debt,
         "cash": cash,
+        "sti": sti,
+        "cash_sti": cash_sti,
         "net_debt": net_debt,
         "debt_to_sales": div(debt, rev),
         "debt_to_assets": div(debt, assets),
@@ -312,6 +317,8 @@ def ttm_metrics(inc_q, bal_q, cf_q, use_sm):
     capex = s(cf, "capitalExpenditure"); da = s(cf, "depreciationAndAmortization"); sbc = s(cf, "stockBasedCompensation")
     acq = s(cf, "acquisitionsNet"); shares = sf(inc[0].get("weightedAverageShsOut"))
     debt = b("totalDebt"); cash = b("cashAndCashEquivalents"); equity = b("totalEquity")
+    sti = b("shortTermInvestments")
+    cash_sti = b("cashAndShortTermInvestments") or ((cash or 0) + (sti or 0) if cash is not None else None)
     assets = b("totalAssets"); ca = b("totalCurrentAssets"); cl = b("totalCurrentLiabilities")
     goodwill = b("goodwill")
 
@@ -320,7 +327,7 @@ def ttm_metrics(inc_q, bal_q, cf_q, use_sm):
     tax_rate = div(tax, pretax); roic = None
     if ni is not None and tax_rate is not None and equity is not None and debt is not None:
         nopat = ni + (abs(int_exp) if int_exp else 0) * (1 - tax_rate)
-        roic = div(nopat, equity + debt - (cash or 0))
+        roic = div(nopat, equity + debt - (cash_sti or 0))
 
     return {
         "revenue": rev, "gross_margin": div(gp, rev), "operating_margin": div(oi, rev),
@@ -333,7 +340,8 @@ def ttm_metrics(inc_q, bal_q, cf_q, use_sm):
         "capex": capex, "acquisitions": acq, "da": da, "capex_to_da": div(abs(capex) if capex else None, da),
         "capex_to_sales": div(abs(capex) if capex is not None else None, rev),
         "da_to_sales": div(da, rev),
-        "total_debt": debt, "cash": cash, "net_debt": (debt - cash) if debt is not None and cash is not None else None,
+        "total_debt": debt, "cash": cash, "sti": sti, "cash_sti": cash_sti,
+        "net_debt": (debt - cash_sti) if debt is not None and cash_sti is not None else None,
         "debt_to_sales": div(debt, rev), "debt_to_assets": div(debt, assets),
         "debt_to_ocf": div(debt, ocf) if ocf is not None and ocf > 0 else None,
         "interest_coverage": div(ebit, abs(int_exp)) if int_exp else None,
@@ -458,14 +466,14 @@ def adj_pe(earn, price, n=4):
     return div(price, tot) if tot > 0 else None
 
 def ev_to_sales(quote, ttm, fx):
-    """(Market cap + total debt - cash) / TTM sales, in USD (same as the watchlist): debt, cash
+    """(Market cap + total debt - cash and short-term investments) / TTM sales, in USD (same as the watchlist): debt, cash
     and sales are in the reporting currency, so they are converted before combining with market cap."""
     if not quote or not ttm or fx is None:
         return None
     mc = sf(quote[0].get("marketCap")) if isinstance(quote, list) and quote else None
     rev = ttm.get("revenue")
     debt = ttm.get("total_debt")
-    cash = ttm.get("cash")
+    cash = ttm.get("cash_sti")
     if mc is None or rev in (None, 0) or debt is None or cash is None:
         return None
     return (mc + (debt - cash) * fx) / (rev * fx)
@@ -611,6 +619,7 @@ def detail_table(bundle):
         ("Working Capital ($B)", "working_capital", "${:,.2f}", 1e9),
         ("Total Debt ($B)", "total_debt", "${:,.2f}", 1e9),
         ("Cash ($B)", "cash", "${:,.2f}", 1e9),
+        ("Short-Term Investments ($B)", "sti", "${:,.2f}", 1e9),
         ("Net Debt ($B)", "net_debt", "${:,.2f}", 1e9),
     ]
     computed_rows = [
@@ -805,7 +814,8 @@ def full_report(bundle):
     md.append("### Recent Quarterly Trends")
     md.append(quarterly_md)
     md.append("")
-    md.append("---\n*TTM = Trailing Twelve Months. CV = Coefficient of Variation. Accel = pp change in YoY growth.*")
+    md.append("---\n*TTM = Trailing Twelve Months. CV = Coefficient of Variation. Accel = pp change in YoY growth. "
+              "Net Debt = total debt minus cash and short-term investments; EV/Sales uses the same.*")
     return "\n".join(md)
 
 def peer_comparison(bundles):
