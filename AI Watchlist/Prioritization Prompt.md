@@ -10,6 +10,39 @@ A company is worth a deep dive when that gap is already visible, or when it rest
 ### Inputs
 - `AI Watchlist/Full Profiles.md`: each company's Overall case, and its other reads where the Overall case leaves something unclear.
 
+### Reading files
+- Read `AI Watchlist/Full Profiles.md`, and any other file you read, through the reader script below. Do not use the Read tool, and do not run `head`, `cat`, `tail`, `grep`, or `ls` on any file you read. The reader prints one numbered chunk of a file at a time, and every line carries its real line number. A batch of 10 companies can span more than one chunk.
+- Run the script exactly as written, as a single inline command, every time. Paste it into the command itself. Do not save it to a file (including `/tmp`), do not run a saved copy from an earlier run, and do not edit it. The only things you supply are the file path and the chunk number.
+- Run it as `python3 - "<path>" <chunk number> <<'PY'`, starting at chunk 1 and continuing in sequence. Each chunk’s header says which chunk it is and how many there are in total. Never assume a chunk’s contents or skip ahead; read every chunk through the last one, the one marked “end of file.” Truncation is not allowed.
+
+```bash
+python3 - "<path>" <chunk number> <<'PY'
+import sys
+
+path, n = sys.argv[1], int(sys.argv[2])
+LIMIT = 20000
+lines = open(path, encoding="utf-8", errors="ignore").read().split("\n")
+chunks, cur, size = [], [], 0
+for i, line in enumerate(lines, 1):
+    s = f"{i}: {line}"
+    if cur and size + len(s) + 1 > LIMIT:
+        chunks.append(cur)
+        cur, size = [], 0
+    cur.append(s)
+    size += len(s) + 1
+if cur:
+    chunks.append(cur)
+total = len(chunks)
+if n < 1 or n > total:
+    print(f"No chunk {n}. This file has {total} chunks.")
+    sys.exit()
+print(f"=== chunk {n} of {total} ===")
+print("\n".join(chunks[n - 1]))
+if n == total:
+    print("=== end of file ===")
+PY
+```
+
 ### Process
 1. Read and analyze the companies in batches of 10.
 2. After each batch, stop and list the companies worth a deep dive, with no ranking and no particular order.
@@ -28,6 +61,6 @@ The agreed list goes in the Deep dive priorities section of `AI Watchlist/Watchl
 
 ### Rules
 - Judge each company on its own reads while going through the batches; compare companies only when suggesting the priority list.
-- The reads should be primarily based on the source data/inputs. Your knowledge can be incorporated, or even dispute the source data, where it adds value, but it must be labeled as '(background knowledge)'.
+- The reads should be primarily based on the source data/inputs. Your knowledge can be incorporated, or even dispute the source data, where it adds value, but it must be labeled as '(background knowledge)'. Where a read marks a point as background knowledge, keep the marking when you use it.
 - Where a single unverified news item decides whether a company is put forward (a probe, a deal, a premium), say so, so it can be verified.
 - Do not edit `Full Profiles.md`.
