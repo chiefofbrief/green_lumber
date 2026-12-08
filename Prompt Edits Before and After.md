@@ -360,7 +360,7 @@ Read the three together, not as a checklist. None is a filter on its own, and we
 **After:**
 
 ````text
-- The five-year low in gross margin may itself have been an unusual year, abnormally low or high, so check today’s margin against the longer history in the full statements, which go back about ten years. Where fewer than five years are available, the figure says how many it covers.
+- Where fewer than five years are available, the gross margin’s five-year low says how many it covers. The five-year low in gross margin may itself have been an unusual year, abnormally low or high, so check today’s margin against the longer history in the full statements, which go back about ten years.
 ````
 
 ### Change 2: Growth > Common mistakes to avoid
