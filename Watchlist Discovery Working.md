@@ -1,89 +1,94 @@
 # Watchlist Discovery — Working Notes
 
-**Status: still being worked out. Nothing here is final, and nothing has been built.**
+**Status: in progress. We are designing one piece at a time.**
+- Steps 1 to 3 are agreed.
+- Step 4, the AI Role, is what we are working through now.
+- Everything after the AI Role is a tentative outline only. None of it is decided.
+- Nothing has been built.
 
 ## Objective
-A repeatable process, run monthly or quarterly, that builds the watchlist from the screener: every real AI company with real growth, at a cost we can sustain. The deep dives are chosen from it.
+A repeatable process that builds the watchlist from the screener, and finds new AI companies on each run.
 
-## Agreed so far
-- **Universe:** the screener (`large_actives_with_metrics.py`). No change.
-- **The two gates:** real growth and real AI fit.
-  - Valuation never excludes a company.
-- **Growth floor:** 10%, on either trailing-year or latest-quarter sales growth.
-  - Either measure, so companies just starting to accelerate aren't cut.
-  - About 970 of about 1,730 screener companies pass.
-  - Only RELX on today's watchlist fails.
-- **AI fit is judged fresh.** The old A/B tiers are not used: they came from descriptions alone.
-- **Consistent reads:** every company gets the same reads, with the same inputs.
-- **Shortlist 1 Steps 1–4 become the description step,** run one sub-sector at a time.
-  - **Keep:**
-    - staging (industries plus description searches);
-    - judging fit by what the company does, not by matched terms;
-    - inferring the AI role of digital companies;
-    - scripts that check the model's output.
-  - **Drop:** the tiers, the ranking, the 100-company cap, and Steps 5–6.
-- **From Shortlists 2 and 3:**
-  - Keep a review pass on key judgments ("don't anchor").
-  - Keep one entry per company across sub-sectors.
-  - Use pass/fail gates, not large rankings or top-N cutoffs.
-  - Everything else retires.
-- **Current holdings** are out of scope.
+## Approach
+- Each piece is its own piece of infrastructure, with its own deliverable.
+- Each piece should be explainable on its own.
+- We design and settle each piece in order, before moving to the next.
+- Current holdings are out of scope.
 
-## Proposed design (under discussion)
-1. **Discovery builds the watchlist:**
-   - the screener;
-   - the growth floor (a script);
-   - the description step, which gives each company its first sub-sectors;
-   - the fetch (figures, news filtered for AI by script, the filings set);
-   - AI Role, which decides fit and confirms or changes the sub-sectors, with a review pass.
+## Rules for building it
+- Source files never change.
+- Every script or prompt we change is copied into the AI Watchlist folder, and the copy is changed there.
+- The AI Watchlist README must be updated to document each copy.
+  - The screener documentation is substantial on its own, so this may need more than one README.
+  - How to split the READMEs is still to be decided.
 
-   Every company that passes is on the watchlist: one list, probably 250 to 300 companies.
-2. **Each watchlist company has three reads,** AI Role, Current growth and Potential growth, plus the screener's strength and price figures, refreshed free with each screener run.
-3. **Prioritization picks the deep dives** from those reads and figures.
-   - Growth counts most.
-   - When growth looks similar, strength and price decide. This is Shortlist 1's rule, applied to the screener figures.
-4. **The deep dive** does the full analysis, including financial status and valuation.
+## Step 1: Screener (script, agreed)
+- A copy of `large_actives_with_metrics.py`, run as it is, with two additions:
+  - A 10% growth floor: a company passes if its trailing-year or latest-quarter sales growth is at least 10%.
+  - Metrics that support the Financial status analysis and are not in the screener today. Which ones is to be discussed when we get to that step.
+- The floor is applied before the percentiles are calculated, so percentiles rank only the companies that pass.
+- Output: one CSV, about 970 companies on the November data.
+- The exact output is to be confirmed: placeholder.
+- A 15% floor was discussed and set aside for now.
 
-**Proposed, not yet agreed:** retire Financial status, Valuation and the Overall case as watchlist reads, since the deep dive does that work. `Prioritization Prompt.md` would then read Potential growth plus the figures instead of the Overall case.
+## Step 2: Staging (script, agreed)
+- A separate script from Step 1.
+- It copies the industries, searches and paired terms from `AI Sub-Sector Shortlist Prompt (Shortlist 1).md` verbatim, for every sub-sector. Nothing is cut or changed.
+- It runs over Step 1's CSV and stages every company that matches at least one sub-sector.
+- Outputs:
+  - **One master CSV.** One row per staged company. It keeps every screener column, and adds:
+    - the sub-sectors it was staged in;
+    - why it was staged in each one: the industry, or the searches and terms that matched.
+  - **One reading file per sub-sector.** Each entry is a tag (symbol, name, industry, the searches and terms that matched) followed by the company's description. Entries are grouped by industry. No figures.
+- It prints the counts.
+- About 630 companies on the November data.
 
-## Inputs per read
-- **AI Role:**
-  - description (FMP profile);
-  - revenue by segment (FMP segment data; complete for about 73% of companies);
-  - News AI (three months of FMP news, filtered for AI);
-  - sub-sectors (from the description step);
-  - `AI Sub-Sectors.md`;
-  - the filings file.
-- **Current growth:**
-  - the four growth figures;
-  - gross margin vs its 5-year low;
-  - revenue by segment;
-  - a slice of the statements instead of the full statements (about 24,000 tokens): 12 quarters of sales, about 10 years of annual gross margin, and 8 quarters of acquisition spending.
-  - No filings.
-- **Potential growth:**
-  - the AI Role read (with its sub-sectors) and the Current growth read;
-  - trailing sales and market cap;
-  - the Upside sections of `AI Sub-Sectors.md`;
-  - the filings file.
+## Step 3: Description pass (model, agreed)
+- One run per sub-sector, reading that sub-sector's reading file.
+- The question: based on this sub-sector's section in `AI Sub-Sectors.md`, could this company be a fit?
+  - The model reads the whole sub-sector section.
+  - For digital companies, it infers the AI role, because descriptions rarely state it.
+  - It may use its background knowledge as a supplement.
+  - When uncertain, it keeps the company.
+- Output: one picks file per sub-sector, listing each kept company with one to two complete sentences on why it fits.
+- A script combines the picks files into one candidates CSV:
+  - every staged company, marked kept or not kept;
+  - the sub-sectors that kept it, with each reason;
+  - the screener columns.
+- The script checks the picks files: the line format, every symbol in the staged file, no duplicates.
+- We live with whatever count comes out.
+- Test: the six companies Shortlist 1 missed and that were later added by hand (KVYO, U, CDNS, SNPS, BRZE, DUOL) should be kept.
 
-## Filings file
-One script and one file per company, with every search run for every company.
-- **Business and segments:** for AI Role.
-- **The company's sub-sector searches:** for AI Role.
-- **AI exposure (new):** for AI Role. AI revenue, customers, workloads and run rate, written from scratch with tight terms, so no two-sentence gate.
-- **Shortage, pricing and backlog:** for Potential growth (contracted revenue, design wins, pricing).
-- **AI investments:** for Potential growth (capacity, production ramps, AI acquisitions). Narrow it to cut generic capex noise.
-- **Not used:** customer concentration and customer deposits (downside and cash items), physical AI, management commentary, AI's effect on the financials (apart from the AI revenue terms), growth drivers and outlook, and headwinds.
-- **If Financial status is retired,** the separate full version for the watchlist is no longer needed.
+## Step 4: AI Role (in progress)
+The question: is the company doing anything notable in AI? The companies that pass make up the AI universe.
 
-## Open
-- Whether to retire Financial status, Valuation and the Overall case (see above).
-- How Prioritization weighs Potential growth against the strength and price figures.
-- Watchlist size, and how often the reads are refreshed.
-- Monthly or quarterly runs.
+**Agreed so far**
+- The company's own filings are the source of truth for what it does.
+- News is still useful as a supplement, for things that may not be in the filings.
+- Earnings call transcripts are not used. The only source, Alpha Vantage, allows 25 calls a day.
+- Filings are fetched in full. They are not split into sections, because filing formats vary too much to do it reliably.
+- No cap on how much filing text a company can have.
+- Any company listed on a US exchange that has SEC filings must have them fetched, or at least be flagged to come back to.
+- The leverage is in the searches. Start from the searches the watchlist already has in `watchlist_filings.py`, and find the minimum set needed to establish the AI role:
+  - what the company makes and what services it provides;
+  - how much money it makes from them;
+  - how that lines up with the AI sub-sectors.
+- Not needed for the AI role: backlog, customer concentration, named customers, and similar detail.
 
-## Next steps
-1. Settle the open items.
-2. Write the AI exposure terms and narrow the AI investments terms. Test them on a few companies.
-3. Draft the description-step prompt from Shortlist 1.
-4. List what changes in the existing prompts and scripts: News AI filtering, the Current growth slice, the filings searches, Prioritization's inputs, and adding companies in the merge.
+**Still being worked out**
+- Which of the existing searches to keep, tested on real filings.
+- Whether to filter out sentences with words like fraud, attack or threat. Filtering on words like "may" does not work.
+- How news is used alongside the filings.
+- Whether the filing passages and news go into one file per company, or stay separate.
+- Whether to add FMP revenue segments, or other FMP endpoints.
+- How to handle the companies with no SEC filings:
+  - About 20 are foreign companies traded over the counter, which do not file with the SEC.
+  - Five on US exchanges (XOM, BIP, SKHY, CBRS, NWE) were not found by the current fetch.
+- What the AI Role step outputs.
+
+## After the AI Role (tentative outline only, not decided)
+1. **Growth potential:** does the company have high growth potential? A filter, where anything uncertain stays in.
+2. **Watchlist:** does the growth justify the company's valuation and financial status?
+   - Undecided whether this is one judgment over all three, or a filter on growth followed by a filter on valuation and financial status.
+3. **Prioritization:** which watchlist companies get deep dives first.
+4. **Deep dive:** the full analysis.
