@@ -182,6 +182,20 @@ liquid[- ]cool(ing|ed)|air[- ]cool(ing|ed)|coolants?|cold plates?|\bCDUs?\b|dire
   - The new search dropped nothing. It added the product list through gated chillers and air handlers.
 - Added after the TT test: `data ?cent(er|re)s? (cooling|thermal|HVAC)`, ungated. It catches "turnkey data center cooling solutions" (Stellar Energy at TT), which the search missed.
 
+Power (agreed). Window 250:
+```
+natural gas|gas turbines?|behind-the-meter|on-site (power|generation)|grid (connection|interconnection)|power (constraint|availability|infrastructure|shortage)|megawatts?|gigawatts?|\bGW\b|nuclear|geothermal|energy storage|\bsolar\b|batter(y|ies)|fuel cells?|power purchase agreements?|\bPPAs?\b
+```
+- Gated: natural gas, gas turbines, grid connection, grid interconnection, megawatts, gigawatts, GW, nuclear, geothermal, energy storage, solar, batteries, fuel cells, power purchase agreements, PPAs.
+- Ungated: behind-the-meter, on-site power or generation, power constraint, availability, infrastructure or shortage.
+- Energy storage is gated, not cut: it may be very relevant for a power company.
+- Cut: transformers and switchgear. They belong to the Electrical search, which GEV, SMERY and PWR get anyway.
+- Added, gated: PPAs (how generators' hyperscaler deals show up), fuel cells (BE's core product, dropped before because it floods), solar and batteries (named as power sources in `AI Sub-Sectors.md`).
+- Tested on CEG (approved test, Power search only, the same 10-K and 10-Q as the earlier test): 2,224 words before, 2,400 after.
+  - All 19 dropped matches were noise: glossary pages, the plant list, green bond categories, policy, a loan facility, and the sale of gas plants.
+  - Newly kept, the deals that define the role: the Microsoft PPA to restart Crane, the Meta PPA for Clinton, the Google 20-year PPA ($4.3 billion, about 890 MW) and the 2,700 MW load-following agreement, the Amazon 690 MW PPA, co-location capital spending, and the data center growth paragraph. These come through because of the PPA terms and the new context terms (Microsoft, Meta, Google, Amazon, co-location, large load).
+  - New noise, small: the "co-locat" context term also passes non-data center co-location (a solar and battery project contracted with PG&E), and a few nuclear passages near co-location wording (fuel supply, tax credits).
+
 Still to do, in order: Cooling, Power, Electrical Equipment and Data Center Buildout, then the digital searches as one combined set.
 - Notes so far:
   - Power: energy storage may be very relevant for a power company.
