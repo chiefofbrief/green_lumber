@@ -212,7 +212,7 @@ power transformers?|distribution transformers?|solid[- ]state transformers?|\bsw
   - Remaining noise: segment descriptions and a "megatrends" paragraph, repeated across the 10-K and 10-Q.
 - Contractors (EME, FIX, IESC, MYRG, PWR) are untested. One goes in the final test.
 
-Digital searches (agreed, pending the final test). All five run for every digital company, each passage labeled with its search. Window 250 for all five (three were 150).
+Digital searches (agreed; final after the NOW and CRWD test). All five run for every digital company, each passage labeled with its search. Window 250 for all five (three were 150).
 
 Models and Inference:
 ```
@@ -259,6 +259,7 @@ Tested on NOW and CRWD (approved test, all five digital searches, latest 10-K an
 - NOW: the only drops were two intellectual property risk factors. The file is mostly product content: Now Assist and AI agents across each product line, AI Control Tower, AI governance, consumption pricing for AI, and the Logik.io, data.world and Moveworks acquisitions. Noise: one product sentence repeated four times, and a few general passages.
 - CRWD: real drops were non-AI runtime security (Seraphic, runtime protection), a partner list and intellectual property risk factors. Other "drops" were the same sentences kept through a different term. Newly kept through "AI security": the AI Security Cloud, AI red-teaming services, and the Dreadnode acquisition. Also kept: Charlotte AI, AI Detection and Response, and the Fiddler Labs acquisition. Noise: about a fifth of the file, AI risk factors (EU AI Act, intellectual property), repeated in the 10-K and 10-Q.
 - The gated GPUs and routing terms were not exercised. A cloud company (DOCN) goes in the final test.
+- Verdict: keep all five searches exactly as tested. The cuts removed only noise, "AI security" recovered CRWD's core role, and the growth is the agreed window. The remaining noise is AI risk-factor text, which no term change can separate from product text.
 
 **Final test (to be proposed in full and approved before it runs)**
 - One before-and-after test, once every sub-sector is decided: today's searches against the agreed searches, on the same companies.
