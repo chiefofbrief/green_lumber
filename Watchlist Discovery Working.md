@@ -169,10 +169,10 @@ optical|transceivers?|co-packaged|\bCPO\b|silicon photonics|\blasers?\b|InfiniBa
 
 Cooling (agreed). Window 250:
 ```
-liquid[- ]cool(ing|ed)|air[- ]cool(ing|ed)|coolants?|cold plates?|\bCDUs?\b|direct-to-chip|immersion cooling|heat rejection|thermal management|rack density|power density|chillers?|air handl(ers?|ing units?)
+liquid[- ]cool(ing|ed)|air[- ]cool(ing|ed)|coolants?|cold plates?|\bCDUs?\b|direct-to-chip|immersion cooling|heat rejection|thermal management|rack density|power density|chillers?|air handl(ers?|ing units?)|data ?cent(er|re)s? (cooling|thermal|HVAC)
 ```
 - Gated: liquid cooling, air cooling, coolants, heat rejection, thermal management, power density, chillers, air handlers. These are also used for buildings, vehicles, batteries and power electronics.
-- Ungated: cold plates, CDUs, direct-to-chip, immersion cooling, rack density.
+- Ungated: cold plates, CDUs, direct-to-chip, immersion cooling, rack density, and data center cooling, thermal or HVAC.
 - Added: chillers and air handlers, gated. `AI Sub-Sectors.md` names them as air cooling products. The script had dropped them because they flood those companies' filings; the gate replaces that.
 - Left out: heat exchangers and pumps (too broad).
 - VRT (earlier test): 826 words, all product description.
@@ -180,6 +180,7 @@ liquid[- ]cool(ing|ed)|air[- ]cool(ing|ed)|coolants?|cold plates?|\bCDUs?\b|dire
   - Trane's filings barely mention data centers: 4 times in the 10-K, all in its product list, and 6 in the 10-Q.
   - The after file shows the role thinly: data center HVAC and liquid cooling product lines, and the Stellar Energy ($553 million, "turnkey data center cooling solutions") and LiquidStack ("liquid cooling solutions for data centers") acquisitions.
   - The new search dropped nothing. It added the product list through gated chillers and air handlers.
+- Added after the TT test: `data ?cent(er|re)s? (cooling|thermal|HVAC)`, ungated. It catches "turnkey data center cooling solutions" (Stellar Energy at TT), which the search missed.
 
 Still to do, in order: Cooling, Power, Electrical Equipment and Data Center Buildout, then the digital searches as one combined set.
 - Notes so far:
