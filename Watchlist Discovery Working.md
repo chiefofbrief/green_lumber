@@ -139,9 +139,20 @@ Memory (agreed). Window 250:
 - Added: gated hard disk drives and HDDs, for STX and WDC. This goes beyond the tiers in `AI Sub-Sectors.md`. Not yet tested.
 - Bloat: DRAM, HBM and NAND are core terms for memory makers, so MU's file will stay large. We accept that.
 
-Still to do, in order: Wafers, Networking, Cooling, Power, Electrical Equipment and Data Center Buildout, then the digital searches as one combined set.
+Wafers and Advanced Packaging (agreed). Window 250:
+```
+wafer fab equipment|\bWFE\b|\bwafers?\b|foundr(y|ies)|advanced packaging|2\.5D|3D packaging|hybrid bonding|leading[- ]edge|lithography|\bEUV\b
+```
+- Gated: wafer fab equipment, WFE, wafers, foundry, foundries, advanced packaging, leading-edge, lithography, EUV. These are broad terms that name these companies' core business.
+- Ungated: 2.5D, 3D packaging, hybrid bonding.
+- Cut: TSMC and Amkor (company names), CoWoS (product name), sole-source and single-source (supply risk, not the role).
+  - At TSM, "TSMC" alone brought in 11,358 of 15,676 words.
+- Added: hybrid bonding, ungated. Not yet tested.
+- Order fixed: "wafer fab equipment" now comes before "wafers," so the whole phrase can match.
+- Gap left open: chip test equipment makers (TER, ATEYY, FORM, AEHR) may match little. Checked in the final test.
+
+Still to do, in order: Networking, Cooling, Power, Electrical Equipment and Data Center Buildout, then the digital searches as one combined set.
 - Notes so far:
-  - Wafers: "TSMC" and "Amkor" are company names, so they come out. Sole-source and single-source are generic enough that they probably add little, and maybe leading-edge.
   - Networking: copper is generic enough that it probably adds little.
   - Power: energy storage may be very relevant for a power company.
 
@@ -152,6 +163,7 @@ Still to do, in order: Wafers, Networking, Cooling, Power, Electrical Equipment 
   - The ten from the earlier tests, so results can be compared: VRT, CLS, SANM, TSM, MU, AMD, CEG (physical); KVYO, OKTA, NOW (digital). Proposed, not yet approved.
   - GOOG: to see how a hyperscaler fares now that its own name is a context term.
   - DELL: to see whether gated "servers" bloats a server maker's file.
+  - One chip test equipment maker (TER, ATEYY, FORM or AEHR), for the Wafers gap.
 - What to check: whether the files are manageable (about the size of a news file, 1,100 to 2,600 words, or much larger), where any bloat comes from, and whether each file still establishes the role.
 
 **Still being worked out**
