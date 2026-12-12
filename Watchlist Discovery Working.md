@@ -81,7 +81,8 @@ The question: is the company doing anything notable in AI? The companies that pa
   - Business and Segments added little except at CLS, and mostly repeated customer concentration.
   - AI Investments roughly doubled the text, mostly with growth information (capex) and noise. It belongs at the growth step.
 - Digital: all the digital searches are run together for every digital company, kept segmented so each passage shows which search found it.
-- Physical companies: for now, they seem to need only their own sub-sectors' searches. Not decided.
+- Physical companies run only their own sub-sectors' searches. Running every physical search on VRT and CLS added noise and found no new sub-sectors.
+- Companies in both physical and digital sub-sectors (GOOG, MSFT, AMZN, NVDA, CBRS) run all the digital searches plus their own physical ones.
 - One window for every search: 250, unless there is a good reason for a different one. That is the value in the script's search list; the script halves it, so it keeps about 125 characters either side of a match, then widens to whole sentences.
 - Company names are never search terms.
 - Product names: cut in Processors. The lean is to cut them elsewhere too, unless there is a reason to keep one.
@@ -274,8 +275,6 @@ Tested on NOW and CRWD (approved test, all five digital searches, latest 10-K an
 - What to check: whether the files are manageable (about the size of a news file, 1,100 to 2,600 words, or much larger), where any bloat comes from, and whether each file still establishes the role.
 
 **Still being worked out**
-- Whether physical companies run more than their own sub-sectors' searches.
-- Whether companies in both physical and digital sub-sectors (GOOG, MSFT, AMZN, NVDA, CBRS) run all the digital searches plus their own physical ones.
 - Whether to filter out sentences with words like fraud, attack or threat. Filtering on words like "may" does not work.
 - How news is used alongside the filings.
 - Whether the filing passages and news go into one file per company, or stay separate.
