@@ -196,9 +196,23 @@ natural gas|gas turbines?|behind-the-meter|on-site (power|generation)|grid (conn
   - Newly kept, the deals that define the role: the Microsoft PPA to restart Crane, the Meta PPA for Clinton, the Google 20-year PPA ($4.3 billion, about 890 MW) and the 2,700 MW load-following agreement, the Amazon 690 MW PPA, co-location capital spending, and the data center growth paragraph. These come through because of the PPA terms and the new context terms (Microsoft, Meta, Google, Amazon, co-location, large load).
   - New noise, small: the "co-locat" context term also passes non-data center co-location (a solar and battery project contracted with PG&E), and a few nuclear passages near co-location wording (fuel supply, tax credits).
 
-Still to do, in order: Cooling, Power, Electrical Equipment and Data Center Buildout, then the digital searches as one combined set.
-- Notes so far:
-  - Power: energy storage may be very relevant for a power company.
+Electrical (agreed). Merges Electrical Equipment and Data Center Buildout into one search, run for electrical companies. Window 250:
+```
+power transformers?|distribution transformers?|solid[- ]state transformers?|\bswitchgear\b|switchboards?|circuit breakers?|modular substations?|\bHVDC\b|power distribution|\bbusways?\b|\bbusbars?\b|\bPDUs?\b|uninterruptible power|backup power|power conversion|power delivery|rectifiers?|DC-DC|\b800 ?V\b|electrical (equipment|infrastructure|contractors?)|prefabricated (electrical|power)|(backup|standby) generators?|data ?cent(er|re)s?[^.]{0,60}(electrical|power distribution|power systems?)|(electrical|power distribution|power systems?)[^.]{0,60}data ?cent(er|re)s?|data ?cent(er|re) (construction|capacity|buildout|build-out|development)|powered shell|colocation
+```
+- Gated: power transformers, distribution transformers, solid-state transformers, switchgear, switchboards, circuit breakers, modular substations, HVDC, power distribution, busways, busbars, uninterruptible power, backup power, power conversion, power delivery, rectifiers, DC-DC, 800 V, electrical equipment, electrical infrastructure, electrical contractors, prefabricated electrical or power, backup or standby generators. These products are also sold to utilities, factories, homes, aircraft and vehicles.
+- Ungated: PDUs, the two patterns that already require "data center" nearby, data center construction, capacity, buildout or development, powered shell, colocation.
+- Cut: Buildout's delay and permit terms (delays, time to power, permits, capacity coming online, bought but not deployed, deployment delays). They describe buildout risk, a growth question, and matched customers' risk factors at CLS.
+- Added: power delivery, gated, for VICR and AEIS. Not yet tested.
+- VRT (earlier test): Electrical Equipment 624 words and Buildout 306, all relevant.
+- Tested on ETN (approved test, latest 10-K and 10-Q; today's two searches against the merged one): 2,010 words before, 1,236 after.
+  - All 14 dropped matches were correct drops: revenue recognition, eMobility and vehicle power distribution, a Chinese transformer joint venture, and the acquisition accounting for Resilient (its data center purpose is kept in another passage).
+  - The after file shows the role: strength in data center end markets drove organic growth, and acquisitions aimed at data centers (Fibrebond for hyperscale modular power, Boyd Thermal for liquid cooling "from the chip to the grid", NordicEPOD, Resilient's solid-state transformers for data centers).
+  - Eaton's filings say "data center," not "AI."
+  - Remaining noise: segment descriptions and a "megatrends" paragraph, repeated across the 10-K and 10-Q.
+- Contractors (EME, FIX, IESC, MYRG, PWR) are untested. One goes in the final test.
+
+Still to do: the digital searches (Models and Inference, Runtime, Trust, Tools, Data), as one combined set run for every digital company.
 
 **Final test (to be proposed in full and approved before it runs)**
 - One before-and-after test, once every sub-sector is decided: today's searches against the agreed searches, on the same companies.
@@ -208,6 +222,7 @@ Still to do, in order: Cooling, Power, Electrical Equipment and Data Center Buil
   - GOOG: to see how a hyperscaler fares now that its own name is a context term.
   - DELL: to see whether gated "servers" bloats a server maker's file.
   - One chip test equipment maker (TER, ATEYY, FORM or AEHR), for the Wafers gap.
+  - One electrical contractor (EME), since none has been tested.
 - What to check: whether the files are manageable (about the size of a news file, 1,100 to 2,600 words, or much larger), where any bloat comes from, and whether each file still establishes the role.
 
 **Still being worked out**
