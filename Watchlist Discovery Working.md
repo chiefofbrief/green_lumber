@@ -126,11 +126,23 @@ Racks (agreed). Window 250:
 - Added: servers and racks, both gated. Today's search is too narrow for server makers; SANM matched only "rack-scale."
 - Cut: "rack integration," which the `rack (… integration …)` term already matches.
 
-Still to do, in order: Memory, Wafers, Networking, Cooling, Power, Electrical Equipment and Data Center Buildout, then the digital searches as one combined set.
+Memory (agreed). Window 250:
+```
+\bHBM\d*E?\b|high[- ]bandwidth memory|\bDRAM\b|\bNAND\b|\b(LP)?DDR\d\b|\bSSDs?\b|\bflash\b|hard disk drives?|\bHDDs?\b|\bCXL\b|KV cache|memory bandwidth
+```
+- Gated: DRAM, NAND, DDR, SSDs, flash, hard disk drives, HDDs.
+- HBM, high-bandwidth memory, CXL, KV cache and memory bandwidth stay ungated. They are data center terms, so a gate would only drop relevant text. At MU, HBM established the role after the gate dropped the DRAM and NAND revenue table.
+- Cut:
+  - The two shortage and pricing patterns. They describe supply and prices, not what the company makes. They added 603 and 290 words at MU.
+  - "context memory." A recent, product-style phrase that matched nothing at MU. KV cache covers the idea.
+- Changed: "flash storage" became gated "flash," to catch "all-flash" storage companies. Not yet tested.
+- Added: gated hard disk drives and HDDs, for STX and WDC. This goes beyond the tiers in `AI Sub-Sectors.md`. Not yet tested.
+- Bloat: DRAM, HBM and NAND are core terms for memory makers, so MU's file will stay large. We accept that.
+
+Still to do, in order: Wafers, Networking, Cooling, Power, Electrical Equipment and Data Center Buildout, then the digital searches as one combined set.
 - Notes so far:
   - Wafers: "TSMC" and "Amkor" are company names, so they come out. Sole-source and single-source are generic enough that they probably add little, and maybe leading-edge.
   - Networking: copper is generic enough that it probably adds little.
-  - Memory: all the terms are relevant, so we may have to live with the bloat.
   - Power: energy storage may be very relevant for a power company.
 
 **Final test (to be proposed in full and approved before it runs)**
