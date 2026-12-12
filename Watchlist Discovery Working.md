@@ -108,10 +108,9 @@ The question: is the company doing anything notable in AI? The companies that pa
 
 **Sub-sector searches**
 
-Processors (agreed). One merged search, window 250:
-```
-\bTPUs?\b|\bXPUs?\b|custom silicon|accelerators?|accelerated comput|AI (chips?|processors?|silicon)|\bGPUs?\b|\bchips?\b|\bASICs?\b|\bCPUs?\b|\bNPUs?\b|\bFPGAs?\b
-```
+The final patterns, gate patterns, context regex and run rules are in `Watchlist Discovery Searches.md`. This section keeps only the decisions and test results.
+
+Processors (agreed). One merged search, window 250.
 - Gated: GPUs, chips, ASICs, CPUs, NPUs, FPGAs.
 - Accelerated computing is no longer gated.
 - Cut: product and software names (Blackwell, Rubin, Trainium, CUDA, ROCm, Xeon, EPYC, Graviton), Arm-based, semiconductors, racks, rack-scale, AI servers, silicon on its own, merchant silicon, mixed fleets, and the redundant CPU terms (server CPUs, agentic CPU, CPU-to-GPU).
@@ -119,18 +118,12 @@ Processors (agreed). One merged search, window 250:
   - Racks and rack-scale added 1,039 words at AMD, all Helios rack-scale risk factors. AMD is in racks, so the Racks search covers them.
 - Replaces today's two searches, Processors (Accelerators) and Processors (CPUs).
 
-Racks (agreed). Window 250:
-```
-\bAI servers?\b|rack[- ]scale|rack[- ]level|\brack (servers?|systems?|integration|solutions?)\b|integrated rack|full[- ]rack|hyperscale (servers?|infrastructure)|(server|network|data ?cent(er|re)|rack)s? enclosures?|\bservers?\b|\bracks?\b
-```
+Racks (agreed). Window 250.
 - Gated: servers, racks.
 - Added: servers and racks, both gated. Today's search is too narrow for server makers; SANM matched only "rack-scale."
 - Cut: "rack integration," which the `rack (… integration …)` term already matches.
 
-Memory (agreed). Window 250:
-```
-\bHBM\d*E?\b|high[- ]bandwidth memory|\bDRAM\b|\bNAND\b|\b(LP)?DDR\d\b|\bSSDs?\b|\bflash\b|hard disk drives?|\bHDDs?\b|\bCXL\b|KV cache|memory bandwidth
-```
+Memory (agreed). Window 250.
 - Gated: DRAM, NAND, DDR, SSDs, flash, hard disk drives, HDDs.
 - HBM, high-bandwidth memory, CXL, KV cache and memory bandwidth stay ungated. They are data center terms, so a gate would only drop relevant text. At MU, HBM established the role after the gate dropped the DRAM and NAND revenue table.
 - Cut:
@@ -140,10 +133,7 @@ Memory (agreed). Window 250:
 - Added: gated hard disk drives and HDDs, for STX and WDC. This goes beyond the tiers in `AI Sub-Sectors.md`. Not yet tested.
 - Bloat: DRAM, HBM and NAND are core terms for memory makers, so MU's file will stay large. We accept that.
 
-Wafers and Advanced Packaging (agreed). Window 250:
-```
-wafer fab equipment|\bWFE\b|\bwafers?\b|foundr(y|ies)|advanced packaging|2\.5D|3D packaging|hybrid bonding|leading[- ]edge|lithography|\bEUV\b
-```
+Wafers and Advanced Packaging (agreed). Window 250.
 - Gated: wafer fab equipment, WFE, wafers, foundry, foundries, advanced packaging, leading-edge, lithography, EUV. These are broad terms that name these companies' core business.
 - Ungated: 2.5D, 3D packaging, hybrid bonding.
 - Cut: TSMC and Amkor (company names), CoWoS (product name), sole-source and single-source (supply risk, not the role).
@@ -152,10 +142,7 @@ wafer fab equipment|\bWFE\b|\bwafers?\b|foundr(y|ies)|advanced packaging|2\.5D|3
 - Order fixed: "wafer fab equipment" now comes before "wafers," so the whole phrase can match.
 - Gap left open: chip test equipment makers (TER, ATEYY, FORM, AEHR) may match little. Checked in the final test.
 
-Networking (agreed). Window 250 (was 400):
-```
-optical|transceivers?|co-packaged|\bCPO\b|silicon photonics|\blasers?\b|InfiniBand|Ethernet|UALink|\bAECs?\b|active electrical cables?|\bcopper\b|pluggables?|scale[- ](up|out|across)|\b(400|800)G\b|1\.6T|1\.6 terabit|data center interconnect|AI networking|switch(es|ing)? (chips?|silicon)|\bNICs?\b|\bDPUs?\b|retimers?
-```
+Networking (agreed). Window 250 (was 400).
 - Gated: optical, Ethernet, transceivers, lasers, copper, scale-up, scale-out, scale-across, NICs.
 - Copper is gated, not cut. `AI Sub-Sectors.md` names copper cabling and connectors as a company group (APH, CRDO). The noise seen, VRT's copper hedging, has no AI context, so the gate drops it.
 - Scale-up, scale-out and scale-across are gated rather than tightened, to keep out "scale up production."
@@ -168,10 +155,7 @@ optical|transceivers?|co-packaged|\bCPO\b|silicon photonics|\blasers?\b|InfiniBa
   - Remaining noise: the 10-K's list of defined terms, segment location lists, and a few passages repeated across the 10-K and 10-Q.
 - AMD's earlier numbers: NICs 1,387 words, DPUs 1,290. No switch company has been tested.
 
-Cooling (agreed). Window 250:
-```
-liquid[- ]cool(ing|ed)|air[- ]cool(ing|ed)|coolants?|cold plates?|\bCDUs?\b|direct-to-chip|immersion cooling|heat rejection|thermal management|rack density|power density|chillers?|air handl(ers?|ing units?)|data ?cent(er|re)s? (cooling|thermal|HVAC)
-```
+Cooling (agreed). Window 250.
 - Gated: liquid cooling, air cooling, coolants, heat rejection, thermal management, power density, chillers, air handlers. These are also used for buildings, vehicles, batteries and power electronics.
 - Ungated: cold plates, CDUs, direct-to-chip, immersion cooling, rack density, and data center cooling, thermal or HVAC.
 - Added: chillers and air handlers, gated. `AI Sub-Sectors.md` names them as air cooling products. The script had dropped them because they flood those companies' filings; the gate replaces that.
@@ -183,10 +167,7 @@ liquid[- ]cool(ing|ed)|air[- ]cool(ing|ed)|coolants?|cold plates?|\bCDUs?\b|dire
   - The new search dropped nothing. It added the product list through gated chillers and air handlers.
 - Added after the TT test: `data ?cent(er|re)s? (cooling|thermal|HVAC)`, ungated. It catches "turnkey data center cooling solutions" (Stellar Energy at TT), which the search missed.
 
-Power (agreed). Window 250:
-```
-natural gas|gas turbines?|behind-the-meter|on-site (power|generation)|grid (connection|interconnection)|power (constraint|availability|infrastructure|shortage)|megawatts?|gigawatts?|\bGW\b|nuclear|geothermal|energy storage|\bsolar\b|batter(y|ies)|fuel cells?|power purchase agreements?|\bPPAs?\b
-```
+Power (agreed). Window 250.
 - Gated: natural gas, gas turbines, grid connection, grid interconnection, megawatts, gigawatts, GW, nuclear, geothermal, energy storage, solar, batteries, fuel cells, power purchase agreements, PPAs.
 - Ungated: behind-the-meter, on-site power or generation, power constraint, availability, infrastructure or shortage.
 - Energy storage is gated, not cut: it may be very relevant for a power company.
@@ -197,10 +178,7 @@ natural gas|gas turbines?|behind-the-meter|on-site (power|generation)|grid (conn
   - Newly kept, the deals that define the role: the Microsoft PPA to restart Crane, the Meta PPA for Clinton, the Google 20-year PPA ($4.3 billion, about 890 MW) and the 2,700 MW load-following agreement, the Amazon 690 MW PPA, co-location capital spending, and the data center growth paragraph. These come through because of the PPA terms and the new context terms (Microsoft, Meta, Google, Amazon, co-location, large load).
   - New noise, small: the "co-locat" context term also passes non-data center co-location (a solar and battery project contracted with PG&E), and a few nuclear passages near co-location wording (fuel supply, tax credits).
 
-Electrical (agreed). Merges Electrical Equipment and Data Center Buildout into one search, run for electrical companies. Window 250:
-```
-power transformers?|distribution transformers?|solid[- ]state transformers?|\bswitchgear\b|switchboards?|circuit breakers?|modular substations?|\bHVDC\b|power distribution|\bbusways?\b|\bbusbars?\b|\bPDUs?\b|uninterruptible power|backup power|power conversion|power delivery|rectifiers?|DC-DC|\b800 ?V\b|electrical (equipment|infrastructure|contractors?)|prefabricated (electrical|power)|(backup|standby) generators?|data ?cent(er|re)s?[^.]{0,60}(electrical|power distribution|power systems?)|(electrical|power distribution|power systems?)[^.]{0,60}data ?cent(er|re)s?|data ?cent(er|re) (construction|capacity|buildout|build-out|development)|powered shell|colocation
-```
+Electrical (agreed). Merges Electrical Equipment and Data Center Buildout into one search, run for electrical companies. Window 250.
 - Gated: power transformers, distribution transformers, solid-state transformers, switchgear, switchboards, circuit breakers, modular substations, HVDC, power distribution, busways, busbars, uninterruptible power, backup power, power conversion, power delivery, rectifiers, DC-DC, 800 V, electrical equipment, electrical infrastructure, electrical contractors, prefabricated electrical or power, backup or standby generators. These products are also sold to utilities, factories, homes, aircraft and vehicles.
 - Ungated: PDUs, the two patterns that already require "data center" nearby, data center construction, capacity, buildout or development, powered shell, colocation.
 - Cut: Buildout's delay and permit terms (delays, time to power, permits, capacity coming online, bought but not deployed, deployment delays). They describe buildout risk, a growth question, and matched customers' risk factors at CLS.
@@ -215,42 +193,27 @@ power transformers?|distribution transformers?|solid[- ]state transformers?|\bsw
 
 Digital searches (agreed; final after the NOW and CRWD test). All five run for every digital company, each passage labeled with its search. Window 250 for all five (three were 150).
 
-Models and Inference:
-```
-\binference\b|\bLLMs?\b|large language models?|foundation models?|AI-native|\btokens?\b.{0,60}(cost|price|pricing|usage)|usage-based pricing|consumption-based pricing|fine-tun(ed|ing)
-```
+**Models and Inference**
 - Gated: usage-based pricing, consumption-based pricing (standard at many software companies, AI or not).
 - Cut: quantization (rarely in filings; matched nothing).
 
-Runtime:
-```
-agentic|\bagents?\b.{0,80}(\bAI\b|LLM|autonomous)|(\bAI\b|LLM|autonomous).{0,80}\bagents?\b|runtime|orchestration|(agent|model) harness|stateful|agent memory|\bGPUs?\b|(model|inference) rout(ing|ers?)
-```
+**Runtime**
 - Gated: runtime, orchestration, stateful, GPUs.
 - "model" and "software" dropped from the agent patterns, so insurance, sales and transfer agents and "business model" don't match.
 - Cut: `harness.{0,40}(agent|model)` ("harness" is usually a verb) and sandbox ("AI regulatory sandboxes" pass any gate). "Agent harness" and "model harness" stay.
 - Added: GPUs, gated, for cloud companies (DOCN, NET, NTNX, KC), and model or inference routing, ungated. Not yet tested.
 
-Trust:
-```
-non-human identity|machine identity|privileged access|prompt injection|guardrails|(governance|observability).{0,100}(\bAI\b|agents?)|(\bAI\b|agents?).{0,100}(governance|observability)|secrets management|AI security|secur(e|ing) AI
-```
+**Trust**
 - Gated: privileged access (in every company's security risk factors), guardrails.
 - "model" dropped from the governance and observability patterns ("governance model," "business model").
 - Added: AI security, securing AI.
 
-Tools:
-```
-\bMCP\b|model context protocol|\bA2A\b|agent-to-agent|x402|NLWeb|WebMCP|universal commerce protocol|agent gateways?|agentic commerce|API management|integration platform
-```
+**Tools**
 - Gated: API management, integration platform.
 - Protocol names stay: they are open standards, not products.
 - Added: WebMCP and universal commerce protocol (spelled out; "UCP" is also a letter-of-credit rule).
 
-Data:
-```
-proprietary (data|datasets?|models?)|training data|domain-specific|system of record|AI-(powered|enabled)|embedded AI|data readiness|proprietary.{0,60}(\bAI\b|machine learning|\bLLMs?\b)|vector databases?|knowledge graphs?|data licensing|licens(e|ing) (of )?(our |its )?data|retrieval[- ]augmented|\bRAG\b
-```
+**Data**
 - Gated: domain-specific, system of record.
 - Cut: "proprietary algorithms" and the intellectual property ↔ AI patterns (mostly risk factors on who owns AI output). "Proprietary … AI" stays.
 - AI-powered and AI-enabled stay, though they are the biggest digital source: for companies without agent products they may be the only signal.
@@ -261,41 +224,6 @@ Tested on NOW and CRWD (approved test, all five digital searches, latest 10-K an
 - CRWD: real drops were non-AI runtime security (Seraphic, runtime protection), a partner list and intellectual property risk factors. Other "drops" were the same sentences kept through a different term. Newly kept through "AI security": the AI Security Cloud, AI red-teaming services, and the Dreadnode acquisition. Also kept: Charlotte AI, AI Detection and Response, and the Fiddler Labs acquisition. Noise: about a fifth of the file, AI risk factors (EU AI Act, intellectual property), repeated in the 10-K and 10-Q.
 - The gated GPUs and routing terms were not exercised. A cloud company (DOCN) goes in the final test.
 - Verdict: keep all five searches exactly as tested. The cuts removed only noise, "AI security" recovered CRWD's core role, and the growth is the agreed window. The remaining noise is AI risk-factor text, which no term change can separate from product text.
-
-**Exact gate patterns and context regex**
-
-How the gate works (unchanged from `watchlist_filings.py`): a match counts only if the matched text, as a whole, fits the search's gate pattern and the context regex appears within about two sentences either side (the code looks back and forward over three ". " boundaries). Matches that don't fit the gate pattern always count.
-
-Context regex, used by every gate:
-```
-\bAI\b|artificial intelligence|data ?cent(er|re)s?|hyperscal|cloud (service )?providers?|generative|\binference\b|large language|\bLLMs?\b|machine learning|\bHPC\b|high[- ]performance comput|agentic|AI agents?|neural|model training|co-locat|large loads?|OpenAI|Anthropic|Microsoft|\bMeta\b|Google|Amazon
-```
-
-Gate patterns, one per search:
-```
-Processors:            \bGPUs?\b|\bchips?\b|\bASICs?\b|\bCPUs?\b|\bNPUs?\b|\bFPGAs?\b
-Racks:                 \bservers?\b|\bracks?\b
-Memory:                \bDRAM\b|\bNAND\b|\b(LP)?DDR\d\b|\bSSDs?\b|\bflash\b|hard disk drives?|\bHDDs?\b
-Wafers:                wafer fab equipment|\bWFE\b|\bwafers?\b|foundr(y|ies)|advanced packaging|leading[- ]edge|lithography|\bEUV\b
-Networking:            optical|transceivers?|\blasers?\b|Ethernet|\bcopper\b|scale[- ](up|out|across)|\bNICs?\b
-Cooling:               liquid[- ]cool(ing|ed)|air[- ]cool(ing|ed)|coolants?|heat rejection|thermal management|power density|chillers?|air handl(ers?|ing units?)
-Power:                 natural gas|gas turbines?|grid (connection|interconnection)|megawatts?|gigawatts?|\bGW\b|nuclear|geothermal|energy storage|\bsolar\b|batter(y|ies)|fuel cells?|power purchase agreements?|\bPPAs?\b
-Electrical:            power transformers?|distribution transformers?|solid[- ]state transformers?|\bswitchgear\b|switchboards?|circuit breakers?|modular substations?|\bHVDC\b|power distribution|\bbusways?\b|\bbusbars?\b|uninterruptible power|backup power|power conversion|power delivery|rectifiers?|DC-DC|\b800 ?V\b|electrical (equipment|infrastructure|contractors?)|prefabricated (electrical|power)|(backup|standby) generators?
-Models and Inference:  usage-based pricing|consumption-based pricing
-Runtime:               runtime|orchestration|stateful|\bGPUs?\b
-Trust:                 privileged access|guardrails
-Tools:                 API management|integration platform
-Data:                  domain-specific|system of record
-```
-- The Networking, Cooling, Power, Electrical and digital gate patterns are the ones the tests ran. The Processors, Racks, Memory and Wafers patterns are written from the agreed gated-term lists and are first exercised in the final test.
-
-**Which searches each company runs**
-- Physical companies: their own sub-sectors' searches only.
-- Digital companies: all five digital searches.
-- Companies in both: all five digital searches plus their own physical ones.
-- Sub-sector to search: processors → Processors; racks → Racks; memory → Memory; wafers → Wafers; networking → Networking; cooling → Cooling; power → Power; electrical → Electrical; runtime, trust, tools, data → the five digital searches.
-- Window 250 for every search (the script halves it, then widens to whole sentences). CAP and SNAP stay as in `watchlist_filings.py`.
-- None of the five searches every company gets today (Business and Segments, Customer Concentration, Shortage/Pricing/Backlog, AI Investments, Customer Deposits).
 
 **Final test (documented; runs only when the user says so)**
 - Purpose: test what hasn't been tested yet. Processors, Racks, Memory and Wafers changed but were never tested. Open gaps: chip testers, contractors, server makers, hyperscalers, gated GPUs and routing.
@@ -310,7 +238,7 @@ Data:                  domain-specific|system of record
   - KVYO (data, tools): all five digital searches. Before and after for a known company.
   - GOOG (data, processors, runtime, tools, trust): all five digital searches plus Processors. Checks whether "Google" as a context term lets every gated term through.
 - Before: today's searches for each company's own sub-sectors, exactly as `watchlist_filings.py` defines them (today's patterns, windows, gates and context), without the five searches every company gets today. Today's mapping: processors → Processors (Accelerators) and Processors (CPUs); racks → Racks and Servers; electrical → Electrical Equipment and Data Center Buildout; runtime → Models and Inference and Runtime; the rest one-to-one.
-- After: the agreed searches above, under the agreed rules, with the agreed context regex and gate patterns, window 250.
+- After: the searches, gates, context regex and rules in `Watchlist Discovery Searches.md`.
 - Filings: each company's latest annual filing and, for US filers, latest 10-Q, fetched with `fetch_texts()` in `watchlist_filings.py`, unchanged. TSM, MU, AMD and KVYO are cached in the scratchpad (`airole/txt/`); DELL, TER, EME, DOCN and GOOG are new fetches. TSM files a 20-F only.
 - Method: as in the earlier tests. Import `watchlist_filings.py` (with `PYTHONDONTWRITEBYTECODE=1`), set its `S`, `GATED` and `CONTEXT` in memory only, and call its own `passages()`. Never edit the file. Delete any `__pycache__` left in the repo.
 - Output, per company:
