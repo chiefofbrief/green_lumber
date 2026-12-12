@@ -151,9 +151,20 @@ wafer fab equipment|\bWFE\b|\bwafers?\b|foundr(y|ies)|advanced packaging|2\.5D|3
 - Order fixed: "wafer fab equipment" now comes before "wafers," so the whole phrase can match.
 - Gap left open: chip test equipment makers (TER, ATEYY, FORM, AEHR) may match little. Checked in the final test.
 
-Still to do, in order: Networking, Cooling, Power, Electrical Equipment and Data Center Buildout, then the digital searches as one combined set.
+Networking (agreed). Window 250 (was 400):
+```
+optical|transceivers?|co-packaged|\bCPO\b|silicon photonics|\blasers?\b|InfiniBand|Ethernet|UALink|\bAECs?\b|active electrical cables?|\bcopper\b|pluggables?|scale[- ](up|out|across)|\b(400|800)G\b|1\.6T|1\.6 terabit|data center interconnect|AI networking|switch(es|ing)? (chips?|silicon)|\bNICs?\b|\bDPUs?\b|retimers?
+```
+- Gated: optical, Ethernet, transceivers, lasers, copper, scale-up, scale-out, scale-across, NICs.
+- Copper is gated, not cut. `AI Sub-Sectors.md` names copper cabling and connectors as a company group (APH, CRDO). The noise seen, VRT's copper hedging, has no AI context, so the gate drops it.
+- Scale-up, scale-out and scale-across are gated rather than tightened, to keep out "scale up production."
+- Cut: NVLink (NVIDIA's product name). UALink stays, as an open standard.
+- Added: "active electrical cables" (CRDO) and retimers (ALAB), ungated. Not yet tested.
+- DSPs stay out: they flood the filings of the companies that make them.
+- Evidence so far is AMD only (NICs 1,387 words, DPUs 1,290). No optical or switch company has been tested.
+
+Still to do, in order: Cooling, Power, Electrical Equipment and Data Center Buildout, then the digital searches as one combined set.
 - Notes so far:
-  - Networking: copper is generic enough that it probably adds little.
   - Power: energy storage may be very relevant for a power company.
 
 **Final test (to be proposed in full and approved before it runs)**
@@ -164,6 +175,7 @@ Still to do, in order: Networking, Cooling, Power, Electrical Equipment and Data
   - GOOG: to see how a hyperscaler fares now that its own name is a context term.
   - DELL: to see whether gated "servers" bloats a server maker's file.
   - One chip test equipment maker (TER, ATEYY, FORM or AEHR), for the Wafers gap.
+  - One optical company (COHR or LITE), since no optical company has been tested for Networking.
 - What to check: whether the files are manageable (about the size of a news file, 1,100 to 2,600 words, or much larger), where any bloat comes from, and whether each file still establishes the role.
 
 **Still being worked out**
