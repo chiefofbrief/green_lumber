@@ -71,8 +71,8 @@ The question: is the company doing anything notable in AI? The companies that pa
 - Any company listed on a US exchange that has SEC filings must have them fetched, or at least be flagged to come back to.
 - The leverage is in the searches. Start from the searches the watchlist already has in `watchlist_filings.py`, and find the minimum set needed to establish the AI role:
   - what the company makes and what services it provides;
+  - how much money it makes from them;
   - how that lines up with the AI sub-sectors.
-- Revenue is not needed to define the role. Companies rarely disclose AI revenue.
 - Not needed for the AI role: backlog, customer concentration, named customers, and similar detail.
 
 **Searches: agreed so far**
@@ -80,19 +80,24 @@ The question: is the company doing anything notable in AI? The companies that pa
 - Dropped for the AI role: Customer Concentration, Shortage/Pricing/Backlog, Customer Deposits, Business and Segments, AI Investments.
   - Business and Segments added little except at CLS, and mostly repeated customer concentration.
   - AI Investments roughly doubled the text, mostly with growth information (capex) and noise. It belongs at the growth step.
-- Digital companies run all four digital searches (runtime, trust, tools, data). Each passage keeps the label of the search that found it.
-- Physical companies run their own sub-sectors' searches. Whether they should run more is still open.
+- Digital: all the digital searches are run together for every digital company, kept segmented so each passage shows which search found it.
+- Physical companies: for now, they seem to need only their own sub-sectors' searches. Not decided.
 - One window for every search: 250 characters either side, unless there is a good reason for a different one.
 - Company names are never search terms.
-- Product names are cut.
-- No general search for now.
+- Product names: cut in Processors. The lean is to cut them elsewhere too, unless there is a reason to keep one.
+- The goal for each sub-sector: the leanest set of terms that shows what the company does, makes and sells in AI. Existing terms are context, not an anchor. Terms can be cut, refined, added or gated.
+- A general search for every company: my recommendation was to skip it for now and revisit after the sub-sectors. Not decided.
 - We go sub-sector by sub-sector, and test all the changes together at the end.
 
 **Gate**
 - A gated term only counts if a context term appears within about two sentences either side.
 - Context terms: today's list, plus the additions agreed.
-  - Today's list: AI, artificial intelligence, data center(s), hyperscal-, cloud (service) provider(s), generative, inference, large language, LLM(s), machine learning.
-  - Added: HPC, high-performance computing, agentic, AI agent(s), neural, model training, co-location, large load, OpenAI, Anthropic, Microsoft, Meta, Google, Amazon.
+  - Today's list, from `watchlist_filings.py`:
+    ```
+    \bAI\b|artificial intelligence|data ?cent(er|re)s?|hyperscal|cloud (service )?providers?|generative|\binference\b|large language|\bLLMs?\b|machine learning
+    ```
+  - Added: HPC, high-performance computing, agentic, AI agents, neural, model training, co-location (`co-locat`), large load, OpenAI, Anthropic, Microsoft, Meta, Google, Amazon.
+  - The names never pull in text on their own. They only let a gated term count.
 - "Accelerated computing" is not a context term, because it would pass its own gate. It is ungated instead.
 - No rule to exclude a company's own name from the context terms.
 - Known gate misses from testing:
@@ -107,9 +112,11 @@ Processors (agreed). One merged search, window 250:
 \bTPUs?\b|\bXPUs?\b|custom silicon|accelerators?|accelerated comput|AI (chips?|processors?|silicon)|\bGPUs?\b|\bchips?\b|\bASICs?\b|\bCPUs?\b|\bNPUs?\b|\bFPGAs?\b
 ```
 - Gated: GPUs, chips, ASICs, CPUs, NPUs, FPGAs.
-- Cut: Blackwell, Rubin, Trainium, CUDA, ROCm, Xeon, EPYC, Graviton, Arm-based, semiconductors, racks, rack-scale, AI servers, silicon on its own, merchant silicon, mixed fleets, server CPUs, agentic CPU, CPU-to-GPU.
-  - Semiconductors added only noise at AMD.
-  - Racks and rack-scale are covered by the Racks search.
+- Accelerated computing is no longer gated.
+- Cut: product and software names (Blackwell, Rubin, Trainium, CUDA, ROCm, Xeon, EPYC, Graviton), Arm-based, semiconductors, racks, rack-scale, AI servers, silicon on its own, merchant silicon, mixed fleets, and the redundant CPU terms (server CPUs, agentic CPU, CPU-to-GPU).
+  - Semiconductors added 686 words at AMD, all noise.
+  - Racks and rack-scale added 1,039 words at AMD, all Helios rack-scale risk factors. AMD is in racks, so the Racks search covers them.
+- Replaces today's two searches, Processors (Accelerators) and Processors (CPUs).
 
 Racks (agreed). Window 250:
 ```
@@ -120,16 +127,20 @@ Racks (agreed). Window 250:
 - Cut: "rack integration," which the `rack (… integration …)` term already matches.
 
 Still to do, in order: Memory, Wafers, Networking, Cooling, Power, Electrical Equipment and Data Center Buildout, then the digital searches as one combined set.
-- Wafers: "TSMC" and "Amkor" come out, since company names are never search terms. Copper, sole-source and single-source are probably low value, and maybe leading-edge.
-- Memory: all the terms are relevant, so we may have to live with the bloat.
+- Notes so far:
+  - Wafers: "TSMC" and "Amkor" are company names, so they come out. Sole-source and single-source are generic enough that they probably add little, and maybe leading-edge.
+  - Networking: copper is generic enough that it probably adds little.
+  - Memory: all the terms are relevant, so we may have to live with the bloat.
+  - Power: energy storage may be very relevant for a power company.
 
 **Final test (to be proposed in full and approved before it runs)**
 - One before-and-after test, once every sub-sector is decided: today's searches against the agreed searches, on the same companies.
+- At least 3 physical and 3 digital companies, since terms are being changed.
 - Companies:
-  - Companies from the earlier tests, so results can be compared.
+  - The ten from the earlier tests, so results can be compared: VRT, CLS, SANM, TSM, MU, AMD, CEG (physical); KVYO, OKTA, NOW (digital). Proposed, not yet approved.
   - GOOG: to see how a hyperscaler fares now that its own name is a context term.
   - DELL: to see whether gated "servers" bloats a server maker's file.
-- What to check: file sizes, what the gate drops and keeps, and whether each file still establishes the role.
+- What to check: whether the files are manageable (about the size of a news file, 1,100 to 2,600 words, or much larger), where any bloat comes from, and whether each file still establishes the role.
 
 **Still being worked out**
 - Whether physical companies run more than their own sub-sectors' searches.
