@@ -297,7 +297,7 @@ Data:                  domain-specific|system of record
 - Window 250 for every search (the script halves it, then widens to whole sentences). CAP and SNAP stay as in `watchlist_filings.py`.
 - None of the five searches every company gets today (Business and Segments, Customer Concentration, Shortage/Pricing/Backlog, AI Investments, Customer Deposits).
 
-**Final test (agreed in full; run when the user says so)**
+**Final test (documented; runs only when the user says so)**
 - Purpose: test what hasn't been tested yet. Processors, Racks, Memory and Wafers changed but were never tested. Open gaps: chip testers, contractors, server makers, hyperscalers, gated GPUs and routing.
 - Companies (9), with sub-sectors from `Watchlist.md` and the searches each runs after the change:
   - TSM (wafers): Wafers. Checks that cutting "TSMC" and the new gates remove the bloat (15,676 words before).
