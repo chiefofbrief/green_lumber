@@ -82,7 +82,7 @@ The question: is the company doing anything notable in AI? The companies that pa
   - AI Investments roughly doubled the text, mostly with growth information (capex) and noise. It belongs at the growth step.
 - Digital: all the digital searches are run together for every digital company, kept segmented so each passage shows which search found it.
 - Physical companies: for now, they seem to need only their own sub-sectors' searches. Not decided.
-- One window for every search: 250 characters either side, unless there is a good reason for a different one.
+- One window for every search: 250, unless there is a good reason for a different one. That is the value in the script's search list; the script halves it, so it keeps about 125 characters either side of a match, then widens to whole sentences.
 - Company names are never search terms.
 - Product names: cut in Processors. The lean is to cut them elsewhere too, unless there is a reason to keep one.
 - The goal for each sub-sector: the leanest set of terms that shows what the company does, makes and sells in AI. Existing terms are context, not an anchor. Terms can be cut, refined, added or gated.
