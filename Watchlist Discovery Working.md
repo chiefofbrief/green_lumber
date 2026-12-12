@@ -161,7 +161,11 @@ optical|transceivers?|co-packaged|\bCPO\b|silicon photonics|\blasers?\b|InfiniBa
 - Cut: NVLink (NVIDIA's product name). UALink stays, as an open standard.
 - Added: "active electrical cables" (CRDO) and retimers (ALAB), ungated. Not yet tested.
 - DSPs stay out: they flood the filings of the companies that make them.
-- Evidence so far is AMD only (NICs 1,387 words, DPUs 1,290). No optical or switch company has been tested.
+- Tested on COHR (approved test, Networking search only, latest 10-K and 10-Q): 5,293 words before, 2,652 after.
+  - All 61 dropped matches were industrial, medical or scientific lasers, goodwill on the Lasers unit, supplier risk or an executive biography. The one NVLink sentence is still kept through other terms.
+  - The after file establishes the role: optical transceivers for AI data centers, co-packaged optics, optical circuit switches, the NVIDIA supply agreement, and Datacenter & Communications revenue up 43% and 79%.
+  - Remaining noise: the 10-K's list of defined terms, segment location lists, and a few passages repeated across the 10-K and 10-Q.
+- AMD's earlier numbers: NICs 1,387 words, DPUs 1,290. No switch company has been tested.
 
 Still to do, in order: Cooling, Power, Electrical Equipment and Data Center Buildout, then the digital searches as one combined set.
 - Notes so far:
@@ -175,7 +179,6 @@ Still to do, in order: Cooling, Power, Electrical Equipment and Data Center Buil
   - GOOG: to see how a hyperscaler fares now that its own name is a context term.
   - DELL: to see whether gated "servers" bloats a server maker's file.
   - One chip test equipment maker (TER, ATEYY, FORM or AEHR), for the Wafers gap.
-  - One optical company (COHR or LITE), since no optical company has been tested for Networking.
 - What to check: whether the files are manageable (about the size of a news file, 1,100 to 2,600 words, or much larger), where any bloat comes from, and whether each file still establishes the role.
 
 **Still being worked out**
