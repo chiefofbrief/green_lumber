@@ -2,7 +2,7 @@
 
 **Status: in progress. We are designing one piece at a time.**
 - Steps 1 to 3 are agreed.
-- Step 4, the AI Role, is what we are working through now.
+- Step 4, the AI Role, is what we are working through now. We are settling its searches one sub-sector at a time.
 - Everything after the AI Role is a tentative outline only. None of it is decided.
 - Nothing has been built.
 
@@ -71,12 +71,68 @@ The question: is the company doing anything notable in AI? The companies that pa
 - Any company listed on a US exchange that has SEC filings must have them fetched, or at least be flagged to come back to.
 - The leverage is in the searches. Start from the searches the watchlist already has in `watchlist_filings.py`, and find the minimum set needed to establish the AI role:
   - what the company makes and what services it provides;
-  - how much money it makes from them;
   - how that lines up with the AI sub-sectors.
+- Revenue is not needed to define the role. Companies rarely disclose AI revenue.
 - Not needed for the AI role: backlog, customer concentration, named customers, and similar detail.
 
+**Searches: agreed so far**
+- Use the sub-sector searches only.
+- Dropped for the AI role: Customer Concentration, Shortage/Pricing/Backlog, Customer Deposits, Business and Segments, AI Investments.
+  - Business and Segments added little except at CLS, and mostly repeated customer concentration.
+  - AI Investments roughly doubled the text, mostly with growth information (capex) and noise. It belongs at the growth step.
+- Digital companies run all four digital searches (runtime, trust, tools, data). Each passage keeps the label of the search that found it.
+- Physical companies run their own sub-sectors' searches. Whether they should run more is still open.
+- One window for every search: 250 characters either side, unless there is a good reason for a different one.
+- Company names are never search terms.
+- Product names are cut.
+- No general search for now.
+- We go sub-sector by sub-sector, and test all the changes together at the end.
+
+**Gate**
+- A gated term only counts if a context term appears within about two sentences either side.
+- Context terms: today's list, plus the additions agreed.
+  - Today's list: AI, artificial intelligence, data center(s), hyperscal-, cloud (service) provider(s), generative, inference, large language, LLM(s), machine learning.
+  - Added: HPC, high-performance computing, agentic, AI agent(s), neural, model training, co-location, large load, OpenAI, Anthropic, Microsoft, Meta, Google, Amazon.
+- "Accelerated computing" is not a context term, because it would pass its own gate. It is ungated instead.
+- No rule to exclude a company's own name from the context terms.
+- Known gate misses from testing:
+  - AMD: "AMD Instinct GPU purchase milestones by OpenAI." OpenAI is now a context term.
+  - CEG: the Meta Clinton deal and the Google 20-year power agreement. Meta and Google are now context terms.
+  - MU: the revenue-by-technology table (DRAM, NAND). Accepted, because HBM is ungated and establishes the role.
+
+**Sub-sector searches**
+
+Processors (agreed). One merged search, window 250:
+```
+\bTPUs?\b|\bXPUs?\b|custom silicon|accelerators?|accelerated comput|AI (chips?|processors?|silicon)|\bGPUs?\b|\bchips?\b|\bASICs?\b|\bCPUs?\b|\bNPUs?\b|\bFPGAs?\b
+```
+- Gated: GPUs, chips, ASICs, CPUs, NPUs, FPGAs.
+- Cut: Blackwell, Rubin, Trainium, CUDA, ROCm, Xeon, EPYC, Graviton, Arm-based, semiconductors, racks, rack-scale, AI servers, silicon on its own, merchant silicon, mixed fleets, server CPUs, agentic CPU, CPU-to-GPU.
+  - Semiconductors added only noise at AMD.
+  - Racks and rack-scale are covered by the Racks search.
+
+Racks (agreed). Window 250:
+```
+\bAI servers?\b|rack[- ]scale|rack[- ]level|\brack (servers?|systems?|integration|solutions?)\b|integrated rack|full[- ]rack|hyperscale (servers?|infrastructure)|(server|network|data ?cent(er|re)|rack)s? enclosures?|\bservers?\b|\bracks?\b
+```
+- Gated: servers, racks.
+- Added: servers and racks, both gated. Today's search is too narrow for server makers; SANM matched only "rack-scale."
+- Cut: "rack integration," which the `rack (… integration …)` term already matches.
+
+Still to do, in order: Memory, Wafers, Networking, Cooling, Power, Electrical Equipment and Data Center Buildout, then the digital searches as one combined set.
+- Wafers: "TSMC" and "Amkor" come out, since company names are never search terms. Copper, sole-source and single-source are probably low value, and maybe leading-edge.
+- Memory: all the terms are relevant, so we may have to live with the bloat.
+
+**Final test (to be proposed in full and approved before it runs)**
+- One before-and-after test, once every sub-sector is decided: today's searches against the agreed searches, on the same companies.
+- Companies:
+  - Companies from the earlier tests, so results can be compared.
+  - GOOG: to see how a hyperscaler fares now that its own name is a context term.
+  - DELL: to see whether gated "servers" bloats a server maker's file.
+- What to check: file sizes, what the gate drops and keeps, and whether each file still establishes the role.
+
 **Still being worked out**
-- Which of the existing searches to keep, tested on real filings.
+- Whether physical companies run more than their own sub-sectors' searches.
 - Whether to filter out sentences with words like fraud, attack or threat. Filtering on words like "may" does not work.
 - How news is used alongside the filings.
 - Whether the filing passages and news go into one file per company, or stay separate.
