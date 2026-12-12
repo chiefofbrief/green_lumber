@@ -262,17 +262,64 @@ Tested on NOW and CRWD (approved test, all five digital searches, latest 10-K an
 - The gated GPUs and routing terms were not exercised. A cloud company (DOCN) goes in the final test.
 - Verdict: keep all five searches exactly as tested. The cuts removed only noise, "AI security" recovered CRWD's core role, and the growth is the agreed window. The remaining noise is AI risk-factor text, which no term change can separate from product text.
 
-**Final test (to be proposed in full and approved before it runs)**
-- One before-and-after test, once every sub-sector is decided: today's searches against the agreed searches, on the same companies.
-- At least 3 physical and 3 digital companies, since terms are being changed.
-- Companies:
-  - The ten from the earlier tests, so results can be compared: VRT, CLS, SANM, TSM, MU, AMD, CEG (physical); KVYO, OKTA, NOW (digital). Proposed, not yet approved.
-  - GOOG: to see how a hyperscaler fares now that its own name is a context term.
-  - DELL: to see whether gated "servers" bloats a server maker's file.
-  - One chip test equipment maker (TER, ATEYY, FORM or AEHR), for the Wafers gap.
-  - One electrical contractor (EME), since none has been tested.
-  - One cloud company (DOCN), for the gated GPUs and routing terms.
-- What to check: whether the files are manageable (about the size of a news file, 1,100 to 2,600 words, or much larger), where any bloat comes from, and whether each file still establishes the role.
+**Exact gate patterns and context regex**
+
+How the gate works (unchanged from `watchlist_filings.py`): a match counts only if the matched text, as a whole, fits the search's gate pattern and the context regex appears within about two sentences either side (the code looks back and forward over three ". " boundaries). Matches that don't fit the gate pattern always count.
+
+Context regex, used by every gate:
+```
+\bAI\b|artificial intelligence|data ?cent(er|re)s?|hyperscal|cloud (service )?providers?|generative|\binference\b|large language|\bLLMs?\b|machine learning|\bHPC\b|high[- ]performance comput|agentic|AI agents?|neural|model training|co-locat|large loads?|OpenAI|Anthropic|Microsoft|\bMeta\b|Google|Amazon
+```
+
+Gate patterns, one per search:
+```
+Processors:            \bGPUs?\b|\bchips?\b|\bASICs?\b|\bCPUs?\b|\bNPUs?\b|\bFPGAs?\b
+Racks:                 \bservers?\b|\bracks?\b
+Memory:                \bDRAM\b|\bNAND\b|\b(LP)?DDR\d\b|\bSSDs?\b|\bflash\b|hard disk drives?|\bHDDs?\b
+Wafers:                wafer fab equipment|\bWFE\b|\bwafers?\b|foundr(y|ies)|advanced packaging|leading[- ]edge|lithography|\bEUV\b
+Networking:            optical|transceivers?|\blasers?\b|Ethernet|\bcopper\b|scale[- ](up|out|across)|\bNICs?\b
+Cooling:               liquid[- ]cool(ing|ed)|air[- ]cool(ing|ed)|coolants?|heat rejection|thermal management|power density|chillers?|air handl(ers?|ing units?)
+Power:                 natural gas|gas turbines?|grid (connection|interconnection)|megawatts?|gigawatts?|\bGW\b|nuclear|geothermal|energy storage|\bsolar\b|batter(y|ies)|fuel cells?|power purchase agreements?|\bPPAs?\b
+Electrical:            power transformers?|distribution transformers?|solid[- ]state transformers?|\bswitchgear\b|switchboards?|circuit breakers?|modular substations?|\bHVDC\b|power distribution|\bbusways?\b|\bbusbars?\b|uninterruptible power|backup power|power conversion|power delivery|rectifiers?|DC-DC|\b800 ?V\b|electrical (equipment|infrastructure|contractors?)|prefabricated (electrical|power)|(backup|standby) generators?
+Models and Inference:  usage-based pricing|consumption-based pricing
+Runtime:               runtime|orchestration|stateful|\bGPUs?\b
+Trust:                 privileged access|guardrails
+Tools:                 API management|integration platform
+Data:                  domain-specific|system of record
+```
+- The Networking, Cooling, Power, Electrical and digital gate patterns are the ones the tests ran. The Processors, Racks, Memory and Wafers patterns are written from the agreed gated-term lists and are first exercised in the final test.
+
+**Which searches each company runs**
+- Physical companies: their own sub-sectors' searches only.
+- Digital companies: all five digital searches.
+- Companies in both: all five digital searches plus their own physical ones.
+- Sub-sector to search: processors → Processors; racks → Racks; memory → Memory; wafers → Wafers; networking → Networking; cooling → Cooling; power → Power; electrical → Electrical; runtime, trust, tools, data → the five digital searches.
+- Window 250 for every search (the script halves it, then widens to whole sentences). CAP and SNAP stay as in `watchlist_filings.py`.
+- None of the five searches every company gets today (Business and Segments, Customer Concentration, Shortage/Pricing/Backlog, AI Investments, Customer Deposits).
+
+**Final test (agreed in full; run when the user says so)**
+- Purpose: test what hasn't been tested yet. Processors, Racks, Memory and Wafers changed but were never tested. Open gaps: chip testers, contractors, server makers, hyperscalers, gated GPUs and routing.
+- Companies (9), with sub-sectors from `Watchlist.md` and the searches each runs after the change:
+  - TSM (wafers): Wafers. Checks that cutting "TSMC" and the new gates remove the bloat (15,676 words before).
+  - MU (memory): Memory. Checks the cut shortage and pricing terms and gated DDR and flash.
+  - AMD (processors, racks, networking): Processors, Racks, Networking. Checks the merged Processors search.
+  - DELL (racks, networking): Racks, Networking. Checks whether gated "servers" bloats a server maker.
+  - TER (wafers, memory): Wafers, Memory. The chip-tester gap.
+  - EME (electrical, cooling): Electrical, Cooling. The contractor gap.
+  - DOCN (runtime): all five digital searches. Checks gated GPUs and model routing.
+  - KVYO (data, tools): all five digital searches. Before and after for a known company.
+  - GOOG (data, processors, runtime, tools, trust): all five digital searches plus Processors. Checks whether "Google" as a context term lets every gated term through.
+- Before: today's searches for each company's own sub-sectors, exactly as `watchlist_filings.py` defines them (today's patterns, windows, gates and context), without the five searches every company gets today. Today's mapping: processors → Processors (Accelerators) and Processors (CPUs); racks → Racks and Servers; electrical → Electrical Equipment and Data Center Buildout; runtime → Models and Inference and Runtime; the rest one-to-one.
+- After: the agreed searches above, under the agreed rules, with the agreed context regex and gate patterns, window 250.
+- Filings: each company's latest annual filing and, for US filers, latest 10-Q, fetched with `fetch_texts()` in `watchlist_filings.py`, unchanged. TSM, MU, AMD and KVYO are cached in the scratchpad (`airole/txt/`); DELL, TER, EME, DOCN and GOOG are new fetches. TSM files a 20-F only.
+- Method: as in the earlier tests. Import `watchlist_filings.py` (with `PYTHONDONTWRITEBYTECODE=1`), set its `S`, `GATED` and `CONTEXT` in memory only, and call its own `passages()`. Never edit the file. Delete any `__pycache__` left in the repo.
+- Output, per company:
+  - words before and after, and words per search;
+  - every dropped match read, reporting any that describe what the company makes or sells in AI;
+  - every newly kept match read, saying whether it is useful;
+  - whether the after file establishes the role, and whether it is about the size of a news file (1,100 to 2,600 words) or much larger.
+- Files go in the scratchpad, `airole/finaltest/`.
+- Not in this test: VRT, CLS, SANM, OKTA, CEG, NOW, COHR, TT, ETN, CRWD (covered by earlier tests), and news.
 
 **Still being worked out**
 - Whether to filter out sentences with words like fraud, attack or threat. Filtering on words like "may" does not work.
