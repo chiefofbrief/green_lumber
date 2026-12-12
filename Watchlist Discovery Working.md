@@ -212,7 +212,53 @@ power transformers?|distribution transformers?|solid[- ]state transformers?|\bsw
   - Remaining noise: segment descriptions and a "megatrends" paragraph, repeated across the 10-K and 10-Q.
 - Contractors (EME, FIX, IESC, MYRG, PWR) are untested. One goes in the final test.
 
-Still to do: the digital searches (Models and Inference, Runtime, Trust, Tools, Data), as one combined set run for every digital company.
+Digital searches (agreed, pending the final test). All five run for every digital company, each passage labeled with its search. Window 250 for all five (three were 150).
+
+Models and Inference:
+```
+\binference\b|\bLLMs?\b|large language models?|foundation models?|AI-native|\btokens?\b.{0,60}(cost|price|pricing|usage)|usage-based pricing|consumption-based pricing|fine-tun(ed|ing)
+```
+- Gated: usage-based pricing, consumption-based pricing (standard at many software companies, AI or not).
+- Cut: quantization (rarely in filings; matched nothing).
+
+Runtime:
+```
+agentic|\bagents?\b.{0,80}(\bAI\b|LLM|autonomous)|(\bAI\b|LLM|autonomous).{0,80}\bagents?\b|runtime|orchestration|(agent|model) harness|stateful|agent memory|\bGPUs?\b|(model|inference) rout(ing|ers?)
+```
+- Gated: runtime, orchestration, stateful, GPUs.
+- "model" and "software" dropped from the agent patterns, so insurance, sales and transfer agents and "business model" don't match.
+- Cut: `harness.{0,40}(agent|model)` ("harness" is usually a verb) and sandbox ("AI regulatory sandboxes" pass any gate). "Agent harness" and "model harness" stay.
+- Added: GPUs, gated, for cloud companies (DOCN, NET, NTNX, KC), and model or inference routing, ungated. Not yet tested.
+
+Trust:
+```
+non-human identity|machine identity|privileged access|prompt injection|guardrails|(governance|observability).{0,100}(\bAI\b|agents?)|(\bAI\b|agents?).{0,100}(governance|observability)|secrets management|AI security|secur(e|ing) AI
+```
+- Gated: privileged access (in every company's security risk factors), guardrails.
+- "model" dropped from the governance and observability patterns ("governance model," "business model").
+- Added: AI security, securing AI.
+
+Tools:
+```
+\bMCP\b|model context protocol|\bA2A\b|agent-to-agent|x402|NLWeb|WebMCP|universal commerce protocol|agent gateways?|agentic commerce|API management|integration platform
+```
+- Gated: API management, integration platform.
+- Protocol names stay: they are open standards, not products.
+- Added: WebMCP and universal commerce protocol (spelled out; "UCP" is also a letter-of-credit rule).
+
+Data:
+```
+proprietary (data|datasets?|models?)|training data|domain-specific|system of record|AI-(powered|enabled)|embedded AI|data readiness|proprietary.{0,60}(\bAI\b|machine learning|\bLLMs?\b)|vector databases?|knowledge graphs?|data licensing|licens(e|ing) (of )?(our |its )?data|retrieval[- ]augmented|\bRAG\b
+```
+- Gated: domain-specific, system of record.
+- Cut: "proprietary algorithms" and the intellectual property ↔ AI patterns (mostly risk factors on who owns AI output). "Proprietary … AI" stays.
+- AI-powered and AI-enabled stay, though they are the biggest digital source: for companies without agent products they may be the only signal.
+
+Tested on NOW and CRWD (approved test, all five digital searches, latest 10-K and 10-Q):
+- NOW: 3,041 words before, 3,442 after. CRWD: 2,242 before, 2,546 after. The growth comes from the wider window.
+- NOW: the only drops were two intellectual property risk factors. The file is mostly product content: Now Assist and AI agents across each product line, AI Control Tower, AI governance, consumption pricing for AI, and the Logik.io, data.world and Moveworks acquisitions. Noise: one product sentence repeated four times, and a few general passages.
+- CRWD: real drops were non-AI runtime security (Seraphic, runtime protection), a partner list and intellectual property risk factors. Other "drops" were the same sentences kept through a different term. Newly kept through "AI security": the AI Security Cloud, AI red-teaming services, and the Dreadnode acquisition. Also kept: Charlotte AI, AI Detection and Response, and the Fiddler Labs acquisition. Noise: about a fifth of the file, AI risk factors (EU AI Act, intellectual property), repeated in the 10-K and 10-Q.
+- The gated GPUs and routing terms were not exercised. A cloud company (DOCN) goes in the final test.
 
 **Final test (to be proposed in full and approved before it runs)**
 - One before-and-after test, once every sub-sector is decided: today's searches against the agreed searches, on the same companies.
@@ -223,10 +269,12 @@ Still to do: the digital searches (Models and Inference, Runtime, Trust, Tools, 
   - DELL: to see whether gated "servers" bloats a server maker's file.
   - One chip test equipment maker (TER, ATEYY, FORM or AEHR), for the Wafers gap.
   - One electrical contractor (EME), since none has been tested.
+  - One cloud company (DOCN), for the gated GPUs and routing terms.
 - What to check: whether the files are manageable (about the size of a news file, 1,100 to 2,600 words, or much larger), where any bloat comes from, and whether each file still establishes the role.
 
 **Still being worked out**
 - Whether physical companies run more than their own sub-sectors' searches.
+- Whether companies in both physical and digital sub-sectors (GOOG, MSFT, AMZN, NVDA, CBRS) run all the digital searches plus their own physical ones.
 - Whether to filter out sentences with words like fraud, attack or threat. Filtering on words like "may" does not work.
 - How news is used alongside the filings.
 - Whether the filing passages and news go into one file per company, or stay separate.
