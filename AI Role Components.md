@@ -2,6 +2,49 @@
 
 **Final, approved components of the AI Role scripts.** Decisions and reasons are in `Watchlist Discovery Working.md`.
 
+## Filing fetch
+
+### Detail
+
+- Fetch the company's latest annual report (10-K, 20-F or 40-F) and latest 10-Q from the last 18 months; if there are none, flag it "No SEC filings."
+- The annual report and the 10-Q are looked for separately, so either one alone is enough.
+- Uses the existing EDGAR helpers in `sec_filings.py`, unchanged.
+- Returns each filing's raw HTML: the revenue breakdown reads its XBRL tags, and the searches read `sec.html_to_text(html)`.
+
+### Script block
+
+```python
+import os, sys
+from datetime import date, timedelta
+
+REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+sys.path.insert(0, os.path.join(REPO, "scripts", "stock scripts"))
+import sec_filings as sec  # noqa: E402  (existing EDGAR helpers, unchanged)
+
+ANNUAL_FORMS = ["10-K", "20-F", "40-F"]
+MAX_AGE_DAYS = 548   # 18 months
+NO_FILINGS = "No SEC filings: no 10-K, 10-Q, 20-F or 40-F in the last 18 months."
+
+
+def fetch_filings(symbol):
+    """The latest annual report and the latest 10-Q filed in the last 18 months, as [(form, filed, period, html)].
+    An empty list means the company is flagged NO_FILINGS."""
+    cik = sec.get_cik(symbol)
+    if not cik:
+        return []
+    filings = sec.parse_filings(sec.sec_get(f"https://data.sec.gov/submissions/CIK{cik}.json", as_json=True))
+    cutoff = (date.today() - timedelta(days=MAX_AGE_DAYS)).isoformat()
+    recent = [f for f in filings if f["doc"] and f["filingDate"] >= cutoff]
+    out = []
+    for forms in (ANNUAL_FORMS, ["10-Q"]):
+        found = [f for f in recent if f["form"] in forms]
+        if found:
+            d = max(found, key=lambda f: f["filingDate"])
+            html = sec.sec_get(sec.doc_url(cik, d["accession"], d["doc"]))
+            out.append((d["form"], d["filingDate"], d["reportDate"] or "", html))
+    return out
+```
+
 ## Searches
 
 ### Detail
