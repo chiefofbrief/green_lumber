@@ -15,7 +15,7 @@ Steps 1 to 3: from the universe of companies to the ones the model keeps from th
   - `staged.csv`: one row per staged company, with its columns from `descriptions.csv`, the sub-sectors it was staged in, and why for each (its industry, or the searches and terms that matched).
   - `staged_{subsector}.md`, one per sub-sector: entries grouped by industry, each a tag `[SYMBOL | Company Name | Industry | matches]` followed by the description.
 - Prints the counts per sub-sector and in total.
-- Open: whether to add search terms. Check first: run the staging on the current watchlist's companies and add targeted terms only for companies it misses.
+- Added: a Chip design search in processors (electronic design automation, EDA, chip design or verification, IC design). Without it, Cadence was not staged in processors.
 
 ## Step 3: Description pass (agreed, not built)
 - One run per sub-sector, reading that sub-sector's reading file.
