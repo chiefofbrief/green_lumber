@@ -132,6 +132,7 @@ Memory (agreed). Window 250.
 - Changed: "flash storage" became gated "flash," to catch "all-flash" storage companies. Not yet tested.
 - Added: gated hard disk drives and HDDs, for STX and WDC. This goes beyond the tiers in `AI Sub-Sectors.md`. Not yet tested.
 - Bloat: DRAM, HBM and NAND are core terms for memory makers, so MU's file will stay large. We accept that.
+- Changed after the final test: the DDR term also matches LPDDR5X (Micron's low-power memory for AI servers), which it missed.
 
 Wafers and Advanced Packaging (agreed). Window 250.
 - Gated: wafer fab equipment, WFE, wafers, foundry, foundries, advanced packaging, leading-edge, lithography, EUV. These are broad terms that name these companies' core business.

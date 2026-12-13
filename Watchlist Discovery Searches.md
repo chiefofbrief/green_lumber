@@ -49,11 +49,11 @@ Gate:
 
 Pattern:
 ```
-\bHBM\d*E?\b|high[- ]bandwidth memory|\bDRAM\b|\bNAND\b|\b(LP)?DDR\d\b|\bSSDs?\b|\bflash\b|hard disk drives?|\bHDDs?\b|\bCXL\b|KV cache|memory bandwidth
+\bHBM\d*E?\b|high[- ]bandwidth memory|\bDRAM\b|\bNAND\b|\b(LP)?DDR\dX?\b|\bSSDs?\b|\bflash\b|hard disk drives?|\bHDDs?\b|\bCXL\b|KV cache|memory bandwidth
 ```
 Gate:
 ```
-\bDRAM\b|\bNAND\b|\b(LP)?DDR\d\b|\bSSDs?\b|\bflash\b|hard disk drives?|\bHDDs?\b
+\bDRAM\b|\bNAND\b|\b(LP)?DDR\dX?\b|\bSSDs?\b|\bflash\b|hard disk drives?|\bHDDs?\b
 ```
 
 ### Wafers
