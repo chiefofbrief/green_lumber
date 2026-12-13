@@ -1,4 +1,22 @@
 #!/usr/bin/env python3
+"""
+Descriptions: the companies that pass the filters, with their industry and description.
+
+Usage (from the repository root):
+    python3 "AI Watchlist/Watchlist 2.0/descriptions.py" [--out DIR]
+
+Filters:
+    active common stock on NASDAQ, NYSE, AMEX, OTC, PNK (no ETFs or funds)
+    industry exclusion (EXCLUDED_INDUSTRIES)
+    market cap        >= $1B
+    dollar volume     >= $1M / day   (price x volume)
+    prior-year sales  >= $10M USD    (after currency conversion; dropped if the rate does not resolve)
+    sales growth      >= 10%, trailing-year or latest quarter year over year
+
+Output: descriptions.csv with symbol, company_name, industry, description.
+Default folder: output/ next to this script. Takes about 12 minutes.
+API key: FMP_API_KEY.
+"""
 import csv
 import os
 import sys
@@ -27,6 +45,7 @@ OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output")
 OUT_COLS = ["symbol", "company_name", "industry", "description"]
 
 EXCLUDED_INDUSTRIES = {
+    # financials
     "Banks - Regional", "Banks - Diversified", "Banks",
     "Asset Management", "Asset Management - Cryptocurrency",
     "Financial - Capital Markets", "Financial - Mortgages",
@@ -34,11 +53,14 @@ EXCLUDED_INDUSTRIES = {
     "Investment - Banking & Investment Services",
     "Insurance - Property & Casualty", "Insurance - Diversified", "Insurance - Life",
     "Insurance - Specialty", "Insurance - Brokers", "Insurance - Reinsurance",
+    # real estate
     "REIT - Retail", "REIT - Specialty", "REIT - Industrial", "REIT - Residential",
     "REIT - Mortgage", "REIT - Healthcare Facilities", "REIT - Office",
     "REIT - Hotel & Motel", "REIT - Diversified",
     "Real Estate - Services", "Real Estate - Development", "Real Estate - Diversified",
+    # precious metals
     "Gold", "Silver", "Other Precious Metals",
+    # biotechnology
     "Biotechnology",
 }
 
@@ -98,6 +120,7 @@ def _ssum(lst, a, b):
     return None if any(v is None for v in seg) else sum(seg)
 
 
+# ---------------- baseline + industry exclusion + cap/$-vol filters ----------------
 def screener(exchange):
     q = {"exchange": exchange, "isEtf": "false", "isFund": "false",
          "isActivelyTrading": "true", "marketCapMoreThan": MIN_MARKET_CAP - 1,
@@ -136,6 +159,7 @@ def get_baseline():
     return large
 
 
+# ---------------- per company: profile + quarterly income statement ----------------
 def enrich(symbol):
     q = requests.utils.quote(symbol)
     out = {"description": "", "reportedCurrency": "", "_sales_ttm_prior_local": None,
@@ -157,6 +181,7 @@ def enrich(symbol):
     return out
 
 
+# ---------------- FX ----------------
 def fx_rate(cur):
     if cur == "USD":
         return 1.0
@@ -197,6 +222,7 @@ def main():
     currencies = sorted({r["reportedCurrency"] for r in merged if r.get("reportedCurrency")})
     fx = {c: fx_rate(c) for c in currencies}
 
+    # Prior-year sales filter, in USD: a company is dropped if its exchange rate does not resolve.
     sales_ok = []
     for r in merged:
         cur, spl = r.get("reportedCurrency"), r.get("_sales_ttm_prior_local")
@@ -204,6 +230,7 @@ def main():
         if rate and spl is not None and spl * rate >= MIN_PRIOR_SALES_USD:
             sales_ok.append(r)
 
+    # Growth floor: TTM growth or latest-quarter YoY growth at least 10%.
     kept = [r for r in sales_ok
             if any(g is not None and g >= MIN_GROWTH_PCT for g in (r.get("growth_ttm"), r.get("growth_latest_q")))]
     kept.sort(key=lambda r: r["symbol"])
