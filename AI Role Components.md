@@ -13,13 +13,15 @@
 - Window 250 for every search. Each side of a match keeps half of it (about 125 characters), widened to whole sentences.
 - Gate: a match that fits its search's gate pattern in full counts only if the context regex appears within about two sentences either side (three ". " boundaries back and forward). Matches that don't fit the gate pattern always count.
 - Each passage starts with a tag in square brackets: the form and period end, the searches that found it, and the terms that matched (lower case, first 8 different terms, each cut to 40 characters, as in the deep dive), e.g. `[10-K, period ended 2026-01-31 | Processors; Racks | gpus; ai servers]`.
-- The script block replaces everything from `WINDOW = 0.5` through `CONTEXT = ...` in the AI Watchlist copy of `watchlist_filings.py`. The rest of the copy must:
+- The script block replaces everything from `WINDOW = 0.5` through `CONTEXT = ...`, and the `passages()` function, in the AI Watchlist copy of `watchlist_filings.py`. Its `passages()` returns each passage's searches, matched terms and text; `tag()` writes the tag. The rest of the copy must:
   - drop the `ALWAYS` searches;
   - remove duplicate search names, since several digital sub-sectors map to the same five searches.
 
 ### Script block
 
 ```python
+import re
+
 WINDOW = 0.5   # each side of a match keeps this share of the search's window
 CAP = 2000     # max characters per passage
 SNAP = 600     # max characters a passage is widened to reach a sentence boundary
@@ -74,6 +76,80 @@ GATED = {
     "Data": r"domain-specific|system of record",
 }
 CONTEXT = r"\bAI\b|artificial intelligence|data ?cent(er|re)s?|hyperscal|cloud (service )?providers?|generative|\binference\b|large language|\bLLMs?\b|machine learning|\bHPC\b|high[- ]performance comput|agentic|AI agents?|neural|model training|co-locat|large loads?|OpenAI|Anthropic|Microsoft|\bMeta\b|Google|Amazon"
+
+
+def _term(match):
+    """A matched term as the tag shows it: lower case, no brackets, bars or semicolons, at most 40 characters."""
+    term = re.sub(r"\s+", " ", match.lower()).strip()
+    for ch in "[]|;":
+        term = term.replace(ch, "")
+    return term[:40]
+
+
+def _gate_passes(t, m):
+    """True if CONTEXT appears within three '. ' boundaries before and after the match."""
+    a = m.start()
+    for _ in range(3):
+        a = t.rfind(". ", 0, a)
+        if a < 0:
+            break
+    a = max(a, 0)
+    b = m.end()
+    for _ in range(3):
+        nb = t.find(". ", b + 1)
+        if nb < 0:
+            b = len(t)
+            break
+        b = nb
+    return bool(re.search(CONTEXT, t[a:b], re.I))
+
+
+def passages(text, names):
+    """[(searches, terms, passage)] for one filing, in document order."""
+    t = re.sub(r"\s+", " ", text)
+    hits = []
+    for name in names:
+        pat, w = S[name]
+        w = int(w * WINDOW)
+        gate = GATED.get(name)
+        for m in re.finditer(pat, t, re.I):
+            if gate and re.fullmatch(gate, m.group(0), re.I) and not _gate_passes(t, m):
+                continue
+            s, e = max(0, m.start() - w), min(len(t), m.end() + w)
+            # Widen to whole sentences, unless the sentence boundary is more than SNAP characters away.
+            sb = t.rfind(". ", 0, s)
+            if sb >= 0 and s - sb <= SNAP:
+                s = sb + 2
+            se = t.find(". ", e)
+            if 0 <= se and se - e <= SNAP:
+                e = se + 1
+            hits.append((s, e, name, _term(m.group(0))))
+    hits.sort()
+    regions = []
+    for h in hits:
+        if regions and h[0] <= regions[-1][1]:
+            regions[-1][1] = max(regions[-1][1], h[1])
+            regions[-1][2].append(h)
+        else:
+            regions.append([h[0], h[1], [h]])
+    out = []
+    for a, b, hs in regions:
+        while a < b:
+            e = min(b, a + CAP)
+            if e < b:
+                dot = t.rfind(". ", a, e)
+                e = dot + 1 if dot > a + CAP // 2 else (t.rfind(" ", a, e) if t.rfind(" ", a, e) > a else e)
+            inside = [h for h in hs if h[0] < e and h[1] > a]
+            searches = [n for n in S if any(h[2] == n for h in inside)]
+            terms = list(dict.fromkeys(h[3] for h in inside if h[3]))[:8]
+            out.append((searches, terms, t[a:e].strip()))
+            a = e
+    return out
+
+
+def tag(form, period, searches, terms):
+    """The tag that starts each passage, e.g. [10-K, period ended 2026-01-31 | Processors; Racks | gpus; ai servers]."""
+    return f"[{form}, period ended {period or 'unknown'} | {'; '.join(searches)} | {'; '.join(terms)}]"
 ```
 
 ## Revenue breakdown
