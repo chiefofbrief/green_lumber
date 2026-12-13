@@ -3,7 +3,7 @@
 AI Role: filings script.
 
 Usage (from the repository root):
-    python3 "AI Watchlist/scripts/ai_role_filings.py" SYMBOL=subsector,subsector [SYMBOL=...] [--out DIR]
+    python3 "AI Watchlist/Watchlist 2.0/ai_role_filings.py" SYMBOL=subsector,subsector [SYMBOL=...] [--out DIR]
     e.g. MU=memory  GOOG=data,processors,runtime,tools,trust
 
 For each company: fetches its latest annual report (10-K, 20-F or 40-F) and latest 10-Q from SEC EDGAR
@@ -12,7 +12,7 @@ sub-sector searches, and writes {SYMBOL}_filings.md with two sections: Revenue b
 passages (each filing in document order, every passage tagged). A company with none of these filings
 gets one line: the No SEC filings flag.
 
-Self-contained: needs nothing else from the repository. Default output folder: AI Watchlist/scratch/ai_role.
+Self-contained: needs nothing else from the repository. Default output folder: AI Watchlist/Watchlist 2.0/output.
 """
 
 import json
@@ -25,7 +25,7 @@ from datetime import date
 from html.parser import HTMLParser
 
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
-OUT = os.path.join(REPO, "AI Watchlist", "scratch", "ai_role")
+OUT = os.path.join(REPO, "AI Watchlist", "Watchlist 2.0", "output")
 
 # ---------------------------------------------------------------------------
 # SEC download
