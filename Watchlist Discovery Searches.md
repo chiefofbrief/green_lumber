@@ -27,7 +27,7 @@ Decisions, reasons and test results are in `Watchlist Discovery Working.md`.
 
 Pattern:
 ```
-\bTPUs?\b|\bXPUs?\b|custom silicon|accelerators?|accelerated comput|AI (chips?|processors?|silicon)|\bGPUs?\b|\bchips?\b|\bASICs?\b|\bCPUs?\b|\bNPUs?\b|\bFPGAs?\b
+\bTPUs?\b|\bXPUs?\b|custom silicon|accelerators?|accelerated comput|(AI|inference|data ?cent(er|re)) (chips?|processors?|silicon)|\bGPUs?\b|\bchips?\b|\bASICs?\b|\bCPUs?\b|\bNPUs?\b|\bFPGAs?\b
 ```
 Gate:
 ```

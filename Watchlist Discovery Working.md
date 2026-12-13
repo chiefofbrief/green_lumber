@@ -117,6 +117,7 @@ Processors (agreed). One merged search, window 250.
   - Semiconductors added 686 words at AMD, all noise.
   - Racks and rack-scale added 1,039 words at AMD, all Helios rack-scale risk factors. AMD is in racks, so the Racks search covers them.
 - Replaces today's two searches, Processors (Accelerators) and Processors (CPUs).
+- Changed after the final test: "AI chips, processors, silicon" widened to also match "inference" and "data center" before those words. Cutting bare "silicon" had lost AMD's Taalas acquisition ("specialized inference silicon"). Retested on AMD: 116 words added, both new passages relevant.
 
 Racks (agreed). Window 250.
 - Gated: servers, racks.
