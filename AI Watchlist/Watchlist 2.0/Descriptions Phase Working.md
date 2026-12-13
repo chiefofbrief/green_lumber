@@ -2,11 +2,10 @@
 
 Steps 1 to 3: from the universe of companies to the ones the model keeps from their descriptions.
 
-## Step 1: Descriptions (built: `descriptions.py`)
+## Step 1: Descriptions (built and tested: `descriptions.py`)
 - The same filters as `scripts/screener scripts/large_actives_with_metrics.py` (exchanges, industry exclusion, $1B market cap, $1M daily dollar volume, $10M prior-year sales in USD), plus a 10% growth floor: trailing-year or latest-quarter sales growth of at least 10%.
 - Output: `descriptions.csv` with symbol, company name, industry and description, and nothing else. Each later step fetches its own data.
 - Calls: per company, the profile and the quarterly income statement, plus exchange rates.
-- Test: filter code identical to the original (passed); full run and a 20-company spot-check (in progress).
 
 ## Step 2: Staging (planned, not built: `staging.py`)
 - The 12 sub-sectors' industries, searches and paired terms, copied word for word from the staging script in `prompts/AI Sub-Sector Shortlist Prompt (Shortlist 1).md`, with the same matching logic.
