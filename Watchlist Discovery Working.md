@@ -108,7 +108,7 @@ The question: is the company doing anything notable in AI? The companies that pa
 
 **Sub-sector searches**
 
-The final patterns, gate patterns, context regex and run rules are in `Watchlist Discovery Searches.md`. This section keeps only the decisions and test results.
+The final patterns, gate patterns, context regex and run rules are in `AI Role Filing Components.md`. This section keeps only the decisions and test results.
 
 Processors (agreed). One merged search, window 250.
 - Gated: GPUs, chips, ASICs, CPUs, NPUs, FPGAs.
@@ -240,7 +240,7 @@ Tested on NOW and CRWD (approved test, all five digital searches, latest 10-K an
   - KVYO (data, tools): all five digital searches. Before and after for a known company.
   - GOOG (data, processors, runtime, tools, trust): all five digital searches plus Processors. Checks whether "Google" as a context term lets every gated term through.
 - Before: today's searches for each company's own sub-sectors, exactly as `watchlist_filings.py` defines them (today's patterns, windows, gates and context), without the five searches every company gets today. Today's mapping: processors → Processors (Accelerators) and Processors (CPUs); racks → Racks and Servers; electrical → Electrical Equipment and Data Center Buildout; runtime → Models and Inference and Runtime; the rest one-to-one.
-- After: the searches, gates, context regex and rules in `Watchlist Discovery Searches.md`.
+- After: the searches, gates, context regex and rules in `AI Role Filing Components.md`.
 - Filings: each company's latest annual filing and, for US filers, latest 10-Q, fetched with `fetch_texts()` in `watchlist_filings.py`, unchanged. TSM, MU, AMD and KVYO are cached in the scratchpad (`airole/txt/`); DELL, TER, EME, DOCN and GOOG are new fetches. TSM files a 20-F only.
 - Method: as in the earlier tests. Import `watchlist_filings.py` (with `PYTHONDONTWRITEBYTECODE=1`), set its `S`, `GATED` and `CONTEXT` in memory only, and call its own `passages()`. Never edit the file. Delete any `__pycache__` left in the repo.
 - Output, per company:
