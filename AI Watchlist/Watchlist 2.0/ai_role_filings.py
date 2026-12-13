@@ -1,16 +1,15 @@
 #!/usr/bin/env python3
 """
-AI Role: filings script.
+AI Role: filing passages script.
 
 Usage (from the repository root):
     python3 "AI Watchlist/Watchlist 2.0/ai_role_filings.py" SYMBOL=subsector,subsector [SYMBOL=...] [--out DIR]
     e.g. MU=memory  GOOG=data,processors,runtime,tools,trust
 
 For each company: fetches its latest annual report (10-K, 20-F or 40-F) and latest 10-Q from SEC EDGAR
-(either one alone is enough), reads the revenue tables from each filing's XBRL tags, runs the company's
-sub-sector searches, and writes {SYMBOL}_filings.md with two sections: Revenue breakdown, then Filing
-passages (each filing in document order, every passage tagged). A company with none of these filings
-gets one line: the No SEC filings flag.
+(either one alone is enough), runs the company's sub-sector searches, and writes {SYMBOL}_filings.md:
+the Filing passages section (each filing in document order, every passage tagged). A company with none
+of these filings gets one line: the No SEC filings flag.
 
 Self-contained: needs nothing else from the repository. Default output folder: AI Watchlist/Watchlist 2.0/output.
 """
@@ -21,7 +20,6 @@ import re
 import sys
 import time
 import urllib.request
-from datetime import date
 from html.parser import HTMLParser
 
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
@@ -236,128 +234,6 @@ def tag(form, period, searches, terms):
     return f"[{form}, period ended {period or 'unknown'} | {'; '.join(searches)} | {'; '.join(terms)}]"
 
 # ---------------------------------------------------------------------------
-# Revenue breakdown (AI Role Components.md, Revenue breakdown; the FMP part is in the FMP script)
-# ---------------------------------------------------------------------------
-
-# Revenue figures are read from the filing's inline XBRL tags (the raw filing HTML, before it is converted to text).
-REVENUE_TAGS = ["us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax", "us-gaap:Revenues",
-                "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax", "us-gaap:SalesRevenueNet",
-                "ifrs-full:Revenue", "ifrs-full:RevenueFromContractsWithCustomers"]  # in order of preference
-BREAKDOWN_LABELS = {"us-gaap:StatementBusinessSegmentsAxis": "Segment",
-                    "srt:ProductOrServiceAxis": "Product", "ifrs-full:ProductsAndServicesAxis": "Product",
-                    "ifrs-full:MarketsOfCustomersAxis": "Market"}
-SEGMENT_FIGURE = ("srt:ConsolidationItemsAxis", "us-gaap:OperatingSegmentsMember")  # marks a segment figure; not a breakdown
-LABEL_ORDER = ["Segment", "Market", "Product"]
-PERIOD_ORDER = ["Quarter", "Six months", "Nine months", "Year"]
-REVENUE_NOTE = "Rows can overlap (a product can sit inside a segment). Each % is of the company total for that period."
-
-
-def _days(start, end):
-    return (date.fromisoformat(end) - date.fromisoformat(start)).days
-
-
-def _period_kind(days):
-    if 80 <= days <= 100: return "Quarter"
-    if 170 <= days <= 190: return "Six months"
-    if 260 <= days <= 285: return "Nine months"
-    if 330 <= days <= 400: return "Year"
-    return None
-
-
-def _readable(tag):
-    name = re.sub(r"(Member|Axis)$", "", tag.split(":")[-1])
-    return re.sub(r"(?<=[a-z0-9])(?=[A-Z])|(?<=[A-Z])(?=[A-Z][a-z])", " ", name)
-
-
-def _contexts(html):
-    out = {}
-    for m in re.finditer(r'<(?:\w+:)?context\b[^>]*\bid="([^"]+)"(.*?)</(?:\w+:)?context>', html, re.S | re.I):
-        body = m.group(2)
-        if re.search(r"typedMember", body, re.I):
-            continue
-        start, end = re.search(r"startDate>\s*([\d-]+)", body), re.search(r"endDate>\s*([\d-]+)", body)
-        if start and end:
-            labels = re.findall(r'<(?:\w+:)?explicitMember[^>]*dimension="([^"]+)"[^>]*>\s*([^<\s]+)\s*<', body, re.I)
-            out[m.group(1)] = (labels, start.group(1), end.group(1))
-    return out
-
-
-def _revenue_rows(html):
-    """{(labels, start, end): (preference, value, unit)} for revenue figures carrying only breakdown labels."""
-    ctx, rows = _contexts(html), {}
-    for m in re.finditer(r"<ix:nonFraction\b([^>]*)>(.*?)</ix:nonFraction>", html, re.S | re.I):
-        a = dict(re.findall(r'(\w+)="([^"]*)"', m.group(1)))
-        if a.get("name") not in REVENUE_TAGS or a.get("contextRef") not in ctx:
-            continue
-        labels, start, end = ctx[a["contextRef"]]
-        labels = [(axis, member) for axis, member in labels if (axis, member) != SEGMENT_FIGURE]
-        if len(labels) > 2 or any(axis not in BREAKDOWN_LABELS for axis, _ in labels):
-            continue
-        text = re.sub(r"<[^>]+>", "", m.group(2)).replace(",", "")
-        value = float(re.sub(r"[^\d.]", "", text) or 0) * 10 ** int(a.get("scale", "0") or 0)
-        if a.get("sign") == "-":
-            value = -value
-        key = (tuple(sorted(((BREAKDOWN_LABELS[axis], _readable(member)) for axis, member in labels),
-                            key=lambda t: LABEL_ORDER.index(t[0]))), start, end)
-        pref = REVENUE_TAGS.index(a["name"])
-        if key not in rows or pref < rows[key][0]:
-            rows[key] = (pref, value, a.get("unitRef", ""))
-    return rows
-
-
-def _growth(value, prior):
-    if prior is None or prior <= 0:
-        return ""
-    g = round((value / prior - 1) * 100)
-    return f" · {'+' if g > 0 else ''}{g}%"
-
-
-def filing_revenue(form, html):
-    """Markdown tables of revenue by segment, product and market for every period the filing tags.
-    Each cell: revenue · % of the company total · growth vs the same-length period a year earlier,
-    both figures taken from this same filing."""
-    rows = _revenue_rows(html)
-    totals = {(s, e) for (labels, s, e) in rows if labels == () and _period_kind(_days(s, e))}
-    if not totals:
-        return [f"## {form}: no company revenue total tagged", ""]
-    unit = next(u for (labels, s, e), (_, v, u) in rows.items() if labels == ()).upper().replace("U_", "")
-    out = []
-    for kind in PERIOD_ORDER:
-        periods = sorted((p for p in totals if _period_kind(_days(*p)) == kind), key=lambda p: p[1], reverse=True)
-        if not periods:
-            continue
-
-        def year_before(p):
-            for q in periods:
-                if 340 <= _days(q[1], p[1]) <= 390 and abs(_days(*q) - _days(*p)) <= 10:
-                    return q
-            return None
-
-        labels_seen = sorted({labels for (labels, s, e) in rows if (s, e) in periods},
-                             key=lambda l: (len(l), [k for k, _ in l], l[0][1] if len(l) == 2 else "",
-                                            -rows.get((l, *periods[0]), (0, 0))[1]))
-        out += [f"## {form}, {kind.lower()}, {unit} millions", "",
-                "| Row | " + " | ".join(f"{kind} to {p[1]}" for p in periods) + " |",
-                "|---|" + "---|" * len(periods)]
-        for labels in labels_seen:
-            cells = []
-            for p in periods:
-                r = rows.get((labels, *p))
-                if not r:
-                    cells.append("")
-                    continue
-                cell = f"{r[1] / 1e6:,.0f}"
-                if labels:
-                    cell += f" · {r[1] / rows[((), *p)][1] * 100:.0f}%"
-                q = year_before(p)
-                pr = rows.get((labels, *q)) if q else None
-                cells.append(cell + _growth(r[1], pr[1] if pr else None))
-            name = (" x ".join(k for k, _ in labels) + ": " + " / ".join(n for _, n in labels)) if labels else "Total"
-            out.append(f"| {name} | " + " | ".join(cells) + " |")
-        out.append("")
-    return out
-
-# ---------------------------------------------------------------------------
 # Output
 # ---------------------------------------------------------------------------
 
@@ -375,17 +251,15 @@ def company_file(symbol, subsectors):
     if not docs:
         return [NO_FILINGS, ""]
     names = searches_for(subsectors)
-    revenue = ["## Revenue breakdown", "", REVENUE_NOTE, ""]
     passages_out = ["## Filing passages", "",
                     f"Sub-sectors: {', '.join(subsectors) or 'none given'}. Searches: {', '.join(names) or 'none'}.", ""]
     for form, filed, period, html in docs:
-        revenue += ["#" + line if line.startswith("## ") else line for line in filing_revenue(form, html)]
         ps = passages(html_to_text(html), names)
         words = sum(len(p.split()) for _, _, p in ps)
         passages_out += [f"### {form} (filed {filed}, period {period or 'unknown'}): {len(ps)} passages, {words:,} words", ""]
         for searches, terms, p in ps:
             passages_out += [f"{tag(form, period, searches, terms)} {p}", ""]
-    return revenue + passages_out
+    return passages_out
 
 
 def main():
