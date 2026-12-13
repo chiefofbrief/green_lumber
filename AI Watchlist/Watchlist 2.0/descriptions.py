@@ -1,28 +1,4 @@
 #!/usr/bin/env python3
-"""
-Watchlist 2.0, Step 1: descriptions.
-
-Usage (from the repository root):
-    python3 descriptions.py [--out DIR]
-
-The starting universe for discovery. The same filters as scripts/screener scripts/large_actives_with_metrics.py,
-plus a 10% growth floor, and only the columns the next steps need.
-
-  filters (identical to large_actives_with_metrics.py):
-      active common stock on NASDAQ, NYSE, AMEX, OTC, PNK (no ETFs or funds)
-      industry exclusion (EXCLUDED_INDUSTRIES)
-      market cap        >= $1B
-      dollar volume     >= $1M / day   (price x volume, from the screener)
-      prior-year sales  >= $10M USD    (after currency conversion; dropped if the rate does not resolve)
-  added:
-      growth floor: TTM sales growth >= 10% OR latest-quarter YoY sales growth >= 10%
-
-  calls: company-screener (one per exchange); per company, profile and quarterly income statement;
-         quote-short for exchange rates.
-
-Output: descriptions.csv with symbol, company_name, industry, description.
-API key: FMP_API_KEY.
-"""
 import csv
 import os
 import sys
@@ -50,9 +26,7 @@ CALLS_PER_SYMBOL = 2
 OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output")
 OUT_COLS = ["symbol", "company_name", "industry", "description"]
 
-# Identical to large_actives_with_metrics.py.
 EXCLUDED_INDUSTRIES = {
-    # balance-sheet / special-accounting financials
     "Banks - Regional", "Banks - Diversified", "Banks",
     "Asset Management", "Asset Management - Cryptocurrency",
     "Financial - Capital Markets", "Financial - Mortgages",
@@ -60,14 +34,11 @@ EXCLUDED_INDUSTRIES = {
     "Investment - Banking & Investment Services",
     "Insurance - Property & Casualty", "Insurance - Diversified", "Insurance - Life",
     "Insurance - Specialty", "Insurance - Brokers", "Insurance - Reinsurance",
-    # real estate: REITs (FFO not FCF) + operators
     "REIT - Retail", "REIT - Specialty", "REIT - Industrial", "REIT - Residential",
     "REIT - Mortgage", "REIT - Healthcare Facilities", "REIT - Office",
     "REIT - Hotel & Motel", "REIT - Diversified",
     "Real Estate - Services", "Real Estate - Development", "Real Estate - Diversified",
-    # monetary / precious metals (price-driven, no productive utility)
     "Gold", "Silver", "Other Precious Metals",
-    # binary trial-outcome lottery (big pharma is a different industry, kept)
     "Biotechnology",
 }
 
@@ -127,7 +98,6 @@ def _ssum(lst, a, b):
     return None if any(v is None for v in seg) else sum(seg)
 
 
-# ---------------- baseline + industry exclusion + cap/$-vol filters (identical) ----------------
 def screener(exchange):
     q = {"exchange": exchange, "isEtf": "false", "isFund": "false",
          "isActivelyTrading": "true", "marketCapMoreThan": MIN_MARKET_CAP - 1,
@@ -166,7 +136,6 @@ def get_baseline():
     return large
 
 
-# ---------------- per company: profile + quarterly income statement ----------------
 def enrich(symbol):
     q = requests.utils.quote(symbol)
     out = {"description": "", "reportedCurrency": "", "_sales_ttm_prior_local": None,
@@ -188,7 +157,6 @@ def enrich(symbol):
     return out
 
 
-# ---------------- FX (identical) ----------------
 def fx_rate(cur):
     if cur == "USD":
         return 1.0
@@ -229,7 +197,6 @@ def main():
     currencies = sorted({r["reportedCurrency"] for r in merged if r.get("reportedCurrency")})
     fx = {c: fx_rate(c) for c in currencies}
 
-    # Prior-year sales filter, in USD (identical FX policy: an unresolved non-USD rate drops the name).
     sales_ok = []
     for r in merged:
         cur, spl = r.get("reportedCurrency"), r.get("_sales_ttm_prior_local")
@@ -237,7 +204,6 @@ def main():
         if rate and spl is not None and spl * rate >= MIN_PRIOR_SALES_USD:
             sales_ok.append(r)
 
-    # Growth floor: TTM growth or latest-quarter YoY growth at least 10%.
     kept = [r for r in sales_ok
             if any(g is not None and g >= MIN_GROWTH_PCT for g in (r.get("growth_ttm"), r.get("growth_latest_q")))]
     kept.sort(key=lambda r: r["symbol"])
