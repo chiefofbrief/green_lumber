@@ -108,7 +108,7 @@ The question: is the company doing anything notable in AI? The companies that pa
 
 **Sub-sector searches**
 
-The final patterns, gate patterns, context regex and run rules are in `AI Role Filing Components.md`. This section keeps only the decisions and test results.
+The final patterns, gate patterns, context regex and run rules are in `AI Role Components.md`. This section keeps only the decisions and test results.
 
 Processors (agreed). One merged search, window 250.
 - Gated: GPUs, chips, ASICs, CPUs, NPUs, FPGAs.
@@ -240,7 +240,7 @@ Tested on NOW and CRWD (approved test, all five digital searches, latest 10-K an
   - KVYO (data, tools): all five digital searches. Before and after for a known company.
   - GOOG (data, processors, runtime, tools, trust): all five digital searches plus Processors. Checks whether "Google" as a context term lets every gated term through.
 - Before: today's searches for each company's own sub-sectors, exactly as `watchlist_filings.py` defines them (today's patterns, windows, gates and context), without the five searches every company gets today. Today's mapping: processors → Processors (Accelerators) and Processors (CPUs); racks → Racks and Servers; electrical → Electrical Equipment and Data Center Buildout; runtime → Models and Inference and Runtime; the rest one-to-one.
-- After: the searches, gates, context regex and rules in `AI Role Filing Components.md`.
+- After: the searches, gates, context regex and rules in `AI Role Components.md`.
 - Filings: each company's latest annual filing and, for US filers, latest 10-Q, fetched with `fetch_texts()` in `watchlist_filings.py`, unchanged. TSM, MU, AMD and KVYO are cached in the scratchpad (`airole/txt/`); DELL, TER, EME, DOCN and GOOG are new fetches. TSM files a 20-F only.
 - Method: as in the earlier tests. Import `watchlist_filings.py` (with `PYTHONDONTWRITEBYTECODE=1`), set its `S`, `GATED` and `CONTEXT` in memory only, and call its own `passages()`. Never edit the file. Delete any `__pycache__` left in the repo.
 - Output, per company:
@@ -251,11 +251,13 @@ Tested on NOW and CRWD (approved test, all five digital searches, latest 10-K an
 - Files go in the scratchpad, `airole/finaltest/`.
 - Not in this test: VRT, CLS, SANM, OKTA, CEG, NOW, COHR, TT, ETN, CRWD (covered by earlier tests), and news.
 
+**Components agreed** (final patterns, notes and code in `AI Role Components.md`)
+- Revenue breakdown: read from each filing's XBRL tags (segment, product, market; every tagged period; % of total and growth from the same filing), plus FMP's annual product breakdown for the last three years as a check.
+- News: FMP only, last 13 weeks, filtered for AI terms and the major labs, hyperscalers and chip makers (a company's own name does not count for its own news), up to 4 articles per week.
+- Output: separate scripts, one well-organized file per company. Layout to be decided.
+
 **Still being worked out**
 - Whether to filter out sentences with words like fraud, attack or threat. Filtering on words like "may" does not work.
-- How news is used alongside the filings.
-- Whether the filing passages and news go into one file per company, or stay separate.
-- Whether to add FMP revenue segments, or other FMP endpoints.
 - How to handle the companies with no SEC filings:
   - About 20 are foreign companies traded over the counter, which do not file with the SEC.
   - Five on US exchanges (XOM, BIP, SKHY, CBRS, NWE) were not found by the current fetch.

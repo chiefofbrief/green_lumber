@@ -1,6 +1,6 @@
-# AI Role Filing Components
+# AI Role Components
 
-**Final, approved components of the AI Role filing script.** Decisions and reasons are in `Watchlist Discovery Working.md`.
+**Final, approved components of the AI Role scripts.** Decisions and reasons are in `Watchlist Discovery Working.md`.
 
 ## Searches
 
@@ -245,4 +245,81 @@ def fmp_revenue(symbol, api_key, filing_year_end=None):
         out.append(f"| {n} | " + " | ".join(f"{y['data'][n] / 1e6:,.0f}" if isinstance(y["data"].get(n), (int, float)) else ""
                                           for y in years) + " |")
     return out + [""]
+```
+
+## News
+
+### Detail
+
+- Source: FMP stock news (`/stable/news/stock`). FMP gives each article's title, source, URL, date and a short excerpt (usually 25 to 55 words), not the full text.
+- Period: the last 13 weeks (about 3 months), one request per 7-day window, so news is spread across the whole period. Each request asks for FMP's maximum of 250 articles, so the filter sees every article in the week.
+- Filter: an article is kept if its title or excerpt has one of the AI terms (`NEWS_TERMS`) or one of the names of the major AI labs, hyperscalers and chip makers (`NEWS_NAMES`).
+  - Own-name rule: for a company on that list, its own names do not count for its own news (they appear in every article about it). Other names and the AI terms still do. The table is `OWN_NAMES`.
+  - No sub-sector searches: the excerpts are too short for them, and in testing they added one weak article.
+- Kept: up to 4 matching articles per week, newest first; at most 52 articles (about 2,600 words). A quiet week keeps every match. An article that appears in two weeks is kept once.
+- Each article shows its date, title, source, URL and excerpt.
+- `fetch_news(symbol, api_key)` returns the kept articles and the number of failed weekly requests; `news_markdown(articles, weeks_failed)` writes the section. `api_key` comes from the `FMP_API_KEY` environment variable.
+- Companies with no SEC filings get little from news (one AI article in three months at ATEYY in testing). That is handled with the open item on those companies, not here.
+
+### Script block
+
+```python
+import json, re, time, urllib.parse, urllib.request
+from datetime import date, timedelta
+
+NEWS_URL = "https://financialmodelingprep.com/stable/news/stock"
+NEWS_WEEKS = 13          # about 3 months, one request per 7-day window
+NEWS_PER_WEEK = 4        # AI-related articles kept per week, newest first
+NEWS_FETCH_LIMIT = 250   # FMP's maximum per request, so the filter sees every article in the week
+NEWS_TERMS = (r"\bAI\b|artificial intelligence|data ?cent(er|re)s?|hyperscal|cloud (service )?providers?|generative|"
+              r"\binference\b|large language|\bLLMs?\b|machine learning|\bHPC\b|high[- ]performance comput|agentic|"
+              r"AI agents?|neural|model training|co-locat|large loads?")
+NEWS_NAMES = ["OpenAI", "Anthropic", r"\bxAI\b", "Microsoft", "Azure", "Amazon", r"\bAWS\b", "Google", "Alphabet",
+              r"\bMeta\b", "Oracle", "CoreWeave", "Nvidia", "Broadcom", r"\bAMD\b"]
+# A named company's own names do not count for its own news (they appear in every article about it).
+OWN_NAMES = {"GOOG": ["Google", "Alphabet"], "GOOGL": ["Google", "Alphabet"], "MSFT": ["Microsoft", "Azure"],
+             "AMZN": ["Amazon", r"\bAWS\b"], "META": [r"\bMeta\b"], "ORCL": ["Oracle"], "CRWV": ["CoreWeave"],
+             "NVDA": ["Nvidia"], "AVGO": ["Broadcom"], "AMD": [r"\bAMD\b"]}
+
+
+def fetch_news(symbol, api_key, today=None):
+    """Up to NEWS_PER_WEEK AI-related FMP articles for each of the last NEWS_WEEKS weeks, newest first.
+    Returns (articles, weeks_failed)."""
+    today = today or date.today()
+    names = [n for n in NEWS_NAMES if n not in OWN_NAMES.get(symbol.upper(), [])]
+    pattern = re.compile(NEWS_TERMS + "|" + "|".join(names), re.I)
+    kept, seen, failed = [], set(), 0
+    for i in range(NEWS_WEEKS):
+        to_d, from_d = today - timedelta(days=7 * i), today - timedelta(days=7 * (i + 1))
+        q = urllib.parse.urlencode({"symbols": symbol, "from": from_d.isoformat(), "to": to_d.isoformat(),
+                                    "limit": NEWS_FETCH_LIMIT, "apikey": api_key})
+        try:
+            with urllib.request.urlopen(f"{NEWS_URL}?{q}", timeout=60) as r:
+                week = json.load(r)
+        except Exception:
+            failed += 1
+            continue
+        n = 0
+        for a in sorted(week if isinstance(week, list) else [], key=lambda a: a.get("publishedDate", ""), reverse=True):
+            if n == NEWS_PER_WEEK:
+                break
+            if a.get("url") in seen or not pattern.search(f"{a.get('title', '')}. {a.get('text', '')}"):
+                continue
+            seen.add(a.get("url"))
+            kept.append(a)
+            n += 1
+        time.sleep(0.25)
+    return kept, failed
+
+
+def news_markdown(articles, weeks_failed=0):
+    out = [f"News: FMP, last {NEWS_WEEKS} weeks, up to {NEWS_PER_WEEK} AI-related articles per week, newest first. "
+           f"{len(articles)} articles." + (f" {weeks_failed} weekly requests failed." if weeks_failed else ""), ""]
+    for a in articles:
+        out.append(f"### {(a.get('publishedDate') or '')[:10]} | {a.get('title', 'Untitled')}")
+        out.append(f"{a.get('publisher') or a.get('site') or 'Unknown source'} | {a.get('url', '')}")
+        if a.get("text"):
+            out.append(a["text"].strip())
+        out.append("")
+    return out
 ```
