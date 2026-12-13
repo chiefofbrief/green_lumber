@@ -12,7 +12,7 @@
 - No other searches run.
 - Window 250 for every search. Each side of a match keeps half of it (about 125 characters), widened to whole sentences.
 - Gate: a match that fits its search's gate pattern in full counts only if the context regex appears within about two sentences either side (three ". " boundaries back and forward). Matches that don't fit the gate pattern always count.
-- Each passage is labeled with the filing and the searches that found it.
+- Each passage starts with a tag in square brackets: the form and period end, the searches that found it, and the terms that matched (lower case, first 8 different terms, each cut to 40 characters, as in the deep dive), e.g. `[10-K, period ended 2026-01-31 | Processors; Racks | gpus; ai servers]`.
 - The script block replaces everything from `WINDOW = 0.5` through `CONTEXT = ...` in the AI Watchlist copy of `watchlist_filings.py`. The rest of the copy must:
   - drop the `ALWAYS` searches;
   - remove duplicate search names, since several digital sub-sectors map to the same five searches.
