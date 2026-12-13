@@ -16,13 +16,11 @@
 - The script block replaces everything from `WINDOW = 0.5` through `CONTEXT = ...`, and the `passages()` function, in the AI Watchlist copy of `watchlist_filings.py`. Its `passages()` returns each passage's searches, matched terms and text; `tag()` writes the tag. The rest of the copy must:
   - drop the `ALWAYS` searches;
   - remove duplicate search names, since several digital sub-sectors map to the same five searches.
-- The script keeps the existing fetch. If the fetch fails or `no_filings()` is true, the company's file says `NO_FILINGS`.
 
 ### Script block
 
 ```python
 import re
-from datetime import date, timedelta
 
 WINDOW = 0.5   # each side of a match keeps this share of the search's window
 CAP = 2000     # max characters per passage
@@ -152,13 +150,6 @@ def passages(text, names):
 def tag(form, period, searches, terms):
     """The tag that starts each passage, e.g. [10-K, period ended 2026-01-31 | Processors; Racks | gpus; ai servers]."""
     return f"[{form}, period ended {period or 'unknown'} | {'; '.join(searches)} | {'; '.join(terms)}]"
-
-NO_FILINGS = "No SEC filings in the last 18 months."
-
-
-def no_filings(docs):
-    """True if the existing fetch found nothing, or its newest filing is more than 18 months old."""
-    return not docs or max(d[1] for d in docs) < (date.today() - timedelta(days=548)).isoformat()
 ```
 
 ## Revenue breakdown
