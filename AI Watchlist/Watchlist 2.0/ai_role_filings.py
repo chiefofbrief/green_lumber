@@ -11,7 +11,7 @@ For each company: fetches its latest annual report (10-K, 20-F or 40-F) and late
 the Filing passages section (each filing in document order, every passage tagged). A company with none
 of these filings gets one line: the No SEC filings flag.
 
-Self-contained: needs nothing else from the repository. Default output folder: AI Watchlist/Watchlist 2.0/output.
+Default output folder: AI Watchlist/Watchlist 2.0/output.
 """
 
 import json
@@ -101,7 +101,7 @@ def fetch_filings(symbol):
 
 
 # ---------------------------------------------------------------------------
-# Searches (AI Role Components.md, Searches)
+# Searches
 # ---------------------------------------------------------------------------
 
 WINDOW = 0.5   # each side of a match keeps this share of the search's window

@@ -9,7 +9,7 @@ For each company: fetches FMP stock news for the last 13 weeks, one request per 
 AI-related articles per week (newest first), and writes {SYMBOL}_news.md: the News section.
 Needs the FMP_API_KEY environment variable.
 
-Self-contained: needs nothing else from the repository. Default output folder: AI Watchlist/Watchlist 2.0/output.
+Default output folder: AI Watchlist/Watchlist 2.0/output.
 """
 
 import json
@@ -25,7 +25,7 @@ REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 OUT = os.path.join(REPO, "AI Watchlist", "Watchlist 2.0", "output")
 
 # ---------------------------------------------------------------------------
-# News (AI Role Components.md, News)
+# News
 # ---------------------------------------------------------------------------
 
 NEWS_URL = "https://financialmodelingprep.com/stable/news/stock"

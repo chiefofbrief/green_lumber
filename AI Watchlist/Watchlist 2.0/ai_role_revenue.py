@@ -11,7 +11,7 @@ annual product breakdown as a check, and writes {SYMBOL}_revenue.md: the Revenue
 A company with none of these filings gets the No SEC filings flag, followed by FMP's figures.
 Needs the FMP_API_KEY environment variable.
 
-Self-contained: needs nothing else from the repository. Default output folder: AI Watchlist/Watchlist 2.0/output.
+Default output folder: AI Watchlist/Watchlist 2.0/output.
 """
 
 import json
@@ -74,7 +74,7 @@ def fetch_filings(symbol):
 
 
 # ---------------------------------------------------------------------------
-# Revenue breakdown (AI Role Components.md, Revenue breakdown)
+# Revenue breakdown
 # ---------------------------------------------------------------------------
 
 # Revenue figures are read from the filing's inline XBRL tags (the raw filing HTML, before it is converted to text).
