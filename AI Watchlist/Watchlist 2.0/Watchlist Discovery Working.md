@@ -256,10 +256,10 @@ Tested on NOW and CRWD (approved test, all five digital searches, latest 10-K an
 - Revenue breakdown: read from each filing's XBRL tags (segment, product, market; every tagged period; % of total and growth from the same filing), plus FMP's annual product breakdown for the last three years as a check.
 - News: FMP only, last 13 weeks, filtered for AI terms and the major labs, hyperscalers and chip makers (a company's own name does not count for its own news), up to 4 articles per week.
 - Output: separate scripts, one well-organized file per company: header (symbol, name, sub-sectors, No SEC filings flag), revenue breakdown (filings, then FMP), filing passages in document order within each filing (as in the deep dive), news. Fine details to be decided.
+- No fraud, attack or threat filter. The searches were tested and their remaining noise (mostly risk-factor text) is accepted.
 - No SEC filings: a company with no 10-K, 10-Q, 20-F or 40-F in the last 18 months is flagged "No SEC filings" and stays on the base list only. Any company with one of these takes part. About 22 of roughly 400 are flagged: about 20 foreign companies traded over the counter, plus SKHY and BIP until they file a report on their new SEC IDs (NWE to be checked). Reruns pick up a company once it files.
 
 **Still being worked out**
-- Whether to filter out sentences with words like fraud, attack or threat. Filtering on words like "may" does not work.
 - What the AI Role step outputs.
 
 ## After the AI Role (tentative outline only, not decided)
