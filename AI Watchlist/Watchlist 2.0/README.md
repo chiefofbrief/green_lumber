@@ -1,0 +1,64 @@
+# Watchlist 2.0
+
+## AI Role
+
+Builds one file per company with what its SEC filings, its revenue figures and recent news say about its AI role.
+
+### How to run
+
+```bash
+ai_role_run.py MU=memory GOOG=data,processors,runtime,tools
+```
+
+- Each company is written as `SYMBOL=sub-sectors`, with the sub-sectors separated by commas.
+- `ai_role_run.py` runs the three scripts below, then combines their outputs.
+- Add `--combine-only` to only rebuild the combined files from outputs already saved.
+- Add `--out DIR` to write somewhere else.
+- The revenue, news and run scripts need the `FMP_API_KEY` environment variable.
+
+### Output
+
+`{SYMBOL}_ai_role.md`, in this order:
+1. **Header:** symbol, company name (from FMP), sub-sectors, and "No SEC filings" if the company has none.
+2. **Revenue breakdown**, from `ai_role_revenue.py`.
+3. **Filing passages**, from `ai_role_filings.py`.
+4. **News**, from `ai_role_news.py`.
+
+Each script also saves its own section as `{SYMBOL}_revenue.md`, `{SYMBOL}_filings.md` or `{SYMBOL}_news.md`.
+
+### Filings fetch (used by the filings and revenue scripts)
+
+- **Source:** SEC EDGAR.
+  - `sec.gov/files/company_tickers.json` maps the ticker to the company's SEC ID.
+  - `data.sec.gov/submissions/CIK{id}.json` gives the list of its filings.
+  - `sec.gov/Archives/edgar/data/...` is where each filing is downloaded.
+- **What it takes:** both the latest annual report (10-K, 20-F or 40-F) and the latest 10-Q, when they exist. If only one exists, it takes that one. Foreign filers don't file 10-Qs, so they get the annual report only.
+- **If there are none,** the company is flagged "No SEC filings".
+
+### `ai_role_filings.py`: filing passages
+
+- **Usage:** `ai_role_filings.py SYMBOL=sub-sectors ...`
+- **Searches** each filing for AI-related terms, based on the company's sub-sectors:
+  - A physical sub-sector (processors, racks, memory, wafers, networking, cooling, power, electrical) runs its own search.
+  - Any digital sub-sector (runtime, trust, tools, data) runs all five digital searches: Models and Inference, Runtime, Trust, Tools, Data.
+- **Broad terms are gated.** For example, "DRAM" or "servers" only count if an AI or data center term appears within about two sentences.
+- **Each match** keeps about 125 characters on either side, widened to whole sentences. Overlapping matches are merged.
+- **Passages** are listed by filing, in document order. Each starts with a tag: `[10-K, period ended 2026-09-03 | Memory | hbm; dram]` (form and period, the searches that found it, the matched terms).
+
+### `ai_role_revenue.py`: revenue breakdown
+
+- **Usage:** `ai_role_revenue.py SYMBOL ...`
+- **From the filings:** reads the revenue figures tagged in each filing (inline XBRL), broken down by segment, product and market.
+  - It covers every period the filing tags: years from the annual report; the quarter and year-to-date from the 10-Q.
+  - Each figure shows revenue in millions, its % of the company total, and growth against the same period a year earlier, both taken from the same filing.
+- **From FMP** (`/stable/revenue-product-segmentation`): the annual product breakdown for the last 3 years, as a check on the filing figures.
+  - It shows values only.
+  - It's skipped if FMP's data is more than about a year older than the filing's annual report.
+
+### `ai_role_news.py`: news
+
+- **Usage:** `ai_role_news.py SYMBOL ...`
+- **Source:** FMP (`/stable/news/stock`), the last 13 weeks, one request per week.
+- **What FMP gives** for each article: title, source, URL, date and a short excerpt, not the full article.
+- **Filter:** an article is kept if its title or excerpt mentions an AI term or the name of a major AI lab, hyperscaler or chip maker. A company's own name doesn't count for its own news.
+- **Kept:** up to 4 articles per week, newest first, at most 52 in total.
