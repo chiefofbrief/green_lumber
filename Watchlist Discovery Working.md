@@ -16,6 +16,7 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 - Current holdings are out of scope.
 
 ## Rules for building it
+- No new scripts in the components doc without agreeing on it first.
 - Source files never change.
 - Every script or prompt we change is copied into the AI Watchlist folder, and the copy is changed there.
 - The AI Watchlist README must be updated to document each copy.
