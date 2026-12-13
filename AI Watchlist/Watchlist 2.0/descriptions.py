@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-Watchlist 2.0, Step 1: screener.
+Watchlist 2.0, Step 1: descriptions.
 
 Usage (from the repository root):
-    python3 screener.py [--out DIR]
+    python3 descriptions.py [--out DIR]
 
 The starting universe for discovery. The same filters as scripts/screener scripts/large_actives_with_metrics.py,
 plus a 10% growth floor, and only the columns the next steps need.
@@ -20,7 +20,7 @@ plus a 10% growth floor, and only the columns the next steps need.
   calls: company-screener (one per exchange); per company, profile and quarterly income statement;
          quote-short for exchange rates.
 
-Output: screener.csv with symbol, company_name, industry, description.
+Output: descriptions.csv with symbol, company_name, industry, description.
 API key: FMP_API_KEY.
 """
 import csv
@@ -209,7 +209,7 @@ def main():
     if not API_KEY:
         sys.exit("FMP_API_KEY is not set in the environment.")
     os.makedirs(out_dir, exist_ok=True)
-    out_path = os.path.join(out_dir, "screener.csv")
+    out_path = os.path.join(out_dir, "descriptions.csv")
 
     t0 = time.monotonic()
     base = get_baseline()
