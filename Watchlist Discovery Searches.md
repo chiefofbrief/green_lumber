@@ -1,8 +1,10 @@
-# Watchlist Discovery Searches
+# AI Role Filing Components
 
-**Final, approved searches for the AI Role filing step.** Decisions and reasons are in `Watchlist Discovery Working.md`.
+**Final, approved components of the AI Role filing script.** Decisions and reasons are in `Watchlist Discovery Working.md`.
 
-## Detail
+## Searches
+
+### Detail
 
 - One search per physical sub-sector. Processors, Racks, Memory, Wafers, Networking, Cooling, Power and Electrical each run only for companies in that sub-sector.
 - Five digital searches: Models and Inference, Runtime, Trust, Tools and Data. A company in any digital sub-sector (runtime, trust, tools, data) runs all five.
@@ -15,7 +17,7 @@
   - drop the `ALWAYS` searches;
   - remove duplicate search names, since several digital sub-sectors map to the same five searches.
 
-## Script block
+### Script block
 
 ```python
 WINDOW = 0.5   # each side of a match keeps this share of the search's window
@@ -72,4 +74,175 @@ GATED = {
     "Data": r"domain-specific|system of record",
 }
 CONTEXT = r"\bAI\b|artificial intelligence|data ?cent(er|re)s?|hyperscal|cloud (service )?providers?|generative|\binference\b|large language|\bLLMs?\b|machine learning|\bHPC\b|high[- ]performance comput|agentic|AI agents?|neural|model training|co-locat|large loads?|OpenAI|Anthropic|Microsoft|\bMeta\b|Google|Amazon"
+```
+
+## Revenue breakdown
+
+### Detail
+
+- Source: the inline XBRL tags in each filing (the latest annual filing and, for US filers, the latest 10-Q). It reads the same download as the searches: the script keeps each filing's raw HTML before converting it to text, and passes it to `filing_revenue(form, html)`.
+- Revenue: the standard revenue tags only (US GAAP and IFRS), in the order listed in `REVENUE_TAGS`.
+- Breakdowns: by segment, product (or service) and market, and pairs of them (such as segment x product). The "operating segments" label only marks a segment figure and is ignored. A figure with any other label (geography, customers, timing, acquisitions and so on) is left out.
+- Periods: every period the filing tags that has a company total: years from the annual filing; the quarter and year-to-date from the 10-Q.
+- Each cell: revenue in millions, its % of the company total for that period, and growth against the same-length period a year earlier. Growth uses two figures from the same filing, so restated segments are compared with restated figures. No growth when the earlier figure is missing, zero or negative.
+- Names: the tag names made readable (for example "AI Optimized Servers And Networking").
+- The script writes `REVENUE_NOTE` once above the section.
+- FMP: `fmp_revenue(symbol, api_key, filing_year_end)` adds FMP's annual product breakdown for the last three fiscal years, as a check on the filing figures. `api_key` comes from the `FMP_API_KEY` environment variable; `filing_year_end` is the end date of the filing's latest annual period, or None for a company with no SEC filing.
+  - Values only, no % or growth: FMP does not restate earlier years when segments change.
+  - Skipped when FMP's latest year ends more than 400 days before the filing's latest annual period, or more than 548 days before today when there is no filing.
+  - Annual only: quarterly segment data needs a higher FMP plan.
+
+### Script block
+
+```python
+import json, os, re, urllib.request
+from datetime import date
+
+# Revenue figures are read from the filing's inline XBRL tags (the raw filing HTML, before it is converted to text).
+REVENUE_TAGS = ["us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax", "us-gaap:Revenues",
+                "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax", "us-gaap:SalesRevenueNet",
+                "ifrs-full:Revenue", "ifrs-full:RevenueFromContractsWithCustomers"]  # in order of preference
+BREAKDOWN_LABELS = {"us-gaap:StatementBusinessSegmentsAxis": "Segment",
+                    "srt:ProductOrServiceAxis": "Product", "ifrs-full:ProductsAndServicesAxis": "Product",
+                    "ifrs-full:MarketsOfCustomersAxis": "Market"}
+SEGMENT_FIGURE = ("srt:ConsolidationItemsAxis", "us-gaap:OperatingSegmentsMember")  # marks a segment figure; not a breakdown
+LABEL_ORDER = ["Segment", "Market", "Product"]
+PERIOD_ORDER = ["Quarter", "Six months", "Nine months", "Year"]
+FMP_BASE = "https://financialmodelingprep.com/stable"
+FMP_YEARS = 3
+REVENUE_NOTE = "Rows can overlap (a product can sit inside a segment). Each % is of the company total for that period."
+
+
+def _days(start, end):
+    return (date.fromisoformat(end) - date.fromisoformat(start)).days
+
+
+def _period_kind(days):
+    if 80 <= days <= 100: return "Quarter"
+    if 170 <= days <= 190: return "Six months"
+    if 260 <= days <= 285: return "Nine months"
+    if 330 <= days <= 400: return "Year"
+    return None
+
+
+def _readable(tag):
+    name = re.sub(r"(Member|Axis)$", "", tag.split(":")[-1])
+    return re.sub(r"(?<=[a-z0-9])(?=[A-Z])|(?<=[A-Z])(?=[A-Z][a-z])", " ", name)
+
+
+def _contexts(html):
+    out = {}
+    for m in re.finditer(r'<(?:\w+:)?context\b[^>]*\bid="([^"]+)"(.*?)</(?:\w+:)?context>', html, re.S | re.I):
+        body = m.group(2)
+        if re.search(r"typedMember", body, re.I):
+            continue
+        start, end = re.search(r"startDate>\s*([\d-]+)", body), re.search(r"endDate>\s*([\d-]+)", body)
+        if start and end:
+            labels = re.findall(r'<(?:\w+:)?explicitMember[^>]*dimension="([^"]+)"[^>]*>\s*([^<\s]+)\s*<', body, re.I)
+            out[m.group(1)] = (labels, start.group(1), end.group(1))
+    return out
+
+
+def _revenue_rows(html):
+    """{(labels, start, end): (preference, value, unit)} for revenue figures carrying only breakdown labels."""
+    ctx, rows = _contexts(html), {}
+    for m in re.finditer(r"<ix:nonFraction\b([^>]*)>(.*?)</ix:nonFraction>", html, re.S | re.I):
+        a = dict(re.findall(r'(\w+)="([^"]*)"', m.group(1)))
+        if a.get("name") not in REVENUE_TAGS or a.get("contextRef") not in ctx:
+            continue
+        labels, start, end = ctx[a["contextRef"]]
+        labels = [(axis, member) for axis, member in labels if (axis, member) != SEGMENT_FIGURE]
+        if len(labels) > 2 or any(axis not in BREAKDOWN_LABELS for axis, _ in labels):
+            continue
+        text = re.sub(r"<[^>]+>", "", m.group(2)).replace(",", "")
+        value = float(re.sub(r"[^\d.]", "", text) or 0) * 10 ** int(a.get("scale", "0") or 0)
+        if a.get("sign") == "-":
+            value = -value
+        key = (tuple(sorted(((BREAKDOWN_LABELS[axis], _readable(member)) for axis, member in labels),
+                            key=lambda t: LABEL_ORDER.index(t[0]))), start, end)
+        pref = REVENUE_TAGS.index(a["name"])
+        if key not in rows or pref < rows[key][0]:
+            rows[key] = (pref, value, a.get("unitRef", ""))
+    return rows
+
+
+def _growth(value, prior):
+    if prior is None or prior <= 0:
+        return ""
+    g = round((value / prior - 1) * 100)
+    return f" · {'+' if g > 0 else ''}{g}%"
+
+
+def filing_revenue(form, html):
+    """Markdown tables of revenue by segment, product and market for every period the filing tags.
+    Each cell: revenue · % of the company total · growth vs the same-length period a year earlier,
+    both figures taken from this same filing."""
+    rows = _revenue_rows(html)
+    totals = {(s, e) for (labels, s, e) in rows if labels == () and _period_kind(_days(s, e))}
+    if not totals:
+        return [f"## {form}: no company revenue total tagged", ""]
+    unit = next(u for (labels, s, e), (_, v, u) in rows.items() if labels == ()).upper().replace("U_", "")
+    out = []
+    for kind in PERIOD_ORDER:
+        periods = sorted((p for p in totals if _period_kind(_days(*p)) == kind), key=lambda p: p[1], reverse=True)
+        if not periods:
+            continue
+
+        def year_before(p):
+            for q in periods:
+                if 340 <= _days(q[1], p[1]) <= 390 and abs(_days(*q) - _days(*p)) <= 10:
+                    return q
+            return None
+
+        labels_seen = sorted({labels for (labels, s, e) in rows if (s, e) in periods},
+                             key=lambda l: (len(l), [k for k, _ in l], l[0][1] if len(l) == 2 else "",
+                                            -rows.get((l, *periods[0]), (0, 0))[1]))
+        out += [f"## {form}, {kind.lower()}, {unit} millions", "",
+                "| Row | " + " | ".join(f"{kind} to {p[1]}" for p in periods) + " |",
+                "|---|" + "---|" * len(periods)]
+        for labels in labels_seen:
+            cells = []
+            for p in periods:
+                r = rows.get((labels, *p))
+                if not r:
+                    cells.append("")
+                    continue
+                cell = f"{r[1] / 1e6:,.0f}"
+                if labels:
+                    cell += f" · {r[1] / rows[((), *p)][1] * 100:.0f}%"
+                q = year_before(p)
+                pr = rows.get((labels, *q)) if q else None
+                cells.append(cell + _growth(r[1], pr[1] if pr else None))
+            name = (" x ".join(k for k, _ in labels) + ": " + " / ".join(n for _, n in labels)) if labels else "Total"
+            out.append(f"| {name} | " + " | ".join(cells) + " |")
+        out.append("")
+    return out
+
+
+def fmp_revenue(symbol, api_key, filing_year_end=None):
+    """FMP's annual product breakdown, last FMP_YEARS fiscal years, values only (a check on the filing figures).
+    Skipped when FMP's latest year ends more than 400 days before the filing's latest annual period
+    (or, with no filing, more than 548 days before today)."""
+    url = f"{FMP_BASE}/revenue-product-segmentation?symbol={symbol}&apikey={api_key}"
+    try:
+        with urllib.request.urlopen(url, timeout=30) as r:
+            data = json.load(r)
+    except Exception as e:
+        return [f"## FMP: request failed ({type(e).__name__})", ""]
+    years = sorted((y for y in data if isinstance(y, dict) and y.get("date") and y.get("data")),
+                   key=lambda y: y["date"], reverse=True)[:FMP_YEARS] if isinstance(data, list) else []
+    if not years:
+        return ["## FMP: no product breakdown", ""]
+    ref, limit = (filing_year_end, 400) if filing_year_end else (date.today().isoformat(), 548)
+    if _days(years[0]["date"], ref) > limit:
+        return [f"## FMP: skipped, latest year ends {years[0]['date']} (out of date)", ""]
+    cur = years[0].get("reportedCurrency", "")
+    names = sorted({n for y in years for n in y["data"]}, key=lambda n: -(years[0]["data"].get(n) or 0))
+    out = [f"## FMP, year, {cur} millions", "",
+           "| Row | " + " | ".join(f"FY{y['fiscalYear']} to {y['date']}" for y in years) + " |",
+           "|---|" + "---|" * len(years)]
+    for n in names:
+        out.append(f"| {n} | " + " | ".join(f"{y['data'][n] / 1e6:,.0f}" if isinstance(y["data"].get(n), (int, float)) else ""
+                                          for y in years) + " |")
+    return out + [""]
 ```
