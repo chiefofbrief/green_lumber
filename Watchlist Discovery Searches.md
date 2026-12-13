@@ -1,8 +1,8 @@
 # Watchlist Discovery Searches
 
-**Final, approved patterns for the AI Role filing searches.** The final test has not run yet. If it changes anything, this file is updated.
+**Final, approved patterns for the AI Role filing searches.**
 
-Decisions, reasons and test results are in `Watchlist Discovery Working.md`.
+Decisions and reasons are in `Watchlist Discovery Working.md`.
 
 ## Rules
 
