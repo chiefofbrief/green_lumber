@@ -5,10 +5,7 @@ Watchlist 2.0, Step 2: staging.
 Usage (from the repository root):
     python3 staging.py [--out DIR]
 
-Reads descriptions.csv from DIR and stages it for all 12 sub-sectors at once. The sub-sectors' industries,
-searches and paired terms, the term cleaning and the matching are copied word for word from the staging
-script in prompts/AI Sub-Sector Shortlist Prompt (Shortlist 1).md, with one addition: the Chip design
-search in processors.
+Reads descriptions.csv from DIR and stages it for all 12 sub-sectors at once:
   - a company in one of the sub-sector's industries is staged;
   - a company in another industry is staged if any search matches its description;
   - a paired term counts only if its context word also appears in the same description.
@@ -27,7 +24,6 @@ import sys
 
 OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output")
 
-# Copied word for word from the Shortlist 1 staging script, plus the Chip design search in processors.
 SUBSECTORS = {
     "networking": {
         "industries": [
@@ -174,7 +170,7 @@ SUBSECTORS = {
             ("Accelerators and chips", r"\bGPUs?\b|\bTPUs?\b|\bASICs?\b|\bXPUs?\b|custom (silicon|chips?|processors?)|merchant silicon|accelerated comput\w+|accelerated data cent(er|re)|high-performance accelerators?|AI (chips?|accelerators?|processors?|silicon|servers?|compute)|wafer-scale|\bNPUs?\b|neural processing|\bFPGAs?\b|semi-?custom|customer-specific|Blackwell|Trainium|Inferentia|\bMaia\b|\bMTIA\b|\bInstinct\b|\bJetson\b|\bGaudi\b|mixed fleets?|rack[- ]scale"),
             ("CPUs", r"\bCPUs?\b|server (CPUs?|processors?)|\bmicroprocessors?\b|\bXeon\b|\bEPYC\b|Graviton|Arm-based|Arm Holdings|system[- ]on[- ]chip|\bSoCs?\b|high[- ]performance comput\w+|\bHPC\b|agentic CPU|CPU-to-GPU"),
             ("Software around the accelerator", r"\bCUDA\b|\bROCm\b|\bcompilers?\b|\bkernels?\b|serving frameworks?|software (stack|ecosystem) for (AI|GPU)"),
-            ("Chip design", r"electronic design automation|\bEDA\b|chip (design|verification)|\bIC design"),  # added in Watchlist 2.0
+            ("Chip design", r"electronic design automation|\bEDA\b|chip (design|verification)|\bIC design"),
             ("Hyperscalers", r"Amazon Web Services|\bAWS\b|Google Cloud|\bAzure\b|Alibaba Cloud|Intelligent Cloud|cloud computing (solutions|services)"),
         ],
         # A match counts only if a context word also appears in the same description.
@@ -233,7 +229,6 @@ SUBSECTORS = {
 }
 
 
-# Copied word for word from the Shortlist 1 staging script.
 def clean(term):
     term = re.sub(r"\s+", " ", term.lower()).strip()
     for ch in "[]|;/":
@@ -242,7 +237,7 @@ def clean(term):
 
 
 def match(S, desc):
-    """The Shortlist 1 matching, word for word: the tag groups for one description in one sub-sector."""
+    """The tag groups for one description in one sub-sector."""
     searches = [(n, re.compile(p, re.I)) for n, p in S["searches"]]
     paired = [(re.compile(p, re.I), re.compile(c, re.I)) for p, c in S["paired"]]
     groups = []
