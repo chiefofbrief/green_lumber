@@ -8,7 +8,7 @@ Steps 1 to 3: from the universe of companies to the ones the model keeps from th
 - Calls: per company, the profile and the quarterly income statement, plus exchange rates.
 - Accepted limitations: companies that report every six months get growth over the wrong periods, and companies with fewer than 8 quarters of history are dropped.
 
-## Step 2: Staging (planned, not built: `staging.py`)
+## Step 2: Staging (built and tested: `staging.py`)
 - The 12 sub-sectors' industries, searches and paired terms, copied word for word from the staging script in `prompts/AI Sub-Sector Shortlist Prompt (Shortlist 1).md`, with the same matching logic.
 - One run for all 12 sub-sectors over `descriptions.csv`.
 - Outputs:
