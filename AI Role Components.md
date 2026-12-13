@@ -6,6 +6,7 @@
 
 ### Detail
 
+- Fetch: the latest annual report (10-K, 20-F or 40-F) and the latest 10-Q. Either one alone is enough. If there are none, the company is flagged `NO_FILINGS`. Downloads use the existing helpers in `sec_filings.py`, unchanged. The searches read `sec.html_to_text(html)`; the revenue breakdown reads the HTML.
 - One search per physical sub-sector. Processors, Racks, Memory, Wafers, Networking, Cooling, Power and Electrical each run only for companies in that sub-sector.
 - Five digital searches: Models and Inference, Runtime, Trust, Tools and Data. A company in any digital sub-sector (runtime, trust, tools, data) runs all five.
 - A company in both physical and digital sub-sectors runs all five digital searches plus its own physical ones.
@@ -20,7 +21,33 @@
 ### Script block
 
 ```python
+import os
 import re
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "scripts", "stock scripts"))
+import sec_filings as sec  # noqa: E402  (existing SEC download helpers, unchanged)
+
+ANNUAL_FORMS = ["10-K", "20-F", "40-F"]
+NO_FILINGS = "No SEC filings: no 10-K, 10-Q, 20-F or 40-F found."
+
+
+def fetch_filings(symbol):
+    """The latest annual report (10-K, 20-F or 40-F) and the latest 10-Q, as [(form, filed, period, html)].
+    Either one alone is enough. An empty list means the company is flagged NO_FILINGS."""
+    cik = sec.get_cik(symbol)
+    if not cik:
+        return []
+    filings = sec.parse_filings(sec.sec_get(f"https://data.sec.gov/submissions/CIK{cik}.json", as_json=True))
+    out = []
+    for forms in (ANNUAL_FORMS, ["10-Q"]):
+        found = [f for f in filings if f["form"] in forms and f["doc"]]
+        if found:
+            d = max(found, key=lambda f: f["filingDate"])
+            html = sec.sec_get(sec.doc_url(cik, d["accession"], d["doc"]))
+            out.append((d["form"], d["filingDate"], d["reportDate"] or "", html))
+    return out
+
 
 WINDOW = 0.5   # each side of a match keeps this share of the search's window
 CAP = 2000     # max characters per passage
