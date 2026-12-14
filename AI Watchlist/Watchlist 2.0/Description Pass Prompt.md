@@ -1,6 +1,6 @@
 # Description Pass Prompt
 
-**Description pass** asks one question about each company: is it positioned to meaningfully benefit from the growth of the `{SUBSECTOR}` sub-sector, based on the products and services it offers or could reasonably offer?
+**Description pass** asks one question about each company: is it positioned to meaningfully benefit from the growth of the `{SUBSECTOR}` sub-sector, based on the products and services it offers or could reasonably offer? Meaningful means the benefit could become a major driver of the company's growth.
 
 The companies come from a script that gathered every company that might belong to the sub-sector, from its industry or from words in its description. You answer the question for each company, and keep the ones where the answer is yes, each with a reason.
 
@@ -37,12 +37,13 @@ After the last chunk, combine your notes into one list and write it to `picks_{S
 ## Common mistakes to avoid
 These keep the question in view:
 - **Judging by whether the description mentions AI.** Judge the business. Descriptions often say nothing about AI, especially for digital companies. A vertical software company whose customers' work runs inside its system holds data that models lack, even if its description never mentions AI.
-- **Dropping a company because you can't tell how much the growth would matter to it.** If you can't tell, keep it.
+- **Relying on the description alone.** Descriptions can leave out a company's main businesses or be out of date. Check each company against what you know about it.
+- **Misjudging "meaningfully".** Judge it by whether the company has the capabilities to make the benefit that large. If you can't tell, keep it.
 - **Judging by the matched terms.** The terms in the tag are hints only. A company tagged `no match` can be positioned to benefit, and a company with many matches may not be.
 - **Judging the later chunks less carefully than the early ones.**
 
 ## Rules
-- Base the decision primarily on the company's description. Your knowledge of the company can be incorporated, or even dispute the description, where it adds value, but it must be labeled as '(background knowledge)' in the reason.
+- Judge each company from its description and what you know about it. Label any point from your own knowledge '(background knowledge)' in the reason.
 - Use only the files this prompt names. Do not look anything up.
 - Never alter `AI Sub-Sectors.md` or `staged_{SUBSECTOR}.md`. `picks_{SUBSECTOR}.md` is the only file you write; do not write process notes or commentary into it.
 - Run every command from the repository root. Run each script exactly as written: as a single inline command, every time, pasted from this prompt into the command. Do not save it to a file, run a saved copy, split it up or edit it, including removing the other sub-sectors from the **`Section Script`**'s table. The only things you supply are the arguments shown in each step.
