@@ -23,6 +23,14 @@ Steps (agreed):
 Decided:
 - AI Role read objective: give an accurate, evidence-based account of each company's business: what it does today across the AI sub-sectors, and what it is positioned to do, so the judge and the growth step can decide without reading the sources.
 - AI Role read question: what does the company do today, and what is it well positioned to do, across the AI sub-sectors? Fact and inference are kept visibly separate.
+- AI Role read criteria (agreed):
+  1. Fact and inference stay separate. "Today" reports what the sources show, naming each source (10-K, 10-Q, revenue figures, news, or "(background knowledge)"). "Well positioned" ties every point to that evidence.
+  2. "Today" covers the whole business: what it sells and to whom; how large each part is and how fast it is growing, where the figures show it; what is outside the AI sub-sectors and how large; management's stated plans and guidance, with their periods; what it is investing in.
+  3. When the sources show nothing, say so plainly. One source saying nothing is silence; nothing in any source is absence. Thin news is missing information, especially for smaller companies.
+  4. "Well positioned" rests on what the company offers, its capabilities and its plans, not on how often it mentions AI.
+  5. Weight by size: something small gets a brief mention.
+  6. No judgments: no keep or drop, no verdict on a credible path, no assessment of growth.
+  - The read may name sub-sectors where the evidence ties the company to them.
 - Each step gets source material, not the previous step's conclusions. Conclusions are saved for training.
 - Physical filing searches stay tied to each company's sub-sectors; any digital sub-sector runs all digital searches.
 - Step 1 is built and tested: `ai_role_gather.py --candidates [sub-sectors]`, about 11 seconds a company. Filings older than two years count as none.
