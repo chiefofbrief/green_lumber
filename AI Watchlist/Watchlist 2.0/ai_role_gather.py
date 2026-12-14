@@ -9,6 +9,7 @@ Usage (from the repository root):
         Runs every company in candidates.csv in the output folder, using its sub-sectors column.
         With sub-sectors given, only the companies with at least one of them, e.g. --candidates power
         or --candidates data,trust,runtime,tools.
+        With --candidates, also writes ai_role_batches.md: every candidate, in industry order, in batches of BATCH_SIZE.
     python3 "AI Watchlist/Watchlist 2.0/ai_role_gather.py" --combine-only SYMBOL [SYMBOL ...] [--out DIR]
         Only rebuilds the sources files from the outputs already in the folder.
 
@@ -28,6 +29,7 @@ OUT = os.path.join(HERE, "output")
 NO_FILINGS = "No SEC filings: no 10-K, 10-Q, 20-F or 40-F in the last two years."
 SUBSECTORS = ["networking", "power", "electrical", "wafers", "cooling", "data",
               "trust", "runtime", "processors", "racks", "memory", "tools"]
+BATCH_SIZE = 20   # companies per AI Role read session
 
 
 def read(path):
@@ -48,6 +50,15 @@ def combine(symbol, name, description, out_dir):
     text = "\n".join(header) + "\n\n" + "\n\n".join([description, revenue, filings, news]) + "\n"
     with open(os.path.join(out_dir, f"{symbol}_ai_role_sources.md"), "w", encoding="utf-8") as fh:
         fh.write(text)
+
+
+def write_batches(rows, out_dir):
+    rows = sorted(rows, key=lambda r: (r["industry"], r["company_name"]))
+    symbols = [r["symbol"] for r in rows]
+    lines = [f"Batch {n // BATCH_SIZE + 1}: {', '.join(symbols[n:n + BATCH_SIZE])}"
+             for n in range(0, len(symbols), BATCH_SIZE)]
+    with open(os.path.join(out_dir, "ai_role_batches.md"), "w", encoding="utf-8") as fh:
+        fh.write("\n".join(lines) + "\n")
 
 
 def main():
@@ -88,6 +99,7 @@ def main():
             print("No candidates match.")
             sys.exit(1)
         print(f"{len(args)} companies from candidates.csv")
+        write_batches(rows, out_dir)
     if not args:
         print(__doc__)
         sys.exit(1)

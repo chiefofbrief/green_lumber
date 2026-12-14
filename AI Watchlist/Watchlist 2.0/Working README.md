@@ -130,6 +130,8 @@ ai_role_gather.py MU=memory GOOG=data,processors,runtime,tools
 
 Each script also saves its own section as `{SYMBOL}_revenue.md`, `{SYMBOL}_filings.md` or `{SYMBOL}_news.md`.
 
+With `--candidates`, it also writes `ai_role_batches.md`: every candidate, in industry order, in batches of 20 (`BATCH_SIZE` in `ai_role_gather.py`). Each batch is one AI Role read session.
+
 ### Filings fetch (used by the filings and revenue scripts)
 
 - **Source:** SEC EDGAR.
