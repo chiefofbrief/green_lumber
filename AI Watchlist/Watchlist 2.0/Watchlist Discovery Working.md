@@ -13,9 +13,22 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 
 ## Step 4: AI Role (built: see `Working README.md`)
 Objective (agreed): narrow the candidates to the companies with a credible path to meaningfully benefit from the growth of their sub-sectors, and give the growth step the context it needs to judge them.
+Steps (agreed):
+1. Gather (script): for each company in `candidates.csv`, its filing passages, revenue breakdown and news in one source file.
+2. Describe (prompt, in batches): each session reads all of `AI Sub-Sectors.md` as context, then writes each company's AI Role read from its description and source file. No keep or drop, no sub-sector labels, and no earlier labels or reasons.
+3. Collect (script): joins the reads for the judge.
+4. Judge (prompt): decides each company's sub-sectors (added or dropped) and whether it has a credible path to meaningfully benefit. Its file, with reasons, is saved.
+5. Combine (script): one file for the growth step: each kept company, its sub-sectors and its AI Role read. No judge reasons.
+
+Decided:
+- Each step gets source material, not the previous step's conclusions. Conclusions are saved for training.
+- Physical filing searches stay tied to each company's sub-sectors; any digital sub-sector runs all digital searches.
+
 Still open:
-- What the AI Role step outputs.
-- Reading each company's sub-sectors from Step 3's candidates file. For now they are typed in the command.
+- Step 1: remove the sub-sectors from the source file's header; read companies from `candidates.csv` instead of the command.
+- Step 2: batch size.
+- Step 4: one run per sub-sector, or batches by industry with all of `AI Sub-Sectors.md` in every session.
+- The question and criteria drafted for the judge, and the output of each step.
 
 ## After the AI Role (agreed, not built)
 1. **Growth:** one read covering growth now and ahead, with a filter. The bar is strict: strong growth ahead, driven by AI. Run Steps 1 to 4, check the count, and tighten the bar if the list is over about 100.
