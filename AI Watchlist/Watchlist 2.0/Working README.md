@@ -113,6 +113,7 @@ ai_role_run.py MU=memory GOOG=data,processors,runtime,tools
 ```
 
 - Each company is written as `SYMBOL=sub-sectors`, with the sub-sectors separated by commas.
+- Or add `--candidates` to run every company in `candidates.csv`, or `--candidates power` (or several, comma-separated, such as `--candidates data,trust,runtime,tools`) to run only the companies with at least one of those sub-sectors.
 - `ai_role_run.py` runs the three scripts below, then combines their outputs.
 - Add `--combine-only` to only rebuild the combined files from outputs already saved.
 - Add `--out DIR` to write somewhere else.
@@ -135,6 +136,7 @@ Each script also saves its own section as `{SYMBOL}_revenue.md`, `{SYMBOL}_filin
   - `data.sec.gov/submissions/CIK{id}.json` gives the list of its filings.
   - `sec.gov/Archives/edgar/data/...` is where each filing is downloaded.
 - **What it takes:** both the latest annual report (10-K, 20-F or 40-F) and the latest 10-Q, when they exist. If only one exists, it takes that one. Foreign filers don't file 10-Qs, so they get the annual report only.
+- **Filings older than two years are ignored.**
 - **If there are none,** the company is flagged "No SEC filings".
 
 ### `ai_role_filings.py`: filing passages

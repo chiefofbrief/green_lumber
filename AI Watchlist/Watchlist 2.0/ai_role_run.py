@@ -5,6 +5,10 @@ AI Role: run all and combine.
 Usage (from the repository root):
     python3 "AI Watchlist/Watchlist 2.0/ai_role_run.py" SYMBOL=subsector,subsector [SYMBOL=...] [--out DIR]
         Runs the filings, revenue and news scripts for these companies, then combines their outputs.
+    python3 "AI Watchlist/Watchlist 2.0/ai_role_run.py" --candidates [subsector,subsector] [--out DIR]
+        Runs every company in candidates.csv in the output folder, using its sub-sectors column.
+        With sub-sectors given, only the companies with at least one of them, e.g. --candidates power
+        or --candidates data,trust,runtime,tools.
     python3 "AI Watchlist/Watchlist 2.0/ai_role_run.py" --combine-only SYMBOL [SYMBOL ...] [--out DIR]
         Only rebuilds the combined files from the outputs already in the folder.
 
@@ -14,6 +18,7 @@ then Revenue breakdown, Filing passages and News, from {SYMBOL}_revenue.md, {SYM
 Default output folder: AI Watchlist/Watchlist 2.0/output.
 """
 
+import csv
 import json
 import os
 import subprocess
@@ -23,8 +28,10 @@ import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
-NO_FILINGS = "No SEC filings: no 10-K, 10-Q, 20-F or 40-F found."
+NO_FILINGS = "No SEC filings: no 10-K, 10-Q, 20-F or 40-F in the last two years."
 PROFILE_URL = "https://financialmodelingprep.com/stable/profile"
+SUBSECTORS = ["networking", "power", "electrical", "wafers", "cooling", "data",
+              "trust", "runtime", "processors", "racks", "memory", "tools"]
 
 
 def company_name(symbol, api_key):
@@ -66,6 +73,26 @@ def main():
         del args[i:i + 2]
     combine_only = "--combine-only" in args
     args = [a for a in args if a != "--combine-only"]
+    if "--candidates" in args:
+        i = args.index("--candidates")
+        wanted = []
+        if i + 1 < len(args) and not args[i + 1].startswith("--"):
+            wanted = [s.strip().lower() for s in args[i + 1].split(",") if s.strip()]
+            del args[i + 1]
+        del args[i]
+        unknown = [s for s in wanted if s not in SUBSECTORS]
+        if unknown:
+            print(f"Unknown sub-sectors: {', '.join(unknown)}")
+            sys.exit(1)
+        with open(os.path.join(out_dir, "candidates.csv"), encoding="utf-8", newline="") as fh:
+            for row in csv.DictReader(fh):
+                subs = [s.strip() for s in row["subsectors"].split(",") if s.strip()]
+                if not wanted or set(subs) & set(wanted):
+                    args.append(f"{row['symbol']}={','.join(subs)}")
+        if not args:
+            print("No candidates match.")
+            sys.exit(1)
+        print(f"{len(args)} companies from candidates.csv")
     if not args:
         print(__doc__)
         sys.exit(1)

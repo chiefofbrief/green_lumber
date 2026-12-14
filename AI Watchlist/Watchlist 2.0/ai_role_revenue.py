@@ -6,7 +6,7 @@ Usage (from the repository root):
     python3 "AI Watchlist/Watchlist 2.0/ai_role_revenue.py" SYMBOL [SYMBOL ...] [--out DIR]
 
 For each company: fetches its latest annual report (10-K, 20-F or 40-F) and latest 10-Q from SEC EDGAR
-(either one alone is enough), reads the revenue tables from each filing's XBRL tags, then adds FMP's
+(either one alone is enough; filings older than two years are ignored), reads the revenue tables from each filing's XBRL tags, then adds FMP's
 annual product breakdown as a check, and writes {SYMBOL}_revenue.md: the Revenue breakdown section.
 A company with none of these filings gets the No SEC filings flag, followed by FMP's figures.
 Needs the FMP_API_KEY environment variable.
@@ -20,7 +20,7 @@ import re
 import sys
 import time
 import urllib.request
-from datetime import date
+from datetime import date, timedelta
 
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 OUT = os.path.join(REPO, "AI Watchlist", "Watchlist 2.0", "output")
@@ -32,7 +32,8 @@ OUT = os.path.join(REPO, "AI Watchlist", "Watchlist 2.0", "output")
 USER_AGENT = "GL Research research@example.com"
 SEC_DELAY = 0.2   # SEC asks for at most 10 requests a second
 ANNUAL_FORMS = ["10-K", "20-F", "40-F"]
-NO_FILINGS = "No SEC filings: no 10-K, 10-Q, 20-F or 40-F found."
+MAX_AGE = 730   # days; an older filing counts as no filing
+NO_FILINGS = "No SEC filings: no 10-K, 10-Q, 20-F or 40-F in the last two years."
 
 
 def sec_get(url, as_json=False):
@@ -55,7 +56,8 @@ def get_cik(symbol):
 
 def fetch_filings(symbol):
     """The latest annual report (10-K, 20-F or 40-F) and the latest 10-Q, as [(form, filed, period, html)].
-    Either one alone is enough. An empty list means the company is flagged NO_FILINGS."""
+    Either one alone is enough. Filings older than MAX_AGE days are ignored.
+    An empty list means the company is flagged NO_FILINGS."""
     cik = get_cik(symbol)
     if not cik:
         return []
@@ -64,8 +66,9 @@ def fetch_filings(symbol):
     n = len(recent.get("form", []))
     filings = [{c: (recent.get(c, []) + [""] * n)[i] for c in cols} for i in range(n)]
     out = []
+    cutoff = (date.today() - timedelta(days=MAX_AGE)).isoformat()
     for forms in (ANNUAL_FORMS, ["10-Q"]):
-        found = [f for f in filings if f["form"] in forms and f["primaryDocument"]]
+        found = [f for f in filings if f["form"] in forms and f["primaryDocument"] and f["filingDate"] >= cutoff]
         if found:
             d = max(found, key=lambda f: f["filingDate"])
             url = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{d['accessionNumber'].replace('-', '')}/{d['primaryDocument']}"
