@@ -1,0 +1,38 @@
+# Rules for Writing
+
+## Prompts
+
+### Order of work
+- Write the objective first, then the one question that states it, then the criteria that follow from the question. Never build the question from existing rule text.
+- Agree the structure and its pieces before drafting. Say where each piece comes from: copied, adapted or new.
+- Before showing a draft, read it as a model seeing it for the first time, and list every point where it would have to guess.
+
+### The question
+- The opening is one plain question that says what the step is for. Rules and limits go in the criteria, not in the question.
+- The steps, criteria and common mistakes support the question.
+
+### Guidance
+- Give the minimum the model needs. Add a criterion only to correct a mistake it is known to make. Over-prescribing is the main way prompts fail.
+- Do not lead the model toward an outcome. Give neutral criteria and let the decision come from the evidence.
+- When judging potential, such as growth or AI role, do not favour what already shows in results. Weigh a company's position and what it could reasonably do.
+
+### Format
+- Use whatever format is easiest for the model to digest: bullets, short paragraphs or numbered steps. Keep the sections consistent across prompts: opening question, Inputs, Steps, Output, Common mistakes to avoid, Rules, scripts.
+- Describe each file at a high level: what it is and how to use it.
+- Always mark a script as a script: a bold code name (**`Reader Script`**), the exact command where it is run, and where it is in the prompt. Never refer to a script in plain text.
+- Refer to files by name, in code format. Use a path only where the model cannot act without it.
+
+### Working with examples
+- Reread every source prompt in full before writing. Memory and summaries are not enough.
+- Take the content and lessons that fit the task, and say what was taken and why.
+
+### Working with the user
+- A question is a question. Answer it with a recommendation; do not act on it as an instruction.
+- Change only what the feedback points at, and keep every agreed decision. List the decisions and check each draft against them.
+- Push back with reasons when you disagree. Agreeing to please wastes rounds.
+- Keep replies short, one point at a time.
+
+## Scripts
+- Each prompt and script stands on its own.
+- A script contains only what it needs to run, plus comments that help someone run or edit it. No history, commentary or references to other files.
+- Test every script after any change, and show the exact test for approval before running it.
