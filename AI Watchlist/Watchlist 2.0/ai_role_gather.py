@@ -13,8 +13,8 @@ Usage (from the repository root):
         Only rebuilds the sources files from the outputs already in the folder.
 
 Sources file per company, {SYMBOL}_ai_role_sources.md: header (symbol, name from candidates.csv if it is
-there, No SEC filings flag), then Revenue breakdown, Filing passages and News, from {SYMBOL}_revenue.md,
-{SYMBOL}_filings.md and {SYMBOL}_news.md. The revenue and news scripts need the FMP_API_KEY environment variable.
+there, No SEC filings flag), then Description (from candidates.csv), Revenue breakdown, Filing passages and
+News, from {SYMBOL}_revenue.md, {SYMBOL}_filings.md and {SYMBOL}_news.md. The revenue and news scripts need the FMP_API_KEY environment variable.
 Default output folder: AI Watchlist/Watchlist 2.0/output.
 """
 
@@ -34,7 +34,8 @@ def read(path):
     return open(path, encoding="utf-8").read().strip() if os.path.exists(path) else ""
 
 
-def combine(symbol, name, out_dir):
+def combine(symbol, name, description, out_dir):
+    description = "## Description\n\n" + (description or "Not in candidates.csv.")
     revenue = read(os.path.join(out_dir, f"{symbol}_revenue.md")) or "## Revenue breakdown\n\nNot run."
     filings = read(os.path.join(out_dir, f"{symbol}_filings.md")) or "Not run."
     news = read(os.path.join(out_dir, f"{symbol}_news.md")) or "## News\n\nNot run."
@@ -44,7 +45,7 @@ def combine(symbol, name, out_dir):
     header = [f"# {symbol}" + (f": {name}" if name else "")]
     if flagged:
         header += ["", NO_FILINGS]
-    text = "\n".join(header) + "\n\n" + "\n\n".join([revenue, filings, news]) + "\n"
+    text = "\n".join(header) + "\n\n" + "\n\n".join([description, revenue, filings, news]) + "\n"
     with open(os.path.join(out_dir, f"{symbol}_ai_role_sources.md"), "w", encoding="utf-8") as fh:
         fh.write(text)
 
@@ -64,6 +65,7 @@ def main():
         with open(candidates_path, encoding="utf-8", newline="") as fh:
             rows = list(csv.DictReader(fh))
     names = {row["symbol"]: row["company_name"] for row in rows}
+    descriptions = {row["symbol"]: row["description"] for row in rows}
     if "--candidates" in args:
         i = args.index("--candidates")
         wanted = []
@@ -104,7 +106,7 @@ def main():
             subprocess.run([sys.executable, os.path.join(HERE, script), *script_args, "--out", out_dir])
     os.makedirs(out_dir, exist_ok=True)
     for symbol, _ in companies:
-        combine(symbol, names.get(symbol, ""), out_dir)
+        combine(symbol, names.get(symbol, ""), descriptions.get(symbol, ""), out_dir)
         print(f"{symbol}: combined")
 
 

@@ -123,9 +123,10 @@ ai_role_gather.py MU=memory GOOG=data,processors,runtime,tools
 
 `{SYMBOL}_ai_role_sources.md`, in this order:
 1. **Header:** symbol, company name (from `candidates.csv`, when the company is there), and "No SEC filings" if the company has none.
-2. **Revenue breakdown**, from `ai_role_revenue.py`.
-3. **Filing passages**, from `ai_role_filings.py`.
-4. **News**, from `ai_role_news.py`.
+2. **Description**, from `candidates.csv`.
+3. **Revenue breakdown**, from `ai_role_revenue.py`.
+4. **Filing passages**, from `ai_role_filings.py`.
+5. **News**, from `ai_role_news.py`.
 
 Each script also saves its own section as `{SYMBOL}_revenue.md`, `{SYMBOL}_filings.md` or `{SYMBOL}_news.md`.
 
