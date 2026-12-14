@@ -11,11 +11,7 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 
 ## Steps 1 to 3: Descriptions, Staging, Description pass (built: see `Working README.md`)
 Still open:
-- A script that combines the `picks_{subsector}.md` files into one candidates file:
-  - every staged company, marked kept or not kept;
-  - the sub-sectors that kept it, with each reason;
-  - the columns from `descriptions.csv`.
-  - It checks the picks files first: the line format, every symbol in the staged file, no duplicates.
+- `combine_candidates.py`: built, not yet tested. It puts every company kept in any `picks_{subsector}.md` file into `candidates.csv`, with the sub-sectors that kept it and each reason.
 
 ## Step 4: AI Role (built: see `Working README.md`)
 Still open:
