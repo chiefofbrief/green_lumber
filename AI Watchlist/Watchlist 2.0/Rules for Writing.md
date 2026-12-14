@@ -50,5 +50,6 @@ Show these in every response:
 ## Scripts
 - Each prompt and script stands on its own.
 - Name every script and output file specifically and explicitly, so it is clear what each one is and which step it belongs to. Script arguments can repeat across scripts.
+- Write a step's main outputs to the top of `output/` and its working files to a subfolder for that step. Keep working files that are useful for provenance or training; remove the rest. List every file in the README.
 - A script contains only what it needs to run, plus comments that help someone run or edit it. No history, commentary or references to other files.
 - Test every script after any change, and show the exact test for approval before running it.

@@ -31,6 +31,7 @@ Decided:
   5. Weight by size: something small gets a brief mention.
   6. No judgments: no keep or drop, no verdict on a credible path, no assessment of growth.
   - The read may name sub-sectors where the evidence ties the company to them.
+- AI Role read output (agreed): two sections, "What it does today" (one to three paragraphs) and "What it is well positioned to do in AI" (one paragraph, always present, shorter when Today already shows the position), under a heading with the symbol and name. One file per company, `ai_role_reads/{SYMBOL}_ai_role_read.md`, collected into `ai_role_reads.md`.
 - Each step gets source material, not the previous step's conclusions. Conclusions are saved for training.
 - Physical filing searches stay tied to each company's sub-sectors; any digital sub-sector runs all digital searches.
 - Step 1 is built and tested: `ai_role_gather.py --candidates [sub-sectors]`, about 11 seconds a company. Filings older than two years count as none.
@@ -39,6 +40,7 @@ Still open:
 - Step 2: batch size.
 - Step 4: one run per sub-sector, or batches by industry with all of `AI Sub-Sectors.md` in every session.
 - The question and criteria drafted for the judge, and the output of each step.
+- After the first full run: reorganize `output/` so main outputs sit at the top and each step's working files sit in its own subfolder, and list every file in the README.
 
 ## After the AI Role (agreed, not built)
 1. **Growth:** one read covering growth now and ahead, with a filter. The bar is strict: strong growth ahead, driven by AI. Run Steps 1 to 4, check the count, and tighten the bar if the list is over about 100.
