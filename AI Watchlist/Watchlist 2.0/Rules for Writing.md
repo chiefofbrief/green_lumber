@@ -1,5 +1,20 @@
 # Rules for Writing
 
+## Design
+- Before designing a step, break it into its separate jobs. For each job, ask what it needs and what it must produce. Give each job its own piece unless combining is clearly simpler. When problems keep appearing, check whether they are symptoms of the design before patching them.
+
+## Self-checks
+Show these in every response:
+1. What is the feedback pointing at? Change only that.
+2. Is it a question or an instruction?
+3. Is existing material being used as context only, not as a template?
+4. Is every agreed decision still in, with nothing reversed?
+5. Is it internally consistent?
+6. Do I actually agree? If not, push back.
+7. Is it built top-down: objective, then question, then criteria?
+8. First principles: what jobs are involved, and what does each need? Is it modular and as simple as possible?
+9. Am I jumping ahead of what has been settled?
+
 ## Prompts
 
 ### Order of work
