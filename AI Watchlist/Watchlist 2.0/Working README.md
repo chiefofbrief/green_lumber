@@ -1,5 +1,83 @@
 # Watchlist 2.0
 
+The steps run in this order: Descriptions, Staging, Description pass, AI Role. Every script writes to `output/`, next to the scripts, unless given `--out DIR`.
+
+## Descriptions
+
+`descriptions.py` builds the list of companies the later steps work from.
+
+### How to run
+
+```bash
+descriptions.py
+```
+
+- Takes about 12 minutes.
+- Needs the `FMP_API_KEY` environment variable.
+
+### Filters
+
+A company is kept if it passes all of these:
+- Active common stock on NASDAQ, NYSE, AMEX, OTC or PNK (no ETFs or funds).
+- Not in an excluded industry: banks, insurance, asset management and other financials; REITs and real estate; precious metals; biotechnology.
+- Market cap of at least $1B.
+- Daily dollar volume of at least $1M.
+- Prior-year sales of at least $10M, in US dollars.
+- Sales growth of at least 10%, either over the trailing year or in the latest quarter year over year.
+
+Known limitations:
+- Companies that report every six months get growth measured over the wrong periods.
+- Companies with fewer than 8 quarters of history are dropped.
+
+### Output
+
+`descriptions.csv`: symbol, company name, industry and description, one row per company.
+
+## Staging
+
+`staging.py` gathers, for each of the 12 sub-sectors, every company in `descriptions.csv` that might belong to it.
+
+### How to run
+
+```bash
+staging.py
+```
+
+- Reads `descriptions.csv` from the output folder.
+- Makes no API calls.
+
+### How a company is staged
+
+For each sub-sector, a company is staged if either:
+- its industry is one of the sub-sector's industries; or
+- its description matches one of the sub-sector's searches. A paired term counts only if its context word also appears in the same description.
+
+Staging only gathers. It does not judge whether a company belongs.
+
+### Output
+
+- `staged_{subsector}.md`, one per sub-sector: one entry per company, grouped by industry. Each entry is a tag, `[SYMBOL | Company Name | Industry | matches]`, followed by the company's description. A company staged for its industry alone is tagged `no match`.
+- `staged.csv`: one row per staged company, with its columns from `descriptions.csv`, the sub-sectors it was staged in, and why for each.
+- It prints the number of companies staged in each sub-sector and in total.
+
+## Description pass
+
+`Description Pass Prompt.md` judges the staged companies, one sub-sector per run.
+
+### How to run
+
+Give the prompt to the model with one sub-sector, such as `networking`. It reads that sub-sector's section of `AI Sub-Sectors.md` and `staged_{subsector}.md`.
+
+### The question
+
+For each company: is it positioned to meaningfully benefit from the growth of the sub-sector, based on the products and services it offers or could reasonably offer?
+
+### Output
+
+`picks_{subsector}.md`: one line per company kept, as `SYMBOL:reason`.
+
+Not built yet: the script that combines the picks files into one candidates file.
+
 ## AI Role
 
 Builds one file per company with what its SEC filings, its revenue figures and recent news say about its AI role.

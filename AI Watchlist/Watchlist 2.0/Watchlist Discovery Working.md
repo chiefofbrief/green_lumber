@@ -9,10 +9,16 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 - We design and settle each piece in order, before moving to the next.
 - Current holdings are out of scope.
 
-## Steps 1 to 3
-See `Descriptions Phase Working.md`.
+## Steps 1 to 3: Descriptions, Staging, Description pass (built: see `Working README.md`)
+Still open:
+- A script that combines the `picks_{subsector}.md` files into one candidates file:
+  - every staged company, marked kept or not kept;
+  - the sub-sectors that kept it, with each reason;
+  - the columns from `descriptions.csv`.
+  - It checks the picks files first: the line format, every symbol in the staged file, no duplicates.
+- A first test of `Description Pass Prompt.md` on one physical and one digital sub-sector, to see whether it keeps too many or too few.
 
-## Step 4: AI Role (built: see `README.md`)
+## Step 4: AI Role (built: see `Working README.md`)
 Still open:
 - What the AI Role step outputs.
 - Reading each company's sub-sectors from Step 3's candidates file. For now they are typed in the command.
