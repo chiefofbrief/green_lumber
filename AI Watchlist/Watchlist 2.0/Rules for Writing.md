@@ -2,6 +2,7 @@
 
 ## Design
 - Before designing a step, break it into its separate jobs. For each job, ask what it needs and what it must produce. Give each job its own piece unless combining is clearly simpler. When problems keep appearing, check whether they are symptoms of the design before patching them.
+- Prefer the simplest design that works. Do not add logic that will be hard to follow or change later; one visible setting beats a rule derived from other settings.
 
 ## Self-checks
 Show these in every response:
