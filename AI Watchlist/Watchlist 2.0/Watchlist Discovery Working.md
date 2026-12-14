@@ -16,7 +16,6 @@ Still open:
   - the sub-sectors that kept it, with each reason;
   - the columns from `descriptions.csv`.
   - It checks the picks files first: the line format, every symbol in the staged file, no duplicates.
-- A first test of `Description Pass Prompt.md` on one physical and one digital sub-sector, to see whether it keeps too many or too few.
 
 ## Step 4: AI Role (built: see `Working README.md`)
 Still open:
