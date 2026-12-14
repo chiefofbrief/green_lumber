@@ -1,0 +1,95 @@
+# Description Pass Prompt
+
+**Description pass** asks one question about each company: is it positioned to meaningfully benefit from the growth of the `{SUBSECTOR}` sub-sector, based on the products and services it offers or could reasonably offer?
+
+The companies come from a script that gathered every company that might belong to the sub-sector, from its industry or from words in its description. You answer the question for each company, and keep the ones where the answer is yes, each with a reason.
+
+## Inputs
+- **The sub-sector:** one of `networking`, `power`, `electrical`, `wafers`, `cooling`, `data`, `trust`, `runtime`, `processors`, `racks`, `memory`, `tools`. If none is given, ask for one before starting. It is `{SUBSECTOR}` in the rest of this prompt.
+- **`AI Sub-Sectors.md`:** describes each AI sub-sector: what it is, and where its demand comes from. It is what you judge each company against. You read the `{SUBSECTOR}` section through the **`Section Script`**.
+- **`staged_{SUBSECTOR}.md`:** the companies to judge, one entry each, grouped by industry so similar companies sit together. Each entry is the company's description, beginning with a tag in square brackets: symbol, company name, industry, and the search terms its description matched, e.g. `[ANET | Arista Networks, Inc. | Computer Hardware | Networking equipment and protocols: networking; ethernet; switching]`. A company gathered for its industry alone is tagged `no match`. The script only gathered the companies; it did not judge them.
+
+## Steps
+
+### 1. Read the sub-sector
+Run the **`Section Script`** (at the end of this prompt) as a single inline command, with the sub-sector as the argument: `python3 - {SUBSECTOR} <<'PY'`
+
+It prints the `{SUBSECTOR}` section of `AI Sub-Sectors.md`. Read all of it closely. It is what you judge each company against.
+
+### 2. Read the companies and decide
+Read `staged_{SUBSECTOR}.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
+`python3 - "AI Watchlist/Watchlist 2.0/output/staged_{SUBSECTOR}.md" <chunk number> <<'PY'`
+- Start at chunk 1 and continue in sequence through the last chunk, the one marked "end of file". Each chunk's header says which chunk it is and how many there are in total.
+- Run one chunk per command, and wait for each chunk's output before running the next. Do not loop or run several chunks together. Each chunk is about 20,000 characters, and a command's output is cut off at about 30,000.
+- Never assume a chunk's contents or skip ahead. Do not use the Read tool on the file, and do not run `head`, `cat`, `tail`, `grep` or `ls` on it.
+- After chunk 1, say how many chunks there are, and report your progress after every ten chunks.
+
+For each company, answer the question: is it positioned to meaningfully benefit from the growth of the `{SUBSECTOR}` sub-sector, based on the products and services it offers or could reasonably offer? As you finish each chunk, note each company you keep, with a line on why, since you will write the reasons from these notes.
+
+### 3. Write the picks file
+After the last chunk, combine your notes into one list and write it to `picks_{SUBSECTOR}.md` with the Write tool, at `AI Watchlist/Watchlist 2.0/output/picks_{SUBSECTOR}.md`, as described in Output.
+
+## Output
+- **`picks_{SUBSECTOR}.md`:** one company per line, as `SYMBOL:reason`, with the symbol exactly as in its tag, each company once, in the order the companies appear in `staged_{SUBSECTOR}.md`. The file contains the list and nothing else.
+- **Each reason:** one or two complete sentences that stand on their own, because later steps will not see the company's description. Say what the company offers, or could reasonably offer, how that positions it to benefit from the growth of `{SUBSECTOR}`, and, where you can tell, how much that might matter to the company.
+- **In your reply:** the number of chunks you read, the number of companies in `staged_{SUBSECTOR}.md`, and the number you kept.
+
+## Common mistakes to avoid
+These keep the question in view:
+- **Judging by whether the description mentions AI.** Judge the business. Descriptions often say nothing about AI, especially for digital companies. A vertical software company whose customers' work runs inside its system holds data that models lack, even if its description never mentions AI.
+- **Dropping a company because you can't tell how much the growth would matter to it.** If you can't tell, keep it.
+- **Judging by the matched terms.** The terms in the tag are hints only. A company tagged `no match` can be positioned to benefit, and a company with many matches may not be.
+- **Judging the later chunks less carefully than the early ones.**
+
+## Rules
+- Base the decision primarily on the company's description. Your knowledge of the company can be incorporated, or even dispute the description, where it adds value, but it must be labeled as '(background knowledge)' in the reason.
+- Use only the files this prompt names. Do not look anything up.
+- Never alter `AI Sub-Sectors.md` or `staged_{SUBSECTOR}.md`. `picks_{SUBSECTOR}.md` is the only file you write; do not write process notes or commentary into it.
+- Run every command from the repository root. Run each script exactly as written: as a single inline command, every time, pasted from this prompt into the command. Do not save it to a file, run a saved copy, split it up or edit it, including removing the other sub-sectors from the **`Section Script`**'s table. The only things you supply are the arguments shown in each step.
+
+## Section Script
+```bash
+python3 - {SUBSECTOR} <<'PY'
+import sys
+NAMES = {"processors": "Processors", "wafers": "Wafers and advanced packaging", "memory": "Memory",
+         "networking": "Networking", "cooling": "Cooling", "racks": "Racks and servers", "power": "Power",
+         "electrical": "Electrical equipment", "data": "Data", "tools": "Tools", "trust": "Trust",
+         "runtime": "Runtime"}
+lines = open("AI Sub-Sectors.md", encoding="utf-8").read().split("\n")
+out = []
+for line in lines[lines.index("### " + NAMES[sys.argv[1]]):]:
+    if out and (line.startswith(("## ", "### ")) or line == "#### How the downsides apply"):
+        break
+    out.append(line)
+print("\n".join(out))
+PY
+```
+
+## Reader Script
+```bash
+python3 - "<path>" <chunk number> <<'PY'
+import sys
+
+path, n = sys.argv[1], int(sys.argv[2])
+LIMIT = 20000
+lines = open(path, encoding="utf-8", errors="ignore").read().split("\n")
+chunks, cur, size = [], [], 0
+for i, line in enumerate(lines, 1):
+    s = f"{i}: {line}"
+    if cur and size + len(s) + 1 > LIMIT:
+        chunks.append(cur)
+        cur, size = [], 0
+    cur.append(s)
+    size += len(s) + 1
+if cur:
+    chunks.append(cur)
+total = len(chunks)
+if n < 1 or n > total:
+    print(f"No chunk {n}. This file has {total} chunks.")
+    sys.exit()
+print(f"=== chunk {n} of {total} ===")
+print("\n".join(chunks[n - 1]))
+if n == total:
+    print("=== end of file ===")
+PY
+```
