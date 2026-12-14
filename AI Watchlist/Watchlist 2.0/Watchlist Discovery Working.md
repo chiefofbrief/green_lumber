@@ -25,7 +25,7 @@ Decided:
 - Physical filing searches stay tied to each company's sub-sectors; any digital sub-sector runs all digital searches.
 
 Still open:
-- Step 1: remove the sub-sectors from the source file's header; read companies from `candidates.csv` instead of the command.
+- Step 1: read companies from `candidates.csv` instead of the command.
 - Step 2: batch size.
 - Step 4: one run per sub-sector, or batches by industry with all of `AI Sub-Sectors.md` in every session.
 - The question and criteria drafted for the judge, and the output of each step.
