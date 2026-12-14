@@ -15,12 +15,13 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 Objective (agreed): narrow the candidates to the companies with a credible path to meaningfully benefit from the growth of their sub-sectors, and give the growth step the context it needs to judge them.
 Steps (agreed):
 1. Gather (script): for each company in `candidates.csv`, its filing passages, revenue breakdown and news in one source file.
-2. Describe (prompt, in batches): each session reads all of `AI Sub-Sectors.md` as context, then writes each company's AI Role read from its description and source file. No keep or drop, no sub-sector labels, and no earlier labels or reasons.
+2. AI Role read (prompt, in batches): each session reads all of `AI Sub-Sectors.md` as context, then writes each company's AI Role read from its description and source file. No keep or drop, no sub-sector labels, and no earlier labels or reasons.
 3. Collect (script): joins the reads for the judge.
 4. Judge (prompt): decides each company's sub-sectors (added or dropped) and whether it has a credible path to meaningfully benefit. Its file, with reasons, is saved.
 5. Combine (script): one file for the growth step: each kept company, its sub-sectors and its AI Role read. No judge reasons.
 
 Decided:
+- AI Role read objective: give an accurate, evidence-based account of each company's business: what it does today across the AI sub-sectors, and what it is positioned to do, so the judge and the growth step can decide without reading the sources.
 - Each step gets source material, not the previous step's conclusions. Conclusions are saved for training.
 - Physical filing searches stay tied to each company's sub-sectors; any digital sub-sector runs all digital searches.
 - Step 1 is built and tested: `ai_role_gather.py --candidates [sub-sectors]`, about 11 seconds a company. Filings older than two years count as none.
