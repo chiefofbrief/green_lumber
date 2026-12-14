@@ -99,7 +99,7 @@ It stops, listing every problem, and writes nothing if:
 
 ### Output
 
-- `candidates.csv`: one row per kept company, with symbol, company name, industry, description, the sub-sectors that kept it, and the reasons, each labelled with its sub-sector (`data: ...`).
+- `candidates.csv`: one row per kept company, with symbol, company name, industry, description, and the sub-sectors that kept it. The reasons stay in the `picks_{subsector}.md` files.
 - It prints the number of candidates and the number kept in each sub-sector.
 
 ## AI Role

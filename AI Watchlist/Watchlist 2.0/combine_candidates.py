@@ -12,8 +12,8 @@ Reads staged.csv and the 12 picks_{subsector}.md files from DIR. Checks the pick
   - a symbol appears twice in one file.
 
 Output, in DIR:
-  candidates.csv   one row per kept company: symbol, company_name, industry, description, the sub-sectors
-                   that kept it, and the reasons, each labelled with its sub-sector
+  candidates.csv   one row per kept company: symbol, company_name, industry, description, and the sub-sectors
+                   that kept it
 Prints the number of candidates and the number kept per sub-sector. Default folder: output/ next to this script.
 """
 import csv
@@ -59,19 +59,17 @@ def main():
                     errors.append(f"{where}: {sym} appears twice")
                     continue
                 seen.add(sym)
-                kept.setdefault(sym, []).append((sub, reason))
+                kept.setdefault(sym, []).append(sub)
         counts[sub] = len(seen)
     if errors:
         sys.exit("\n".join(errors))
 
     with open(os.path.join(out_dir, "candidates.csv"), "w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh)
-        w.writerow(COLS + ["subsectors", "reasons"])
+        w.writerow(COLS + ["subsectors"])
         for sym, row in staged.items():
             if sym in kept:
-                subs = kept[sym]
-                w.writerow([row[c] for c in COLS] + [", ".join(s for s, _ in subs),
-                                                     " | ".join(f"{s}: {r}" for s, r in subs)])
+                w.writerow([row[c] for c in COLS] + [", ".join(kept[sym])])
 
     print(f"Candidates: {len(kept)} of {len(staged)} staged companies")
     for sub in SUBSECTORS:
