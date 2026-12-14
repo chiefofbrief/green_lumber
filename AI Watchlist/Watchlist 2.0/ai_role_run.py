@@ -8,7 +8,7 @@ Usage (from the repository root):
     python3 "AI Watchlist/Watchlist 2.0/ai_role_run.py" --combine-only SYMBOL [SYMBOL ...] [--out DIR]
         Only rebuilds the combined files from the outputs already in the folder.
 
-Combined file per company, {SYMBOL}_ai_role.md: header (symbol, name, sub-sectors, No SEC filings flag),
+Combined file per company, {SYMBOL}_ai_role.md: header (symbol, name, No SEC filings flag),
 then Revenue breakdown, Filing passages and News, from {SYMBOL}_revenue.md, {SYMBOL}_filings.md and
 {SYMBOL}_news.md. Needs the FMP_API_KEY environment variable (FMP gives the company name).
 Default output folder: AI Watchlist/Watchlist 2.0/output.
@@ -41,7 +41,7 @@ def read(path):
     return open(path, encoding="utf-8").read().strip() if os.path.exists(path) else ""
 
 
-def combine(symbol, subsectors, out_dir, api_key):
+def combine(symbol, out_dir, api_key):
     revenue = read(os.path.join(out_dir, f"{symbol}_revenue.md")) or "## Revenue breakdown\n\nNot run."
     filings = read(os.path.join(out_dir, f"{symbol}_filings.md")) or "Not run."
     news = read(os.path.join(out_dir, f"{symbol}_news.md")) or "## News\n\nNot run."
@@ -49,10 +49,9 @@ def combine(symbol, subsectors, out_dir, api_key):
     if not filings.startswith("## Filing passages"):
         filings = "## Filing passages\n\n" + filings
     name = company_name(symbol, api_key)
-    header = [f"# {symbol}" + (f": {name}" if name else ""), "",
-              f"Sub-sectors: {', '.join(subsectors) if subsectors else 'not given'}."]
+    header = [f"# {symbol}" + (f": {name}" if name else "")]
     if flagged:
-        header.append(NO_FILINGS)
+        header += ["", NO_FILINGS]
     text = "\n".join(header) + "\n\n" + "\n\n".join([revenue, filings, news]) + "\n"
     with open(os.path.join(out_dir, f"{symbol}_ai_role.md"), "w", encoding="utf-8") as fh:
         fh.write(text)
@@ -85,8 +84,8 @@ def main():
             print(f"== {script}")
             subprocess.run([sys.executable, os.path.join(HERE, script), *script_args, "--out", out_dir])
     os.makedirs(out_dir, exist_ok=True)
-    for symbol, subsectors in companies:
-        combine(symbol, subsectors, out_dir, api_key)
+    for symbol, _ in companies:
+        combine(symbol, out_dir, api_key)
         print(f"{symbol}: combined")
 
 

@@ -121,7 +121,7 @@ ai_role_run.py MU=memory GOOG=data,processors,runtime,tools
 ### Output
 
 `{SYMBOL}_ai_role.md`, in this order:
-1. **Header:** symbol, company name (from FMP), sub-sectors, and "No SEC filings" if the company has none.
+1. **Header:** symbol, company name (from FMP), and "No SEC filings" if the company has none.
 2. **Revenue breakdown**, from `ai_role_revenue.py`.
 3. **Filing passages**, from `ai_role_filings.py`.
 4. **News**, from `ai_role_news.py`.
