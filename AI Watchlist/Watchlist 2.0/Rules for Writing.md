@@ -14,6 +14,7 @@ Show these in every response:
 7. Is it built top-down: objective, then question, then criteria?
 8. First principles: what jobs are involved, and what does each need? Is it modular and as simple as possible?
 9. Am I jumping ahead of what has been settled?
+10. Have I checked every assumption against the files themselves? Never state what a file or script contains without reading it.
 
 ## Prompts
 
