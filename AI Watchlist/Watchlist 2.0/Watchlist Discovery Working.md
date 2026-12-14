@@ -12,6 +12,7 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 ## Steps 1 to 3: Descriptions, Staging, Description pass, Combine candidates (built: see `Working README.md`)
 
 ## Step 4: AI Role (built: see `Working README.md`)
+Objective (agreed): narrow the candidates to the companies with a credible path to meaningfully benefit from the growth of their sub-sectors, and give the growth step the context it needs to judge them.
 Still open:
 - What the AI Role step outputs.
 - Reading each company's sub-sectors from Step 3's candidates file. For now they are typed in the command.
