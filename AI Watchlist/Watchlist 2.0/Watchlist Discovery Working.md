@@ -23,7 +23,7 @@ Steps (agreed):
 Decided:
 - Each step gets source material, not the previous step's conclusions. Conclusions are saved for training.
 - Physical filing searches stay tied to each company's sub-sectors; any digital sub-sector runs all digital searches.
-- Step 1 is built and tested: `ai_role_run.py --candidates [sub-sectors]`, about 11 seconds a company. Filings older than two years count as none.
+- Step 1 is built and tested: `ai_role_gather.py --candidates [sub-sectors]`, about 11 seconds a company. Filings older than two years count as none.
 
 Still open:
 - Step 2: batch size.

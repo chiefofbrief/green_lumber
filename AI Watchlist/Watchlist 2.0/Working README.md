@@ -109,20 +109,20 @@ Builds one file per company with what its SEC filings, its revenue figures and r
 ### How to run
 
 ```bash
-ai_role_run.py MU=memory GOOG=data,processors,runtime,tools
+ai_role_gather.py MU=memory GOOG=data,processors,runtime,tools
 ```
 
 - Each company is written as `SYMBOL=sub-sectors`, with the sub-sectors separated by commas.
 - Or add `--candidates` to run every company in `candidates.csv`, or `--candidates power` (or several, comma-separated, such as `--candidates data,trust,runtime,tools`) to run only the companies with at least one of those sub-sectors.
-- `ai_role_run.py` runs the three scripts below, then combines their outputs.
+- `ai_role_gather.py` runs the three scripts below, then combines their outputs.
 - Add `--combine-only` to only rebuild the combined files from outputs already saved.
 - Add `--out DIR` to write somewhere else.
-- The revenue, news and run scripts need the `FMP_API_KEY` environment variable.
+- The revenue and news scripts, and a full gather run, need the `FMP_API_KEY` environment variable.
 
 ### Output
 
-`{SYMBOL}_ai_role.md`, in this order:
-1. **Header:** symbol, company name (from FMP), and "No SEC filings" if the company has none.
+`{SYMBOL}_ai_role_sources.md`, in this order:
+1. **Header:** symbol, company name (from `candidates.csv`, when the company is there), and "No SEC filings" if the company has none.
 2. **Revenue breakdown**, from `ai_role_revenue.py`.
 3. **Filing passages**, from `ai_role_filings.py`.
 4. **News**, from `ai_role_news.py`.
