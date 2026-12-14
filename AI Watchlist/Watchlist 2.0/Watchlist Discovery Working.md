@@ -9,9 +9,7 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 - We design and settle each piece in order, before moving to the next.
 - Current holdings are out of scope.
 
-## Steps 1 to 3: Descriptions, Staging, Description pass (built: see `Working README.md`)
-Still open:
-- `combine_candidates.py`: built, not yet tested. It puts every company kept in any `picks_{subsector}.md` file into `candidates.csv`, with the sub-sectors that kept it and each reason.
+## Steps 1 to 3: Descriptions, Staging, Description pass, Combine candidates (built: see `Working README.md`)
 
 ## Step 4: AI Role (built: see `Working README.md`)
 Still open:

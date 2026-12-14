@@ -1,6 +1,6 @@
 # Watchlist 2.0
 
-The steps run in this order: Descriptions, Staging, Description pass, AI Role. Every script writes to `output/`, next to the scripts, unless given `--out DIR`.
+The steps run in this order: Descriptions, Staging, Description pass, Combine candidates, AI Role. Every script writes to `output/`, next to the scripts, unless given `--out DIR`.
 
 ## Descriptions
 
@@ -76,7 +76,31 @@ For each company: is it positioned to meaningfully benefit from the growth of th
 
 `picks_{subsector}.md`: one line per company kept, as `SYMBOL:reason`.
 
-Not built yet: the script that combines the picks files into one candidates file.
+## Combine candidates
+
+`combine_candidates.py` puts every company kept in the description pass into one file.
+
+### How to run
+
+```bash
+combine_candidates.py
+```
+
+- Reads `staged.csv` and all 12 `picks_{subsector}.md` files from the output folder.
+- Makes no API calls.
+
+### Checks
+
+It stops, listing every problem, and writes nothing if:
+- any of the 12 picks files is missing;
+- a line is not `SYMBOL:reason`;
+- a symbol was not staged for that sub-sector;
+- a symbol appears twice in one file.
+
+### Output
+
+- `candidates.csv`: one row per kept company, with symbol, company name, industry, description, the sub-sectors that kept it, and the reasons, each labelled with its sub-sector (`data: ...`).
+- It prints the number of candidates and the number kept in each sub-sector.
 
 ## AI Role
 
