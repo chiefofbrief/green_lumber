@@ -41,6 +41,7 @@ Show these in every response:
 - Describe each file at a high level: what it is and how to use it.
 - Always mark a script as a script: a bold code name (**`Reader Script`**), the exact command where it is run, and where it is in the prompt. Never refer to a script in plain text.
 - Refer to files by name, in code format. Use a path only where the model cannot act without it.
+- Refer to another section of the prompt by its name in bold, followed by "section": as defined in the **Output** section.
 
 ### Shared prompt text
 
@@ -56,7 +57,7 @@ Show these in every response:
 > - Read every file with the **`Reader Script`** (at the end of this prompt). Do not use the Read tool, and do not run `head`, `cat`, `tail`, `grep` or `ls` on any file you read.
 > - Run it exactly as written: as a single inline command, every time, pasted from this prompt into the command. Do not save it to a file, run a saved copy, split it up or edit it. The only things you supply are the path and the chunk number.
 > - Start at chunk 1 and continue in sequence through the last chunk, the one marked "end of file". Each chunk's header says which chunk it is and how many there are in total.
-> - Run one chunk per command, and wait for each chunk's output before running the next. Do not loop or run several chunks together. Each chunk is about 20,000 characters, and a command's output is cut off at about 30,000.
+> - Run one chunk per command, and wait for each chunk's output before running the next. Do not loop or run several chunks together.
 > - Never assume a chunk's contents or skip ahead.
 
 **Reader Script, at the end of the prompt:**

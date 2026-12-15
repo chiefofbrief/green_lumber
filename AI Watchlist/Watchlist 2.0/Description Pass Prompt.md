@@ -13,7 +13,7 @@ The companies come from a script that gathered every company that might belong t
 - Read every file with the **`Reader Script`** (at the end of this prompt). Do not use the Read tool, and do not run `head`, `cat`, `tail`, `grep` or `ls` on any file you read.
 - Run it exactly as written: as a single inline command, every time, pasted from this prompt into the command. Do not save it to a file, run a saved copy, split it up or edit it. The only things you supply are the path and the chunk number.
 - Start at chunk 1 and continue in sequence through the last chunk, the one marked "end of file". Each chunk's header says which chunk it is and how many there are in total.
-- Run one chunk per command, and wait for each chunk's output before running the next. Do not loop or run several chunks together. Each chunk is about 20,000 characters, and a command's output is cut off at about 30,000.
+- Run one chunk per command, and wait for each chunk's output before running the next. Do not loop or run several chunks together.
 - Never assume a chunk's contents or skip ahead.
 
 The one exception is `AI Sub-Sectors.md`, which you read through the **`Section Script`** in step 1.
@@ -33,7 +33,7 @@ Read `staged_{SUBSECTOR}.md` in full with the **`Reader Script`** (at the end of
 For each company, answer the question: is it positioned to meaningfully benefit from the growth of the `{SUBSECTOR}` sub-sector, based on the products and services it offers or could reasonably offer? As you finish each chunk, note each company you keep, with a line on why, since you will write the reasons from these notes.
 
 ### 3. Write the picks file
-After the last chunk, combine your notes into one list and write it to `picks_{SUBSECTOR}.md` with the Write tool, at `AI Watchlist/Watchlist 2.0/output/picks_{SUBSECTOR}.md`, as described in Output.
+After the last chunk, combine your notes into one list and write it to `picks_{SUBSECTOR}.md` with the Write tool, at `AI Watchlist/Watchlist 2.0/output/picks_{SUBSECTOR}.md`, as described in the **Output** section.
 
 ## Output
 - **`picks_{SUBSECTOR}.md`:** one company per line, as `SYMBOL:reason`, with the symbol exactly as in its tag, each company once, in the order the companies appear in `staged_{SUBSECTOR}.md`. The file contains the list and nothing else.
