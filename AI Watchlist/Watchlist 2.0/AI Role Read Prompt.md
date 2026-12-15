@@ -65,8 +65,6 @@ After the last company's read is saved, use the Edit tool to make the batch's li
   - what they show about its capabilities: its core competencies, its technology, its intellectual property and other assets that are hard to replicate (for example, patents, proprietary data, licenses and permits, grid connections), and its distribution.
 
   Cover what shows what the company is good at, not every product.
-
-  Choose the evidence that matters most; leave out detail that would not change what a reader concludes.
 - **What it is well positioned to do in AI** (one paragraph, up to 150 words):
   - what the company's AI work today and its capabilities set it up to do across the AI sub-sectors: the products, customers or markets within its reach;
   - each point rests on evidence in the first two sections, without repeating it.
@@ -85,7 +83,7 @@ These keep the question in view:
 
 ## Rules
 - Write each read from the sources and what you know about the company. Label any point from your own knowledge "(background knowledge)".
-- Cite the evidence behind each statement, such as figures, products, customers and dates, in whatever form reads best. Choose the evidence that proves the point, not every figure available.
+- Cite the evidence behind each statement, such as figures, products, customers and dates, in whatever form reads best. Choose the evidence that proves the point, not every figure available, and leave out detail that would not change what a reader concludes.
 - Write in complete sentences, without a summary rating or label.
 - Size your confidence to the evidence, especially in What it is well positioned to do in AI.
 - Do not say whether the company should be kept or how attractive it is. Later steps decide that.
