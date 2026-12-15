@@ -109,6 +109,7 @@ def fetch_filings(symbol):
 # ---------------------------------------------------------------------------
 
 WINDOW = 0.5   # each side of a match keeps this share of the search's window
+GATE_REACH = 600   # max characters the gate looks on each side of a match
 CAP = 2000     # max characters per passage
 SNAP = 600     # max characters a passage is widened to reach a sentence boundary
 
@@ -187,6 +188,7 @@ def _gate_passes(t, m):
             b = len(t)
             break
         b = nb
+    a, b = max(a, m.start() - GATE_REACH), min(b, m.end() + GATE_REACH)
     return bool(re.search(CONTEXT, t[a:b], re.I))
 
 
@@ -206,9 +208,13 @@ def passages(text, names):
             sb = t.rfind(". ", 0, s)
             if sb >= 0 and s - sb <= SNAP:
                 s = sb + 2
+            elif t.find(" ", s) >= 0:
+                s = t.find(" ", s) + 1
             se = t.find(". ", e)
             if 0 <= se and se - e <= SNAP:
                 e = se + 1
+            elif t.rfind(" ", s, e) > s:
+                e = t.rfind(" ", s, e)
             hits.append((s, e, name, _term(m.group(0))))
     hits.sort()
     regions = []
