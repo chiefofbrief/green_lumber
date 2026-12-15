@@ -1,1 +1,1 @@
-Batch 1: ANET, HTHIY, KMI, APP, RDVT, VEEV — done
+Batch 1: RDDT, APP, AMZN
