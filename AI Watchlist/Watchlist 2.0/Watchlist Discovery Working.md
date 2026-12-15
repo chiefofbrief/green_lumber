@@ -28,10 +28,20 @@ Decided:
 - Step 3 is built and tested: `ai_role_collect.py`.
 - Judge objective: keep the companies with a real, meaningful role in AI, today or on a credible path to one, and place each in the sub-sectors where that role sits.
 - Judge question: based on its AI Role read, does it have a meaningful role in the AI sub-sectors today, or a credible path to meaningfully benefit from their growth, and in which sub-sectors? Meaningful means large enough to matter to the company as a whole.
+- Judge criteria (agreed):
+  1. Both ways count: supplying the sub-sectors, or building and running AI itself (its own models, AI products, or data that powers them).
+  2. Using AI is not a role: a company that buys AI tools to cut its own costs is a customer. It counts only if AI is part of what it sells, or its data and models are a product.
+  3. No evidence means drop: no AI role and no capabilities that fit a sub-sector, in the filings, the news or background knowledge.
+  4. Size against the whole company: share of revenue where the figures show it reliably; otherwise the company's size and what it sells, invests in and plans. The larger the company, the larger an AI business must be to matter. A small line in a large company isn't meaningful today, though it may have a path.
+  5. A path rests on the read, not on activity alone: AI work under way, or capabilities that closely fit a sub-sector (data, technology, customers, distribution). No AI activity at all counts against it at this stage, so keep only where the fit is close. "Exploring AI" isn't a path.
+  6. Evidence exists but size is unclear: keep, and say so.
+  7. Place it in each sub-sector where the meaningful role or path sits, using the company descriptions in `AI Sub-Sectors.md`; leave out sub-sectors it only touches in passing.
+  8. A meaningful role that fits no sub-sector is kept, with no sub-sector and a line saying what the role is.
+  9. Don't judge how much the company will grow.
 - Judge runs: batches of 30 from `ai_role_judge_batches.md`, decided and saved in groups of 10, reading each company's read file directly.
 
 Still open:
-- The judge's criteria and output.
+- The judge's output.
 - After the first full run: reorganize `output/` so main outputs sit at the top and each step's working files sit in its own subfolder, and list every file in the README.
 
 ## After the AI Role (agreed, not built)
