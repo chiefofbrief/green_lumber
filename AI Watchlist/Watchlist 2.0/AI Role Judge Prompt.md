@@ -73,7 +73,6 @@ After the last company's file is saved, use the Edit tool to make the batch's li
 - **In your reply:** the batch number out of the total, the number of companies judged, kept and dropped, and the next batch.
 
 ## Common mistakes to avoid
-These keep the question in view:
 - **Judging by how much the read talks about AI.** A read can mention AI often because of risk factors or the company's own use of AI, and say little because a small company's sources are thin. Judge what the company does and can do.
 - **Treating thin coverage as evidence against.** The news covers only 13 weeks, and covers large companies far more than small ones. For a smaller company, a sparse read is missing information, not a missing role.
 - **Favouring what already shows in results.** A role or path can matter before it shows in revenue.

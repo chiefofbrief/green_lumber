@@ -73,7 +73,6 @@ After the last company's read is saved, use the Edit tool to make the batch's li
 - **In your reply:** the batch number out of the total, the companies read, the files written, and the next batch.
 
 ## Common mistakes to avoid
-These keep the question in view:
 - **Blurring fact and inference.** What it does in AI today and Its other businesses report what the company does. What it might do belongs only in What it is well positioned to do in AI.
 - **Saying the company does nothing in AI when the sources are silent.** The sources are limited: the filing passages hold only what the searches matched, and the news covers only 13 weeks. When they show no AI activity, say the sources show none, not that the company has none.
 - **Reading "AI" narrowly.** A company's role in AI includes supplying any of the AI sub-sectors, such as power or cooling for data centers, not only AI software or chips. Use `AI Sub-Sectors.md` to see where its business fits.

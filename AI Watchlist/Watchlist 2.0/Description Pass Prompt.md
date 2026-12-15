@@ -41,7 +41,6 @@ After the last chunk, combine your notes into one list and write it to `picks_{S
 - **In your reply:** the number of chunks you read, the number of companies in `staged_{SUBSECTOR}.md`, and the number you kept.
 
 ## Common mistakes to avoid
-These keep the question in view:
 - **Judging by whether the description mentions AI.** Judge the business. Descriptions often say nothing about AI, especially for digital companies. A vertical software company whose customers' work runs inside its system holds data that models lack, even if its description never mentions AI.
 - **Relying on the description alone.** Descriptions can leave out a company's main businesses or be out of date. Check each company against what you know about it.
 - **Misjudging "meaningfully".** Judge it by whether the company has the capabilities to make the benefit that large. If you can't tell, keep it.
