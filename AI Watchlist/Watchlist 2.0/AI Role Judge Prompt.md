@@ -37,7 +37,7 @@ Read `AI Sub-Sectors.md` in full with the **`Reader Script`** (at the end of thi
 Take the batch's symbols in order, ten at a time. Before each group, review the definitions in the **Output** section. For each symbol in the group:
 1. Read `{SYMBOL}_ai_role_read.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
    `python3 - "AI Watchlist/Watchlist 2.0/output/ai_role_reads/{SYMBOL}_ai_role_read.md" <chunk number> <<'PY'`
-2. Decide the **Decision** and **Sub-sectors**, and write the **Reason**, as defined in the **Output** section.
+2. Decide the **Sub-sectors** and the **Decision**, and write the **Reason**, as defined in the **Output** section.
 3. Save the file with the Write tool at `AI Watchlist/Watchlist 2.0/output/ai_role_judge/{SYMBOL}_ai_role_judge.md`, in the format shown in the **Output** section.
 
 After each group, report your progress: how many companies you have judged, kept and dropped so far.
@@ -50,24 +50,25 @@ After the last company's file is saved, use the Edit tool to make the batch's li
   ```
   # SYMBOL: Company Name
 
-  Decision: keep
   Sub-sectors: processors, networking
+  Decision: keep
   Reason: ...
   ```
-- **Decision:** `keep` or `drop`, your answer to the question.
+- **Sub-sectors:** the sub-sectors in `AI Sub-Sectors.md` where the company's AI role or path sits.
+  - One or more, separated by commas, using these names: networking, power, electrical, wafers, cooling, data, trust, runtime, processors, racks, memory, tools.
+  - Leave out sub-sectors it only touches in passing.
+  - Write `none` if the company has no AI role, or if its role fits no sub-sector.
+- **Decision:** `keep` or `drop`, your answer to the question. Work through the two questions below in order. The last bullets of each say when to drop the company; otherwise keep it.
   - **Is the role real?**
     - A company takes part in AI in either of two ways: by supplying the AI sub-sectors, or by building and running AI itself: its own models, its AI products, or data that powers them.
     - Using AI is not a role. A company that buys AI tools to cut its own costs is a customer of AI. It counts only if AI is part of what it sells, or its data and models are a product.
-    - If the read shows no AI role and no capabilities that fit a sub-sector, in the filings, the news or background knowledge, drop the company.
+    - If the read shows no AI role and no capabilities that fit a sub-sector, in the filings, the news or background knowledge, **drop the company**.
   - **Is it meaningful?**
     - Judge the AI role by how much of the business it is or could become. Use its share of revenue where the figures show it reliably. Where they do not, judge from the company's size and what it sells, invests in and plans: the larger the company, the larger an AI business must be to matter. A small product line inside a large company is not meaningful today, though it may still have a path.
     - A credible path can rest on AI work already under way, or on capabilities that closely fit a sub-sector: its data, technology, customers or distribution. Activity makes a path stronger. Strong capabilities with no AI activity at all can still be a path, but at this stage the absence counts against it, so keep the company only where the fit is close. General statements such as "we are exploring AI" are not a path.
-    - Where the read shows an AI role or path but not whether it is large enough to matter, keep the company, and say so in the reason.
-    - If the role is not meaningful today and the read shows no credible path to making it so, drop the company.
     - Do not judge how much the company will grow. The growth step does that.
-- **Sub-sectors:** the sub-sectors where the company's meaningful role or path sits, separated by commas, using these names: networking, power, electrical, wafers, cooling, data, trust, runtime, processors, racks, memory, tools.
-  - Place the company against the companies each section of `AI Sub-Sectors.md` describes. Leave out sub-sectors it only touches in passing.
-  - Write `none` for a dropped company, and for a kept company whose meaningful role fits no sub-sector.
+    - Where the read shows an AI role or path but not whether it is large enough to matter, **keep the company**, and say so in the reason.
+    - If the role is not meaningful today and the read shows no credible path to making it so, **drop the company**.
 - **Reason:** two to four sentences: the AI role today or the path, why it is or is not large enough to matter, and the fact that decided it. For a kept company with no sub-sector, say what its role is.
 - **In your reply:** the batch number out of the total, the number of companies judged, kept and dropped, and the next batch.
 
