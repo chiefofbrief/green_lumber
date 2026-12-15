@@ -55,7 +55,7 @@ After the last company's read is saved, use the Edit tool to make the batch's li
 
   ## What it is well positioned to do in AI
   ```
-- **What it does in AI today** (one to two paragraphs, up to 250 words): how the company takes part in AI now, in either or both of two ways:
+- **What it does in AI today** (one to two paragraphs, up to 300 words): how the company takes part in AI now, in either or both of two ways:
   - what it supplies to the AI sub-sectors: the products and services it sells into them, and its customers there;
   - the AI it builds and runs itself: its own models, its AI products and applications, and the data and technology behind them.
 
