@@ -38,10 +38,10 @@ Decided:
   7. Place it in each sub-sector where the meaningful role or path sits, using the company descriptions in `AI Sub-Sectors.md`; leave out sub-sectors it only touches in passing.
   8. A meaningful role that fits no sub-sector is kept, with no sub-sector and a line saying what the role is.
   9. Don't judge how much the company will grow.
+- Judge output: one file per company, `ai_role_judge/{SYMBOL}_ai_role_judge.md`, saved after each decision: Decision (keep or drop), Sub-sectors (names as in `candidates.csv`, or none), Reason (two to four sentences). Kept separate from the read file.
 - Judge runs: batches of 30 from `ai_role_judge_batches.md`, decided and saved in groups of 10, reading each company's read file directly.
 
 Still open:
-- The judge's output.
 - After the first full run: reorganize `output/` so main outputs sit at the top and each step's working files sit in its own subfolder, and list every file in the README.
 
 ## After the AI Role (agreed, not built)
