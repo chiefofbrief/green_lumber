@@ -2,7 +2,7 @@
 
 **AI Role judge** asks one question about each company: based on its AI Role read, does it have a meaningful role in the AI sub-sectors today, or a credible path to meaningfully benefit from their growth, and in which sub-sectors? Meaningful means large enough to matter to the company as a whole.
 
-Each AI Role read describes a company without judging it. You decide, from the read, whether to keep the company, and place each company you keep in the sub-sectors where its role sits. The growth step that follows judges how much each kept company could grow, so you do not.
+Each AI Role read describes a company without judging it. You decide, from the read, which sub-sectors each company's role sits in, and whether to keep the company. The growth step that follows judges how much each kept company could grow, so you do not.
 
 ## Inputs
 - **`ai_role_judge_batches.md`:** the companies to judge, one line per batch of up to 30, e.g. `Batch 3: ANET, CSCO, ...`. A finished batch ends with ` — done`. Do the first batch not marked done. If you were given a batch number, do that batch instead, even if it is marked done.
