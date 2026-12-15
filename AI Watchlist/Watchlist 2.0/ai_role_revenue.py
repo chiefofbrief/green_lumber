@@ -15,6 +15,7 @@ Default output folder: AI Watchlist/Watchlist 2.0/output.
 """
 
 import json
+from html import unescape
 import os
 import re
 import sys
@@ -136,7 +137,9 @@ def _revenue_rows(html):
         labels = [(axis, member) for axis, member in labels if (axis, member) != SEGMENT_FIGURE]
         if len(labels) > 2 or any(axis not in BREAKDOWN_LABELS for axis, _ in labels):
             continue
-        text = re.sub(r"<[^>]+>", "", m.group(2)).replace(",", "")
+        if "zero" in a.get("format", ""):
+            continue   # a dash standing for zero: no revenue to show
+        text = unescape(re.sub(r"<[^>]+>", "", m.group(2))).replace(",", "")
         value = float(re.sub(r"[^\d.]", "", text) or 0) * 10 ** int(a.get("scale", "0") or 0)
         if a.get("sign") == "-":
             value = -value

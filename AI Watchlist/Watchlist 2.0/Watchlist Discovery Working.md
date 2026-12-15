@@ -27,7 +27,6 @@ Decided:
 - Step 2 is built and tested: `AI Role Read Prompt.md`. Each session costs about 100k tokens of setup plus about 10k per company.
 
 Still open:
-- Fix first: `ai_role_revenue.py` repeats one figure across unrelated rows (KMI: 8,212).
 - Step 4: one run per sub-sector, or batches by industry with all of `AI Sub-Sectors.md` in every session.
 - The question and criteria drafted for the judge, and the output of each step.
 - After the first full run: reorganize `output/` so main outputs sit at the top and each step's working files sit in its own subfolder, and list every file in the README.
