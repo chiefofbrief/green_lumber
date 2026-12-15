@@ -46,7 +46,7 @@ Show these in every response:
 
 ### Shared prompt text
 
-**`AI Sub-Sectors.md`, in Inputs** (followed, where needed, by one sentence on how the prompt uses it):
+**`AI Sub-Sectors.md`, in Inputs:**
 > **`AI Sub-Sectors.md`:** describes each AI sub-sector: what it is, the companies in it, and its upside and downsides.
 
 **Reading a file, in a step:**
