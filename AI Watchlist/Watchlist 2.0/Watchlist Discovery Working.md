@@ -26,10 +26,12 @@ Decided:
 - Step 1 is built and tested: `ai_role_gather.py --candidates [sub-sectors]`, about 11 seconds a company. Filings older than two years count as none.
 - Step 2 is built and tested: `AI Role Read Prompt.md`. Each session costs about 100k tokens of setup plus about 10k per company.
 - Step 3 is built and tested: `ai_role_collect.py`.
+- Judge objective: keep the companies with a real, meaningful role in AI, today or on a credible path to one, and place each in the sub-sectors where that role sits.
+- Judge question: based on its AI Role read, does it have a meaningful role in the AI sub-sectors today, or a credible path to meaningfully benefit from their growth, and in which sub-sectors? Meaningful means large enough to matter to the company as a whole.
 - Judge runs: batches of 30 from `ai_role_judge_batches.md`, decided and saved in groups of 10, reading each company's read file directly.
 
 Still open:
-- The question and criteria drafted for the judge, and the output of each step.
+- The judge's criteria and output.
 - After the first full run: reorganize `output/` so main outputs sit at the top and each step's working files sit in its own subfolder, and list every file in the README.
 
 ## After the AI Role (agreed, not built)
