@@ -30,6 +30,7 @@ Show these in every response:
 
 ### Guidance
 - Give the minimum the model needs. Add a criterion only to correct a mistake it is known to make. Over-prescribing is the main way prompts fail.
+- Helpful redundancy is good: repeat key points where the model needs them, as long as the repeats do not conflict. Do not cut a point only because it appears elsewhere.
 - Do not lead the model toward an outcome. Give neutral criteria and let the decision come from the evidence.
 - When judging potential, such as growth or AI role, do not favour what already shows in results. Weigh a company's position and what it could reasonably do.
 - Define every output the prompt asks for: what it means and what it should focus on, without prescribing every detail. A section name alone is not a definition. Where a step points to a definition elsewhere in the prompt, say so explicitly.
@@ -92,6 +93,7 @@ PY
 ### Working with examples
 - Reread every source prompt in full before writing. Memory and summaries are not enough.
 - Take the content and lessons that fit the task, and say what was taken and why.
+- Test every item carried over from another prompt, or from an earlier draft, against the prompt it is going into. Keep it only if it still applies there, and rewrite it to fit.
 
 ### Working with the user
 - A question is a question. Answer it with a recommendation; do not act on it as an instruction.

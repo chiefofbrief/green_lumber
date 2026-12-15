@@ -37,7 +37,7 @@ Decided:
 - Step 1 is built and tested: `ai_role_gather.py --candidates [sub-sectors]`, about 11 seconds a company. Filings older than two years count as none.
 
 Still open:
-- Step 2: batch size.
+- Step 2: `AI Role Read Prompt.md` is written, not yet tested. Batches of 20, marked done in `ai_role_batches.md`.
 - Step 4: one run per sub-sector, or batches by industry with all of `AI Sub-Sectors.md` in every session.
 - The question and criteria drafted for the judge, and the output of each step.
 - After the first full run: reorganize `output/` so main outputs sit at the top and each step's working files sit in its own subfolder, and list every file in the README.

@@ -132,6 +132,8 @@ Each script also saves its own section as `{SYMBOL}_revenue.md`, `{SYMBOL}_filin
 
 With `--candidates`, it also writes `ai_role_batches.md`: every candidate, in industry order, in batches of 20 (`BATCH_SIZE` in `ai_role_gather.py`). Each batch is one AI Role read session.
 
+While the AI Role read batches are under way, refetch specific companies with the typed form (`ai_role_gather.py ANET=networking`). Running with `--candidates` rewrites `ai_role_batches.md` and clears the done marks.
+
 ### Filings fetch (used by the filings and revenue scripts)
 
 - **Source:** SEC EDGAR.
@@ -169,3 +171,19 @@ With `--candidates`, it also writes `ai_role_batches.md`: every candidate, in in
 - **What FMP gives** for each article: title, source, URL, date and a short excerpt, not the full article.
 - **Filter:** an article is kept if its title or excerpt mentions an AI term or the name of a major AI lab, hyperscaler or chip maker. A company's own name doesn't count for its own news.
 - **Kept:** up to 4 articles per week, newest first, at most 52 in total.
+
+## AI Role read
+
+`AI Role Read Prompt.md` writes each company's AI Role read, one batch of `ai_role_batches.md` per session.
+
+### How to run
+
+Give the prompt to the model. It does the first batch not marked done, or the batch number it is given, then marks that batch done. It reads `AI Sub-Sectors.md` and each company's `{SYMBOL}_ai_role_sources.md`.
+
+### The question
+
+For each company: what does it do today, and what is it well positioned to do, across the AI sub-sectors?
+
+### Output
+
+`ai_role_reads/{SYMBOL}_ai_role_read.md`, one per company, with three sections: What it does in AI today, Its other businesses, and What it is well positioned to do in AI.
