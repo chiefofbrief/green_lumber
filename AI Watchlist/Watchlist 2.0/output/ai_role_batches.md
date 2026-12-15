@@ -1,1 +1,1 @@
-Batch 1: RDDT, APP, AMZN
+Batch 1: RDDT, APP, AMZN — done
