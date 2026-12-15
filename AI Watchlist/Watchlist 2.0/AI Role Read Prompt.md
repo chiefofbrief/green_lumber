@@ -55,17 +55,19 @@ After the last company's read is saved, use the Edit tool to make the batch's li
 
   ## What it is well positioned to do in AI
   ```
-- **What it does in AI today** (at least one paragraph): how the company takes part in AI now, in either or both of two ways:
+- **What it does in AI today** (one to two paragraphs, up to 250 words): how the company takes part in AI now, in either or both of two ways:
   - what it supplies to the AI sub-sectors: the products and services it sells into them, and its customers there;
   - the AI it builds and runs itself: its own models, its AI products and applications, and the data and technology behind them.
 
   For both: the investments it is making, how large this is and how fast it is growing where the figures show it, and management's AI plans and guidance, with their periods. If nothing shows in any source, say so plainly.
-- **Its other businesses** (at least one paragraph):
+- **Its other businesses** (one paragraph, up to 150 words):
   - its main businesses other than those in What it does in AI today, how large they are and how fast they are growing, where the figures show it;
   - what they show about its capabilities: its core competencies, its technology, its intellectual property and other assets that are hard to replicate (for example, patents, proprietary data, licenses and permits, grid connections), and its distribution.
 
   Cover what shows what the company is good at, not every product.
-- **What it is well positioned to do in AI** (at least one paragraph):
+
+  Choose the evidence that matters most; leave out detail that would not change what a reader concludes.
+- **What it is well positioned to do in AI** (one paragraph, up to 150 words):
   - what the company's AI work today and its capabilities set it up to do across the AI sub-sectors: the products, customers or markets within its reach;
   - each point rests on evidence in the first two sections, without repeating it.
 
