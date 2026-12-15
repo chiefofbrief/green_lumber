@@ -21,23 +21,15 @@ Steps (agreed):
 5. Combine (script): one file for the growth step: each kept company, its sub-sectors and its AI Role read. No judge reasons.
 
 Decided:
-- AI Role read objective: give an accurate, evidence-based account of each company's business: what it does today across the AI sub-sectors, and what it is positioned to do, so the judge and the growth step can decide without reading the sources.
-- AI Role read question: what does the company do today, and what is it well positioned to do, across the AI sub-sectors? Fact and inference are kept visibly separate.
-- AI Role read criteria (agreed):
-  1. Fact and inference stay separate. "Today" reports what the sources show, naming each source (10-K, 10-Q, revenue figures, news, or "(background knowledge)"). "Well positioned" ties every point to that evidence.
-  2. "Today" covers the whole business: what it sells and to whom; how large each part is and how fast it is growing, where the figures show it; what is outside the AI sub-sectors and how large; management's stated plans and guidance, with their periods; what it is investing in.
-  3. When the sources show nothing, say so plainly. One source saying nothing is silence; nothing in any source is absence. Thin news is missing information, especially for smaller companies.
-  4. "Well positioned" rests on what the company offers, its capabilities and its plans, not on how often it mentions AI.
-  5. Weight by size: something small gets a brief mention.
-  6. No judgments: no keep or drop, no verdict on a credible path, no assessment of growth.
-  - The read may name sub-sectors where the evidence ties the company to them.
-- AI Role read output (agreed): two sections, "What it does today" (one to three paragraphs) and "What it is well positioned to do in AI" (one paragraph, always present, shorter when Today already shows the position), under a heading with the symbol and name. One file per company, `ai_role_reads/{SYMBOL}_ai_role_read.md`, collected into `ai_role_reads.md`.
 - Each step gets source material, not the previous step's conclusions. Conclusions are saved for training.
 - Physical filing searches stay tied to each company's sub-sectors; any digital sub-sector runs all digital searches.
 - Step 1 is built and tested: `ai_role_gather.py --candidates [sub-sectors]`, about 11 seconds a company. Filings older than two years count as none.
+- Step 2 is built and tested: `AI Role Read Prompt.md`. Each session costs about 100k tokens of setup plus about 10k per company.
 
 Still open:
-- Step 2: `AI Role Read Prompt.md` is written, not yet tested. Batches of 20, marked done in `ai_role_batches.md`.
+- Fix first: the filing searches have no generic AI terms ("artificial intelligence", "machine learning", "AI"); they appear only in the gate. Amazon's 10-K and 10-Q returned no passages.
+- Fix next: `ai_role_revenue.py` repeats one figure across unrelated rows (KMI: 8,212).
+- Set `BATCH_SIZE` from a measured run after the search fix, since the sources files will grow.
 - Step 4: one run per sub-sector, or batches by industry with all of `AI Sub-Sectors.md` in every session.
 - The question and criteria drafted for the judge, and the output of each step.
 - After the first full run: reorganize `output/` so main outputs sit at the top and each step's working files sit in its own subfolder, and list every file in the README.

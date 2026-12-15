@@ -189,4 +189,4 @@ For each company: what does it do today, and what is it well positioned to do, a
 
 ### Output
 
-`ai_role_reads/{SYMBOL}_ai_role_read.md`, one per company, with three sections: What it does in AI today, Its other businesses, and What it is well positioned to do in AI.
+`ai_role_reads/{SYMBOL}_ai_role_read.md`, one per company, with three sections: What it does in AI today (up to 300 words), Its other businesses (up to 150), and What it is well positioned to do in AI (up to 150).
