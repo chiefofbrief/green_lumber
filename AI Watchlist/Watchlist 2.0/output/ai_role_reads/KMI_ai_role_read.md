@@ -1,0 +1,15 @@
+# KMI: Kinder Morgan, Inc.
+
+## What it does in AI today
+
+Kinder Morgan takes part in AI as a supplier to the Power sub-sector: it moves, stores and processes the natural gas that fuels gas-fired power for data centers. Its filings say little about this. The passages found mention AI only as a technology risk, and the 10-Q search matched nothing. The news ties its growth to data centers. Its project backlog rose from $10.1 billion (Seeking Alpha, 2026-09-29) to about $14.4 billion by December 2026, a jump of roughly 50% (24/7 Wall Street, 2026-12-02; Seeking Alpha, 2026-12-09), after it added another $5.4 billion of expansion projects that coverage described as helping fuel AI power demand (Motley Fool, 2026-10-23). Coverage attributes the backlog to gas demand from power plants and data centers, alongside LNG exports (Motley Fool, 2026-12-08). It plans $4.4 billion of capital investment in 2027 and projects adjusted EBITDA growth of 4% (Seeking Alpha, 2026-12-09). The sources do not say how much of the backlog or of current volumes serves data centers specifically, and no named data center customer or contract was found.
+
+The figures show a gas business that is growing: Natural Gas Pipelines revenue rose 26% in 2025 to $10.4 billion, 68% of the total, though much of that came from natural gas sales (up 69%), which move with gas prices. Firm transport services in the segment grew 9%. No AI that Kinder Morgan builds or runs itself was found in the sources.
+
+## Its other businesses
+
+Beyond natural gas, Kinder Morgan runs Products Pipelines for refined products and crude ($2.5 billion, 16% of 2025 revenue, down 9%), Terminals for liquids and bulk commodities ($1.4 billion, 9%, flat), and a CO2 business for enhanced oil recovery, plus RNG and LNG facilities ($1.1 billion, 7%, down 12%). Total 2025 revenue was $15.2 billion, up 13%, and nine-month 2026 revenue rose 14%. What it is good at is owning and operating long-lived, permitted energy infrastructure at scale: about 83,000 miles of pipelines and 143 terminals, with underground gas storage, processing and fractionation. Rights of way, interconnections and permits are hard to replicate. Coverage reports that about 96% of its cash flows are take-or-pay, fee-based or hedged (Seeking Alpha, 2026-09-16). From background knowledge, its pipelines carry roughly 40% of U.S. natural gas, with major positions in Texas and the Gulf Coast (background knowledge).
+
+## What it is well positioned to do in AI
+
+Kinder Morgan is positioned to supply the gas transmission, storage and last-mile connections that gas-fired generation for data centers needs, which is where the AI Sub-Sectors file places the Power shortage. Its network, permits and storage let it build expansions and laterals that a new entrant could not, and its growing backlog shows it is winning that work, though the sources do not isolate the data center share from LNG and other power demand. Permitting reform would help it build faster. Its other businesses add little to an AI position.
