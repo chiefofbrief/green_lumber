@@ -6,8 +6,17 @@ The companies come from a script that gathered every company that might belong t
 
 ## Inputs
 - **The sub-sector:** one of `networking`, `power`, `electrical`, `wafers`, `cooling`, `data`, `trust`, `runtime`, `processors`, `racks`, `memory`, `tools`. If none is given, ask for one before starting. It is `{SUBSECTOR}` in the rest of this prompt.
-- **`AI Sub-Sectors.md`:** describes each AI sub-sector: what it is, and where its demand comes from. It is what you judge each company against. You read the `{SUBSECTOR}` section through the **`Section Script`**.
+- **`AI Sub-Sectors.md`:** describes each AI sub-sector: what it is, the companies in it, and its upside and downsides. You judge each company against its `{SUBSECTOR}` section, which you read through the **`Section Script`**.
 - **`staged_{SUBSECTOR}.md`:** the companies to judge, one entry each, grouped by industry so similar companies sit together. Each entry is the company's description, beginning with a tag in square brackets: symbol, company name, industry, and the search terms its description matched, e.g. `[ANET | Arista Networks, Inc. | Computer Hardware | Networking equipment and protocols: networking; ethernet; switching]`. A company gathered for its industry alone is tagged `no match`. The script only gathered the companies; it did not judge them.
+
+## Reading files
+- Read every file with the **`Reader Script`** (at the end of this prompt). Do not use the Read tool, and do not run `head`, `cat`, `tail`, `grep` or `ls` on any file you read.
+- Run it exactly as written: as a single inline command, every time, pasted from this prompt into the command. Do not save it to a file, run a saved copy, split it up or edit it. The only things you supply are the path and the chunk number.
+- Start at chunk 1 and continue in sequence through the last chunk, the one marked "end of file". Each chunk's header says which chunk it is and how many there are in total.
+- Run one chunk per command, and wait for each chunk's output before running the next. Do not loop or run several chunks together. Each chunk is about 20,000 characters, and a command's output is cut off at about 30,000.
+- Never assume a chunk's contents or skip ahead.
+
+The one exception is `AI Sub-Sectors.md`, which you read through the **`Section Script`** in step 1.
 
 ## Steps
 
@@ -19,9 +28,6 @@ It prints the `{SUBSECTOR}` section of `AI Sub-Sectors.md`. Read all of it close
 ### 2. Read the companies and decide
 Read `staged_{SUBSECTOR}.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
 `python3 - "AI Watchlist/Watchlist 2.0/output/staged_{SUBSECTOR}.md" <chunk number> <<'PY'`
-- Start at chunk 1 and continue in sequence through the last chunk, the one marked "end of file". Each chunk's header says which chunk it is and how many there are in total.
-- Run one chunk per command, and wait for each chunk's output before running the next. Do not loop or run several chunks together. Each chunk is about 20,000 characters, and a command's output is cut off at about 30,000.
-- Never assume a chunk's contents or skip ahead. Do not use the Read tool on the file, and do not run `head`, `cat`, `tail`, `grep` or `ls` on it.
 - After chunk 1, say how many chunks there are, and report your progress after every ten chunks.
 
 For each company, answer the question: is it positioned to meaningfully benefit from the growth of the `{SUBSECTOR}` sub-sector, based on the products and services it offers or could reasonably offer? As you finish each chunk, note each company you keep, with a line on why, since you will write the reasons from these notes.
@@ -46,7 +52,7 @@ These keep the question in view:
 - Judge each company from its description and what you know about it. Label any point from your own knowledge '(background knowledge)' in the reason.
 - Use only the files this prompt names. Do not look anything up.
 - Never alter `AI Sub-Sectors.md` or `staged_{SUBSECTOR}.md`. `picks_{SUBSECTOR}.md` is the only file you write; do not write process notes or commentary into it.
-- Run every command from the repository root. Run each script exactly as written: as a single inline command, every time, pasted from this prompt into the command. Do not save it to a file, run a saved copy, split it up or edit it, including removing the other sub-sectors from the **`Section Script`**'s table. The only things you supply are the arguments shown in each step.
+- Run every command from the repository root. Run the **`Section Script`** the same way as the **`Reader Script`**: exactly as written, without removing the other sub-sectors from its table. The only thing you supply is the sub-sector.
 
 ## Section Script
 ```bash
