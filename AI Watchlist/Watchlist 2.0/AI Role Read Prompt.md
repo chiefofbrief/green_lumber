@@ -55,15 +55,13 @@ After the last company's read is saved, use the Edit tool to make the batch's li
 
   ## What it is well positioned to do in AI
   ```
-- **What it does in AI today** (at least one paragraph):
-  - the products and services the company sells into the AI sub-sectors, and its customers there;
-  - the investments it is making there;
-  - how large this is and how fast it is growing, where the figures show it;
-  - management's AI plans and guidance, with their periods.
+- **What it does in AI today** (at least one paragraph): how the company takes part in AI now, in either or both of two ways:
+  - what it supplies to the AI sub-sectors: the products and services it sells into them, and its customers there;
+  - the AI it builds and runs itself: its own models, its AI products and applications, and the data and technology behind them.
 
-  If nothing shows in any source, say so plainly.
+  For both: the investments it is making, how large this is and how fast it is growing where the figures show it, and management's AI plans and guidance, with their periods. If nothing shows in any source, say so plainly.
 - **Its other businesses** (at least one paragraph):
-  - its main businesses outside the AI sub-sectors, how large they are and how fast they are growing, where the figures show it;
+  - its main businesses other than those in What it does in AI today, how large they are and how fast they are growing, where the figures show it;
   - what they show about its capabilities: its core competencies, its technology, its intellectual property and other assets that are hard to replicate (for example, patents, proprietary data, licenses and permits, grid connections), and its distribution.
 
   Cover what shows what the company is good at, not every product.
@@ -84,7 +82,7 @@ These keep the question in view:
 - **Reading the later companies less carefully than the early ones.**
 
 ## Rules
-- Base the read on the sources. You may add what you know about the company, labelled "(background knowledge)".
+- Write each read from the sources and what you know about the company. Label any point from your own knowledge "(background knowledge)".
 - Cite the evidence behind each statement, such as figures, products, customers and dates, in whatever form reads best. Choose the evidence that proves the point, not every figure available.
 - Write in complete sentences, without a summary rating or label.
 - Size your confidence to the evidence, especially in What it is well positioned to do in AI.
