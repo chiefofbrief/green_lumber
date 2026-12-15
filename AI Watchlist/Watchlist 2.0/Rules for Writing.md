@@ -32,12 +32,61 @@ Show these in every response:
 - Give the minimum the model needs. Add a criterion only to correct a mistake it is known to make. Over-prescribing is the main way prompts fail.
 - Do not lead the model toward an outcome. Give neutral criteria and let the decision come from the evidence.
 - When judging potential, such as growth or AI role, do not favour what already shows in results. Weigh a company's position and what it could reasonably do.
+- Define every output the prompt asks for: what it means and what it should focus on, without prescribing every detail. A section name alone is not a definition. Where a step points to a definition elsewhere in the prompt, say so explicitly.
 
 ### Format
-- Use whatever format is easiest for the model to digest: bullets, short paragraphs or numbered steps. Keep the sections consistent across prompts: opening question, Inputs, Steps, Output, Common mistakes to avoid, Rules, scripts.
+- Use whatever format is easiest for the model to digest: bullets, short paragraphs or numbered steps. Keep the sections consistent across prompts: opening question, Inputs, Reading files, Steps, Output, Common mistakes to avoid, Rules, scripts.
+- Read every file with the **`Reader Script`**, unless the prompt states a reason not to (the description pass reads one section of `AI Sub-Sectors.md` with its **`Section Script`**).
+- Use the shared prompt text below word for word wherever it applies.
 - Describe each file at a high level: what it is and how to use it.
 - Always mark a script as a script: a bold code name (**`Reader Script`**), the exact command where it is run, and where it is in the prompt. Never refer to a script in plain text.
 - Refer to files by name, in code format. Use a path only where the model cannot act without it.
+
+### Shared prompt text
+
+**`AI Sub-Sectors.md`, in Inputs** (followed by one sentence on how the prompt uses it):
+> **`AI Sub-Sectors.md`:** describes each AI sub-sector: what it is, the companies in it, and its upside and downsides.
+
+**Reading a file, in a step:**
+> Read `<file>` in full with the **`Reader Script`** (at the end of this prompt), run as:
+> `python3 - "<path>" <chunk number> <<'PY'`
+
+**Reading files section, after Inputs:**
+> ## Reading files
+> - Read every file with the **`Reader Script`** (at the end of this prompt). Do not use the Read tool, and do not run `head`, `cat`, `tail`, `grep` or `ls` on any file you read.
+> - Run it exactly as written: as a single inline command, every time, pasted from this prompt into the command. Do not save it to a file, run a saved copy, split it up or edit it. The only things you supply are the path and the chunk number.
+> - Start at chunk 1 and continue in sequence through the last chunk, the one marked "end of file". Each chunk's header says which chunk it is and how many there are in total.
+> - Run one chunk per command, and wait for each chunk's output before running the next. Do not loop or run several chunks together. Each chunk is about 20,000 characters, and a command's output is cut off at about 30,000.
+> - Never assume a chunk's contents or skip ahead.
+
+**Reader Script, at the end of the prompt:**
+```bash
+python3 - "<path>" <chunk number> <<'PY'
+import sys
+
+path, n = sys.argv[1], int(sys.argv[2])
+LIMIT = 20000
+lines = open(path, encoding="utf-8", errors="ignore").read().split("\n")
+chunks, cur, size = [], [], 0
+for i, line in enumerate(lines, 1):
+    s = f"{i}: {line}"
+    if cur and size + len(s) + 1 > LIMIT:
+        chunks.append(cur)
+        cur, size = [], 0
+    cur.append(s)
+    size += len(s) + 1
+if cur:
+    chunks.append(cur)
+total = len(chunks)
+if n < 1 or n > total:
+    print(f"No chunk {n}. This file has {total} chunks.")
+    sys.exit()
+print(f"=== chunk {n} of {total} ===")
+print("\n".join(chunks[n - 1]))
+if n == total:
+    print("=== end of file ===")
+PY
+```
 
 ### Working with examples
 - Reread every source prompt in full before writing. Memory and summaries are not enough.
