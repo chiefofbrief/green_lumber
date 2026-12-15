@@ -180,6 +180,9 @@ While the AI Role read batches are under way, refetch specific companies with th
 
 Give the prompt to the model. It does the first batch not marked done, or the batch number it is given, then marks that batch done. It reads `AI Sub-Sectors.md` and each company's `{SYMBOL}_ai_role_sources.md`.
 
+- Repeat it, one session at a time, until every batch in `ai_role_batches.md` is marked done.
+- To run batches in parallel, for example with agents, give each session its own batch number; sessions left to choose would all pick the same first unmarked batch.
+
 ### The question
 
 For each company: what does it do today, and what is it well positioned to do, across the AI sub-sectors?
