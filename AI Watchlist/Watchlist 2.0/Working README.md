@@ -1,6 +1,6 @@
 # Watchlist 2.0
 
-The steps run in this order: Descriptions, Staging, Description pass, Combine candidates, AI Role. Every script writes to `output/`, next to the scripts, unless given `--out DIR`.
+The steps run in this order: Descriptions, Staging, Description pass, Combine candidates, AI Role, AI Role read, Collect. Every script writes to `output/`, next to the scripts, unless given `--out DIR`.
 
 ## Descriptions
 
@@ -191,3 +191,25 @@ For each company: what does it do today, and what is it well positioned to do, a
 ### Output
 
 `ai_role_reads/{SYMBOL}_ai_role_read.md`, one per company, with three sections: What it does in AI today (up to 300 words), Its other businesses (up to 150), and What it is well positioned to do in AI (up to 150).
+
+## Collect
+
+`ai_role_collect.py` checks the AI Role reads and lists them for the judge.
+
+### How to run
+
+```bash
+ai_role_collect.py
+```
+
+- Run it once every batch in `ai_role_batches.md` is marked done.
+- Reads `candidates.csv` and `ai_role_reads/` from the output folder. Makes no API calls.
+
+### Checks
+
+It stops, listing every problem, and writes nothing if any candidate's read is missing, doesn't start with `# SYMBOL:`, doesn't have the three sections in order, or has a section with no text.
+
+### Output
+
+- `ai_role_reads.md`: every read, in industry order. For reference only; the workflow doesn't use it.
+- `ai_role_judge_batches.md`: the companies in batches of 30 (`JUDGE_BATCH_SIZE`), in the same order. Each batch is one judge session.
