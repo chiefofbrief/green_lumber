@@ -22,14 +22,12 @@ Steps (agreed):
 
 Decided:
 - Each step gets source material, not the previous step's conclusions. Conclusions are saved for training.
-- Physical filing searches stay tied to each company's sub-sectors; any digital sub-sector runs all digital searches.
+- The AI search runs for every company. Physical filing searches stay tied to each company's sub-sectors; any digital sub-sector runs all digital searches.
 - Step 1 is built and tested: `ai_role_gather.py --candidates [sub-sectors]`, about 11 seconds a company. Filings older than two years count as none.
 - Step 2 is built and tested: `AI Role Read Prompt.md`. Each session costs about 100k tokens of setup plus about 10k per company.
 
 Still open:
-- Fix first: the filing searches have no generic AI terms ("artificial intelligence", "machine learning", "AI"); they appear only in the gate. Amazon's 10-K and 10-Q returned no passages.
-- Fix next: `ai_role_revenue.py` repeats one figure across unrelated rows (KMI: 8,212).
-- Set `BATCH_SIZE` from a measured run after the search fix, since the sources files will grow.
+- Fix first: `ai_role_revenue.py` repeats one figure across unrelated rows (KMI: 8,212).
 - Step 4: one run per sub-sector, or batches by industry with all of `AI Sub-Sectors.md` in every session.
 - The question and criteria drafted for the judge, and the output of each step.
 - After the first full run: reorganize `output/` so main outputs sit at the top and each step's working files sit in its own subfolder, and list every file in the README.

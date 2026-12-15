@@ -7,7 +7,7 @@ Usage (from the repository root):
     e.g. MU=memory  GOOG=data,processors,runtime,tools,trust
 
 For each company: fetches its latest annual report (10-K, 20-F or 40-F) and latest 10-Q from SEC EDGAR
-(either one alone is enough; filings older than two years are ignored), runs the company's sub-sector searches, and writes {SYMBOL}_filings.md:
+(either one alone is enough; filings older than two years are ignored), runs the AI search and the company's sub-sector searches, and writes {SYMBOL}_filings.md:
 the Filing passages section (each filing in document order, every passage tagged). A company with none
 of these filings gets one line: the No SEC filings flag.
 
@@ -128,6 +128,7 @@ S = {
     "Trust": (r"non-human identity|machine identity|privileged access|prompt injection|guardrails|(governance|observability).{0,100}(\bAI\b|agents?)|(\bAI\b|agents?).{0,100}(governance|observability)|secrets management|AI security|secur(e|ing) AI", 250),
     "Tools": (r"\bMCP\b|model context protocol|\bA2A\b|agent-to-agent|x402|NLWeb|WebMCP|universal commerce protocol|agent gateways?|agentic commerce|API management|integration platform", 250),
     "Data": (r"proprietary (data|datasets?|models?)|training data|domain-specific|system of record|AI-(powered|enabled)|embedded AI|data readiness|proprietary.{0,60}(\bAI\b|machine learning|\bLLMs?\b)|vector databases?|knowledge graphs?|data licensing|licens(e|ing) (of )?(our |its )?data|retrieval[- ]augmented|\bRAG\b", 250),
+    "AI": (r"\bAI\b|artificial intelligence|machine learning|large language models?|foundation models?|superintelligen", 250),
 }
 
 DIGITAL = ["Models and Inference", "Runtime", "Trust", "Tools", "Data"]
@@ -248,7 +249,8 @@ def tag(form, period, searches, terms):
 # ---------------------------------------------------------------------------
 
 def searches_for(subsectors):
-    names = []
+    """The searches to run: the AI search for every company, plus those of each of its sub-sectors."""
+    names = ["AI"]
     for s in subsectors:
         for n in SUBSECTOR_SEARCHES.get(s, []):
             if n not in names:

@@ -29,7 +29,7 @@ OUT = os.path.join(HERE, "output")
 NO_FILINGS = "No SEC filings: no 10-K, 10-Q, 20-F or 40-F in the last two years."
 SUBSECTORS = ["networking", "power", "electrical", "wafers", "cooling", "data",
               "trust", "runtime", "processors", "racks", "memory", "tools"]
-BATCH_SIZE = 20   # companies per AI Role read session
+BATCH_SIZE = 15   # companies per AI Role read session
 
 
 def read(path):

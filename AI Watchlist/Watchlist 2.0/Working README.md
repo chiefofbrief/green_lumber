@@ -130,7 +130,7 @@ ai_role_gather.py MU=memory GOOG=data,processors,runtime,tools
 
 Each script also saves its own section as `{SYMBOL}_revenue.md`, `{SYMBOL}_filings.md` or `{SYMBOL}_news.md`.
 
-With `--candidates`, it also writes `ai_role_batches.md`: every candidate, in industry order, in batches of 20 (`BATCH_SIZE` in `ai_role_gather.py`). Each batch is one AI Role read session.
+With `--candidates`, it also writes `ai_role_batches.md`: every candidate, in industry order, in batches of 15 (`BATCH_SIZE` in `ai_role_gather.py`). Each batch is one AI Role read session.
 
 While the AI Role read batches are under way, refetch specific companies with the typed form (`ai_role_gather.py ANET=networking`). Running with `--candidates` rewrites `ai_role_batches.md` and clears the done marks.
 
@@ -147,7 +147,8 @@ While the AI Role read batches are under way, refetch specific companies with th
 ### `ai_role_filings.py`: filing passages
 
 - **Usage:** `ai_role_filings.py SYMBOL=sub-sectors ...`
-- **Searches** each filing for AI-related terms, based on the company's sub-sectors:
+- **Searches** each filing for AI-related terms:
+  - The AI search (AI, artificial intelligence, machine learning, large language models, foundation models, superintelligence) runs for every company.
   - A physical sub-sector (processors, racks, memory, wafers, networking, cooling, power, electrical) runs its own search.
   - Any digital sub-sector (runtime, trust, tools, data) runs all five digital searches: Models and Inference, Runtime, Trust, Tools, Data.
 - **Broad terms are gated.** For example, "DRAM" or "servers" only count if an AI or data center term appears within about two sentences.
