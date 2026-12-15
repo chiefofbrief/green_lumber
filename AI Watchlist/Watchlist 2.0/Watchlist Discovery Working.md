@@ -16,8 +16,8 @@ Objective (agreed): narrow the candidates to the companies with a credible path 
 Steps (agreed):
 1. Gather (script): for each company in `candidates.csv`, its filing passages, revenue breakdown and news in one source file.
 2. AI Role read (prompt, in batches): each session reads all of `AI Sub-Sectors.md` as context, then writes each company's AI Role read from its description and source file. No keep or drop, no sub-sector labels, and no earlier labels or reasons.
-3. Collect (script): joins the reads for the judge.
-4. Judge (prompt): decides each company's sub-sectors (added or dropped) and whether it has a credible path to meaningfully benefit. Its file, with reasons, is saved.
+3. Collect (script): checks every read, writes `ai_role_reads.md` for reference and `ai_role_judge_batches.md`.
+4. Judge (prompt): assigns each company's sub-sectors from its read, without the description pass's labels, and decides whether it has a credible path to meaningfully benefit. Its file, with reasons, is saved.
 5. Combine (script): one file for the growth step: each kept company, its sub-sectors and its AI Role read. No judge reasons.
 
 Decided:
@@ -25,9 +25,10 @@ Decided:
 - The AI search runs for every company. Physical filing searches stay tied to each company's sub-sectors; any digital sub-sector runs all digital searches.
 - Step 1 is built and tested: `ai_role_gather.py --candidates [sub-sectors]`, about 11 seconds a company. Filings older than two years count as none.
 - Step 2 is built and tested: `AI Role Read Prompt.md`. Each session costs about 100k tokens of setup plus about 10k per company.
+- Step 3 is built and tested: `ai_role_collect.py`.
+- Judge runs: batches of 30 from `ai_role_judge_batches.md`, decided and saved in groups of 10, reading each company's read file directly.
 
 Still open:
-- Step 4: one run per sub-sector, or batches by industry with all of `AI Sub-Sectors.md` in every session.
 - The question and criteria drafted for the judge, and the output of each step.
 - After the first full run: reorganize `output/` so main outputs sit at the top and each step's working files sit in its own subfolder, and list every file in the README.
 
