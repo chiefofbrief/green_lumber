@@ -1,0 +1,5 @@
+# V: Visa Inc.
+
+Sub-sectors: tools, trust, data
+Decision: keep
+Reason: Visa is building the payment layer agents call to buy things: Visa Intelligent Commerce, tokenized agent credentials, the Trusted Agent Protocol and its own MCP server, with more than 140 acceptance partners in Agentic Ready and live agent-paid invoice pilots, and it also sells AI fraud and authorization products trained on its network-wide transaction data (Large Transaction Model, Visa Protect, Intelligent Authorization, the Featurespace and BioCatch deals). Agentic payment revenue is not yet disclosed and is small against $45.9 billion of net revenue today, but the path is credible because agent purchases would run over its core network, which is the whole business, and its AI fraud products sit inside value-added services ($14.2 billion, up 30%), though their share is not given. The decisive fact is that agentic commerce extends what Visa already sells rather than being a side product, so it belongs on an AI watchlist.

@@ -1,1 +1,1 @@
-Batch 1: ANET, HTHIY, KMI, RDVT, U — done
+Batch 1: CVNA, V, ED — done
