@@ -53,6 +53,7 @@ When you finish a chunk, save the companies you kept from it with the **`Append 
 ## Rules
 - Judge each company from its description and what you know about it. Label any point from your own knowledge '(background knowledge)' in the reason.
 - Use only the files this prompt names. Do not look anything up.
+- If your context has been compacted, reread this prompt, `AI Watchlist 2.0/AI Description Pass Prompt.md`, in full, then every document it tells you to read, before doing anything else.
 - Never alter `AI Sub-Sectors.md` or `ai_keyword_match_{SUBSECTOR}.md`. `ai_description_picks_{SUBSECTOR}.md` is the only file you write, and only with the command in step 2 and the **`Append Command`**. Do not write process notes or commentary into it.
 - Run every command from the repository root. Run the **`Section Script`** the same way as the **`Reader Script`**: exactly as written, without removing the other sub-sectors from its table. The only thing you supply is the sub-sector.
 

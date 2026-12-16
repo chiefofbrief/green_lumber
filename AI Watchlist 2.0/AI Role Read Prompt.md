@@ -89,6 +89,7 @@ After the last company's read is saved, use the Edit tool to make the batch's li
 - You may name sub-sectors where the evidence ties the company to them.
 - Where something is not in the sources, say it was not found in the sources, not that the company does not disclose it.
 - Use only the files this prompt names. Do not look anything up.
+- If your context has been compacted, reread this prompt, `AI Watchlist 2.0/AI Role Read Prompt.md`, in full, then every document it tells you to read, before doing anything else.
 - Never alter `AI Sub-Sectors.md` or the sources files. Write only the read files and the done mark in `ai_role_read_batches.md`.
 - Run every command from the repository root.
 

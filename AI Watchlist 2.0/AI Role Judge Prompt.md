@@ -84,6 +84,7 @@ After the last company's file is saved, use the Edit tool to make the batch's li
 ## Rules
 - Judge each company from its read and what you know about it. Label any point from your own knowledge "(background knowledge)" in the reason.
 - Use only the files this prompt names. Do not look anything up.
+- If your context has been compacted, reread this prompt, `AI Watchlist 2.0/AI Role Judge Prompt.md`, in full, then every document it tells you to read, before doing anything else.
 - Never alter `AI Sub-Sectors.md` or the read files. Write only the judge files and the done mark in `ai_role_judge_batches.md`.
 - Run every command from the repository root.
 
