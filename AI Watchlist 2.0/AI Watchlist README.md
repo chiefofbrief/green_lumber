@@ -208,7 +208,7 @@ Points from the model's own knowledge are labeled "(background knowledge)".
 #### Known limitations
 - Later steps see only the read, so anything the read misses or gets wrong carries forward.
 - Thin sources (small companies, no SEC filings) make thin reads; the model's background knowledge fills some gaps but can be out of date.
-- A batch of companies with large source files, such as big chip or networking companies, can push a session toward its context limit, and later reads in a long session can get less care. The batch size is set to stay within that.
+- The batch size (15) hasn't been tested on every mix of companies. A batch where many companies have large source files, such as big chip or networking companies, could push the session toward its context limit or leave later reads with less care.
 
 #### Output
 In `output/part2_confirmed_ai_companies/6_ai_role_read/`:
