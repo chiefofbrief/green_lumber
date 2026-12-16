@@ -1,0 +1,13 @@
+# ED: Consolidated Edison, Inc.
+
+## What it does in AI today
+
+The sources show no AI activity at Con Edison beyond risk disclosures. Its 10-K for 2025 treats AI as an emerging technology that could affect operations and customer interactions, mostly as a cybersecurity threat and a risk from flawed AI used by it or its vendors, and says that "developing, testing, and deploying resource-intensive AI systems may require additional investment." The 10-Q for the quarter to September 30, 2026 reports that in September 2026 the New York State Public Service Commission opened a proceeding on the use of AI systems by New York utilities, requiring Con Edison of New York and Orange and Rockland to report the AI systems they run and how they govern them; the sources do not say what those systems are. No sales to data centers, data center load, or data center interconnection requests were found in the sources. The three news articles mention AI-driven power demand in general (an EIA forecast of record U.S. electricity use in 2026 and 2027, partly from data centers) and utilities as a group, but none ties Con Edison specifically to data center customers. No AI investment figures or guidance were found in the sources.
+
+## Its other businesses
+
+Con Edison is a regulated utility. Revenue was $17.0 billion in 2025, up 10%, with electricity 74% ($12.6 billion, +9%), gas 21% and steam 4%; revenue in the nine months to September 30, 2026 rose 9%. Almost all of it comes from Consolidated Edison Company of New York, which serves about 3.5 million electric customers in New York City and Westchester County, and Orange and Rockland, which serves about 300,000 in southeastern New York and northern New Jersey. It also delivers gas to about 1.2 million customers and runs Manhattan's steam system. Its hard-to-replicate assets are its exclusive regulated franchise in one of the densest load centers in the U.S., with 533 circuit miles of transmission, 2,291 miles of underground cable and 15 transmission substations, and a regulated return on the capital it invests in them.
+
+## What it is well positioned to do in AI
+
+The evidence gives little basis for an AI position. As the utility for New York City and nearby areas, Con Edison would deliver power to any data center built in its territory, which would place it in the Power sub-sector as a utility that delivers power, and rising electricity demand would support investment in its regulated grid. But its territory is dense and urban, and the sources show no data center customers, load requests or plans, so how much AI-driven demand it could capture cannot be judged from the evidence. The sources show no basis for a position in any other sub-sector.
