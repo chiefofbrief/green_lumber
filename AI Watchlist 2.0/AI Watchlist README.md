@@ -270,10 +270,13 @@ Give `AI Role Judge Prompt.md` to the model. It does the first batch in `ai_role
 #### What it does
 1. Reads `ai_role_judge_batches.md` to find its batch.
 2. Reads `AI Sub-Sectors.md` in full.
-3. Judges the batch's companies in groups of 10. For each one, it reads its `{SYMBOL}_ai_role_read.md` in full, then decides and saves its judgment before moving on. The judgment answers this question: *"does it belong on a watchlist of AI companies? To answer it, ask: based on its AI Role read, does the company have a meaningful role in the AI sub-sectors today, or a credible path to meaningfully benefit from their growth, and in which sub-sectors? Meaningful means large enough to matter to the company as a whole."*
+3. Judges the batch's companies in groups of 10. For each one, it reads its `{SYMBOL}_ai_role_read.md` in full, then decides and saves its judgment before moving on.
+4. Each judgment answers this question: *"does it belong on a watchlist of AI companies? To answer it, ask: based on its AI Role read, does the company have a meaningful role in the AI sub-sectors today, or a credible path to meaningfully benefit from their growth, and in which sub-sectors? Meaningful means large enough to matter to the company as a whole."*
+
+   It works through the question in two parts:
    - First, is the role real? Using AI is not a role.
    - Then, is it meaningful, or is there a credible path to making it so? Where the role is real but its size is unclear, it keeps the company.
-4. Marks the batch done.
+5. Marks the batch done.
 
 Points from the model's own knowledge are labeled "(background knowledge)".
 
