@@ -126,3 +126,62 @@ None.
 `potential_ai_companies.csv`, at the top of `output/`: symbol, company name, industry, description, and the sub-sectors that kept it, separated by ", ". The reasons stay in the picks files.
 
 It prints the number of potential AI companies and the number kept in each sub-sector.
+
+### Step 5: AI role sources
+
+#### What it's for
+For each potential AI company, gathers what its SEC filings, revenue figures and recent news say about its AI role, into one source file the AI role read works from.
+
+#### How to run
+```bash
+python3 "AI Watchlist 2.0/ai_role_sources.py" --potential
+```
+- Run it after step 4. It reads `potential_ai_companies.csv`. Needs `FMP_API_KEY`. Takes about 11 seconds a company.
+- `--potential power` (or several, comma-separated, such as `--potential data,trust`) runs only the companies kept for at least one of those sub-sectors.
+- To refetch specific companies, name them with their sub-sectors: `python3 "AI Watchlist 2.0/ai_role_sources.py" ANET=networking`. Use this while the read batches are under way, because a run with `--potential` rewrites `ai_role_read_batches.md` and clears its done marks.
+- `--combine-only SYMBOL ...` rebuilds the source files from the part files already saved, with no fetching.
+
+#### What it does
+For each company, it runs three scripts, then combines their outputs.
+
+1. **`ai_role_filings.py`, filing passages.**
+   - Takes the latest annual report (10-K, 20-F or 40-F) and the latest 10-Q, when they exist. Foreign filers have no 10-Qs, so they get the annual report only. Filings older than two years are ignored. A company with neither is flagged "No SEC filings".
+   - Searches each filing for AI-related terms:
+     - the AI search (AI, artificial intelligence, machine learning, large language models, foundation models, superintelligence) runs for every company;
+     - each physical sub-sector the company was kept for (processors, racks, memory, wafers, networking, cooling, power, electrical) runs its own search;
+     - if it was kept for any digital sub-sector (runtime, trust, tools, data), all five digital searches run: Models and Inference, Runtime, Trust, Tools, Data.
+   - Broad terms such as "DRAM" or "servers" count only when an AI or data center word appears within about three sentences (and at most 600 characters) of the match.
+   - Each match keeps about 125 characters on either side, widened to whole sentences. Overlapping matches merge into one passage.
+   - Passages are listed by filing, in document order, each tagged with the filing, the searches that found it and the matched terms, for example `[10-K, period ended 2026-09-03 | Memory | hbm; dram]`.
+2. **`ai_role_revenue.py`, revenue breakdown.**
+   - Reads the revenue figures tagged in each filing (inline XBRL), by segment, product and market, for every period the filing tags.
+   - Each figure shows revenue in millions, its % of the company total, and growth against the same period a year earlier, all from the same filing.
+   - Adds FMP's annual product breakdown for the last 3 years as a check. It's skipped if FMP's data is more than about a year older than the filing.
+3. **`ai_role_news.py`, news.**
+   - Fetches the last 13 weeks of FMP news, one request per week.
+   - Keeps an article if its title or excerpt mentions an AI term or a major AI lab, hyperscaler or chip maker. A company's own name doesn't count for its own news.
+   - Keeps up to 4 a week, newest first: title, source, date and excerpt, not the full article.
+4. **Read batches.** With `--potential`, it also writes `ai_role_read_batches.md`: every potential AI company, in industry order, in batches of 15 (`BATCH_SIZE` in the script). Each batch is one AI role read session.
+
+The source file puts the first three together under a header with the symbol and name, in this order: Description (from `potential_ai_companies.csv`), Revenue breakdown, Filing passages, News.
+
+#### API calls
+- **SEC EDGAR:**
+  - `sec.gov/files/company_tickers.json`: ticker to SEC ID.
+  - `data.sec.gov/submissions/CIK{id}.json`: the filing list.
+  - `sec.gov/Archives/edgar/data/...`: each filing.
+- **FMP:**
+  - `revenue-product-segmentation`: one call per company.
+  - `news/stock`: 13 calls per company, one per week.
+
+#### Known limitations
+- The filing searches find only the terms they list. AI work described in other words is missed.
+- Companies without SEC filings, often foreign, get only their description, FMP revenue figures and news.
+- The news covers 13 weeks and excerpts only, and FMP covers small companies far less than large ones.
+- The revenue breakdown depends on how each company tags its filings, so it can be incomplete.
+
+#### Output
+In `output/part2_confirmed_ai_companies/5_ai_role_sources/`:
+- `{SYMBOL}_ai_role_sources.md`: one per company, the file the AI role read reads.
+- `ai_role_read_batches.md`: the read batches (see What it does).
+- `parts/`: `{SYMBOL}_filings.md`, `{SYMBOL}_revenue.md` and `{SYMBOL}_news.md`, the three scripts' outputs that the source files are built from.
