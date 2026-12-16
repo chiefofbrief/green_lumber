@@ -1,6 +1,8 @@
 # AI Role Judge Prompt
 
-**AI Role judge** asks one question about each company: based on its AI Role read, does it have a meaningful role in the AI sub-sectors today, or a credible path to meaningfully benefit from their growth, and in which sub-sectors? Meaningful means large enough to matter to the company as a whole.
+**AI Role judge** answers one thing about each company: does it belong on a watchlist of AI companies?
+
+To answer it, ask: based on its AI Role read, does the company have a meaningful role in the AI sub-sectors today, or a credible path to meaningfully benefit from their growth, and in which sub-sectors? Meaningful means large enough to matter to the company as a whole.
 
 Each AI Role read describes a company without judging it. You decide, from the read, which sub-sectors each company's role sits in, and whether to keep the company. The growth step that follows judges how much each kept company could grow, so you do not.
 
