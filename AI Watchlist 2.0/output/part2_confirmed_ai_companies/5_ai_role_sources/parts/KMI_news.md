@@ -1,6 +1,10 @@
 ## News
 
-News: FMP, last 13 weeks, up to 4 AI-related articles per week, newest first. 14 articles.
+News: FMP, last 13 weeks, up to 4 AI-related articles per week, newest first. 15 articles.
+
+### 2026-12-16 | Kinder Morgan: Every New Data Center Needs Natural Gas, And The Backlog Just Grew To $14.4 Billion
+Seeking Alpha | https://seekingalpha.com/article/4978179-kinder-morgan-every-new-data-center-needs-natural-gas-and-the-backlog-just-grew-to-14-4-billion
+I remain bullish on Kinder Morgan: data center power demand supports natural gas growth, while record Q3 EBITDA reached $2.18 billion. KMI's $14.4 billion backlog includes a hyperscaler-anchored pipeline; contracted projects have yet to reach the income statement. KMI's flat 2027 EBITDA budget implies roughly 4% growth after excluding $335 million of unusual 2026 benefits.
 
 ### 2026-12-15 | 3 Pipeline Stocks for 2027 With AI Exposure and Dividend Appeal
 Zacks Investment Research | https://www.zacks.com/stock/news/3045449/3-pipeline-stocks-for-2027-with-ai-exposure-and-dividend-appeal?cid=CS-STOCKNEWSAPI-FT-analyst_blog|investment_ideas-3045449

@@ -1,1 +1,1 @@
-Batch 1: CVNA, V, ED — done
+Batch 1: CVNA, ANET, HTHIY, V, KMI, ED, RDVT, U

@@ -132,7 +132,11 @@ Searches: AI, Models and Inference, Runtime, Trust, Tools, Data.
 
 ## News
 
-News: FMP, last 13 weeks, up to 4 AI-related articles per week, newest first. 2 articles.
+News: FMP, last 13 weeks, up to 4 AI-related articles per week, newest first. 3 articles.
+
+### 2026-12-16 | This Tiny AI Stock Is Quietly Beating the S&P 500
+Fool - Investing News | https://www.fool.com/investing/2026/12/16/this-tiny-ai-stock-is-quietly-beating-the-s-and-p-500/
+Red Violet has been outperforming the S&P 500 for multiple years and trades at a lower valuation than its peers.
 
 ### 2026-11-25 | Buy Red Violet, Donnelley to Tap Software & Services Growth
 Zacks Investment Research | https://www.zacks.com/commentary/3035106/buy-red-violet-donnelley-to-tap-software-services-growth?cid=CS-STOCKNEWSAPI-FT-industry_outlook-3035106

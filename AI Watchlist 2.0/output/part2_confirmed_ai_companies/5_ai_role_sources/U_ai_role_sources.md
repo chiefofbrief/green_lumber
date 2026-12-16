@@ -104,7 +104,7 @@ Searches: AI, Models and Inference, Runtime, Trust, Tools, Data.
 
 ## News
 
-News: FMP, last 13 weeks, up to 4 AI-related articles per week, newest first. 17 articles.
+News: FMP, last 13 weeks, up to 4 AI-related articles per week, newest first. 20 articles.
 
 ### 2026-12-02 | Can Unity's Grow Solutions Momentum Push the Stock to Higher Levels?
 Zacks Investment Research | https://www.zacks.com/stock/news/3038715/can-unity-s-grow-solutions-momentum-push-the-stock-to-higher-levels?cid=CS-STOCKNEWSAPI-FT-analyst_blog|quick_take-3038715
@@ -154,9 +154,21 @@ Nikita Bier wants to create a new, customized version of "Grand Theft Auto" rebu
 Benzinga | https://www.benzinga.com/analyst-stock-ratings/upgrades/26/10/62250461/why-is-unity-software-stock-gaining-thursday
 Unity Software Inc. (NYSE:U) stock rose about 2% Thursday after Raymond James upgraded the stock, citing the company's recently announced partnership with Alphabet Inc.'s (NASDAQ:GOOG) (NASDAQ:GOOGL) Google.
 
-### 2026-10-01 | Unity Software Rallies 5% as Meta VR Support Extends Into a Second Session; Roblox Inches Higher, Take-Two Slides 3%
-24/7 Wall Street | https://247wallst.com/investing/2026/10/01/unity-software-rallies-5-as-meta-vr-support-extends-into-a-second-session-roblox-inches-higher-take-two-slides-3/
-The buying has continued for a second day, it seems. It's turning Unity Software (NYSE:U | U Price Prediction) into a live test of what early engine support for a new virtual-reality headset is worth.
+### 2026-10-07 | Google and Unity Team to Let Users Build Their Own Games
+PYMNTS | https://www.pymnts.com/partnerships/2026/google-and-unity-team-to-let-users-build-their-own-games/
+Google plans to launch an artificial intelligence (AI)-powered gaming platform in partnership with video game company Unity. The partnership is designed to “put game creation in the hands of millions of new creators, and bring new experiences to billions of players worldwide,” Google said in a Wednesday (Oct. 7) news release.
+
+### 2026-10-07 | Google and Unity's New Gaming Platform Is a Threat to Roblox. Why It Could Lure Creators Away.
+Barrons | https://www.barrons.com/articles/roblox-stock-google-unity-ai-videogame-51951b8a
+Google and Unity Software's new artificial-intelligence-powered game platform could pose a threat to Roblox.
+
+### 2026-10-07 | Unity Software Stock Pops After Google Partnership
+Schaeffers Research | https://www.schaeffersresearch.com/content/news/2026/10/07/unity-software-stock-pops-after-google-partnership
+Unity Software Inc (NYSE:U) stock is up 0.5% to trade at $45.10 this morning, cooling slightly from its early morning surge after the video game software  company announced a partnership with Google to develop an AI-powered Unity Spark game creation platform.
+
+### 2026-10-07 | Google and Unity Partner on New AI Gaming Platform for the Next Era of Interactive Entertainment
+Business Wire | https://www.businesswire.com/news/home/20261007399251/en/Google-and-Unity-Partner-on-New-AI-Gaming-Platform-for-the-Next-Era-of-Interactive-Entertainment/
+SAN FRANCISCO--(BUSINESS WIRE)--Google and Unity today announced a strategic partnership for a new, integrated gaming platform coming later this year designed to revolutionize the next era of gaming. Bringing together the power of Google AI, the reach of Google's billion user products, and the world-class game-building expertise of Unity, this initiative will put game creation in the hands of millions of new creators, and bring new experiences to billions of players worldwide. Exploring the nex.
 
 ### 2026-09-30 | Unity Software Surges 5% as Traders Weigh Meta Platforms VR Glasses Support; Adobe Rises 3%, Intuit Adds 2%
 24/7 Wall Street | https://247wallst.com/investing/2026/09/30/unity-software-surges-5-as-traders-weigh-meta-platforms-vr-glasses-support-adobe-rises-3-intuit-adds-2/

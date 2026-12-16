@@ -41,15 +41,15 @@ Rows can overlap (a product can sit inside a segment). Each % is of the company 
 | Segment x Product: Natural Gas Pipelines / Product Other Than Natural Gas | 1,001 · 7% · +4% | 965 · 7% · -13% | 1,110 · 8% |
 | Segment x Product: Natural Gas Pipelines / Other Commodity | 29 · 0% · +45% | 20 · 0% · 0% | 20 · 0% |
 | Segment x Product: Products Pipelines / Service | 1,311 · 9% · +3% | 1,279 · 9% · +6% | 1,207 · 9% |
-| Segment x Product: Products Pipelines / Product | 1,157 · 8% · -20% | 1,444 · 11% · -12% | 1,635 · 12% |
 | Segment x Product: Products Pipelines / Product Other Than Natural Gas | 1,157 · 8% · -20% | 1,444 · 11% · -12% | 1,635 · 12% |
+| Segment x Product: Products Pipelines / Product | 1,157 · 8% · -20% | 1,444 · 11% · -12% | 1,635 · 12% |
 | Segment x Product: Products Pipelines / Feebasedservices | 1,090 · 7% · +3% | 1,059 · 8% · +2% | 1,036 · 8% |
 | Segment x Product: Products Pipelines / Firm Services | 221 · 1% · 0% | 220 · 2% · +29% | 171 · 1% |
 | Segment x Product: Terminals / Service | 1,301 · 9% · 0% | 1,306 · 10% · +5% | 1,246 · 9% |
 | Segment x Product: Terminals / Firm Services | 870 · 6% · +3% | 846 · 6% · +3% | 819 · 6% |
 | Segment x Product: Terminals / Feebasedservices | 431 · 3% · -6% | 460 · 3% · +8% | 427 · 3% |
-| Segment x Product: Terminals / Product | 56 · 0% · +12% | 50 · 0% · +52% | 33 · 0% |
 | Segment x Product: Terminals / Product Other Than Natural Gas | 56 · 0% · +12% | 50 · 0% · +52% | 33 · 0% |
+| Segment x Product: Terminals / Product | 56 · 0% · +12% | 50 · 0% · +52% | 33 · 0% |
 
 ### 10-Q, quarter, USD millions
 
@@ -72,8 +72,8 @@ Rows can overlap (a product can sit inside a segment). Each % is of the company 
 | Segment x Product: Co2 / Product | 331 · 8% · +36% | 244 · 7% |
 | Segment x Product: Co2 / Product Other Than Natural Gas | 290 · 7% · +38% | 210 · 6% |
 | Segment x Product: Co2 / Other Commodity | 32 · 1% · +33% | 24 · 1% |
-| Segment x Product: Co2 / Feebasedservices | 13 · 0% · +8% | 12 · 0% |
 | Segment x Product: Co2 / Total Services Revenue | 13 · 0% · +8% | 12 · 0% |
+| Segment x Product: Co2 / Feebasedservices | 13 · 0% · +8% | 12 · 0% |
 | Segment x Product: Co2 / Natural Gas Sales | 9 · 0% · -10% | 10 · 0% |
 | Segment x Product: Natural Gas Pipelines / Total Services Revenue | 1,451 · 35% · +10% | 1,319 · 35% |
 | Segment x Product: Natural Gas Pipelines / Product | 1,307 · 31% · +9% | 1,198 · 32% |
@@ -82,16 +82,16 @@ Rows can overlap (a product can sit inside a segment). Each % is of the company 
 | Segment x Product: Natural Gas Pipelines / Feebasedservices | 363 · 9% · +29% | 282 · 8% |
 | Segment x Product: Natural Gas Pipelines / Product Other Than Natural Gas | 306 · 7% · +28% | 239 · 6% |
 | Segment x Product: Natural Gas Pipelines / Other Commodity | 8 · 0% · +14% | 7 · 0% |
-| Segment x Product: Products Pipelines / Product | 396 · 9% · +36% | 292 · 8% |
 | Segment x Product: Products Pipelines / Product Other Than Natural Gas | 396 · 9% · +36% | 292 · 8% |
+| Segment x Product: Products Pipelines / Product | 396 · 9% · +36% | 292 · 8% |
 | Segment x Product: Products Pipelines / Total Services Revenue | 329 · 8% · -1% | 333 · 9% |
 | Segment x Product: Products Pipelines / Feebasedservices | 261 · 6% · -7% | 282 · 8% |
 | Segment x Product: Products Pipelines / Firm Services | 68 · 2% · +33% | 51 · 1% |
 | Segment x Product: Terminals / Total Services Revenue | 343 · 8% · +6% | 323 · 9% |
 | Segment x Product: Terminals / Firm Services | 228 · 5% · +5% | 217 · 6% |
 | Segment x Product: Terminals / Feebasedservices | 115 · 3% · +8% | 106 · 3% |
-| Segment x Product: Terminals / Product | 24 · 1% · +167% | 9 · 0% |
 | Segment x Product: Terminals / Product Other Than Natural Gas | 24 · 1% · +167% | 9 · 0% |
+| Segment x Product: Terminals / Product | 24 · 1% · +167% | 9 · 0% |
 
 ### 10-Q, nine months, USD millions
 
@@ -125,16 +125,16 @@ Rows can overlap (a product can sit inside a segment). Each % is of the company 
 | Segment x Product: Natural Gas Pipelines / Feebasedservices | 1,036 · 8% · +20% | 864 · 8% |
 | Segment x Product: Natural Gas Pipelines / Product Other Than Natural Gas | 808 · 6% · +13% | 712 · 6% |
 | Segment x Product: Natural Gas Pipelines / Other Commodity | 25 · 0% · +19% | 21 · 0% |
-| Segment x Product: Products Pipelines / Product | 1,225 · 10% · +36% | 898 · 8% |
 | Segment x Product: Products Pipelines / Product Other Than Natural Gas | 1,225 · 10% · +36% | 898 · 8% |
+| Segment x Product: Products Pipelines / Product | 1,225 · 10% · +36% | 898 · 8% |
 | Segment x Product: Products Pipelines / Total Services Revenue | 989 · 8% · +2% | 968 · 9% |
 | Segment x Product: Products Pipelines / Feebasedservices | 797 · 6% · -2% | 817 · 7% |
 | Segment x Product: Products Pipelines / Firm Services | 192 · 2% · +27% | 151 · 1% |
 | Segment x Product: Terminals / Total Services Revenue | 1,029 · 8% · +6% | 968 · 9% |
 | Segment x Product: Terminals / Firm Services | 705 · 6% · +6% | 662 · 6% |
 | Segment x Product: Terminals / Feebasedservices | 324 · 3% · +6% | 306 · 3% |
-| Segment x Product: Terminals / Product | 70 · 1% · +71% | 41 · 0% |
 | Segment x Product: Terminals / Product Other Than Natural Gas | 70 · 1% · +71% | 41 · 0% |
+| Segment x Product: Terminals / Product | 70 · 1% · +71% | 41 · 0% |
 
 ### FMP, year, USD millions
 
@@ -161,7 +161,11 @@ Searches: AI, Power.
 
 ## News
 
-News: FMP, last 13 weeks, up to 4 AI-related articles per week, newest first. 14 articles.
+News: FMP, last 13 weeks, up to 4 AI-related articles per week, newest first. 15 articles.
+
+### 2026-12-16 | Kinder Morgan: Every New Data Center Needs Natural Gas, And The Backlog Just Grew To $14.4 Billion
+Seeking Alpha | https://seekingalpha.com/article/4978179-kinder-morgan-every-new-data-center-needs-natural-gas-and-the-backlog-just-grew-to-14-4-billion
+I remain bullish on Kinder Morgan: data center power demand supports natural gas growth, while record Q3 EBITDA reached $2.18 billion. KMI's $14.4 billion backlog includes a hyperscaler-anchored pipeline; contracted projects have yet to reach the income statement. KMI's flat 2027 EBITDA budget implies roughly 4% growth after excluding $335 million of unusual 2026 benefits.
 
 ### 2026-12-15 | 3 Pipeline Stocks for 2027 With AI Exposure and Dividend Appeal
 Zacks Investment Research | https://www.zacks.com/stock/news/3045449/3-pipeline-stocks-for-2027-with-ai-exposure-and-dividend-appeal?cid=CS-STOCKNEWSAPI-FT-analyst_blog|investment_ideas-3045449

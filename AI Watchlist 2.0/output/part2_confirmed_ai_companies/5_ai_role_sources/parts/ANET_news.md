@@ -34,6 +34,14 @@ Arista Networks NYSE: ANET expects demand across artificial intelligence, data c
 MarketBeat | https://www.marketbeat.com/articles/5-ai-winners-standing-out-amid-the-tech-sell-off/
 The AI trade has taken its share of punches in recent weeks. Concerns over returns on massive AI infrastructure spending, tighter financing conditions, and, most recently, a Wall Street Journal report that OpenAI is running behind its internal revenue targets have weighed on sentiment.
 
+### 2026-12-02 | 5 High ROE Stocks to Buy as Markets Rise on Solid AI Traction
+Zacks Investment Research | https://www.zacks.com/stock/news/3038615/5-high-roe-stocks-to-buy-as-markets-rise-on-solid-ai-traction?cid=CS-STOCKNEWSAPI-FT-analyst_blog|rw-3038615
+PH, TEL, ANET, HST and URI pass a screen for high ROE and strong cash flow as AI-led market gains put companies with efficient cash deployment in the spotlight.
+
+### 2026-12-02 | Arista Networks Reaffirms $18.5 Billion Outlook as AI Fabric Revenue Set to Double
+MarketBeat | https://www.marketbeat.com/instant-alerts/event-arista-networks-reaffirms-185-billion-outlook-as-ai-fabric-revenue-set-to-double-2026-12-02/
+Arista Networks NYSE: ANET reaffirmed its 2027 outlook at the UBS Tech Conference, with Chief Financial Officer Chantelle Breithaupt citing momentum across artificial intelligence networking and the company's other businesses.
+
 ### 2026-12-01 | Arista Networks, Inc. (ANET) Presents at 30th Annual UBS Global Technology and AI Conference Transcript
 Seeking Alpha | https://seekingalpha.com/article/4973636-arista-networks-inc-anet-presents-at-30th-annual-ubs-global-technology-and-ai-conference
 Arista Networks, Inc. (ANET) Presents at 30th Annual UBS Global Technology and AI Conference Transcript
@@ -41,10 +49,6 @@ Arista Networks, Inc. (ANET) Presents at 30th Annual UBS Global Technology and A
 ### 2026-12-01 | 3 Perpetual Buy Stocks That Keep the Modern Economy Running
 MarketBeat | https://www.marketbeat.com/articles/3-perpetual-buy-stocks-that-keep-the-modern-economy-running/
 The companies that are responsible for the building blocks of the modern economy—firms that own or provide critical infrastructure across industries—may continue to be in demand for the foreseeable future. For their roles in making possible modern electronics, data centers, communications networks, or natural gas pipelines, companies like Amphenol Corp. NYSE: APH, Arista Networks Inc. NYSE: ANET, and Williams Companies NYSE: WMB seem to be "perpetual Buy" stocks that are always in demand.
-
-### 2026-11-27 | Arista Networks vs. Snowflake: Which Technology Stock Is a Better Buy for 2027?
-The Motley Fool | https://www.fool.com/coverage/better-buy/2026/11/27/arista-networks-vs-snowflake-which-technology-stock-is-a-better-buy-for-2027/
-Arista Networks maintains high profitability while providing essential networking infrastructure to the largest cloud titans. Snowflake continues to scale its consumption-based AI Data Cloud platform across thousands of global enterprise customers.
 
 ### 2026-11-24 | Arista Networks vs. SentinelOne: Which Technology Stock Is a Better Buy for 2027?
 The Motley Fool | https://www.fool.com/coverage/better-buy/2026/11/24/arista-networks-vs-sentinelone-which-technology-stock-is-a-better-buy-for-2027/
@@ -66,21 +70,21 @@ Arista Networks dominates the data-driven networking market with high net margin
 Seeking Alpha | https://seekingalpha.com/article/4969714-allspring-large-cap-growth-fund-q3-2026-portfolio-activity
 We continue to hold Twilio stock and believe the emergence of agentic AI is expanding its addressable market. Sandisk is positioned to benefit from a growing addressable market, rising AI demand, and improved earnings visibility. With spending on data centers expected to grow significantly in the future, we believe that Vertiv remains well positioned to beat expectations and deliver strong future growth.
 
+### 2026-11-18 | Can Arista Strengthen AI Networking With Its New Etherlink Offerings?
+Zacks Investment Research | https://www.zacks.com/stock/news/3031891/can-arista-strengthen-ai-networking-with-its-new-etherlink-offerings?cid=CS-STOCKNEWSAPI-FT-analyst_blog|quick_take-3031891
+ANET expands its AI networking portfolio with energy-efficient Etherlink R4 platforms, offering secure, low-latency inferencing and high-capacity connectivity across distributed data centers.
+
+### 2026-11-18 | 5 AI Stocks That Could Win After Huang’s Nvidia Exit
+Investor Place | https://investorplace.com/2026/11/ai-stocks-after-jensen-huang-exit/
+Luke Lango names five AI stocks that could gain from Nvidia's CEO shakeup, while Louis Navellier and Eric Fry explain where they're investing instead.
+
 ### 2026-11-17 | Arista Announces New Etherlink Offerings for Distributed Inferencing
 Business Wire | https://www.businesswire.com/news/home/20261117628006/en/Arista-Announces-New-Etherlink-Offerings-for-Distributed-Inferencing/
 SANTA CLARA, Calif.--(BUSINESS WIRE)--Arista Networks (NYSE: ANET), a leader in AI fabric networking, today announced its expanded R4 portfolio to enable secure, distributed inferencing for agentic AI and complex, chained inferencing requests that demand low-latency network transport. Arista's new Etherlink platforms, based on Arista EOSⓇ (Extensible Operating System), enable secure, predictable scaling of distributed inferencing workloads across any geography. “Distributing AI inferencing acro.
 
-### 2026-11-16 | GLW vs. ANET: Which AI Stock is the Smarter Investment Option Now?
-Zacks Investment Research | https://www.zacks.com/stock/news/3030374/glw-vs-anet-which-ai-stock-is-the-smarter-investment-option-now?cid=CS-STOCKNEWSAPI-FT-analyst_blog|most_popular_stocks-3030374
-Corning and Arista ride the AI networking boom, but differences in growth forecasts, stock performance and valuation reveal which offers a better investment case.
-
-### 2026-11-14 | Arista Networks vs. IBM: Which Technology Stock Is a Better Buy for 2027?
-The Motley Fool | https://www.fool.com/coverage/better-buy/2026/11/14/arista-networks-vs-ibm-which-technology-stock-is-a-better-buy-for-2027/
-Arista Networks maintains high revenue growth and exceptional profitability driven by demand from massive cloud providers. International Business Machines has successfully pivoted toward a steady business model focused on hybrid cloud and software services.
-
-### 2026-11-13 | 3 Top-Ranked AI Stocks Holding Up Despite the Selloff
-Zacks Investment Research | https://www.zacks.com/commentary/3029809/3-top-ranked-ai-stocks-holding-up-despite-the-selloff?cid=CS-STOCKNEWSAPI-FT-investment_ideas-3029809
-Despite the sharp correction across AI stocks, Arista Networks, Zeta Global and Littlefuse, three top ranked AI stocks are still holding up well.
+### 2026-11-11 | AI Sell-Off: Buy ANET, TSM & MU to Make Up for NVIDIA Losses
+Zacks Investment Research | https://www.zacks.com/stock/news/3028041/ai-sell-off-buy-anet-tsm-mu-to-make-up-for-nvidia-losses?cid=CS-STOCKNEWSAPI-FT-analyst_blog|investment_ideas-3028041
+AI stocks face a deepening sell-off, but ANET, TSM and MU offer strong fundamentals and growth opportunities.
 
 ### 2026-11-10 | AI Boom Isn't Over: 4 Stocks to Buy the Dip Amid Tech Bloodbath
 Zacks Investment Research | https://www.zacks.com/stock/news/3027055/ai-boom-isn-t-over-4-stocks-to-buy-the-dip-amid-tech-bloodbath?cid=CS-STOCKNEWSAPI-FT-analyst_blog|investment_ideas-3027055
@@ -94,25 +98,29 @@ The artificial intelligence (AI) boom is creating investment opportunities beyon
 24/7 Wall Street | https://247wallst.com/investing/2026/11/08/david-sacks-warns-the-ai-data-center-pipeline-could-dry-up-heres-whats-at-stake/
 A permitting fight could stall the buildings that every AI chip, cable, and cooling system needs. While chip stocks sank in a single month, one corner of the market barely flinched.
 
-### 2026-11-07 | Arista Networks vs. Okta: Which Technology Stock Is a Better Buy for 2027?
-The Motley Fool | https://www.fool.com/coverage/better-buy/2026/11/07/arista-networks-vs-okta-which-technology-stock-is-a-better-buy-for-2027/
-Arista Networks dominates high-speed networking for the world's largest cloud and artificial intelligence data centers. Okta serves as a leading independent identity provider for over 20,000 global organizations.
+### 2026-11-04 | Own an AI or Tech ETF? Arista's Big Quarter Just Paid Off
+24/7 Wall Street | https://247wallst.com/investing/etf/2026/11/04/own-an-ai-or-tech-etf-aristas-big-quarter-just-paid-off/
+Arista just posted a blowout quarter, but whether that gain actually hit your portfolio depends on something most ETF investors never check before buying.
 
-### 2026-11-03 | Arista Networks, Inc. Reports Third Quarter 2026 Financial Results
-Business Wire | https://www.businesswire.com/news/home/20261103862513/en/Arista-Networks-Inc.-Reports-Third-Quarter-2026-Financial-Results/
-SANTA CLARA, Calif.--(BUSINESS WIRE)--Arista Networks, Inc. (NYSE: ANET), an industry leader in data-driven, client-to-cloud networking for large AI, data center, campus, and routing environments, today announced financial results for its third quarter ended September 30, 2026. “Arista registered another momentous quarter with the highest year-over-year revenue growth since our IPO and record profitability, surpassing even my high expectations,” stated Jayshree Ullal, Chairperson and CEO of Ari.
+### 2026-11-04 | ANET Q3 Earnings Beat Estimates on Strong AI and Enterprise Demand
+Zacks Investment Research | https://www.zacks.com/stock/news/3023209/anet-q3-earnings-beat-estimates-on-strong-ai-and-enterprise-demand?cid=CS-STOCKNEWSAPI-FT-analyst_blog|earnings_article-3023209
+Arista Networks beats Q3 earnings and revenue estimates on robust AI and enterprise demand, raises its 2026 outlook and projects strong growth in 2027.
 
-### 2026-11-02 | AMD, Arista, Supermicro Earnings Previews: Can AI Infrastructure Shake Off Friday's Rout?
-24/7 Wall Street | https://247wallst.com/investing/2026/11/02/amd-arista-supermicro-earnings-previews-can-ai-infrastructure-shake-off-fridays-rout/
-AMD, Arista, and Supermicro all report Tuesday after a brutal month that erased billions in market value, and what their executives say about AI demand and memory costs could either revive the trade or confirm the selloff was a signal.
+### 2026-11-04 | Arista Networks Q3 Earnings Call Maps Out 2027 AI Expansion
+Zacks Investment Research | https://www.zacks.com/stock/news/3023047/arista-networks-q3-earnings-call-maps-out-2027-ai-expansion?cid=CS-STOCKNEWSAPI-FT-analyst_blog_plus|earnings_call_takeaways-3023047
+ANET targets $18.5 billion in 2027 revenue, including $7 billion from AI fabrics, as investors scrutinize supplier capacity and deferred revenue signals.
 
-### 2026-10-30 | Arista Networks vs. Monday.com: Which Technology Stock Is a Better Buy in 2026?
-The Motley Fool | https://www.fool.com/coverage/better-buy/2026/10/30/arista-networks-vs-monday-com-which-technology-stock-is-a-better-buy-in-2026/
-Arista Networks is a dominant provider of high-speed networking equipment for the world's largest cloud and AI data centers. Monday.com operates a rapidly growing AI-powered work management platform used by hundreds of thousands of global customers.
+### 2026-11-04 | Arista Says Its AI Business Will Double to $7 Billion
+24/7 Wall Street | https://247wallst.com/investing/2026/11/04/arista-says-its-ai-business-will-double-to-7-billion/
+Arista's CEO just handed Wall Street a 2027 revenue target that blew past consensus by nearly $2 billion, but buried inside that bullish call is a slower-growing business that raises real questions about whether the AI boom can carry the
 
-### 2026-10-30 | Arista Networks vs. Figma: Which Technology Stock Is a Better Buy in 2026?
-The Motley Fool | https://www.fool.com/coverage/better-buy/2026/10/30/arista-networks-vs-figma-which-technology-stock-is-a-better-buy-in-2026/
-Arista Networks maintains a dominant position in high-speed networking for major cloud and artificial intelligence data centers. Figma continues to expand its collaborative design ecosystem by integrating new generative tools and usage-based pricing models.
+### 2026-10-28 | Is ANET Stock a Smart Investment Option Before Q3 Earnings Release?
+Zacks Investment Research | https://www.zacks.com/stock/news/3016909/is-anet-stock-a-smart-investment-option-before-q3-earnings-release?cid=CS-STOCKNEWSAPI-FT-analyst_blog|most_popular_stocks-3016909
+Arista Networks heads into Q3 earnings with rising estimates, strong AI networking demand and product innovation, but elevated valuation and supply chain costs remain key concerns.
+
+### 2026-10-28 | Arista Networks vs. DocuSign: Which Tech Stock Is the Better Buy in 2026?
+The Motley Fool | https://www.fool.com/coverage/better-buy/2026/10/28/arista-networks-vs-docusign-which-tech-stock-is-the-better-buy-in-2026/
+Arista Networks dominates the high-speed networking market for artificial intelligence and cloud data centers. DocuSign is expanding beyond electronic signatures into the broader Intelligent Agreement Management category.
 
 ### 2026-10-26 | Is Money for AI Data Centers Drying Up? Here's Who Could Come Out on Top.
 24/7 Wall Street | https://247wallst.com/investing/2026/10/26/is-money-for-ai-data-centers-drying-up-heres-who-could-come-out-on-top/
@@ -122,29 +130,21 @@ Elon Musk says debt markets have nearly shut off funding for AI data centers and
 24/7 Wall Street | https://247wallst.com/investing/2026/10/26/the-ethernet-tollbooth-arista-rides-broadcom-silicon-to-break-nvidias-infiniband-monopoly/
 Arista Networks keeps stealing AI infrastructure deals away from Nvidia's proprietary grip, and the case for owning the open Ethernet alternative gets stronger every time the stock pulls back.
 
-### 2026-10-23 | Cloud Stock Pullback Presents Options Opportunity
-Schaeffers Research | https://www.schaeffersresearch.com/content/options/2026/10/23/cloud-stock-pullback-presents-options-opportunity
-Shares of cloud hardware concern Arista Networks (ANET) have experienced a sharp pullback to their April/May highs. The drawdown is revisiting a July 31 peak that followed an AI-related selloff reportedly driven by a fund blowup. Rumors of another AI fund blowup have surfaced amid the past two days of volatile price action.
+### 2026-10-21 | Arista Networks vs. CrowdStrike: Which Tech Stock Is a Better Buy in 2026?
+The Motley Fool | https://www.fool.com/coverage/better-buy/2026/10/21/arista-networks-vs-crowdstrike-which-tech-stock-is-a-better-buy-in-2026/
+Arista Networks maintains industry-leading net margins while powering major artificial intelligence (AI) and cloud infrastructures. CrowdStrike continues to scale its cloud-native Falcon platform despite ongoing challenges from a major system incident in mid-2024.
 
-### 2026-10-23 | Arista Networks vs. Salesforce: Which Technology Stock Is a Better Buy in 2026?
-The Motley Fool | https://www.fool.com/coverage/better-buy/2026/10/23/arista-networks-vs-salesforce-which-technology-stock-is-a-better-buy-in-2026/
-Arista Networks provides high-performance networking solutions for the world's largest cloud and AI data centers. Salesforce remains the global leader in cloud-based customer relationship management while pivoting toward autonomous AI agents.
+### 2026-10-21 | Arista Networks vs. Datadog: Which Technology Stock Is a Better Buy in 2026?
+The Motley Fool | https://www.fool.com/coverage/better-buy/2026/10/21/arista-networks-vs-datadog-which-technology-stock-is-a-better-buy-in-2026/
+Arista Networks dominates the high-speed switching market, benefiting from the massive infrastructure needs of artificial intelligence and cloud titans. Datadog provides an essential observability platform that integrates security and performance monitoring for complex, cloud-native applications.
+
+### 2026-10-21 | Arista Networks Vs. Cisco Systems: Modern AI Data Center Networking vs.
+24/7 Wall Street | https://247wallst.com/investing/2026/10/21/arista-networks-vs-cisco-systems-modern-ai-data-center-networking-vs-legacy-enterprise-switch-leader/
+Both Arista and Cisco just posted record AI-driven results, yet their stocks sold off hard.
 
 ### 2026-10-20 | Arista Networks vs. Axon Enterprise: Which Tech Stock Is a Better Buy in 2026?
 The Motley Fool | https://www.fool.com/coverage/better-buy/2026/10/20/arista-networks-vs-axon-enterprise-which-tech-stock-is-a-better-buy-in-2026/
 Arista Networks provides the high-bandwidth networking infrastructure necessary for modern artificial intelligence (AI) applications. Axon Enterprise maintains a dominant position in public safety through its integrated ecosystem of hardware and cloud software.
-
-### 2026-10-19 | Networking Stocks Rally as Tech Rebound Lifts AI Gear Makers: Ciena and Arista Climb 4%, but Cisco Barely Moves
-24/7 Wall Street | https://247wallst.com/investing/2026/10/19/networking-stocks-rally-as-tech-rebound-lifts-ai-gear-makers-ciena-and-arista-climb-4-but-cisco-barely-moves/
-Networking hardware is leading a broad technology rebound, and suppliers of optical links and Ethernet switches for AI data centers are drawing the biggest buying.
-
-### 2026-10-19 | Arista Networks Is Heading for a Big Test on Nov. 3. Here's What Could Send the Stock Soaring.
-The Motley Fool | https://www.fool.com/investing/2026/10/19/arista-networks-is-heading-for-a-big-test-on-nov-3/
-Arista makes Ethernet switches that help eliminate networking bottlenecks in data centers. The company posted a great second-quarter earnings report and is expected to do the same for Q3.
-
-### 2026-10-19 | Arista Networks' Share Price Slump: To Buy Or Not To Buy
-Seeking Alpha | https://seekingalpha.com/article/4955159-arista-networks-share-price-slump-to-buy-or-not-to-buy
-Arista Networks, Inc. has declined nearly 20% from October highs, driven by broad AI sector sentiment rather than company-specific issues. ANET is expected to report Q3 revenue of $3.3B (44% YoY growth) and likely to beat consensus, continuing its 20-quarter streak. Despite strong growth and operational leverage, ANET trades at 42–43x forward earnings—still expensive versus AI stocks like NVDA and AVGO.
 
 ### 2026-10-13 | Arista Networks vs. International Business Machines: Which Technology Stock Is a Better Buy in 2026?
 The Motley Fool | https://www.fool.com/coverage/better-buy/2026/10/13/arista-networks-vs-international-business-machines-which-technology-stock-is-a-better-buy-in-2026/
@@ -161,6 +161,10 @@ Arista Networks (ANET), the cloud and AI-networking supplier, introduced an open
 ### 2026-10-09 | Arista Networks Plugs Into All-Time Highs
 MarketBeat | https://www.marketbeat.com/articles/arista-networks-plugs-into-all-time-highs/
 Investors looking for the next phase of artificial intelligence (AI) infrastructure growth may want to look beyond semiconductor sector designers and examine the networking backbone tying the compute together. Arista Networks NYSE: ANET recently hit an all-time high of about $217, capping a year-to-date climb of around 61%.
+
+### 2026-10-07 | Arista Announces Rack-Scale Architectures for Scale-Up and Scale-Out AI Fabrics
+Business Wire | https://www.businesswire.com/news/home/20261007717725/en/Arista-Announces-Rack-Scale-Architectures-for-Scale-Up-and-Scale-Out-AI-Fabrics/
+SANTA CLARA, Calif.--(BUSINESS WIRE)--Arista Networks (NYSE: ANET), a leader in AI fabric networking, today announced its open Ethernet rack-scale portfolio to power high-density scale-up and scale-out AI infrastructure. Engineered in partnership with leading compute technology companies such as AMD, Arm, Broadcom, d-Matrix, Meta, Microsoft, and Qualcomm, see quotes here, this effort leverages the Ethernet for Scale-up Networks (ESUN) initiative. With this set of platforms, Arista extends Ethern.
 
 ### 2026-10-06 | Arista Networks Advances 4% While Ciena Soars 11% on AI Networking Demand; Cisco Rises 3%
 24/7 Wall Street | https://247wallst.com/investing/2026/10/06/arista-networks-advances-4-while-ciena-soars-11-on-ai-networking-demand-cisco-rises-3/
@@ -190,9 +194,9 @@ Arista Stock: The AI stock leader is approaching a new buy point despite Monday'
 24/7 Wall Street | https://247wallst.com/investing/2026/09/26/goldman-sachs-says-a-7-6-trillion-ai-spending-boom-is-coming-skip-the-gpus-follow-the-money-here/
 Goldman Sachs sees hyperscalers accelerating toward a spending level that dwarfs anything the tech industry has attempted before, and the companies positioned to profit most may have nothing to do with the chips getting all the attention.
 
-### 2026-09-24 | 2 Millionaire-Maker Networking Stocks Powering the AI Buildout
-Fool - Investing News | https://www.fool.com/investing/2026/09/24/2-millionaire-maker-networking-stocks-powering-the/
-Chips, large language models, and software may be the flashy parts of the AI boom, but Arista and Ciena are building the roads that keep the whole thing moving.
+### 2026-09-23 | While GPUs Get the Headlines, These 3 Stocks Build the Networks That Actually Move Data
+24/7 Wall Street | https://247wallst.com/investing/2026/09/23/while-gpus-get-the-headlines-these-3-stocks-build-the-networks-that-actually-move-data/
+AI training clusters stall the moment data cannot move fast enough between chips, which means the real bottleneck is not silicon but the fiber, switches, and optics surrounding it.
 
 ### 2026-09-22 | Prediction: Networking Will Be the Next Bottleneck Within the AI Supercycle. 1 Growth Stock to Own.
 Fool - Investing News | https://www.fool.com/investing/2026/09/22/prediction-networking-will-be-the-next-bottleneck/
@@ -205,7 +209,3 @@ Vertiv and Arista offer AI data-center exposure beyond GPUs, spanning power, coo
 ### 2026-09-21 | Broadcom, Cisco, Arista Networks And A Financial Stock On CNBC's ‘Final Trades'
 Benzinga | https://www.benzinga.com/trading-ideas/long-ideas/26/09/61891752/cisco-broadcom-arista-networks-financial-stock-on-cnbcs-final-trades
 On CNBC's “Halftime Report Final Trades,” Rob Sechan, CEO of NewEdge Wealth, picked Broadcom Inc. (NASDAQ:AVGO).
-
-### 2026-09-20 | 2 Superior AI Infrastructure Stocks to Buy and Hold for 10 Years
-Fool - Investing News | https://www.fool.com/investing/2026/09/20/2-superior-ai-infrastructure-stocks-to-buy-and-hol/
-Arista Networks and Vertiv Holdings give investors two long-term ways to play the AI boom beyond the crowded chip trade.
