@@ -63,4 +63,5 @@ From what this session's AI Role tests showed. The searches are in `AI Data Extr
 - Beyond searches: the deep dive's data summary could use the filings' revenue tags (segment and product revenue with growth), and its tags could show each passage's period.
 
 ## To address once the infrastructure is built
+- Graphs: `AI Sub-Sectors.md` names knowledge graphs only among companies that make data usable. Consider saying in the Data section that a holder whose data is already structured as a graph (e.g., Red Violet's identity graph) is closer to what models and agents can use.
 - Applications: no sub-sector in `AI Sub-Sectors.md` covers companies whose product is an AI application (e.g., SoundHound). Decide whether to add one.
