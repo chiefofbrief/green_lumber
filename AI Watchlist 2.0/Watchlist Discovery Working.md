@@ -9,49 +9,30 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 - We design and settle each piece in order, before moving to the next.
 - Current holdings are out of scope.
 
-## Before the full run (in order)
-1. Finish `AI Watchlist README.md` step by step, then its opening map; delete `Working README.md`.
-2. Clean-up review: remove test files and outdated files so only the real step 1 output remains in `output/`.
-3. Push to main only when the user says so.
+## Status
+- Parts 1 and 2 (steps 1 to 9) are built and tested. `AI Watchlist README.md` describes every step.
+- Step 1 has been run: `ai_market_screen.csv`, 985 companies.
+- Next: run steps 2 to 9, then review the confirmed AI companies before designing growth.
 
-## Part 1: Potential AI companies, steps 1 to 4 (built: see `Working README.md`)
-AI market screen, AI sub-sector keyword match, AI description pass, potential AI companies.
-
-## Part 2: Confirmed AI companies, steps 5 to 9 (built: see `Working README.md`)
-Objective (agreed): narrow the potential AI companies to the companies with a credible path to meaningfully benefit from the growth of their sub-sectors, and give the growth step the context it needs to judge them.
-Steps (agreed):
-5. AI role sources (script): for each company in `potential_ai_companies.csv`, its filing passages, revenue breakdown and news in one source file.
-6. AI role read (prompt, in batches): each session reads all of `AI Sub-Sectors.md` as context, then writes each company's AI Role read from its description and source file. No keep or drop, no sub-sector labels, and no earlier labels or reasons.
-7. AI role judge batches (script): checks every read, writes `ai_role_judge_batches.md` and `ai_role_reads_all.md` for reference.
-8. AI role judge (prompt): assigns each company's sub-sectors from its read, without the description pass's labels, and decides whether it has a credible path to meaningfully benefit. Its file, with reasons, is saved.
-9. Confirmed AI companies (script): checks every judgment, writes `confirmed_ai_companies.csv` (each kept company with the judge's sub-sectors, no reasons) for the growth step, and `ai_role_judged_all.md` for reference.
-
-Decided:
-- Each step gets source material, not the previous step's conclusions. Conclusions are saved for training.
+## Design decisions (Parts 1 and 2)
+- Each step gets source material, not the previous step's conclusions. Conclusions are saved for review and training.
 - The AI search runs for every company. Physical filing searches stay tied to each company's sub-sectors; any digital sub-sector runs all digital searches.
-- Step 5 is built and tested: `ai_role_sources.py --potential [sub-sectors]`, about 11 seconds a company. Filings older than two years count as none.
-- Step 6 is built and tested: `AI Role Read Prompt.md`. Each session costs about 100k tokens of setup plus about 10k per company.
-- Step 7 is built and tested: `ai_role_judge_batches.py`.
-- Step 8 is built and tested: `AI Role Judge Prompt.md`, on 8 companies (6 kept, 2 dropped as expected). About 96k tokens a session.
-- Step 9 is built and tested: `confirmed_ai_companies.py`.
-- Judge objective: keep the companies with a real, meaningful role in AI, today or on a credible path to one, and place each in the sub-sectors where that role sits.
-- Judge question: based on its AI Role read, does it have a meaningful role in the AI sub-sectors today, or a credible path to meaningfully benefit from their growth, and in which sub-sectors? Meaningful means large enough to matter to the company as a whole.
-- Judge criteria (agreed):
-  1. Both ways count: supplying the sub-sectors, or building and running AI itself (its own models, AI products, or data that powers them).
-  2. Using AI is not a role: a company that buys AI tools to cut its own costs is a customer. It counts only if AI is part of what it sells, or its data and models are a product.
-  3. No evidence means drop: no AI role and no capabilities that fit a sub-sector, in the filings, the news or background knowledge.
-  4. Size against the whole company: share of revenue where the figures show it reliably; otherwise the company's size and what it sells, invests in and plans. The larger the company, the larger an AI business must be to matter. A small line in a large company isn't meaningful today, though it may have a path.
-  5. A path rests on the read, not on activity alone: AI work under way, or capabilities that closely fit a sub-sector (data, technology, customers, distribution). No AI activity at all counts against it at this stage, so keep only where the fit is close. "Exploring AI" isn't a path.
-  6. Evidence exists but size is unclear: keep, and say so.
-  7. Place it in each sub-sector where the meaningful role or path sits, using the company descriptions in `AI Sub-Sectors.md`; leave out sub-sectors it only touches in passing.
-  8. A meaningful role that fits no sub-sector is kept, with no sub-sector and a line saying what the role is.
-  9. Don't judge how much the company will grow.
-- Judge output: one file per company, `8_ai_role_judge/{SYMBOL}_ai_role_judge.md`, saved after each decision: Sub-sectors (names as in `potential_ai_companies.csv`, or none), Decision (keep or drop), Reason (two to four sentences). Kept separate from the read file.
-- Judge runs: batches of 30 from `ai_role_judge_batches.md`, decided and saved in groups of 10, reading each company's read file directly.
+- The confirmed AI companies are the universe the later stages narrow; they do not add to it.
 
-## After the AI Role (agreed, not built)
-1. **Growth:** one read covering growth now and ahead, with a filter. The bar is strict: strong growth ahead, driven by AI. Run Steps 1 to 4, check the count, and tighten the bar if the list is over about 100.
-   - Input, to decide first: the growth step's gather script builds one file per company from `confirmed_ai_companies.csv`, and writes its batches. Open: what goes in it. The current growth figures and the AI Role read (as context) at least; possibly more filing searches, and the news in full or with more added.
+## What the tests showed
+- AI description pass: memory (86 companies, 8 chunks) took about 126k tokens, saving after each chunk.
+- AI role read: a batch of 15 heavy chip and networking companies finished cleanly. Sessions compact after about 8 heavy companies (about 410k tokens of context). After compaction, the session reread the prompt and `AI Sub-Sectors.md` in full before continuing, as `.claude/rules/compaction.md` and the prompts' rule require, with no drop in quality.
+- AI role judge: 8 companies took about 106k tokens. Keep and drop calls held across two runs; two companies gained a sub-sector on the second.
+
+## Rules files (Claude Code), worth exploring further
+- A Markdown file in `.claude/rules/` holds standing instructions for every Claude Code session in the repository. Without a `paths:` setting at its top (an "unscoped rule"), it is loaded like `CLAUDE.md` and, per Claude Code's docs, reloaded from disk after every compaction, so it survives where a prompt's own text gets summarized away.
+- First use: `.claude/rules/compaction.md` tells any session following a prompt file to reread that prompt and its documents after compaction. In the read retest the session did exactly that. The same rule is also in each prompt, so which one triggered it is not known.
+- Not yet confirmed: that it reloads in the user's own sessions (the test ran as a subagent), and what else it suits. Try other standing rules in a later session.
+
+## After Part 2 (agreed, not built)
+First, look at how many confirmed AI companies there are. That decides how strict growth needs to be.
+1. **Growth:** one read covering growth now and ahead, with a filter. The bar is strict: strong growth ahead, driven by AI. Build it like Part 2 (sources, read, judge, list), check the count, and tighten the bar if the list is over about 100.
+   - Input, to decide first: the growth step's gather script builds one file per company from `confirmed_ai_companies.csv`, and writes its batches. Open: what goes in it. The current growth figures and the AI role read (as context) at least; possibly more filing searches, and the news in full or with more added.
 2. **Watchlist:** the companies that pass growth. Price and financials do not decide entry.
 3. **Prioritization:** does the growth justify the financials and the price right now? Sets the deep-dive order.
 4. **Deep dive:** the full analysis.
