@@ -185,3 +185,36 @@ In `output/part2_confirmed_ai_companies/5_ai_role_sources/`:
 - `{SYMBOL}_ai_role_sources.md`: one per company, the file the AI role read reads.
 - `ai_role_read_batches.md`: the read batches (see What it does).
 - `parts/`: `{SYMBOL}_filings.md`, `{SYMBOL}_revenue.md` and `{SYMBOL}_news.md`, the three scripts' outputs that the source files are built from.
+
+### Step 6: AI role read
+
+#### What it's for
+For each potential AI company, the model writes a factual account of its AI role from its source file: what it does in AI today, its other businesses, and what it is well positioned to do. It describes; it doesn't judge. Later steps work from this read alone, not the sources.
+
+#### How to run
+Give `AI Role Read Prompt.md` to the model. It does the first batch in `ai_role_read_batches.md` not marked done, then marks it done.
+- Repeat, one session per batch, until every batch is marked done.
+- To run batches in parallel, give each session its own batch number, for example "Do batch 3." Sessions left to choose would all pick the same first unmarked batch.
+- Run it after step 5.
+
+#### What it does
+1. Reads `ai_role_read_batches.md` to find its batch.
+2. Reads `AI Sub-Sectors.md` in full.
+3. For each company in the batch, in order: reads its `{SYMBOL}_ai_role_sources.md` in full, then writes and saves its read before moving on. The read answers this question, verbatim from the prompt: *"what does the company do today, and what is it well positioned to do, across the AI sub-sectors?"*
+4. Marks the batch done.
+
+Points from the model's own knowledge are labeled "(background knowledge)".
+
+#### Known limitations
+- Later steps see only the read, so anything the read misses or gets wrong carries forward.
+- Thin sources (small companies, no SEC filings) make thin reads; the model's background knowledge fills some gaps but can be out of date.
+- A batch of companies with large source files, such as big chip or networking companies, can push a session toward its context limit, and later reads in a long session can get less care. The batch size is set to stay within that.
+
+#### Output
+In `output/part2_confirmed_ai_companies/6_ai_role_read/`:
+- `{SYMBOL}_ai_role_read.md`: one per company, starting `# SYMBOL: Company Name`, with three sections:
+  - What it does in AI today (up to 300 words);
+  - Its other businesses (up to 150 words);
+  - What it is well positioned to do in AI (up to 150 words).
+
+The model's reply gives the batch number out of the total, the companies read, and the next batch.
