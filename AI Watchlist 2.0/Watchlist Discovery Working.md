@@ -31,13 +31,14 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 
 ## After Part 2 (agreed, not built)
 First, look at how many confirmed AI companies there are. That decides how strict growth needs to be.
-1. **Growth:** one read covering growth now and ahead, with a filter. The bar is strict: strong growth ahead, driven by AI. Build it like Part 2 (sources, read, judge, list), check the count, and tighten the bar if the list is over about 100.
-   - Input, to decide first: the growth step's gather script builds one file per company from `confirmed_ai_companies.csv`, and writes its batches. Open: what goes in it. The current growth figures and the AI role read (as context) at least; possibly more filing searches, and the news in full or with more added.
+1. **Growth:** one read covering growth now and ahead, with a filter for strong growth ahead, driven by AI. How strict the filter is, and how the step is built, are decided after seeing how many confirmed AI companies there are.
+   - Input, to decide first: the growth step's sources script builds one file per company from `confirmed_ai_companies.csv`, and writes its batches. Open: what goes in it. The current growth figures and the AI role read (as context) at least; possibly more filing searches, and the news in full or with more added.
 2. **Watchlist:** the companies that pass growth. Price and financials do not decide entry.
 3. **Prioritization:** does the growth justify the financials and the price right now? Sets the deep-dive order.
 4. **Deep dive:** the full analysis.
 
 ## To do: deep dive search changes (agreed, not yet made)
+Also in `AI Deep Dive/Deep Dive Working.md`. Do these after the watchlist work is finished.
 From what this session's AI Role tests showed. The searches are in `AI Data Extraction Prompt.md`.
 1. Cut the company names TSMC, Amkor and Arm-based. At TSM, "TSMC" alone pulled in 11,358 of 15,676 words.
 2. DDR term: `\b(LP)?DDR\d\b` becomes `\b(LP)?DDR\dX?\b`, to catch LPDDR5X.
