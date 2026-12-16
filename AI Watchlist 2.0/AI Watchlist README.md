@@ -32,7 +32,9 @@ python3 "AI Watchlist 2.0/ai_market_screen.py"
 - Companies with fewer than 8 quarters of history are dropped.
 
 #### Output
-`ai_market_screen.csv`, at the top of `output/`: symbol, company name, industry and description. It prints the count left after each filter.
+`ai_market_screen.csv`, at the top of `output/`: one row per company, with the columns `symbol`, `company_name`, `industry` and `description`.
+
+It prints the count left after each filter.
 
 ### Step 2: AI sub-sector keyword match
 
@@ -64,7 +66,10 @@ None.
 #### Output
 In `output/part1_potential_ai_companies/2_keyword_match/`:
 - `ai_keyword_match_{subsector}.md`: 12 files, one per sub-sector. These are what the model reads in step 3. Each company is one entry, sorted by industry, then company name: a tag `[SYMBOL | Company Name | Industry | matches]` followed by its description. A company matched by its industry alone is tagged `no match`.
-- `ai_keyword_match_all.csv`: every matched company, with its columns from `ai_market_screen.csv`, the sub-sectors it matched, and why for each. Step 4 uses it to check the picks.
+- `ai_keyword_match_all.csv`: one row per matched company. Step 4 uses it to check the picks. Its columns:
+  - `symbol`, `company_name`, `industry`, `description`: from `ai_market_screen.csv`;
+  - `subsectors`: the sub-sectors it matched, separated by ", ";
+  - `why`: why it matched each one (its industry, or the searches and terms that matched).
 
 It prints the number matched in each sub-sector, split by industry and by search, and the total.
 
@@ -123,7 +128,11 @@ None.
 None.
 
 #### Output
-`potential_ai_companies.csv`, at the top of `output/`: symbol, company name, industry, description, and the sub-sectors that kept it, separated by ", ". The reasons stay in the picks files.
+`potential_ai_companies.csv`, at the top of `output/`: one row per kept company, with these columns:
+- `symbol`, `company_name`, `industry`, `description`: from `ai_market_screen.csv`;
+- `subsectors`: the sub-sectors that kept it, separated by ", ".
+
+The reasons stay in the picks files.
 
 It prints the number of potential AI companies and the number kept in each sub-sector.
 
@@ -295,3 +304,43 @@ In `output/part2_confirmed_ai_companies/8_ai_role_judge/`:
   - `Reason:` two to four sentences. Kept for review; later steps don't use it.
 
 The model's reply gives the batch number out of the total, the number judged, kept and dropped, and the next batch.
+
+### Step 9: Confirmed AI companies
+
+#### What it's for
+Checks every judgment and writes the confirmed AI companies: the kept list that later stages, starting with growth, narrow down.
+
+#### How to run
+```bash
+python3 "AI Watchlist 2.0/confirmed_ai_companies.py"
+```
+- Run it once every batch in `ai_role_judge_batches.md` is marked done. It reads `potential_ai_companies.csv` and the judge files.
+
+#### What it does
+1. Checks every company's judge file (see Checks).
+2. Writes the kept companies, with the judge's sub-sectors in place of the description pass's.
+3. Writes every judgment into one file, for reference.
+
+#### Checks
+It stops, listing every problem, and writes nothing if any company's judge file:
+- is missing;
+- doesn't start with `# SYMBOL:`;
+- has a Sub-sectors, Decision or Reason line missing or empty;
+- has a Decision other than keep or drop;
+- names a sub-sector that isn't one of the 12.
+
+#### API calls
+None.
+
+#### Known limitations
+- It checks each judgment's form, not its quality.
+- It can't tell a judgment from an earlier run from a new one, so a full rerun must start with an empty `output/` folder.
+- A reason written on the line below `Reason:` rather than on the same line is reported as empty, and the run stops.
+
+#### Output
+- `confirmed_ai_companies.csv`, at the top of `output/`: one row per kept company, with these columns:
+  - `symbol`, `company_name`, `industry`, `description`: from `potential_ai_companies.csv`;
+  - `subsectors`: the judge's sub-sectors, separated by ", ". Empty for a kept company with none.
+- `ai_role_judged_all.md`, in `output/part2_confirmed_ai_companies/9_confirmed_ai_companies/`: every company's judge file (heading, Sub-sectors, Decision, Reason), in industry order. For reference only.
+
+It prints the number judged, kept and dropped, and how many were kept with no sub-sector.
