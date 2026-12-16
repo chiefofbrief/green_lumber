@@ -1,5 +1,52 @@
 # AI Watchlist 2.0
 
+Builds the list of confirmed AI companies from every stock on US exchanges, in two parts. Later stages, starting with growth, will narrow that list into the watchlist.
+
+## Map
+
+**Part 1: Potential AI companies.** Screens every stock on US exchanges for our minimum criteria, then has the model judge each remaining company from its description and keep those that might have a substantial role in AI. The kept companies are the potential AI companies.
+1. AI market screen (script) → `ai_market_screen.csv`
+2. AI sub-sector keyword match (script)
+3. AI description pass (prompt, one session per sub-sector)
+4. Potential AI companies (script) → `potential_ai_companies.csv`
+
+**Part 2: Confirmed AI companies.** Gathers each potential AI company's SEC filings, revenue figures and recent AI news. The model writes an account of its AI role from those sources, then judges from that account whether the role is substantial enough to keep. The kept companies are the confirmed AI companies.
+
+5. AI role sources (script)
+6. AI role read (prompt, one session per batch)
+7. AI role judge batches (script)
+8. AI role judge (prompt, one session per batch)
+9. Confirmed AI companies (script) → `confirmed_ai_companies.csv`
+
+## Running it
+- Run the steps in order. Each step's How to run says when it can start.
+- Run scripts from the repository root, as `python3 "AI Watchlist 2.0/{script}"`. Steps 1 and 5 need the `FMP_API_KEY` environment variable.
+- For prompt steps, give the prompt file to the model. It also runs its commands from the repository root.
+- `AI Sub-Sectors.md`, at the repository root, is read by steps 3, 6 and 8.
+- Everything is written to `AI Watchlist 2.0/output/`. Every script takes `--out DIR` to write somewhere else.
+- **Before a full rerun, move or delete the old `output/` folder.** Steps 7 and 9 can't tell an old run's files from new ones.
+
+## Output layout
+- **At the top of `output/`:** the three lists.
+  - `ai_market_screen.csv`
+  - `potential_ai_companies.csv`
+  - `confirmed_ai_companies.csv`
+- **`part1_potential_ai_companies/`**
+  - `2_keyword_match/`
+  - `3_description_pass/`
+- **`part2_confirmed_ai_companies/`**
+  - `5_ai_role_sources/` (with `parts/`)
+  - `6_ai_role_read/`
+  - `7_ai_role_judge_batches/`
+  - `8_ai_role_judge/`
+  - `9_confirmed_ai_companies/`
+
+Each step's Output section lists its files.
+
+## Part 1: Potential AI companies
+
+Screens every stock on US exchanges for our minimum criteria, then has the model judge each remaining company from its description and keep those that might have a substantial role in AI. The kept companies are the potential AI companies.
+
 ### Step 1: AI market screen
 
 #### What it's for
@@ -135,6 +182,10 @@ None.
 The reasons stay in the picks files.
 
 It prints the number of potential AI companies and the number kept in each sub-sector.
+
+## Part 2: Confirmed AI companies
+
+Gathers each potential AI company's SEC filings, revenue figures and recent AI news. The model writes an account of its AI role from those sources, then judges from that account whether the role is substantial enough to keep. The kept companies are the confirmed AI companies.
 
 ### Step 5: AI role sources
 
