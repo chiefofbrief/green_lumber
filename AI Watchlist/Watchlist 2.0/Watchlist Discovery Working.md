@@ -47,6 +47,7 @@ Still open:
 
 ## After the AI Role (agreed, not built)
 1. **Growth:** one read covering growth now and ahead, with a filter. The bar is strict: strong growth ahead, driven by AI. Run Steps 1 to 4, check the count, and tighten the bar if the list is over about 100.
+   - Input, to decide first: the growth step's gather script builds one file per company from `ai_role_kept.csv`, and writes its batches. Open: what goes in it. The current growth figures and the AI Role read (as context) at least; possibly more filing searches, and the news in full or with more added.
 2. **Watchlist:** the companies that pass growth. Price and financials do not decide entry.
 3. **Prioritization:** does the growth justify the financials and the price right now? Sets the deep-dive order.
 4. **Deep dive:** the full analysis.
