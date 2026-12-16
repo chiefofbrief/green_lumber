@@ -25,15 +25,18 @@ Run the **`Section Script`** (at the end of this prompt) as a single inline comm
 
 It prints the `{SUBSECTOR}` section of `AI Sub-Sectors.md`. Read all of it closely. It is what you judge each company against.
 
-### 2. Read the companies and decide
+### 2. Start the picks file
+Run this command exactly as written, with `{SUBSECTOR}` filled in. It creates the folder if needed and `ai_description_picks_{SUBSECTOR}.md` empty, or empties one left by an earlier session:
+`mkdir -p "AI Watchlist 2.0/output/part1_potential_ai_companies/3_description_pass" && : > "AI Watchlist 2.0/output/part1_potential_ai_companies/3_description_pass/ai_description_picks_{SUBSECTOR}.md"`
+
+### 3. Read the companies and decide, one chunk at a time
 Read `ai_keyword_match_{SUBSECTOR}.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
 `python3 - "AI Watchlist 2.0/output/part1_potential_ai_companies/2_keyword_match/ai_keyword_match_{SUBSECTOR}.md" <chunk number> <<'PY'`
 - After chunk 1, say how many chunks there are, and report your progress after every ten chunks.
 
-For each company, answer the question: is it positioned to meaningfully benefit from the growth of the `{SUBSECTOR}` sub-sector, based on the products and services it offers or could reasonably offer? As you finish each chunk, note each company you keep, with a line on why, since you will write the reasons from these notes.
+For each company in the chunk, answer the question: is it positioned to meaningfully benefit from the growth of the `{SUBSECTOR}` sub-sector, based on the products and services it offers or could reasonably offer?
 
-### 3. Write the picks file
-After the last chunk, combine your notes into one list and write it to `ai_description_picks_{SUBSECTOR}.md` with the Write tool, at `AI Watchlist 2.0/output/part1_potential_ai_companies/3_description_pass/ai_description_picks_{SUBSECTOR}.md`, as described in the **Output** section.
+When you finish a chunk, save the companies you kept from it with the **`Append Command`** (at the end of this prompt), one line each as described in the **Output** section. Then read the next chunk. If you kept none from a chunk, skip the command.
 
 ## Output
 - **`ai_description_picks_{SUBSECTOR}.md`:** one company per line, as `SYMBOL:reason`, with the symbol exactly as in its tag, each company once, in the order the companies appear in `ai_keyword_match_{SUBSECTOR}.md`. The file contains the list and nothing else.
@@ -50,7 +53,7 @@ After the last chunk, combine your notes into one list and write it to `ai_descr
 ## Rules
 - Judge each company from its description and what you know about it. Label any point from your own knowledge '(background knowledge)' in the reason.
 - Use only the files this prompt names. Do not look anything up.
-- Never alter `AI Sub-Sectors.md` or `ai_keyword_match_{SUBSECTOR}.md`. `ai_description_picks_{SUBSECTOR}.md` is the only file you write; do not write process notes or commentary into it.
+- Never alter `AI Sub-Sectors.md` or `ai_keyword_match_{SUBSECTOR}.md`. `ai_description_picks_{SUBSECTOR}.md` is the only file you write, and only with the command in step 2 and the **`Append Command`**. Do not write process notes or commentary into it.
 - Run every command from the repository root. Run the **`Section Script`** the same way as the **`Reader Script`**: exactly as written, without removing the other sub-sectors from its table. The only thing you supply is the sub-sector.
 
 ## Section Script
@@ -99,3 +102,12 @@ if n == total:
     print("=== end of file ===")
 PY
 ```
+
+## Append Command
+```bash
+cat >> "AI Watchlist 2.0/output/part1_potential_ai_companies/3_description_pass/ai_description_picks_{SUBSECTOR}.md" <<'EOF'
+SYMBOL:reason
+SYMBOL:reason
+EOF
+```
+Run it as a single inline command, with `{SUBSECTOR}` filled in and the example lines replaced by one `SYMBOL:reason` line for each company you kept from the chunk, in the order they appear. Keep `<<'EOF'` and the closing `EOF` exactly as shown. This command only adds lines to the end of the picks file; it is not a way to read files.

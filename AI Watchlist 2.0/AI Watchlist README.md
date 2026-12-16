@@ -133,7 +133,7 @@ Give `AI Description Pass Prompt.md` to the model with one sub-sector name. Run 
 1. Reads the sub-sector's section of `AI Sub-Sectors.md`.
 2. Reads that sub-sector's keyword-match list, `ai_keyword_match_{subsector}.md`, in full.
 3. Answers this question for each company: *"is it positioned to meaningfully benefit from the growth of the `{SUBSECTOR}` sub-sector, based on the products and services it offers or could reasonably offer? Meaningful means the benefit could become a major driver of the company's growth."*
-4. Writes the companies it keeps to its picks file (see Output), each with a one- or two-sentence reason. Points from the model's own knowledge are labeled "(background knowledge)".
+4. After each chunk, saves the companies it kept from that chunk to its picks file (see Output), each with a one- or two-sentence reason. Points from the model's own knowledge are labeled "(background knowledge)".
 
 #### Known limitations
 - It judges from FMP's description plus the model's own knowledge, which can be out of date or miss a business.
