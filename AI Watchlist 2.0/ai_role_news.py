@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
 """
-AI Role: news script.
+AI role sources: news script.
 
 Usage (from the repository root):
-    python3 "AI Watchlist/Watchlist 2.0/ai_role_news.py" SYMBOL [SYMBOL ...] [--out DIR]
+    python3 "AI Watchlist 2.0/ai_role_news.py" SYMBOL [SYMBOL ...] [--out DIR]
 
 For each company: fetches FMP stock news for the last 13 weeks, one request per week, keeps up to 4
 AI-related articles per week (newest first), and writes {SYMBOL}_news.md: the News section.
 Needs the FMP_API_KEY environment variable.
 
-Default output folder: AI Watchlist/Watchlist 2.0/output.
+Writes to part2_confirmed_ai_companies/5_ai_role_sources/parts/ in the output folder.
+Default output folder: AI Watchlist 2.0/output.
 """
 
 import json
@@ -21,8 +22,8 @@ import urllib.parse
 import urllib.request
 from datetime import date, timedelta
 
-REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
-OUT = os.path.join(REPO, "AI Watchlist", "Watchlist 2.0", "output")
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output")
+PARTS = os.path.join("part2_confirmed_ai_companies", "5_ai_role_sources", "parts")
 
 # ---------------------------------------------------------------------------
 # News
@@ -103,6 +104,7 @@ def main():
     if not api_key:
         print("FMP_API_KEY is not set.")
         sys.exit(1)
+    out_dir = os.path.join(out_dir, PARTS)
     os.makedirs(out_dir, exist_ok=True)
     for symbol in (a.strip().upper() for a in args):
         articles, failed = fetch_news(symbol, api_key)

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-AI Role: revenue script.
+AI role sources: revenue script.
 
 Usage (from the repository root):
-    python3 "AI Watchlist/Watchlist 2.0/ai_role_revenue.py" SYMBOL [SYMBOL ...] [--out DIR]
+    python3 "AI Watchlist 2.0/ai_role_revenue.py" SYMBOL [SYMBOL ...] [--out DIR]
 
 For each company: fetches its latest annual report (10-K, 20-F or 40-F) and latest 10-Q from SEC EDGAR
 (either one alone is enough; filings older than two years are ignored), reads the revenue tables from each filing's XBRL tags, then adds FMP's
@@ -11,7 +11,8 @@ annual product breakdown as a check, and writes {SYMBOL}_revenue.md: the Revenue
 A company with none of these filings gets the No SEC filings flag, followed by FMP's figures.
 Needs the FMP_API_KEY environment variable.
 
-Default output folder: AI Watchlist/Watchlist 2.0/output.
+Writes to part2_confirmed_ai_companies/5_ai_role_sources/parts/ in the output folder.
+Default output folder: AI Watchlist 2.0/output.
 """
 
 import json
@@ -23,8 +24,8 @@ import time
 import urllib.request
 from datetime import date, timedelta
 
-REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
-OUT = os.path.join(REPO, "AI Watchlist", "Watchlist 2.0", "output")
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output")
+PARTS = os.path.join("part2_confirmed_ai_companies", "5_ai_role_sources", "parts")
 
 # ---------------------------------------------------------------------------
 # SEC download
@@ -265,6 +266,7 @@ def main():
     if not api_key:
         print("FMP_API_KEY is not set.")
         sys.exit(1)
+    out_dir = os.path.join(out_dir, PARTS)
     os.makedirs(out_dir, exist_ok=True)
     for symbol in (a.strip().upper() for a in args):
         try:

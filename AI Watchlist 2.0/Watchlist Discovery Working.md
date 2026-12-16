@@ -9,25 +9,26 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 - We design and settle each piece in order, before moving to the next.
 - Current holdings are out of scope.
 
-## Steps 1 to 3: Descriptions, Staging, Description pass, Combine candidates (built: see `Working README.md`)
+## Part 1: Potential AI companies, steps 1 to 4 (built: see `Working README.md`)
+AI market screen, AI sub-sector keyword match, AI description pass, potential AI companies.
 
-## Step 4: AI Role (built: see `Working README.md`)
-Objective (agreed): narrow the candidates to the companies with a credible path to meaningfully benefit from the growth of their sub-sectors, and give the growth step the context it needs to judge them.
+## Part 2: Confirmed AI companies, steps 5 to 9 (built: see `Working README.md`)
+Objective (agreed): narrow the potential AI companies to the companies with a credible path to meaningfully benefit from the growth of their sub-sectors, and give the growth step the context it needs to judge them.
 Steps (agreed):
-1. Gather (script): for each company in `candidates.csv`, its filing passages, revenue breakdown and news in one source file.
-2. AI Role read (prompt, in batches): each session reads all of `AI Sub-Sectors.md` as context, then writes each company's AI Role read from its description and source file. No keep or drop, no sub-sector labels, and no earlier labels or reasons.
-3. Collect (script): checks every read, writes `ai_role_reads.md` for reference and `ai_role_judge_batches.md`.
-4. Judge (prompt): assigns each company's sub-sectors from its read, without the description pass's labels, and decides whether it has a credible path to meaningfully benefit. Its file, with reasons, is saved.
-5. Combine (script): checks every judgment, writes `ai_role_kept.csv` (each kept company with the judge's sub-sectors, no reasons) for the growth step, and `ai_role_judged.md` for reference.
+5. AI role sources (script): for each company in `potential_ai_companies.csv`, its filing passages, revenue breakdown and news in one source file.
+6. AI role read (prompt, in batches): each session reads all of `AI Sub-Sectors.md` as context, then writes each company's AI Role read from its description and source file. No keep or drop, no sub-sector labels, and no earlier labels or reasons.
+7. AI role judge batches (script): checks every read, writes `ai_role_judge_batches.md` and `ai_role_reads_all.md` for reference.
+8. AI role judge (prompt): assigns each company's sub-sectors from its read, without the description pass's labels, and decides whether it has a credible path to meaningfully benefit. Its file, with reasons, is saved.
+9. Confirmed AI companies (script): checks every judgment, writes `confirmed_ai_companies.csv` (each kept company with the judge's sub-sectors, no reasons) for the growth step, and `ai_role_judged_all.md` for reference.
 
 Decided:
 - Each step gets source material, not the previous step's conclusions. Conclusions are saved for training.
 - The AI search runs for every company. Physical filing searches stay tied to each company's sub-sectors; any digital sub-sector runs all digital searches.
-- Step 1 is built and tested: `ai_role_gather.py --candidates [sub-sectors]`, about 11 seconds a company. Filings older than two years count as none.
-- Step 2 is built and tested: `AI Role Read Prompt.md`. Each session costs about 100k tokens of setup plus about 10k per company.
-- Step 3 is built and tested: `ai_role_collect.py`.
-- Step 4 is built and tested: `AI Role Judge Prompt.md`, on 8 companies (6 kept, 2 dropped as expected). About 96k tokens a session.
-- Step 5 is built and tested: `ai_role_combine.py`.
+- Step 5 is built and tested: `ai_role_sources.py --potential [sub-sectors]`, about 11 seconds a company. Filings older than two years count as none.
+- Step 6 is built and tested: `AI Role Read Prompt.md`. Each session costs about 100k tokens of setup plus about 10k per company.
+- Step 7 is built and tested: `ai_role_judge_batches.py`.
+- Step 8 is built and tested: `AI Role Judge Prompt.md`, on 8 companies (6 kept, 2 dropped as expected). About 96k tokens a session.
+- Step 9 is built and tested: `confirmed_ai_companies.py`.
 - Judge objective: keep the companies with a real, meaningful role in AI, today or on a credible path to one, and place each in the sub-sectors where that role sits.
 - Judge question: based on its AI Role read, does it have a meaningful role in the AI sub-sectors today, or a credible path to meaningfully benefit from their growth, and in which sub-sectors? Meaningful means large enough to matter to the company as a whole.
 - Judge criteria (agreed):
@@ -40,15 +41,12 @@ Decided:
   7. Place it in each sub-sector where the meaningful role or path sits, using the company descriptions in `AI Sub-Sectors.md`; leave out sub-sectors it only touches in passing.
   8. A meaningful role that fits no sub-sector is kept, with no sub-sector and a line saying what the role is.
   9. Don't judge how much the company will grow.
-- Judge output: one file per company, `ai_role_judge/{SYMBOL}_ai_role_judge.md`, saved after each decision: Sub-sectors (names as in `candidates.csv`, or none), Decision (keep or drop), Reason (two to four sentences). Kept separate from the read file.
+- Judge output: one file per company, `8_ai_role_judge/{SYMBOL}_ai_role_judge.md`, saved after each decision: Sub-sectors (names as in `potential_ai_companies.csv`, or none), Decision (keep or drop), Reason (two to four sentences). Kept separate from the read file.
 - Judge runs: batches of 30 from `ai_role_judge_batches.md`, decided and saved in groups of 10, reading each company's read file directly.
-
-Still open:
-- After the first full run: reorganize `output/` so main outputs sit at the top and each step's working files sit in its own subfolder, and list every file in the README.
 
 ## After the AI Role (agreed, not built)
 1. **Growth:** one read covering growth now and ahead, with a filter. The bar is strict: strong growth ahead, driven by AI. Run Steps 1 to 4, check the count, and tighten the bar if the list is over about 100.
-   - Input, to decide first: the growth step's gather script builds one file per company from `ai_role_kept.csv`, and writes its batches. Open: what goes in it. The current growth figures and the AI Role read (as context) at least; possibly more filing searches, and the news in full or with more added.
+   - Input, to decide first: the growth step's gather script builds one file per company from `confirmed_ai_companies.csv`, and writes its batches. Open: what goes in it. The current growth figures and the AI Role read (as context) at least; possibly more filing searches, and the news in full or with more added.
 2. **Watchlist:** the companies that pass growth. Price and financials do not decide entry.
 3. **Prioritization:** does the growth justify the financials and the price right now? Sets the deep-dive order.
 4. **Deep dive:** the full analysis.

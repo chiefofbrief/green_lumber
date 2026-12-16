@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-AI Role: filing passages script.
+AI role sources: filing passages script.
 
 Usage (from the repository root):
-    python3 "AI Watchlist/Watchlist 2.0/ai_role_filings.py" SYMBOL=subsector,subsector [SYMBOL=...] [--out DIR]
+    python3 "AI Watchlist 2.0/ai_role_filings.py" SYMBOL=subsector,subsector [SYMBOL=...] [--out DIR]
     e.g. MU=memory  GOOG=data,processors,runtime,tools,trust
 
 For each company: fetches its latest annual report (10-K, 20-F or 40-F) and latest 10-Q from SEC EDGAR
@@ -11,7 +11,8 @@ For each company: fetches its latest annual report (10-K, 20-F or 40-F) and late
 the Filing passages section (each filing in document order, every passage tagged). A company with none
 of these filings gets one line: the No SEC filings flag.
 
-Default output folder: AI Watchlist/Watchlist 2.0/output.
+Writes to part2_confirmed_ai_companies/5_ai_role_sources/parts/ in the output folder.
+Default output folder: AI Watchlist 2.0/output.
 """
 
 import json
@@ -23,8 +24,8 @@ import urllib.request
 from datetime import date, timedelta
 from html.parser import HTMLParser
 
-REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
-OUT = os.path.join(REPO, "AI Watchlist", "Watchlist 2.0", "output")
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output")
+PARTS = os.path.join("part2_confirmed_ai_companies", "5_ai_role_sources", "parts")
 
 # ---------------------------------------------------------------------------
 # SEC download
@@ -284,6 +285,7 @@ def main():
     if not args:
         print(__doc__)
         sys.exit(1)
+    out_dir = os.path.join(out_dir, PARTS)
     os.makedirs(out_dir, exist_ok=True)
     for arg in args:
         symbol, _, subs = arg.partition("=")

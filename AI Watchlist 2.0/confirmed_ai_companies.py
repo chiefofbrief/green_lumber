@@ -1,20 +1,23 @@
 #!/usr/bin/env python3
 """
-AI Role: combine the judgments.
+Confirmed AI companies: the companies the AI role judge kept, in one file.
 
 Usage (from the repository root):
-    python3 "AI Watchlist/Watchlist 2.0/ai_role_combine.py" [--out DIR]
+    python3 "AI Watchlist 2.0/confirmed_ai_companies.py" [--out DIR]
 
-Checks that every company in candidates.csv has a complete judge file in ai_role_judge/{SYMBOL}_ai_role_judge.md.
+Checks that every company in potential_ai_companies.csv has a complete judge file in
+part2_confirmed_ai_companies/8_ai_role_judge/{SYMBOL}_ai_role_judge.md.
 A judge file is complete if it starts with "# SYMBOL:" and
 has a Sub-sectors line (sub-sector names or none), a Decision line (keep or drop) and a Reason line with text.
 If any check fails, it lists every problem and writes nothing. Otherwise it writes, in industry order:
-    ai_role_kept.csv     the kept companies, with the columns of candidates.csv and the judge's sub-sectors
-                         (empty for a kept company with none)
-    ai_role_judged.md    every company's judgment, for reference
+    confirmed_ai_companies.csv   at the top of the output folder: the kept companies, with the columns of
+                                 potential_ai_companies.csv and the judge's sub-sectors (empty for a kept
+                                 company with none)
+    ai_role_judged_all.md        in part2_confirmed_ai_companies/9_confirmed_ai_companies/: every company's
+                                 judgment, for reference
 Makes no API calls.
 
-Default output folder: AI Watchlist/Watchlist 2.0/output.
+Default output folder: AI Watchlist 2.0/output.
 """
 
 import csv
@@ -65,9 +68,11 @@ def main():
     if args:
         print(__doc__)
         sys.exit(1)
-    candidates_path = os.path.join(out_dir, "candidates.csv")
+    part_dir = os.path.join(out_dir, "part2_confirmed_ai_companies")
+    step_dir = os.path.join(part_dir, "9_confirmed_ai_companies")
+    candidates_path = os.path.join(out_dir, "potential_ai_companies.csv")
     if not os.path.exists(candidates_path):
-        print("No candidates.csv in the output folder.")
+        print("No potential_ai_companies.csv in the output folder.")
         sys.exit(1)
     with open(candidates_path, encoding="utf-8", newline="") as fh:
         reader = csv.DictReader(fh)
@@ -76,7 +81,7 @@ def main():
     failed, judged = [], []
     for row in rows:
         symbol = row["symbol"]
-        fields, problems = judgment(symbol, os.path.join(out_dir, "ai_role_judge", f"{symbol}_ai_role_judge.md"))
+        fields, problems = judgment(symbol, os.path.join(part_dir, "8_ai_role_judge", f"{symbol}_ai_role_judge.md"))
         if problems:
             failed.append(f"{symbol}: {'; '.join(problems)}")
         else:
@@ -86,14 +91,15 @@ def main():
         print("\n".join(failed))
         sys.exit(1)
     kept = [(row, fields) for row, fields in judged if fields["Decision"] == "keep"]
-    with open(os.path.join(out_dir, "ai_role_kept.csv"), "w", encoding="utf-8", newline="") as fh:
+    with open(os.path.join(out_dir, "confirmed_ai_companies.csv"), "w", encoding="utf-8", newline="") as fh:
         writer = csv.DictWriter(fh, fieldnames=columns)
         writer.writeheader()
         for row, fields in kept:
-            subs = "" if fields["Sub-sectors"] == "none" else ",".join(
+            subs = "" if fields["Sub-sectors"] == "none" else ", ".join(
                 s.strip() for s in fields["Sub-sectors"].split(",") if s.strip())
             writer.writerow({**row, "subsectors": subs})
-    with open(os.path.join(out_dir, "ai_role_judged.md"), "w", encoding="utf-8") as fh:
+    os.makedirs(step_dir, exist_ok=True)
+    with open(os.path.join(step_dir, "ai_role_judged_all.md"), "w", encoding="utf-8") as fh:
         fh.write("\n\n".join(fields["text"] for _, fields in judged) + "\n")
     no_sub = sum(1 for _, fields in kept if fields["Sub-sectors"] == "none")
     print(f"{len(judged)} judged: {len(kept)} kept, {len(judged) - len(kept)} dropped; "

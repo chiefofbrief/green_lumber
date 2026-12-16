@@ -1,13 +1,13 @@
-# Description Pass Prompt
+# AI Description Pass Prompt
 
-**Description pass** asks one question about each company: is it positioned to meaningfully benefit from the growth of the `{SUBSECTOR}` sub-sector, based on the products and services it offers or could reasonably offer? Meaningful means the benefit could become a major driver of the company's growth.
+**AI description pass** asks one question about each company: is it positioned to meaningfully benefit from the growth of the `{SUBSECTOR}` sub-sector, based on the products and services it offers or could reasonably offer? Meaningful means the benefit could become a major driver of the company's growth.
 
 The companies come from a script that gathered every company that might belong to the sub-sector, from its industry or from words in its description. You answer the question for each company, and keep the ones where the answer is yes, each with a reason.
 
 ## Inputs
 - **The sub-sector:** one of `networking`, `power`, `electrical`, `wafers`, `cooling`, `data`, `trust`, `runtime`, `processors`, `racks`, `memory`, `tools`. If none is given, ask for one before starting. It is `{SUBSECTOR}` in the rest of this prompt.
 - **`AI Sub-Sectors.md`:** describes each AI sub-sector: what it is, the companies in it, and its upside and downsides. You judge each company against its `{SUBSECTOR}` section, which you read through the **`Section Script`**.
-- **`staged_{SUBSECTOR}.md`:** the companies to judge, one entry each, grouped by industry so similar companies sit together. Each entry is the company's description, beginning with a tag in square brackets: symbol, company name, industry, and the search terms its description matched, e.g. `[ANET | Arista Networks, Inc. | Computer Hardware | Networking equipment and protocols: networking; ethernet; switching]`. A company gathered for its industry alone is tagged `no match`. The script only gathered the companies; it did not judge them.
+- **`ai_keyword_match_{SUBSECTOR}.md`:** the companies to judge, one entry each, grouped by industry so similar companies sit together. Each entry is the company's description, beginning with a tag in square brackets: symbol, company name, industry, and the search terms its description matched, e.g. `[ANET | Arista Networks, Inc. | Computer Hardware | Networking equipment and protocols: networking; ethernet; switching]`. A company gathered for its industry alone is tagged `no match`. The script only gathered the companies; it did not judge them.
 
 ## Reading files
 - Read every file with the **`Reader Script`** (at the end of this prompt). Do not use the Read tool, and do not run `head`, `cat`, `tail`, `grep` or `ls` on any file you read.
@@ -26,19 +26,19 @@ Run the **`Section Script`** (at the end of this prompt) as a single inline comm
 It prints the `{SUBSECTOR}` section of `AI Sub-Sectors.md`. Read all of it closely. It is what you judge each company against.
 
 ### 2. Read the companies and decide
-Read `staged_{SUBSECTOR}.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-`python3 - "AI Watchlist/Watchlist 2.0/output/staged_{SUBSECTOR}.md" <chunk number> <<'PY'`
+Read `ai_keyword_match_{SUBSECTOR}.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
+`python3 - "AI Watchlist 2.0/output/part1_potential_ai_companies/2_keyword_match/ai_keyword_match_{SUBSECTOR}.md" <chunk number> <<'PY'`
 - After chunk 1, say how many chunks there are, and report your progress after every ten chunks.
 
 For each company, answer the question: is it positioned to meaningfully benefit from the growth of the `{SUBSECTOR}` sub-sector, based on the products and services it offers or could reasonably offer? As you finish each chunk, note each company you keep, with a line on why, since you will write the reasons from these notes.
 
 ### 3. Write the picks file
-After the last chunk, combine your notes into one list and write it to `picks_{SUBSECTOR}.md` with the Write tool, at `AI Watchlist/Watchlist 2.0/output/picks_{SUBSECTOR}.md`, as described in the **Output** section.
+After the last chunk, combine your notes into one list and write it to `ai_description_picks_{SUBSECTOR}.md` with the Write tool, at `AI Watchlist 2.0/output/part1_potential_ai_companies/3_description_pass/ai_description_picks_{SUBSECTOR}.md`, as described in the **Output** section.
 
 ## Output
-- **`picks_{SUBSECTOR}.md`:** one company per line, as `SYMBOL:reason`, with the symbol exactly as in its tag, each company once, in the order the companies appear in `staged_{SUBSECTOR}.md`. The file contains the list and nothing else.
+- **`ai_description_picks_{SUBSECTOR}.md`:** one company per line, as `SYMBOL:reason`, with the symbol exactly as in its tag, each company once, in the order the companies appear in `ai_keyword_match_{SUBSECTOR}.md`. The file contains the list and nothing else.
 - **Each reason:** one or two complete sentences that stand on their own. Say what the company offers, or could reasonably offer, how that positions it to benefit from the growth of `{SUBSECTOR}`, and, where you can tell, how much that might matter to the company.
-- **In your reply:** the number of chunks you read, the number of companies in `staged_{SUBSECTOR}.md`, and the number you kept.
+- **In your reply:** the number of chunks you read, the number of companies in `ai_keyword_match_{SUBSECTOR}.md`, and the number you kept.
 
 ## Common mistakes to avoid
 - **Judging by whether the description mentions AI.** Judge the business. Descriptions often say nothing about AI, especially for digital companies. A vertical software company whose customers' work runs inside its system holds data that models lack, even if its description never mentions AI.
@@ -50,7 +50,7 @@ After the last chunk, combine your notes into one list and write it to `picks_{S
 ## Rules
 - Judge each company from its description and what you know about it. Label any point from your own knowledge '(background knowledge)' in the reason.
 - Use only the files this prompt names. Do not look anything up.
-- Never alter `AI Sub-Sectors.md` or `staged_{SUBSECTOR}.md`. `picks_{SUBSECTOR}.md` is the only file you write; do not write process notes or commentary into it.
+- Never alter `AI Sub-Sectors.md` or `ai_keyword_match_{SUBSECTOR}.md`. `ai_description_picks_{SUBSECTOR}.md` is the only file you write; do not write process notes or commentary into it.
 - Run every command from the repository root. Run the **`Section Script`** the same way as the **`Reader Script`**: exactly as written, without removing the other sub-sectors from its table. The only thing you supply is the sub-sector.
 
 ## Section Script

@@ -1,19 +1,20 @@
 #!/usr/bin/env python3
 """
-AI Role: collect the reads.
+AI role judge batches: check the reads and batch the companies for the judge.
 
 Usage (from the repository root):
-    python3 "AI Watchlist/Watchlist 2.0/ai_role_collect.py" [--out DIR]
+    python3 "AI Watchlist 2.0/ai_role_judge_batches.py" [--out DIR]
 
-Checks that every company in candidates.csv has a complete read in ai_role_reads/{SYMBOL}_ai_role_read.md:
+Checks that every company in potential_ai_companies.csv has a complete read in
+part2_confirmed_ai_companies/6_ai_role_read/{SYMBOL}_ai_role_read.md:
 the file exists, starts with "# SYMBOL:", and has the three section headings in order, each with text under it.
 If any read fails, it lists every problem and writes nothing. Otherwise it writes, in industry order
-(the order of the AI Role read batches):
-    ai_role_reads.md          every read, for reference
+(the order of the AI role read batches), to part2_confirmed_ai_companies/7_ai_role_judge_batches/:
     ai_role_judge_batches.md  the companies in batches of JUDGE_BATCH_SIZE, one line per batch
+    ai_role_reads_all.md      every read, for reference
 Makes no API calls.
 
-Default output folder: AI Watchlist/Watchlist 2.0/output.
+Default output folder: AI Watchlist 2.0/output.
 """
 
 import csv
@@ -54,15 +55,17 @@ def main():
     if args:
         print(__doc__)
         sys.exit(1)
-    candidates_path = os.path.join(out_dir, "candidates.csv")
+    part_dir = os.path.join(out_dir, "part2_confirmed_ai_companies")
+    step_dir = os.path.join(part_dir, "7_ai_role_judge_batches")
+    candidates_path = os.path.join(out_dir, "potential_ai_companies.csv")
     if not os.path.exists(candidates_path):
-        print("No candidates.csv in the output folder.")
+        print("No potential_ai_companies.csv in the output folder.")
         sys.exit(1)
     with open(candidates_path, encoding="utf-8", newline="") as fh:
         rows = sorted(csv.DictReader(fh), key=lambda r: (r["industry"], r["company_name"]))
     failed, reads = [], []
     for row in rows:
-        path = os.path.join(out_dir, "ai_role_reads", f"{row['symbol']}_ai_role_read.md")
+        path = os.path.join(part_dir, "6_ai_role_read", f"{row['symbol']}_ai_role_read.md")
         found = problems(row["symbol"], path)
         if found:
             failed.append(f"{row['symbol']}: {'; '.join(found)}")
@@ -72,14 +75,15 @@ def main():
         print(f"{len(failed)} of {len(rows)} reads are incomplete. Nothing written.")
         print("\n".join(failed))
         sys.exit(1)
-    with open(os.path.join(out_dir, "ai_role_reads.md"), "w", encoding="utf-8") as fh:
+    os.makedirs(step_dir, exist_ok=True)
+    with open(os.path.join(step_dir, "ai_role_reads_all.md"), "w", encoding="utf-8") as fh:
         fh.write("\n\n".join(reads) + "\n")
     symbols = [row["symbol"] for row in rows]
     lines = [f"Batch {n // JUDGE_BATCH_SIZE + 1}: {', '.join(symbols[n:n + JUDGE_BATCH_SIZE])}"
              for n in range(0, len(symbols), JUDGE_BATCH_SIZE)]
-    with open(os.path.join(out_dir, "ai_role_judge_batches.md"), "w", encoding="utf-8") as fh:
+    with open(os.path.join(step_dir, "ai_role_judge_batches.md"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines) + "\n")
-    print(f"{len(rows)} reads collected in ai_role_reads.md; {len(lines)} batches in ai_role_judge_batches.md.")
+    print(f"{len(rows)} reads checked; {len(lines)} batches in ai_role_judge_batches.md.")
 
 
 if __name__ == "__main__":

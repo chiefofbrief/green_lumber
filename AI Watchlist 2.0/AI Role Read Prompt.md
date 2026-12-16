@@ -5,7 +5,7 @@
 You describe each company; you do not judge it. Later steps decide which companies to keep, and how much they could grow, from your read alone, without the sources, so the read must be accurate, complete and grounded in evidence.
 
 ## Inputs
-- **`ai_role_batches.md`:** the companies to read, one line per batch of up to 15, e.g. `Batch 7: ANET, CSCO, ...`. A finished batch ends with ` — done`. Do the first batch not marked done. If you were given a batch number, do that batch instead, even if it is marked done.
+- **`ai_role_read_batches.md`:** the companies to read, one line per batch of up to 15, e.g. `Batch 7: ANET, CSCO, ...`. A finished batch ends with ` — done`. Do the first batch not marked done. If you were given a batch number, do that batch instead, even if it is marked done.
 - **`AI Sub-Sectors.md`:** describes each AI sub-sector: what it is, the companies in it, and its upside and downsides.
 - **`{SYMBOL}_ai_role_sources.md`:** one file per company, holding:
   - **Description:** what the company does, in its own profile.
@@ -23,8 +23,8 @@ You describe each company; you do not judge it. Later steps decide which compani
 ## Steps
 
 ### 1. Find the batch
-Read `ai_role_batches.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-`python3 - "AI Watchlist/Watchlist 2.0/output/ai_role_batches.md" <chunk number> <<'PY'`
+Read `ai_role_read_batches.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
+`python3 - "AI Watchlist 2.0/output/part2_confirmed_ai_companies/5_ai_role_sources/ai_role_read_batches.md" <chunk number> <<'PY'`
 
 Do the first batch not marked done. If you were given a batch number, do that batch instead. Note the batch's symbols and the total number of batches. If you were not given a number and every batch is marked done, say so and stop.
 
@@ -35,14 +35,14 @@ Read `AI Sub-Sectors.md` in full with the **`Reader Script`** (at the end of thi
 ### 3. Read and write each company
 For each symbol in the batch, in order:
 1. Read `{SYMBOL}_ai_role_sources.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-   `python3 - "AI Watchlist/Watchlist 2.0/output/{SYMBOL}_ai_role_sources.md" <chunk number> <<'PY'`
+   `python3 - "AI Watchlist 2.0/output/part2_confirmed_ai_companies/5_ai_role_sources/{SYMBOL}_ai_role_sources.md" <chunk number> <<'PY'`
 2. Write **What it does in AI today** and **Its other businesses**, as defined in the **Output** section, from what the sources show.
 3. Write **What it is well positioned to do in AI**, as defined in the **Output** section, resting each point on the evidence in the first two sections.
-4. Save the read with the Write tool at `AI Watchlist/Watchlist 2.0/output/ai_role_reads/{SYMBOL}_ai_role_read.md`, in the format shown in the **Output** section.
+4. Save the read with the Write tool at `AI Watchlist 2.0/output/part2_confirmed_ai_companies/6_ai_role_read/{SYMBOL}_ai_role_read.md`, in the format shown in the **Output** section.
 5. Move to the next company. Report your progress after every five companies.
 
 ### 4. Mark the batch done
-After the last company's read is saved, use the Edit tool to make the batch's line in `ai_role_batches.md` end with ` — done`. Change nothing else in the file.
+After the last company's read is saved, use the Edit tool to make the batch's line in `ai_role_read_batches.md` end with ` — done`. Change nothing else in the file.
 
 ## Output
 - **Each read file:**
@@ -89,7 +89,7 @@ After the last company's read is saved, use the Edit tool to make the batch's li
 - You may name sub-sectors where the evidence ties the company to them.
 - Where something is not in the sources, say it was not found in the sources, not that the company does not disclose it.
 - Use only the files this prompt names. Do not look anything up.
-- Never alter `AI Sub-Sectors.md` or the sources files. Write only the read files and the done mark in `ai_role_batches.md`.
+- Never alter `AI Sub-Sectors.md` or the sources files. Write only the read files and the done mark in `ai_role_read_batches.md`.
 - Run every command from the repository root.
 
 ## Reader Script

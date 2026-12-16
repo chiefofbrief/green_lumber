@@ -1,20 +1,20 @@
 #!/usr/bin/env python3
 """
-Descriptions: the companies that pass the filters, with their industry and description.
+AI market screen: the companies that pass the filters, with their industry and description.
 
 Usage (from the repository root):
-    python3 "AI Watchlist/Watchlist 2.0/descriptions.py" [--out DIR]
+    python3 "AI Watchlist 2.0/ai_market_screen.py" [--out DIR]
 
 Filters:
-    active common stock on NASDAQ, NYSE, AMEX, OTC, PNK (no ETFs or funds)
+    actively trading on NASDAQ, NYSE, AMEX, OTC, PNK (no ETFs or funds; ADRs and foreign shares included)
     industry exclusion (EXCLUDED_INDUSTRIES)
     market cap        >= $1B
     dollar volume     >= $1M / day   (price x volume)
     prior-year sales  >= $10M USD    (after currency conversion; dropped if the rate does not resolve)
     sales growth      >= 10%, trailing-year or latest quarter year over year
 
-Output: descriptions.csv with symbol, company_name, industry, description.
-Default folder: output/ next to this script. Takes about 12 minutes.
+Output: ai_market_screen.csv with symbol, company_name, industry, description,
+at the top of the output folder (default: output/ next to this script). Takes about 12 minutes.
 API key: FMP_API_KEY.
 """
 import csv
@@ -202,7 +202,7 @@ def main():
     if not API_KEY:
         sys.exit("FMP_API_KEY is not set in the environment.")
     os.makedirs(out_dir, exist_ok=True)
-    out_path = os.path.join(out_dir, "descriptions.csv")
+    out_path = os.path.join(out_dir, "ai_market_screen.csv")
 
     t0 = time.monotonic()
     base = get_baseline()

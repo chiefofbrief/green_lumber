@@ -1,21 +1,22 @@
 #!/usr/bin/env python3
 """
-Staging: which companies in descriptions.csv could belong to each of the 12 sub-sectors.
+AI sub-sector keyword match: which companies in ai_market_screen.csv could belong to each of the 12 sub-sectors.
 
 Usage (from the repository root):
-    python3 "AI Watchlist/Watchlist 2.0/staging.py" [--out DIR]
+    python3 "AI Watchlist 2.0/ai_keyword_match.py" [--out DIR]
 
-Reads descriptions.csv from DIR and stages it for all 12 sub-sectors at once:
-  - a company in one of the sub-sector's industries is staged;
-  - a company in another industry is staged if any search matches its description;
+Reads ai_market_screen.csv from the top of the output folder and matches it against all 12 sub-sectors at once:
+  - a company in one of the sub-sector's industries is matched;
+  - a company in another industry is matched if any search matches its description;
   - a paired term counts only if its context word also appears in the same description.
 
-Outputs, in DIR:
-  staged.csv              one row per staged company: its columns from descriptions.csv, the sub-sectors it
-                          was staged in, and why for each (its industry, or the searches and terms that matched)
-  staged_{subsector}.md   one per sub-sector: entries sorted by industry, then company name, each a tag
-                          [SYMBOL | Company Name | Industry | matches] followed by the description
-Prints the counts per sub-sector and in total. Default folder: output/ next to this script. No API calls.
+Outputs, in part1_potential_ai_companies/2_keyword_match/:
+  ai_keyword_match_{subsector}.md   one per sub-sector: entries sorted by industry, then company name, each a tag
+                                    [SYMBOL | Company Name | Industry | matches] followed by the description
+  ai_keyword_match_all.csv          one row per matched company: its columns from ai_market_screen.csv, the
+                                    sub-sectors it matched, and why for each (its industry, or the searches and
+                                    terms that matched)
+Prints the counts per sub-sector and in total. Default output folder: output/ next to this script. No API calls.
 """
 import csv
 import os
@@ -264,15 +265,17 @@ def match(S, desc):
 def main():
     args = sys.argv[1:]
     out_dir = args[args.index("--out") + 1] if "--out" in args else OUT_DIR
-    src = os.path.join(out_dir, "descriptions.csv")
+    src = os.path.join(out_dir, "ai_market_screen.csv")
     if not os.path.exists(src):
-        sys.exit(f"Not found: {src}. Run descriptions.py first.")
+        sys.exit(f"Not found: {src}. Run ai_market_screen.py first.")
+    step_dir = os.path.join(out_dir, "part1_potential_ai_companies", "2_keyword_match")
+    os.makedirs(step_dir, exist_ok=True)
     with open(src, encoding="utf-8", newline="") as fh:
         rows = list(csv.DictReader(fh))
 
     by_symbol = {}  # symbol -> list of (subsector, why)
-    print(f"Companies in descriptions.csv: {len(rows):,}\n")
-    print(f"{'Sub-sector':<12} {'staged':>7} {'industries':>11} {'searches':>9}")
+    print(f"Companies in ai_market_screen.csv: {len(rows):,}\n")
+    print(f"{'Sub-sector':<12} {'matched':>7} {'industries':>11} {'searches':>9}")
     for sub, S in SUBSECTORS.items():
         staged = []
         for row in rows:
@@ -285,14 +288,14 @@ def main():
                 why = " / ".join((["industry"] if core else []) + groups)
                 by_symbol.setdefault(row["symbol"], []).append((sub, why))
         staged.sort(key=lambda s: (s[0], s[1]))
-        with open(os.path.join(out_dir, f"staged_{sub}.md"), "w", encoding="utf-8") as out:
+        with open(os.path.join(step_dir, f"ai_keyword_match_{sub}.md"), "w", encoding="utf-8") as out:
             for _, _, _, entry in staged:
                 out.write(entry)
         n_core = sum(1 for s in staged if s[2])
         print(f"{sub:<12} {len(staged):>7} {n_core:>11} {len(staged) - n_core:>9}")
 
     cols = list(rows[0].keys()) if rows else ["symbol", "company_name", "industry", "description"]
-    with open(os.path.join(out_dir, "staged.csv"), "w", encoding="utf-8", newline="") as fh:
+    with open(os.path.join(step_dir, "ai_keyword_match_all.csv"), "w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(cols + ["subsectors", "why"])
         for row in rows:
@@ -300,8 +303,8 @@ def main():
                 subs = by_symbol[row["symbol"]]
                 w.writerow([row[c] for c in cols] + [", ".join(s for s, _ in subs),
                                                      " | ".join(f"{s}: {why}" for s, why in subs)])
-    print(f"\nCompanies staged in at least one sub-sector: {len(by_symbol):,} of {len(rows):,}")
-    print(f"Saved to: {out_dir}")
+    print(f"\nCompanies matched in at least one sub-sector: {len(by_symbol):,} of {len(rows):,}")
+    print(f"Saved to: {step_dir}")
 
 
 if __name__ == "__main__":
