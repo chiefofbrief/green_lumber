@@ -92,3 +92,37 @@ In `output/part1_potential_ai_companies/3_description_pass/`:
 - `ai_description_picks_{subsector}.md`: one file per sub-sector, one line per kept company, as `SYMBOL:reason`, in the order of the keyword-match list.
 
 The model's reply gives the number of companies read and kept.
+
+### Step 4: Potential AI companies
+
+#### What it's for
+Checks the 12 picks files and merges them into one list: the potential AI companies, which Part 2 starts from.
+
+#### How to run
+```bash
+python3 "AI Watchlist 2.0/potential_ai_companies.py"
+```
+- Run it once all 12 description pass sessions are done.
+
+#### What it does
+1. Reads the 12 picks files and `ai_keyword_match_all.csv`.
+2. Checks every picks file (see Checks).
+3. Writes one row per kept company. A company kept in several sub-sectors appears once, with all of them.
+
+#### Checks
+It stops, listing every problem, and writes nothing if:
+- any of the 12 picks files is missing;
+- a line is not `SYMBOL:reason`;
+- a symbol was not matched for that sub-sector in step 2;
+- a symbol appears twice in one file.
+
+#### API calls
+None.
+
+#### Known limitations
+None.
+
+#### Output
+`potential_ai_companies.csv`, at the top of `output/`: symbol, company name, industry, description, and the sub-sectors that kept it, separated by ", ". The reasons stay in the picks files.
+
+It prints the number of potential AI companies and the number kept in each sub-sector.
