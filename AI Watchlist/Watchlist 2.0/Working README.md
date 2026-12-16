@@ -1,6 +1,6 @@
 # Watchlist 2.0
 
-The steps run in this order: Descriptions, Staging, Description pass, Combine candidates, AI Role, AI Role read, Collect. Every script writes to `output/`, next to the scripts, unless given `--out DIR`.
+The steps run in this order: Descriptions, Staging, Description pass, Combine candidates, AI Role, AI Role read, Collect, AI Role judge. Every script writes to `output/`, next to the scripts, unless given `--out DIR`.
 
 ## Descriptions
 
@@ -213,3 +213,22 @@ It stops, listing every problem, and writes nothing if any candidate's read is m
 
 - `ai_role_reads.md`: every read, in industry order. For reference only; the workflow doesn't use it.
 - `ai_role_judge_batches.md`: the companies in batches of 30 (`JUDGE_BATCH_SIZE`), in the same order. Each batch is one judge session.
+
+## AI Role judge
+
+`AI Role Judge Prompt.md` decides, for each company, its sub-sectors and whether to keep it, one batch of `ai_role_judge_batches.md` per session.
+
+### How to run
+
+Give the prompt to the model. It does the first batch not marked done, or the batch number it is given, then marks that batch done. It reads `AI Sub-Sectors.md` and each company's `ai_role_reads/{SYMBOL}_ai_role_read.md`, and judges in groups of 10.
+
+- Repeat it, one session at a time, until every batch in `ai_role_judge_batches.md` is marked done.
+- To run batches in parallel, give each session its own batch number.
+
+### The question
+
+Does the company belong on a watchlist of AI companies? Based on its AI Role read: does it have a meaningful role in the AI sub-sectors today, or a credible path to meaningfully benefit from their growth, and in which sub-sectors?
+
+### Output
+
+`ai_role_judge/{SYMBOL}_ai_role_judge.md`, one per company: Sub-sectors, Decision (keep or drop) and Reason (two to four sentences). The reasons are kept for review and training; later steps do not use them.
