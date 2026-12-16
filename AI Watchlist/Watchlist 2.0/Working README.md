@@ -1,6 +1,6 @@
 # Watchlist 2.0
 
-The steps run in this order: Descriptions, Staging, Description pass, Combine candidates, AI Role, AI Role read, Collect, AI Role judge. Every script writes to `output/`, next to the scripts, unless given `--out DIR`.
+The steps run in this order: Descriptions, Staging, Description pass, Combine candidates, AI Role, AI Role read, Collect, AI Role judge, Combine AI Role. Every script writes to `output/`, next to the scripts, unless given `--out DIR`.
 
 ## Descriptions
 
@@ -232,3 +232,26 @@ Does the company belong on a watchlist of AI companies? Based on its AI Role rea
 ### Output
 
 `ai_role_judge/{SYMBOL}_ai_role_judge.md`, one per company: Sub-sectors, Decision (keep or drop) and Reason (two to four sentences). The reasons are kept for review and training; later steps do not use them.
+
+## Combine AI Role
+
+`ai_role_combine.py` puts every company kept by the AI Role judge into one file.
+
+### How to run
+
+```bash
+ai_role_combine.py
+```
+
+- Run it once every batch in `ai_role_judge_batches.md` is marked done.
+- Reads `candidates.csv` and `ai_role_judge/` from the output folder. Makes no API calls.
+
+### Checks
+
+It stops, listing every problem, and writes nothing if any candidate's judge file is missing, doesn't start with `# SYMBOL:`, has a Sub-sectors, Decision or Reason line missing or empty, has a Decision other than keep or drop, or names a sub-sector that isn't one of the 12.
+
+### Output
+
+- `ai_role_kept.csv`: one row per kept company, with the columns of `candidates.csv`. The sub-sectors column holds the judge's sub-sectors (empty for a kept company with none) in place of the description pass's.
+- `ai_role_judged.md`: every company's judgment, in industry order. For reference only.
+- It prints the number judged, kept and dropped, and how many were kept with no sub-sector.
