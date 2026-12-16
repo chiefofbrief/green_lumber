@@ -80,7 +80,7 @@ Give `AI Description Pass Prompt.md` to the model with one sub-sector name. Run 
 #### What it does
 1. Reads the sub-sector's section of `AI Sub-Sectors.md`.
 2. Reads that sub-sector's keyword-match list, `ai_keyword_match_{subsector}.md`, in full.
-3. Answers this question for each company, verbatim from the prompt: *"is it positioned to meaningfully benefit from the growth of the `{SUBSECTOR}` sub-sector, based on the products and services it offers or could reasonably offer? Meaningful means the benefit could become a major driver of the company's growth."*
+3. Answers this question for each company: *"is it positioned to meaningfully benefit from the growth of the `{SUBSECTOR}` sub-sector, based on the products and services it offers or could reasonably offer? Meaningful means the benefit could become a major driver of the company's growth."*
 4. Writes the companies it keeps to its picks file (see Output), each with a one- or two-sentence reason. Points from the model's own knowledge are labeled "(background knowledge)".
 
 #### Known limitations
@@ -200,7 +200,7 @@ Give `AI Role Read Prompt.md` to the model. It does the first batch in `ai_role_
 #### What it does
 1. Reads `ai_role_read_batches.md` to find its batch.
 2. Reads `AI Sub-Sectors.md` in full.
-3. For each company in the batch, in order: reads its `{SYMBOL}_ai_role_sources.md` in full, then writes and saves its read before moving on. The read answers this question, verbatim from the prompt: *"what does the company do today, and what is it well positioned to do, across the AI sub-sectors?"*
+3. For each company in the batch, in order: reads its `{SYMBOL}_ai_role_sources.md` in full, then writes and saves its read before moving on. The read answers this question: *"what does the company do today, and what is it well positioned to do, across the AI sub-sectors?"*
 4. Marks the batch done.
 
 Points from the model's own knowledge are labeled "(background knowledge)".
@@ -255,3 +255,40 @@ In `output/part2_confirmed_ai_companies/7_ai_role_judge_batches/`:
 - `ai_role_reads_all.md`: every read, in industry order. For reference only; no later step uses it.
 
 It prints the number of reads checked and the number of batches.
+
+### Step 8: AI role judge
+
+#### What it's for
+For each potential AI company, the model decides from its read whether it belongs on a watchlist of AI companies, and in which sub-sectors its AI role sits.
+
+#### How to run
+Give `AI Role Judge Prompt.md` to the model. It does the first batch in `ai_role_judge_batches.md` not marked done, then marks it done.
+- Repeat, one session per batch, until every batch is marked done.
+- To run batches in parallel, give each session its own batch number, for example "Do batch 3."
+- Run it after step 7.
+
+#### What it does
+1. Reads `ai_role_judge_batches.md` to find its batch.
+2. Reads `AI Sub-Sectors.md` in full.
+3. Judges the batch's companies in groups of 10. For each one, it reads its `{SYMBOL}_ai_role_read.md` in full, then decides and saves its judgment before moving on. The judgment answers this question: *"does it belong on a watchlist of AI companies? To answer it, ask: based on its AI Role read, does the company have a meaningful role in the AI sub-sectors today, or a credible path to meaningfully benefit from their growth, and in which sub-sectors? Meaningful means large enough to matter to the company as a whole."*
+   - First, is the role real? Using AI is not a role.
+   - Then, is it meaningful, or is there a credible path to making it so? Where the role is real but its size is unclear, it keeps the company.
+4. Marks the batch done.
+
+Points from the model's own knowledge are labeled "(background knowledge)".
+
+#### Known limitations
+- It judges from the read and its own knowledge only, so it inherits any gaps in the read.
+- Companies with thin reads, such as those without SEC filings, can be kept mainly on the model's own knowledge.
+- The sub-sectors it assigns can shift between runs. In testing, the keep and drop calls held, but two of 8 companies gained a sub-sector on a rerun.
+- The batch size (30) and the groups of 10 are estimates of what the model judges well in one session, not tested limits.
+- Keeping companies whose role is real but unsized makes the list lean inclusive. That's by design: the growth step narrows it further.
+
+#### Output
+In `output/part2_confirmed_ai_companies/8_ai_role_judge/`:
+- `{SYMBOL}_ai_role_judge.md`: one per company, starting `# SYMBOL: Company Name`, then three lines:
+  - `Sub-sectors:` the sub-sectors where its role sits, separated by commas, or `none`;
+  - `Decision:` keep or drop;
+  - `Reason:` two to four sentences. Kept for review; later steps don't use it.
+
+The model's reply gives the batch number out of the total, the number judged, kept and dropped, and the next batch.
