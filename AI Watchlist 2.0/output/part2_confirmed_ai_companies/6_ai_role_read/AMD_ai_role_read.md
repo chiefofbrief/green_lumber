@@ -1,0 +1,15 @@
+# AMD: Advanced Micro Devices, Inc.
+
+## What it does in AI today
+
+AMD supplies accelerators and CPUs, and increasingly networking and rack-scale designs, into the physical AI sub-sectors. Its Data Center segment sells Instinct GPUs (MI350, and MI450, launched in the quarter to September 2026), EPYC server CPUs, Pensando DPUs and "Pollara" and "Vulcano" AI NICs for scale-out networking, FPGAs, and the Helios rack-scale platform combining all of them; ZT Systems' design team (acquired for $4.4B in 2025, with manufacturing sold to Sanmina) supports the rack work. Data Center revenue was $16.6B in 2025 (48% of $34.6B, +32%) and $8.5B in the quarter to September 2026 (64% of revenue, +97%), driven by EPYC and Instinct. The filings do not split GPU from CPU revenue. Customers are hyperscalers, OEMs, ODMs and AI labs: OpenAI agreed in October 2025 to deploy 6 GW of AMD GPUs, starting with 1 GW of MI450, and received a warrant for up to 160 million AMD shares tied to purchases; news reports a Meta agreement for up to 6 GW and a planned $1B AMD investment in Meta. Management expects server revenue to double in 2027 (news).
+
+Its own AI work is mainly software and acquisitions: the open ROCm stack for training and inference, Silo AI ($665M, 2024), compiler, inference and co-packaged optics acquisitions in 2025, a pending $2.9B purchase of Taalas (specialized inference silicon), and World Labs ($8.2B, spatial intelligence, per news). It commits to buy GPU cloud capacity from CSPs that it can resell, and has issued lease guarantees. R&D rose 25% to $8.1B in 2025, attributed to its AI strategy. On devices, Ryzen AI processors with NPUs target AI PCs and Radeon AI PRO cards target local inference. News notes a short-seller report and investor concern about customers' financing.
+
+## Its other businesses
+
+Client and Gaming was $14.6B in 2025 (42%, +51%), led by Ryzen desktop and notebook CPUs ($10.6B), Radeon GPUs and semi-custom console chips for Sony and Microsoft; in the September 2026 quarter it fell 8% to $3.7B as semi-custom demand weakened. Embedded, mainly the former Xilinx FPGAs and adaptive SoCs plus embedded CPUs, was $3.5B in 2025 (-3%) and grew 29% in the latest quarter. These show leading x86 CPU and GPU design, chiplet and advanced-packaging expertise, programmable logic IP, semi-custom co-design with large customers, and distribution through PC OEMs and industrial channels.
+
+## What it is well positioned to do in AI
+
+AMD's combination of Instinct GPUs, EPYC CPUs, AI NICs and Helios racks positions it as the main merchant GPU alternative in mixed accelerator fleets, with multi-gigawatt OpenAI and Meta agreements as evidence of hyperscale acceptance. EPYC gives it a direct route to rising CPU demand from agent orchestration, consistent with management's expectation of doubled server revenue. Its semi-custom history and the Taalas deal give it a basis to offer custom or inference-specific silicon. How much of this it captures depends on ROCm closing the software gap with CUDA, which the sources describe as ongoing, and on large customers securing financing for their deployments.
