@@ -67,3 +67,28 @@ In `output/part1_potential_ai_companies/2_keyword_match/`:
 - `ai_keyword_match_all.csv`: every matched company, with its columns from `ai_market_screen.csv`, the sub-sectors it matched, and why for each. Step 4 uses it to check the picks.
 
 It prints the number matched in each sub-sector, split by industry and by search, and the total.
+
+### Step 3: AI description pass
+
+#### What it's for
+Decides which matched companies might have a substantial role in AI, judging one sub-sector at a time from each company's description. The companies it keeps become the potential AI companies.
+
+#### How to run
+Give `AI Description Pass Prompt.md` to the model with one sub-sector name. Run one session for each of the 12 names: `networking`, `power`, `electrical`, `wafers`, `cooling`, `data`, `trust`, `runtime`, `processors`, `racks`, `memory`, `tools`. These are the sub-sectors in `AI Sub-Sectors.md`, and step 2 made one list for each.
+- Run the sessions after step 2. They can run in parallel, since each reads and writes only its own sub-sector's files.
+
+#### What it does
+1. Reads the sub-sector's section of `AI Sub-Sectors.md`.
+2. Reads that sub-sector's keyword-match list, `ai_keyword_match_{subsector}.md`, in full.
+3. Answers this question for each company, verbatim from the prompt: *"is it positioned to meaningfully benefit from the growth of the `{SUBSECTOR}` sub-sector, based on the products and services it offers or could reasonably offer? Meaningful means the benefit could become a major driver of the company's growth."*
+4. Writes the companies it keeps to its picks file (see Output), each with a one- or two-sentence reason. Points from the model's own knowledge are labeled "(background knowledge)".
+
+#### Known limitations
+- It judges from FMP's description plus the model's own knowledge, which can be out of date or miss a business.
+- A long list, such as networking's 277 companies, is judged in one session, and later companies can get less care.
+
+#### Output
+In `output/part1_potential_ai_companies/3_description_pass/`:
+- `ai_description_picks_{subsector}.md`: one file per sub-sector, one line per kept company, as `SYMBOL:reason`, in the order of the keyword-match list.
+
+The model's reply gives the number of companies read and kept.

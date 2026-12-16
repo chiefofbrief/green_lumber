@@ -12,7 +12,7 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 ## Before the full run (in order)
 1. Top priority: AI description pass saves its picks only once, after reading every chunk (277 companies for networking). Decide whether it should write as it goes, like the read and judge do.
 2. AI role read batch size: the 8-company test used about 220k tokens. Test one heavy batch of 15, or lower `BATCH_SIZE` to 10.
-3. Finish `README.md` step by step (steps 1 and 2 approved and written), then its opening map; delete `Working README.md`.
+3. Finish `AI Watchlist README.md` step by step, then its opening map; delete `Working README.md`. Update it for any changes from items 1 and 2.
 4. Clean-up review: remove test files and outdated files so only the real step 1 output remains in `output/`.
 5. Push to main only when the user says so.
 
