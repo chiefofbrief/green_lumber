@@ -194,8 +194,9 @@ def filing_revenue(form, html):
                     cells.append("")
                     continue
                 cell = f"{r[1] / 1e6:,.0f}"
-                if labels:
-                    cell += f" · {r[1] / rows[((), *p)][1] * 100:.0f}%"
+                total = rows.get(((), *p))
+                if labels and total and total[1]:
+                    cell += f" · {r[1] / total[1] * 100:.0f}%"
                 q = year_before(p)
                 pr = rows.get((labels, *q)) if q else None
                 cells.append(cell + _growth(r[1], pr[1] if pr else None))
