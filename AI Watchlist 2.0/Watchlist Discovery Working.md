@@ -11,8 +11,8 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 
 ## Status
 - Parts 1 and 2 (steps 1 to 9) are built and tested. `AI Watchlist README.md` describes every step.
-- Steps 1 to 4 have been run: `ai_market_screen.csv`, 985 companies; 639 matched in step 2; `potential_ai_companies.csv`, 360 companies.
-- Next: run steps 5 to 9, then review the confirmed AI companies before designing growth.
+- Steps 1 to 9 have been run: `ai_market_screen.csv`, 985 companies; 639 matched in step 2; `potential_ai_companies.csv`, 360 companies; `confirmed_ai_companies.csv`, 330 companies.
+- Next: review the confirmed AI companies, then design growth.
 
 ## Design decisions (Parts 1 and 2)
 - Each step gets source material, not the previous step's conclusions. Conclusions are saved for review and training.
@@ -58,3 +58,4 @@ From what this session's AI Role tests showed. The searches are in `AI Data Extr
 ## To address once the infrastructure is built
 - Graphs: `AI Sub-Sectors.md` names knowledge graphs only among companies that make data usable. Consider saying in the Data section that a holder whose data is already structured as a graph (e.g., Red Violet's identity graph) is closer to what models and agents can use.
 - Applications: no sub-sector in `AI Sub-Sectors.md` covers companies whose product is an AI application (e.g., SoundHound). Decide whether to add one.
+- Data centers: no sub-sector covers companies that build and lease AI data centers. In the step 8 run, two were kept with no sub-sector. Decide whether to add one.
