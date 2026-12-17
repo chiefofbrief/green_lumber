@@ -41,7 +41,7 @@ When you finish a chunk, save the companies you kept from it with the **`Append 
 ## Output
 - **`ai_description_picks_{SUBSECTOR}.md`:** one company per line, as `SYMBOL:reason`, with the symbol exactly as in its tag, each company once. The file contains the list and nothing else.
 - **Each reason:** one or two complete sentences that stand on their own. Say what the company offers, or could reasonably offer, how that positions it to benefit from the growth of `{SUBSECTOR}`, and, where you can tell, how much that might matter to the company.
-- **In your reply:** the number of chunks you read, the number of companies in `ai_keyword_match_{SUBSECTOR}.md`, and the number you kept.
+- **In your reply:** the number of chunks you read and the number of companies you kept.
 
 ## Common mistakes to avoid
 - **Asking whether a company belongs to the sub-sector instead of whether it benefits from the sub-sector's growth.** A company does not have to make what the sub-sector makes. A direct supplier to it also benefits: one whose equipment, materials, components, testing, manufacturing or installation go into what the sub-sector makes or builds. A loose or indirect link is not enough.

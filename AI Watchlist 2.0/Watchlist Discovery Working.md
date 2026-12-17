@@ -11,8 +11,8 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 
 ## Status
 - Parts 1 and 2 (steps 1 to 9) are built and tested. `AI Watchlist README.md` describes every step.
-- Step 1 has been run: `ai_market_screen.csv`, 985 companies.
-- Next: run steps 2 to 9, then review the confirmed AI companies before designing growth.
+- Steps 1 to 4 have been run: `ai_market_screen.csv`, 985 companies; 639 matched in step 2; `potential_ai_companies.csv`, 360 companies.
+- Next: run steps 5 to 9, then review the confirmed AI companies before designing growth.
 
 ## Design decisions (Parts 1 and 2)
 - Each step gets source material, not the previous step's conclusions. Conclusions are saved for review and training.
@@ -28,6 +28,10 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 - A Markdown file in `.claude/rules/` holds standing instructions for every Claude Code session in the repository. Without a `paths:` setting at its top (an "unscoped rule"), it is loaded like `CLAUDE.md` and, per Claude Code's docs, reloaded from disk after every compaction, so it survives where a prompt's own text gets summarized away.
 - First use: `.claude/rules/compaction.md` tells any session following a prompt file to reread that prompt and its documents after compaction. In the read retest the session did exactly that. The same rule is also in each prompt, so which one triggered it is not known.
 - Not yet confirmed: that it reloads in the user's own sessions (the test ran as a subagent), and what else it suits. Try other standing rules in a later session.
+
+## Orchestrator sessions
+- The harness gives the orchestrator session's starting message to every agent it starts, even general-purpose ones. In the step 3 run, the agents saw company names from that message.
+- So an orchestrator's starting message must hold nothing that could steer a judgment: no company names, no expected results. Ask for those checks in a later message, after the agents have finished.
 
 ## After Part 2 (agreed, not built)
 First, look at how many confirmed AI companies there are. That decides how strict growth needs to be.
