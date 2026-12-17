@@ -1,0 +1,19 @@
+## News
+
+News: FMP, last 13 weeks, up to 4 AI-related articles per week, newest first. 4 articles.
+
+### 2026-12-08 | Maase Inc. Enters into a Three-Year Supply Framework Agreement with an Electric Two-Wheeler Manufacturer, Expecting RMB 60 Million in Annual Procurement
+GlobeNewsWire | https://www.globenewswire.com/news-release/2026/12/08/3417213/0/en/maase-inc-enters-into-a-three-year-supply-framework-agreement-with-an-electric-two-wheeler-manufacturer-expecting-rmb-60-million-in-annual-procurement.html
+QINGDAO, China, Dec. 08, 2026 (GLOBE NEWSWIRE) -- Maase Inc. (NASDAQ: MAAS) (“MAAS” or the “Company”), an artificial intelligence (“AI”)-centric full-scene digital systems provider and operator, announced that its subsidiary, Qingdao Maisi Intelligent Technology Co., Ltd. (“Qingdao Maisi”), has recently entered into a three-year component supply framework agreement (the “Agreement”) with a Tianjin-based manufacturer and distributor of electric two-wheelers (the “Customer”). Under the Agreement, Qingdao Maisi will supply electric two-wheeler components to the Customer, with an expected annual procurement of RMB 60 million.
+
+### 2026-12-01 | Maase Inc. Announces Entry into RMB 4.5 Million Technical Services Contract to Develop FORMIA Home Brain Project
+GlobeNewsWire | https://www.globenewswire.com/news-release/2026/12/01/3412906/0/en/maase-inc-announces-entry-into-rmb-4-5-million-technical-services-contract-to-develop-formia-home-brain-project.html
+QINGDAO, China, Dec. 01, 2026 (GLOBE NEWSWIRE) -- Maase Inc. (NASDAQ: MAAS) (“MAAS” or the “Company”), an artificial intelligence (“AI”)-centric full-scene digital systems provider and operator, today announced that its subsidiary, Huarong Future (Sichuan) Technology Co., Ltd. (“Huarong Future”), has entered into a technical services contract (the “Contract”) with a Shenzhen-based technology company (the “Client”), with an expected total contract value of RMB 4.5 million, inclusive of tax.
+
+### 2026-09-24 | Maase Inc. Signs Framework Agreement to Develop Singapore-Based Global AI Services Platform
+GlobeNewsWire | https://www.globenewswire.com/news-release/2026/09/24/3368444/0/en/maase-inc-signs-framework-agreement-to-develop-singapore-based-global-ai-services-platform.html
+QINGDAO, China, Sept. 24, 2026 (GLOBE NEWSWIRE) -- Maase Inc. (NASDAQ: MAAS) (“MAAS” or the “Company”), an artificial intelligence (“AI”)-centric full-scene digital systems provider and operator, today announced that its subsidiary, Huazhi Future (Chongqing) Technology Co., Ltd. (“Huazhi Future”), entered into a tripartite cooperation framework agreement (the “Agreement”) recently in Singapore with Chungking New Gardner Enterprise Management Consulting Co., Ltd. (“New Gardner”) and SAGELIGHT VENTURES PTE. LTD. (“Sagelight Ventures”).
+
+### 2026-09-23 | Maase Inc. Announces $50 Million PIPE Financing to Accelerate Deployment of Star Distributed Intelligent Computing Centers and Commercialization of Lingyanmiaoyu Large Language Model
+GlobeNewsWire | https://www.globenewswire.com/news-release/2026/09/23/3367494/0/en/maase-inc-announces-50-million-pipe-financing-to-accelerate-deployment-of-star-distributed-intelligent-computing-centers-and-commercialization-of-lingyanmiaoyu-large-language-model.html
+QINGDAO, China, Sept. 23, 2026 (GLOBE NEWSWIRE) -- Maase Inc. (NASDAQ: MAAS) (“MAAS” or the “Company”), an artificial intelligence (“AI”)-centric full-scene digital systems provider and operator, today announced that it has entered into a securities purchase agreement (the “Agreement”) with certain investor. Pursuant to the Agreement, the Company intends to issue 3,878,856 Class A ordinary shares, par value $0.09 per share, in a private investment in public equity (“PIPE”) financing for expected gross proceeds of approximately $50.0 million. The PIPE financing is priced at US$12.89 per share.

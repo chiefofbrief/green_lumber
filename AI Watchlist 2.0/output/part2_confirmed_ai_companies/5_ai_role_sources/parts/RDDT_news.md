@@ -1,0 +1,159 @@
+## News
+
+News: FMP, last 13 weeks, up to 4 AI-related articles per week, newest first. 39 articles.
+
+### 2026-12-11 | Reddit: This Is The Buying Opportunity I've Been Waiting For, 'Buy' The AI Fears (Upgrade)
+Seeking Alpha | https://seekingalpha.com/article/4977161-reddit-this-is-the-buying-opportunity-ive-been-waiting-for-buy-the-ai-fears-upgrade
+I upgrade Reddit to "Buy" after its sharp decline, despite AI-driven traffic headwinds and execution risk. RDDT posted $895 million in quarterly revenue, 36% ARPU growth, and a 31.7% GAAP net margin, while U.S. daily active uniques declined sequentially. RDDT is testing a logged-in-only experience outside the United States to offset falling traffic with higher-quality users and stronger monetization.
+
+### 2026-12-10 | 3 Digital Advertising Stocks to Watch as AI Changes Search in 2027
+Zacks Investment Research | https://www.zacks.com/stock/news/3043778/3-digital-advertising-stocks-to-watch-as-ai-changes-search-in-2027?cid=CS-STOCKNEWSAPI-FT-analyst_blog|investment_ideas-3043778
+Artificial intelligence (AI) is changing how consumers search for information, discover products and engage with advertisements heading into 2027, thereby reforming digital marketing strategies.
+
+### 2026-12-09 | 3 Stocks That Can Double in 2027 After Being Cut in Half in 2026
+The Motley Fool | https://www.fool.com/investing/2026/12/09/3-stocks-that-can-double-in-2027-after-being-cut-in-half-in-2026/
+Archer Aviation closed its Boeing deal and has an FAA certificate that clears piloted flights in Los Angeles. Reddit is pushing toward logged-in users as Google search traffic shrinks, and those users drive most of its revenue.
+
+### 2026-12-06 | Meta, Reddit, or AppLovin? Why Investors May Want to Pounce on 2 of These Ad Stocks Right Now but Wait on the Third.
+The Motley Fool | https://www.fool.com/investing/2026/12/06/meta-reddit-or-applovin-why-investors-may-want-to-pounce-on-2-of-these-ad-stocks-right-now-but-wait-on-the-third/
+Meta, Reddit, and AppLovin give advertisers access to various audiences, placements, and ways to measure results. Advertiser spending, cash generation, and the price that investors pay are three separate tests of a company's success.
+
+### 2026-11-26 | Why Reddit Is Crushing Amazon and Walmart for Holiday Gift Traffic
+Benzinga | https://www.benzinga.com/trading-ideas/long-ideas/26/11/63663205/reddit-ai-holiday-gift-traffic
+The next big holiday shopping winner may not be a retailer at all. It could be the platform where shoppers ask strangers what is actually worth buying.
+
+### 2026-11-25 | Reddit's new recipe for ad growth: search, shopping, and AI agents
+Business Insider | https://www.businessinsider.com/reddit-ad-growth-plans-search-shopping-ai-agents-2026-11
+A version of this post appears in CMO Insider. Sign up for Business Insider's marketing newsletter.
+
+### 2026-11-24 | META Rides on Strong Demand in Ad Business: Can It Beat RDDT and SNAP?
+Zacks Investment Research | https://www.zacks.com/stock/news/3034752/meta-rides-on-strong-demand-in-ad-business-can-it-beat-rddt-and-snap?cid=CS-STOCKNEWSAPI-FT-analyst_blog|quick_take-3034752
+Meta Platforms' strong ad demand, AI-powered advertising tools, and expanding monetization strengthen its competitive position against Reddit and Snap.
+
+### 2026-11-21 | AppLovin vs. Reddit: Which Technology Stock Is a Better Buy for 2027?
+The Motley Fool | https://www.fool.com/coverage/better-buy/2026/11/21/applovin-vs-reddit-which-technology-stock-is-a-better-buy-for-2027/
+AppLovin maintains a highly profitable ad-tech ecosystem with a net margin of approximately 66%. Reddit leverages massive user engagement and AI content licensing to drive revenue growth of 62%.
+
+### 2026-11-17 | RDDT vs. GOOGL: Which Digital Advertising Stock Has an Edge Right Now?
+Zacks Investment Research | https://www.zacks.com/stock/news/3031261/rddt-vs-googl-which-digital-advertising-stock-has-an-edge-right-now?cid=CS-STOCKNEWSAPI-FT-analyst_blog|most_popular_stocks-3031261
+Reddit emerges as the stronger digital advertising stock over Alphabet, backed by surging ad revenues, AI-driven growth, cheaper valuation, and upbeat earnings estimates.
+
+### 2026-11-12 | Reddit CEO: AI does not exist as we know it without Reddit | Invest 2026
+Yahoo Finance | https://www.youtube.com/watch?v=0SofteD5jGY
+Reddit co-founder and chief executive Steve Huffman tells Brian Sozzi that every model he has heard of trained on Reddit's content, with or without the company's permission, and that there is no artificial intelligence without actual intelligence. He says the search referral decline Reddit flagged on its 29 October earnings call has continued, that Google's AI overviews simply drive less traffic, and that Reddit will begin testing a logged-in experience in the United States this quarter.
+
+### 2026-11-12 | Reddit's traffic is down 13%, thanks to Google's AI Overviews
+Business Insider | https://www.businessinsider.com/reddit-traffic-down-13-percent-similarweb-google-ai-overviews-2026-11
+Reddit's traffic is down 13% year over year, according to Similarweb. CEO Steve Huffman recently said that Google's AI Overviews have eaten into Reddit's search traffic.
+
+### 2026-11-11 | Reddit Rides on Strong Ad Growth: Can It Outpace META and SNAP?
+Zacks Investment Research | https://www.zacks.com/stock/news/3027875/reddit-rides-on-strong-ad-growth-can-it-outpace-meta-and-snap?cid=CS-STOCKNEWSAPI-FT-analyst_blog|quick_take-3027875
+RDDT's surging ad revenues, AI-powered targeting, and expanding advertiser base fuel growth as it battles Meta Platforms and Snap for digital ad dominance.
+
+### 2026-11-10 | Reddit: A Bet On Reddit Is A Bet On Human Connections
+Seeking Alpha | https://seekingalpha.com/article/4966260-reddit-a-bet-on-reddit-is-a-bet-on-human-connections
+Reddit stock plunged post-Q3 despite strong revenue and earnings beats, as management highlighted AI-driven search threats impacting user growth. Google's AI Overviews now dominate search, threatening Reddit's historically low-cost, SEO-driven user acquisition funnel—over 56% of visits come from organic search. I cannot think of a time in human history when authentic, human-generated content was more scarce. I present recent statistics that confirm I am onto something here.
+
+### 2026-11-10 | Reddit's 29% Earnings Selloff May Be Overlooking Conversion Traffic Potential
+Seeking Alpha | https://seekingalpha.com/article/4966014-reddits-29-percent-earnings-selloff-may-be-overlooking-conversion-traffic-potential
+Reddit suffered a 29% selloff after Q3'2026 earnings due to concerns over declining US daily active users from reduced Google referral traffic. Despite user headwinds, RDDT delivered strong financials: revenue up 53% YoY, net income up 74%, and ARPU up 53% in the US. Core monetization relies on logged-in users and the homepage feed, not search referrals; 80% of revenue comes from engaged, logged-in activity.
+
+### 2026-11-10 | Reddit is turning user conversations into AI-powered product reviews
+TechCrunch | https://techcrunch.com/2026/11/10/reddit-is-turning-user-conversations-into-ai-powered-product-reviews/
+Shortly after announcing a plan to transition its site to a logged-in experience, Reddit is debuting a feature that could help make it more of a destination for people doing product research via the web. The company on Tuesday introduced “Reddit Reviews,” a feature that organizes conversations about products into dedicated reviews that include the highlights and key takeaways from users across its communities.
+
+### 2026-11-02 | Reddit: Transition Away From Logged-Out Users Is A Major Blow
+Seeking Alpha | https://seekingalpha.com/article/4961154-reddit-transition-away-from-logged-out-users-is-a-major-blow
+Reddit faces a pivot from AI-driven data licensing upside to search engines blocking traffic, challenging its growth model. User growth slowed, with U.S. DAUs down 2% to 50.7 million and international growth concentrated in lower-ARPU regions, while Reddit faces the loss of the majority of the user base. Reddit's shift to requiring logins aims to protect data and boost monetization, but risks short-term massive user attrition and engagement drops.
+
+### 2026-11-02 | Reddit Stock Crashes Again. Is the Stock a Buy on the Dip or a Value Trap?
+The Motley Fool | https://www.fool.com/investing/2026/11/02/reddit-stock-crashes-again-is-the-stock-a-buy-on-t/
+Reddit saw strong revenue and profit growth, but that was offset by troubling user growth trends. Shifts with Google search and AI could have a major impact of Reddits business in the future.
+
+### 2026-11-02 | Buy, Sell, or Hold? Today’s Top Upgrades and Downgrades: Amazon.com, Coinbase Global, CrowdStrike, FormFactor, GameStop, L3Harris Technologies, Oracle, Reddit, Rivian Automotive, and More
+247 Wallst | https://247wallst.com/investing/2026/11/02/buy-sell-or-hold-todays-top-upgrades-and-downgrades-amazon-com-coinbase-global-crowdstrike-formfactor-gamestop-l3harris-technologies-oracle-reddit-rivian-automotive-and-more/
+Wall Street analysts are making bold moves this week, with dramatic target price cuts on some high-flying names and surprise upgrades on stocks that took a beating in October. Which calls deserve your attention before the market opens?
+
+### 2026-11-01 | Reddit: Google Is Taking Its Traffic, But The Selloff Has Gone Too Far
+Seeking Alpha | https://seekingalpha.com/article/4960714-reddit-google-is-taking-its-traffic-but-the-selloff-has-gone-too-far
+Reddit is rated Buy after a 30% selloff, as market fears over Google's AI search impact appear overdone. Management's shift to a logged-in-only model aims to protect monetization but risks losing future user growth and increasing acquisition costs. Despite declining US daily active users, RDDT grew revenue 53% and ARPU from $9.04 to $13.82, as advertisers value engagement.
+
+### 2026-10-29 | EARNINGS PANEL: AMZN, INTC, SNDK, RDDT, COIN, SBUX
+Schwab Network | https://www.youtube.com/watch?v=QyqlZf-opQM
+Ecommerce giant Amazon (AMZN) leads another packed afternoon full of earnings. $201 billion in quarterly still wasn't enough to meet Wall Street's bar for the Mag 7 giant, which posted misses in key areas.
+
+### 2026-10-29 | Reddit posts third-quarter earnings and plans login requirement test as Google search traffic shrinks
+CNBC | https://www.cnbc.com/2026/10/29/reddit-rddt-q3-2026.html
+Reddit plans to test requiring users to log in to access its platform, a sharp change for a site long known for letting people browse without an account. CEO Steve Huffman said declining Google search referrals are part of a broader shift in how the search product sends traffic to the rest of the internet.
+
+### 2026-10-29 | As search traffic dries up, Reddit announces it's shifting to a logged-in experience
+TechCrunch | https://techcrunch.com/2026/10/29/as-search-traffic-dries-up-reddit-announces-its-shifting-to-a-logged-in-experience/
+Reddit has long attracted millions of users to its site through Google, with many even appending the word “Reddit” to their search queries for better answers. But as search traffic dries up amid the shift to AI-powered search, Reddit is rethinking its relationship with the open internet.
+
+### 2026-10-29 | Reddit Slides 5% Before Earnings as U.S. User Growth Worries Mount; Snap Sinks 4%, Pinterest Drops 2%, Meta Climbs 3%
+24/7 Wall Street | https://247wallst.com/investing/2026/10/29/reddit-slides-5-before-earnings-as-u-s-user-growth-worries-mount-snap-sinks-4-pinterest-drops-2-meta-climbs-3/
+Caution is building around Reddit (NYSE:RDDT | RDDT Price Prediction) as its Q3 2026 earnings report arrives, with worries about slowing U.S. user growth weighing on the stock. Reddit stock is at $128.56, down 5% in midday trading.
+
+### 2026-10-22 | RDDT vs. META: Which Digital Advertising Stock Has an Edge Right Now?
+Zacks Investment Research | https://www.zacks.com/stock/news/3013033/rddt-vs-meta-which-digital-advertising-stock-has-an-edge-right-now?cid=CS-STOCKNEWSAPI-FT-analyst_blog|most_popular_stocks-3013033
+Reddit's surging ad revenues, AI-powered innovations, and strong earnings growth give it an edge over Meta Platforms, despite valuation and market challenges.
+
+### 2026-10-17 | Competing for Eyeballs: Can Pinterest Stage a Comeback or Will Reddit Run Away With the AI Win?
+The Motley Fool | https://www.fool.com/coverage/better-buy/2026/10/17/competing-for-eyeballs-can-pinterest-stage-a-comeback-or-will-reddit-run-away-with-the-ai-win/
+Pinterest maintains a unique position as a visual discovery platform with a focus on shopping and user inspiration. Reddit offers explosive growth potential by leveraging its community data for artificial intelligence training and content licensing.
+
+### 2026-10-14 | Reddit vs. Trade Desk: Which Media Stock Is a Better Buy in 2026?
+The Motley Fool | https://www.fool.com/coverage/better-buy/2026/10/14/reddit-vs-trade-desk-which-media-stock-is-a-better-buy-in-2026/
+Reddit offers massive community-driven data and is leveraging high-growth AI licensing opportunities. Trade Desk maintains a dominant position in programmatic advertising through its independent buy-side platform.
+
+### 2026-10-13 | AppLovin vs. Reddit: Which Technology Stock Is a Better Buy in 2026?
+The Motley Fool | https://www.fool.com/coverage/better-buy/2026/10/13/applovin-vs-reddit-which-technology-stock-is-a-better-buy-in-2026/
+AppLovin leverages AI-driven advertising technology to deliver significant revenue growth and high net margins. Reddit is transforming its massive community-based platform into a profitable advertising and data-licensing powerhouse.
+
+### 2026-10-13 | Social Media Stocks Rally as Truist Sets $1,000 Street-High Meta Target on Muse Adoption: Meta and Snap Climb 4%, Reddit Ticks Up
+24/7 Wall Street | https://247wallst.com/investing/2026/10/13/social-media-stocks-rally-as-truist-sets-1000-street-high-meta-target-on-muse-adoption-meta-and-snap-climb-4-reddit-ticks-up/
+Meta Platforms (NASDAQ:META | META Price Prediction) stock is at $770.07, up 4% in morning trading. That gain follows a Street-high price target that put fresh weight behind the company's machine-learning advertising push.
+
+### 2026-10-12 | Meta Climbs 4% on Muse Retention Data; Snap Rises 3%, Reddit Falls 3%
+24/7 Wall Street | https://247wallst.com/investing/2026/10/12/meta-climbs-4-on-muse-retention-data-snap-rises-3-reddit-falls-3/
+Fresh third-party data on Muse, the AI agent from Meta Platforms (NASDAQ:META | META Price Prediction), is lifting shares of the social media giant and splitting its category. Meta Platforms stock is at $744.72, up 4% in afternoon trading.
+
+### 2026-10-07 | Reddit: An Overlooked Powerhouse As User Growth Continues To Soar
+Seeking Alpha | https://seekingalpha.com/article/4952505-reddit-an-overlooked-powerhouse-as-user-growth-continues-to-soar
+Reddit remains a compelling rebound play, with a reiterated buy rating despite a 30% YTD decline amid AI disruption fears. RDDT's Rule of 40 score reached 104% in Q2, reflecting exceptional growth and profitability, underpinned by 90%+ gross margins and disciplined opex. Valuation remains attractive at 8.0x FY26 EV/revenue and 18.6x EV/EBITDA, with revenue projected to grow 53% in FY26 and margins expanding.
+
+### 2026-10-05 | Reddit Plunges 36% Year to Date: Should You Buy the Stock on the Dip?
+Zacks Investment Research | https://www.zacks.com/stock/news/3000335/reddit-plunges-36-year-to-date-should-you-buy-the-stock-on-the-dip?cid=CS-STOCKNEWSAPI-FT-analyst_blog|most_popular_stocks-3000335
+RDDT stock dips 35.7% YTD as search traffic and ad-market pressures weigh, even as user growth, AI ad tools and global expansion strengthen prospects.
+
+### 2026-09-30 | Reddit is killing RSS feeds and ending public API access because of AI bots
+TechCrunch | https://techcrunch.com/2026/09/30/reddit-is-killing-rss-feeds-ending-public-api-access-because-of-ai-bots/
+Amid a number of updates for moderators and developers announced Wednesday comes bad news for supporters of a more open web: Reddit is ending support for RSS feeds.
+
+### 2026-09-30 | Snap Jumps 6% as Fundamentals Outweigh Regulatory Pressure; Reddit Gains 4%, Meta Platforms Dips
+24/7 Wall Street | https://247wallst.com/investing/2026/09/30/snap-jumps-6-as-fundamentals-outweigh-regulatory-pressure-reddit-gains-4-meta-platforms-dips/
+Snap Inc. (NYSE:SNAP | SNAP Price Prediction) stock is jumping 6% to $5.66 Wednesday as investors weigh improving operating momentum against significant legal and regulatory pressure.
+
+### 2026-09-30 | Zefr and Reddit Partner to Give Advertisers Deeper Insights and More Precise Suitability Controls
+Business Wire | https://www.businesswire.com/news/home/20260930665050/en/Zefr-and-Reddit-Partner-to-Give-Advertisers-Deeper-Insights-and-More-Precise-Suitability-Controls/
+LOS ANGELES--(BUSINESS WIRE)--Zefr, the leading provider of AI-powered brand safety and suitability solutions for walled garden environments, today announced a partnership with Reddit to provide advertisers with advanced AI-powered content-level intelligence, insights, brand safety and suitability measurement solutions across Reddit's rapidly growing advertising platform.Reddit has become an increasingly important destination for product discovery, research, recommendations, and purchase decisio.
+
+### 2026-09-29 | GOOGL's Prospects Ride on AI Initiatives: Can It Beat RDDT and META?
+Zacks Investment Research | https://www.zacks.com/stock/news/2997715/googl-s-prospects-ride-on-ai-initiatives-can-it-beat-rddt-and-meta?cid=CS-STOCKNEWSAPI-FT-analyst_blog|quick_take-2997715
+Alphabet's accelerating AI adoption across Search, advertising, Cloud and Gemini strengthens its growth prospects as competition with META and RDDT intensifies.
+
+### 2026-09-24 | AppLovin vs. Reddit: Which Technology Stock Is a Better Buy in 2026?
+The Motley Fool | https://www.fool.com/coverage/better-buy/2026/09/24/applovin-vs-reddit-which-technology-stock-is-a-better-buy-in-2026/
+AppLovin maintains exceptionally high net margins while expanding its software platform into new e-commerce markets. Reddit has successfully scaled its community-led advertising model and is now exploring content licensing for artificial intelligence.
+
+### 2026-09-24 | Meta Rises 3% as Its Month-Long Run Extends on Muse Buzz; Reddit Nudges Higher
+24/7 Wall Street | https://247wallst.com/investing/2026/09/24/meta-rises-3-as-its-month-long-run-extends-on-muse-buzz-reddit-nudges-higher/
+Meta Platforms (NASDAQ:META | META Price Prediction) stock is extending a month-long advance Thursday as investor enthusiasm around its new Muse artificial intelligence agent continues to build. Shares of META stock are up 3% to $768.
+
+### 2026-09-22 | Reddit's Valuation Is A Compelling Opportunity: Upgrading To Strong Buy
+Seeking Alpha | https://seekingalpha.com/article/4948700-reddit-valuation-compelling-opportunity-upgrading-strong-buy
+Reddit (RDDT) is a unique, subreddit driven social media platform that cannot be easily replicated. Targeted advertising following users' explicit interests and intent within subreddits is far more valuable to advertisers and a huge competitive advantage. Concerns about AI and chatbots disrupting RDDT are unfounded given its distinctive human community-driven model.
+
+### 2026-09-21 | Reddit Scores a Key Win in Anthropic Case. Why It's Good for the Stock.
+Barrons | https://www.barrons.com/articles/reddit-stock-anthropic-case-ai-e821d5e0
+Reddit has provided enough evidence to show that Anthropic and Reddit are contractually bound by Reddit's User Agreement, a judge rules.

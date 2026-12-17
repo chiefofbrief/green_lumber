@@ -1,0 +1,13 @@
+## Filing passages
+
+Searches: AI, Power.
+
+### 10-K (filed 2026-02-19, period 2025-12-31): 3 passages, 337 words
+
+[10-K, period ended 2025-12-31 | Power | natural gas] As a result of the improved economic returns, we have focused our development activities primarily on drilling Haynesville and Bossier horizontal wells since 2015. Our Haynesville and Bossier shale acreage is located in one of the premier North American natural gas basins and has access to the growing natural gas demand in the Gulf Coast markets related to LNG exports, expansion of power generation for data centers and the petrochemical industry due to its geographic proximity. We believe we are well positioned for future growth due to the following: • Premier natural gas resource . The Haynesville and Bossier shales in our legacy area have been substantially delineated since commercial operations started in 2008 and the consistent and successful results of our first 30 wells in our Western Haynesville area indicate substantial upside to our extension of the Haynesville and Bossier shale plays.
+
+[10-K, period ended 2025-12-31 | Power | natural gas; gigawatts] As an operator, we receive reimbursements for overhead from other working interest owners, which reduces our general and administrative expenses. • Data Center Opportunity. We are partnering with NextEra Energy Resources, LLC ("NextEra") to provide natural gas for new power generation in Western Haynesville to support hyperscaler data center development with initial capacity of 2 gigawatts and potential expansion to 8 gigawatts. Business Strategy Our strategy consists of the following principal elements: • Prudently grow cash flow, production and reserves through development of our high-quality inventory of drilling locations .
+
+[10-K, period ended 2025-12-31 | AI | ai; artificial intelligence; machine learning] Cybersecurity attacks in particular are evolving and include, but are not limited to, ransomware or other malicious software, social engineering attacks, deepfakes and artificial intelligence ("AI")-enhanced phishing, attempts to gain unauthorized access to data, and other electronic security breaches that could lead to disruptions in critical systems, unauthorized release of confidential or otherwise protected information and corruption of data. Threat actors may leverage AI and machine learning, technologies to conduct more sophisticated surveillance, reconnaissance and attacks against our systems. We seek to prevent, detect and investigate cybersecurity incidents, but in some cases, we might be unaware of an incident or its magnitude and effects.
+
+### 10-Q (filed 2026-11-05, period 2026-09-30): 0 passages, 0 words
