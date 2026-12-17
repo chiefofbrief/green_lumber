@@ -141,7 +141,7 @@ Give `AI Description Pass Prompt.md` to the model with one sub-sector name. Run 
 
 #### Output
 In `output/part1_potential_ai_companies/3_description_pass/`:
-- `ai_description_picks_{subsector}.md`: one file per sub-sector, one line per kept company, as `SYMBOL:reason`, in the order of the keyword-match list.
+- `ai_description_picks_{subsector}.md`: one file per sub-sector, one line per kept company, as `SYMBOL:reason`. A company can be kept in several sub-sectors.
 
 The model's reply gives the number of companies read and kept.
 

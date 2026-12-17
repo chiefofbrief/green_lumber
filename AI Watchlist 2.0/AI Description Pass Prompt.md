@@ -2,11 +2,11 @@
 
 **AI description pass** asks one question about each company: is it positioned to meaningfully benefit from the growth of the `{SUBSECTOR}` sub-sector, based on the products and services it offers or could reasonably offer? Meaningful means the benefit could become a major driver of the company's growth.
 
-The companies come from a script that gathered every company that might belong to the sub-sector, from its industry or from words in its description. You answer the question for each company, and keep the ones where the answer is yes, each with a reason.
+The companies come from a script that gathered every company that might benefit from the sub-sector's growth, from its industry or from words in its description. You answer the question for each company, and keep the ones where the answer is yes, each with a reason.
 
 ## Inputs
 - **The sub-sector:** one of `networking`, `power`, `electrical`, `wafers`, `cooling`, `data`, `trust`, `runtime`, `processors`, `racks`, `memory`, `tools`. If none is given, ask for one before starting. It is `{SUBSECTOR}` in the rest of this prompt.
-- **`AI Sub-Sectors.md`:** describes each AI sub-sector: what it is, the companies in it, and its upside and downsides. You judge each company against its `{SUBSECTOR}` section, which you read through the **`Section Script`**.
+- **`AI Sub-Sectors.md`:** describes each AI sub-sector: what it is, the companies in it, and its upside and downsides. Its `{SUBSECTOR}` section, which you read through the **`Section Script`**, explains what the sub-sector is and what drives its growth. Its Companies list gives examples, not a boundary.
 - **`ai_keyword_match_{SUBSECTOR}.md`:** the companies to judge, one entry each, grouped by industry so similar companies sit together. Each entry is the company's description, beginning with a tag in square brackets: symbol, company name, industry, and the search terms its description matched, e.g. `[ANET | Arista Networks, Inc. | Computer Hardware | Networking equipment and protocols: networking; ethernet; switching]`. A company gathered for its industry alone is tagged `no match`. The script only gathered the companies; it did not judge them.
 
 ## Reading files
@@ -23,7 +23,7 @@ The one exception is `AI Sub-Sectors.md`, which you read through the **`Section 
 ### 1. Read the sub-sector
 Run the **`Section Script`** (at the end of this prompt) as a single inline command, with the sub-sector as the argument: `python3 - {SUBSECTOR} <<'PY'`
 
-It prints the `{SUBSECTOR}` section of `AI Sub-Sectors.md`. Read all of it closely. It is what you judge each company against.
+It prints the `{SUBSECTOR}` section of `AI Sub-Sectors.md`. Read all of it closely. Use it to judge whether each company is positioned to benefit from the sub-sector's growth. Its Companies list gives examples, not a boundary.
 
 ### 2. Start the picks file
 Run this command exactly as written, with `{SUBSECTOR}` filled in. It creates the folder if needed and `ai_description_picks_{SUBSECTOR}.md` empty, or empties one left by an earlier session:
@@ -39,11 +39,12 @@ For each company in the chunk, answer the question: is it positioned to meaningf
 When you finish a chunk, save the companies you kept from it with the **`Append Command`** (at the end of this prompt), one line each as described in the **Output** section. Then read the next chunk. If you kept none from a chunk, skip the command.
 
 ## Output
-- **`ai_description_picks_{SUBSECTOR}.md`:** one company per line, as `SYMBOL:reason`, with the symbol exactly as in its tag, each company once, in the order the companies appear in `ai_keyword_match_{SUBSECTOR}.md`. The file contains the list and nothing else.
+- **`ai_description_picks_{SUBSECTOR}.md`:** one company per line, as `SYMBOL:reason`, with the symbol exactly as in its tag, each company once. The file contains the list and nothing else.
 - **Each reason:** one or two complete sentences that stand on their own. Say what the company offers, or could reasonably offer, how that positions it to benefit from the growth of `{SUBSECTOR}`, and, where you can tell, how much that might matter to the company.
 - **In your reply:** the number of chunks you read, the number of companies in `ai_keyword_match_{SUBSECTOR}.md`, and the number you kept.
 
 ## Common mistakes to avoid
+- **Sorting companies into sub-sectors instead of asking the question.** The question is whether the company stands to benefit from this sub-sector's growth, not whether it belongs to the sub-sector. Its suppliers (equipment, materials, components, test, manufacturing, installation) can benefit too. A company can be kept in several sub-sectors; do not leave it out because it fits another one better.
 - **Judging by whether the description mentions AI.** Judge the business. Descriptions often say nothing about AI, especially for digital companies. A vertical software company whose customers' work runs inside its system holds data that models lack, even if its description never mentions AI.
 - **Relying on the description alone.** Descriptions can leave out a company's main businesses or be out of date. Check each company against what you know about it.
 - **Misjudging "meaningfully".** Judge it by whether the company has the capabilities to make the benefit that large. If you can't tell, keep it.
@@ -111,4 +112,4 @@ SYMBOL:reason
 SYMBOL:reason
 EOF
 ```
-Run it as a single inline command, with `{SUBSECTOR}` filled in and the example lines replaced by one `SYMBOL:reason` line for each company you kept from the chunk, in the order they appear. Keep `<<'EOF'` and the closing `EOF` exactly as shown. This command only adds lines to the end of the picks file; it is not a way to read files.
+Run it as a single inline command, with `{SUBSECTOR}` filled in and the example lines replaced by one `SYMBOL:reason` line for each company you kept from the chunk. Keep `<<'EOF'` and the closing `EOF` exactly as shown. This command only adds lines to the end of the picks file; it is not a way to read files.
