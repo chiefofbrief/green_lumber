@@ -28,6 +28,7 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 - A Markdown file in `.claude/rules/` holds standing instructions for every Claude Code session in the repository. Without a `paths:` setting at its top (an "unscoped rule"), it is loaded like `CLAUDE.md` and, per Claude Code's docs, reloaded from disk after every compaction, so it survives where a prompt's own text gets summarized away.
 - First use: `.claude/rules/compaction.md` tells any session following a prompt file to reread that prompt and its documents after compaction. In the read retest the session did exactly that. The same rule is also in each prompt, so which one triggered it is not known.
 - Not yet confirmed: that it reloads in the user's own sessions (the test ran as a subagent), and what else it suits. Try other standing rules in a later session.
+- In the step 6 run, four agents compacted. Only one reread before doing anything else; the other three wrote or read a little first, then reread everything and corrected their reads. The rule is followed, but not strictly in order.
 
 ## Orchestrator sessions
 - The harness gives the orchestrator session's starting message to every agent it starts, even general-purpose ones. In the step 3 run, the agents saw company names from that message.
@@ -37,7 +38,7 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 First, look at how many confirmed AI companies there are. That decides how strict growth needs to be.
 1. **Growth:** one read covering growth now and ahead, with a filter for strong growth ahead, driven by AI. How strict the filter is, and how the step is built, are decided after seeing how many confirmed AI companies there are.
    - Input, to decide first: the growth step's sources script builds one file per company from `confirmed_ai_companies.csv`, and writes its batches. Open: what goes in it. The current growth figures and the AI role read (as context) at least; possibly more filing searches, and the news in full or with more added.
-2. **Watchlist:** the companies that pass growth. Price and financials do not decide entry.
+2. **Watchlist:** the companies that pass growth. Price and financials do not decide entry. Some companies have pending acquisitions; check for these before adding a company.
 3. **Prioritization:** does the growth justify the financials and the price right now? Sets the deep-dive order.
 4. **Deep dive:** the full analysis.
 

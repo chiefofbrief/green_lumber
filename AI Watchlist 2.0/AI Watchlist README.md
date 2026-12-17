@@ -239,6 +239,7 @@ The source file puts the first three together under a header with the symbol and
 - Companies without SEC filings, often foreign, get only their description, FMP revenue figures and news.
 - The news covers 13 weeks and excerpts only, and FMP covers small companies far less than large ones.
 - The revenue breakdown depends on how each company tags its filings, so it can be incomplete.
+- News can include articles about a different company with a similar name, and FMP's figures can belong to the wrong company or disagree with the filings.
 
 #### Output
 In `output/part2_confirmed_ai_companies/5_ai_role_sources/`:
