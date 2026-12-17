@@ -1,0 +1,15 @@
+# CLS: Celestica Inc.
+
+## What it does in AI today
+
+Celestica designs and builds AI data center hardware for hyperscalers, AI labs and chip companies, which places it in Racks and servers (as both a contract manufacturer and a design partner) and in Networking (data center switches). Its Connectivity and Cloud Solutions (CCS) segment makes networking switches, optical systems, racks, servers and storage "used primarily by cloud-based and other service providers (including AI service providers)," and its customers include hyperscalers and "frontier AI lab companies" (Q3 2026 10-Q). Through its Hardware Platform Solutions offering it designs white-box and rack-scale systems, and it has a collaboration with AMD on Helios, a rack-scale AI platform. News reports ten 1.6T switch programs, continuing 800G programs, a role in Broadcom's switching ecosystem, and an OpenAI rack program ramping in the second half of 2027.
+
+CCS revenue was $9.2 billion in 2025 (74% of revenue, +42%), and $4.9 billion in Q3 2026 (84%, +102%). Within it, Compute and Storage revenue rose 242% in Q3 2026 on "hyperscaler AI compute volumes," and Networking rose on hyperscaler switch programs. News reports management raised 2026 revenue guidance to about $21 billion and set a 2027 outlook of $40 billion revenue and $21.50 adjusted EPS, citing awarded programs. Capital spending rose to $201 million in 2025 for AI/ML capacity in Thailand, Malaysia and the U.S., with 2026 spending aligned to customers' multi-year capacity roadmaps. The 10-K warns that revenue depends on a few customers and that power, water, component and funding constraints could delay or cancel programs; news notes contracts are not take-or-pay.
+
+## Its other businesses
+
+Celestica's Advanced Technology Solutions segment serves aerospace and defense, industrial, HealthTech and capital equipment OEMs. It was $3.2 billion in 2025 (26%, +1%) and grew 23% in Q3 2026, led by semiconductor capital equipment. Total revenue was $12.4 billion in 2025, up 28%, and $5.8 billion in Q3 2026, up 83%. The company shows core competencies in system-level hardware design, new product introduction, complex system integration and testing, supply chain management and global manufacturing, and it has moved from pure contract manufacturing toward joint design with customers, which news credits for raising margins.
+
+## What it is well positioned to do in AI
+
+Celestica's design role in hyperscaler switches and AI compute, its awarded rack programs with AMD and an AI lab, and its expanding factories position it to keep supplying higher-speed switches (1.6T and beyond) and rack-scale AI systems as clusters grow, including custom-accelerator racks for hyperscalers. Its switch and optical systems work gives it a basis to gain from scale-out and possibly scale-up Ethernet networking. Its semiconductor equipment work ties it modestly to wafer capacity. The guidance rests on a small number of customers and on AI lab funding, which news flags as a risk to at least one program, and the sources describe price competition from ODMs.

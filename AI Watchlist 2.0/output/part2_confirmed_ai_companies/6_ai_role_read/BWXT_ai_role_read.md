@@ -1,0 +1,13 @@
+# BWXT: BWX Technologies, Inc.
+
+## What it does in AI today
+
+BWX Technologies' link to AI runs through nuclear power, which falls in the Power sub-sector as one of the other sources beyond gas. The filings show no direct AI business: the 10-K mentions AI only as a cybersecurity, intellectual property and competitive risk, and the 10-Q search found no AI passages. The AI tie appears in news. An October 2026 analysis names data center nuclear fuel partnerships among its growth drivers, and a December 2026 analysis describes "AI-linked fuel" and new TRISO fuel customers (Antares and Natura) as positives, alongside naval work and Army microreactors. Other articles in the period place it in the trade around hyperscalers signing long-term nuclear contracts, such as Google and Amazon backing about 1.2 GW of uprates at existing plants; these articles do not show BWXT as a party to those deals. No revenue figure, contract or guidance tying its business to data centers or AI was found in the sources, so the size of this link cannot be stated from them.
+
+## Its other businesses
+
+Its core is naval nuclear work for the U.S. government. Revenue was $3.2 billion in 2025 (+18%) and $953 million in Q3 2026 (+10%). Government Operations was $2.35 billion in 2025 (73%), led by the Nuclear Component Program at $1.8 billion, the reactors and fuel for the Naval Nuclear Propulsion Program, plus uranium and nuclear services at $407 million (+42%). Commercial Operations grew fastest, to $853 million in 2025 (+63%) and $900 million in the first nine months of 2026 (+62%), split between nuclear manufacturing (steam generators, fuel, reactor components) and nuclear services and engineering. Its hard-to-replicate assets are its role as the sole-source maker of naval reactors (background knowledge), licensed facilities to handle high-enriched uranium, nuclear fuel fabrication know-how including TRISO fuel, and reactor design and licensing experience.
+
+## What it is well positioned to do in AI
+
+If nuclear power is used for data centers, its fuel fabrication, reactor components and reactor design work would put it among the suppliers to that buildout in the Power sub-sector, for example supplying TRISO fuel and components to small modular and microreactor developers. The sub-sectors file notes that nuclear is not a five-year solution and new reactor designs are not proven at scale, so any data center demand for its products is likely further out than for gas. The sources show interest and new fuel customers but no contracted data center revenue, so this position rests on its nuclear capabilities rather than on current AI business.

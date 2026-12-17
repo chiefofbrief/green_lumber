@@ -1,0 +1,15 @@
+# MA: Mastercard Incorporated
+
+## What it does in AI today
+
+Mastercard takes part in AI in two ways. As a payment network building for AI agents (the Tools and Trust sub-sectors), it launched Mastercard Agent Pay in 2025, "a new framework designed to enable secure, scalable and trusted payments in agentic commerce," built on its tokenization (including Agentic Tokens) and dispute management; all US cardholders were enabled in 2025, with a global launch scheduled for early 2026 (10-K). In September 2026 it added trust and intelligence services that combine identity, intent, behavioral and fraud signals to help issuers and merchants authorize AI-initiated transactions, and helped Danske Bank complete an agent-made purchase (news). News also reports a broad strategic partnership with OpenAI covering Agent Pay, "joint services growth and AI transformation" (October 2026), a Tencent partnership, a Debia partnership, an investment in AI shopping startup Firmly, and a reseller deal for Rezolve Ai.
+
+As a holder and user of proprietary transaction data (the Data sub-sector), it builds AI products from its "unique and proprietary data sets": fraud and security solutions that combine proprietary data with AI and cyber risk capabilities, AI personalization, advanced analytics and AI models, consulting including "agentic solutions," and AI-powered B2B analytics (10-K, news). It invests in "data cleansing, structuring and modeling" so data can be used in AI at scale, and holds AI patents (10-K). News cites the Recorded Future acquisition as part of an AI fraud "arms race." These sit largely in Value-Added Services and Solutions, which grew 23% to $13.3 billion in 2025 and 19% in the quarter to September 30, 2026; AI revenue is not separated in the sources. Management describes AI, security and agentic commerce as growth drivers for services (news, November 2026).
+
+## Its other businesses
+
+The Payment Network ($19.5 billion in 2025, up 12%; up 11% in the 2026 quarter) earns fees for authorizing, clearing and settling card transactions worldwide under the Mastercard, Maestro and Cirrus brands, including cross-border fees. Total revenue was $32.8 billion in 2025, up 16%. Its hard-to-replicate assets are a global acceptance network linking issuers, acquirers and merchants, its franchise rules and settlement guarantee, a globally trusted brand, tokenization and authentication infrastructure, and transaction data across billions of payments.
+
+## What it is well positioned to do in AI
+
+Mastercard is positioned to be a default payment rail for AI agents, since Agent Pay already runs on its acceptance network, its OpenAI partnership places it inside a leading AI assistant, and its token and authentication tools address the identity and fraud questions agent payments raise. Its proprietary data supports selling fraud, identity and analytics services for agent transactions, a Trust role. How much new revenue agentic commerce adds is uncertain: competitors such as Visa are building similar systems, and protocols are unsettled.

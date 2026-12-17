@@ -1,0 +1,13 @@
+# BZ: Kanzhun Limited
+
+## What it does in AI today
+
+Kanzhun runs BOSS Zhipin, a large Chinese online recruitment platform, and builds its own AI on the hiring data the platform generates, which makes it a Data holder applying AI in its own product rather than a supplier to the AI sub-sectors. Its core is a matching engine that turns behavioral signals from daily interactions (job and candidate views, chats, mutual consent, interview feedback) into recommendations, using deep learning, NLP, third-party foundation models and Nanbeige, its own large language model trained for hiring, launched in 2024 (20-F, 2025). Nanbeige powers search, recommendation and AI-assisted chat and interviews, and briefly ranked first among Hugging Face's trending text models in February 2026. Job seekers get free AI tools (job-search assistant, interview coaching, resume polishing) and paid ones such as AI interview training; AI features are being built into enterprise products in various stages of testing, and it uses AI and machine learning for fraud and risk detection. It is exploring AI-enabled "closed-loop" hiring with success-based pricing. AI revenue and spending are not disclosed in the sources; Seeking Alpha credits AI upselling and higher enterprise pay rates for 14.1% revenue growth and 260 basis points of margin expansion in Q2 2026. The 20-F says Nanbeige may not generate revenue directly, and that AI could cut some hiring demand and bring rival AI job-search agents.
+
+## Its other businesses
+
+Kanzhun has essentially one business: online recruitment services to enterprises, RMB 8.19 billion in 2025 (99% of revenue, +13%); total revenue was RMB 8.27 billion (+12%), after +24% in 2024. Paid enterprise customers rose to 6.8 million in 2025 from 6.1 million. Blue-collar workers now account for over 35% of revenue (per Seeking Alpha). Its strengths are a large two-sided network of job seekers and employers across professional, skilled-worker and college roles, a direct-chat model that generates rich interaction data, and net cash near 40% of its market value.
+
+## What it is well positioned to do in AI
+
+Its proprietary hiring interaction data and own hiring-trained model put further AI recruitment products within reach: agent-style screening and interviewing for employers, and outcome-based pricing that charges for completed hires, which the closed-loop work is already testing. Its scale in blue-collar hiring gives it data that general-purpose models lack. Its reach is limited to recruitment, largely in China, and the sources give no figures showing AI monetization at scale.

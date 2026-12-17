@@ -1,0 +1,13 @@
+# PRYMY: Prysmian S.p.A.
+
+## What it does in AI today
+
+The sources show one direct AI tie: on 2026-09-18 Reuters reported that Prysmian partnered with Rio Tinto to supply electrical cables made with low-carbon aluminum for an Amazon data center in Ohio. Beyond that, the evidence comes from its profile, since no SEC filings were found in the last two years and no revenue breakdown was available. Its profile describes products that serve several AI sub-sectors: power distribution cables and grid connection cables through its Energy segment (Electrical equipment), high and extra-high voltage land and submarine transmission cables that carry power from plants through the grid (Power delivery), and optical fiber, optical cables and connectivity products through its Telecom segment (Networking, mainly links beyond the rack and between data centers). The sources give no figures for data center sales, AI-related orders or management's AI plans. From background knowledge, Prysmian bought Encore Wire, a large U.S. maker of building wire used in data center construction, in 2024 (background knowledge). The sources show no AI it builds or runs itself.
+
+## Its other businesses
+
+Per its profile, Prysmian is a global maker of cables and accessories for energy and telecom, in three businesses. Projects designs, makes and installs high and extra-high voltage cable systems, including submarine interconnections between countries and offshore wind farm connections, plus umbilical cables for oil wells. Energy sells power distribution and overhead line products to traders and installers and industrial cables for oil and gas, nuclear, mining, rail, marine, renewables and other uses, with asset monitoring. Telecom makes optical fiber, optical and copper cables and connectivity. Revenue size and growth by business were not found in the sources. Its capabilities are cable manufacturing at global scale, submarine cable installation capability, and a long history (founded 1879) supplying utilities and telecom operators.
+
+## What it is well positioned to do in AI
+
+Prysmian's profile and the Amazon project suggest it can supply cabling throughout the data center build: power cables inside sites, grid connection and transmission cables that utilities need to bring power to them, and optical fiber for links between racks and between data centers. Transmission cable work could gain as grids are expanded for data center load, and fiber demand rises with scale-out and scale-across networking. The sources give no measure of how much of its business comes from data centers or how fast it is growing, so the size of these positions is uncertain.

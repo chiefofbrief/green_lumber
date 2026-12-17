@@ -1,0 +1,13 @@
+# OKE: ONEOK, Inc.
+
+## What it does in AI today
+
+ONEOK's link to AI is natural gas transport and storage that can serve power generation for data centers, the Power sub-sector, but the sources show it as an expected source of demand rather than signed business. The 2025 10-K says its Natural Gas Pipelines segment delivers gas to utilities, electric generators and industrial users through intrastate systems in Oklahoma, Texas, Louisiana and Kansas and interstate pipelines including Northern Border and Matterhorn, and that "growing demand from data centers and continued demand from local distribution companies, electric-generation facilities and large industrial companies" position it for capital projects and low-cost expansions. No data center customer, contract, project or volume was found in the sources, and the September 2026 10-Q matched no searches. News is analyst commentary: Seeking Alpha (2026-12-16) says natural gas and NGL operations generated 68% of adjusted EBITDA in Q3 2026 and positions ONEOK to benefit from data center gas demand, alongside its pending acquisition of Brazos Midstream. Internally, the only AI reference is that AI use is governed by its end-user computing policy.
+
+## Its other businesses
+
+ONEOK is a large U.S. midstream company whose revenue, $33.6 billion in 2025 (+55%) and $34.1 billion in the nine months to September 2026 (+39%), is mostly commodity sales that move with prices and acquisitions. Natural Gas Liquids ($16.0 billion in 2025) gathers, fractionates, stores and moves NGLs across the Mid-Continent, Rockies and Permian. Refined Products and Crude Oil ($13.0 billion, +192%) grew through acquisitions, including Magellan Midstream in 2023 (background knowledge). Natural Gas Gathering and Processing ($7.7 billion) runs about 17,500 miles of gathering lines and processing plants, and the wholly owned interstate gas pipelines are the smallest segment ($1.8 billion), with about 1,500 miles of interstate and 5,100 miles of intrastate transmission plus storage. Its strengths are integrated gas and NGL networks linking major supply basins to demand centers and export markets.
+
+## What it is well positioned to do in AI
+
+Its intrastate pipelines and storage in Oklahoma and Texas, and interstate links to Canadian and Permian supply, give ONEOK the means to supply gas to power plants serving data centers through the low-cost expansions management describes. Its gas transmission business is small within the company, however, and the sources show no data center project, so the size and timing of any AI-related contribution are not established by the evidence.

@@ -1,0 +1,15 @@
+# AGYS: Agilysys, Inc.
+
+## What it does in AI today
+
+Agilysys builds AI into its own hospitality software rather than supplying the AI sub-sectors. Its FY2026 10-K (year to March 2026) says the platform "increasingly" incorporates data and AI capabilities that apply analytics, machine learning and automation to operational and guest data, to help hotels, resorts and food-service operators understand guest preferences, optimize pricing and inventory, improve labor efficiency and raise revenue. It names AI and machine learning features for guest analytics, demand forecasting and automated workflows, and one specific product: the IG PanOptic kiosk, which uses computer vision and proprietary machine learning to recognize every item on a food tray and fill the cart. It integrates third-party models, including large language models, rather than describing models of its own, and also uses AI for internal productivity.
+
+The sources give no AI revenue, AI investment figures or AI guidance. The 10-K treats AI mostly as a risk: competitors using AI to build cheaper alternatives or to disrupt subscription models, AI tools that bypass application workflows, and rising AI costs that it must pass on through pricing. The latest 10-Q (quarter to September 2026) matched no AI passages, and no AI news was found in the last 13 weeks.
+
+## Its other businesses
+
+Agilysys is a vertical software company for hospitality, with revenue of $319 million in FY2026, up 16%. Subscription and maintenance was $206 million (64%, up 21%), professional services $72 million (23%, up 12%) and product sales $41 million (13%, flat); the September 2026 quarter grew 18%, with subscription and maintenance up 22%. Its products run core hotel and venue operations: property management systems (LMS, Versa, the cloud-native Stay), the InfoGenesis point-of-sale and kiosks, inventory and procurement (Eatec, Stratton Warren), and add-ons for spa, golf, sales and catering, reservations, loyalty and its own payment gateway, Agilysys Pay. Because property, point-of-sale and procurement work runs inside these systems, it holds operational and guest data on stays, orders, spending and inventory across its customers.
+
+## What it is well positioned to do in AI
+
+As a vertical software company whose systems run hotel and venue operations, Agilysys holds the kind of structured, task-specific data the Data sub-sector describes, and it is already applying machine learning to pricing, demand forecasting, guest personalization and self-service. That puts it in reach of selling more AI features, such as revenue optimization, labor scheduling and guest-service automation, to its existing customers, with subscription revenue as the channel. Its systems of record could also become places that hospitality agents call to book, order or pay, which is the Tools sub-sector, though the sources show no APIs or protocols aimed at agents. The evidence for either is thin: no AI revenue or adoption figures were found, it relies on third-party models, and its own filing flags AI tools bypassing application workflows as a threat.

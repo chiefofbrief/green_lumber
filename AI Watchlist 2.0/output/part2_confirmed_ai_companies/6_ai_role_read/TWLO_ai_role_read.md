@@ -1,0 +1,15 @@
+# TWLO: Twilio Inc.
+
+## What it does in AI today
+
+Twilio supplies the communications channels that AI agents use to talk to people, which makes it a Tools-layer access point: voice, messaging and email APIs that agents call to reach customers. Its voice software integrates with AI virtual agents and offers speech-to-text, text-to-speech and media streams; Conversation Relay lets customers plug in the large language model of their choice, and in November 2026 it added voice AI capabilities to Conversation Relay and Agent Connect for running natural-sounding voice agents at scale. By the Q3 2026 10-Q it describes itself as "the infrastructure for customer engagement in the AI era," combining "communications, memory, and AI orchestration with identity, governance, and observability" for conversations with "every channel and participant — human or AI." In November 2025 it bought Stytch, an identity platform for AI agents, for $104.1 million in cash, adding a Trust (identity) component. Its Segment customer data platform uses predictive and generative AI to build audiences and personalize messages, and it partners with AI-native startups building voice and consumer agents on its platform.
+
+No AI revenue figure was found in the filings. News on the Q3 2026 results (revenue up 20%) cites accelerating Voice AI adoption, a raised 2026 outlook and management's view that consumer AI agents need its infrastructure; fund letters say its voice platform has been recognized as a backbone for agentic voice agents and that its shares rallied on a link to Meta's Muse AI agent. Its usage-based pricing means agent traffic shows up directly as message and minute volume. The 10-Q notes rising AI computing costs and that AI agents on its platform could enable fraud at greater scale.
+
+## Its other businesses
+
+Revenue was $5,067 million in 2025, up 14%: messaging $2,878 million (57%), up 18%; voice $616 million (12%), up 13%; email $523 million, up 7%; other communications $747 million; Segment $303 million, up 2%. Revenue for Q3 2026 was $1,560 million, up 20%; a news article puts Q2 2026 organic growth at 17%. Its strengths are global carrier connections and messaging and voice reach, a developer-first API platform with a large self-service and ISV customer base, and compliance and anti-fraud tooling for regulated communications.
+
+## What it is well positioned to do in AI
+
+Twilio is positioned to collect usage fees as agents take over customer calls and messages: every voice agent that answers a phone or texts a customer needs a carrier connection, numbering, compliance and media streaming, which it already runs at scale with model-agnostic integration. Stytch and its identity, governance and observability framing give it a route to verify and control which agents may communicate on a business's behalf, and Segment's customer profiles can supply context to those agents. The 10-Q risks, and a Jefferies note, flag that hyperscalers and personal AI assistants could compete for or bypass this layer, so the durability of its share of agent traffic is uncertain.

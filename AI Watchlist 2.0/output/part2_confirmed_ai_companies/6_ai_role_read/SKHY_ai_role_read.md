@@ -1,0 +1,15 @@
+# SKHY: SK hynix Inc.
+
+## What it does in AI today
+
+SK hynix makes memory in all three tiers that AI uses: HBM next to the accelerator, DRAM for server main memory, and NAND flash for SSDs. The sources have no SEC filings and no revenue breakdown, so this read rests on the company profile, news from the last 13 weeks and background knowledge. News repeatedly describes it as the leading or dominant HBM maker and a primary HBM supplier to Nvidia; a Seeking Alpha piece says its HBM business is "uniquely leveraged" to Nvidia. HBM4 shipments are ramping, with production yields reported above management's expectations (December 2026). Its conventional DRAM is also tight: one article reports server DDR5 shipments up more than 40% sequentially and DRAM shipments projected to grow 25% sequentially in Q4 2026.
+
+The figures come from news, not filings. Q3 2026 revenue reportedly grew 328% year on year with an operating margin near 80%; Q2 2026 revenue grew 257% with a 76% margin, and the company held about 98.7 trillion won of net cash. News says it is moving customers onto long-term supply agreements and structured pricing to give it more visibility, is expanding capacity, and plans about 100 trillion won of capital returns. Management reportedly expects the memory upcycle to last through 2030, and one analyst expects 2027 HBM contract prices to rise by 44% to 121%. Risks raised in the news include Chinese memory competition, a delayed export licence for equipment at its China NAND fab, concentration on Nvidia, and the memory cycle. The sources show no AI models or software of its own.
+
+## Its other businesses
+
+The profile lists DRAM and NAND for mobile phones, PCs, consumer electronics and automotive, plus multi-chip packages and CMOS image sensors; the sources give no split of revenue among them. Its NAND and enterprise SSD business includes Solidigm, the former Intel NAND unit (background knowledge); news notes it dropped a review of a Solidigm IPO in October 2026. The capabilities these show are large-scale DRAM and NAND fabrication, the process and packaging know-how to stack and yield HBM ahead of rivals (news compares it favourably with Micron and Samsung), long qualification relationships with accelerator makers, and a very strong balance sheet for funding capacity. Founded in 1949, it is part of the SK Group (background knowledge).
+
+## What it is well positioned to do in AI
+
+As the leading HBM supplier, SK hynix is positioned to gain from each new generation of accelerators, since every one needs HBM beside it, and from rising HBM content per chip. Its early HBM4 ramp and reported yields support keeping that lead through the next product cycle. Because it also makes server DRAM and enterprise SSDs, it gains when agents' long contexts push data into the slower, cheaper tiers. Long-term agreements and its net cash give it room to add capacity and to absorb a downturn better than in past cycles. The main limits in the sources are its dependence on Nvidia, new HBM supply from Samsung and Micron, Chinese competition, and the cyclicality of memory prices.

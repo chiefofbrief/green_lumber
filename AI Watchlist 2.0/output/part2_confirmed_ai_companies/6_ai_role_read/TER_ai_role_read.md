@@ -1,0 +1,15 @@
+# TER: Teradyne, Inc.
+
+## What it does in AI today
+
+Teradyne makes automated test equipment that checks AI chips, memory and data center hardware, so it supplies equipment to the processors, memory, and wafers and advanced packaging sub-sectors. UltraFLEXplus testers are used for complex compute chips, including AI/ML ASICs for vertically integrated (hyperscaler) customers. Magnum testers cover DRAM, flash and HBM, and it gained share in HBM and DRAM final test in 2025. System-level testers and the new Titan HP, with burn-in, handle AI data center devices, and its Product Test group tests boards, optical parts and high-speed interconnects. In April 2026 it formed MultiLane Test Products (75% owned, $158M) to test the high-speed links in AI data centers. It also launched Iris 100 for microLED optical interconnects and Magnum E2 for next-generation memory, and it is collaborating with FormFactor on silicon photonics, advanced packaging and HBM test.
+
+AI now drives most of its business. The 10-K says AI demand produced the majority of revenue in the second half of 2025, and management said AI was more than 60% of revenue in Q3 2026. In that quarter revenue rose 70% to $1,306M. Semiconductor Test rose 77% to $1,072M, its third straight quarter above $1B, with record memory revenue of $301M, and Product Test rose 56% on AI build-outs. Over nine months Semiconductor Test doubled (+101%). News reports the backlog is headed for a record at year-end, with customer plans for 2027 unchanged, and Jefferies sees a possible $2B Nvidia revenue stream by 2029. Its five largest customers were 44% of 2025 revenue.
+
+## Its other businesses
+
+Revenue was $3.19B in 2025 (+13%): Semiconductor Test $2.52B (79%, +19%), which also serves automotive, industrial, mobile and analog chips; Product Test $358M (11%), covering defense and aerospace instruments, board test and LitePoint wireless test; and Robotics $308M (10%, −16%), Universal Robots cobots and MiR mobile robots, which grew 28% in Q3 2026. Its capabilities are decades of test platforms installed at IDMs, foundries, fabless firms and OSATs, broad memory and compute test know-how, and a large robotics brand. News reports Nvidia singled out Universal Robots in its physical AI work, and the company has partnerships with Sereact and Inbolt and invested in Bright Machines.
+
+## What it is well positioned to do in AI
+
+Teradyne is positioned to gain as AI chips grow more complex and more numerous, since each accelerator, HBM stack and advanced package needs more test time. Its HBM share gains and record memory revenue tie it to the memory buildout, and hyperscalers' custom ASIC programs, along with moves to use two test vendors, give it a way to win share in compute test, where news says Advantest leads. MultiLane and its optical test products extend it into testing networking and silicon photonics as optical links grow. Robotics gives it a longer-term, less certain position in physical AI. Customer concentration and dependence on chip and memory capex cycles are the main limits.

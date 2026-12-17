@@ -1,0 +1,15 @@
+# LYFT: Lyft, Inc.
+
+## What it does in AI today
+
+Lyft does not supply the AI sub-sectors; its AI is the machine learning that runs its own ride-hailing marketplace. The 2025 10-K describes a "proprietary data-driven technology platform" that analyzes the full ride lifecycle (when drivers go online, ride requests, matching, routing and post-ride feedback) and uses machine learning trained on "many years of historical data" to balance supply and demand, set prices and optimize the marketplace. Machine learning also powers safety features such as Smart Trip Check-in, which monitors GPS trajectory, speed and stops to flag unusual rides. The 10-Q for September 2026 says Lyft is "making investments in expanding our AI and agentic capabilities" across its platform and internal work, including generative AI, and that it uses third-party AI models hosted by itself or others. The sources give no figure for AI spending or AI revenue.
+
+Its other AI exposure is autonomous vehicles, where it acts as a network and fleet operator rather than a developer: its profile lists access to autonomous vehicles, and in October 2026 Business Insider reported Lyft opened an 80,000-square-foot depot outside Nashville to charge and repair self-driving cars, which it says serve Waymo (background knowledge for the partner beyond the article's headline). News coverage frames AVs from Waymo and Tesla as both a threat and an opportunity for ride-hailing networks. The 10-Q also warns that AI assistants could disintermediate its relationship with riders.
+
+## Its other businesses
+
+Lyft's business is a ride-hailing marketplace in the US and Canada, plus bikes and scooters, Lyft Rentals, the Express Drive driver rental program, enterprise and concierge transport, Lyft Pink subscriptions and the nascent Lyft Ads platform; it has expanded outside the US (background knowledge: through the 2025 purchase of FreeNow in Europe). Revenue was $5.90 billion in 2025 (+10%) and $5.32 billion in the nine months to September 2026 (+13%); the sources give no split by service. Its capabilities are a two-sided network of riders and drivers, years of trip and marketplace data, real-time matching and pricing technology, and fleet operations for bikes and, now, AV depots.
+
+## What it is well positioned to do in AI
+
+Its rider demand network and marketplace software position it to act as a distribution and fleet-operations partner for autonomous vehicle developers, as the Nashville depot shows, though how much of the AV economics it keeps is not shown in the sources. Its trip and marketplace data give it a basis, as a platform holding proprietary data, to keep improving pricing, matching and safety models and to add agentic features, but the sources show this as internal use rather than a product sold to others. Making its booking available to outside AI assistants is a plausible Tools role, yet the sources show none, and the 10-Q treats such assistants as a disintermediation risk. The evidence gives no basis for a role in the physical sub-sectors.

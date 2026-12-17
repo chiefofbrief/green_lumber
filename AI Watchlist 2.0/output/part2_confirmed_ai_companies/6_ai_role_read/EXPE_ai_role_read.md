@@ -1,0 +1,15 @@
+# EXPE: Expedia Group, Inc.
+
+## What it does in AI today
+
+Expedia uses AI across its own travel platform and has begun supplying travel inventory to outside AI agents. Its 10-K for 2025 says it built AI into its products, into developer productivity and into customer service, where it invested heavily in contact-center and self-service technology. The 10-Q for the quarter to September 2026 says it is integrating AI into traveler experiences, customer service and internal processes to improve conversion, personalization and efficiency, and that it collaborates "with leading AI platforms". In the nine months to September 2026 it acquired an AI trip-planning company for its consumer segment, as part of $676 million of acquisitions. In October 2026 it launched more than 30 AI-powered features across Expedia, Hotels.com and Vrbo covering planning, booking, payment and support, and AUTONOMOUS ONBOARDING, which lets properties join its marketplace from their existing connectivity software in under 24 hours. News describes a partnership with Meta's Muse agent that keeps Expedia involved in transactions the agent makes, in contrast to Booking Holdings' response. The sources give no figures for AI spending or AI revenue.
+
+Its filings also treat AI as a major threat. The 10-K warns that companies offering AI agents and AI search could take market share, lower direct bookings and raise marketing costs if consumers shift to platforms where it lacks a presence. It calls this the "agentic" revolution. Travel stocks, including Expedia, fell 7% when Muse launched in September 2026.
+
+## Its other businesses
+
+Expedia runs consumer travel brands (Expedia, Hotels.com, Vrbo and others), a B2B business that powers travel for about 75,000 partners such as airlines, banks and corporate travel firms, and the Trivago metasearch site. Revenue was $14.7 billion in 2025, up 8%, and $12.7 billion in the nine months to September 2026, up 13%. Lodging is about 80% of revenue. B2B (35%) grew 24% in the nine months, while consumer (62%) grew 7%. Its strengths are a large global supply of hotels and rentals with direct supplier connections, a single technology platform, loyalty programs, and a B2B distribution network.
+
+## What it is well positioned to do in AI
+
+Expedia's global lodging supply and its B2B business, which already supplies travel inventory and booking to other companies, give it a basis to be the travel booking tool outside agents call in the Tools sub-sector. Its Muse partnership and its collaboration with AI platforms are early evidence of this. AUTONOMOUS ONBOARDING widens the supply it can offer. Its booking and pricing data support its own AI planning and service tools, and its AI customer service, which it says already speeds up issue resolution. If agents gain the direct relationship with travelers, its consumer brands could lose traffic and pricing power. Expedia's position therefore depends on agents choosing to book through its supply rather than going direct to hotels.

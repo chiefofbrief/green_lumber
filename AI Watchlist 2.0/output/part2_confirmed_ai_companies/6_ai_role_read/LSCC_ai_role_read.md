@@ -1,0 +1,15 @@
+# LSCC: Lattice Semiconductor Corporation
+
+## What it does in AI today
+
+Lattice sells small and mid-range low-power FPGAs, and since July 2026 server firmware, into AI servers and edge AI devices. In the data center its FPGAs act as companion chips that handle control, board management, bridging and hardware security in general-purpose and AI servers and networking gear, a supporting role in the Racks and servers and Processors sub-sectors rather than compute. The Compute and Communications end market grew 132% year on year in the quarter to October 2026 "primarily due to stronger demand in data center applications, including general-purpose and AI-specific servers." In July 2026 Lattice bought AMI for about $1.6 billion; AMI supplies silicon-neutral platform firmware and manageability for cloud and AI servers to hyperscalers, OEMs and ODMs, and contributed $39 million in its first partial quarter. Total quarterly revenue rose 118% to $291 million, with FPGAs up 89%. Lattice does not report AI as a separate market but expects AI-related revenue to grow "over the next few years" on a growing pipeline of AI design wins. News reports say management targets at least 60% revenue growth in 2027 and that FPGA content is rising toward three to four per server. Recent launches tie it to data center security: the Sentry 5.0 post-quantum platform firmware resilience stack, an Open Compute Project workstream for a secure control and management plane, and a collaboration with Arm on AI server platforms.
+
+At the edge, its FPGAs run "far-edge" AI models next to sensors in robots, factories, cars and PCs, supported by its sensAI stack and Glance by Mirametrix software. The 10-Q also mentions AI-assisted tools it offers for chip design workflows.
+
+## Its other businesses
+
+Before the AMI deal Lattice was a roughly $0.5 billion FPGA company ($523 million in fiscal 2025, up 3% after a 31% fall). Its Industrial and Embedded end market, covering factory automation, robotics, automotive, aerospace and consumer devices, grew 35% year on year in the latest quarter as customer destocking ended. It also licenses IP and sells legacy video connectivity chips. Its strengths are low-power, small-form-factor programmable logic on platform-based designs (Nexus 2, Avant), hardware security including what it calls the first CNSA 2.0-compliant post-quantum control FPGAs, design software, and distribution through distributors to a broad OEM base.
+
+## What it is well positioned to do in AI
+
+Lattice is placed to gain FPGA content per AI server as server counts grow, and the AMI firmware lets it sell a combined hardware-and-firmware control and security package to hyperscalers and server makers, a role the OCP workstream and Arm collaboration support. Its post-quantum root-of-trust products give it a niche in hardware-level security for AI infrastructure. At the edge, its low-power FPGAs already sit next to sensors in robots, vehicles and factories, which gives it a base in physical AI as those markets grow. Its role remains a supporting component rather than compute, and it depends on AI server spending, as its filings note.

@@ -1,0 +1,15 @@
+# AEIS: Advanced Energy Industries, Inc.
+
+## What it does in AI today
+
+Advanced Energy supplies AI in two ways. First, it makes power conversion products for AI servers and racks, which fits Racks and servers and the in-rack power conversion side of Electrical equipment. Its AC-DC and DC-DC products are designed into data center server and storage systems and into hyperscalers' custom server racks and power shelves. Data Center Computing revenue more than doubled in 2025, up 107% to $587 million (33% of revenue), which the 10-K attributes to "growing hyperscale investments in new, AI-driven platforms" and earlier design wins; it grew another 49% to $256 million in Q3 2026 (37% of revenue) and 57% over nine months. In October 2026 it launched OCP-compliant 3,200 W and 3,600 W power supplies and a single-whip input option for its 33 kW ORv3 high-power rack power shelf, aimed at denser AI racks. Management says demand for high-end AI power is growing faster than the traditional server power market and expects it to continue.
+
+Second, it supplies plasma, high-voltage and system power to semiconductor equipment makers, which fits Wafers and advanced packaging and memory equipment. Semiconductor Equipment revenue was $840 million in 2025 (47%, +6%) and rose 64% in Q3 2026, driven by leading-edge logic and memory for AI. Telecom and Networking (5%) is also growing on AI-related demand. Total Q3 2026 revenue rose 50% to $696 million; news reports management raised its 2026 growth outlook to about 40% and is adding capacity, including a new Thailand factory, though the 10-K warns the AI demand's size and durability may be misjudged.
+
+## Its other businesses
+
+Beyond AI-driven demand, Advanced Energy sells precision power, sensing and control products into industrial and medical markets ($282 million in 2025, down 11%, but up 27% in Q3 2026) and services ($184 million). Total revenue was $1.8 billion in 2025, up 21%. The business shows core competencies in high-efficiency, high-density power conversion and precise RF and plasma power control, built over decades and qualified into semiconductor process tools where design wins last for tool generations. It sells through a direct sales force, representatives and distributors to equipment OEMs, hyperscalers and their server partners.
+
+## What it is well positioned to do in AI
+
+Its design wins in hyperscale AI racks, its high-density power shelves and supplies, and its rapid capacity additions position it to gain further share in AI server and rack power as power per rack rises, including the next generations of OCP rack designs. Its power conversion expertise would also give it a basis to supply 800 V DC rack power conversion if that design scales, though the sources show no product there and one analyst calls high-voltage converters non-essential to the near-term case. Its established position in plasma and high-voltage power for etch, deposition and packaging tools ties it to growth in leading-edge wafer and memory capacity. Its data center exposure follows hyperscaler spending, so a pause there would hit it directly.

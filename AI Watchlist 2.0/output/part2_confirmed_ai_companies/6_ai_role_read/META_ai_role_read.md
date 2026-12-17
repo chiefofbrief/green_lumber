@@ -1,0 +1,15 @@
+# META: Meta Platforms, Inc.
+
+## What it does in AI today
+
+Meta builds and runs AI at very large scale on the data its apps generate, and is one of the largest buyers of AI infrastructure. AI powers its content ranking, its discovery engine and its ad tools, which it says have improved engagement and monetization, and its filings describe a goal of "personal superintelligence." In September 2026 it launched Muse, a multimodal personal agent that completes multi-step tasks across the web, apps and its AI glasses; it topped US download charts, reached 5 million downloads, and has added video chat, an EU rollout, a Windows app and a $299 Muse Charm device (December 2026). It is pursuing agentic commerce with a take rate, though Jefferies found a third of websites tested blocked Muse, and staff have reported Muse exposing private data. It releases models: Muse Spark Open, an open-weight coding and agentic model built to run on Macs with Apple (October 2026), and Muse Ember 1.1 sold through its API at $0.07/$0.35 per million tokens (December 2026), continuing its Llama open-source history.
+
+It spends heavily: 2026 capex guidance rose to $135–145 billion (from $115–135 billion), it is building the Hyperion campus in Louisiana (a $27 billion joint venture, now with seven more gas plants) and a $14 billion Texas venture, rents third-party cloud capacity (a Meta-backed $4.5 billion CoreWeave loan) and is negotiating tens of billions in Google TPU leases. It invested $13.8 billion in Scale AI in 2025, pays rising third-party AI token costs, and raised $24.9 billion of notes in May 2026, with an equity sale reported in October. Free cash flow has turned negative (per the Motley Fool).
+
+## Its other businesses
+
+Meta's business is advertising across Facebook, Instagram, Messenger and WhatsApp: $196.2 billion in 2025 (98% of revenue, +22%) and $63.1 billion in Q3 2026 (+26%), with ad prices accelerating and Q3 revenue per person up 22.5% (per Seeking Alpha). Other revenue, mainly WhatsApp paid messaging and subscriptions, was $2.6 billion (+50%). Reality Labs (Quest headsets, Ray-Ban and Oakley Meta AI glasses) earned $2.2 billion in 2025 (+3%), with AI glasses growing while Quest declines, and runs large losses. Its strengths are about 3.6 billion daily users, an unmatched social graph and behavioral data, a leading ad-targeting system, and an early lead in AI glasses.
+
+## What it is well positioned to do in AI
+
+Its daily reach gives Muse a distribution base few rivals have, so agents for consumers and businesses, including commerce and messaging inside WhatsApp, are within reach; website blocking and EU rules on WhatsApp's API could slow this. Its user data and ranking systems let it keep improving ad returns with AI. Selling low-cost models through its API opens a developer revenue line, and its glasses and Muse Charm put AI devices within reach. Its spending and data center ventures make it a large source of demand for power, accelerators and data center capacity.

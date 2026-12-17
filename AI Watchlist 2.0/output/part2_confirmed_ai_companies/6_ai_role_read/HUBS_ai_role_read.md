@@ -1,0 +1,15 @@
+# HUBS: HubSpot, Inc.
+
+## What it does in AI today
+
+HubSpot builds AI into its CRM and marketing, sales and service software for mid-market companies, which places it among the systems where work runs in the Tools sub-sector and among the holders of customer data in the Data sub-sector. Breeze, its AI layer, includes Breeze Assistant and Breeze Agents that research accounts, enrich data, answer support questions and qualify leads; its Smart CRM uses AI to enrich and clean customer records and serves as the context layer for these agents. It sells AI agents through usage-based HubSpot Credits alongside seat subscriptions, and has moved to free trials of agents and pricing tied to outcomes. Its customers increasingly let third-party AI platforms and agents act on their HubSpot data through its APIs and an MCP server; it expanded a partnership with OpenAI in September 2026 and launched YouSpot, an AI-native personal CRM. It uses third-party foundation models and, increasingly, self-hosted open-weight models, and bought small AI companies in 2025 (Frame AI for conversation intelligence, Dashworks for knowledge search, XFunnel for answer-engine visibility) and Futurepedia, an AI media site, in 2026.
+
+AI is pressuring the business as much as lifting it. The 10-Q says that from the second quarter of 2026, AI's effect on how customers discover and buy software caused demand headwinds, longer buying cycles and price sensitivity; it guided to 12% growth for the fourth quarter, per the news. Co-founder Brian Halligan returned as CEO in November 2026 to "refound" the company, said it had fallen behind on AI, and plans to shift effort from its web app toward use through AI assistants. It cut 7% of staff in October 2026. No AI revenue figure was found in the sources.
+
+## Its other businesses
+
+HubSpot's business is subscriptions to its customer platform: Marketing, Sales, Service, Content, Operations and Commerce hubs on a shared CRM, plus a marketplace, Solutions Partners and an academy. Revenue was $3,131 million in 2025, up 19%, almost all subscriptions, and $948 million in the third quarter of 2026, up 17%. Its strengths are an easy-to-use, single-database platform for companies with 2 to 2,000 employees, a freemium and inbound-marketing engine that brings in customers cheaply, a large partner channel, and the Clearbit business-data asset it acquired, which it pairs with the Smart CRM. Per the news, it bought back $1 billion of stock in 2026 and holds net cash.
+
+## What it is well positioned to do in AI
+
+HubSpot is positioned to sell AI agents for marketing, sales and support to its mid-market base, where its CRM records give agents the customer context they need and its credits let it charge for agent work. Its MCP server and the OpenAI partnership put its data within reach of outside assistants, which could keep it as the system agents call even if users leave its interface, though the 10-Q warns this makes monetizing that access harder. The new CEO's overhaul and the slowdown suggest its AI position is still being rebuilt, and AI-native CRMs and general-purpose agents compete for the same customers.

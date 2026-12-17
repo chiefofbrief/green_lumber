@@ -1,0 +1,15 @@
+# DY: Dycom Industries, Inc.
+
+## What it does in AI today
+
+Dycom takes part in AI as a contractor that builds the fiber and electrical infrastructure of data centers, tying it to the Networking (scale across) and Electrical equipment sub-sectors. In its Communications segment, many customers "provide certain fiber-related services for hyperscaler and data center projects," and management cites demand for "new and expanding fiber and electrical infrastructure for data centers to meet the current and future needs of cloud compute and artificial intelligence" (10-K, 10-Q). News reports a shift in that segment from fiber-to-the-home toward long-haul fiber and data center interconnect, with contracted long-haul and interconnect backlog above $2 billion and expected to be a key contributor in fiscal 2028.
+
+Its new Building Systems segment, built through the acquisitions of Power Solutions and National Technology Integrators (news), serves customers "who focus on data center infrastructure to support AI needs" with data center electrical systems and structured cabling (10-K). It earned $96 million in the year to January 2026 and $1,234 million (20% of revenue) in the nine months to October 31, 2026; news reports Building Systems margins around 24.5%, nearly a third of adjusted EBITDA, and a $1.26 billion segment backlog. Total revenue rose 47% to $6.0 billion in the nine months, with Communications up 17%. Management raised its fiscal 2027 revenue outlook, targets a $20 billion fiber opportunity driven by AI, cloud and data centers, and, per news, cited 10% to 12% growth; total backlog was a record $12.9 billion. News also notes local opposition and permitting delays for data centers, and the stock falling about two-thirds in six months during the AI sell-off. The sources show no AI products of its own.
+
+## Its other businesses
+
+Communications ($5.45 billion in the year to January 2026, up 16%) remains the core: engineering, construction and maintenance of fiber, copper and coaxial networks and wireless sites for telecom and cable operators, plus underground utility locating and premise equipment installation for utilities. News notes fiber-to-the-home revenue will fall in fiscal 2028 and cites wireless deferrals and AT&T capex cuts; its customer base is highly concentrated (10-Q). These show its competencies: a large national field workforce, network engineering and design, long-standing master service agreements with major carriers, and an acquisition model for adding capabilities.
+
+## What it is well positioned to do in AI
+
+Dycom is positioned to build more of the long-haul fiber and interconnect that links data centers, since that work is already in contracted backlog and its fiber construction scale is established. Through Building Systems it can extend into the electrical fit-out and structured cabling inside data centers, offering hyperscalers and developers both inside-the-fence and outside-plant work; that segment is young, so how far it scales is less certain. Its exposure follows data center construction and a concentrated customer base.

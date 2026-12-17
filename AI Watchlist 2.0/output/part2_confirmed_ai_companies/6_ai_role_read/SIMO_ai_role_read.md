@@ -1,0 +1,15 @@
+# SIMO: Silicon Motion Technology Corporation
+
+## What it does in AI today
+
+Silicon Motion designs the controller chips and firmware that manage NAND flash in SSDs, which ties it to the flash tier of the memory sub-sector. Its AI products fall into three lines. MonTitan controllers (PCIe Gen5 and Gen6) are for enterprise SSDs: QLC drives for high-capacity "warm" storage that replace hard drives in AI data centers, and TLC drives for low-latency caching. Enterprise boot drive controllers and complete boot SSDs go into servers, switches and AI network accelerators. In November 2026 it joined the NVIDIA MGX AI Factory ecosystem with its PCIe NVMe boot drives and showed MonTitan platforms for agentic AI and inference at SC26. The 20-F says it developed these products because AI is driving fast adoption of NAND in enterprise storage. Customers are NAND makers, module makers, hyperscalers and OEMs.
+
+AI is a growing but still minority part of the business. The 20-F does not split out enterprise or AI revenue. News reports that Q3 2026 revenue rose 131% to a record $560M, with a 29% GAAP operating margin, driven by enterprise, automotive and AI storage. Ferri and enterprise boot drive products reached nearly 30% of revenue, up from 4% a year earlier, though that share also includes automotive and industrial Ferri products. Management reportedly targets at least 40% revenue growth in 2027 from enterprise SSDs, automotive and AI infrastructure, despite weak consumer demand. News notes that PCIe Gen5 adoption has been slower than expected and that memory costs are rising.
+
+## Its other businesses
+
+In 2025 revenue was $886M (+10%), almost all of it reported as one product line. By type, 45–50% was SSD controllers, mostly for PCs, 40–45% was eMMC and UFS controllers for smartphones and IoT devices, and 0–5% was SSD solutions. It is a leading supplier of client SSD controllers and the leading merchant supplier of eMMC/UFS controllers, and it has shipped over six billion controllers in ten years. Its Ferri single-chip SSDs serve industrial, commercial and automotive markets. Its core competence is NAND management firmware and algorithms: it says its controllers support more NAND from Kioxia, Micron, Samsung, SK hynix, Sandisk and YMTC than any other company, and news cites over 3,000 patents. Sales are concentrated in China, Japan and Singapore (79%).
+
+## What it is well positioned to do in AI
+
+Silicon Motion is positioned as an independent controller supplier for the flash tier, as AI inference context moves from HBM and DRAM into SSDs and as QLC SSDs replace hard drives for high-capacity storage. Its controllers work with every major NAND maker's flash, which suits hyperscalers and module makers that want to pick among NAND suppliers, and its MGX membership puts its boot drives in reference AI server designs. Whether this becomes a large business depends on MonTitan winning hyperscaler designs, where large NAND makers mostly use their own controllers (background knowledge) and adoption has been slower than hoped. Boot drives are an earlier and more certain gain, but smaller per server.

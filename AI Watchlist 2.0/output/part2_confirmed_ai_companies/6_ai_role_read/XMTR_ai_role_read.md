@@ -1,0 +1,15 @@
+# XMTR: Xometry, Inc.
+
+## What it does in AI today
+
+Xometry builds and runs AI inside its own business rather than supplying the AI sub-sectors. Its 10-K (period ended 2025-12-31) describes it as an "AI-native" online marketplace for custom manufacturing whose core is an AI-enabled Instant Quoting Engine: proprietary machine learning, trained on hundreds of millions of data inputs from quoting, orders, supplier performance, pricing outcomes and buyer behavior, predicts price, lead time and manufacturability for a part, and an AI matching algorithm routes the job to a supplier. The marketplace margin is the spread between those two, and the company attributes rising marketplace gross margin (33.5% in 2024, 34.7% in 2025, 36.0% in Q3 2026) largely to this platform. It also uses AI for dynamic personalized pricing, AI-powered inspection and virtual quality control, and ad targeting, and is productizing its internal AI and workflow engine for embedding in enterprise procurement workflows. It holds twelve issued U.S. patents and a European patent on machine learning for manufacturing predictions. In 2026 it acquired GoBRANDgo to add AI and automation to its marketing services (purchase price about $4.6 million).
+
+The AI is the business, so its scale is the marketplace's: marketplace revenue was $630 million in 2025 (up 30%) and $238 million in Q3 2026 (up 43%), with news citing a $1 billion-plus revenue run rate, raised FY2026 guidance and a Siemens integration expected to add to results in FY2027. Active buyers grew 20% to 81,821 and active suppliers 17% to 4,996 in 2025. The 10-K plans continued investment in AI and machine learning and notes that agentic AI could make its platform less relevant.
+
+## Its other businesses
+
+Beyond the marketplace, Xometry earns supplier services revenue ($57 million in 2025, down 4%; $14 million in Q3 2026, up 2%), mainly digital advertising and marketing for manufacturers through Thomasnet, and Workcenter, a cloud manufacturing execution system for machine shops. Services carry gross margins near 89%. Its other hard-to-replicate assets are its two-sided network of thousands of suppliers and tens of thousands of buyers across aerospace, defense, medical, electronics and other industries, and the transaction data that network generates.
+
+## What it is well positioned to do in AI
+
+Xometry's proprietary pricing, manufacturability and supplier-performance data, built up through its marketplace, positions it as a data holder in the Data sub-sector, able to extend AI-driven quoting, sourcing and quality control and to sell that intelligence embedded in customers' procurement systems, as it has started doing. Its instant quoting and ordering workflow could also make it a tool that procurement or design agents call to price and place manufacturing jobs, though the sources show no agent integration or protocol adoption yet. Its exposure to the physical AI sub-sectors is limited to serving electronics and semiconductor customers as one of many industries, so the sources give no basis for a position there.

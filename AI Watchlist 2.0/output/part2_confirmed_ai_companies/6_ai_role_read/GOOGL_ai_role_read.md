@@ -1,0 +1,15 @@
+# GOOGL: Alphabet Inc.
+
+## What it does in AI today
+
+Alphabet runs AI across the full stack: its own accelerators, a hyperscale cloud, frontier models, and products used by billions. It designs TPUs (Ironwood is the seventh generation) and, from Q2 2026, sells TPU systems to customers for their own data centers, with most of that revenue due in 2027; almost 100 customers now use TPUs (per the Motley Fool), Meta is reportedly negotiating tens of billions in TPU leases, and inventory rose to $13.3 billion as it built systems for sale. Google Cloud, which offers TPUs and GPUs, Vertex AI with 200+ models, Gemini Enterprise agents and data and security tools (Wiz, bought for $29.5 billion in March 2026), grew 103% to $30.7 billion in Q3 2026, driven by infrastructure, platform services and TPU sales; its operating income rose to $11.1 billion. Cloud backlog was $561 billion (per Seeking Alpha), including $16.8 billion from Crux AI, a data center venture with Blackstone that Alphabet backstops up to $10 billion. Anthropic, in which it holds about 13.7%, has committed at least $121.3 billion to Google Cloud through mid-2033 (per the Motley Fool).
+
+It builds frontier models centrally (Gemini 3, and Gemini 4 Argon in October 2026), costing $18.8 billion in Alphabet-level spending in the first nine months of 2026, and all 15 of its half-billion-user products use Gemini, including AI Overviews and AI Mode in Search and AI-driven ad tools such as Performance Max. Its proprietary user, search and video data underpin this, and it is buying more (Spirit Airlines data). It guided to significantly higher 2026 capex than 2025 and raised about $50 billion of equity in June 2026 to fund AI infrastructure, while also committing $27.7 billion in data center and energy backstops and $22.8 billion in power-related guarantees. Waymo runs paid driverless ride-hailing.
+
+## Its other businesses
+
+Google Services is the core: $342.7 billion in 2025 (85% of revenue, +12%), led by Search & other at $224.5 billion (+13%), YouTube ads at $40.4 billion and subscriptions, platforms and devices at $48.0 billion; it grew 11% in Q3 2026, with news reporting slower Search growth as AI Mode monetizes less than classic Search. Total 2025 revenue was $402.8 billion (+15%). These businesses show unmatched consumer distribution through Search, Android, Chrome and YouTube, a world-leading advertising system, vast proprietary data, and the cash flow to fund AI.
+
+## What it is well positioned to do in AI
+
+Selling TPU systems outside its own cloud puts more of the accelerator market within reach, as a mixed-fleet alternative to GPUs with a mature software stack behind it, building on Anthropic and other large customers. Its cloud backlog and data center investment position it to keep capturing training and inference demand from labs and enterprises, in Runtime. Its distribution and proprietary data let it carry Gemini agents to billions of users and enterprises, and its ad system can monetize AI answers, though AI Mode's lower monetization shows this is not assured.

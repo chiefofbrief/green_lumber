@@ -1,0 +1,13 @@
+# EPD: Enterprise Products Partners L.P.
+
+## What it does in AI today
+
+The sources show only an indirect link between Enterprise Products and AI, through natural gas supply for power generation, the Power sub-sector. The 2025 10-K expects "continued growth in global electricity demand, including incremental U.S. demand associated with industrial reshoring and new data centers, which should support natural gas-fired power generation over the medium to long-term." No data center customer, gas supply contract for a data center or power plant, project tied to data center demand, or AI-related revenue was found in the filing passages, and the September 2026 10-Q matched no searches. News commentary groups EPD with pipeline companies expected to gain from data center gas demand: a Seeking Alpha piece (2026-09-23) calls it an "AI infrastructure and export growth play" on record Q2 2026 results and a $6.5 billion project backlog, and Zacks (2026-10-12) cites rising data center energy demand for the pipeline MLP group. These are analysts' framings, not company statements tying its backlog to data centers. The sources show no internal AI use beyond a mention of AI-related productivity uncertainty in its macro outlook.
+
+## Its other businesses
+
+Enterprise Products is one of the largest U.S. midstream companies, with $52.6 billion of revenue in 2025 (-6%) and $50.6 billion in the nine months to September 2026 (+30%), much of it commodity sales that swing with prices; fee-based cash flows are about 80% of gross operating margin (Seeking Alpha, 2026-09-23). Onshore Crude Oil Pipelines ($20.8 billion in 2025) and NGL Pipelines and Services ($17.3 billion, with 19 gas processing plants, fractionation, storage and export terminals) are the largest segments, followed by Petrochemical and Refined Products ($10.4 billion). Onshore Natural Gas Pipelines and Services, the segment most relevant to power, is the smallest at $4.2 billion (8%), though up 39% in 2025, and includes gathering, transmission and salt dome gas storage in Texas and Louisiana. Its hard-to-replicate assets are its integrated Gulf Coast network of pipelines, storage and export docks.
+
+## What it is well positioned to do in AI
+
+Its natural gas pipelines, salt dome storage and processing plants in Texas and Louisiana could supply gas to power plants serving data centers along the Gulf Coast, consistent with management's expectation of data center-driven gas-fired power demand. The evidence shows no specific data center or power project, and natural gas is the smallest of its four segments, so any AI-related role would be a modest part of the business and is not established by the sources.

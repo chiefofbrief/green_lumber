@@ -1,0 +1,15 @@
+# SNAP: Snap Inc.
+
+## What it does in AI today
+
+Snap uses AI in its own products and, since late 2025, sells AI companies access to its users. In December 2025 it agreed to integrate Perplexity's conversational AI search into Snapchat. The 10-K describes an "AI platform" that lets partners reach "our large, engaged, and global community," paid as a fixed fee over multiple years; at December 31, 2025, $387.9 million of unfulfilled contract value through Q1 2027 came from its AI platform partner. That fee sits in Other Revenue, which grew 63% to $745 million in 2025 and 84% to $350 million in Q3 2026 (20% of revenue); the sources do not say how much of Other Revenue the AI deal is, which also includes Snapchat+ subscriptions and hardware. From background knowledge, the Perplexity deal was reported at about $400 million (background knowledge).
+
+Its own AI includes My AI, a chatbot launched in 2023 (subject of an FTC complaint over risks to young users); machine learning in its ad products, such as Dynamic Ads; generative AI in AR Lenses; and SPECS Intelligence, an AI assistant for its SPECS AR glasses (launched September 2026), iPhones and Macs. News in September 2026 reports Specs deals with Nvidia, Amazon and Salesforce for enterprise tools, and in November 2026 Snap let developers build Lenses with AI coding assistants such as Claude Code and Cursor. Infrastructure costs rose $143 million in 2025, partly from investment in machine learning and AI; it runs on Google Cloud and AWS. In the Q3 2026 release the CEO said "AI is becoming a significant advantage for our teams and advertising platform." No AI guidance with periods was found in the sources.
+
+## Its other businesses
+
+Advertising is most of Snap's revenue: $5,186 million of $5,931 million in 2025 (87%), up just 6%, and $1,373 million in Q3 2026 (80%), up 4%, while total revenue grew 14% on subscriptions and partnerships. Snapchat is a camera-first messaging app with Stories, Spotlight, Snap Map and AR Lenses, used largely by young people. Its distinctive capability is in augmented reality and computer vision: it holds about 5,927 issued patents and 3,526 applications covering AR, spatial computing, computer vision, generative AI and machine learning, and it builds its own AR hardware (Spectacles/SPECS) and operating system (Snap OS). It faces several youth-safety lawsuits and settlements in late 2026.
+
+## What it is well positioned to do in AI
+
+The Perplexity deal shows that Snap's audience is something AI companies will pay to reach, so it is in position to sign further distribution deals with model and AI search providers, a source of fee revenue that does not depend on its slow ad business. Its AR patents, SPECS glasses and SPECS Intelligence give it a base for AI assistants on wearable devices, with enterprise partners such as Salesforce and Nvidia as early channels, though adoption of $2,195 glasses is unproven. Its messaging and camera activity is proprietary data in the Data sub-sector's platform sense, but the sources show no plan to license it, and privacy rules and youth-safety scrutiny limit how it can be used for AI.

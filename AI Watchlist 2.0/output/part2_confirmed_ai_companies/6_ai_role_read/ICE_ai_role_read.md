@@ -1,0 +1,15 @@
+# ICE: Intercontinental Exchange, Inc.
+
+## What it does in AI today
+
+ICE's AI role, as the sources show it, is mostly that of a holder of proprietary financial and mortgage data that it is using AI to build tools on, which fits the Data sub-sector. The 2025 10-K says ICE is "leveraging artificial intelligence to further our efforts to enable automation for our customers by building tools that drive efficiency and deliver enhanced analytical insights," and that it expects to keep investing in mortgage technology "including through artificial intelligence, to streamline and automate more workflows." It cites AI among the drivers of demand for its independent, real-time data, and lists AI among its technology staff's functions. No named AI product, model, AI revenue figure or spending figure was found in the filings, and the 10-K also warns that AI could commoditize some data pricing products and let clients build in-house pricing, reducing demand for its evaluated pricing services.
+
+Recent news adds two AI-related products. In November 2026 ICE launched the ICE Data Center Site Analytics Tool, which helps developers, investors, lenders and municipalities assess the feasibility and delay risk of data center projects before capital is committed, a data product sold to the data center buildout. In December 2026 it launched Micro NYSE Index futures on indices covering AI, semiconductor and technology themes. The sources give no size or growth figures for either.
+
+## Its other businesses
+
+ICE runs 13 regulated exchanges and 6 clearing houses, including the NYSE and ICE energy futures, alongside fixed income data and mortgage software. Revenue was $12.6 billion in 2025, up 7%: Exchanges $8.1 billion (64%), Fixed Income and Data Services $2.4 billion (19%) and Mortgage Technology $2.1 billion (17%). Growth accelerated in Q3 2026 to 21%, led by cash equities and options (+42%) and energy futures (+25%). The mix shows hard-to-replicate assets: benchmark energy contracts (Brent), the NYSE listing franchise, regulated clearing, a large fixed income pricing and reference data business, and a mortgage origination and servicing platform (Encompass and servicing software, background knowledge) that runs much of the U.S. mortgage workflow and generates proprietary loan data.
+
+## What it is well positioned to do in AI
+
+ICE's proprietary fixed income, exchange and mortgage data, and the mortgage workflow software that the loans run through, give it a basis to build AI tools and automation for its existing bank, lender and investor customers, which management says it is doing, though without sized results. The Data Center Site Analytics Tool shows it can turn its data and analytics capability into products sold to data center developers and lenders, which could extend to other buildout-related risk analytics. Its index and futures franchise lets it list AI-themed contracts. These rest on modest evidence, and the 10-K's own warning that AI could commoditize some data pricing products cuts against the data position. The sources give no basis for a role in the physical sub-sectors.

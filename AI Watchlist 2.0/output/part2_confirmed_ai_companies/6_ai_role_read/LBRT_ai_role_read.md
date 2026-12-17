@@ -1,0 +1,15 @@
+# LBRT: Liberty Energy Inc.
+
+## What it does in AI today
+
+Liberty is building a business in the Power sub-sector through its subsidiary Liberty Power Innovations (LPI), which provides natural gas-fueled distributed power and energy storage to data center, industrial, energy and mining customers. LPI began as the power and gas-fueling supplier for Liberty's own digiFleet and dual-fuel frac fleets, and expanded into distributed power in January 2025. Its platform includes Forte (modular, standardized generation sites), Tempo (power quality management for the "high-amplitude, cyclical load variations associated with artificial intelligence workloads") and Chorus (blending on-site generation with grid power where a connection exists). In January 2026 it signed an agreement with Vantage Data Centers to develop at least 1 GW of power over five years for hyperscale end users, backed by a firm reservation of 400 MW to be delivered in 2027, and a power reservation with another developer for a 330 MW Texas data center expansion. News after Q3 2026 reports an agreement for 1.2 GW of data center power (Motley Fool, 2026-10-29). The 10-K cautions that the Vantage deal is not with the end user, so final contracts must still be secured, and that deployment can be delayed by supply chain, permits and gas supply.
+
+The sources give no power revenue figure; LPI is ordering equipment and long-lead items for these projects, so revenue appears to lie mostly ahead. Management says power demand "continues to be driven by AI data center development" (10-Q, Q3 2026) and plans utility-scale gas generation for data centers.
+
+## Its other businesses
+
+Liberty is one of the larger North American hydraulic fracturing providers, also offering wireline, proppant delivery, two Permian sand mines and gas fueling, across the main US shale basins and Australia's Northern Territory. The sources give only totals, with no segment split: revenue was $4.0 billion in 2025, down 7% after a 9% fall in 2024, then $1.2 billion in Q3 2026, up 26%, and $3.4 billion in the first nine months of 2026, up 15%, as completions activity improved. Its capabilities are large-scale field operations, an integrated supply chain, and experience running gas-fueled equipment at the wellsite (fleets reached over 60% natural gas substitution in Q3 2026), plus long relationships with oil and gas producers.
+
+## What it is well positioned to do in AI
+
+Liberty is positioned to become a supplier of on-site natural gas power to data centers. The Vantage agreement, the 330 MW Texas reservation and the reported 1.2 GW agreement give it a pipeline at gigawatt scale, and its experience running gas-fueled power and fueling at remote wellsites, its gas supply logistics, and its Tempo load-management system for AI workloads match what behind-the-meter data center power needs. Its access to natural gas in shale basins supports pairing power with fuel supply. Confidence should be moderate: deliveries start mainly in 2027, final end-user contracts are still to be secured, and the sources show no power revenue yet, so execution and capital funding are the open questions.

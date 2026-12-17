@@ -1,0 +1,15 @@
+# TSM: Taiwan Semiconductor Manufacturing Company Limited
+
+## What it does in AI today
+
+TSMC is the main foundry for AI chips and does much of the advanced packaging around them, which puts it at the center of the wafers and advanced packaging sub-sector. Its 20-F lists the AI products made on its leading nodes (N2, N3, N4/N5 and the high-performance N4X, N3X and N2X): AI GPUs, AI ASICs, server CPUs, FPGAs and high-speed networking chips. Its customers include both fabless chip designers and system companies that design their own chips. It also sells 3DFabric packaging (CoWoS and SoIC), which joins accelerators to HBM and stacks chips. Nvidia is its biggest customer, according to news. The company describes HPC, "driven by data explosion and AI application innovation," as "the key growth driver for our business."
+
+HPC revenue was NT$2.19T in 2025, 58% of revenue and up 48%, against a total of NT$3.81T (+32%). It was 43% of revenue in 2023. News reports that Q3 2026 revenue rose about 41% and that management raised its 2026 growth outlook to above 40% and its capex guidance to $60–64B. Capacity is described as sold out, with a customer waiting list, and price increases are reported for 2027. Its 2026 capex goes mainly to 2nm and 3nm capacity (Fabs 20, 21 and 22) and to advanced packaging (Fab 24). In October 2026 it signed a $2B deal with GlobalFoundries for US-made silicon interposers for CoWoS. The 20-F names AI PCs and AI phones as further drivers and notes it uses AI internally, including for cyber defense. News flags US export curbs that halted some shipments to China and its dependence on Nvidia.
+
+## Its other businesses
+
+Smartphones were NT$1.11T in 2025 (29%, +11%), IoT 5% (+15%), automotive 5% (+34%) and digital consumer electronics 1%. Wafers were 86% of revenue and other products, including packaging and masks, 14% (+41%). These businesses show what makes TSMC hard to replicate: the most advanced process technology in volume, high yields from decades as the longest-running dedicated foundry, a broad IP and design ecosystem, specialty technologies (RF, power, embedded memory, ultra-low-power), and a customer-neutral model that the largest chip designers trust. It operates fabs in Taiwan, the US, Japan and China, and it is building in Europe (background knowledge).
+
+## What it is well positioned to do in AI
+
+TSMC is positioned to gain from accelerator volume whichever designer wins, since GPUs, custom ASICs from hyperscalers, and server and networking chips all mostly run through its leading nodes and CoWoS packaging. Mixed accelerator fleets widen its customer base without reducing its share. Tight capacity and reported 2027 price rises point to pricing power, and its heavy capex on 2nm and packaging, plus outside interposer supply, should ease the packaging limit over time. Its ultra-low-power nodes give it a smaller position if AI computing shifts to devices. Its main limits in the sources are customer concentration, export controls and the large fixed cost of new fabs if demand slows.

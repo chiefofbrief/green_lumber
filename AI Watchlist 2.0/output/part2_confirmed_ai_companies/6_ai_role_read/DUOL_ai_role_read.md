@@ -1,0 +1,15 @@
+# DUOL: Duolingo, Inc.
+
+## What it does in AI today
+
+Duolingo does not supply the AI sub-sectors; it uses AI inside its own consumer learning apps. Its 10-K for 2025 says AI and machine learning run through the business: models that predict whether each learner will get each exercise right and build lessons at the right difficulty, AI-generated course content for the app and for the Duolingo English Test, and AI-powered features such as Roleplay, Explain My Answer and Video Call, the last sold in its top subscription tier (Duolingo Max). It pairs models it builds internally with third-party models. Its data base is the main asset it cites: nearly 2 billion exercises completed a day, which it calls the world's largest learning dataset, feeding A/B testing and its own models.
+
+AI is a cost line rather than a revenue line in the sources. AI costs sit in cost of revenue, and higher AI costs for Video Call helped cut 2025 gross margin to 72.2% from 72.8%. In the third quarter of 2026 lower feature AI costs lifted gross margin to 72.9%, and the CEO said in November 2026 that moving to open-weight models cut a Video Call session from about 30 cents to under a cent and that most of its AI will soon run on open models. The AI push also brought trouble: a 2025 "AI-first" memo drew bad publicity, and a pending securities class action (purchases May 2025 to February 2026) alleges that mass-produced AI lessons and ad-heavy monetization eroded user growth. No figure for AI revenue alone was found in the sources.
+
+## Its other businesses
+
+Duolingo's business is the language-learning app, extended to math, music and chess, monetised mainly through subscriptions. Revenue was $1,038 million in 2025, up 39%, of which subscriptions ("license and service") were $873 million (84%), advertising $80 million, the Duolingo English Test $42 million (down 8%) and in-app purchases $40 million. Growth slowed to 14% in the third quarter of 2026 ($309 million), while daily active users grew 29% to about 65 million, per the news. Its strengths are consumer engagement and brand (gamification, art and animation), very fast A/B testing on a shared technology platform, a freemium funnel that converts free users to paid, and an accepted high-stakes English proficiency test used for university admissions.
+
+## What it is well positioned to do in AI
+
+Duolingo is positioned as a data holder in the Data sub-sector, building applications on its own learning data rather than selling to others. Its exercise-level data and in-house models set it up to keep adding AI tutoring features such as conversation practice, and to generate courses quickly for new subjects, as it has with math, music and chess. Its move to open-weight models suggests it can run these features cheaply enough to offer them more widely, which could support subscription upgrades. The sources show no sign that it licenses its data or sells AI tools to other companies, so there is no basis in them for a role supplying other parts of AI. The lawsuit and the user backlash suggest that how learners accept AI-made content is an open question for its position.

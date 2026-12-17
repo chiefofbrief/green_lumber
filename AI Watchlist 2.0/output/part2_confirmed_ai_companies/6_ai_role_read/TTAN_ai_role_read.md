@@ -1,0 +1,15 @@
+# TTAN: ServiceTitan, Inc.
+
+## What it does in AI today
+
+ServiceTitan builds AI into the vertical software that trades contractors (HVAC, plumbing, electrical and others) use to run their businesses. It says it has "the largest proprietary data asset in our industry" and is the system of record for its customers' end-to-end workflows. That data is anonymized and aggregated to feed its AI engine, Titan Intelligence, and Atlas, the agentic layer introduced in fiscal 2026 (10-K FY2026). It sells AI features inside paid add-ons: Virtual Agents that take overflow and after-hours calls to book jobs, the AI-powered Contact Center Pro, technician matching in Dispatch Pro, technician coaching in Field Pro (recording, transcription and equipment recognition), AI marketing, and AI accounting help. Max packages its most advanced AI features with expert guidance for "end-to-end AI automation." Max was piloted in fiscal 2026 and made available to all residential contractors in October 2026. In October 2026 it also launched Homh, a consumer platform that connects homeowners and their AI agents to contractors who can be booked. Its AI relies on third-party models from Microsoft and OpenAI.
+
+The filings give no AI revenue figure. News reports Max at about 500 locations, with 800 targeted by fiscal 2027 (Q3 FY2027), and says migration to Max is weighing on subscription growth. Law firms are investigating its disclosures about Max after a nearly 30% stock drop on September 9, 2026. Management says it is shifting focus to Max and internal AI, and the 10-Q notes higher technology spend on AI ($11.5 million more over nine months) and inference costs in R&D.
+
+## Its other businesses
+
+ServiceTitan's whole business is the trades platform the AI is built into. Revenue was $961 million in fiscal 2026 (+24%): subscription $712 million (+26%), usage $213 million (+23%, largely payments and other transaction fees) and professional services $36 million. Revenue was $296 million in the October 2026 quarter (+19%). Fees from one third-party payment processor were about 12–13% of revenue. What this shows is deep vertical domain knowledge (founders from trades families, former contractors on staff), workflow data across scheduling, dispatch, estimates, invoicing and payments, embedded fintech, relationships with distributors, OEMs and industry associations, and expansion into commercial and property-care trades.
+
+## What it is well positioned to do in AI
+
+ServiceTitan fits the Data sub-sector as a vertical software holder of structured, domain-specific workflow and transaction data, which it can use to build trade-specific agents such as Atlas and Max and sell them to its contractor base. As the system of record for bookings and dispatch, it could also become a tool consumer agents call to book home services; Homh is an early, unproven step. The evidence supports monetizing AI within its existing customers more than any role outside the trades. Early Max economics, slow AI adoption by contractors and competition from general-purpose agents and "vibe-coded" software are named risks, so the payoff is uncertain.

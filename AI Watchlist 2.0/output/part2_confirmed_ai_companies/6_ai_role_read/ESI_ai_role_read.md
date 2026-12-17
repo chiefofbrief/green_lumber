@@ -1,0 +1,13 @@
+# ESI: Element Solutions Inc
+
+## What it does in AI today
+
+Element Solutions supplies specialty chemicals used to make AI hardware, placing it among the materials suppliers to the Wafers and advanced packaging sub-sector, and more broadly to the circuit boards inside AI servers. Its Semiconductor Solutions business sells advanced copper interconnects, die attachment, sintered silver, adhesives, wafer bump processes and photomask technologies for chip fabrication and packaging, and management expects advanced packaging for high-performance computing and AI to drive its growth (10-K and 10-Q). Its Electronics Solutions business makes the chemistry for printed circuit board manufacturing, and both the 10-K and the September 2026 10-Q attribute its organic growth "primarily" to AI and data center investment driving demand for metallization solutions. Assembly Solutions supplies solders, fluxes and attachment materials. Semiconductor Solutions sales were $351 million in 2025 (+14%) and $111 million in Q3 2026 (+24%); Electronics Solutions was $528 million in 2025 (+12%) and $162 million in Q3 2026 (+18%). The sources do not give the share of these sales that goes to AI hardware. On the Q3 2026 call it reported record revenue and adjusted EBITDA, citing demand tied to AI infrastructure, advanced packaging and high-performance circuit boards, and raised its full-year 2026 adjusted EBITDA outlook to about $720 million (MarketBeat, October 2026).
+
+## Its other businesses
+
+Revenue was $2.55 billion in 2025 (+4%) and $995 million in Q3 2026 (+52%), lifted by the Micromax acquisition completed in February 2026 ($138 million that quarter). Electronics was 78% of Q3 2026 sales; Assembly Solutions, the largest line, was $369 million (+55%). The Industrial & Specialty segment, $765 million in 2025, makes surface finishing chemistry for metals and plastics, offshore hydraulic fluids and, until its sale, printing plate chemistry. Its strengths are proprietary chemical formulations qualified into customers' manufacturing lines and technical service relationships with electronics and chip makers.
+
+## What it is well positioned to do in AI
+
+Its packaging materials and circuit board chemistry give it volume exposure to rising accelerator and server production, as the sub-sectors file describes for materials suppliers that gain from more advanced packaging. More complex AI boards and packages use more of its metallization and attachment materials, which the filings already cite as the source of growth. The sources do not separate AI from other electronics demand, so the size of that exposure is not established.

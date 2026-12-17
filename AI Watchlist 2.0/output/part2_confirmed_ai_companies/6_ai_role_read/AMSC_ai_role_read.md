@@ -1,0 +1,13 @@
+# AMSC: American Superconductor Corporation
+
+## What it does in AI today
+
+AMSC's tie to AI is indirect, through grid and power-quality equipment that sits near the Electrical equipment sub-sector. Its fiscal 2026 10-K (year to 2026-03-31) cites the surge in electricity demand from data centers and AI as one cause of strain on the U.S. grid, and says its Grid products, such as D-VAR voltage and reactive power control, actiVAR and armorVAR, are "well-positioned to support power quality in energy-intensive industries such as artificial intelligence, data centers, steel, automotive, chemicals, and semiconductors". It also says it is developing additional solutions for a market that "may include power management and power generation similar to what we do for electric grids"; the passage does not name the market, though it sits alongside its power infrastructure discussion. The sources show no data center customers, orders or revenue, and no AI-related news in the last 13 weeks. The demand it describes is mainly utilities, renewable developers and industrial users. The sources show no AI the company builds or runs itself; the 10-K mentions AI only as a possible product enhancement and a cyber risk.
+
+## Its other businesses
+
+Revenue was $299 million in fiscal 2026 (+34%), after +53% the year before, and grew 43% in the quarter to 2026-09-30. Grid is 84% ($251 million), selling transmission planning, grid interconnection for wind and solar farms, power quality systems, transmission and distribution cable systems, and naval ship protection and power systems with transformers and rectifiers. Wind is 16% ($48 million, +34%), licensing wind turbine designs from 2 MW upward and supplying power electronics and control software to turbine makers. Its capabilities are power electronics and reactive power control, superconductor wire technology from its history, and engineering for utilities and the U.S. Navy.
+
+## What it is well positioned to do in AI
+
+AMSC could sell power quality and voltage control equipment to utilities strengthening grids for data center load, and possibly directly to data centers, whose dense, converter-based loads raise the power quality problems its armorVAR line addresses. Its rectifier and transformer work for the Navy suggests some power conversion capability, which could be relevant if 800 V DC designs reach scale, but the sources show no product aimed at that. The 10-K's stated positioning for AI and data centers is not yet backed by customers or orders in the sources, so its role in the Electrical equipment sub-sector is plausible but unproven, and the business is small.

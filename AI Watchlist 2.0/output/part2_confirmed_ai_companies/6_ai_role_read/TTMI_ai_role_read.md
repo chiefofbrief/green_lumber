@@ -1,0 +1,15 @@
+# TTMI: TTM Technologies, Inc.
+
+## What it does in AI today
+
+TTM makes printed circuit boards and related interconnect products, and supplies the Racks and servers and Networking sub-sectors with the complex PCBs used in AI servers and data center switches. Its filings tie the growth of its data center computing and networking markets to generative AI and "the continued build out of AI data centers." Data center computing grew 36% to $683 million in 2025 (24% of revenue) and networking 43% to $230 million (8%). In 2026 the combined Data Center and Networking line accelerated: up 115% to $498 million in the September 2026 quarter, 41% of revenue, and up 91% to $1.21 billion over nine months. News attributes much of this to its "N+M" AI server boards, which command higher prices and margins and are expected to reach about half of its data center and networking business by 2027 (Seeking Alpha, October 2026).
+
+TTM is investing heavily in capacity. In October 2026 it announced an additional $400 million of capacity expansion "to support our growing demand for AI infrastructure," lifting 2026 capex guidance to $410 to $430 million; news puts total AI PCB capacity investment above $1.3 billion. It is building high-volume U.S. production of advanced PCBs for generative AI data center and networking in Eau Claire, Wisconsin, and a new site in Penang, Malaysia, for customers diversifying beyond China. Management guided 2027 above consensus at its Q3 2026 call (news). It also has 2.5D advanced packaging assembly capability, though in its defense microelectronics business. The sources show no AI models of its own; one acquisition, Epiq, makes AI-enabled software-defined radios for defense.
+
+## Its other businesses
+
+Aerospace and Defense is TTM's largest business historically: $1.28 billion in 2025 (44% of revenue, up 13%) and $405 million in the September 2026 quarter, up 21%, with a record $2 billion backlog and 1.6x book-to-bill (news). It supplies radar and space beamformers, RF assemblies, radiation-hardened microelectronics and PCBs. Medical, industrial and instrumentation ($409 million in 2025) nearly doubled in the latest quarter, helped by the Ophir Optics acquisition from MKS; automotive is small and flat. These show TTM's competencies: advanced high-layer-count, HDI, RF and thermal-management PCB technology, IC substrates, LTCC ceramics, and defense qualifications, with U.S. and Asian plants. News flags weak free cash flow and rising leverage from acquisitions.
+
+## What it is well positioned to do in AI
+
+TTM's rapidly growing AI server and switch board business, its higher-margin N+M technology and its large capacity build in the U.S. and Malaysia position it to supply more of the complex boards each generation of AI servers and switches needs, and to win customers seeking non-China supply. Its IC substrate and 2.5D packaging capabilities give a plausible, smaller path toward advanced packaging substrates, though the sources show no AI revenue from them. The capacity build is ahead of demand, so returns depend on continued data center spending.

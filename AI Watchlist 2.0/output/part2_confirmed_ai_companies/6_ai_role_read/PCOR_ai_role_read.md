@@ -1,0 +1,15 @@
+# PCOR: Procore Technologies, Inc.
+
+## What it does in AI today
+
+Procore builds AI into its own construction management platform; it does not supply the AI sub-sectors directly. Its AI, branded Procore AI, includes agentic capabilities that "automate complex workflows and optimize project delivery across the entire construction lifecycle," embedded AI features in existing products, and standalone AI functionality from Datagrid, an agentic AI company for construction it acquired in January 2026 for $168 million to add "advanced reasoning and data connectivity." The 10-K ties this to its data: the platform captures bidding, safety, cost, quality, scheduling, materials and supplier data across every project stage, which "supports our AI strategy," and management aims to use it to assess construction risk and automate its products. In Q3 2026 it made Procore AI's "digital coworkers" generally available; in October 2026 it launched Procore AI Go, a voice-first jobsite app that answers crews' questions from project data (open beta), and extended its collaboration with NVIDIA to digital twins of megaprojects using Omniverse (closed beta). In September 2026 it acquired DroneDeploy, a reality-capture and robotic automation company. Since February 2026, AI can be bought within its new bundled packages or à la carte.
+
+The sources give no AI revenue figure. Management says developing AI has raised operating costs, that it will keep investing significantly, and that it sees "a compelling opportunity to drive growth through our AI strategy." It also flags competition from general-purpose AI agents built on generic LLMs.
+
+## Its other businesses
+
+Procore sells cloud construction management software (preconstruction, project management, resource and financial management, BIM, Procore Pay) to owners, general and specialty contractors across commercial, residential, industrial and infrastructure building, mostly by subscription through a direct sales force. Revenue was $1.32 billion in 2025 (+15%), and Q3 2026 revenue rose 19% to $402 million; the sources give no product split. Its capabilities are its position as a "system of record and collaboration" for construction, connecting many stakeholders per project, an App Marketplace and APIs integrated with accounting, document and scheduling tools, and a customer base from small builders to global enterprises.
+
+## What it is well positioned to do in AI
+
+Its cross-project construction data places it in the Data sub-sector as a vertical software holder, supporting more agents and risk and scheduling insights sold to its installed base, which the Datagrid deal and Procore AI launches show it is pursuing. As the system where construction work is recorded, with APIs and a marketplace, it could also be a system that outside agents call, a Tools role, though the sources show no protocol work. Its contractor customers include those building data centers (background knowledge), so it may gain indirectly from the data center buildout, but the sources show no figures for this. The evidence gives no basis for supplying the physical AI sub-sectors directly.

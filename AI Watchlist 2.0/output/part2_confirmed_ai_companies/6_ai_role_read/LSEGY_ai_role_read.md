@@ -1,0 +1,15 @@
+# LSEGY: London Stock Exchange Group plc
+
+## What it does in AI today
+
+LSEG takes part in AI mainly as a holder and licensor of financial data, which places it in the Data sub-sector. It has no SEC filings in the last two years, so the evidence comes from two news items and background knowledge. In October 2026 LSEG announced a collaboration with NVIDIA to let financial institutions analyse years of its Tick History market data with NVIDIA cuDF on GPUs, cutting processing from hours to seconds. A Seeking Alpha analysis of its Q3 2026 results (October 2026) reports 8.8% organic revenue growth, subscription revenue growth accelerating to 6.6%, raised full-year margin and free cash flow guidance, and points to "AI adoption and additional dataset purchases" as opportunities for recurring revenue, alongside a $3.5 billion acquisition of Octus, a private credit and financial intelligence provider. These are an analyst's reading, not management figures for AI revenue, and no AI revenue, AI spending or management AI guidance was found in the sources.
+
+From background knowledge: LSEG has a long-term partnership with Microsoft covering cloud, data and AI products built into its Workspace and Microsoft's tools, and it has made its data available to AI assistants and agents through licensing arrangements with model providers (background knowledge). The sources do not confirm the scale of either.
+
+## Its other businesses
+
+LSEG has three divisions: Data & Analytics, Capital Markets and Post Trade. Data & Analytics, built largely on the former Refinitiv (background knowledge), sells real-time pricing, historical data, indices and benchmarks (FTSE Russell), reference data and workflow tools, and is the largest division (background knowledge). Capital Markets runs the London Stock Exchange, AIM, Turquoise and FXall, and holds a stake in Tradeweb; Post Trade covers clearing (LCH, background knowledge), risk management and regulatory reporting. No revenue breakdown was found in the sources; the only growth figure is the analyst-reported 8.8% organic growth in Q3 2026. The businesses show hard-to-replicate assets: decades of proprietary tick, pricing and reference data, widely used benchmark indices, regulated clearing, and distribution to banks and asset managers worldwide.
+
+## What it is well positioned to do in AI
+
+LSEG's large proprietary data sets, its existing data subscription base and its work with NVIDIA on GPU analysis of Tick History put it in reach of selling more data to AI-driven trading, research and agent workflows at financial institutions, which the analyst coverage points to as dataset purchases rise. Its Microsoft partnership and data licensing to model providers (background knowledge) would give it routes for its data to be used by assistants and agents, in the Data and Tools sub-sectors. The Octus deal adds private credit intelligence to that data estate. These positions rest mostly on news, analyst commentary and background knowledge rather than filings, so confidence is moderate. The sources give no basis for a role in the physical sub-sectors.

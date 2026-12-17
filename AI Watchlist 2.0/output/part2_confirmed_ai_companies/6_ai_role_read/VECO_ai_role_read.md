@@ -1,0 +1,15 @@
+# VECO: Veeco Instruments Inc.
+
+## What it does in AI today
+
+Veeco makes process equipment used to build AI chips, HBM, advanced packages and optical parts, which places it among the equipment suppliers for wafers and advanced packaging and for memory, with smaller ties to networking. Its laser spike annealing is used for leading-edge logic and DRAM: it is the production tool of record at a Tier 1 HBM customer that is "accelerating their investments in 2026," and is in evaluation at a second Tier 1 DRAM maker, with possible orders in 2027–28. Its ion beam deposition makes EUV mask blanks, a business that grows with EUV layer counts in AI logic, DRAM and HBM, and it is winning production business for EUV pellicles at a Tier 1 foundry. Its wet processing and lithography tools serve 2.5D and 3D advanced packaging (copper pillars and microbumps), with large orders from OSATs, foundries and memory makers and order visibility into 2027. Its MOCVD and ion beam tools make indium phosphide lasers and silicon photonics for AI optical links, and its ion beam tools make the magnetic heads in data center hard drives.
+
+Q3 2026 revenue rose 26% to $209M. Semiconductor rose 14% to $135M, Compound Semiconductor 268% to $40M on optical connectivity, and Data Storage 101% to $20M on demand from cloud and AI data centers, which it expects to roughly double in 2026. Management expects growth to accelerate in 2027 and is adding manufacturing capacity, including through contract manufacturers. Its 300mm GaN-on-silicon platform for power-efficient data center power chips is still in evaluation. The sources give no total AI share of revenue.
+
+## Its other businesses
+
+Revenue was $664M in 2025 (−7%): Semiconductor $477M (72%, +2%), Scientific and Other $89M (13%), Compound Semiconductor $60M (9%, −23%) and Data Storage $39M (6%, −60%). Outside AI, its tools serve RF filters and amplifiers for 5G, power electronics, 3D sensing, displays, solar cells for space, and research uses such as quantum computing. Its capabilities are decades of materials and process know-how across ion beam, annealing, MOCVD, MBE, ALD and wet processing, close co-development with leading logic and memory customers, and global service. It agreed in 2025 to merge with Axcelis (background knowledge); the sources do not mention the merger.
+
+## What it is well positioned to do in AI
+
+Veeco is positioned to gain from several AI manufacturing changes at once: more HBM and advanced DRAM (annealing), more EUV layers (mask blank deposition), 2.5D and 3D packaging (wet processing and lithography), and the move to optical links (InP laser and photonics tools). Its tool-of-record status at an HBM maker and the follow-on evaluations give it a route to more memory share, and packaging and optical orders give it visibility into 2027. Many of these positions are still in evaluation or early ramp, and the company is small next to the large equipment makers, so how much of this becomes revenue is less certain than the breadth of exposure suggests.

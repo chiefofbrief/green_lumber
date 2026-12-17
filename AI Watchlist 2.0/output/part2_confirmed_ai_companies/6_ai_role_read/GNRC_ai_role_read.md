@@ -1,0 +1,15 @@
+# GNRC: Generac Holdings Inc.
+
+## What it does in AI today
+
+Generac supplies large backup generators to data centers, in the Electrical equipment sub-sector ("keeping it running"). Its 10-K (period ended 2025-12-31) says it entered the data center market in 2025 by launching a line of large-megawatt diesel generators, which it describes as a "massive incremental market opportunity" in a supply-constrained market driven by AI adoption; it also supplies project management, installation, commissioning and training, and its Modular Power Systems parallel units into multi-megawatt systems. The business has grown quickly since. News reports a supply agreement with Amazon (September 2026) with about $2.4 billion of committed generator deliveries for 2027 to 2028; the 10-Q (period ended 2026-09-30) confirms Amazon holds a warrant vesting on payments to Generac for data center backup generators, which news says reaches up to $8 billion through 2033, a threshold rather than committed revenue. News also cites a second hyperscale customer, a data center order backlog that rose from $1.6 billion to $4.5 billion in Q3 2026, and a plan to triple large-generator capacity, to about $4 billion of annual output, by late 2027. Commercial & Industrial segment sales grew 28% to $553 million in Q3 2026, and news reports management raised its 2026 outlook while flagging pressure on margins from the lower-margin data center mix. Data center revenue itself is not broken out in the figures.
+
+The 10-K also expects data center load to raise power prices and grid instability, lifting demand for its home and business backup power and storage. The sources show no AI products of its own; AI appears otherwise only as a competitive and security risk.
+
+## Its other businesses
+
+Residential products, mainly home standby generators, are Generac's largest business at $2.3 billion in 2025 (54% of revenue, down 7%), returning to growth in 2026 (Q3 residential segment up 9%). It also sells portable generators, energy storage (PWRcell) and energy management devices, light commercial generators, telecom backup power, mobile generators and light towers. Its strengths are a dominant brand in standby power, generator, engine, alternator and enclosure manufacturing, a leading position in natural gas generators, and broad distribution through dealers, retailers, wholesalers and industrial distributors, with an international C&I business of $594 million.
+
+## What it is well positioned to do in AI
+
+Generac's large-megawatt generator line, its Amazon agreement and growing hyperscale backlog position it to take share in data center backup power, where the market is supply-constrained, provided it executes the capacity tripling it has planned. Its natural gas generator expertise, battery storage and microgrid offerings give it a route into on-site gas and hybrid power at data centers, beyond standby, though the sources show no data center orders for that yet. Its service network supports aftermarket revenue on the installed data center units. Margin pressure from the data center mix and delivery execution are the limits the sources identify.

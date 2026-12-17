@@ -1,0 +1,15 @@
+# ADI: Analog Devices, Inc.
+
+## What it does in AI today
+
+Analog Devices takes part in AI as a supplier of analog, mixed-signal and power chips into AI data centers and the equipment used to build AI chips. Its 10-K for fiscal 2026 (to October 2026) describes a data center market that needs "advanced power delivery, thermal management and high-speed connectivity," and says part of its revenue depends on AI infrastructure investment, "including data center and automated test equipment applications," driven by hyperscalers, AI chip developers and their contract manufacturers. Within Communications, data center was the fastest-growing sub-market in fiscal 2026, reflecting AI infrastructure investment, and within Industrial, test equipment grew fastest. An October 2026 analysis puts AI and data center revenue at under 20% of the total, and a September 2026 analysis says data center is now about 80% of Communications; the filings give no figure. To deepen this, it bought Empower Semiconductor in July 2026 for AI compute power delivery, placing it among the power chip makers in Electrical equipment, and Alif Semiconductor in November 2026 for about $1.35 billion, adding AI-enabled microcontrollers for edge inference.
+
+Revenue rose 38% to $15.2 billion in fiscal 2026, and news reports fourth-quarter revenue up 42%, management guiding to double-digit growth into fiscal 2027 on data center, industrial, aerospace and defense, and test equipment demand, and plans to more than double fiscal 2027 capital spending to ease supply bottlenecks. The 10-K warns that AI demand can shift quickly, that customers may design out its content, and that data center opposition could delay projects. It builds AI tools of its own for the edge, its CodeFusion Studio platform deploys AI models to its processors, and uses AI internally in design, verification and manufacturing.
+
+## Its other businesses
+
+Most revenue comes from markets beyond data centers. In fiscal 2025 Industrial was $4.9 billion (45%), covering factory automation, instrumentation, aerospace and defense, and healthcare; Automotive $3.3 billion, growing on ADAS and infotainment content; Consumer $1.4 billion; and Communications $1.4 billion, including wireless infrastructure. Its strengths are precision data converters, amplifiers, power management, RF and MEMS sensors, deep analog design expertise and in-house manufacturing, and a broad customer base with long product lifecycles and high switching costs (background knowledge).
+
+## What it is well positioned to do in AI
+
+Its power management line and the Empower acquisition position it to supply more power delivery content per AI rack as power density rises, including newer DC-DC conversion. Its test equipment exposure positions it to gain as more AI chips are tested, and its data center connectivity and monitoring chips position it to follow AI server volumes. Alif, its edge processors and its industrial and automotive customer base position it for AI in robots, factories and vehicles, which it calls Physical Intelligence, though that market is earlier.

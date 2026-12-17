@@ -1,0 +1,15 @@
+# ABNB: Airbnb, Inc.
+
+## What it does in AI today
+
+Airbnb builds and uses AI inside its own travel marketplace. The sources show nothing it supplies to the AI sub-sectors. Its 10-K for 2025 says it uses AI and machine learning for fraud and scam detection, risk assessment, search, personalized listing matching and customer support, with proprietary technology alongside third-party models. Its 2025 app redesign added AI-powered personalization. AI in support is now lowering costs: the 10-Q for the quarter to September 2026 shows professional and third-party service costs down $42 million in the nine months because fewer support cases reached human agents, and news reports support cost per booking down over 17%. In September 2026 it launched natural-language AI search in the U.S. and new host pricing tools, and Jefferies said the AI search could open the way to sponsored listings. In its Q3 2026 shareholder letter it said it will launch its own AI travel agent in the first half of 2027. A co-founder said the agent will eventually book both on and off Airbnb.
+
+In November 2026 Airbnb sold some intellectual property for $7.1 million to a newly formed private AI lab founded and controlled by its CEO Brian Chesky, in which its CTO also holds equity. In return it gained the right to invest in the lab's future funding rounds and a license to the lab's IP for internal use. The sources give no figure for total AI spending. Product development expense rose 12% in the nine months, mainly from headcount. Its filings and news also treat AI as a threat: AI search apps and agents such as Meta's Muse, launched in September 2026, could bypass it, and travel stocks fell on that launch.
+
+## Its other businesses
+
+Airbnb runs a global marketplace for stays, experiences and, more recently, services, hotels and car rentals. Revenue was $12.2 billion in 2025, up 10%, and accelerated to $11.2 billion in the nine months to September 2026, up 18%. News describes a 35% free cash flow margin and a new $12 billion buyback. Its strengths are a unique supply of individually owned homes that it does not share with traditional online travel agencies, a strong consumer brand with direct traffic, trust and safety programs such as AirCover, and data on guest and host behavior.
+
+## What it is well positioned to do in AI
+
+Airbnb's exclusive supply of homes and its guest and host data make it a proprietary data holder in the Data sub-sector, which outside agents cannot easily reproduce. This is the basis for analysts' view that it is better placed than traditional travel agencies as agents spread. Its planned AI travel agent and AI search could keep guests booking directly and add advertising income. The same supply could make it a service that outside travel agents need to call in the Tools sub-sector, though the sources show no agent protocols or partnerships. Its support automation already lowers its costs. The CEO's private AI lab may give it access to new AI technology, but the arrangement is new and its value is unclear.

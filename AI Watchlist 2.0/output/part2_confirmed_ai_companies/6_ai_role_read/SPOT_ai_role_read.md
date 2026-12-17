@@ -1,0 +1,15 @@
+# SPOT: Spotify Technology S.A.
+
+## What it does in AI today
+
+Spotify builds and runs AI inside its own streaming service; the sources show it supplying nothing to the AI sub-sectors themselves. Its 20-F (period 2025-12-31) says its system for predicting user preferences rests on proprietary algorithms, "including AI and machine learning models," trained on large amounts of user data, and that it uses generative AI for consumer features such as AI DJ and AI Playlist (expanded to over 40 markets in April 2025) and Prompted Playlist (beta, December 2025), which builds and refreshes playlists from a user's listening history. In October 2025 it partnered with OpenAI so ChatGPT can give personalized Spotify music and podcast recommendations, which it frames as extending its "ubiquity strategy into emerging agentic AI." News in the last quarter adds more voices and personalities for AI DJ (November 2026), an "Artist Profile Protection" tool against AI-generated deepfakes attributed to real artists (November 2026), and a paid AI remix service targeted for 2027 (Reuters, citing the FT).
+
+Management lists AI initiatives among its investment priorities and says it is "in the early stages of exploring additional potential monetization opportunities" but expects no significant revenue from them in the near term. On the Q3 2026 call, per news, executives described aiming to be the music service AI agents choose, and the CFO spoke of controlling AI costs (November 2026). In December 2026 it cut about 5% of staff (400 people), citing a shift in the industry amid AI. The sources give no figure for AI spending or AI revenue.
+
+## Its other businesses
+
+Spotify's business is audio streaming, sold mainly as subscriptions. Revenue was €17,186 million in 2025, up 10%; the 20-F breakdown gives only the total, and FMP's 2024 split shows Premium at €14,948 million and Ad-Supported at €2,005 million. News puts Q3 2026 at 788 million monthly users and over 300 million paying subscribers, and it is expanding audiobooks to more than 180 markets. Its core competencies are personalization and discovery at scale, licensing deals with labels and publishers that give it a broad catalog of music, podcasts and audiobooks, and global distribution on phones, computers and smart devices. Its hardest asset to replicate is the listening history of hundreds of millions of users.
+
+## What it is well positioned to do in AI
+
+Spotify's listening data and catalog licenses put it in position to build more AI features on its own data, as a platform holder in the Data sub-sector, including paid ones such as the planned remix service, which could add revenue on top of subscriptions. The OpenAI integration shows it can make its catalog and recommendations available to AI assistants, the Tools sub-sector's pattern of a service agents call, and management's stated aim is to be the service agents choose. How much it gains depends on rights holders agreeing to AI uses such as remixes and on device makers with their own assistants and music services, which its filing names as competitors; management itself expects little near-term revenue from new AI monetization.

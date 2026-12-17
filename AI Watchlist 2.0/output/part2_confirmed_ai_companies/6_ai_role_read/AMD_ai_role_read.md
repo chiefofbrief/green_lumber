@@ -1,0 +1,15 @@
+# AMD: Advanced Micro Devices, Inc.
+
+## What it does in AI today
+
+AMD takes part in AI mainly in the Processors sub-sector, as the second GPU supplier after Nvidia and a leading server CPU maker, and increasingly as a designer of whole AI systems. Its Instinct GPUs (MI350 in 2025, MI450 launched in 2026) and EPYC server CPUs drove Data Center revenue up 32% to $16.6 billion in 2025, then up 97% to $8.5 billion in the September 2026 quarter, 64% of the total. In October 2025 OpenAI agreed to deploy 6 gigawatts of AMD GPUs, starting with MI450, receiving a warrant for up to 160 million AMD shares that vests with purchases; news coverage reports similar penny warrants held by Meta and large GPU deals with Anthropic. Beyond chips, it sells Pensando AI NICs for scale-out networking, designs the Helios rack-scale platform, which it licenses to customers and their manufacturers rather than selling whole racks, and develops the open ROCm software stack. It bought ZT Systems for $4.4 billion in 2025, kept the design team and sold manufacturing to Sanmina, and in 2026 agreed to buy Taalas, an inference chip developer, for about $2.9 billion, and World Labs, to strengthen model research.
+
+It also supports demand financially: it commits to buy GPU cloud capacity it may resell, leases data centers for third parties and gives guarantees. In December 2026 management said it expects revenue to grow more than 80% in 2027, with server CPU and AI chip demand exceeding supply, and guided to about $17 billion in fourth-quarter revenue. News reports it gained server CPU share as agentic AI and inference lifted CPU demand. U.S. export controls cost it about $800 million in MI308 inventory charges in 2025 and limit China sales. R&D rose 25% to $8.1 billion in 2025, mostly for AI.
+
+## Its other businesses
+
+Client and Gaming, Ryzen PC processors, Radeon graphics and semi-custom chips for Sony and Microsoft consoles, grew 51% to $14.6 billion in 2025 but fell 8% in the September 2026 quarter as console chip demand dropped; Ryzen AI processors with on-chip NPUs make it a supplier of AI PCs. Embedded, mainly the former Xilinx FPGAs and adaptive SoCs (background knowledge) for industrial, automotive, aerospace and communications, was $3.5 billion in 2025, down 3%, and rose 29% in the September 2026 quarter. Its core competencies are x86 and GPU architecture, chiplet design and advanced packaging, CPU-GPU integration, FPGA technology and deep customer co-engineering, built on a large IP portfolio and fabless manufacturing at TSMC.
+
+## What it is well positioned to do in AI
+
+Its OpenAI commitment, demand that management says exceeds supply, and its annual GPU cadence position it to take a growing share of accelerator volume as fleets mix, with its ROCm software maturity the main determinant of how much. Its EPYC lead positions it for CPU demand that follows agent adoption. Helios, its AI NICs and its co-packaged optics acquisitions extend it into Racks and servers and Networking, and the Taalas deal into inference-specific silicon. Its embedded and PC lines give it a route to edge AI.

@@ -1,0 +1,13 @@
+# KMI: Kinder Morgan, Inc.
+
+## What it does in AI today
+
+Kinder Morgan's role in AI is moving natural gas to power plants and data centers, the gas transmission link the Power sub-sector identifies as where the shortage sits. The filing passages do not discuss data centers (the 10-K matched only risk language on generative AI and power shortages, and the September 2026 10-Q matched nothing), so the evidence comes from news. Its project backlog rose from $10.1 billion (Seeking Alpha, 2026-09-29) to $14.4 billion (Seeking Alpha, 2026-12-16), a roughly 50% jump (24/7 Wall Street, 2026-12-02), and includes a "hyperscaler-anchored pipeline"; these contracted projects have not yet reached the income statement. In October 2026 it added about $5.4 billion of expansion projects described as helping fuel AI power demand (Motley Fool, 2026-10-23), and the Motley Fool (2026-12-08) attributes the backlog to gas demand from power plants and data centers. Kinder Morgan plans $4.4 billion of capital investment in 2027, with adjusted EBITDA guided roughly flat, or about 4% growth excluding $335 million of unusual 2026 benefits (Seeking Alpha, 2026-12-09 and 2026-12-16). The sources do not say what share of the backlog or volumes serves data centers, and no internal AI use is described beyond risk language.
+
+## Its other businesses
+
+Kinder Morgan owns about 83,000 miles of pipelines and 143 terminals. Revenue was $15.2 billion in 2025 (+13%) and $12.7 billion in the nine months to September 2026 (+14%). Natural Gas Pipelines is the core, at $10.4 billion (68%) in 2025, up 26%, with interstate and intrastate pipelines, underground storage, gathering, processing and LNG liquefaction; firm transport services in the segment were $4.3 billion (+9%). Products Pipelines ($2.5 billion), Terminals ($1.4 billion) and CO2 for enhanced oil recovery ($1.1 billion) are smaller. About 96% of cash flows are predetermined by contracts (Seeking Alpha, 2026-12-09). Its hard-to-replicate assets are its national gas pipeline and storage network, rights of way and long-term firm contracts.
+
+## What it is well positioned to do in AI
+
+As one of the largest U.S. gas pipeline and storage owners, with a backlog that already includes a hyperscaler-anchored project, Kinder Morgan is set up to win further pipeline expansions and laterals serving gas-fired generation for data centers and utilities, and its storage helps supply the steady gas that on-site plants need. The size of that opportunity against its existing gas business, and how much of the backlog is truly data center-driven, is not quantified in the sources, and the evidence comes from analysts rather than the filings.

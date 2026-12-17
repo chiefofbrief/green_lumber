@@ -1,0 +1,15 @@
+# WDC: Western Digital Corporation
+
+## What it does in AI today
+
+Western Digital is now a pure hard disk drive (HDD) maker, reporting a single HDD segment after separating its flash business into Sandisk (background knowledge for the timing, early 2025). It sells high-capacity HDDs, overwhelmingly to cloud hyperscalers, which places it in mass storage below the flash tier of the Memory sub-sector. HDDs are not one of the memory tiers that sub-sector names, but they sit in the same data center storage hierarchy. The 10-Q says AI "is contributing to additional data storage requirements as the development and use of AI applications increase the volume of data that is generated, collected and retained, including data used to train and operate AI models," and the 10-K says demand for higher-capacity drives is accelerating, with longer production lead times. The rise in exabytes shipped was driven by "the increasing storage demands from AI," along with cloud growth, and prices per exabyte rose.
+
+Cloud revenue was $11,490 million in fiscal 2026 (to July 2026), up 38% and 89% of total, and $3,868 million in the quarter to October 2026, up 54%. Total revenue was $12,919 million for the year (up 36%) and $4,381 million for the quarter (up 55%). The AI share is not broken out. News reports cloud customers bought about 20% more capacity and paid about 25% more per exabyte, long-term agreements extending into 2029, customers seeking deals through 2031, gross margin guided to 60-61% for the December 2026 quarter, and the CEO saying in December 2026 that large customers had not changed spending plans. News also cites sovereign AI and neocloud customers broadening demand. The sources show no AI products of its own; it uses AI internally.
+
+## Its other businesses
+
+Client Devices ($726 million in fiscal 2026, up 31%) and Consumer ($703 million, up 13%) together are about 11% of revenue: lower-capacity HDDs for PCs, video and NAS (WD Red), and branded external drives. Client revenue jumped 119% in the latest quarter, mostly from a roughly 90% rise in price per exabyte. Western Digital's core assets are its magnetic recording and photonics expertise, nano-scale fabrication of heads and media, areal density and cost leadership, and long-standing supply agreements with the hyperscalers that buy most of its output; news notes it is one of three HDD makers, with Seagate and Toshiba.
+
+## What it is well positioned to do in AI
+
+Western Digital is set up to keep supplying the cheapest per-terabyte storage for the data AI generates and retains, mainly to hyperscalers, with multi-year agreements giving it visibility into the late 2020s and current tight supply supporting prices. Sovereign AI and neocloud buyers give it a route to diversify beyond its concentrated hyperscaler base. Its position depends on HDDs keeping their cost advantage over flash for bulk storage; all-flash vendors are targeting that workload, and news flags rising Toshiba supply. The sources give no basis for a role in faster memory tiers or in the compute side of AI.

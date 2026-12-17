@@ -1,0 +1,15 @@
+# CDNS: Cadence Design Systems, Inc.
+
+## What it does in AI today
+
+Cadence takes part in AI in both ways. First, it supplies the tools and building blocks used to make AI hardware. Its electronic design software, Palladium emulation and Protium prototyping hardware are used to design and verify GPUs and AI processors, and its FY2025 10-K names "Infrastructure AI," demand for HPC and AI chips for data centers and hyperscalers, as the first of three AI growth horizons. Its semiconductor IP includes HBM, PCI Express, CXL, SerDes and Universal Accelerator Link (UALink) interfaces used in AI chips; it bought Rambus memory and SerDes IP for $109 million, demonstrated UALink on TSMC N3P and won A14 certification (September 2026). Its Reality digital twin models data center reliability, capacity and cooling, and it launched a sovereign AI data center in Munich with NVIDIA (October 2026).
+
+Second, it builds AI into its own products: generative and agentic tools across verification (Verisium, an acquired agentic verification technology), PCB design (Allegro X AI) and multiphysics optimization, "AI Super Agents" (ChipStack, InnoStack, ViraStack, AuraStack), an RTL generation agent from natural language (September 2026), a Maestro AI model portfolio (October 2026), and the Millennium M2000 supercomputer co-developed with NVIDIA. Customers report large gains: Renesas cut engineering effort 94% in one study; Nokia runs design workflows 5x faster. No AI revenue is split out, but revenue grew 22% in the September 2026 quarter to $1.63 billion, backlog reached a record $8.2 billion, and the 2026 outlook was raised; the CEO says agent adoption is faster than expected and expects AI chip R&D to support demand even if data center spending slows.
+
+## Its other businesses
+
+Cadence reports one segment: revenue of $5.30 billion in 2025, up 14%, 91% product and maintenance. Beyond AI chips it serves mobile, automotive, aerospace and defense, industrial and consumer electronics design, through core EDA (Virtuoso, digital implementation and sign-off), system design and analysis (Allegro, OrCAD, computational fluid dynamics, and Hexagon's design and engineering business with MSC Nastran), and IP including Tensilica processors. Its core assets are decades of proprietary design software certified on leading foundry processes, emulation hardware and a large, sticky installed base of chip and system designers.
+
+## What it is well positioned to do in AI
+
+Every new accelerator, custom ASIC and AI networking chip must be designed and verified, so Cadence's tools and interface IP (HBM, UALink, SerDes) give it a share of AI chip development across GPU makers, ASIC designers and hyperscalers, whichever accelerators win, which is a supplier role to Processors, Memory and Networking. Its emulation hardware gains as chips grow larger, and its data center digital twin and thermal analysis reach into cooling design. Its design agents could raise the value it captures per engineer. Confidence is reasonably high given the backlog, though competition from Synopsys and Siemens and customer leverage are noted risks.

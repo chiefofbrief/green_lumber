@@ -1,0 +1,15 @@
+# MSFT: Microsoft Corporation
+
+## What it does in AI today
+
+Microsoft takes part in AI at nearly every layer. As a cloud provider (Runtime), Azure sells GPU infrastructure-as-a-service and Foundry, a platform to build, customize and run AI applications and agents with "the latest models," backed by custom silicon and chip partnerships (an expanded Nvidia partnership in October 2026 and a Cerebras deal in November 2026, per news). Azure revenue was $33.2 billion in the quarter to September 2026, up 48%, and news cites a commercial backlog of $677 billion, up 73%. In applications, it sells Microsoft 365 Copilot, GitHub Copilot, Security Copilot, Agent 365 for securing agents, and agentic features in Dynamics 365 and LinkedIn. Since fiscal 2027 it reports an "Agents and Infra" segment, $76.8 billion in the quarter, up 25%.
+
+It also builds its own models (news reports MAI-Base-2 and a medical diagnostic system in October 2026) while relying heavily on partners: it is a major investor in OpenAI and receives revenue-sharing payments, its partnership was extended in October 2025 and April 2026, and news says it quadrupled its stake in Anthropic, which also rents its servers. The investment is very large: fiscal 2026 filings tie cost-of-revenue growth of 44% in Intelligent Cloud to AI infrastructure, Microsoft Cloud gross margin fell to 66% on that spending, R&D rose 9% to $35.6 billion on compute, AI talent and data, and news reports more than $50 billion of capex planned for the December 2026 quarter and a $25 billion bond issue. The filings warn that overestimating demand could leave infrastructure underused and impaired.
+
+## Its other businesses
+
+Beyond AI, Microsoft's core is Microsoft 365 commercial ($102 billion in fiscal 2026, up 16%) and consumer ($9.2 billion), Windows and devices ($17.1 billion, down 1%), Xbox gaming ($21.8 billion, down 7%, with impairments), LinkedIn ($19.8 billion, up 11%), search advertising ($15.2 billion), Dynamics ($9.0 billion) and server software such as SQL Server and Windows Server. Total revenue was $331.8 billion, up 18%. Its strengths are a vast enterprise installed base and distribution, data held inside Office, Teams, LinkedIn, GitHub and Dynamics, a global datacenter footprint with scale economies, identity and security products, and the balance sheet to fund the buildout.
+
+## What it is well positioned to do in AI
+
+Azure's scale, its model partnerships and its own silicon position it to keep capturing AI training and inference demand as a cloud provider in Runtime, though capacity, power and component costs constrain it. Its installed base in productivity, developer tools and business applications lets it sell agents and Copilot seats into existing customers and ground them in data it already holds (Data and Tools), and Agent 365 and its identity and security business give it reach into Trust for agents. The risk the sources name is that AI agents from model providers such as Anthropic could weaken the per-seat Office model, and heavy spending must earn a return.

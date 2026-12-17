@@ -1,0 +1,15 @@
+# EME: EMCOR Group, Inc.
+
+## What it does in AI today
+
+EMCOR supplies the Electrical equipment and Cooling sub-sectors as a specialty contractor that installs the electrical distribution, power supply, low-voltage and fiber cabling, and mechanical cooling systems of data centers. The 10-K says industry growth comes partly from "growth in digital processing, cloud computing, data storage, and the emergence of artificial intelligence," and that data center spending to support cloud and AI "has increased demand for our services in recent years." In both its US electrical and US mechanical segments, the network and communications sector, "predominantly driven by greater demand for data center construction projects," was the largest source of revenue growth in 2025 and again in 2026, with the mechanical segment citing "expanded scope associated with increased cooling requirements" (10-Q). Revenue rose 17% to $17.0 billion in 2025 and 29% to $5.5 billion in the quarter to September 30, 2026; US electrical construction grew 52% to $5.1 billion in 2025 (FMP).
+
+News adds the scale: data center remaining performance obligations reached a record $8.74 billion, mechanical data center sales rose nearly 130%, management raised its 2026 revenue and earnings outlook, and it made five electrical acquisitions for about $750 million (expected to add $250 million to $275 million in late-2026 revenue) and agreed to acquire P1 to strengthen data center capabilities in the Midwest. The sources show no AI products of its own; the 10-K mentions its own AI tool use only as a risk.
+
+## Its other businesses
+
+Beyond data centers, its construction segments serve healthcare, institutional, manufacturing, water and wastewater, commercial and transportation customers. US Building Services ($3.2 billion in 2025, flat) provides facilities maintenance, mobile mechanical service and energy programs; US Industrial Services ($1.3 billion, roughly flat) serves refineries and petrochemical plants; UK Building Services is $471 million. US mechanical construction was $7.1 billion, up 10%. These show its competencies: a large skilled electrical and mechanical workforce, complex critical-systems work (high-purity, clean-room, critical power), national reach built through acquisitions, and a recurring service base that maintains buildings after construction.
+
+## What it is well positioned to do in AI
+
+EMCOR is positioned to take a larger share of the electrical and mechanical fit-out of data centers, since data center work already leads its backlog and its mechanical scope is growing with heavier cooling requirements, which points to liquid cooling piping and plant work as accelerators get denser. Its electrical acquisitions and the P1 deal extend its regional reach for hyperscale projects. Its building services arm gives it a route into maintaining finished data centers, though the sources do not show how much of that work it does today. Its diversified end markets mean data centers are a large but not sole driver.

@@ -1,0 +1,15 @@
+# PUBM: PubMatic, Inc.
+
+## What it does in AI today
+
+PubMatic runs AI inside its own advertising exchange rather than supplying the AI sub-sectors. It calls itself an "AI-powered advertising technology company": the 10-K says machine learning, generative AI and agentic workflows now drive real-time bid pricing, yield optimization, fraud detection, traffic shaping and demand allocation, running "thousands of algorithmic iterations on trillions of data points per month" across over a hundred billion daily auctions. It sells AI products as new revenue streams: Intelligent Yield, which uses adaptive learning models to automate publisher pricing; AI Insights; and AI-powered agentic buyer and publisher platforms for campaign discovery, planning and activation, which a Seeking Alpha note (October 2026) calls AgenticOS, citing early results of 2x reach per dollar and 87% faster campaign setup. It contributes to the IAB Tech Lab's Ad Creative Protocol for agentic buying, and its Decision Fabric lets partners run containerized AI targeting models inside its platform (December 2026, with inPowered AI and Bedrock). It relies on a limited number of third-party AI model providers and runs its own hardware in colocation sites.
+
+The 10-K says revenue is "not yet heavily dependent on AI-specific products," but management expects AI to become an increasingly material contributor and guided to 2026 growth partly from "new revenue streams including AI products." Q3 2026 revenue rose 17% to $80 million, growth accelerating for a third quarter. The 10-K warns that AI assistants and "zero-click" discovery could shrink open-web ad traffic and that buyers' AI agents could push down prices.
+
+## Its other businesses
+
+PubMatic is an independent sell-side platform connecting publishers and app developers with advertisers through header bidding (OpenWrap), private marketplaces, Activate for buyers, commerce media (Convert), identity and audience data tools, increasingly in CTV and mobile apps, which make up about 60% of revenue per one analyst. Revenue was $283 million in 2025 (−3%, hit by a large buyer's bidding change) and $221 million in the nine months to September 2026 (+9%). Its capabilities are owned global transaction infrastructure, neutrality between buyers and sellers, premium publisher relationships (Sony Pictures, Nippon TV in late 2026) and fraud controls.
+
+## What it is well positioned to do in AI
+
+Its bid, impression and audience data flowing through its auctions places it in the Data sub-sector as a platform holding proprietary data, supporting further AI yield and targeting products such as Intelligent Yield. Its agentic buying tools, AdCP work and Decision Fabric position it in the Tools sub-sector as the exchange that advertisers' buying agents call to transact, if agentic buying spreads. Both rest on the open web keeping its share of ad spend, which the 10-K itself names as at risk from AI-mediated consumer surfaces. The evidence gives no basis for a role in the physical sub-sectors.

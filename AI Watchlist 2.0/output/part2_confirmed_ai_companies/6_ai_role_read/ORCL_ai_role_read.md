@@ -1,0 +1,15 @@
+# ORCL: Oracle Corporation
+
+## What it does in AI today
+
+Oracle's main role in AI is as a cloud provider renting GPU capacity for model training and inference, which places it in the Runtime sub-sector as an infrastructure supplier to AI labs. Oracle Cloud Infrastructure (OCI) revenue was $18.1 billion in the year to May 2026, up 77%, and $10.0 billion in the quarter to November 2026, up 146%, now 45% of total revenue. News cites a backlog of $638 billion, management saying the buildout is funded through fiscal 2030 and expecting free cash flow to turn positive in the second half of fiscal 2028, about 850 MW of AI capacity delivered in one quarter at 97.9% utilization, and $288 billion in lease commitments. OpenAI is the key customer: the Stargate "Project Jupiter" campus in New Mexico is built for it, and Oracle issued a force majeure notice there in September 2026 over local opposition and permitting delays. News also reports Microsoft walking away from an Oracle GPU deal, a $7 billion Tencent lease cancelled after US intervention, partnerships with Cerebras for inference, and power supply deals with DTE Energy and Bloom Energy.
+
+Oracle also builds AI into its software: Oracle AI Database with AI Vector Search, Select AI and a Private AI Agent Factory that let customers use LLMs of their choice on their own data without copying it; the self-managing Autonomous AI Database; and AI features in its Fusion and NetSuite applications and Oracle Health (Data Intelligence). The 10-K says it relies on partners for some AI products and that power, GPU and memory supply constrain it; the CEO said memory could constrain AI infrastructure for years (November 2026). AI-driven restructuring will cost up to $2.1 billion.
+
+## Its other businesses
+
+Oracle's long-standing businesses are database and middleware software, Java, enterprise applications and hardware. Total revenue was $67.4 billion in fiscal 2026, up 17%. Software license and support revenue was $24.5 billion, down 1%; cloud applications (Fusion ERP, HCM, SCM, NetSuite) were $15.9 billion, up 11%; services $5.7 billion; hardware $3.1 billion. Its strengths are Oracle Database, described as the world's most popular enterprise database, with a vast installed base holding enterprise transaction data; Exadata engineered systems; multicloud database deals that place its database inside AWS, Azure and Google Cloud; sovereign and dedicated-region cloud options; and deep relationships with large enterprises and governments.
+
+## What it is well positioned to do in AI
+
+Its contracted backlog, data center pipeline and power deals position it to keep growing as a GPU cloud for model builders, though concentration in OpenAI, heavy debt and lease financing, and site delays make that growth fragile. Its database, where much enterprise data already sits, gives it a basis to sell retrieval and agent tooling on that data (Data), and its business applications are systems where agents would act (Tools). Sovereign and dedicated-region offerings give it reach into governments and regulated industries that need AI on their premises.

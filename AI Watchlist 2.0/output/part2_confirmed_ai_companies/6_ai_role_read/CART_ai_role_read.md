@@ -1,0 +1,15 @@
+# CART: Maplebear Inc.
+
+## What it does in AI today
+
+Instacart (Maplebear) uses AI across its grocery marketplace, sells AI tools to grocery retailers, and is starting to work with outside shopping agents. The 2025 10-K says AI underpins its products, tools and insights, and that it builds machine learning models for payment processing, customer service, shopper onboarding, support workflows, and the batching, picking and routing that guide shoppers. Its enterprise line includes a recently launched "AI Solutions" collection that brings AI-powered capabilities to retail partners, which the company lists among initiatives with "lengthy return on investment time horizons"; the 10-K also cites "AI platform partnerships" that help retailers grow "in an AI-powered world." In September 2026 it agreed to let Meta's personal AI shopping agent, Muse, work with Instacart, described in news as the latest in a list of AI partners. Its AI products rely partly on third-party model providers, including large language models.
+
+No revenue figure, customer count or spending total for AI Solutions or other AI work was found in the sources, and no AI guidance. The 10-Q flags that third-party agents "capable of performing online tasks on behalf of users" may change how consumers reach Instacart, including its advertising, or divert them altogether; news coverage of the Meta Muse deal frames it as both a partnership and a competitive threat. It also reports that AI-assisted scrapers have taken its digital catalog without authorization. DoorDash agreed in late October 2026 to acquire Instacart for about $17 billion.
+
+## Its other businesses
+
+Instacart runs an online grocery marketplace connecting consumers, retailers and independent shoppers, plus Instacart Ads (a retail media business for consumer brands) and Instacart Enterprise (e-commerce, in-store "Connected Stores" technology and fulfillment software for retailers). Revenue was $3,742 million in 2025, up 11%: transaction revenue $2,677 million (72%) and advertising and other $1,065 million (28%), each up 11%. Q3 2026 revenue was $1,095 million, up 17%, with advertising and other up 23%. Its strengths are integrations with a large network of grocery retailers, a product catalog and inventory data across many stores, purchase data that powers closed-loop ad measurement, and a shopper network that fulfills orders within hours.
+
+## What it is well positioned to do in AI
+
+Instacart is positioned to act as the fulfillment and catalog layer that shopping agents call to buy groceries, a Tools-sub-sector role it is already testing with Meta's Muse, because agents need live store inventory, pricing and delivery that it aggregates across retailers. Its grocery purchase data gives it a Data position for ad targeting and retail AI tools. The same agent shift could weaken its consumer app and ad business if agents bypass its storefront, and the pending DoorDash acquisition means any such position would likely be pursued inside DoorDash.

@@ -1,0 +1,15 @@
+# RDVT: Red Violet, Inc.
+
+## What it does in AI today
+
+Red Violet is a data provider whose product is built on machine learning, which places it in the Data sub-sector as a company that holds data. Its cloud-native CORE platform ingests public-record data (property, identity, bankruptcy, lien, judgment, vehicle, phone and similar records bought under licensing agreements), publicly available data and internally generated data, and uses IRON, its "proprietary entity resolution, data processing, and machine learning framework," to link billions of records into a longitudinal consumer identity graph. Supervised and unsupervised machine-learning models normalize the data, resolve identities, map relationships and produce risk signals, which customers query through the idiCORE investigative platform and the FOREWARN app for identity verification, fraud prevention, due diligence, compliance and investigations. The 10-K says AI and machine learning were "embedded directly into CORE's architecture from inception," that it also uses generative AI, and that it is making continuing investments to embed AI further in customer workflows. Customers span financial services, insurance, healthcare, retail, telecom, collections, law enforcement and government.
+
+The sources give no figure that separates AI from the rest of the business, since the whole platform is built on it. Revenue grew 20% to $90 million in 2025 and 20% to $80 million in the nine months to September 2026, with a record Q3 that news attributes to identity-intelligence demand, enterprise growth, AI investments and government opportunities. Its fixed-fee data licensing keeps costs flat as revenue grows: cost of revenue fell to 14% of revenue in Q3 2026.
+
+## Its other businesses
+
+Red Violet has no material business outside CORE-based identity intelligence; idiCORE serves enterprise and government investigators, and FOREWARN serves real estate and other professionals meeting consumers. Its capabilities are its accumulated identity graph and entity-resolution technology, long-term data licensing agreements ($32 million of commitments at September 2026), compliance with regulated-data rules and certifications, and a leadership team that built earlier companies in the industry. It competes with LexisNexis, TransUnion and Thomson Reuters.
+
+## What it is well positioned to do in AI
+
+Its identity graph and entity-resolution technology position it to supply identity and risk data that AI-driven fraud, compliance and investigation workflows need, and to keep adding AI features inside customers' workflows, as management plans. Because the sources describe a rising need to verify identities, its data could also feed checks on who stands behind agent-initiated transactions, a possible link to the Trust sub-sector, but the sources show no product aimed at agents. Much of its raw data is licensed public records rather than exclusive, so its edge rests on its resolution and linkage. Privacy and AI regulation could restrict its data use, as the 10-K warns.

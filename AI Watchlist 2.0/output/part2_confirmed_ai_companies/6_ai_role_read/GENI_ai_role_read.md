@@ -1,0 +1,13 @@
+# GENI: Genius Sports Limited
+
+## What it does in AI today
+
+Genius Sports builds and runs its own AI on proprietary sports data rather than supplying the AI sub-sectors, which makes it a Data holder. Its core asset is GeniusIQ, a data and AI platform that uses an in-venue optical tracking system (cameras plus computer vision and machine learning, largely from its 2021 Second Spectrum acquisition) to capture billions of data points per game in near real time, including "mesh" tracking of the full surface of every player and the ball, and 3D pose data that feeds coaching insights, officiating support and betting products (20-F, 2025). It holds official data rights with leagues and has sold this technology to broadcasters across the NFL, NBA, EPL and NCAA ecosystems; media customers such as ESPN, CBS, TNT Sports and NFL+ use its AI-powered video augmentation. It also runs AI-driven automated streaming production for leagues, machine-learning augmented streams, simulated sports products, and data-driven ad targeting, supported by a proprietary fan behavior database from Sports Innovation Lab (acquired 2025). It won Best Use of AI at the 2025 SportsPro Media Awards. It has more than 500 R&D staff. No AI-specific revenue, investment or guidance was found in the sources; it is integrating Legend, an acquired business with its own AI platform. The 20-F warns that third parties using AI to scrape sports data could undermine its exclusive rights.
+
+## Its other businesses
+
+All of Genius's revenue rests on the same data and technology. Betting technology, content and services (official data feeds, odds, risk management and integrity monitoring for sportsbooks) was $472 million in 2025 (70%, +33%); media technology (broadcast augmentation, advertising and fan engagement) $144 million (22%, +37%); and sports technology for leagues $53 million (8%, +5%). Total revenue was $669 million (+31%). In Q3 2026 it beat guidance, raised its full-year outlook and produced $54 million of free cash flow. Its hard-to-replicate assets are exclusive official data rights with major leagues, installed in-venue tracking systems, and long relationships across leagues, sportsbooks and broadcasters.
+
+## What it is well positioned to do in AI
+
+GeniusIQ's tracking data, gathered under exclusive league rights, is the kind of proprietary data models cannot get elsewhere, so it can build more AI products on it for betting, broadcasting, officiating and coaching, and could license or offer it through APIs to platforms, as the December 2026 TikTok NFL data partnership suggests. Its media relationships give it routes to sell AI-generated video and personalized content. The sources show no evidence of it selling data to AI labs, so that remains unproven.

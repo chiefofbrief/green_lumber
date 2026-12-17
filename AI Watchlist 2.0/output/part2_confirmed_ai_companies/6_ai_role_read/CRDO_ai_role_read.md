@@ -1,0 +1,15 @@
+# CRDO: Credo Technology Group Holding Ltd
+
+## What it does in AI today
+
+Credo is a Networking supplier whose growth comes almost entirely from AI data centers. Its main product is the ZeroFlap active electrical cable (AEC), a copper cable with Credo's SerDes/DSP chips inside, used for server-to-switch and rack-to-rack links at 100G to 1.6T. Its CLOS AECs use up to 50% less power than optics, and its 7-meter AECs run from GPU to switch in liquid-cooled AI racks. It also sells optical PAM4 DSPs, including Bluebird, a 3nm 200G-per-lane DSP for 1.6T transceivers, and linear-receive-optics DSPs. Other products are its own ZeroFlap optical transceivers (co-developed with Oracle to reduce link flaps), PCIe 6/CXL retimers, SerDes chiplets, and the PILOT diagnostics software. Customers are hyperscalers, neoclouds, OEMs, ODMs and optical module makers. Revenue tripled (+206%) to $1.34 billion in fiscal 2026 (to May 2, 2026), and AEC volume drove over 99% of the increase. The October 2026 quarter grew 102% to $540 million. Concentration is high: news says xAI was about half of that quarter's revenue, and the top 10 customers were 90% of fiscal 2026 revenue.
+
+Credo is investing to move into optics and memory. It bought DustPhotonics (silicon photonics PICs, $1.3 billion, May 2026) to integrate SerDes, DSP, silicon photonics and modules; Hyperlume (microLED chip-to-chip optics, $92 million, September 2025), on which it is building 30-meter microLED active cables for 2027; and a third company with link-layer IP for scale-up and scale-out. Its OmniConnect platform and Weaver gearbox (November 2025) extend LPDDR memory off the package to address the inference memory wall. It supports UALink, ESUN and SUE scale-up standards. Per news, management expects fiscal 2027 revenue growth of about 85%, AEC growth of 50-60% and more than $600 million of optical revenue.
+
+## Its other businesses
+
+The sources show little revenue outside AI and cloud data centers. In fiscal 2025, licensing and engineering services were about $24 million of $437 million, and the 10-K also lists 5G, IoT, enterprise and HPC markets, which are not sized. Its core competency is proprietary SerDes and DSP design that matches competitors' performance on older, cheaper process nodes (its "n-1 advantage"). It also has system-level integration of chips into cables and modules, and close design relationships with all the major hyperscalers. Manufacturing is outsourced to TSMC, ASE, Amkor and BizLink.
+
+## What it is well positioned to do in AI
+
+Credo is positioned to keep gaining as scale-out and in-rack links multiply, since AECs are its proven product and copper may last longer inside the rack. Its silicon photonics, DSPs, transceivers and microLED cables position it for the shift to optics, including co-packaged designs where pluggable DSPs could lose value. OmniConnect gives it an early, unproven entry into memory expansion for inference. Its reliance on a few customers, especially xAI, is the main limit on how far this can be extended.

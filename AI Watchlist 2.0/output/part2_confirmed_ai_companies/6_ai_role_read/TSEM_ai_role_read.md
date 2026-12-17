@@ -1,0 +1,15 @@
+# TSEM: Tower Semiconductor Ltd.
+
+## What it does in AI today
+
+Tower is a specialty analog foundry whose main AI business is making silicon photonics (SiPho) and silicon-germanium (SiGe) wafers for optical transceivers in AI data centers, which places it in networking, as optical beyond the rack. Its SiPho chips include waveguides, modulators and photodiodes, and it offers a platform that builds InP lasers into the SiPho chip. Its SiGe chips are the electrical ICs in the same modules. The 20-F says its 200mm (PH18) and 300mm (PH45) SiPho platforms have "benefited from AI-driven growth in optical interconnects" and lead the 400G to 1.6T market. It is ramping a 1.6T platform and developing 3.2T and co-packaged optics, using wafer bonding, DWDM lasers and TSVs. Its customers include module integrators for AI and data centers. In the last 13 weeks it announced near-package optics work with Innolight, an expanded multi-year SiGe capacity deal with Semtech, and high-volume shipments of laser-integrated optical engine chips with NewPhotonics for scale-out and scale-up links.
+
+The company has planned $920M of capex, mainly for SiPho and SiGe capacity. Q3 2026 revenue was a record $526M, up 33%, on "accelerating demand for silicon photonics used in AI infrastructure." News reports that management raised its 2028 targets to $3.6B of revenue and $1.2B of net income, against $1.57B of revenue in 2025, with customer backlogs into 2029. News also says its fully used 300mm capacity could triple to 30,000 wafers a month by Q3 2027 and reach 40,000 by 2029. The 20-F warns that AI wafer prices and demand may be volatile.
+
+## Its other businesses
+
+Revenue was $1.57B in 2025 (+9%); the sources give no split by technology. Besides photonics, Tower makes RF-SOI and SiGe parts for smartphones and wireless, power management (BCD) chips, CMOS image sensors for industrial, medical and automotive uses, MEMS and other analog chips. It runs fabs in Israel, Newport Beach in California, and Japan (TPSCo, 51% from Panasonic), and is often a sole or second source for fabless companies and IDMs. Its capabilities are a broad set of specialty analog processes, many developed with customers, mature high-yield fabs, design enablement, and process-transfer services. It competes with larger foundries on specialty process rather than on leading-edge nodes.
+
+## What it is well positioned to do in AI
+
+Tower is positioned as a leading merchant foundry for silicon photonics as optical links in AI clusters move to 1.6T and 3.2T, with SiGe companion chips sold into the same transceivers. Its work on built-in lasers, near-package optics and co-packaged optics gives it a route to keep its role if optics move next to the chip and pluggable modules lose share, since SiPho would still be needed. Large capacity additions and backlogs into 2029 support growth through 2028 if demand holds. Its 20-F flags the risks: price pressure if AI demand falls, demand shifting to processes it does not run, and larger foundries such as TSMC moving into silicon photonics.

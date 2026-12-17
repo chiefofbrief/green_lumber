@@ -1,0 +1,13 @@
+# LFUS: Littelfuse, Inc.
+
+## What it does in AI today
+
+Littelfuse sells circuit protection, power semiconductors, passive components and sensors, and its company description lists data centers and telecommunications, power supplies and power conversion among its Electronics segment end markets. That places it as a component supplier to the Electrical equipment sub-sector, protecting and switching power inside data center power systems and server power supplies. The sources show data centers as a growth driver but give no data center revenue figure: on its Q3 2026 call (October 2026) management reported record sales of $767 million, up 23% (22% organic), citing "broad demand across data centers, industrial infrastructure and commercial vehicles," with adjusted EPS up 96%. In that quarter Electronics passive products and sensors grew 30% and Industrial grew 65%, but the sources do not say how much of either came from data centers. Filing passages mention AI only as a cybersecurity risk, and only three AI-related news articles appeared in 13 weeks, so the sources show no AI-specific products, investments or guidance, and no AI that Littelfuse builds for itself.
+
+## Its other businesses
+
+Littelfuse had $2.39 billion of revenue in 2025, up 9%. Electronics ($1.35 billion, 56%) splits between passive products and sensors ($676 million, up 18%) and power semiconductors ($670 million, up 9%), serving motor drives, automotive electronics, EV charging, energy storage, medical and appliances. Transportation ($676 million, 28%, flat) sells circuit protection, power control and sensing to car, truck and off-road vehicle makers and aftermarket. Industrial ($364 million, 15%, up 10%; up 54% over nine months of 2026, likely helped by the Basler Electric acquisition, background knowledge) sells industrial protection, controls and sensors for renewables, factory automation and HVAC. Its competencies are circuit protection know-how built over nearly a century (founded 1927), power semiconductor design, and broad OEM and distributor reach.
+
+## What it is well positioned to do in AI
+
+Littelfuse's data center sales, which management named as a growth driver in Q3 2026, and its circuit protection and power semiconductor capabilities give it a basis to sell more protection and switching components as rack power density rises and data center power distribution grows. Its power semiconductor line gives a plausible but unevidenced route into power conversion for 800V DC designs. The sources give no data center revenue share or AI-specific products, so the size of this position cannot be judged from them.

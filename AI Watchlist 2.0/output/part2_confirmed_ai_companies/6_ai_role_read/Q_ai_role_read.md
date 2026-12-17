@@ -1,0 +1,15 @@
+# Q: Qnity Electronics, Inc.
+
+## What it does in AI today
+
+Qnity supplies materials used to make and package chips, which places it among the equipment and materials suppliers for wafers and advanced packaging and for memory. Its Semiconductor Technologies segment sells chemical-mechanical planarization pads and slurries and lithographic materials for every wavelength including EUV, which go into leading-edge logic, advanced DRAM, HBM and 3D NAND. Its Interconnect Solutions segment sells plating chemistries for advanced packaging (copper pillars linking chips to interposers and substrates, and micro-solder bumps used to stack HBM dies), materials for the high-layer-count PCBs used in AI servers, and Laird thermal interface materials, including phase-change materials for AI processors. In October 2026 it launched Laird cooling products for DDR5 memory modules in AI data centers.
+
+AI is named as the main driver of recent growth. Revenue rose 22% to $1,556M in the September 2026 quarter, with Interconnect Solutions up 30% on "AI driven technology ramps" and share gains in advanced packaging, AI PCBs and thermal management, and its adjusted EBITDA up 55%. Semiconductor Technologies rose 15%, driven by AI applications in advanced logic, memory and packaging. Over nine months revenue rose 21% to $4,300M. News reports that management raised its full-year 2026 outlook in November and is expanding capacity. The sources do not give a share of revenue tied specifically to AI.
+
+## Its other businesses
+
+All of its revenue comes from electronics materials, $4.75B in 2025 (+10%): Semiconductor Technologies $2.64B (56%, +8%) and Interconnect Solutions $2.11B (44%, +12%). Outside AI, the same products go into smartphones, automotive electronics, 5G, OLED displays and flexible circuits (polyimide films), including new ultra-thin flex materials for phones and AR glasses. What this shows is materials science qualified into chipmakers' process roadmaps. Once a material is qualified, it is hard for a customer to switch, and the company says its products are qualified into customers' roadmaps. Its brands are long established (the IC1000 pads and the EPIC and MEGAPOSIT resists), and it has worked closely with foundries and memory makers for many years. It was spun out of DuPont's electronics business in 2025 (background knowledge).
+
+## What it is well positioned to do in AI
+
+Qnity's revenue should track wafer starts at advanced nodes, HBM stacking and advanced packaging volumes. Its filings say more chip layers raise material intensity and price per wafer, so growth in leading-edge and HBM output could lift its sales faster than unit volumes. Its plating chemistries for copper pillars and HBM micro-bumps tie it directly to the packaging capacity being added, including TSMC's plans to roughly double advanced packaging capacity. Its thermal interface materials give it a smaller position in cooling as chips and memory run hotter, and its PCB materials gain as AI servers use denser boards. It does not sell finished systems, so it gains from volume rather than from any single accelerator design winning.

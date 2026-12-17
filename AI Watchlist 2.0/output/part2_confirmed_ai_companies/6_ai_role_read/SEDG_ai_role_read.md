@@ -1,0 +1,15 @@
+# SEDG: SolarEdge Technologies, Inc.
+
+## What it does in AI today
+
+SolarEdge is developing a product for the Electrical equipment sub-sector but has not shown sales of it yet. Its 10-Q for the quarter to September 2026 says that, alongside its core business, it is developing a DC-native "grid-to-rack" power train for AI data centers. The system carries power from the medium-voltage grid connection through conversion, distribution and protection to the compute rack. It is built around a solid-state transformer (SST) that converts medium-voltage AC directly to an 800 V DC distribution bus. In October 2026 the company showed this MVAC-to-800 VDC technology, including an SST cell and a model of a containerized design, at Nvidia's AI Factory MGX ecosystem showcase at the OCP Global Summit. A Zacks article the same month described SolarEdge as targeting AI data centers with 800 VDC technology. The sources give no customers, orders, revenue, investment amount or launch date for the product.
+
+It also uses AI in its own products and operations, on a small scale. Its ONE home energy management offering uses AI algorithms that combine weather, utility rates, usage patterns and homeowner preferences into a daily energy plan. In December 2025 it began rolling out AI-powered virtual support agents and an AI assistant for its support staff. It lists "implementation of AI features and solutions" as one of the ways it competes, and it says its own AI use "remains in the early phases".
+
+## Its other businesses
+
+SolarEdge sells DC-optimized inverter systems for solar, mainly residential and commercial rooftops, and reports as one segment. Revenue was $1,184 million in 2025, up 31% after falling 70% in 2024 from $2,977 million. In 2025, optimizers were 41% of revenue, inverters 28% and batteries for PV 24%. In the nine months to September 2026 revenue rose 16%, led by batteries (up 82%), while optimizers and inverters fell. Its core strengths are power electronics: DC power conversion, optimizers and inverters, together with a large installed base, a cloud monitoring platform that collects data from that base, and distribution through installers, distributors and EPCs. Its company profile also lists UPS, battery cells and packs, and virtual power plants.
+
+## What it is well positioned to do in AI
+
+SolarEdge's long experience in DC power conversion gives it a credible technical basis for the power conversion part of the Electrical equipment sub-sector, specifically the solid-state transformers and 800 V DC distribution that new data center designs may adopt. Its presence in Nvidia's MGX ecosystem showcase suggests it has a route to the designs of the main accelerator platform. But the product is still in development, with no customers or revenue in the sources, and the sub-sector notes that when 800 V DC reaches scale is unclear. Any position therefore depends on both its own product succeeding and 800 V DC being adopted. Its home energy AI and support agents serve its existing solar customers and do not position it in the AI sub-sectors.

@@ -1,0 +1,15 @@
+# FSLY: Fastly, Inc.
+
+## What it does in AI today
+
+Fastly runs an edge cloud (content delivery, edge computing and security) and sells AI-specific features on it, mostly to manage and secure machine-driven web traffic. Its 10-K for 2025 frames the company around agentic AI, saying autonomous agents are driving the bulk of internet traffic. Its AI products are: AI Bot Management, which identifies AI crawlers and agents and lets customers block, rate-limit or charge them, with a Tollbit integration that sends AI bots to a paywall; Key-Value Store for semantic caching of LLM responses to cut calls to model APIs; Object Storage for training datasets; Fanout for real-time messaging between agents; Image Optimizer as preprocessing before AI models; and an open-source MCP server that lets Claude, Gemini, OpenAI, Cursor and other assistants manage Fastly services in natural language. It also launched an AI firewall in September 2026, and uses an AI-driven threat engine for DDoS defence. These fit the Trust sub-sector (agent and bot security), with smaller links to Tools (MCP) and Runtime (caching at the edge).
+
+The sources give no revenue figure for AI products. Management said in November and December 2026 that security is its nearest-term way to earn money from AI traffic growth; it raised its 2026 outlook after a record third quarter, and at its September 2026 investor day targeted $1.1 to $1.3 billion of revenue by 2029, citing AI traffic. Its 10-Q notes AI adoption may raise its own server and network capacity needs.
+
+## Its other businesses
+
+Fastly's revenue was $624 million in 2025, up 15%: network services (content delivery and streaming) $478 million (77%), security $125 million (20%, up 21%) and other, mainly compute, $21 million. Revenue grew faster in 2026, 21% to $547 million in the first nine months, and its top customers expanded spending 46%. Its strengths are a programmable global edge network handling around 5 trillion requests a day, a WebAssembly compute environment that runs code in microseconds, and a security suite (web application firewall, bot management, DDoS protection) that Gartner and IDC rank among leaders. It serves media, publishing, e-commerce and technology companies, with notable concentration in large customers, and has partnerships with Jio Platforms and Comcast.
+
+## What it is well positioned to do in AI
+
+Fastly is positioned to sell controls over agent and bot traffic to websites in the Trust sub-sector: it already sits in the path of its customers' traffic, so identifying, permitting, blocking or charging AI agents extends what it sells, and the Tollbit paywall ties this to agent payments in the Tools sub-sector. More machine-generated traffic would also add to its delivery volumes. Semantic caching and edge compute give it a smaller opening to run parts of AI applications close to users, though the sources show little revenue from compute. Larger rivals such as Cloudflare compete in the same space (background knowledge), and the reliance on a few large customers adds uncertainty to how much of this it captures.

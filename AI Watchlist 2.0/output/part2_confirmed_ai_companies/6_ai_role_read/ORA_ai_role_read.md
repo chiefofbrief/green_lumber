@@ -1,0 +1,15 @@
+# ORA: Ormat Technologies, Inc.
+
+## What it does in AI today
+
+Ormat takes part in AI as a supplier to the Power sub-sector, selling baseload geothermal power, and increasingly storage, into demand that its 2025 10-K attributes in part to data centers and hyperscalers. It has signed two data center contracts in 2026. In February 2026 it entered a long-term portfolio PPA to supply up to 150 MW of new geothermal capacity for Google's data center needs through NV Energy's Clean Transition Tariff, which is expected to support several new Nevada projects with deliveries starting between 2028 and 2030; it still needs Nevada PUC approval, which the September 2026 10-Q expects at the end of 2026 or early 2027. In January 2026 it signed a 20-year PPA with Switch, a data center operator, for about 13 MW from its Salt Wells plant, with deliveries from early 2030 after an upgrade. None of this produces revenue yet.
+
+Management says demand from data centers and hyperscalers has raised U.S. PPA prices for new geothermal projects and for renewals, and it is re-contracting expiring PPAs early at higher prices ("blend-and-extend"). It also says data center demand and grid volatility are expanding the need for storage, supporting new tolling contracts in Texas and higher tolling prices in California. Enhanced geothermal systems (EGS) are named as a possible way to widen the resources it can develop. The company builds no AI of its own; the sources show none.
+
+## Its other businesses
+
+Electricity generation from its own geothermal, solar and recovered-energy plants is the largest business: $694 million in 2025, 70% of $990 million total revenue, and flat (down 1%). The Product segment designs and manufactures geothermal and recovered-energy power equipment and provides EPC and maintenance services to other developers and to industrial customers such as gas pipeline operators; it grew 55% to $217 million in 2025 and 86% in the nine months to September 2026. Energy Storage is small but the fastest growing, up 109% to $79 million in 2025 and 162% in the nine months to September 2026, when it produced 31% of gross profit according to news coverage. Its decades of geothermal reservoir, drilling and turbine expertise, its proprietary power equipment, its concessions and its operating plants with grid connections are hard to replicate.
+
+## What it is well positioned to do in AI
+
+As one of the few established geothermal developers that also makes its own equipment, Ormat is positioned to supply more of the firm, carbon-free power that hyperscalers and data center operators are contracting for, as its Google and Switch deals show, in the part of Power that `AI Sub-Sectors.md` sees as most promising after gas. Its Product segment could sell equipment and EPC services to others building geothermal for data centers, and if EGS proves viable it could extend both segments to sites without natural hydrothermal resources, though the sources show this only as an opportunity. Its storage business positions it to serve grid demand that data centers add. New geothermal capacity takes years, so its data center supply begins only around 2028 to 2030.

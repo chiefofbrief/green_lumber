@@ -1,0 +1,15 @@
+# CVX: Chevron Corporation
+
+## What it does in AI today
+
+Chevron takes part in AI in two ways. First, it is developing gas-fired power generation for data centers, which places it in the Power sub-sector. The 2025 10-K lists "power generation for data centers" among its lower-carbon and new-energy pursuits, alongside enhanced geothermal for non-intermittent power and lithium for energy storage, and the President of New Energies has "Power for Data Centers" and "Artificial Intelligence" in his remit. News identifies the project as Project Kilby, a gas-fired plant in West Texas to supply a Microsoft data center under a 20-year power deal (24/7 Wall Street, 2026-09-30; Zacks, 2026-12-17). In November 2026 Chevron kept its target of delivering power in 2028 despite a Texas permit pause (Zacks, 2026-11-03), and the Texas regulator approved the permit in December 2026 (Reuters, 2026-12-16), which Zacks says moves the project closer to a final investment decision. No capacity, capital cost or revenue for the project was found in the sources, and the investment decision had not been reported.
+
+Second, Chevron uses AI internally. The 10-K says it is applying AI to productivity and efficiency across global operations, building "high-impact use cases" on its own operating data and working with partners for AI solutions, and expects AI to take a more critical role over time. Chevron says AI has already captured more than $100 million in value (Motley Fool, 2026-11-17). This is an internal efficiency effort, not a product it sells.
+
+## Its other businesses
+
+Chevron is one of the largest integrated oil and gas companies. Revenue was $184 billion in 2025 (-5%) and $180 billion in the nine months to September 2026 (+30%, with higher oil prices). Downstream refining, marketing and chemicals is the larger revenue line ($131 billion in 2025, FMP), and Upstream exploration and production $53 billion. Upstream covers oil and gas production, LNG liquefaction and regasification, gas pipelines, and the marketing and storage of natural gas; growth areas named in news include Guyana, Venezuela, U.S. shale and Hess synergies. Its capabilities include large-scale natural gas production in the Permian, project execution on multi-billion-dollar facilities, gas transport and marketing, and a strong balance sheet, plus drilling expertise relevant to geothermal.
+
+## What it is well positioned to do in AI
+
+Its own Permian gas supply, experience building large energy facilities and the Microsoft agreement set Chevron up to supply behind-the-meter, gas-fired power to data centers, the on-site route the Power sub-sector describes. A first project, if built, could serve as a template for further deals, and its drilling skills give it a starting point in enhanced geothermal. The scale is small against Chevron's revenue, and the project has not reached a final investment decision, so its contribution is uncertain. Its internal AI use supports efficiency rather than a position in a sub-sector.

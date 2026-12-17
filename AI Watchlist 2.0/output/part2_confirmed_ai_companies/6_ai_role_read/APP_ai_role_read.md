@@ -1,0 +1,15 @@
+# APP: AppLovin Corporation
+
+## What it does in AI today
+
+AppLovin's business is its own AI: Axon AI, an advertising recommendation engine that predicts which ads users will engage with and drives auctions matching advertiser demand to publisher inventory "at vast scale and microsecond-level speeds." Substantially all revenue now comes from the AI-powered advertising product (Axon Ads Manager, renamed AppLovin Ads in the 2026 10-Q), so the company's AI and its revenue are effectively the same: $5.48 billion in 2025, up 70%, and $2.19 billion in the September 2026 quarter, up 55%. News reports an adjusted EBITDA margin of 84% and fourth-quarter 2026 guidance of over 40% growth. The engine improves as more advertisers and publishers feed it data on users and engagement, a loop the 10-K calls its competitive advantage. Investment goes into engineering talent and data center costs for Axon enhancements; it has begun introducing tools that generate AI interactive ads and video creatives. Advertisers range from indie game studios to Meta and Google.
+
+The AI story has hit setbacks. In its August 2026 report the company said model improvement had been "lighter than normal" and its generative AI video tool was still a work in progress, after saying in May that model gains would not slow; revenue missed, the stock fell, and a securities class action followed, alleging overstated AI model progress and readiness. News also reports a management target of 30% long-term growth and expansion into e-commerce, where a Jefferies survey put its share of advertiser budgets at 8.1% for the fourth quarter of 2026, third behind Meta and Google.
+
+## Its other businesses
+
+AppLovin reports a single segment, and the sources show essentially no business outside the AI-driven advertising platform. It previously owned a mobile games business (apps revenue of $1.49 billion in 2024), which news describes as shed (background knowledge: it was sold in 2025). It also owns Adjust, a mobile measurement and analytics platform, and MAX, in-app bidding software for publishers' ad inventory; the 10-K says Adjust's data is not used to train Axon unless a customer directs. Its hard-to-replicate assets are its scaled two-sided ad network across mobile apps, the engagement data it generates, and the reported high margins it runs at.
+
+## What it is well positioned to do in AI
+
+AppLovin is a platform that generates proprietary data about users and ad engagement as a byproduct of running its auctions, which the AI Sub-Sectors file names as an example of a Data holder, and it has already turned that data into a model that produces nearly all its revenue. That positions it to extend Axon into new advertising markets it has named: web e-commerce, connected TV and social, where the e-commerce share survey suggests early traction. Generative ad creatives could add a second AI product, but the delayed video tool shows execution is not assured. Its growth depends on continued model improvement, which slowed in mid-2026, and on mobile platform policies; the sources show no role in the physical sub-sectors or in selling to agents.

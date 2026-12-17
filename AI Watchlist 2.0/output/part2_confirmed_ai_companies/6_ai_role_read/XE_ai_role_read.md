@@ -1,0 +1,15 @@
+# XE: X-Energy, Inc.
+
+## What it does in AI today
+
+X-energy develops small modular reactors (the Xe-100 high-temperature gas-cooled reactor) and their TRISO-X pebble fuel, and is building a pipeline of future power supply for data centers, in the Power sub-sector's nuclear category. It does not yet sell power: its 10-Q (period to September 30, 2026) targets commercial delivery of its first reactor fleets by the early 2030s, and names AI and data center infrastructure among the drivers of electricity demand it aims to serve. Its most important AI-linked customer is Amazon, which per the Motley Fool owns roughly 23% of the company, has first-priority allocation of Xe-100 manufacturing slots across 2031 to 2039 for utilities and power producers, and is working with X-energy toward at least 5 GW of Xe-100 capacity by 2039. Projects in that effort include Energy Northwest's Cascade facility in Washington (Fluor selected for design work in November 2026) and a proposed 960 MW, 12-unit plant with AEP in Indiana announced October 19, 2026, with Amazon funding development and intending to buy the power. In December 2026 it partnered with Tract, a data center campus developer, to explore up to two 960 MW projects at western US data center campuses. The 10-Q puts its customer pipeline at more than 11 GWe and 144 reactors across the US and UK if customers exercise contingent rights in full, which they can delay, reduce or terminate.
+
+Its own use of AI is internal: proprietary AI tools for employees and, from July 2026, founding membership of the Prometheus Project, which uses AI to speed advanced nuclear deployment.
+
+## Its other businesses
+
+X-energy has no business separate from reactors and fuel. Its first project is four 80 MW reactors for Dow at Seadrift, Texas, whose construction permit was approved ahead of expectations, with a preliminary investment decision expected in 2027 (per Seeking Alpha); Centrica is a UK customer. Revenue was $66 million in Q3 2026 (+118%) and $164 million for the first nine months (+126%); what that revenue consists of was not found in the sources (from background knowledge, largely Department of Energy cost-share and engineering work; background knowledge). Its hard-to-replicate assets are its reactor design and NRC permitting progress, its proprietary TRISO fuel, and anchor relationships with Amazon and Dow. It went public in April 2026.
+
+## What it is well positioned to do in AI
+
+X-energy's Amazon allocation, the AEP and Energy Northwest projects and the Tract partnership put dedicated firm power for hyperscale and campus data centers within its reach, in the Power sub-sector, with the Xe-100's four-module redundancy and low water use designed for that load. Its fuel business could add recurring revenue from every reactor it deploys. All of this is in the 2030s: no reactor is yet built, customer commitments can be cut, and the sub-sector map notes nuclear is not a five-year solution, so its AI exposure is long-dated and contingent on execution.

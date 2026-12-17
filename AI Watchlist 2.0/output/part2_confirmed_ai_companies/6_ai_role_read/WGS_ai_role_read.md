@@ -1,0 +1,15 @@
+# WGS: GeneDx Holdings Corp.
+
+## What it does in AI today
+
+GeneDx uses AI inside its own genetic testing service and, since 2025, sells AI-based genomic analysis software. Its 10-K (period 2025-12-31) describes "one of the largest rare disease datasets in the world," GeneDx Infinity, along with "proprietary bioinformatics, AI, and variant interpretation pipelines" that use cloud-based machine learning with a human in the loop. It applies tools such as Multiscore, a machine learning gene ranker, on top of that dataset to speed interpretation and turnaround, and notes that each new patient tested adds to the database. Its patent applications include modeling the inference of mutation impact and using machine learning to find cancer diagnoses in electronic health records. In May 2025 it bought Fabric Genomics for about $33.5 million in cash; Fabric sells an AI-based platform for next-generation sequencing analysis, interpretation and clinical reporting in rare disease, hereditary risk and cancer, along with AI-enabled patient engagement. Fabric's revenue sits in Other Revenue, which was only $11 million in 2025 (3% of revenue) and $3 million in Q3 2026, down 6%.
+
+Management says it is broadening its offerings with AI through Fabric and exploring third-party partnerships, and that growth in hospital and genomic center revenue depends on adoption of genome sequencing and "AI-enabled interpretation in clinical workflows." News in October 2026 lists AI and machine learning for interpretation as one of five research themes at a genetics conference, and a November 2026 article mentions AI to improve billing. No figure for AI spending and no AI guidance with periods were found in the sources.
+
+## Its other businesses
+
+GeneDx's main business is diagnostic testing, mostly whole exome and genome sequencing for children and rare disease: $417 million of $428 million revenue in 2025 (97%), with total revenue up 40%, though growth slowed to 5% in Q3 2026 ($123 million). Most is billed to insurers ($345 million in 2025), with smaller sums from hospitals and other institutions. Its capabilities are a high-volume sequencing lab with rapid and ultra-rapid genome products, genomic newborn screening, more than 100 MDs and PhDs and 150 genetic counselors, and collaboration services for biopharma that use its health data. Its hardest-to-replicate asset is the rare disease dataset, which grows with every test.
+
+## What it is well positioned to do in AI
+
+GeneDx's rare disease dataset and interpretation pipelines make it a domain data holder in the Data sub-sector, and they position it to build more of its own interpretation models and to sell AI analysis software to hospitals and genomic centers through Fabric. Its biopharma collaborations show the data already earns some revenue from third parties, which suggests room for more data partnerships, though the sources give no size for them. The software revenue is still very small and fell in Q3 2026, and patient data is governed by privacy and AI rules the filings flag, so the evidence supports these as directions rather than established businesses.

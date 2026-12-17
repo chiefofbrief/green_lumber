@@ -1,0 +1,15 @@
+# PLTR: Palantir Technologies Inc.
+
+## What it does in AI today
+
+Palantir sells the software that connects AI models to an organization's data and operations, which places it across the Data, Tools and Trust sub-sectors. Its Artificial Intelligence Platform (AIP), launched in 2023, gives secure access to open-source, self-hosted and commercial LLMs, turns structured and unstructured data into objects models can understand, turns an organization's actions and processes into tools for humans and LLM-driven agents, and provides a toolchain for building agents and automations, an evaluations framework, audit controls and human review checkpoints. It sits on Foundry and the Palantir Ontology, which maps data, logic and actions into a model of the organization, and on Apollo for deploying anywhere. It also sells a "Sovereign AI" operating system: news reports a partnership with Armada for modular data centers (October 2026) and with Thinking Machines Lab (December 2026), and CEO Alex Karp argues against one model ruling the world.
+
+AI drives its growth, though AI revenue is not broken out. Revenue was $2,313 million in the quarter to September 2026, up 96%, with commercial revenue up 113%; news cites US commercial revenue of $984 million, up 148%, net dollar retention of 165%, and total bookings up only 6% on a high prior base. Customers named in the news include Customers Bank, Stagwell and Surf Air Mobility, and defense work includes the Army's TITAN system. Concerns in the news include Gartner questioning whether forward-deployed AI scales, a Guardian report that NHS claims about its use were overstated, and short-seller criticism that it is closer to a consultancy.
+
+## Its other businesses
+
+Palantir's base is data integration and analytics software for governments and large enterprises: Gotham for defense and intelligence, Foundry as a data operating platform used by all its commercial customers, and Apollo for continuous delivery across cloud, on-premises and classified environments. Revenue was $4,475 million in 2025, up 56%, split between government ($2,402 million) and commercial ($2,073 million). Its strengths are two decades of work inside classified and highly regulated settings, security accreditations, embedded engineers who deploy its software in customers' operations, a growing partner network, and very low capital spending relative to growth.
+
+## What it is well positioned to do in AI
+
+Because its Ontology already models customers' data and the actions they can take, Palantir is positioned to be the layer that lets agents act inside enterprises and governments: supplying context (Data), exposing actions as tools agents can call (Tools), and governing what they do through permissions, audit and evaluations (Trust). Its model-agnostic approach benefits if models commoditize, and its defense and sovereign work give it reach where data must stay under national control. Risks include whether its deployment model scales and competition from clouds and model providers offering agent platforms.

@@ -1,0 +1,15 @@
+# NTNX: Nutanix, Inc.
+
+## What it does in AI today
+
+Nutanix sells software for running AI inside customers' own data centers, at the edge and in neoclouds, which places it in the Runtime sub-sector with some reach into Trust. Its fiscal 2026 10-K (year to July 2026) describes Nutanix Enterprise AI, a fine-tuning and inference platform that gives developers access to models and manages resources across GPUs, CPUs, DPUs and other accelerators, with governance over token economics, data privacy and sovereignty; Nutanix Private Inferencing, which runs inference on Kubernetes across clouds, data centers, the edge, neoclouds and OEM platforms from Cisco, Dell and Supermicro; and Nutanix Agent Gateway, which routes agents' access to LLMs, MCP servers and enterprise applications through one governed gateway with smart model routing, budget enforcement and real-time token cost tracking. Its Unified Storage and Kubernetes platform (NKP) also host AI pipelines and vector databases.
+
+In October 2026 it announced a jointly engineered private-inference system with Supermicro aimed at lowering cost per token, and a multitenant stack with Netris for neoclouds and NVIDIA Cloud Partner environments. Management says it is directing investment toward agentic and other AI solutions, and its mission now speaks of governing "AI, agents, applications and data." The sources give no AI revenue, customer counts or AI guidance; the 10-K notes it uses third-party and open-source AI models. News (November 2026) says it is seeking to expand in AI infrastructure as it begins a CEO succession.
+
+## Its other businesses
+
+Nutanix's core business is hybrid cloud infrastructure software: hyperconverged infrastructure that combines compute, storage and networking, its AHV hypervisor, unified file and object storage, database services and management tools, sold as subscriptions. Revenue was $2,854 million in fiscal 2026, up 12%, and $772 million in the quarter to October 2026, up 15%; ARR grew 15%. Its strengths are a software-defined platform that runs on many server brands and in public clouds, an installed base of enterprise and public-sector customers, OEM and channel partnerships, and an alternative to VMware, whose customers have been reconsidering after Broadcom's acquisition (background knowledge). Competitors include VMware by Broadcom, Microsoft, Red Hat and the public clouds.
+
+## What it is well positioned to do in AI
+
+Its installed base of enterprises running private infrastructure gives it a route to sell private and sovereign inference, where data cannot leave the customer's premises, and its OEM ties with Dell, Cisco and Supermicro and new neocloud stack put it in front of GPU deployments outside the hyperscalers. Agent Gateway's model routing and token-cost controls give it a foothold in inference routing (Runtime) and agent cost governance (Trust). These products are new and their adoption is not shown in the sources, and public clouds and larger infrastructure vendors offer similar AI platforms.

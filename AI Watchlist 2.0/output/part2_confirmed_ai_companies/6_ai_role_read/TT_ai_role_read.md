@@ -1,0 +1,15 @@
+# TT: Trane Technologies plc
+
+## What it does in AI today
+
+Trane supplies data center cooling, both air and liquid, which places it in the Cooling sub-sector. Its 10-K for 2025 lists data center HVAC systems, data center liquid cooling solutions, data center facility controls and data center services among its products. In 2026 it bought its way deeper into the AI data center: on February 17, 2026 it acquired Stellar Energy Americas, a provider of turnkey, modular data center cooling systems, for $553.4 million gross (excluding $185.4 million of cash acquired), and during the first nine months of 2026 it bought the remaining interest in LiquidStack, a liquid cooling provider in which it had held a minority stake. Products followed: in September 2026 it launched the LiquidStack CDU 2.X coolant distribution unit, published two 250 MW AI factory reference designs based on the NVIDIA DSX AI Factory platform, and demonstrated what it called the industry's first 800 VDC chiller for AI data centers. News in December 2026 groups it with Vertiv as a data center cooling supplier, and one article names it as a possible cooling supplier to SpaceX's data centers. Data center revenue is not broken out in the sources; total Q3 2026 revenue rose 18% to $6.76 billion, and a Seeking Alpha article cites a $12.5 billion backlog, up over 70% year on year, with data center acquisitions adding visibility, while noting margins compressed from upfront investment.
+
+It also builds AI into its own offerings: it acquired BrainBox AI, an AI building management platform for HVAC optimization, on January 2, 2025, lists "smart and AI-enabled services", and is a Dataiku customer for internal AI use.
+
+## Its other businesses
+
+Trane's main business is commercial and residential HVAC and transport refrigeration (Thermo King). Revenue was $21.3 billion in 2025, up 7%, of which products were $14.0 billion (+5%) and services $7.3 billion (+13%, 34% of the total). Growth accelerated in 2026, to +12% for the first nine months. News says 11 of 14 Americas commercial HVAC markets grew, with transport refrigeration and residential recovering. These businesses show large-scale chiller and air-handling engineering, a broad installed base that feeds a fast-growing service business, building controls and a nationwide sales and service network, which it is extending with a registered apprenticeship program for controls technicians.
+
+## What it is well positioned to do in AI
+
+Trane's chillers and air handling cover the facility-wide air cooling every new data center needs, and the LiquidStack and Stellar acquisitions give it CDUs and modular systems for chip-level liquid cooling, so it can sell full thermal systems rather than components, as its 250 MW NVIDIA-based reference designs aim to. Its 800 VDC chiller work positions it for 800 V DC data center designs if they reach scale. Its service network and installed base let it carry recurring service revenue into data center sites, and BrainBox AI gives it a base for AI-driven controls in buildings and data centers. How much of the backlog is data center work is not in the sources.

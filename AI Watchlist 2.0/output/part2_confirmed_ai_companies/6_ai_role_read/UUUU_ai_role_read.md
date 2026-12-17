@@ -1,0 +1,13 @@
+# UUUU: Energy Fuels Inc.
+
+## What it does in AI today
+
+Energy Fuels' link to AI is indirect. It mines and sells uranium, the fuel for nuclear power, which the Power sub-sector counts among the other power sources, further out than gas. Its 10-K for 2025 lists expected energy demand from data centers and AI as one of four drivers of growing interest in uranium in 2025. It notes that Google, Microsoft and Amazon have announced interest in nuclear power for AI data centers, and it quotes TradeTech on the share of energy production going to data centers by 2030. The 10-Q for the quarter to September 2026 says demand for electricity from data centers and AI could support sustained uranium strength and higher prices, and it lists future data center demand and small modular reactors among the market's uncertainties. The sources do not show it selling to data center operators or hyperscalers. It sells uranium to utilities and other buyers, and the sources do not say how much of that demand comes from data centers. An October 2026 analysis said its share price is tied to the AI trend in the short term, but that uranium fundamentals are not tied to AI over the long term. Its own AI use is limited to unspecified AI tools adopted for specific internal uses.
+
+## Its other businesses
+
+Energy Fuels is a small U.S. uranium producer with conventional and in-situ operations in Wyoming, Texas and Utah, centered on the White Mesa Mill in Utah, and uranium and vanadium properties across five states. Revenue was $66 million in 2025, down 16%, as heavy mineral sands revenue fell. Uranium revenue rose 31% to $50 million. In the nine months to September 2026 revenue rose 132% to $90 million, almost all from uranium. It also reports rare earth and heavy mineral sands segments. Its hard-to-replicate assets are the licensed White Mesa Mill, described as the only operating conventional uranium mill in the U.S. (background knowledge), together with permitted mines and processing know-how. U.S. restrictions on Russian uranium imports support domestic supply.
+
+## What it is well positioned to do in AI
+
+Energy Fuels is positioned to benefit only indirectly, if data center demand leads to more nuclear generation and therefore more uranium demand and higher prices. Its domestic, permitted production and mill would let it supply U.S. utilities and reactor developers in that case. The Power sub-sector treats nuclear as a longer-term source rather than a near-term solution, and the company's own filings list data center demand as uncertain. The sources show no direct ties to AI customers, so its exposure runs through the uranium price, not through AI sales.

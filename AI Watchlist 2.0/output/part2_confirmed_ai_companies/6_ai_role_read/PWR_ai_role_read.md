@@ -1,0 +1,15 @@
+# PWR: Quanta Services, Inc.
+
+## What it does in AI today
+
+Quanta supplies the Electrical equipment and Power sub-sectors as the builder of the grid connections, generation and on-site electrical systems of data centers. Management says data center buildout "to, among other things, expand cloud-based services and develop artificial intelligence (AI) training and inference, increases demand for our solutions," and positions Quanta to provide "turnkey infrastructure solutions": low-voltage electrical infrastructure inside data centers, including manufactured and modular solutions; high-voltage substation, transformer and transmission interconnection; and the generation to power the facilities (10-K). Its 2024 acquisition of Cupertino Electric increased demand for its "critical path electrical design and installation solutions from the technology and data center industry," and it acquired a substation and data center electrical business and a maker of liquid-filled power transformers; it also manufactures transformers and circuit breakers (10-K). Utilities' spending, its largest driver, is rising partly on "increasing demand for electricity associated with ... data centers" (10-Q).
+
+Revenue rose 20% to $28.5 billion in 2025 and 57% to $12.0 billion in the quarter to September 30, 2026 (Electric segment up 59%), or 43% to $29.4 billion for the nine months. News reports a record backlog of $63.7 billion, management saying growth is running ahead of the plan set at its March 2026 analyst day, and an expanding data center scope that could lift its addressable work to $7 million to $10 million per MW. The data center share of revenue was not found in the sources, and no AI products of its own were found.
+
+## Its other businesses
+
+Most of the Electric segment ($23.0 billion in 2025) is utility work: transmission, distribution and substation construction, grid modernization and hardening, storm restoration, energized line work using bare-hand, hot-stick and robotic-arm methods, and utility-scale solar, wind and battery storage. Underground and Infrastructure ($5.5 billion, up 18%) builds and maintains gas utility systems, pipelines and industrial facilities. These show its competencies: the largest specialized electrical workforce among peers (background knowledge), trained partly through its own Northwest Lineman College, long programmatic relationships with utilities, in-house equipment manufacturing, and acquisitions used to add skilled labor.
+
+## What it is well positioned to do in AI
+
+Quanta is positioned to sell data center developers and hyperscalers an end-to-end package, from generation and high-voltage interconnection to the electrical systems inside the building, which few contractors can match in scale. Its transformer and breaker manufacturing gives it some control over scarce, long-lead equipment. Utility grid spending driven by data center load supports its core business even where it does not build the data center itself. Its large and growing backlog suggests continued work, though its exposure follows data center construction, which news notes faces local backlash and grid-access delays.

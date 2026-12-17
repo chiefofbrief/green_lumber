@@ -1,0 +1,15 @@
+# CCC: CCC Intelligent Solutions Holdings Inc.
+
+## What it does in AI today
+
+CCC builds and runs AI on its own data for the US auto insurance and collision repair industry; it does not supply the AI sub-sectors. Its FY2025 10-K says it has developed more than 400 AI models, trained on more than $2 trillion of historical claims, repair, parts and vehicle data processed across its network, and that more than 125 US insurers and more than 15,000 collision repairers use its AI solutions in production. These cover vehicle damage detection from photos, claim triage and routing, estimating (CCC Intelligent Estimating populates line-level estimates within seconds; Mobile Jumpstart pre-fills repair estimates from damage photos), reinspection prioritization, subrogation using natural language processing, and bodily injury claims synthesis (Medhub). It bought EvolutionIQ, an AI guidance platform for disability and injury claims, for $674 million in January 2025. In December 2026 it launched fraud tools, Cross Carrier Search across participating insurers' claims and photos, and Digital Detection, which screens claim photos and ranks claims by risk.
+
+No AI revenue is split out; its AI is sold as part of software subscriptions. Research and development was $227.5 million in 2025, 22% of revenue, and management plans continued significant investment in software and AI. The 10-K names off-the-shelf models and agentic AI as ways competitors, or insurers building internally, could challenge it. In October 2026 CCC agreed to be taken private by a GTCR-led consortium including Elliott, at an enterprise value of about $6.1 billion.
+
+## Its other businesses
+
+CCC's revenue was $1.06 billion in 2025, up 12%, and $294 million in the September 2026 quarter, up 10%; 96% is software subscriptions and 99% is US. Repair solutions were about 43% of 2025 revenue, with insurance solutions most of the rest, plus parts, automaker, lender and payments services. Its cloud platform connects more than 35,000 businesses, processes 5.7 billion database transactions a day and more than 600 million interface transactions a year between insurers, repair shops and parts suppliers; its estimating is used by more than 30,000 repair facilities, which is why Mazda chose it for dealer parts pricing (October 2026). The two-sided insurer-repairer network and its proprietary claims and repair database are hard-to-replicate assets.
+
+## What it is well positioned to do in AI
+
+CCC is a clear holder of proprietary, domain-specific data in the sense of the Data sub-sector: decades of structured claims, repair and parts records generated as work runs through its network, already turned into hundreds of production models. That supports extending AI further across the claims lifecycle, toward more automated claim handling, fraud detection across carriers and injury claims, sold to the insurers and repairers already on its network. Its network is also where claims agents would need to act, a Tools role, though the sources show no agent interfaces. The pending take-private means any such gains would accrue to private owners if the deal closes.

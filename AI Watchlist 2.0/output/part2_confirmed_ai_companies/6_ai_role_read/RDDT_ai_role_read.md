@@ -1,0 +1,15 @@
+# RDDT: Reddit, Inc.
+
+## What it does in AI today
+
+Reddit takes part in AI in two ways. First, it supplies data to model builders. Its 10-K (period 2025-12-31) says platforms like Reddit "are the backbone of building AI and training large language models" and that Reddit is "one of the most sourced and cited domains in AI across all models." It licenses content for machine learning, business analysis, display and training generative AI models, and expects its data to be valuable for LLM search and "run-time inference"; it is exploring deals with technology, marketing intelligence and financial services companies. The licensing sits in Other Revenue, which was $140 million in 2025 (6% of revenue, up 22%) and $48 million in Q3 2026 (up 35%); the sources do not split licensing out, and from background knowledge the main licensees are Google and OpenAI (background knowledge). The filings call licensing early-stage, with no assurance deals will renew. To protect it, Reddit ended public API access and RSS feeds over AI bots (September 2026), plans to move to a logged-in experience, and won a ruling in its case against Anthropic over use of its content (September 2026).
+
+Second, it builds AI into its own platform with internally built and trained models: Reddit Answers, an AI conversational search tool integrated into core search in 2025; AI recommendations and onboarding; generative AI for translation; and for advertisers, machine learning auto-bidding, Reddit Insights (AI social listening), Conversation Summary Add-ons and Max campaigns (beta January 2026), plus Reddit Reviews (November 2026). AI also hurts it: Q3 2026 filings say Google's AI Overviews and AI agents cut search referral traffic, and US daily uniques fell.
+
+## Its other businesses
+
+Advertising is nearly all of Reddit's revenue: $2,062 million of $2,203 million in 2025 (94%), up 74%, and $847 million of $895 million in Q3 2026, up 54%; total revenue grew 69% in 2025. Its ad products run on the AI targeting and bidding above. What it is good at is hosting interest-based communities where people discuss products and experiences, which gives advertisers intent signals by subreddit and makes it a destination for product research. Its hardest asset to replicate is a large, constantly renewing archive of human conversation, which it controls through its user agreement. News cites gross margins above 90%. It is controlled by Advance Publications.
+
+## What it is well positioned to do in AI
+
+Reddit's position rests on the Data sub-sector as a holder of proprietary data. Its conversation archive keeps growing and is already licensed for training and LLM search, so it could sign more licensing deals, including the run-time and retrieval uses it names, and closing off scraping and logged-out access adds leverage over unlicensed use. Its own models and ad tools give it a base to build more AI search and shopping products on its data, such as Reddit Answers and Reddit Reviews. Licensing is still small, though, and the same AI search and agents that value its data are cutting its traffic, so how far these positions translate into revenue is uncertain.

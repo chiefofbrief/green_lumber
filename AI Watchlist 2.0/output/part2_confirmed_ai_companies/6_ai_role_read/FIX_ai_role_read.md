@@ -1,0 +1,15 @@
+# FIX: Comfort Systems USA, Inc.
+
+## What it does in AI today
+
+Comfort Systems supplies the Cooling and Electrical equipment sub-sectors as a contractor: it designs, builds and installs the mechanical (HVAC, piping, plumbing, controls) and electrical systems in data centers, much of it prefabricated off site as modular assemblies. The filings say little about data centers beyond the 2025 acquisition of J&S, a Utah contractor "specializing in data center HVAC systems," for $120.6 million (10-K). The scale shows in the revenue and in news: revenue rose 30% to $9.1 billion in 2025 and 53% to $9.9 billion in the nine months to September 30, 2026, led by New Construction (up 90% to $7.5 billion) and the Electrical segment (up 84% to $3.0 billion). News reports that technology customers, chiefly data centers, were 59% of nine-month 2026 revenue, that backlog nearly doubled to a record $17.8 billion, and that modular production capacity was expected to exceed 4 million square feet by end-2026 and 5 million by late summer 2027. News describes it as "the contractor behind AI data center cooling."
+
+The sources show no AI products of its own; the 10-K mentions AI only as a competitive and cybersecurity risk. News flags risks from the concentration in technology customers, a sell-off in AI infrastructure stocks, proposed data center pauses in Texas, and labor availability as the main constraint on growth. No management guidance with periods was found in the sources beyond backlog and modular capacity plans.
+
+## Its other businesses
+
+Outside new technology construction, it renovates, maintains, repairs and replaces mechanical and electrical systems in existing commercial, industrial and institutional buildings. Existing Building Construction was $2.1 billion in 2025 (up 9%) and fell 11% in the first nine months of 2026; service calls, maintenance and monitoring ($662 million) and service projects ($569 million) together were about 13% of 2025 revenue, growing 5% to 21%. News cites healthcare as another important market. These show its core competencies: skilled mechanical and electrical labor at national scale, complex MEP design and integration, off-site modular fabrication, remote monitoring of building systems, and long-standing relationships with owners and general contractors through a network of acquired local contractors.
+
+## What it is well positioned to do in AI
+
+Comfort Systems is positioned to keep winning the mechanical and electrical fit-out of large data centers, including the cooling plant and piping that liquid cooling systems need, because it already does this work at large scale for technology customers and has a record backlog. Its modular capacity, being expanded into 2027, suits customers trying to build faster with scarce site labor, and its electrical segment, its fastest-growing, extends its share of each site. Its service business gives it a route into maintaining the data centers it builds, though the sources do not show how much of that work it has. Its exposure follows data center construction, so a slowdown in buildout or delays from permits and moratoriums would affect timing directly.

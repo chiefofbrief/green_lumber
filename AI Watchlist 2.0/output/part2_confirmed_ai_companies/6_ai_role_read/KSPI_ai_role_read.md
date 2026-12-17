@@ -1,0 +1,15 @@
+# KSPI: Joint Stock Company Kaspi.kz
+
+## What it does in AI today
+
+Kaspi builds and runs AI inside its own Super Apps rather than selling AI to others or supplying the AI sub-sectors. Its 2025 20-F describes Kaspi Data Factory, an in-house data science and AI unit that turns the data it collects into an asset used across the business, and says it prioritizes building its own technology. Machine learning and AI drive credit underwriting, using shopping, payments and behavioral data plus credit bureau and pension data, with a highly automated process for training, calibrating and validating models; 99.9% of lending decisions are made in under six seconds. AI also personalizes the user experience, routes deliveries, predicts demand and inventory in its e-Grocery dark stores, and powers an internally developed virtual assistant that handles customer enquiries. For merchants, Kaspi AI for partners generates product titles, photos and descriptions and recommends prices; the filing says it is used across all platforms.
+
+The sources give no figures for AI spending or AI-attributed revenue and no AI guidance. The one news item (November 2026) reports that its AI assistant reached 1.4 million active users. The filing presents AI as foundational to its risk models, virtual assistance and personalization, and lists Kaspi AI Assistant and Kaspi AI for merchants among products launched in the last five years.
+
+## Its other businesses
+
+Kaspi runs Kazakhstan's leading consumer and merchant Super Apps across three platforms: Payments (consumer payments, bill pay, transfers, merchant acceptance and invoicing), Marketplace (m-commerce, e-commerce with delivery, e-Grocery, Kaspi Travel, classifieds such as Kolesa.kz and Krisha.kz, and advertising) and Fintech (BNPL, consumer and merchant lending, deposits). Revenue was KZT 4,046 billion in 2025, up 60%, after 32% growth in 2024; the sources give no segment split, and part of the 2025 jump likely reflects its acquisition of Turkish e-commerce company Hepsiburada (background knowledge). It serves 764 thousand active merchants. Its hard-to-replicate assets are its two-sided network of consumers and merchants, banking licenses and deposit funding, its own delivery and Postomat logistics, and large volumes of proprietary transaction, shopping and behavioral data.
+
+## What it is well positioned to do in AI
+
+Kaspi's proprietary consumer and merchant data, gathered across payments, shopping and lending, places it among the data holders in the Data sub-sector, and it already builds its own models on that data for credit, personalization and logistics. That gives it a basis to extend AI assistants and agent-like services to its consumers and merchants inside its own apps, where adoption of new products has been fast and its assistant already has 1.4 million active users. Its position is mainly in improving its own businesses in Kazakhstan; the sources show no plan to license its data or sell AI to others, and give no basis for a position supplying AI infrastructure.

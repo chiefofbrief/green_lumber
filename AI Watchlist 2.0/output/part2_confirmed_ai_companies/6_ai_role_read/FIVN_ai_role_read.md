@@ -1,0 +1,15 @@
+# FIVN: Five9, Inc.
+
+## What it does in AI today
+
+Five9 sells AI applications for customer service inside its cloud contact-center platform. Its Genius AI suite uses generative AI for AI Agents (virtual agents that handle customer calls and chats on their own), Agent Assist for human agents, AI Summaries of calls, AI Insights on call reasons and sentiment, AI Knowledge and workflow automation; AI is sold on a consumption basis, separate from per-agent licenses. It describes its platform as the system of record for customer conversations and the router of every interaction between human and AI agents, and argues the conversation data it collects improves its AI over time. It relies partly on licensed third-party AI software.
+
+AI is its fastest-growing line. Per the news, subscription AI revenue rose 78% to $39 million in the second quarter of 2026 (15% of subscriptions) and 91% to $45 million in the third quarter, and management raised its full-year AI growth guidance to at least 60%, while noting some second-quarter AI revenue was pulled forward. It bought Level AI, an AI-native customer-experience platform, for $325 million in cash, completed November 24, 2026. Management said in December 2026 that AI is growing without cutting demand for human agent seats, but the 10-K warns that AI will handle a rising share of interactions and that AI revenue may not replace lost per-agent license revenue. It cut staff 4% in 2025 and 3% in 2026 partly to focus on AI. The sources tie it to enterprise AI applications more than to any infrastructure sub-sector; its conversation records make it a holder of customer-service data in the Data sub-sector.
+
+## Its other businesses
+
+Five9's core business is subscriptions to its cloud contact-center platform, priced by agent licenses, plus usage-based telephony. Revenue was $1,149 million in 2025, up 10%, and $323 million in the third quarter of 2026, up 13%, with subscription revenue up 16%; the sources do not split subscription from telephony. It serves over 4,000 customers, none above 10% of revenue, sold by a field sales team to mid-size and Fortune 1000 companies and through partners and CRM integrations. Its strengths are a reliable, scalable voice and omnichannel routing platform with carrier partnerships, the expertise to move large enterprises off on-premises systems, and nine Gartner Leader ratings in contact center as a service. Dollar-based retention was 107% in the year to September 2026.
+
+## What it is well positioned to do in AI
+
+Five9 is positioned to sell AI agents and agent assistance to its existing contact-center customers, where it already routes calls and holds conversation history, giving it the data and integration to deploy them. Its consumption pricing and Level AI give it a way to earn from automated interactions if human seats decline. That position is contested: Amazon, Microsoft, Twilio, CRM vendors and AI start-ups sell competing contact-center AI, and the shift from per-agent to per-interaction pricing could pressure its revenue. The sources show no basis for a position outside customer service.

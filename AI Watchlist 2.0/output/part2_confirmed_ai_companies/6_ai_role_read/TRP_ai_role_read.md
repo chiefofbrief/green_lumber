@@ -1,0 +1,13 @@
+# TRP: TC Energy Corporation
+
+## What it does in AI today
+
+TC Energy's link to AI is natural gas transmission and storage that serves power generation, including for data centers, the Power sub-sector. Its 2025 40-F matched no AI or Power passages, so the evidence comes from news. In November 2026 it approved about $2 billion of U.S. pipeline expansions that Zacks (2026-11-10) describes as meeting gas demand driven by AI power needs, alongside a C$4.9 billion Coastal GasLink upgrade aimed at LNG exports. A Seeking Alpha article (2026-09-28) says its growth is driven by surging U.S. gas demand "especially from the data center industry," with EBITDA growth expected for 2026 as new pipeline and storage projects come online, and Zacks (2026-12-08) lists it among pipeline companies that could gain from U.S. permitting reform and data center power demand. The sources do not name a data center customer, say which projects serve data centers or put a figure on data center-related revenue. No internal AI use was found in the sources.
+
+## Its other businesses
+
+TC Energy runs a 93,300 km natural gas pipeline network across Canada, the United States and Mexico that serves utilities, power plants, industrial users and LNG export terminals, with 535 Bcf of regulated and 118 Bcf of non-regulated gas storage. It also owns or holds interests in seven power plants totalling about 4,300 MW, fueled by gas and nuclear, in Alberta, Ontario, Quebec and New Brunswick; the nuclear interest is its stake in Bruce Power (background knowledge). The company description also lists a 4,900 km liquids pipeline, though TC Energy spun its liquids business off as South Bow in 2024 (background knowledge). The revenue breakdown is incomplete, since the 40-F had no tagged total: FMP shows only Natural Gas Storage and Other (C$1.80 billion in 2025, up from C$1.39 billion) and Power Generation (C$236 million), with pipeline segment figures only for 2022. Its hard-to-replicate assets are continent-scale pipeline rights of way, regulated storage and nuclear generation.
+
+## What it is well positioned to do in AI
+
+Its large U.S. gas transmission network and storage, which already serve power plants, set TC Energy up to win further expansions carrying gas to generators and data centers, as the approved $2 billion of U.S. projects suggests. Its stake in nuclear generation in Ontario is a possible source of firm power, though the sources show no data center contracts for it. The size of data center demand within its projects is not quantified in the sources, and the evidence comes from news rather than filings, so confidence is moderate.

@@ -1,0 +1,15 @@
+# TOST: Toast, Inc.
+
+## What it does in AI today
+
+Toast builds AI features into its restaurant and retail platform, drawing on the operating data that runs through its systems; it does not sell into AI infrastructure. Its main AI product is Toast IQ, described in the 2025 10-K as a conversational AI assistant that uses customers' real-time and historical operating data to surface insights and lets operators ask questions in natural language and "take actions directly within the Toast system." News coverage of the Q3 2026 results says Toast IQ reached over half of locations within four months. Smaller AI features include an AI writing assistant for marketing campaigns, AI-generated item descriptions in SmartScan for retail, inventory-depletion forecasts from sales history, and Toast Benchmarking against aggregated local-market data. By the Q3 2026 10-Q the company describes itself as integrating "software, agentic AI, payments, financial technology solutions, and hardware." The 10-K says its AI products use third-party large language models in part.
+
+No revenue figure, pricing or spending total for AI was found in the sources. News on the Q3 2026 call says management highlighted investment in AI products and that 2027 margin gains would be modest amid AI and expansion spending. The 10-K also notes that AI-driven demand for memory chips could raise costs or delay its hardware.
+
+## Its other businesses
+
+Toast sells restaurants (and increasingly retailers and enterprise and international customers) a combined system of POS hardware, subscription software (ordering, kitchen display, payroll, marketing, loyalty, back office) and payment processing, plus loans and other financial services. Revenue was $6,153 million in 2025, up 24%, and $1,981 million in Q3 2026, up 21%. In the breakdown the largest line, 82% of revenue, is labelled technology service and the subscription-like license line is $936 million (15%), up 33%; the large line is mostly payment processing (background knowledge). A news article says Toast serves about 20% of US restaurants, with locations and payment volume each up 22% in Q2 2026. Its strengths are its installed base of restaurant locations, the transaction and operating data from them, a partner ecosystem with bi-directional APIs, and a field sales and onboarding operation.
+
+## What it is well positioned to do in AI
+
+Toast is positioned as a holder of vertical data in the Data sub-sector: its POS and payments systems record what restaurants sell, when, at what price and with what staff, and Toast IQ shows it can turn that into assistants and actions for operators, which could deepen use of its labor, marketing and inventory products. Because orders and payments run through its systems, it could also become the point agents call to place restaurant orders or reservations on behalf of diners, a Tools role, but the sources show no agent-ordering or protocol product, so that is a possibility rather than evidence. How much AI adds to revenue rather than retention cannot be gauged from the sources.

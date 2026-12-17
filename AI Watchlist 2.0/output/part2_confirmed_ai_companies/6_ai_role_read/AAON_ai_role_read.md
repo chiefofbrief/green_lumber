@@ -1,0 +1,15 @@
+# AAON: AAON, Inc.
+
+## What it does in AI today
+
+AAON supplies data center cooling, both liquid and air, through its BASX brand, placing it squarely in the Cooling sub-sector. Its 10-K (period ended 2025-12-31) describes BASX's data center products as built for dense AI and HPC workloads: a proprietary coolant distribution unit (CDU) launched in 2025 that feeds server cold plates and supports rack densities above 100 kW, air-cooled heat rejection that works with liquid-cooled IT, a water-free free-cooling chiller for hyperscale sites, and CRAH units, fan coil walls, in-row and evaporative coolers. Its top customers are data center operators, with Microsoft, AWS, Google Cloud, QTS and Applied Digital named as examples. The 10-K says BASX is heavily dependent on the data center market and that AI and HPC are driving demand.
+
+This business is now the larger part of AAON and growing fast. BASX-branded sales rose 143% to $548 million in 2025 (38% of revenue) and 218% to $397 million in Q3 2026 (56% of revenue), with growth at the Coil Products segment driven by liquid cooling orders. BASX backlog was $1.36 billion at September 30, 2026, up 51% year on year, mostly data center liquid cooling, within a total backlog of $1.85 billion. The 10-Q (period ended 2026-09-30) says customers' published capital spending plans point to continued investment, and news reports management raising full-year 2026 sales growth guidance to 72% to 75% after record Q3 revenue of $707 million. Its own use of AI is minor: it is starting to use AI tools to develop control algorithms and machine learning in new controls, and the 10-K states AI is not a core part of its products or manufacturing.
+
+## Its other businesses
+
+AAON-branded HVAC equipment, mainly semi-custom rooftop units sold to retail, education, healthcare, manufacturing and other commercial buildings, made $894 million in 2025 (62% of revenue, down 8% on refrigerant-transition and ERP disruptions) and recovered to $310 million in Q3 2026, up 20%. BASX also makes cleanroom ventilation for semiconductor and biopharma plants and custom air handlers. These businesses show capabilities in engineering custom and semi-custom air handling and heat-exchange equipment, in-house coil production, plants in Oklahoma, Texas, Oregon and Tennessee, R&D spending of $58 million in 2025, and a network of independent sales representatives.
+
+## What it is well positioned to do in AI
+
+AAON's BASX business and its custom air-handling and coil manufacturing position it to keep supplying both halves of data center cooling to hyperscalers and colocation operators: liquid cooling CDUs as rack densities rise, and heat rejection, chillers and air handling for the rest of each facility. Its large liquid cooling backlog and named hyperscale customers indicate that position is already established rather than prospective. Its cleanroom ventilation business gives it some reach into semiconductor fabs being built to make AI chips. Added production capacity, such as the Memphis plant ramp cited in the 10-Q, would determine how much more of that demand it can take on.

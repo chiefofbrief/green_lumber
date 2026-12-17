@@ -1,0 +1,15 @@
+# SNX: TD Synnex Corp
+
+## What it does in AI today
+
+TD Synnex takes part in AI mainly through Hyve Solutions, its design and manufacturing business for hyperscale data centers, which places it among the contract manufacturers in the Racks and servers sub-sector. Hyve designs and builds purpose-built servers, storage and networking for hyperscale customers. It also provides full-rack integration and testing for thermals, power draw and burn-in, and supply chain services. Hyve revenue was $3,802 million in the quarter to August 2026, up 52%, and $8,919 million in the nine months, up 43%, about 15% of company revenue. News reported Hyve billings up 117% in that quarter. In November 2026 Hyve announced rack-scale systems with AMD's 6th-generation EPYC CPUs and a collaboration with Astera Labs to integrate Orion boards for open, rack-scale AI inference. Management cited data center infrastructure and expanding AI deployments as the drivers of record results. Analysts noted that this growth compressed margins, raised inventory risk, and contributed to about $1 billion of negative free cash flow in the quarter.
+
+In distribution, it sells AI-related hardware, cloud and software from about 2,500 vendors to resellers and service providers. In October and November 2026 it launched FinOps Fusion to help partners manage AI token spend, agentic AI capabilities in its PartnerFirst partner program, and Destination AI for SMBs with Microsoft Copilot and Fabric. It was also named AWS Distributor of the Year for North America and Latin America. Internally, it began an "AI enablement transformation" in fiscal 2025. It also notes that AI-driven memory demand is affecting component pricing.
+
+## Its other businesses
+
+TD Synnex is one of the largest IT distributors. Revenue was $62.5 billion in the year to November 2025, up 7%, and growth accelerated to 29% in the nine months to August 2026. Americas distribution (47%), Europe (32%) and Asia-Pacific and Japan (5%) all grew 26% to 28%. It sells PCs, phones, printers, servers, storage, networking, security and cloud to resellers, integrators and managed service providers. Its strengths are scale purchasing and logistics, financing for resellers, a very broad vendor catalog, and global reach to channel partners, with the low margins typical of distribution.
+
+## What it is well positioned to do in AI
+
+Hyve gives TD Synnex a direct role in building servers and racks for hyperscalers. Its rack integration, thermal and power testing, and work with AMD CPUs and Astera Labs fabrics position it for open rack-scale AI inference systems and for more CPU racks as agents run. The margin compression reported with Hyve's growth is in line with the price competition the sub-sector expects. Its distribution network positions it to carry AI hardware, cloud and software to the small and mid-sized businesses and resellers that hyperscalers and vendors do not serve directly. FinOps Fusion is an early step into cost observability for AI spend in the Trust sub-sector, but it is new and unproven.

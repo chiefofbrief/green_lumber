@@ -1,0 +1,15 @@
+# MU: Micron Technology, Inc.
+
+## What it does in AI today
+
+Micron makes all three memory tiers in the Memory sub-sector: HBM, server DRAM and data center NAND SSDs. Its Cloud Memory unit sells HBM to all data center customers and DDR5 and LPDDR to hyperscalers; in fiscal 2026 (to September 2026) HBM3E 12-high was most of its HBM shipments, it began volume production of HBM4 36GB 12-high, sampled HBM4 48GB 16-high, and expects HBM4E on its EUV-based 1-gamma node to ramp in calendar 2027. Its Core Data Center unit sells SSDs, including a 245TB QLC drive and PCIe Gen6 SSDs for AI training and inference, plus DRAM to OEMs, enterprises and AI-focused "NeoCloud" providers. The 10-K says "AI-driven memory and storage demand growth is outpacing industry supply," forcing allocation decisions and lifting prices and margins. Revenue rose 256% to $133.19 billion in fiscal 2026; the two data center units grew 219% to $43.09 billion and 420% to $37.59 billion, together about 61% of revenue. News reports put fiscal fourth-quarter revenue at $54.22 billion, up 379%, with gross margin above 87%, and say about 75% of 2027 output is sold and multiyear customer supply agreements carry financial commitments. Micron is adding capacity for AI: new Idaho fabs (first output mid-2027 and late 2028), a New York DRAM site, an HBM packaging plant in Singapore from early 2027, a $1.8 billion Taiwan fab purchase, Hiroshima expansion for HBM, and, per a news report, a $25 billion HBM packaging plant in New York from 2031.
+
+Micron also sells LPDDR and SSDs for AI PCs, phones, cars and robots, holds $1.30 billion of non-marketable investments mainly in AI and technology companies (including a news-reported stake in Anthropic), and uses AI tools internally.
+
+## Its other businesses
+
+Outside the data center, Mobile and Client ($36.60 billion, up 209%) and Automotive and Embedded ($15.89 billion, up 234%) grew mostly on higher prices in the same tight market, and Micron is exiting its Crucial consumer brand. DRAM is 76% of revenue and NAND 24%. Its strengths are leading process technology (first to ship a 1-gamma EUV DRAM node, ninth-generation NAND), in-house HBM design, packaging and test, large owned fabs backed by up to $6.4 billion of CHIPS Act grants, and sales channels to hyperscalers, server OEMs, leading smartphone makers, PC makers and carmakers.
+
+## What it is well positioned to do in AI
+
+Micron is placed to keep supplying every memory tier as accelerator and agent workloads grow, with HBM4 and HBM4E, high-capacity server DRAM modules and large QLC SSDs aimed at inference and context storage. Its new fabs and packaging plants let it add HBM and DRAM supply from 2027 into the 2030s, and customer commitments give visibility while supply is tight. Edge devices and physical AI add further demand for its low-power DRAM. Its own filings warn that AI demand may not last and that a shift of capacity from HBM back to DRAM could cause oversupply, and the industry capacity it is adding could itself end the shortage.

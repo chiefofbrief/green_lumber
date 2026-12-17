@@ -1,0 +1,15 @@
+# BEPC: Brookfield Renewable Corporation
+
+## What it does in AI today
+
+Brookfield Renewable Corporation takes part in AI as a supplier to the Power sub-sector: it owns and operates hydroelectric, wind and solar generation, about 12,723 MW of capacity across the U.S., Europe, Colombia and Brazil, and sells the power, increasingly under contracts with large corporate buyers. Its 2025 20-F ties its growth case directly to AI: it says U.S. power demand has risen significantly over the past three years "on the back of accelerating digitalization and the proliferation of AI," that hyperscalers with 100% green power targets are "increasingly looking for reliable partners to deliver scale renewable power solutions," and that renewables are the cheapest and most readily deployable new supply. At an October 2026 investor presentation the CEO said demand "significantly outweighs supply" and that AI and data centers support continued investment across renewable generation, battery storage and nuclear power. The filing also notes there is no guarantee current AI adoption trends will continue.
+
+The sources do not name specific data center or hyperscaler contracts or give a figure for AI-related revenue. From background knowledge, the wider Brookfield Renewable group signed a framework agreement with Microsoft in 2024 to deliver over 10.5 GW of new renewable capacity from 2026 to 2030, and a hydro framework agreement with Google in 2025 for up to 3 GW (background knowledge). The company builds no AI of its own; the sources show none.
+
+## Its other businesses
+
+Power generation is the whole business. Revenue in the 20-F was $3.73 billion in 2025, down 10% from $4.14 billion in 2024, which was up 4% from 2023; no segment breakdown was found in the sources. Its core competencies are owning, operating and contracting long-lived generation assets, chiefly hydroelectric plants, which run with storage and are hard to replicate because new large hydro sites are scarce, plus wind and solar. It draws on the wider Brookfield group's capital, financing and development capabilities, which the 20-F describes as spanning infrastructure, natural gas pipelines and other assets. From background knowledge, the group also holds an interest in Westinghouse, the nuclear reactor and fuel services company, and has expanded into battery storage (background knowledge).
+
+## What it is well positioned to do in AI
+
+Its existing scale renewable fleet, its hydro assets that can supply steadier power than wind or solar, and its stated push into battery storage and nuclear position it to keep signing long-term power contracts with hyperscalers building data centers, within the "other sources" part of Power. Its access to Brookfield group capital supports funding new capacity built for those buyers. Its sources of power are ones `AI Sub-Sectors.md` places further out than on-site gas for powering data centers directly, so its role is more likely grid-delivered and contracted supply than on-site generation, and the sources give no evidence of on-site data center projects.

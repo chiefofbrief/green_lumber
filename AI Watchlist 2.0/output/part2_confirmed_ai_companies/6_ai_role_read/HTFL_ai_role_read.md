@@ -1,0 +1,15 @@
+# HTFL: Heartflow, Inc.
+
+## What it does in AI today
+
+Heartflow's whole business is an AI application: it builds and runs its own AI to diagnose coronary artery disease. The Heartflow Platform applies deep learning and computational fluid dynamics to a single coronary CT angiography (CCTA) scan to build a 3D model of the patient's arteries, then measures blood flow (FFRct Analysis), narrowing and plaque volume and type (Plaque Analysis). Scans flow from hospitals and imaging centers to its cloud platform; machine learning models trained on millions of annotated images segment the anatomy, analysts review and correct the output, and those corrections become training labels, so the core algorithms are on their third generation. Its 10-K (period 2025-12-31) cites more than 160 million annotated images gathered over a decade, over 200 clinical studies and 600 publications, and about 617 issued patents. It had assessed more than 800,000 patients by September 30, 2026, including 219,000 in 2025, and calls itself "the most widely adopted AI-powered test for CAD."
+
+Revenue was $176 million in 2025, up 40%, and $72.9 million in Q3 2026, up 57%, with a gross margin of 83.6%. In November 2026 management raised 2026 revenue guidance to $262–264 million (about 49–50% growth), with plaque analysis revenue guided at $36–37 million per news. CMS set a national payment rate for AI-enabled plaque analysis in November 2025, and coverage reaches about 75% of US covered lives. Management expects gross margin to rise over time as AI automates more of the manual review, and its R&D priorities include training its algorithms to need less manual work and expanding to people without symptoms; trials for that began enrolling in December 2026, aimed at what it estimates is a $6 billion annual US market. A competitor, Cleerly, sued it in December 2026 over its advertising and pricing.
+
+## Its other businesses
+
+The sources show no business apart from the AI platform above; the revenue breakdown gives only the total. What the business shows about its capabilities is a large clinical evidence base, FDA-authorized AI products, reimbursement codes and payer coverage, software embedded in hospital and imaging-center workflows, security certifications (HITRUST, ISO 13485, SOC 2), and a patent portfolio that also covers other vascular uses such as peripheral artery disease, stroke and aneurysms.
+
+## What it is well positioned to do in AI
+
+Heartflow's annotated image set, its human-in-the-loop training loop and its patents make it a domain data holder in the Data sub-sector, positioned to keep training new cardiac models and to extend its platform to people without symptoms, where trials are under way, and possibly to other vascular conditions its patents cover. Its reimbursement codes, coverage and installed software give it a channel to sell new AI analyses to the same hospitals. More automation of analyst review could lift margins further, as management expects. Competition from other CCTA AI companies, including Cleerly's lawsuit, and FDA rules for AI devices are the limits shown in the sources.

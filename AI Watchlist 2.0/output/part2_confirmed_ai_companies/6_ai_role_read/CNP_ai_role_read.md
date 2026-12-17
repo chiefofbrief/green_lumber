@@ -1,0 +1,15 @@
+# CNP: CenterPoint Energy, Inc.
+
+## What it does in AI today
+
+CenterPoint supplies the Power sub-sector by delivering electricity, mainly through Houston Electric, its transmission and distribution utility in the Houston area. The 10-K expects high load growth from data centers (tied to rising AI demand) alongside energy refining and exports, advanced manufacturing and logistics, and says a significant portion of its 10-year capital plan is meant to support that growth. It forecasts Houston Electric's peak load rising nearly 50% to over 30 GW by 2029 and nearly doubling by the mid-2030s versus 2024. Houston Electric submitted about 14 GW of potential large-load demand to ERCOT's Batch Zero process, backed by Facilities Extension Agreements and customer financial security; as of the third quarter of 2026 it estimates about 10 GW of base load and 2 GW of studied load remain, and says the amount and timing actually connected are uncertain. The sources do not split data centers from the other drivers or name data center customers. Electric segment revenue grew 14% in the first nine months of 2026, to $4.16 billion, though the sources do not tie that growth to data centers.
+
+In its own operations, the 10-K says it is using and exploring AI, including generative AI, to enhance its services, with Audit Committee oversight of its AI program and employee AI training, and warns it may not recover AI investments through rates. No specific AI applications or spending figures were found in the sources.
+
+## Its other businesses
+
+CenterPoint had $9.3 billion of revenue in 2025 (+9%), split between the electric segment ($4.87 billion, 52%) and the natural gas segment ($4.50 billion, 48%). The electric business is mostly regulated transmission and distribution in Houston, where it owns the wires but not generation (background knowledge), plus Indiana Electric, which owns generation and is carrying out a generation transition plan. The gas business distributes gas in several states over roughly 100,000 miles of mains, and the company has been selling gas utilities (Louisiana, Mississippi, and Ohio, completed in 2026). Its hard-to-replicate assets are its regulated franchise in one of the fastest-growing US metro areas, its substations and transformer capacity, and its gas distribution network.
+
+## What it is well positioned to do in AI
+
+Its regulated wires franchise in Houston, with about 12 GW of large-load requests still in ERCOT's Batch Zero process and a peak load forecast of over 30 GW by 2029, positions it to earn returns from building the transmission and distribution that connect data centers, which is the part of the Power sub-sector it owns there. Because it does not own generation in Texas, its role there is limited to delivery rather than selling power. Its gas distribution network could in principle serve on-site gas generation, but the sources show no such projects, so there is no basis for that position. How much of the pending load connects depends on ERCOT, Texas regulators and construction timing, which the company itself calls uncertain.
