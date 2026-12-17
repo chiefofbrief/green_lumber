@@ -44,7 +44,8 @@ When you finish a chunk, save the companies you kept from it with the **`Append 
 - **In your reply:** the number of chunks you read, the number of companies in `ai_keyword_match_{SUBSECTOR}.md`, and the number you kept.
 
 ## Common mistakes to avoid
-- **Sorting companies into sub-sectors instead of asking the question.** The question is whether the company stands to benefit from this sub-sector's growth, not whether it belongs to the sub-sector. Its suppliers (equipment, materials, components, test, manufacturing, installation) can benefit too. A company can be kept in several sub-sectors; do not leave it out because it fits another one better.
+- **Asking whether a company belongs to the sub-sector instead of whether it benefits from the sub-sector's growth.** A company does not have to make what the sub-sector makes. A direct supplier to it also benefits: one whose equipment, materials, components, testing, manufacturing or installation go into what the sub-sector makes or builds. A loose or indirect link is not enough.
+- **Leaving a company out because it fits another sub-sector better.** A company can be kept in several sub-sectors.
 - **Judging by whether the description mentions AI.** Judge the business. Descriptions often say nothing about AI, especially for digital companies. A vertical software company whose customers' work runs inside its system holds data that models lack, even if its description never mentions AI.
 - **Relying on the description alone.** Descriptions can leave out a company's main businesses or be out of date. Check each company against what you know about it.
 - **Misjudging "meaningfully".** Judge it by whether the company has the capabilities to make the benefit that large. If you can't tell, keep it.
