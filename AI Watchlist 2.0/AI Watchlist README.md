@@ -556,7 +556,7 @@ python3 "AI Watchlist 2.0/potential_growth_sources.py"
 
      Each TTM figure is the sum of the last four quarters, and it shows n/a if any of those quarters is missing.
    - **Filing passages.**
-5. **Writes the read batches.** With no companies named, it writes `potential_growth_read_batches.md`: every company in `confirmed_ai_companies.csv`, in industry order, in batches of 30 (`BATCH_SIZE` in the script). Named companies don't rewrite it.
+5. **Writes the read batches.** With no companies named, it writes `potential_growth_read_batches.md`: every company in `confirmed_ai_companies.csv`, in industry order, in batches of 15 (`BATCH_SIZE` in the script). Named companies don't rewrite it.
 
 #### API calls
 - **FMP:**
