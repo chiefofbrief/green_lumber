@@ -12,12 +12,13 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 ## Status
 - Parts 1 and 2 (steps 1 to 9) are built and tested. `AI Watchlist README.md` describes every step.
 - Steps 1 to 9 have been run: `ai_market_screen.csv`, 985 companies; 639 matched in step 2; `potential_ai_companies.csv`, 360 companies; `confirmed_ai_companies.csv`, 330 companies.
-- Next: review the confirmed AI companies, then design growth.
+- Next: design current growth, then potential growth.
 
 ## Design decisions (Parts 1 and 2)
 - Each step gets source material, not the previous step's conclusions. Conclusions are saved for review and training.
 - The AI search runs for every company. Physical filing searches stay tied to each company's sub-sectors; any digital sub-sector runs all digital searches.
 - The confirmed AI companies are the universe the later stages narrow; they do not add to it.
+- A read describes a company; it does not judge it. Later steps can read earlier reads.
 
 ## What the tests showed
 - AI description pass: memory (86 companies, 8 chunks) took about 126k tokens, saving after each chunk.
@@ -35,12 +36,16 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 - So an orchestrator's starting message must hold nothing that could steer a judgment: no company names, no expected results. Ask for those checks in a later message, after the agents have finished.
 
 ## After Part 2 (agreed, not built)
-First, look at how many confirmed AI companies there are. That decides how strict growth needs to be.
-1. **Growth:** one read covering growth now and ahead, with a filter for strong growth ahead, driven by AI. How strict the filter is, and how the step is built, are decided after seeing how many confirmed AI companies there are.
-   - Input, to decide first: the growth step's sources script builds one file per company from `confirmed_ai_companies.csv`, and writes its batches. Open: what goes in it. The current growth figures and the AI role read (as context) at least; possibly more filing searches, and the news in full or with more added.
-2. **Watchlist:** the companies that pass growth. Price and financials do not decide entry. Some companies have pending acquisitions; check for these before adding a company.
-3. **Prioritization:** does the growth justify the financials and the price right now? Sets the deep-dive order.
-4. **Deep dive:** the full analysis.
+There are 330 confirmed AI companies, so growth has to do most of the narrowing.
+1. **Current growth:** its own step. A script gathers the figures, and the model writes a read of how the company's sales are growing now. A read, not a filter. No filing searches.
+2. **Potential growth:** its own step, after current growth. It reads the current growth read, the AI role read and `AI Sub-Sectors.md`, plus two new filing searches:
+   - shortage, pricing and backlog: the contracted future (backlog, RPO, multiyear deals, design wins);
+   - AI investments: the prepared future (capacity, new facilities, AI acquisitions). Step 5 ran no investment search.
+   - No search for guidance (rarely in filings; the news covers it) or growth drivers (too much for a screener).
+   - It narrows the field. How strict it is gets decided after seeing its results.
+3. **Watchlist:** the companies that pass growth. Price and financials do not decide entry. Some companies have pending acquisitions; check for these before adding a company.
+4. **Prioritization:** does the growth justify the financials and the price right now? Sets the deep-dive order.
+5. **Deep dive:** the full analysis.
 
 ## To do: deep dive search changes (agreed, not yet made)
 Also in `AI Deep Dive/Deep Dive Working.md`. Do these after the watchlist work is finished.
