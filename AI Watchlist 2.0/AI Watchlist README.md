@@ -463,3 +463,40 @@ In `output/part3_growth/10_current_growth_sources/`:
 - `current_growth_read_batches.md`: the read batches (see What it does).
 
 It prints each company as written, or FAILED with the reason.
+
+### Step 11: Current growth read
+
+#### What it's for
+For each confirmed AI company, the model writes a factual account of how its sales are growing now: the trajectory, what's driving it, and how it's financed. It describes; it doesn't judge. Potential growth works from this read, not the figures.
+
+#### How to run
+Give `Current Growth Read Prompt.md` to the model. It does the first batch in `current_growth_read_batches.md` not marked done, then marks it done.
+- Repeat, one session per batch, until every batch is marked done.
+- To run batches in parallel, give each session its own batch number, for example "Do batch 3." Sessions left to choose would all pick the same first unmarked batch.
+- Run it after step 10.
+
+#### What it does
+1. Reads `current_growth_read_batches.md` to find its batch.
+2. For each company in the batch, in order: reads its `{SYMBOL}_current_growth_sources.md` in full, then writes and saves its read before moving on. The read answers this question: *"How are the company's sales growing now?"*
+
+   It answers in three parts:
+   - **Sales trajectory:** how fast sales are growing, from the annual and quarterly figures, read together with whether growth is speeding up or slowing down; how volatile it has been; and how it compares with the company's last five years.
+   - **What's driving it:** which segments, products or markets account for the growth; how much came from acquisitions, matching each quarter's acquisition spending to jumps in sales; whether it laps a weak period a year earlier; and whether gross margin rising with sales suggests higher prices.
+   - **How growth is financed:** whether free cash flow pays for the growth and acquisitions, or whether debt or new shares fill the gap. It says what pays, not whether the finances are healthy.
+3. Marks the batch done.
+
+Points from the model's own knowledge are labeled "(background knowledge)".
+
+#### Known limitations
+- Potential growth sees only the read, so anything the read misses or gets wrong carries forward.
+- Where FMP's figures are inconsistent, the read says so and doesn't measure growth from them; those companies get thinner reads.
+- The batch size (30) was tested on one batch of 7 companies, not a full batch.
+
+#### Output
+In `output/part3_growth/11_current_growth_read/`:
+- `{SYMBOL}_current_growth_read.md`: one per company, starting `# SYMBOL: Company Name`, with three sections:
+  - Sales trajectory (up to 200 words);
+  - What's driving it (up to 200 words);
+  - How growth is financed (up to 100 words).
+
+The model's reply gives the batch number out of the total, the companies read, and the next batch.
