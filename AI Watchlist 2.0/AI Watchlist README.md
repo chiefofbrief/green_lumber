@@ -1,6 +1,6 @@
 # AI Watchlist 2.0
 
-Builds the list of confirmed AI companies from every stock on US exchanges, in two parts. Later stages, starting with growth, will narrow that list into the watchlist.
+Builds the list of confirmed AI companies from every stock on US exchanges, then narrows it by growth, in three parts. Part 3 is being built: current growth is done; potential growth is next.
 
 ## Map
 
@@ -18,9 +18,14 @@ Builds the list of confirmed AI companies from every stock on US exchanges, in t
 8. AI role judge (prompt, one session per batch)
 9. Confirmed AI companies (script) → `confirmed_ai_companies.csv`
 
+**Part 3: Growth.** Gathers each confirmed AI company's sales, margin, acquisition and financing figures, and the model writes an account of how its sales are growing now. Potential growth, which narrows the list, comes next and is not yet built.
+
+10. Current growth sources (script)
+11. Current growth read (prompt, one session per batch)
+
 ## Running it
 - Run the steps in order. Each step's How to run says when it can start.
-- Run scripts from the repository root, as `python3 "AI Watchlist 2.0/{script}"`. Steps 1 and 5 need the `FMP_API_KEY` environment variable.
+- Run scripts from the repository root, as `python3 "AI Watchlist 2.0/{script}"`. Steps 1, 5 and 10 need the `FMP_API_KEY` environment variable.
 - For prompt steps, give the prompt file to the model. It also runs its commands from the repository root.
 - `AI Sub-Sectors.md`, at the repository root, is read by steps 3, 6 and 8.
 - Everything is written to `AI Watchlist 2.0/output/`. Every script takes `--out DIR` to write somewhere else.
@@ -40,6 +45,9 @@ Builds the list of confirmed AI companies from every stock on US exchanges, in t
   - `7_ai_role_judge_batches/`
   - `8_ai_role_judge/`
   - `9_confirmed_ai_companies/`
+- **`part3_growth/`**
+  - `10_current_growth_sources/`
+  - `11_current_growth_read/`
 
 Each step's Output section lists its files.
 
