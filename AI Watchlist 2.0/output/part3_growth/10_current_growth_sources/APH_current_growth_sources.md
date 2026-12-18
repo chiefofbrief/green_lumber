@@ -1,0 +1,114 @@
+# APH: Amphenol Corporation
+
+Currency: USD · Sales (TTM): 33.05B USD · Market cap: 191.12B USD · Latest quarter: Sep 2026
+
+## Legend
+- **Amounts:** in the company's reporting currency, shown after the figure in the header. T = trillions, B = billions, M = millions.
+- **Periods:** each is labeled by the month it ends. FY = the company's fiscal year.
+- **Half-yearly reporters:** a company that reports every six months has half-years in place of quarters, and its TTM is the last two half-years. The header says so.
+- **TTM:** the last four reported quarters.
+  - Sales, gross margin, acquisitions and free cash flow: those four quarters together.
+  - Net cash and shares outstanding: the latest quarter's figure.
+- **Growth:** how much sales rose or fell against an earlier period, in %.
+  - Trailing-year: (sales of the 4 quarters ending that quarter ÷ sales of the 4 quarters before − 1) × 100
+  - Quarterly: (the quarter's sales ÷ the same quarter's sales a year earlier − 1) × 100.
+    Comparing with the same quarter cancels out seasonal swings.
+  - Annual: (FY sales ÷ prior FY sales − 1) × 100
+  - Annual, TTM column: (TTM sales ÷ sales of the 4 quarters before − 1) × 100
+- **Accel:** how much the growth figure itself went up or down, in percentage points (pp).
+  For example, growth of 20% followed by growth of 25% is an accel of +5pp.
+  Positive means growth is speeding up; negative, slowing down.
+  - Trailing-year: the window's growth − the growth of the window a year earlier
+  - Quarterly: the quarter's growth − the previous quarter's growth
+- **Gross margin:** gross profit ÷ sales × 100
+- **Acquisitions:** cash spent buying businesses, net of the cash those businesses held, shown as a positive amount. A negative amount means more cash came in than went out.
+- **Free cash flow:** operating cash flow − capital spending
+- **Net cash:** cash + short-term investments − total debt
+  - Total debt includes lease liabilities.
+  - Negative means net debt.
+- **Shares outstanding:** diluted weighted-average shares.
+  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; in the TTM column, the latest quarter against the same quarter a year earlier.
+- **n/a:** the figure is not available, or a period is missing from FMP's data.
+
+## 1. Sales and gross margin
+
+Trailing-year growth
+
+| Window | Growth | Accel |
+|---|---|---|
+| TTM to Sep 2026 | +58% | +10pp |
+| TTM to Sep 2025 | +47% | +33pp |
+| TTM to Sep 2024 | +14% | +14pp |
+
+Quarterly growth
+
+| Quarter | Growth | Accel | Gross margin |
+|---|---|---|---|
+| Sep 2026 | +65% | +10pp | 39% |
+| Jun 2026 | +55% | −3pp | 41% |
+| Mar 2026 | +58% | +9pp | 37% |
+| Dec 2025 | +49% | −4pp | 38% |
+
+Annual sales and gross margin
+
+|  | FY Dec 2021 | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
+|---|---|---|---|---|---|---|
+| Sales | 10.88B | 12.62B | 12.55B | 15.22B | 23.09B | 33.05B |
+| Growth | +26% | +16% | −1% | +21% | +52% | +58% |
+| Gross margin | 31% | 32% | 33% | 34% | 37% | 39% |
+
+## 2. What's driving it
+
+|  | FY Dec 2021 | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
+|---|---|---|---|---|---|---|
+| Acquisitions | 2.23B | 288.20M | 970.40M | 2.15B | 3.82B | 12.10B |
+
+### Revenue breakdown
+
+
+Rows can overlap (a product can sit inside a segment). Each % is of the company total for that period.
+
+#### 10-K, year, UNIT_STANDARD_USD_JIMMYHBHXU-ATWL4P8OAKG millions
+
+| Row | Year to 2025-12-31 | Year to 2024-12-31 | Year to 2023-12-31 |
+|---|---|---|---|
+| Total | 23,095 · +52% | 15,223 · +21% | 12,555 |
+| Segment: Communications Solutions Segment | 12,161 · 53% · +91% | 6,376 · 42% · +28% | 4,963 · 40% |
+| Segment: Harsh Environment Solutions Segment | 6,002 · 26% · +33% | 4,509 · 30% · +24% | 3,622 · 29% |
+| Segment: Interconnect And Sensor Systems | 5,216 · 23% · +16% | 4,511 · 30% · +9% | 4,129 · 33% |
+
+#### 10-Q, quarter, UNIT_STANDARD_USD_BJVZ4SFFSUOFO7YJWLYSTW millions
+
+| Row | Quarter to 2026-09-30 | Quarter to 2025-09-30 |
+|---|---|---|
+| Total | 10,230 · +65% | 6,194 |
+| Segment: Communications Solutions Segment | 6,630 · 65% · +98% | 3,343 · 54% |
+| Segment: Harsh Environment Solutions Segment | 2,088 · 20% · +35% | 1,548 · 25% |
+| Segment: Interconnect And Sensor Systems | 1,633 · 16% · +18% | 1,385 · 22% |
+
+#### 10-Q, nine months, UNIT_STANDARD_USD_BJVZ4SFFSUOFO7YJWLYSTW millions
+
+| Row | Nine months to 2026-09-30 | Nine months to 2025-09-30 |
+|---|---|---|
+| Total | 26,608 · +60% | 16,656 |
+| Segment: Communications Solutions Segment | 16,618 · 62% · +91% | 8,706 · 52% |
+| Segment: Harsh Environment Solutions Segment | 5,711 · 21% · +32% | 4,318 · 26% |
+| Segment: Interconnect And Sensor Systems | 4,593 · 17% · +20% | 3,834 · 23% |
+
+#### FMP, year, USD millions
+
+| Row | FY2025 to 2025-12-31 | FY2024 to 2024-12-31 | FY2023 to 2023-12-31 |
+|---|---|---|---|
+| Communications Solutions | 12,161 | 6,376 | 4,913 |
+| Harsh Environment Solutions | 6,002 | 4,509 | 3,531 |
+| Interconnect Products And Assemblies | 5,216 |  |  |
+| Interconnect and Sensor Systems |  | 4,511 | 4,111 |
+
+## 3. How growth is financed
+
+|  | FY Dec 2021 | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
+|---|---|---|---|---|---|---|
+| Free cash flow | 1.18B | 1.79B | 2.16B | 2.15B | 4.38B | 5.12B |
+| Net cash (−: net debt) | −3.81B | −3.44B | −2.98B | −3.94B | −4.07B | −12.57B |
+| Shares outstanding | 2.50B | 2.48B | 2.48B | 2.53B | 2.56B | 2.58B |
+| Share change | +2% | −1% | −0% | +2% | +1% | +1% |

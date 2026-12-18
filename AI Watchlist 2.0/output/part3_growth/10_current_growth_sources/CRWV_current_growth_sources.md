@@ -1,0 +1,97 @@
+# CRWV: CoreWeave, Inc. Class A Common Stock
+
+Currency: USD · Sales (TTM): 9.89B USD · Market cap: 29.06B USD · Latest quarter: Sep 2026
+
+## Legend
+- **Amounts:** in the company's reporting currency, shown after the figure in the header. T = trillions, B = billions, M = millions.
+- **Periods:** each is labeled by the month it ends. FY = the company's fiscal year.
+- **Half-yearly reporters:** a company that reports every six months has half-years in place of quarters, and its TTM is the last two half-years. The header says so.
+- **TTM:** the last four reported quarters.
+  - Sales, gross margin, acquisitions and free cash flow: those four quarters together.
+  - Net cash and shares outstanding: the latest quarter's figure.
+- **Growth:** how much sales rose or fell against an earlier period, in %.
+  - Trailing-year: (sales of the 4 quarters ending that quarter ÷ sales of the 4 quarters before − 1) × 100
+  - Quarterly: (the quarter's sales ÷ the same quarter's sales a year earlier − 1) × 100.
+    Comparing with the same quarter cancels out seasonal swings.
+  - Annual: (FY sales ÷ prior FY sales − 1) × 100
+  - Annual, TTM column: (TTM sales ÷ sales of the 4 quarters before − 1) × 100
+- **Accel:** how much the growth figure itself went up or down, in percentage points (pp).
+  For example, growth of 20% followed by growth of 25% is an accel of +5pp.
+  Positive means growth is speeding up; negative, slowing down.
+  - Trailing-year: the window's growth − the growth of the window a year earlier
+  - Quarterly: the quarter's growth − the previous quarter's growth
+- **Gross margin:** gross profit ÷ sales × 100
+- **Acquisitions:** cash spent buying businesses, net of the cash those businesses held, shown as a positive amount. A negative amount means more cash came in than went out.
+- **Free cash flow:** operating cash flow − capital spending
+- **Net cash:** cash + short-term investments − total debt
+  - Total debt includes lease liabilities.
+  - Negative means net debt.
+- **Shares outstanding:** diluted weighted-average shares.
+  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; in the TTM column, the latest quarter against the same quarter a year earlier.
+- **n/a:** the figure is not available, or a period is missing from FMP's data.
+
+## 1. Sales and gross margin
+
+Trailing-year growth
+
+| Window | Growth | Accel |
+|---|---|---|
+| TTM to Sep 2026 | +130% | −106pp |
+| TTM to Sep 2025 | +235% | n/a |
+
+Quarterly growth
+
+| Quarter | Growth | Accel | Gross margin |
+|---|---|---|---|
+| Sep 2026 | +168% | +56pp | 68% |
+| Jun 2026 | +112% | +1pp | 66% |
+| Mar 2026 | +112% | +1pp | 66% |
+| Dec 2025 | +110% | −23pp | 68% |
+
+Annual sales and gross margin
+
+|  | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
+|---|---|---|---|---|---|
+| Sales | 15.83M | 229.00M | 1.92B | 5.13B | 9.89B |
+| Growth | n/a | +1347% | +736% | +168% | +130% |
+| Gross margin | 23% | 70% | 74% | 72% | 67% |
+
+## 2. What's driving it
+
+|  | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
+|---|---|---|---|---|---|
+| Acquisitions | −0.00M | −0.00M | −0.00M | 108.00M | 52.00M |
+
+### Revenue breakdown
+
+
+Rows can overlap (a product can sit inside a segment). Each % is of the company total for that period.
+
+#### 10-K, year, USD millions
+
+| Row | Year to 2025-12-31 | Year to 2024-12-31 | Year to 2023-12-31 |
+|---|---|---|---|
+| Total | 5,131 · +168% | 1,915 · +736% | 229 |
+
+#### 10-Q, quarter, USD millions
+
+| Row | Quarter to 2026-09-30 | Quarter to 2025-09-30 |
+|---|---|---|
+| Total | 3,661 · +168% | 1,365 |
+
+#### 10-Q, nine months, USD millions
+
+| Row | Nine months to 2026-09-30 | Nine months to 2025-09-30 |
+|---|---|---|
+| Total | 8,314 · +134% | 3,559 |
+
+#### FMP: no product breakdown
+
+## 3. How growth is financed
+
+|  | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
+|---|---|---|---|---|---|
+| Free cash flow | −71.49M | −1.11B | −5.95B | −7.25B | −20.42B |
+| Net cash (−: net debt) | n/a | −1.78B | −9.26B | −25.84B | −60.63B |
+| Shares outstanding | 180.63M | 192.00M | 218.00M | 435.00M | 559.00M |
+| Share change | n/a | +6% | +14% | +100% | +12% |

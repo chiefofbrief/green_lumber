@@ -1,0 +1,127 @@
+# NVDA: NVIDIA Corporation
+
+Currency: USD · Sales (TTM): 361.81B USD · Market cap: 3.31T USD · Latest quarter: Oct 2026
+
+## Legend
+- **Amounts:** in the company's reporting currency, shown after the figure in the header. T = trillions, B = billions, M = millions.
+- **Periods:** each is labeled by the month it ends. FY = the company's fiscal year.
+- **Half-yearly reporters:** a company that reports every six months has half-years in place of quarters, and its TTM is the last two half-years. The header says so.
+- **TTM:** the last four reported quarters.
+  - Sales, gross margin, acquisitions and free cash flow: those four quarters together.
+  - Net cash and shares outstanding: the latest quarter's figure.
+- **Growth:** how much sales rose or fell against an earlier period, in %.
+  - Trailing-year: (sales of the 4 quarters ending that quarter ÷ sales of the 4 quarters before − 1) × 100
+  - Quarterly: (the quarter's sales ÷ the same quarter's sales a year earlier − 1) × 100.
+    Comparing with the same quarter cancels out seasonal swings.
+  - Annual: (FY sales ÷ prior FY sales − 1) × 100
+  - Annual, TTM column: (TTM sales ÷ sales of the 4 quarters before − 1) × 100
+- **Accel:** how much the growth figure itself went up or down, in percentage points (pp).
+  For example, growth of 20% followed by growth of 25% is an accel of +5pp.
+  Positive means growth is speeding up; negative, slowing down.
+  - Trailing-year: the window's growth − the growth of the window a year earlier
+  - Quarterly: the quarter's growth − the previous quarter's growth
+- **Gross margin:** gross profit ÷ sales × 100
+- **Acquisitions:** cash spent buying businesses, net of the cash those businesses held, shown as a positive amount. A negative amount means more cash came in than went out.
+- **Free cash flow:** operating cash flow − capital spending
+- **Net cash:** cash + short-term investments − total debt
+  - Total debt includes lease liabilities.
+  - Negative means net debt.
+- **Shares outstanding:** diluted weighted-average shares.
+  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; in the TTM column, the latest quarter against the same quarter a year earlier.
+- **n/a:** the figure is not available, or a period is missing from FMP's data.
+
+## 1. Sales and gross margin
+
+Trailing-year growth
+
+| Window | Growth | Accel |
+|---|---|---|
+| TTM to Oct 2026 | +93% | +28pp |
+| TTM to Oct 2025 | +65% | −87pp |
+| TTM to Oct 2024 | +152% | +95pp |
+
+Quarterly growth
+
+| Quarter | Growth | Accel | Gross margin |
+|---|---|---|---|
+| Oct 2026 | +103% | −3pp | 75% |
+| Jul 2026 | +106% | +21pp | 75% |
+| Apr 2026 | +85% | +12pp | 75% |
+| Jan 2026 | +73% | +11pp | 75% |
+
+Annual sales and gross margin
+
+|  | FY Jan 2022 | FY Jan 2023 | FY Jan 2024 | FY Jan 2025 | FY Jan 2026 | TTM |
+|---|---|---|---|---|---|---|
+| Sales | 26.91B | 26.97B | 60.92B | 130.50B | 215.94B | 361.81B |
+| Growth | +61% | +0% | +126% | +114% | +65% | +93% |
+| Gross margin | 65% | 57% | 73% | 75% | 71% | 75% |
+
+## 2. What's driving it
+
+|  | FY Jan 2022 | FY Jan 2023 | FY Jan 2024 | FY Jan 2025 | FY Jan 2026 | TTM |
+|---|---|---|---|---|---|---|
+| Acquisitions | 263.00M | 49.00M | 83.00M | 1.01B | 1.53B | 3.20B |
+
+### Revenue breakdown
+
+
+Rows can overlap (a product can sit inside a segment). Each % is of the company total for that period.
+
+#### 10-K, year, USD millions
+
+| Row | Year to 2026-01-25 | Year to 2025-01-26 | Year to 2024-01-28 |
+|---|---|---|---|
+| Total | 215,938 · +65% | 130,497 · +114% | 60,922 |
+| Product: Data Center | 193,737 · 90% · +68% | 115,186 · 88% · +142% | 47,525 · 78% |
+| Product: Compute | 162,361 · 75% · +59% | 102,196 · 78% · +162% | 38,950 · 64% |
+| Product: Networking | 31,376 · 15% · +142% | 12,990 · 10% · +51% | 8,575 · 14% |
+| Product: Gaming | 16,042 · 7% · +41% | 11,350 · 9% · +9% | 10,447 · 17% |
+| Product: Professional Visualization | 3,191 · 1% · +70% | 1,878 · 1% · +21% | 1,553 · 3% |
+| Product: Automotive | 2,349 · 1% · +39% | 1,694 · 1% · +55% | 1,091 · 2% |
+| Product: OEM And Other | 619 · 0% · +59% | 389 · 0% · +27% | 306 · 1% |
+| Segment: Compute And Networking Segment | 193,479 · 90% · +67% | 116,193 · 89% · +145% | 47,405 · 78% |
+| Segment: Graphics Segment | 22,459 · 10% · +57% | 14,304 · 11% · +6% | 13,517 · 22% |
+
+#### 10-Q, quarter, USD millions
+
+| Row | Quarter to 2026-10-25 | Quarter to 2025-10-26 |
+|---|---|---|
+| Total | 115,844 · +103% | 57,006 |
+| Product: Data Center | 107,610 · 93% · +110% | 51,215 · 90% |
+| Product: Hyperscale | 60,136 · 52% · +71% | 35,140 · 62% |
+| Product: AI Clouds Industrial Enterprise | 47,474 · 41% · +195% | 16,075 · 28% |
+| Product: Edge Computing | 8,234 · 7% · +42% | 5,791 · 10% |
+| Segment: Compute And Networking Segment | 105,970 · 91% · +108% | 50,908 · 89% |
+| Segment: Graphics Segment | 9,874 · 9% · +62% | 6,098 · 11% |
+
+#### 10-Q, nine months, USD millions
+
+| Row | Nine months to 2026-10-25 | Nine months to 2025-10-26 |
+|---|---|---|
+| Total | 293,681 · +99% | 147,811 |
+| Product: Data Center | 271,879 · 93% · +107% | 131,423 · 89% |
+| Product: Hyperscale | 151,897 · 52% · +86% | 81,568 · 55% |
+| Product: AI Clouds Industrial Enterprise | 119,982 · 41% · +141% | 49,855 · 34% |
+| Product: Edge Computing | 21,802 · 7% · +33% | 16,388 · 11% |
+| Segment: Compute And Networking Segment | 268,820 · 92% · +104% | 131,828 · 89% |
+| Segment: Graphics Segment | 24,861 · 8% · +56% | 15,983 · 11% |
+
+#### FMP, year, USD millions
+
+| Row | FY2026 to 2026-01-25 | FY2025 to 2025-01-26 | FY2024 to 2024-01-28 |
+|---|---|---|---|
+| Data Center | 193,737 | 115,186 | 47,525 |
+| Gaming | 16,042 | 11,350 | 10,447 |
+| Professional Visualization | 3,191 | 1,878 | 1,553 |
+| Automotive | 2,349 | 1,694 | 1,091 |
+| OEM And Other | 619 | 389 | 306 |
+
+## 3. How growth is financed
+
+|  | FY Jan 2022 | FY Jan 2023 | FY Jan 2024 | FY Jan 2025 | FY Jan 2026 | TTM |
+|---|---|---|---|---|---|---|
+| Free cash flow | 8.13B | 3.81B | 27.02B | 60.85B | 96.68B | 148.72B |
+| Net cash (−: net debt) | 9.38B | 1.26B | 14.93B | 32.94B | 51.14B | 59.58B |
+| Shares outstanding | 25.35B | 25.07B | 24.94B | 24.80B | 24.51B | 24.19B |
+| Share change | +1% | −1% | −1% | −1% | −1% | −1% |

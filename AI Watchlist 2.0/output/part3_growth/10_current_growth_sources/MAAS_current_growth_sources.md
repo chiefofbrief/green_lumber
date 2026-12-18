@@ -1,0 +1,103 @@
+# MAAS: Maase Inc.
+
+Currency: CNY · Sales (TTM): 183.69M CNY (about 27.39M USD at today's rate) · Market cap: 8.99B USD · Latest half-year: Jun 2026
+
+Reports half-yearly: periods are half-years, and TTM is the last two half-years.
+
+## Legend
+- **Amounts:** in the company's reporting currency, shown after the figure in the header. T = trillions, B = billions, M = millions.
+- **Periods:** each is labeled by the month it ends. FY = the company's fiscal year.
+- **Half-yearly reporters:** a company that reports every six months has half-years in place of quarters, and its TTM is the last two half-years. The header says so.
+- **TTM:** the last four reported quarters.
+  - Sales, gross margin, acquisitions and free cash flow: those four quarters together.
+  - Net cash and shares outstanding: the latest quarter's figure.
+- **Growth:** how much sales rose or fell against an earlier period, in %.
+  - Trailing-year: (sales of the 4 quarters ending that quarter ÷ sales of the 4 quarters before − 1) × 100
+  - Quarterly: (the quarter's sales ÷ the same quarter's sales a year earlier − 1) × 100.
+    Comparing with the same quarter cancels out seasonal swings.
+  - Annual: (FY sales ÷ prior FY sales − 1) × 100
+  - Annual, TTM column: (TTM sales ÷ sales of the 4 quarters before − 1) × 100
+- **Accel:** how much the growth figure itself went up or down, in percentage points (pp).
+  For example, growth of 20% followed by growth of 25% is an accel of +5pp.
+  Positive means growth is speeding up; negative, slowing down.
+  - Trailing-year: the window's growth − the growth of the window a year earlier
+  - Quarterly: the quarter's growth − the previous quarter's growth
+- **Gross margin:** gross profit ÷ sales × 100
+- **Acquisitions:** cash spent buying businesses, net of the cash those businesses held, shown as a positive amount. A negative amount means more cash came in than went out.
+- **Free cash flow:** operating cash flow − capital spending
+- **Net cash:** cash + short-term investments − total debt
+  - Total debt includes lease liabilities.
+  - Negative means net debt.
+- **Shares outstanding:** diluted weighted-average shares.
+  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; in the TTM column, the latest quarter against the same quarter a year earlier.
+- **n/a:** the figure is not available, or a period is missing from FMP's data.
+
+## 1. Sales and gross margin
+
+Trailing-year growth
+
+| Window | Growth | Accel |
+|---|---|---|
+| TTM to Jun 2026 | n/a | n/a |
+| TTM to Dec 2024 | +1340% | +1388pp |
+| TTM to Dec 2023 | −48% | −21pp |
+
+Half-yearly growth
+
+| Half-year | Growth | Accel | Gross margin |
+|---|---|---|---|
+| Jun 2026 | n/a | n/a | 8% |
+| Dec 2025 | n/a | n/a | −517% |
+| Dec 2024 | −100% | −2574pp | n/a |
+| Jun 2024 | +2474% | +2522pp | 40% |
+
+Annual sales and gross margin
+
+|  | FY Jun 2022 | FY Jun 2023 | FY Jun 2024 | FY Jun 2025 | FY Jun 2026 | TTM |
+|---|---|---|---|---|---|---|
+| Sales | 188.74M | 114.44M | 1.19B | 817.86M | 183.15M | 183.69M |
+| Growth | −1% | −39% | +936% | −31% | −78% | n/a |
+| Gross margin | 71% | 82% | 40% | 26% | −1% | −1% |
+
+## 2. What's driving it
+
+|  | FY Jun 2022 | FY Jun 2023 | FY Jun 2024 | FY Jun 2025 | FY Jun 2026 | TTM |
+|---|---|---|---|---|---|---|
+| Acquisitions | −0.00M | 7.93M | −589.16M | 166.69M | 132.15M | 133.91M |
+
+### Revenue breakdown
+
+
+Rows can overlap (a product can sit inside a segment). Each % is of the company total for that period.
+
+#### 20-F, year, UREF_1182679022 millions
+
+| Row | Year to 2026-06-30 | Year to 2025-06-30 | Year to 2024-06-30 |
+|---|---|---|---|
+| Total | 33 | 0 | 0 |
+| Product: Product | 107 · 327% | 0 | 0 |
+| Product: Service | 76 · 231% | 0 | 0 |
+| Product: Sale Of AI Compute Servers | 69 · 211% |  |  |
+| Product: AI Industry Application Solutions | 44 · 134% |  |  |
+| Product: AI Computing Power Service | 27 · 82% |  |  |
+| Product: Sale Of Health And Wellness Products | 15 · 45% |  |  |
+| Product: Sale Of Other Electronic Products And Others | 12 · 37% |  |  |
+| Product: Sale Of Mobile Charging Robots And Charging Piles | 11 · 34% |  |  |
+| Product: Commercial Planning And Consulting Services | 3 · 8% |  |  |
+| Product: Other Services | 2 · 7% |  |  |
+
+#### FMP, year, CNY millions
+
+| Row | FY2026 to 2026-06-30 |
+|---|---|
+| Product | 107 |
+| Service | 76 |
+
+## 3. How growth is financed
+
+|  | FY Jun 2022 | FY Jun 2023 | FY Jun 2024 | FY Jun 2025 | FY Jun 2026 | TTM |
+|---|---|---|---|---|---|---|
+| Free cash flow | −61.75M | −27.24M | 53.43M | 66.67M | −106.64M | −107.54M |
+| Net cash (−: net debt) | 164.11M | 150.00M | 664.05M | 495.77M | 40.81M | 40.81M |
+| Shares outstanding | 60.31M | 60.31M | 60.31M | 7.61M | 295.15M | 435.49M |
+| Share change | +0% | +0% | +0% | −87% | +3779% | n/a |

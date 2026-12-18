@@ -1,0 +1,99 @@
+# TSM: Taiwan Semiconductor Manufacturing Company Limited
+
+Currency: TWD · Sales (TTM): 4.94T TWD (about 149.32B USD at today's rate) · Market cap: 1.85T USD · Latest quarter: Sep 2026
+
+## Legend
+- **Amounts:** in the company's reporting currency, shown after the figure in the header. T = trillions, B = billions, M = millions.
+- **Periods:** each is labeled by the month it ends. FY = the company's fiscal year.
+- **Half-yearly reporters:** a company that reports every six months has half-years in place of quarters, and its TTM is the last two half-years. The header says so.
+- **TTM:** the last four reported quarters.
+  - Sales, gross margin, acquisitions and free cash flow: those four quarters together.
+  - Net cash and shares outstanding: the latest quarter's figure.
+- **Growth:** how much sales rose or fell against an earlier period, in %.
+  - Trailing-year: (sales of the 4 quarters ending that quarter ÷ sales of the 4 quarters before − 1) × 100
+  - Quarterly: (the quarter's sales ÷ the same quarter's sales a year earlier − 1) × 100.
+    Comparing with the same quarter cancels out seasonal swings.
+  - Annual: (FY sales ÷ prior FY sales − 1) × 100
+  - Annual, TTM column: (TTM sales ÷ sales of the 4 quarters before − 1) × 100
+- **Accel:** how much the growth figure itself went up or down, in percentage points (pp).
+  For example, growth of 20% followed by growth of 25% is an accel of +5pp.
+  Positive means growth is speeding up; negative, slowing down.
+  - Trailing-year: the window's growth − the growth of the window a year earlier
+  - Quarterly: the quarter's growth − the previous quarter's growth
+- **Gross margin:** gross profit ÷ sales × 100
+- **Acquisitions:** cash spent buying businesses, net of the cash those businesses held, shown as a positive amount. A negative amount means more cash came in than went out.
+- **Free cash flow:** operating cash flow − capital spending
+- **Net cash:** cash + short-term investments − total debt
+  - Total debt includes lease liabilities.
+  - Negative means net debt.
+- **Shares outstanding:** diluted weighted-average shares.
+  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; in the TTM column, the latest quarter against the same quarter a year earlier.
+- **n/a:** the figure is not available, or a period is missing from FMP's data.
+
+## 1. Sales and gross margin
+
+Trailing-year growth
+
+| Window | Growth | Accel |
+|---|---|---|
+| TTM to Sep 2026 | +36% | −1pp |
+| TTM to Sep 2025 | +37% | +14pp |
+| TTM to Sep 2024 | +23% | +19pp |
+
+Quarterly growth
+
+| Quarter | Growth | Accel | Gross margin |
+|---|---|---|---|
+| Sep 2026 | +51% | +15pp | 66% |
+| Jun 2026 | +36% | +1pp | 68% |
+| Mar 2026 | +35% | +15pp | 66% |
+| Dec 2025 | +20% | −10pp | 62% |
+
+Annual sales and gross margin
+
+|  | FY Dec 2021 | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
+|---|---|---|---|---|---|---|
+| Sales | 1.59T | 2.26T | 2.16T | 2.89T | 3.81T | 4.94T |
+| Growth | +19% | +43% | −5% | +34% | +32% | +36% |
+| Gross margin | 52% | 60% | 54% | 56% | 60% | 66% |
+
+## 2. What's driving it
+
+|  | FY Dec 2021 | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
+|---|---|---|---|---|---|---|
+| Acquisitions | 160.70M | −17.25B | −11.75B | 3.74B | −0.00M | −372.37M |
+
+### Revenue breakdown
+
+
+Rows can overlap (a product can sit inside a segment). Each % is of the company total for that period.
+
+#### 20-F, year, TWD millions
+
+| Row | Year to 2025-12-31 | Year to 2024-12-31 | Year to 2023-12-31 |
+|---|---|---|---|
+| Total | 3,809,054 · +32% | 2,894,308 · +34% | 2,161,736 |
+| Market: High Performance Computing | 2,192,931 · 58% · +48% | 1,476,891 · 51% · +58% | 934,769 · 43% |
+| Market: Smartphone | 1,110,816 · 29% · +11% | 1,005,130 · 35% · +23% | 814,914 · 38% |
+| Market: Internet Of Things | 191,047 · 5% · +15% | 165,516 · 6% · +2% | 161,916 · 7% |
+| Market: Automotive | 186,667 · 5% · +34% | 139,323 · 5% · +4% | 133,654 · 6% |
+| Market: Other | 79,597 · 2% · +34% | 59,487 · 2% · -14% | 69,482 · 3% |
+| Market: Digital Consumer Electronics | 47,996 · 1% · 0% | 47,960 · 2% · +2% | 47,000 · 2% |
+| Product: Wafer | 3,272,554 · 86% · +30% | 2,514,461 · 87% · +34% | 1,882,518 · 87% |
+| Product: Other Products | 536,501 · 14% · +41% | 379,846 · 13% · +36% | 279,218 · 13% |
+
+#### FMP, year, TWD millions
+
+| Row | FY2025 to 2025-12-31 | FY2024 to 2024-12-31 | FY2023 to 2023-12-31 |
+|---|---|---|---|
+| Wafer [member] | 3,272,554 | 2,514,461 | 1,882,518 |
+| Other Products [member] | 536,501 | 379,846 | 279,218 |
+
+## 3. How growth is financed
+
+|  | FY Dec 2021 | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
+|---|---|---|---|---|---|---|
+| Free cash flow | 262.72B | 520.97B | 286.57B | 870.17B | 992.42B | 1.51T |
+| Net cash (−: net debt) | 451.28B | 698.33B | 758.55B | 1.44T | 2.06T | 2.95T |
+| Shares outstanding | 5.19B | 5.19B | 5.19B | 5.19B | 5.19B | 5.19B |
+| Share change | +0% | −0% | −0% | +0% | +0% | +0% |
