@@ -1,0 +1,1 @@
+Batch 1: NVDA, APH, TSM, SBGSY, RYCEY, CRWV, MAAS — done

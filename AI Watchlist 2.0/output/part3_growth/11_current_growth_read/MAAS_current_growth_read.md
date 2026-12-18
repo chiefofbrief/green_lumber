@@ -1,0 +1,13 @@
+# MAAS: Maase Inc.
+
+## Sales trajectory
+
+Reported sales are shrinking sharply, because the company has replaced its old businesses rather than grown them. Maase reports half-yearly, with a fiscal year ending in June. Sales fell 77.6% to 183.15M CNY in FY Jun 2026, after falling 31.0% to 817.86M CNY in FY Jun 2025. The half-yearly growth figures cannot be used: the Jun 2026 and Dec 2025 half-years are n/a, the Dec 2024 half-year shows −100.0% and the Jun 2024 half-year +2473.7%, and the trailing-year windows are labeled Dec 2024 and Dec 2023 rather than June. Trailing-year sales of 183.69M CNY to Jun 2026 differ slightly from the FY Jun 2026 figure that should match them. No current growth rate or acceleration can therefore be read from these figures. Over five years sales have been extremely volatile: −1.3% in FY Jun 2022, −39.4% in FY Jun 2023, +935.8% to 1.19B CNY in FY Jun 2024, then the two declines. Sales today are about the same as in FY Jun 2022 (188.74M CNY), but from different businesses.
+
+## What's driving it
+
+The swings come from changes in what the company owns, not from growth in a stable business. The FY Jun 2024 jump coincided with acquisition spending of −589.16M CNY, meaning the businesses bought held more cash than was paid; this likely reflects taking over insurance agency businesses from Fanhua (background knowledge). The company then exited wealth management and insurance agency in 2025, which explains the falls in FY Jun 2025 and FY Jun 2026 (inference). In FY Jun 2026, AI lines made up about 140M CNY of the 183M CNY: AI compute server sales 69M, AI industry application solutions 44M and AI computing power services 27M CNY, or about 76% of sales. These likely came mainly through Huazhi Future, acquired in March 2026, so most of the new revenue is acquired and covers only part of the year (inference); acquisitions were 132.15M CNY in FY Jun 2026. The breakdown's Total row (33) does not match its own rows or the 183M CNY of sales, so its percentages are wrong. Gross margin fell from 40% in FY Jun 2024 to −1% in FY Jun 2026, with −517% in the Dec 2025 half-year, so there is no sign of pricing.
+
+## How growth is financed
+
+The company's own cash does not pay for the change. Free cash flow was −107.54M CNY in the trailing year and acquisitions were 133.91M CNY, while net cash fell from 495.77M CNY to 40.81M CNY, a drop larger than both together. The share count rose from 7.61M in FY Jun 2025 to 435.49M, which shows heavy issuance of new shares, though the earlier −87.4% suggests a share consolidation that makes the exact dilution uncertain (inference). New shares and existing cash, rather than debt, fill the gap.

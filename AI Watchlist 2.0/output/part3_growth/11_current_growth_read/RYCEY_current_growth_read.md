@@ -1,0 +1,13 @@
+# RYCEY: Rolls-Royce Holdings plc
+
+## Sales trajectory
+
+Sales are growing fast and have re-accelerated over the last two half-years. Rolls-Royce reports half-yearly, so its periods are half-years. Trailing-year sales reached 23.09B GBP to Jun 2026, up 18.2% (+8.6pp), after +9.6% in the window to Jun 2025 and +12.2% in FY Dec 2025. Half-yearly growth slowed from about 17.8% in Jun 2024 (implied by the −5.7pp accel) to +12.1% in Dec 2024 and +7.1% in Jun 2025, then sped up to +15.9% in Dec 2025 and +20.6% in Jun 2026. Two half-years of speeding up make this a short trend, though part of the latest jump comes from lapping the slow Jun 2025 half (see below). Growth has swung by 5 to 9pp between half-years. Over five years, sales fell 2.4% in FY Dec 2021, then grew +20.5% and +21.9% in FY Dec 2022 and FY Dec 2023, slowing to +14.7% and +12.2%. Today's 18% is near the top of that range, and sales have roughly doubled since FY Dec 2021 (11.22B to 23.09B GBP).
+
+## What's driving it
+
+The sources give no revenue breakdown, so the figures cannot show which businesses account for the growth. Civil Aerospace, whose aftermarket revenue tracks engine flying hours, is the largest division (background knowledge), but its share cannot be measured here. Acquisitions play no part: net acquisition spending was negative in most years, meaning disposals brought in more cash than purchases, including −1.37B GBP in FY Dec 2022, likely the sale of ITP Aero (background knowledge). Part of the latest speed-up comes from an easier comparison: the Jun 2026 half-year (+20.6%) laps a half-year that grew only 7.1%, and over two years the first halves grew about 29% in total, close to the 30% of the second halves (12.1% then 15.9%). Gross margin rose with sales, from 22% in FY Dec 2024 to 29% in FY Dec 2025 and 30% in Jun 2026, which suggests part of the growth comes from higher prices rather than volume alone (inference); Rolls-Royce has pushed pricing on aftermarket and service contracts (background knowledge). The FY Dec 2025 margin of 29% sits above both of its half-years (28% and 27%), a small inconsistency in the figures.
+
+## How growth is financed
+
+The company's own cash pays for its growth. Free cash flow was 4.42B GBP in the trailing year, up from −818M GBP in FY Dec 2021, and acquisitions were net disposals. Net debt of 5.22B GBP in FY Dec 2021 turned into net cash of 2.24B GBP by FY Dec 2025; it eased to 2.12B GBP in Jun 2026, so cash went to uses outside these figures. The share count fell 1.2% to 8.37B. Neither debt nor new shares funds growth; the +39.5% share change in FY Dec 2021 reflects an earlier equity raise (background knowledge).

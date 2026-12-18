@@ -1,0 +1,13 @@
+# NVDA: NVIDIA Corporation
+
+## Sales trajectory
+
+Sales are growing very fast and, over the last year, faster again. Trailing-year sales reached 361.81B to Oct 2026, up 93.3%, after +65.5% in FY Jan 2026. Quarterly growth climbed from about 62.5% in Oct 2025 (implied by the +10.7pp accel into Jan 2026) to +73.2% in Jan 2026, +85.2% in Apr 2026 and +105.9% in Jul 2026, then eased slightly to +103.2% in Oct 2026 (−2.6pp). That is three quarters of speeding up followed by one flat-to-slightly-slower quarter at a very high level, so the re-acceleration is a trend, while the latest quarter alone does not show a turn. Growth has been volatile over five years: +61.4% in FY Jan 2022, +0.2% in FY Jan 2023, then +125.9% and +114.2%, a slowdown to +65.5%, and now +93.3%. Trailing-year growth swung from +152.4% to +65.2% to +93.3% across the last three Octobers. Today's growth is below the FY Jan 2024–2025 peak but well above the company's FY Jan 2022 rate and its flat FY Jan 2023, on a sales base roughly thirteen times larger than in FY Jan 2022.
+
+## What's driving it
+
+Data Center accounts for almost all of the growth. In the Oct 2026 quarter it rose 110% to 107.61B, 93% of sales, and supplied about 96% of the 58.8B year-on-year increase. Within it, AI Clouds Industrial Enterprise grew 195% to 47.47B and Hyperscale 71% to 60.14B, so the non-hyperscale customers contributed slightly more of the increase (31.4B against 25.0B) and are now the faster-growing part. In FY Jan 2026, Networking grew 142% to 31.38B against 59% for Compute, so networking's share of sales rose from 10% to 15%. Acquisitions were 3.20B in the trailing year, under 1% of sales, so acquired revenue is a negligible part of the growth. The comparison is not easy: the Oct 2025 quarter being lapped had itself grown about 62.5%. Gross margin has been 75% in each of the last four quarters while growth accelerated, so the latest speed-up does not show rising prices in the margin; the earlier jump from 57% in FY Jan 2023 to 73–75% as sales more than quadrupled suggests pricing played a part then. The dip to 71% in FY Jan 2026 likely reflects an inventory charge on China-bound chips (background knowledge).
+
+## How growth is financed
+
+The company's own cash more than pays for its growth. Free cash flow was 148.72B in the trailing year, against 3.20B of acquisitions. Net cash rose from 51.14B at FY Jan 2026 to 59.58B, and from 32.94B a year before that, while the share count fell 1.2% to 24.19B. Net cash rose far less than free cash flow, which indicates most of the cash went to uses outside these figures, such as buybacks (inference). Neither debt nor new shares fills any gap.
