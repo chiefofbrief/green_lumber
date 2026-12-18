@@ -33,7 +33,7 @@ Rolls-Royce Holdings plc is a prominent industrial technology firm with a global
   - Total debt includes lease liabilities.
   - Negative means net debt.
 - **Shares outstanding:** diluted weighted-average shares.
-  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; in the TTM column, the latest quarter against the same quarter a year earlier.
+  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; for a quarter, and in the TTM column, against the same quarter a year earlier.
 - **n/a:** the figure is not available, or a period is missing from FMP's data.
 
 ## 1. Sales and gross margin
@@ -48,12 +48,16 @@ Trailing-year growth
 
 Half-yearly growth
 
-| Half-year | Growth | Accel | Gross margin |
-|---|---|---|---|
-| Jun 2026 | +20.6% | +4.7pp | 30% |
-| Dec 2025 | +15.9% | +8.8pp | 27% |
-| Jun 2025 | +7.1% | −5.0pp | 28% |
-| Dec 2024 | +12.1% | −5.7pp | 21% |
+| Half-year | Sales | Growth | Accel | Gross margin |
+|---|---|---|---|---|
+| Jun 2026 | 11.45B | +20.6% | +4.7pp | 30% |
+| Dec 2025 | 11.64B | +15.9% | +8.8pp | 27% |
+| Jun 2025 | 9.49B | +7.1% | −5.0pp | 28% |
+| Dec 2024 | 10.05B | +12.1% | −5.7pp | 21% |
+| Jun 2024 | 8.86B | +17.8% | +4.6pp | 24% |
+| Dec 2023 | 8.96B | +13.2% | −21.2pp | 22% |
+| Jun 2023 | 7.52B | +34.3% | +3.6pp | 22% |
+| Dec 2022 | 7.92B | +30.7% | +22.2pp | 22% |
 
 Annual sales and gross margin
 
@@ -65,9 +69,17 @@ Annual sales and gross margin
 
 ## 2. What's driving it
 
+Annual acquisitions
+
 |  | FY Dec 2021 | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
 |---|---|---|---|---|---|---|
 | Acquisitions | −99.00M | −1.37B | 27.00M | −45.00M | −113.46M | −63.32M |
+
+Half-yearly acquisitions
+
+|  | Dec 2022 | Jun 2023 | Dec 2023 | Jun 2024 | Dec 2024 | Jun 2025 | Dec 2025 | Jun 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Acquisitions | −1.30B | 69.00M | −42.00M | −50.59M | −45.00M | 40.20M | −63.32M | 0 |
 
 ### Revenue breakdown
 
@@ -80,9 +92,20 @@ No SEC filings: no 10-K, 10-Q, 20-F or 40-F in the last two years.
 
 ## 3. How growth is financed
 
+Annual figures
+
 |  | FY Dec 2021 | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
 |---|---|---|---|---|---|---|
 | Free cash flow | −818.00M | 1.25B | 1.77B | 2.90B | 3.68B | 4.42B |
 | Net cash (−: net debt) | −5.22B | −3.56B | −2.24B | 227.00M | 2.24B | 2.12B |
 | Shares outstanding | 8.35B | 8.35B | 8.40B | 8.44B | 8.45B | 8.37B |
 | Share change | +39.5% | 0.0% | +0.7% | +0.4% | +0.1% | −1.2% |
+
+Half-yearly figures
+
+|  | Dec 2022 | Jun 2023 | Dec 2023 | Jun 2024 | Dec 2024 | Jun 2025 | Dec 2025 | Jun 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Free cash flow | 761.00M | 937.00M | 835.00M | 1.54B | 1.36B | 1.82B | 2.09B | 2.33B |
+| Net cash (−: net debt) | −3.56B | −2.79B | −1.94B | −947.00M | 227.00M | 1.15B | 2.24B | 2.12B |
+| Shares outstanding | 8.37B | 8.38B | 8.43B | 8.43B | 8.44B | 8.47B | 8.40B | 8.37B |
+| Share change | 0.0% | +0.4% | +0.8% | +0.7% | +0.1% | +0.4% | −0.4% | −1.2% |

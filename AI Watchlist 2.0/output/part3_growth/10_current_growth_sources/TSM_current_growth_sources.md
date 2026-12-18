@@ -31,7 +31,7 @@ Taiwan Semiconductor Manufacturing Company Limited (TSMC) specializes in the com
   - Total debt includes lease liabilities.
   - Negative means net debt.
 - **Shares outstanding:** diluted weighted-average shares.
-  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; in the TTM column, the latest quarter against the same quarter a year earlier.
+  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; for a quarter, and in the TTM column, against the same quarter a year earlier.
 - **n/a:** the figure is not available, or a period is missing from FMP's data.
 
 ## 1. Sales and gross margin
@@ -46,12 +46,16 @@ Trailing-year growth
 
 Quarterly growth
 
-| Quarter | Growth | Accel | Gross margin |
-|---|---|---|---|
-| Sep 2026 | +50.9% | +14.9pp | 66% |
-| Jun 2026 | +36.0% | +0.9pp | 68% |
-| Mar 2026 | +35.1% | +14.7pp | 66% |
-| Dec 2025 | +20.5% | −9.9pp | 62% |
+| Quarter | Sales | Growth | Accel | Gross margin |
+|---|---|---|---|---|
+| Sep 2026 | 1.49T | +50.9% | +14.9pp | 66% |
+| Jun 2026 | 1.27T | +36.0% | +0.9pp | 68% |
+| Mar 2026 | 1.13T | +35.1% | +14.7pp | 66% |
+| Dec 2025 | 1.05T | +20.5% | −9.9pp | 62% |
+| Sep 2025 | 989.92B | +30.3% | −8.3pp | 59% |
+| Jun 2025 | 933.79B | +38.6% | −3.0pp | 59% |
+| Mar 2025 | 839.25B | +41.6% | +2.8pp | 59% |
+| Dec 2024 | 868.46B | +38.8% | −0.1pp | 59% |
 
 Annual sales and gross margin
 
@@ -63,9 +67,17 @@ Annual sales and gross margin
 
 ## 2. What's driving it
 
+Annual acquisitions
+
 |  | FY Dec 2021 | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
 |---|---|---|---|---|---|---|
 | Acquisitions | 160.70M | −17.25B | −11.75B | 3.74B | 0 | −372.37M |
+
+Quarterly acquisitions
+
+|  | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 | Jun 2026 | Sep 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Acquisitions | 0 | 0 | 0 | 0 | 0 | 0 | 0 | −372.37M |
 
 ### Revenue breakdown
 
@@ -95,9 +107,20 @@ Rows can overlap (a product can sit inside a segment). Each % is of the company 
 
 ## 3. How growth is financed
 
+Annual figures
+
 |  | FY Dec 2021 | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
 |---|---|---|---|---|---|---|
 | Free cash flow | 262.72B | 520.97B | 286.57B | 870.17B | 992.42B | 1.51T |
 | Net cash (−: net debt) | 451.28B | 698.33B | 758.55B | 1.44T | 2.06T | 2.95T |
 | Shares outstanding | 5.19B | 5.19B | 5.19B | 5.19B | 5.19B | 5.19B |
 | Share change | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% |
+
+Quarterly figures
+
+|  | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 | Jun 2026 | Sep 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Free cash flow | 258.26B | 292.46B | 197.51B | 138.40B | 364.05B | 347.28B | 284.42B | 510.13B |
+| Net cash (−: net debt) | 1.44T | 1.68T | 1.77T | 1.73T | 2.06T | 2.29T | 2.45T | 2.95T |
+| Shares outstanding | 5.19B | 5.19B | 5.19B | 5.19B | 5.19B | 5.19B | 5.19B | 5.19B |
+| Share change | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% |

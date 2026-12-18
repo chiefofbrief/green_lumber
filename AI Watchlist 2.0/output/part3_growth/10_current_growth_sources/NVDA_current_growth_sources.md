@@ -31,7 +31,7 @@ NVIDIA Corporation stands as a prominent provider of advanced graphics, computat
   - Total debt includes lease liabilities.
   - Negative means net debt.
 - **Shares outstanding:** diluted weighted-average shares.
-  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; in the TTM column, the latest quarter against the same quarter a year earlier.
+  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; for a quarter, and in the TTM column, against the same quarter a year earlier.
 - **n/a:** the figure is not available, or a period is missing from FMP's data.
 
 ## 1. Sales and gross margin
@@ -46,12 +46,16 @@ Trailing-year growth
 
 Quarterly growth
 
-| Quarter | Growth | Accel | Gross margin |
-|---|---|---|---|
-| Oct 2026 | +103.2% | −2.6pp | 75% |
-| Jul 2026 | +105.9% | +20.6pp | 75% |
-| Apr 2026 | +85.2% | +12.0pp | 75% |
-| Jan 2026 | +73.2% | +10.7pp | 75% |
+| Quarter | Sales | Growth | Accel | Gross margin |
+|---|---|---|---|---|
+| Oct 2026 | 115.84B | +103.2% | −2.6pp | 75% |
+| Jul 2026 | 96.22B | +105.9% | +20.6pp | 75% |
+| Apr 2026 | 81.61B | +85.2% | +12.0pp | 75% |
+| Jan 2026 | 68.13B | +73.2% | +10.7pp | 75% |
+| Oct 2025 | 57.01B | +62.5% | +6.9pp | 73% |
+| Jul 2025 | 46.74B | +55.6% | −13.6pp | 72% |
+| Apr 2025 | 44.06B | +69.2% | −8.8pp | 61% |
+| Jan 2025 | 39.33B | +77.9% | −15.7pp | 73% |
 
 Annual sales and gross margin
 
@@ -63,9 +67,17 @@ Annual sales and gross margin
 
 ## 2. What's driving it
 
+Annual acquisitions
+
 |  | FY Jan 2022 | FY Jan 2023 | FY Jan 2024 | FY Jan 2025 | FY Jan 2026 | TTM |
 |---|---|---|---|---|---|---|
 | Acquisitions | 263.00M | 49.00M | 83.00M | 1.01B | 1.53B | 3.20B |
+
+Quarterly acquisitions
+
+|  | Jan 2025 | Apr 2025 | Jul 2025 | Oct 2025 | Jan 2026 | Apr 2026 | Jul 2026 | Oct 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Acquisitions | 542.00M | 383.00M | 294.00M | 693.00M | 165.00M | 87.00M | 211.00M | 2.73B |
 
 ### Revenue breakdown
 
@@ -123,9 +135,20 @@ Rows can overlap (a product can sit inside a segment). Each % is of the company 
 
 ## 3. How growth is financed
 
+Annual figures
+
 |  | FY Jan 2022 | FY Jan 2023 | FY Jan 2024 | FY Jan 2025 | FY Jan 2026 | TTM |
 |---|---|---|---|---|---|---|
 | Free cash flow | 8.13B | 3.81B | 27.02B | 60.85B | 96.68B | 148.72B |
 | Net cash (−: net debt) | 9.38B | 1.26B | 14.93B | 32.94B | 51.14B | 59.58B |
 | Shares outstanding | 25.35B | 25.07B | 24.94B | 24.80B | 24.51B | 24.19B |
 | Share change | +0.9% | −1.1% | −0.5% | −0.5% | −1.2% | −1.2% |
+
+Quarterly figures
+
+|  | Jan 2025 | Apr 2025 | Jul 2025 | Oct 2025 | Jan 2026 | Apr 2026 | Jul 2026 | Oct 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Free cash flow | 15.55B | 26.19B | 13.47B | 22.11B | 34.90B | 48.59B | 21.40B | 43.83B |
+| Net cash (−: net debt) | 32.94B | 43.41B | 46.19B | 49.79B | 51.14B | 67.76B | 60.51B | 59.58B |
+| Shares outstanding | 24.71B | 24.61B | 24.53B | 24.48B | 24.43B | 24.39B | 24.29B | 24.19B |
+| Share change | −0.8% | −1.1% | −1.3% | −1.2% | −1.1% | −0.9% | −1.0% | −1.2% |

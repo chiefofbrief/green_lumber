@@ -33,7 +33,7 @@ Maase Inc., through its subsidiaries and consolidated variable interest entity, 
   - Total debt includes lease liabilities.
   - Negative means net debt.
 - **Shares outstanding:** diluted weighted-average shares.
-  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; in the TTM column, the latest quarter against the same quarter a year earlier.
+  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; for a quarter, and in the TTM column, against the same quarter a year earlier.
 - **n/a:** the figure is not available, or a period is missing from FMP's data.
 
 ## 1. Sales and gross margin
@@ -48,12 +48,16 @@ Trailing-year growth
 
 Half-yearly growth
 
-| Half-year | Growth | Accel | Gross margin |
-|---|---|---|---|
-| Jun 2026 | n/a | n/a | 8% |
-| Dec 2025 | n/a | n/a | −517% |
-| Dec 2024 | −100.0% | −2573.7pp | n/a |
-| Jun 2024 | +2473.7% | +2522.4pp | 40% |
+| Half-year | Sales | Growth | Accel | Gross margin |
+|---|---|---|---|---|
+| Jun 2026 | 180.61M | n/a | n/a | 8% |
+| Dec 2025 | 3.08M | n/a | n/a | −517% |
+| Dec 2024 | 0 | −100.0% | −2573.7pp | n/a |
+| Jun 2024 | 1.17B | +2473.7% | +2522.4pp | 40% |
+| Dec 2023 | 35.90M | −48.7% | −2.1pp | 76% |
+| Jun 2023 | 45.63M | −46.6% | −15.4pp | 73% |
+| Dec 2022 | 70.01M | −31.2% | −9.5pp | 67% |
+| Jun 2022 | 85.53M | −21.7% | −43.3pp | 87% |
 
 Annual sales and gross margin
 
@@ -65,9 +69,17 @@ Annual sales and gross margin
 
 ## 2. What's driving it
 
+Annual acquisitions
+
 |  | FY Jun 2022 | FY Jun 2023 | FY Jun 2024 | FY Jun 2025 | FY Jun 2026 | TTM |
 |---|---|---|---|---|---|---|
 | Acquisitions | 0 | 7.93M | −589.16M | 166.69M | 132.15M | 133.91M |
+
+Half-yearly acquisitions
+
+|  | Jun 2022 | Dec 2022 | Jun 2023 | Dec 2023 | Jun 2024 | Dec 2024 | Dec 2025 | Jun 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Acquisitions | n/a | 0 | 7.87M | n/a | n/a | 33.73M | 84.34M | 49.57M |
 
 ### Revenue breakdown
 
@@ -99,9 +111,20 @@ Rows can overlap (a product can sit inside a segment). Each % is of the company 
 
 ## 3. How growth is financed
 
+Annual figures
+
 |  | FY Jun 2022 | FY Jun 2023 | FY Jun 2024 | FY Jun 2025 | FY Jun 2026 | TTM |
 |---|---|---|---|---|---|---|
 | Free cash flow | −61.75M | −27.24M | 53.43M | 66.67M | −106.64M | −107.54M |
 | Net cash (−: net debt) | 164.11M | 150.00M | 664.05M | 495.77M | 40.81M | 40.81M |
 | Shares outstanding | 60.31M | 60.31M | 60.31M | 7.61M | 295.15M | 435.49M |
 | Share change | 0.0% | 0.0% | 0.0% | −87.4% | +3778.5% | n/a |
+
+Half-yearly figures
+
+|  | Jun 2022 | Dec 2022 | Jun 2023 | Dec 2023 | Jun 2024 | Dec 2024 | Dec 2025 | Jun 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Free cash flow | n/a | −129.10M | −11.39M | n/a | n/a | 92.26M | −34.28M | −73.25M |
+| Net cash (−: net debt) | 164.11M | 48.79M | 150.00M | 1.26B | 664.05M | 675.47M | 19.34M | 40.81M |
+| Shares outstanding | 0.02M | 0.02M | 0.02M | 0.02M | 0.07M | 0 | 184.21M | 435.49M |
+| Share change | 0.0% | 0.0% | 0.0% | +4.9% | +309.6% | −95.6% | n/a | n/a |

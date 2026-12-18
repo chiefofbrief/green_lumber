@@ -33,7 +33,7 @@ Schneider Electric S.E. operates as a global specialist, delivering digital solu
   - Total debt includes lease liabilities.
   - Negative means net debt.
 - **Shares outstanding:** diluted weighted-average shares.
-  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; in the TTM column, the latest quarter against the same quarter a year earlier.
+  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; for a quarter, and in the TTM column, against the same quarter a year earlier.
 - **n/a:** the figure is not available, or a period is missing from FMP's data.
 
 ## 1. Sales and gross margin
@@ -48,12 +48,16 @@ Trailing-year growth
 
 Half-yearly growth
 
-| Half-year | Growth | Accel | Gross margin |
-|---|---|---|---|
-| Jun 2026 | +12.0% | +7.8pp | 43% |
-| Dec 2025 | +4.2% | −2.2pp | 39% |
-| Jun 2025 | +6.4% | −3.0pp | 42% |
-| Dec 2024 | +9.4% | +6.3pp | 42% |
+| Half-year | Sales | Growth | Accel | Gross margin |
+|---|---|---|---|---|
+| Jun 2026 | 21.65B | +12.0% | +7.8pp | 43% |
+| Dec 2025 | 20.82B | +4.2% | −2.2pp | 39% |
+| Jun 2025 | 19.34B | +6.4% | −3.0pp | 42% |
+| Dec 2024 | 19.98B | +9.4% | +6.3pp | 42% |
+| Jun 2024 | 18.17B | +3.1% | +2.1pp | 43% |
+| Dec 2023 | 18.27B | +0.9% | −8.7pp | 42% |
+| Jun 2023 | 17.63B | +9.7% | −9.9pp | 43% |
+| Dec 2022 | 18.10B | +19.6% | +2.9pp | 38% |
 
 Annual sales and gross margin
 
@@ -65,9 +69,17 @@ Annual sales and gross margin
 
 ## 2. What's driving it
 
+Annual acquisitions
+
 |  | FY Dec 2021 | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
 |---|---|---|---|---|---|---|
 | Acquisitions | 4.59B | 301.00M | 307.00M | 535.00M | 6.38B | 5.57B |
+
+Half-yearly acquisitions
+
+|  | Dec 2022 | Jun 2023 | Dec 2023 | Jun 2024 | Dec 2024 | Jun 2025 | Dec 2025 | Jun 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Acquisitions | −80.00M | 4.58B | −544.00M | −5.00M | 540.00M | 1.10B | 5.56B | 6.12M |
 
 ### Revenue breakdown
 
@@ -80,9 +92,20 @@ No SEC filings: no 10-K, 10-Q, 20-F or 40-F in the last two years.
 
 ## 3. How growth is financed
 
+Annual figures
+
 |  | FY Dec 2021 | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
 |---|---|---|---|---|---|---|
 | Free cash flow | 2.74B | 3.26B | 4.54B | 4.63B | 4.86B | 6.23B |
 | Net cash (−: net debt) | −8.22B | −7.74B | −9.24B | −9.43B | −13.10B | −14.68B |
 | Shares outstanding | 2.82B | 2.83B | 2.83B | 2.80B | 2.85B | 2.85B |
 | Share change | +1.3% | +0.1% | +0.3% | −1.0% | +1.7% | +0.6% |
+
+Half-yearly figures
+
+|  | Dec 2022 | Jun 2023 | Dec 2023 | Jun 2024 | Dec 2024 | Jun 2025 | Dec 2025 | Jun 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Free cash flow | 2.81B | 812.00M | 3.73B | 1.10B | 3.53B | 672.00M | 4.40B | 1.84B |
+| Net cash (−: net debt) | −7.74B | −12.70B | −9.24B | −11.32B | −9.43B | −11.55B | −13.10B | −14.68B |
+| Shares outstanding | 2.83B | 2.83B | 2.83B | 2.83B | 2.86B | 2.83B | 2.85B | 2.85B |
+| Share change | −0.7% | +0.4% | +0.2% | 0.0% | +0.8% | −0.2% | −0.3% | +0.6% |

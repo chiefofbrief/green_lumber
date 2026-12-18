@@ -35,6 +35,7 @@ DELAY = 0.25          # seconds between FMP requests
 RETRIES = 3
 PERIODS = 20          # quarters fetched: 3 trailing-year windows, each with its acceleration
 YEARS = 6             # fiscal years fetched: 5 shown, plus the year before the first for its growth
+QUARTERS_SHOWN = 8    # quarters in each quarterly table
 BATCH_SIZE = 30       # companies per current growth read session
 
 LEGEND = """## Legend
@@ -62,7 +63,7 @@ LEGEND = """## Legend
   - Total debt includes lease liabilities.
   - Negative means net debt.
 - **Shares outstanding:** diluted weighted-average shares.
-  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; in the TTM column, the latest quarter against the same quarter a year earlier.
+  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; for a quarter, and in the TTM column, against the same quarter a year earlier.
 - **n/a:** the figure is not available, or a period is missing from FMP's data."""
 
 
@@ -183,14 +184,14 @@ def sales_section(inc_q, inc_a, n, unit, shift):
         return growth(rev[i], rev[i + n]) if shift(inc_q, i, n) else None
 
     periods = []
-    for i in range(4):
+    for i in range(QUARTERS_SHOWN):
         if i + n >= len(rev):
             break
         g, before = yoy(i), yoy(i + 1)
         accel = g - before if g is not None and before is not None else None
-        periods.append([month(inc_q[i]["date"]), pct(g), pp(accel), plain_pct(margin(gp[i], rev[i]))])
+        periods.append([month(inc_q[i]["date"]), amount(rev[i]), pct(g), pp(accel), plain_pct(margin(gp[i], rev[i]))])
     out += [f"{unit.capitalize()}ly growth", ""]
-    out += table([unit.capitalize(), "Growth", "Accel", "Gross margin"], periods) if periods else [f"Not enough {unit}s."]
+    out += table([unit.capitalize(), "Sales", "Growth", "Accel", "Gross margin"], periods) if periods else [f"Not enough {unit}s."]
     out.append("")
 
     years = inc_a[:5][::-1]
@@ -230,12 +231,27 @@ def ttm_matches(rows, inc_q, n):
     return len(rows) >= n and [r["date"][:10] for r in rows[:n]] == [r["date"][:10] for r in inc_q[:n]]
 
 
+def quarter_columns(inc_q):
+    """Labels and end dates of the latest QUARTERS_SHOWN periods, oldest first."""
+    rows = inc_q[:QUARTERS_SHOWN][::-1]
+    return [month(r["date"]) for r in rows], [r["date"][:10] for r in rows]
+
+
+def unit_label(n):
+    return "Half-yearly" if n == 2 else "Quarterly"
+
+
 def drivers_section(inc_a, cf_a, cf_q, inc_q, n, cols, revenue_md):
     years = inc_a[:5][::-1]
     acq = ["Acquisitions"] + annual_cells(years, cf_a, "acquisitionsNet", lambda v: amount(flip(v)))
     acq.append(amount(flip(total(cf_q, "acquisitionsNet", n))) if ttm_matches(cf_q, inc_q, n) else "n/a")
-    out = ["## 2. What's driving it", ""]
+    out = ["## 2. What's driving it", "", "Annual acquisitions", ""]
     out += table([""] + cols, [acq])
+    q_cols, q_rows = quarter_columns(inc_q)
+    cf = by_date(cf_q)
+    out += ["", f"{unit_label(n)} acquisitions", ""]
+    out += table([""] + q_cols, [["Acquisitions"] + [amount(flip(num(cf[d].get("acquisitionsNet")))) if d in cf else "n/a"
+                                                     for d in q_rows]])
     out += ["", "### Revenue breakdown", ""]
     lines = revenue_md.strip().split("\n") if revenue_md else []
     if lines and lines[0].startswith("## Revenue breakdown"):
@@ -267,8 +283,21 @@ def financing_section(inc_a, cf_a, bal_a, inc_q, cf_q, bal_q, n, cols, shift):
     before = num(inc_q[n].get("weightedAverageShsOutDil")) if shift(inc_q, 0, n) else None
     shares.append(amount(now))
     change.append(pct(growth(now, before)))
-    out = ["## 3. How growth is financed", ""]
+    out = ["## 3. How growth is financed", "", "Annual figures", ""]
     out += table([""] + cols, [fcf, cash, shares, change])
+    q_cols, q_rows = quarter_columns(inc_q)
+    cf, bal = by_date(cf_q), by_date(bal_q)
+    q_fcf = ["Free cash flow"] + [amount(num(cf[d].get("freeCashFlow"))) if d in cf else "n/a" for d in q_rows]
+    q_cash = ["Net cash (−: net debt)"] + [amount(net_cash(bal[d])) if d in bal else "n/a" for d in q_rows]
+    q_shares, q_change = ["Shares outstanding"], ["Share change"]
+    for d in q_rows:
+        i = next(k for k, r in enumerate(inc_q) if r["date"][:10] == d)
+        now = num(inc_q[i].get("weightedAverageShsOutDil"))
+        before = num(inc_q[i + n].get("weightedAverageShsOutDil")) if shift(inc_q, i, n) else None
+        q_shares.append(amount(now))
+        q_change.append(pct(growth(now, before)))
+    out += ["", f"{unit_label(n)} figures", ""]
+    out += table([""] + q_cols, [q_fcf, q_cash, q_shares, q_change])
     return out
 
 
@@ -278,9 +307,9 @@ def build(symbol, name, description, out_dir):
     if not inc_q or not inc_a:
         return None, "no income statements"
     cf_a = rows_of(get("cash-flow-statement", symbol, period="annual", limit=YEARS))
-    cf_q = rows_of(get("cash-flow-statement", symbol, period="quarter", limit=4))
+    cf_q = rows_of(get("cash-flow-statement", symbol, period="quarter", limit=QUARTERS_SHOWN))
     bal_a = rows_of(get("balance-sheet-statement", symbol, period="annual", limit=YEARS))
-    bal_q = rows_of(get("balance-sheet-statement", symbol, period="quarter", limit=1))
+    bal_q = rows_of(get("balance-sheet-statement", symbol, period="quarter", limit=QUARTERS_SHOWN))
     gap = days(inc_q[0], inc_q[1]) if len(inc_q) > 1 else 0
     n, unit = (2, "half-year") if gap > 120 else (4, "quarter")
 

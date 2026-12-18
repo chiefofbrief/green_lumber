@@ -31,7 +31,7 @@ Amphenol Corporation, alongside its numerous subsidiaries, operates globally as 
   - Total debt includes lease liabilities.
   - Negative means net debt.
 - **Shares outstanding:** diluted weighted-average shares.
-  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; in the TTM column, the latest quarter against the same quarter a year earlier.
+  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; for a quarter, and in the TTM column, against the same quarter a year earlier.
 - **n/a:** the figure is not available, or a period is missing from FMP's data.
 
 ## 1. Sales and gross margin
@@ -46,12 +46,16 @@ Trailing-year growth
 
 Quarterly growth
 
-| Quarter | Growth | Accel | Gross margin |
-|---|---|---|---|
-| Sep 2026 | +65.1% | +10.1pp | 39% |
-| Jun 2026 | +55.0% | −3.4pp | 41% |
-| Mar 2026 | +58.4% | +9.3pp | 37% |
-| Dec 2025 | +49.1% | −4.2pp | 38% |
+| Quarter | Sales | Growth | Accel | Gross margin |
+|---|---|---|---|---|
+| Sep 2026 | 10.23B | +65.1% | +10.1pp | 39% |
+| Jun 2026 | 8.76B | +55.0% | −3.4pp | 41% |
+| Mar 2026 | 7.62B | +58.4% | +9.3pp | 37% |
+| Dec 2025 | 6.44B | +49.1% | −4.2pp | 38% |
+| Sep 2025 | 6.19B | +53.4% | −3.2pp | 38% |
+| Jun 2025 | 5.65B | +56.5% | +8.8pp | 36% |
+| Mar 2025 | 4.81B | +47.7% | +18.0pp | 34% |
+| Dec 2024 | 4.32B | +29.8% | +3.5pp | 34% |
 
 Annual sales and gross margin
 
@@ -63,9 +67,17 @@ Annual sales and gross margin
 
 ## 2. What's driving it
 
+Annual acquisitions
+
 |  | FY Dec 2021 | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
 |---|---|---|---|---|---|---|
 | Acquisitions | 2.23B | 288.20M | 970.40M | 2.15B | 3.82B | 12.10B |
+
+Quarterly acquisitions
+
+|  | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 | Jun 2026 | Sep 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Acquisitions | 56.60M | 2.17B | 311.00M | 289.00M | 1.05B | 10.59B | 92.20M | 371.80M |
 
 ### Revenue breakdown
 
@@ -110,9 +122,20 @@ Rows can overlap (a product can sit inside a segment). Each % is of the company 
 
 ## 3. How growth is financed
 
+Annual figures
+
 |  | FY Dec 2021 | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
 |---|---|---|---|---|---|---|
 | Free cash flow | 1.18B | 1.79B | 2.16B | 2.15B | 4.38B | 5.12B |
 | Net cash (−: net debt) | −3.81B | −3.44B | −2.98B | −3.94B | −4.07B | −12.57B |
 | Shares outstanding | 2.50B | 2.48B | 2.48B | 2.53B | 2.56B | 2.58B |
 | Share change | +1.7% | −0.7% | −0.1% | +1.8% | +1.1% | +0.7% |
+
+Quarterly figures
+
+|  | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 | Jun 2026 | Sep 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Free cash flow | 647.30M | 576.30M | 1.12B | 1.21B | 1.47B | 829.90M | 1.20B | 1.62B |
+| Net cash (−: net debt) | −3.94B | −5.50B | −4.84B | −4.18B | −4.07B | −14.17B | −13.39B | −12.57B |
+| Shares outstanding | 2.54B | 2.53B | 2.54B | 2.57B | 2.58B | 2.58B | 2.58B | 2.58B |
+| Share change | +1.9% | +0.8% | +0.3% | +1.4% | +1.6% | +1.9% | +1.6% | +0.7% |

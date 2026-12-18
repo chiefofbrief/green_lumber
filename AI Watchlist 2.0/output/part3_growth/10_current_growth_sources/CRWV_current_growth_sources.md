@@ -31,7 +31,7 @@ CoreWeave, Inc. operates a specialized cloud computing platform designed to empo
   - Total debt includes lease liabilities.
   - Negative means net debt.
 - **Shares outstanding:** diluted weighted-average shares.
-  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; in the TTM column, the latest quarter against the same quarter a year earlier.
+  - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; for a quarter, and in the TTM column, against the same quarter a year earlier.
 - **n/a:** the figure is not available, or a period is missing from FMP's data.
 
 ## 1. Sales and gross margin
@@ -45,12 +45,16 @@ Trailing-year growth
 
 Quarterly growth
 
-| Quarter | Growth | Accel | Gross margin |
-|---|---|---|---|
-| Sep 2026 | +168.3% | +55.8pp | 68% |
-| Jun 2026 | +112.5% | +0.8pp | 66% |
-| Mar 2026 | +111.6% | +1.3pp | 66% |
-| Dec 2025 | +110.3% | −23.4pp | 68% |
+| Quarter | Sales | Growth | Accel | Gross margin |
+|---|---|---|---|---|
+| Sep 2026 | 3.66B | +168.3% | +55.8pp | 68% |
+| Jun 2026 | 2.58B | +112.5% | +0.8pp | 66% |
+| Mar 2026 | 2.08B | +111.6% | +1.3pp | 66% |
+| Dec 2025 | 1.57B | +110.3% | −23.4pp | 68% |
+| Sep 2025 | 1.36B | +133.7% | −72.8pp | 73% |
+| Jun 2025 | 1.21B | +206.5% | −213.9pp | 74% |
+| Mar 2025 | 982.00M | +420.4% | −123.9pp | 73% |
+| Dec 2024 | 747.43M | +544.4% | n/a | 76% |
 
 Annual sales and gross margin
 
@@ -62,9 +66,17 @@ Annual sales and gross margin
 
 ## 2. What's driving it
 
+Annual acquisitions
+
 |  | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
 |---|---|---|---|---|---|
 | Acquisitions | 0 | 0 | 0 | 108.00M | 52.00M |
+
+Quarterly acquisitions
+
+|  | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 | Jun 2026 | Sep 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Acquisitions | 0 | 0 | 45.71M | 10.21M | 52.00M | 0 | 0 | 0 |
 
 ### Revenue breakdown
 
@@ -93,9 +105,20 @@ Rows can overlap (a product can sit inside a segment). Each % is of the company 
 
 ## 3. How growth is financed
 
+Annual figures
+
 |  | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
 |---|---|---|---|---|---|
 | Free cash flow | −71.49M | −1.11B | −5.95B | −7.25B | −20.42B |
 | Net cash (−: net debt) | n/a | −1.78B | −9.26B | −25.84B | −60.63B |
 | Shares outstanding | 180.63M | 192.00M | 218.00M | 435.00M | 559.00M |
 | Share change | n/a | +6.3% | +13.5% | +99.5% | +12.3% |
+
+Quarterly figures
+
+|  | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 | Jun 2026 | Sep 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Free cash flow | −3.31B | −1.35B | −2.70B | −699.75M | −2.50B | −4.71B | −5.74B | −7.47B |
+| Net cash (−: net debt) | −9.26B | −10.62B | −13.41B | −16.87B | −25.84B | −32.10B | −45.20B | −60.63B |
+| Shares outstanding | 239.33M | 249.00M | 487.00M | 497.89M | 506.00M | 527.00M | 551.00M | 559.00M |
+| Share change | +21.1% | +19.0% | +132.3% | +132.9% | +111.4% | +111.6% | +13.1% | +12.3% |

@@ -12,8 +12,8 @@ You describe each company; you do not judge it. The next step judges how much ea
   - **Description:** what the company does, in its own profile. Use it as context for the figures; it can be out of date or leave out newer businesses.
   - **The figures,** in three sections:
     - sales growth, its acceleration and gross margin, by quarter and by fiscal year;
-    - acquisition spending, and the revenue breakdown by segment, product or market from the company's filings. The breakdown can be incomplete, and its periods can differ from the other figures;
-    - free cash flow, net cash and shares outstanding.
+    - acquisition spending, by quarter and by fiscal year, and the revenue breakdown by segment, product or market from the company's filings. The breakdown can be incomplete, and its periods can differ from the other figures;
+    - free cash flow, net cash and shares outstanding, by quarter and by fiscal year.
   - **Legend:** how every figure is calculated. Use it whenever a figure's meaning is not obvious.
 
   A company that reports every six months is flagged at the top of its file; its periods are half-years.
