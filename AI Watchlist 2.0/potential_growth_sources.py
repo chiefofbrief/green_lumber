@@ -114,12 +114,12 @@ CAP = 2000     # max characters per passage
 SNAP = 600     # max characters a passage is widened to reach a sentence boundary
 
 SHORT = r"(shortages?|lead times?|supply constraints?)"
-PRODUCTS = r"(memory|HBM|DRAM|NAND|wafers?|packaging|components?|power|transformers?|optical|lasers?|GPUs?|chips?|\bAI\b|data ?cent)"
+PRODUCTS = r"(memory|HBM|DRAM|NAND|wafers?|packaging|transformers?|optical|lasers?|GPUs?|chips?|\bAI\b|data ?cent)"
 AI_WORDS = r"(\bAI\b|artificial intelligence|data ?cent(er|re)s?|hyperscal|\bracks?\b|networking|\bcompute\b|\bservers?\b)"
 
 SEARCHES = {
     "Contracted demand": (
-        r"backlog|remaining performance obligations?|\bRPOs?\b|book-to-bill|bookings|order intake"
+        r"(?<!acquired )\bbacklogs?\b|remaining performance obligations?|\bRPOs?\b|book-to-bill|bookings|order intake"
         r"|non-cancel(l)?able (customer )?(orders?|backlog|commitments?)"
         r"|multi-?year (agreements?|contracts?|visibility|programs?)|customer commitments?|design wins?"
         r"|power purchase agreements?|\bPPAs?\b"
