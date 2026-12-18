@@ -1,13 +1,13 @@
 # CRWV: CoreWeave, Inc. Class A Common Stock
 
-Currency: USD · Sales (TTM): 9.89B USD · Market cap: 29.06B USD · Latest quarter: Sep 2026
+Currency: USD · Latest quarter: Sep 2026
 
 ## Description
 
 CoreWeave, Inc. operates a specialized cloud computing platform designed to empower generative AI (GenAI) applications. It constructs the fundamental infrastructure necessary to manage intensive compute workloads for large enterprises. The company's comprehensive suite of offerings includes high-performance GPU and CPU compute resources, robust storage solutions, advanced networking capabilities, and fully managed services. Clients can choose from flexible virtual servers or powerful bare-metal options. Beyond core hardware, its platform integrates sophisticated tools like a fleet lifecycle controller, a node lifecycle controller, Tensorizer, and advanced observability features. CoreWeave's expertise also extends to specialized services, such as visual effects (VFX) and rendering, AI model training, AI inference, and "Mission Control." Originally incorporated in 2017 as Atlantic Crypto Corporation, the company rebranded to CoreWeave, Inc. in December 2019 and is headquartered in Livingston, New Jersey.
 
 ## Legend
-- **Amounts:** in the company's reporting currency, shown after the figure in the header. T = trillions, B = billions, M = millions.
+- **Amounts:** in the company's reporting currency, shown in the header. T = trillions, B = billions, M = millions.
 - **Periods:** each is labeled by the month it ends. FY = the company's fiscal year.
 - **Half-yearly reporters:** a company that reports every six months has half-years in place of quarters, and its TTM is the last two half-years. The header says so.
 - **TTM:** the last four reported quarters.

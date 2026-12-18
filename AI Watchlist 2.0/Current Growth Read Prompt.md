@@ -9,12 +9,14 @@ You describe each company; you do not judge it. The next step judges how much ea
 ## Inputs
 - **`current_growth_read_batches.md`:** the companies to read, one line per batch of up to 30, e.g. `Batch 7: ANET, CSCO, ...`. A finished batch ends with ` — done`. Do the first batch not marked done. If you were given a batch number, do that batch instead, even if it is marked done.
 - **`{SYMBOL}_current_growth_sources.md`:** one file per company, holding:
-  - **Header:** the reporting currency, sales over the last four quarters (TTM), market cap and the latest period. A company that reports every six months is flagged; its periods are half-years.
   - **Description:** what the company does, in its own profile. Use it as context for the figures; it can be out of date or leave out newer businesses.
-  - **Legend:** how every figure in the file is calculated. Use it whenever a figure's meaning is not obvious.
-  - **1. Sales and gross margin:** trailing-year growth with its acceleration, quarterly growth with its acceleration and gross margin, and five fiscal years plus TTM of sales, growth and gross margin.
-  - **2. What's driving it:** acquisition spending for the same years, and the revenue breakdown by segment, product or market from the company's filings. The breakdown can be incomplete, and its periods can differ from the quarterly figures.
-  - **3. How growth is financed:** free cash flow, net cash and shares outstanding for the same years.
+  - **The figures,** in three sections:
+    - sales growth, its acceleration and gross margin, by quarter and by fiscal year;
+    - acquisition spending, and the revenue breakdown by segment, product or market from the company's filings. The breakdown can be incomplete, and its periods can differ from the other figures;
+    - free cash flow, net cash and shares outstanding.
+  - **Legend:** how every figure is calculated. Use it whenever a figure's meaning is not obvious.
+
+  A company that reports every six months is flagged at the top of its file; its periods are half-years.
 
 ## Reading files
 - Read every file with the **`Reader Script`** (at the end of this prompt). Do not use the Read tool, and do not run `head`, `cat`, `tail`, `grep` or `ls` on any file you read.
@@ -53,12 +55,16 @@ After the last company's read is saved, use the Edit tool to make the batch's li
 
   ## How growth is financed
   ```
-- **Sales trajectory** (one paragraph, up to 200 words): how fast sales are growing now, over the trailing year and the latest quarters; whether that growth is speeding up or slowing down; how steady it has been; and how today's growth compares with the company's own history over the last five years.
+- **Sales trajectory** (one paragraph, up to 200 words):
+  - how fast sales are growing, from both the annual and the quarterly figures;
+  - whether growth is speeding up or slowing down;
+  - how volatile it has been;
+  - how today's growth compares with the company's own history over the last five years.
 - **What's driving it** (one paragraph, up to 200 words):
   - which segments, products or markets account for the growth, where the revenue breakdown shows it;
   - how much of it came from acquisitions, judged from the acquisition spending and the timing of jumps in sales;
   - whether part of it comes from an easy comparison with a weak period a year earlier;
-  - whether gross margin rising with sales suggests that part of the growth comes from higher prices rather than more volume. This is a possibility to note, not a conclusion.
+  - whether gross margin rising with sales suggests that part of the growth comes from higher prices rather than more volume.
 - **How growth is financed** (one paragraph, up to 100 words): whether the company's own cash (free cash flow) pays for its growth and acquisitions, or whether falling net cash, rising net debt or a rising share count shows that debt or new shares fill the gap.
 - **In your reply:** the batch number out of the total, the companies read, the files written, and the next batch.
 
@@ -76,6 +82,7 @@ After the last company's read is saved, use the Edit tool to make the batch's li
 ## Rules
 - Write each read from the sources file and what you know about the company. Label any point from your own knowledge "(background knowledge)".
 - State the figures behind each point. Choose the figures that prove the point, not every figure available.
+- Interpreting what the figures show together is wanted. Inferences are fine if they are supported by the figures and worded as inferences.
 - Write in complete sentences, without a summary rating or label.
 - Do not judge how much the company could grow, how much of its growth is AI, or how attractive it is. Later steps do that.
 - Use only the files this prompt names. Do not look anything up.

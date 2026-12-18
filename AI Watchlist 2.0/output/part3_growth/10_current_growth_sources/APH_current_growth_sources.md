@@ -1,13 +1,13 @@
 # APH: Amphenol Corporation
 
-Currency: USD · Sales (TTM): 33.05B USD · Market cap: 191.12B USD · Latest quarter: Sep 2026
+Currency: USD · Latest quarter: Sep 2026
 
 ## Description
 
 Amphenol Corporation, alongside its numerous subsidiaries, operates globally as a prominent designer, manufacturer, and distributor of electrical, electronic, and fiber optic connectors. Its market reach extends across the United States, China, and various international territories. The company is organized into three primary operational divisions: Harsh Environment Solutions, Communications Solutions, and Interconnect and Sensor Systems. Amphenol's comprehensive product lineup features an extensive array of connectors and integrated connector systems. These include specialized interconnects engineered for demanding conditions (covering data, power, high-speed, fiber optic, and radio frequency applications), in addition to busbars and complete power distribution systems. Beyond these core offerings, the company provides value-added products such as backplane interconnect systems, bespoke cable assemblies and harnesses, and cable management solutions. Their portfolio also encompasses flexible and rigid printed circuit boards (PCBs), hinges, and various other mechanical and production-related components. Furthermore, Amphenol supplies antennas for consumer electronics, network infrastructure, and other uses; a range of coaxial, power, and specialty cables; and an assortment of sensors and sensor-based technologies. The company distributes its products through a multi-channel approach, utilizing its internal sales force, independent representatives, and an extensive network of electronics distributors. Its diverse customer base comprises original equipment manufacturers (OEMs), electronic manufacturing services (EMS) providers, original design manufacturers (ODMs), and service providers. These clients span numerous industries, including automotive, broadband communication, commercial aerospace, industrial, information technology and data communication, military, mobile device, and mobile network markets. Amphenol Corporation was founded in 1932 and is presently headquartered in Wallingford, Connecticut.
 
 ## Legend
-- **Amounts:** in the company's reporting currency, shown after the figure in the header. T = trillions, B = billions, M = millions.
+- **Amounts:** in the company's reporting currency, shown in the header. T = trillions, B = billions, M = millions.
 - **Periods:** each is labeled by the month it ends. FY = the company's fiscal year.
 - **Half-yearly reporters:** a company that reports every six months has half-years in place of quarters, and its TTM is the last two half-years. The header says so.
 - **TTM:** the last four reported quarters.

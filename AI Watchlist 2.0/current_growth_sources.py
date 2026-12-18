@@ -12,7 +12,7 @@ Usage (from the repository root):
 Writes to part3_growth/10_current_growth_sources/ in the output folder: {SYMBOL}_current_growth_sources.md,
 with the company's description (from confirmed_ai_companies.csv), a legend, then 1. Sales and gross margin, 2. What's driving it (acquisitions and the revenue breakdown
 from part2_confirmed_ai_companies/5_ai_role_sources/parts/{SYMBOL}_revenue.md), 3. How growth is financed.
-Figures come from FMP's income statements, cash flow statements and balance sheets, and its quote.
+Figures come from FMP's income statements, cash flow statements and balance sheets.
 A company whose latest two periods are more than 120 days apart reports half-yearly: its periods are half-years.
 Needs the FMP_API_KEY environment variable. Default output folder: AI Watchlist 2.0/output.
 """
@@ -38,7 +38,7 @@ YEARS = 6             # fiscal years fetched: 5 shown, plus the year before the 
 BATCH_SIZE = 30       # companies per current growth read session
 
 LEGEND = """## Legend
-- **Amounts:** in the company's reporting currency, shown after the figure in the header. T = trillions, B = billions, M = millions.
+- **Amounts:** in the company's reporting currency, shown in the header. T = trillions, B = billions, M = millions.
 - **Periods:** each is labeled by the month it ends. FY = the company's fiscal year.
 - **Half-yearly reporters:** a company that reports every six months has half-years in place of quarters, and its TTM is the last two half-years. The header says so.
 - **TTM:** the last four reported quarters.
@@ -145,16 +145,6 @@ def pp(v):
 
 def plain_pct(v):
     return "n/a" if v is None else f"{v:.0f}%".replace("-", "−")
-
-
-def fx_to_usd(cur):
-    if cur in (None, "", "USD"):
-        return 1.0
-    for pair, invert in ((f"{cur}USD", False), (f"USD{cur}", True)):
-        d = get("quote-short", pair)
-        if isinstance(d, list) and d and d[0].get("price"):
-            return 1.0 / d[0]["price"] if invert else d[0]["price"]
-    return None
 
 
 def table(header, rows):
@@ -291,7 +281,6 @@ def build(symbol, name, description, out_dir):
     cf_q = rows_of(get("cash-flow-statement", symbol, period="quarter", limit=4))
     bal_a = rows_of(get("balance-sheet-statement", symbol, period="annual", limit=YEARS))
     bal_q = rows_of(get("balance-sheet-statement", symbol, period="quarter", limit=1))
-    quote = get("quote", symbol)
     gap = days(inc_q[0], inc_q[1]) if len(inc_q) > 1 else 0
     n, unit = (2, "half-year") if gap > 120 else (4, "quarter")
 
@@ -309,15 +298,8 @@ def build(symbol, name, description, out_dir):
     drivers = drivers_section(inc_a, cf_a, cf_q, inc_q, n, cols, revenue_md)
     financing = financing_section(inc_a, cf_a, bal_a, inc_q, cf_q, bal_q, n, cols, shift)
 
-    ttm_sales = total(inc_q, "revenue", n)
     head = [f"# {symbol}" + (f": {name}" if name else ""), ""]
-    line = f"Currency: {cur or 'n/a'} · Sales (TTM): {amount(ttm_sales)} {cur}"
-    if cur and cur != "USD" and ttm_sales is not None:
-        rate = fx_to_usd(cur)
-        line += f" (about {amount(ttm_sales * rate)} USD at today's rate)" if rate else ""
-    mcap = num(quote[0].get("marketCap")) if isinstance(quote, list) and quote else None
-    line += f" · Market cap: {amount(mcap)} USD · Latest {unit}: {month(inc_q[0]['date'])}"
-    head.append(line)
+    head.append(f"Currency: {cur or 'n/a'} · Latest {unit}: {month(inc_q[0]['date'])}")
     if n == 2:
         head += ["", "Reports half-yearly: periods are half-years, and TTM is the last two half-years."]
     head += ["", "## Description", "", description or "Not in confirmed_ai_companies.csv."]
