@@ -1,6 +1,6 @@
 # AI Watchlist 2.0
 
-Builds the list of confirmed AI companies from every stock on US exchanges, then narrows it by growth, in three parts. Part 3 is being built: current growth is done; potential growth is next.
+Builds the list of confirmed AI companies from every stock on US exchanges, then narrows it by growth, in three parts. Part 3 is being built: current growth is done; potential growth has its sources step, and its read is next.
 
 ## Map
 
@@ -18,14 +18,19 @@ Builds the list of confirmed AI companies from every stock on US exchanges, then
 8. AI role judge (prompt, one session per batch)
 9. Confirmed AI companies (script) → `confirmed_ai_companies.csv`
 
-**Part 3: Growth.** Gathers each confirmed AI company's sales, margin, acquisition and financing figures, and the model writes an account of how its sales are growing now. Potential growth, which narrows the list, comes next and is not yet built.
+**Part 3: Growth.** Narrows the confirmed AI companies by growth.
+
+Current growth gathers each company's sales, margin, acquisition and financing figures, and the model writes an account of how its sales are growing now.
+
+Potential growth gathers each company's size, investment figures and filing passages on committed demand, investments and customer concentration, for the potential growth read, which narrows the list. The read is not yet built.
 
 10. Current growth sources (script)
 11. Current growth read (prompt, one session per batch)
+12. Potential growth sources (script)
 
 ## Running it
 - Run the steps in order. Each step's How to run says when it can start.
-- Run scripts from the repository root, as `python3 "AI Watchlist 2.0/{script}"`. Steps 1, 5 and 10 need the `FMP_API_KEY` environment variable.
+- Run scripts from the repository root, as `python3 "AI Watchlist 2.0/{script}"`. Steps 1, 5, 10 and 12 need the `FMP_API_KEY` environment variable.
 - For prompt steps, give the prompt file to the model. It also runs its commands from the repository root.
 - `AI Sub-Sectors.md`, at the repository root, is read by steps 3, 6 and 8.
 - Everything is written to `AI Watchlist 2.0/output/`. Every script takes `--out DIR` to write somewhere else.
@@ -48,6 +53,7 @@ Builds the list of confirmed AI companies from every stock on US exchanges, then
 - **`part3_growth/`**
   - `10_current_growth_sources/`
   - `11_current_growth_read/`
+  - `12_potential_growth_sources/`
 
 Each step's Output section lists its files.
 
@@ -407,7 +413,11 @@ It prints the number judged, kept and dropped, and how many were kept with no su
 
 ## Part 3: Growth
 
-Gathers each confirmed AI company's sales, margin, acquisition and financing figures, and the model writes an account of how its sales are growing now. Potential growth, which narrows the list, comes next and is not yet built.
+Narrows the confirmed AI companies by growth.
+
+Current growth gathers each company's sales, margin, acquisition and financing figures, and the model writes an account of how its sales are growing now.
+
+Potential growth gathers each company's size, investment figures and filing passages on committed demand, investments and customer concentration, for the potential growth read, which narrows the list. The read is not yet built.
 
 ### Step 10: Current growth sources
 
@@ -423,11 +433,14 @@ python3 "AI Watchlist 2.0/current_growth_sources.py"
 
 #### What it does
 1. **Fetches each company's statements from FMP.** It takes the last 20 quarters and the last 6 fiscal years of income statements, and the last 8 quarters and the last 6 fiscal years of cash flow statements and balance sheets. The extra fiscal year is only the base for the first year's growth.
-2. **Checks how often the company reports.** If its latest two periods end more than 120 days apart, it reports every six months. Its periods are then half-years, and "the last four quarters" becomes the last two half-years wherever it appears below.
+2. **Handles the reporting periods and two FMP errors.**
+   - **How often the company reports.** If its latest two periods end more than 120 days apart, it reports every six months. Its periods are then half-years, and "the last four quarters" becomes the last two half-years wherever it appears below.
+   - **A quarter that copies the year.** A quarterly cash flow statement identical to a fiscal year's is FMP filling the quarter with the year's figures. That quarter's cash flow figures show n/a.
+   - **Out-of-date annual figures.** If FMP's latest fiscal year ends more than 15 months before the latest quarter, the annual figures are left out, with a note in the header. The figures from the quarters, the TTM included, stay.
 3. **Writes one file per company.** Every figure is in the company's reporting currency, and every period is labeled by the month it ends. A comparison is made only when its periods' end dates line up: a year apart, give or take 45 days. If a period is missing from FMP's data, the figure shows n/a instead. Cash flow and balance sheet figures are matched to the income statement by end date. The file has:
-   - **A header:** the reporting currency and the latest period's end month.
+   - **A header:** the reporting currency and the latest period's end month, and the half-yearly and out-of-date notes where they apply.
    - **The description,** from `confirmed_ai_companies.csv`.
-   - **A legend:** how every figure in the file is calculated, with its formula.
+   - **A legend:** how every figure in the file is calculated, with its formula, and a caution that annual and quarterly figures don't always add up.
    - **Sales and gross margin**, in three tables:
      - **Trailing-year growth.** Sales over the last four quarters (the trailing year, or TTM) against the four quarters before, for the windows ending at the latest quarter and at the same quarter one and two years earlier. Each window's acceleration is its growth minus the growth of the window a year earlier, in percentage points.
      - **Quarterly growth.** The last 8 quarters, each with:
@@ -454,7 +467,7 @@ python3 "AI Watchlist 2.0/current_growth_sources.py"
 
 #### Known limitations
 - Growth is reported growth: sales from acquisitions and the effect of exchange rates are included, and the script doesn't separate them. Acquisitions are cash spent, so a deal paid in stock shows only partly.
-- FMP's standardized figures can be wrong or patchy for some companies, especially foreign ones. The date checks catch missing periods, not bad numbers.
+- FMP's standardized figures can be wrong or patchy for some companies, especially foreign ones. The date checks catch missing periods, and the script handles a quarter that copies the year and out-of-date annual figures. Other bad numbers, such as quarters that don't add up to the year, are not caught.
 - The revenue breakdown is step 5's, with its gaps. Its unit labels can show the filing's internal codes (for example `UREF_…`); the numbers are unaffected.
 
 #### Output
@@ -500,3 +513,69 @@ In `output/part3_growth/11_current_growth_read/`:
   - How growth is financed (up to 100 words).
 
 The model's reply gives the batch number out of the total, the companies read, and the next batch.
+
+### Step 12: Potential growth sources
+
+#### What it's for
+For each confirmed AI company, gathers what the potential growth read needs beyond the AI role and current growth reads: the company's size, how much it invests, and what its filings say about committed demand, investments and customer concentration. They go into one file per company.
+
+#### How to run
+```bash
+python3 "AI Watchlist 2.0/potential_growth_sources.py"
+```
+- Run it after step 9. It reads `confirmed_ai_companies.csv`. Needs `FMP_API_KEY`.
+- To refetch specific companies, name them: `python3 "AI Watchlist 2.0/potential_growth_sources.py" APH NVDA`. Named companies don't rewrite the batches file.
+
+#### What it does
+1. **Fetches each company's figures from FMP.** It takes the last 8 quarters and the last 5 fiscal years of income statements and cash flow statements, and the company profile, for market cap.
+2. **Handles the reporting periods and two FMP errors.**
+   - **How often the company reports.** If its latest two periods end more than 120 days apart, it reports every six months. Its periods are then half-years, and "the last four quarters" becomes the last two half-years.
+   - **A quarter that copies the year.** A quarterly cash flow statement identical to a fiscal year's is FMP filling the quarter with the year's figures. That quarter's cash flow figures show n/a.
+   - **Out-of-date annual figures.** If FMP's latest fiscal year ends more than 15 months before the latest quarter, the annual figures are left out, with a note in the header. The TTM, from the quarters, stays.
+3. **Searches the company's filings.** It takes the latest annual report (10-K, 20-F or 40-F) and the latest 10-Q from SEC EDGAR, when they exist. Either one alone is enough, and filings older than two years are ignored. A company with neither is flagged "No SEC filings". Three searches run for every company:
+   - **Contracted demand:**
+     - demand already committed: backlog (but not backlog acquired with a business), remaining performance obligations (RPO), book-to-bill, bookings and order intake, non-cancelable orders, multiyear agreements, customer commitments, design wins, power purchase agreements, and customer deposits and advance payments;
+     - signs that demand is outrunning supply: sold out, on allocation, supply- or capacity-constrained, extended lead times, and shortages or lead times named with a product such as memory, wafers, optical or chips.
+   - **AI investments:**
+     - capital spending named with an amount;
+     - capacity expansion, new facilities, plants and fabs, production ramps, and greenfield and brownfield projects;
+     - purchase commitments named with an amount;
+     - joint ventures and acquisitions named with AI, data center, rack, networking, compute or server terms.
+   - **Customer concentration:** customers accounting for a share of sales, top ten customers, customer concentration, largest customers.
+
+   Each match keeps about 200 characters on either side, widened to whole sentences, and overlapping matches merge into one passage. Passages are listed by filing, in document order, each tagged with the filing, the searches that found it and the matched terms, for example `[10-K, period ended 2025-12-31 | Contracted demand | backlog]`.
+4. **Writes one file per company.** Every amount is in the company's reporting currency, except market cap, and every period is labeled by the month it ends. The file has:
+   - **A header:** the reporting currency and the latest period's end month, and the half-yearly and out-of-date notes where they apply.
+   - **A legend:** how every figure in the file is calculated, with its formula, and cautions on reading them.
+   - **Size:** sales over the last four quarters (TTM), in the reporting currency, and market cap on the day of the run, in the currency FMP gives (US dollars).
+   - **Investment**, in an annual table (the last 5 fiscal years and the TTM) and a quarterly table (the last 8 quarters), each with:
+     - capex, and capex as a % of sales;
+     - D&A;
+     - capex divided by D&A;
+     - R&D, and R&D as a % of sales.
+
+     Each TTM figure is the sum of the last four quarters, and it shows n/a if any of those quarters is missing.
+   - **Filing passages.**
+5. **Writes the read batches.** With no companies named, it writes `potential_growth_read_batches.md`: every company in `confirmed_ai_companies.csv`, in industry order, in batches of 30 (`BATCH_SIZE` in the script). Named companies don't rewrite it.
+
+#### API calls
+- **FMP:**
+  - `income-statement` (quarterly and annual): two calls per company.
+  - `cash-flow-statement` (quarterly and annual): two calls per company.
+  - `profile`: one call per company.
+- **SEC EDGAR:**
+  - `sec.gov/files/company_tickers.json`: ticker to SEC ID.
+  - `data.sec.gov/submissions/CIK{id}.json`: the filing list.
+  - `sec.gov/Archives/edgar/data/...`: each filing.
+
+#### Known limitations
+- The searches find only the terms they list. Committed demand or investment plans described in other words are missed. The passages include risk-factor wording, which describes what could happen, not what has.
+- FMP's quarterly and annual capex, D&A and R&D don't always agree. In a scan of every confirmed AI company, a fiscal year's quarters and FMP's annual figure differed by more than 2% in 169 cases, mostly capex and D&A. The script handles only a quarter that copies the year and out-of-date annual figures.
+- Companies without SEC filings get the figures only.
+
+#### Output
+In `output/part3_growth/12_potential_growth_sources/`:
+- `{SYMBOL}_potential_growth_sources.md`: one per company, the file the potential growth read reads.
+- `potential_growth_read_batches.md`: the read batches (see What it does).
+
+It prints each company as written, or FAILED with the reason.
