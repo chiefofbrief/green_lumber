@@ -127,6 +127,8 @@ def month(d):
 def amount(v):
     if v is None:
         return "n/a"
+    if abs(v) < 5e3:
+        return "0"
     for div, unit in ((1e12, "T"), (1e9, "B"), (1e6, "M")):
         if abs(v) >= div:
             return f"{v / div:,.2f}{unit}".replace("-", "−")
@@ -134,11 +136,11 @@ def amount(v):
 
 
 def pct(v):
-    return "n/a" if v is None else f"{v:+.0f}%".replace("-", "−")
+    return "n/a" if v is None else "0.0%" if abs(v) < 0.05 else f"{v:+.1f}%".replace("-", "−")
 
 
 def pp(v):
-    return "n/a" if v is None else f"{v:+.0f}pp".replace("-", "−")
+    return "n/a" if v is None else "0.0pp" if abs(v) < 0.05 else f"{v:+.1f}pp".replace("-", "−")
 
 
 def plain_pct(v):

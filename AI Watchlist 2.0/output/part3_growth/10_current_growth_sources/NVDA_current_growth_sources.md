@@ -36,25 +36,25 @@ Trailing-year growth
 
 | Window | Growth | Accel |
 |---|---|---|
-| TTM to Oct 2026 | +93% | +28pp |
-| TTM to Oct 2025 | +65% | −87pp |
-| TTM to Oct 2024 | +152% | +95pp |
+| TTM to Oct 2026 | +93.3% | +28.1pp |
+| TTM to Oct 2025 | +65.2% | −87.2pp |
+| TTM to Oct 2024 | +152.4% | +95.4pp |
 
 Quarterly growth
 
 | Quarter | Growth | Accel | Gross margin |
 |---|---|---|---|
-| Oct 2026 | +103% | −3pp | 75% |
-| Jul 2026 | +106% | +21pp | 75% |
-| Apr 2026 | +85% | +12pp | 75% |
-| Jan 2026 | +73% | +11pp | 75% |
+| Oct 2026 | +103.2% | −2.6pp | 75% |
+| Jul 2026 | +105.9% | +20.6pp | 75% |
+| Apr 2026 | +85.2% | +12.0pp | 75% |
+| Jan 2026 | +73.2% | +10.7pp | 75% |
 
 Annual sales and gross margin
 
 |  | FY Jan 2022 | FY Jan 2023 | FY Jan 2024 | FY Jan 2025 | FY Jan 2026 | TTM |
 |---|---|---|---|---|---|---|
 | Sales | 26.91B | 26.97B | 60.92B | 130.50B | 215.94B | 361.81B |
-| Growth | +61% | +0% | +126% | +114% | +65% | +93% |
+| Growth | +61.4% | +0.2% | +125.9% | +114.2% | +65.5% | +93.3% |
 | Gross margin | 65% | 57% | 73% | 75% | 71% | 75% |
 
 ## 2. What's driving it
@@ -124,4 +124,4 @@ Rows can overlap (a product can sit inside a segment). Each % is of the company 
 | Free cash flow | 8.13B | 3.81B | 27.02B | 60.85B | 96.68B | 148.72B |
 | Net cash (−: net debt) | 9.38B | 1.26B | 14.93B | 32.94B | 51.14B | 59.58B |
 | Shares outstanding | 25.35B | 25.07B | 24.94B | 24.80B | 24.51B | 24.19B |
-| Share change | +1% | −1% | −1% | −1% | −1% | −1% |
+| Share change | +0.9% | −1.1% | −0.5% | −0.5% | −1.2% | −1.2% |

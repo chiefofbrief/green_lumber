@@ -1,6 +1,6 @@
 # SBGSY: Schneider Electric S.E.
 
-Currency: EUR · Sales (TTM): 42.46B EUR (about 45.49B USD at today's rate) · Market cap: 144.50B USD · Latest half-year: Jun 2026
+Currency: EUR · Sales (TTM): 42.46B EUR (about 45.46B USD at today's rate) · Market cap: 144.50B USD · Latest half-year: Jun 2026
 
 Reports half-yearly: periods are half-years, and TTM is the last two half-years.
 
@@ -38,25 +38,25 @@ Trailing-year growth
 
 | Window | Growth | Accel |
 |---|---|---|
-| TTM to Jun 2026 | +8% | +0pp |
-| TTM to Jun 2025 | +8% | +6pp |
-| TTM to Jun 2024 | +2% | −13pp |
+| TTM to Jun 2026 | +8.0% | +0.1pp |
+| TTM to Jun 2025 | +7.9% | +5.9pp |
+| TTM to Jun 2024 | +2.0% | −12.5pp |
 
 Half-yearly growth
 
 | Half-year | Growth | Accel | Gross margin |
 |---|---|---|---|
-| Jun 2026 | +12% | +8pp | 43% |
-| Dec 2025 | +4% | −2pp | 39% |
-| Jun 2025 | +6% | −3pp | 42% |
-| Dec 2024 | +9% | +6pp | 42% |
+| Jun 2026 | +12.0% | +7.8pp | 43% |
+| Dec 2025 | +4.2% | −2.2pp | 39% |
+| Jun 2025 | +6.4% | −3.0pp | 42% |
+| Dec 2024 | +9.4% | +6.3pp | 42% |
 
 Annual sales and gross margin
 
 |  | FY Dec 2021 | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
 |---|---|---|---|---|---|---|
 | Sales | 28.91B | 34.18B | 35.90B | 38.15B | 40.15B | 42.46B |
-| Growth | +15% | +18% | +5% | +6% | +5% | +8% |
+| Growth | +14.9% | +18.2% | +5.1% | +6.3% | +5.2% | +8.0% |
 | Gross margin | 39% | 39% | 41% | 43% | 42% | 41% |
 
 ## 2. What's driving it
@@ -81,4 +81,4 @@ No SEC filings: no 10-K, 10-Q, 20-F or 40-F in the last two years.
 | Free cash flow | 2.74B | 3.26B | 4.54B | 4.63B | 4.86B | 6.23B |
 | Net cash (−: net debt) | −8.22B | −7.74B | −9.24B | −9.43B | −13.10B | −14.68B |
 | Shares outstanding | 2.82B | 2.83B | 2.83B | 2.80B | 2.85B | 2.85B |
-| Share change | +1% | +0% | +0% | −1% | +2% | +1% |
+| Share change | +1.3% | +0.1% | +0.3% | −1.0% | +1.7% | +0.6% |

@@ -36,31 +36,31 @@ Trailing-year growth
 
 | Window | Growth | Accel |
 |---|---|---|
-| TTM to Sep 2026 | +130% | −106pp |
-| TTM to Sep 2025 | +235% | n/a |
+| TTM to Sep 2026 | +129.6% | −105.8pp |
+| TTM to Sep 2025 | +235.4% | n/a |
 
 Quarterly growth
 
 | Quarter | Growth | Accel | Gross margin |
 |---|---|---|---|
-| Sep 2026 | +168% | +56pp | 68% |
-| Jun 2026 | +112% | +1pp | 66% |
-| Mar 2026 | +112% | +1pp | 66% |
-| Dec 2025 | +110% | −23pp | 68% |
+| Sep 2026 | +168.3% | +55.8pp | 68% |
+| Jun 2026 | +112.5% | +0.8pp | 66% |
+| Mar 2026 | +111.6% | +1.3pp | 66% |
+| Dec 2025 | +110.3% | −23.4pp | 68% |
 
 Annual sales and gross margin
 
 |  | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
 |---|---|---|---|---|---|
 | Sales | 15.83M | 229.00M | 1.92B | 5.13B | 9.89B |
-| Growth | n/a | +1347% | +736% | +168% | +130% |
+| Growth | n/a | +1346.6% | +736.2% | +167.9% | +129.6% |
 | Gross margin | 23% | 70% | 74% | 72% | 67% |
 
 ## 2. What's driving it
 
 |  | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
 |---|---|---|---|---|---|
-| Acquisitions | −0.00M | −0.00M | −0.00M | 108.00M | 52.00M |
+| Acquisitions | 0 | 0 | 0 | 108.00M | 52.00M |
 
 ### Revenue breakdown
 
@@ -94,4 +94,4 @@ Rows can overlap (a product can sit inside a segment). Each % is of the company 
 | Free cash flow | −71.49M | −1.11B | −5.95B | −7.25B | −20.42B |
 | Net cash (−: net debt) | n/a | −1.78B | −9.26B | −25.84B | −60.63B |
 | Shares outstanding | 180.63M | 192.00M | 218.00M | 435.00M | 559.00M |
-| Share change | n/a | +6% | +14% | +100% | +12% |
+| Share change | n/a | +6.3% | +13.5% | +99.5% | +12.3% |

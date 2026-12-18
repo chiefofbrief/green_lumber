@@ -38,25 +38,25 @@ Trailing-year growth
 
 | Window | Growth | Accel |
 |---|---|---|
-| TTM to Jun 2026 | +18% | +9pp |
-| TTM to Jun 2025 | +10% | −6pp |
-| TTM to Jun 2024 | +15% | −17pp |
+| TTM to Jun 2026 | +18.2% | +8.6pp |
+| TTM to Jun 2025 | +9.6% | −5.8pp |
+| TTM to Jun 2024 | +15.4% | −17.0pp |
 
 Half-yearly growth
 
 | Half-year | Growth | Accel | Gross margin |
 |---|---|---|---|
-| Jun 2026 | +21% | +5pp | 30% |
-| Dec 2025 | +16% | +9pp | 27% |
-| Jun 2025 | +7% | −5pp | 28% |
-| Dec 2024 | +12% | −6pp | 21% |
+| Jun 2026 | +20.6% | +4.7pp | 30% |
+| Dec 2025 | +15.9% | +8.8pp | 27% |
+| Jun 2025 | +7.1% | −5.0pp | 28% |
+| Dec 2024 | +12.1% | −5.7pp | 21% |
 
 Annual sales and gross margin
 
 |  | FY Dec 2021 | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
 |---|---|---|---|---|---|---|
 | Sales | 11.22B | 13.52B | 16.49B | 18.91B | 21.21B | 23.09B |
-| Growth | −2% | +21% | +22% | +15% | +12% | +18% |
+| Growth | −2.4% | +20.5% | +21.9% | +14.7% | +12.2% | +18.2% |
 | Gross margin | 19% | 20% | 22% | 22% | 29% | 29% |
 
 ## 2. What's driving it
@@ -81,4 +81,4 @@ No SEC filings: no 10-K, 10-Q, 20-F or 40-F in the last two years.
 | Free cash flow | −818.00M | 1.25B | 1.77B | 2.90B | 3.68B | 4.42B |
 | Net cash (−: net debt) | −5.22B | −3.56B | −2.24B | 227.00M | 2.24B | 2.12B |
 | Shares outstanding | 8.35B | 8.35B | 8.40B | 8.44B | 8.45B | 8.37B |
-| Share change | +40% | −0% | +1% | +0% | +0% | −1% |
+| Share change | +39.5% | 0.0% | +0.7% | +0.4% | +0.1% | −1.2% |

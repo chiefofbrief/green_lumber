@@ -1,6 +1,6 @@
 # MAAS: Maase Inc.
 
-Currency: CNY · Sales (TTM): 183.69M CNY (about 27.39M USD at today's rate) · Market cap: 8.99B USD · Latest half-year: Jun 2026
+Currency: CNY · Sales (TTM): 183.69M CNY (about 27.38M USD at today's rate) · Market cap: 8.99B USD · Latest half-year: Jun 2026
 
 Reports half-yearly: periods are half-years, and TTM is the last two half-years.
 
@@ -39,8 +39,8 @@ Trailing-year growth
 | Window | Growth | Accel |
 |---|---|---|
 | TTM to Jun 2026 | n/a | n/a |
-| TTM to Dec 2024 | +1340% | +1388pp |
-| TTM to Dec 2023 | −48% | −21pp |
+| TTM to Dec 2024 | +1340.5% | +1388.1pp |
+| TTM to Dec 2023 | −47.6% | −21.3pp |
 
 Half-yearly growth
 
@@ -48,22 +48,22 @@ Half-yearly growth
 |---|---|---|---|
 | Jun 2026 | n/a | n/a | 8% |
 | Dec 2025 | n/a | n/a | −517% |
-| Dec 2024 | −100% | −2574pp | n/a |
-| Jun 2024 | +2474% | +2522pp | 40% |
+| Dec 2024 | −100.0% | −2573.7pp | n/a |
+| Jun 2024 | +2473.7% | +2522.4pp | 40% |
 
 Annual sales and gross margin
 
 |  | FY Jun 2022 | FY Jun 2023 | FY Jun 2024 | FY Jun 2025 | FY Jun 2026 | TTM |
 |---|---|---|---|---|---|---|
 | Sales | 188.74M | 114.44M | 1.19B | 817.86M | 183.15M | 183.69M |
-| Growth | −1% | −39% | +936% | −31% | −78% | n/a |
+| Growth | −1.3% | −39.4% | +935.8% | −31.0% | −77.6% | n/a |
 | Gross margin | 71% | 82% | 40% | 26% | −1% | −1% |
 
 ## 2. What's driving it
 
 |  | FY Jun 2022 | FY Jun 2023 | FY Jun 2024 | FY Jun 2025 | FY Jun 2026 | TTM |
 |---|---|---|---|---|---|---|
-| Acquisitions | −0.00M | 7.93M | −589.16M | 166.69M | 132.15M | 133.91M |
+| Acquisitions | 0 | 7.93M | −589.16M | 166.69M | 132.15M | 133.91M |
 
 ### Revenue breakdown
 
@@ -100,4 +100,4 @@ Rows can overlap (a product can sit inside a segment). Each % is of the company 
 | Free cash flow | −61.75M | −27.24M | 53.43M | 66.67M | −106.64M | −107.54M |
 | Net cash (−: net debt) | 164.11M | 150.00M | 664.05M | 495.77M | 40.81M | 40.81M |
 | Shares outstanding | 60.31M | 60.31M | 60.31M | 7.61M | 295.15M | 435.49M |
-| Share change | +0% | +0% | +0% | −87% | +3779% | n/a |
+| Share change | 0.0% | 0.0% | 0.0% | −87.4% | +3778.5% | n/a |

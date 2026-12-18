@@ -1,6 +1,6 @@
 # TSM: Taiwan Semiconductor Manufacturing Company Limited
 
-Currency: TWD · Sales (TTM): 4.94T TWD (about 149.32B USD at today's rate) · Market cap: 1.85T USD · Latest quarter: Sep 2026
+Currency: TWD · Sales (TTM): 4.94T TWD (about 149.35B USD at today's rate) · Market cap: 1.85T USD · Latest quarter: Sep 2026
 
 ## Legend
 - **Amounts:** in the company's reporting currency, shown after the figure in the header. T = trillions, B = billions, M = millions.
@@ -36,32 +36,32 @@ Trailing-year growth
 
 | Window | Growth | Accel |
 |---|---|---|
-| TTM to Sep 2026 | +36% | −1pp |
-| TTM to Sep 2025 | +37% | +14pp |
-| TTM to Sep 2024 | +23% | +19pp |
+| TTM to Sep 2026 | +36.2% | −0.8pp |
+| TTM to Sep 2025 | +37.0% | +14.3pp |
+| TTM to Sep 2024 | +22.7% | +18.6pp |
 
 Quarterly growth
 
 | Quarter | Growth | Accel | Gross margin |
 |---|---|---|---|
-| Sep 2026 | +51% | +15pp | 66% |
-| Jun 2026 | +36% | +1pp | 68% |
-| Mar 2026 | +35% | +15pp | 66% |
-| Dec 2025 | +20% | −10pp | 62% |
+| Sep 2026 | +50.9% | +14.9pp | 66% |
+| Jun 2026 | +36.0% | +0.9pp | 68% |
+| Mar 2026 | +35.1% | +14.7pp | 66% |
+| Dec 2025 | +20.5% | −9.9pp | 62% |
 
 Annual sales and gross margin
 
 |  | FY Dec 2021 | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
 |---|---|---|---|---|---|---|
 | Sales | 1.59T | 2.26T | 2.16T | 2.89T | 3.81T | 4.94T |
-| Growth | +19% | +43% | −5% | +34% | +32% | +36% |
+| Growth | +18.5% | +42.6% | −4.5% | +33.9% | +31.6% | +36.2% |
 | Gross margin | 52% | 60% | 54% | 56% | 60% | 66% |
 
 ## 2. What's driving it
 
 |  | FY Dec 2021 | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
 |---|---|---|---|---|---|---|
-| Acquisitions | 160.70M | −17.25B | −11.75B | 3.74B | −0.00M | −372.37M |
+| Acquisitions | 160.70M | −17.25B | −11.75B | 3.74B | 0 | −372.37M |
 
 ### Revenue breakdown
 
@@ -96,4 +96,4 @@ Rows can overlap (a product can sit inside a segment). Each % is of the company 
 | Free cash flow | 262.72B | 520.97B | 286.57B | 870.17B | 992.42B | 1.51T |
 | Net cash (−: net debt) | 451.28B | 698.33B | 758.55B | 1.44T | 2.06T | 2.95T |
 | Shares outstanding | 5.19B | 5.19B | 5.19B | 5.19B | 5.19B | 5.19B |
-| Share change | +0% | −0% | −0% | +0% | +0% | +0% |
+| Share change | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% |
