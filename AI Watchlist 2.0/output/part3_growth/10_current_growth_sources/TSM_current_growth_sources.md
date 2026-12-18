@@ -2,6 +2,10 @@
 
 Currency: TWD · Sales (TTM): 4.94T TWD (about 149.35B USD at today's rate) · Market cap: 1.85T USD · Latest quarter: Sep 2026
 
+## Description
+
+Taiwan Semiconductor Manufacturing Company Limited (TSMC) specializes in the comprehensive production cycle of integrated circuits and various semiconductor devices, including their fabrication, assembly, rigorous testing, and worldwide distribution. The company's global reach extends significantly across Taiwan, mainland China, Japan, the United States, Europe, the Middle East, and Africa. Utilizing advanced complementary metal oxide silicon (CMOS) wafer fabrication techniques, TSMC engineers a diverse portfolio of semiconductors, encompassing logic, mixed-signal, radio frequency, and embedded memory solutions. Beyond manufacturing, they also offer extensive client support, dedicated account management, and specialized engineering expertise, in addition to producing critical masks. Their innovative components are fundamental to a wide range of applications, including mobile communications, high-performance computing systems, automotive electronics, and the rapidly expanding Internet of Things (IoT) sector. Founded in 1987, the enterprise is headquartered in Hsinchu City, Taiwan.
+
 ## Legend
 - **Amounts:** in the company's reporting currency, shown after the figure in the header. T = trillions, B = billions, M = millions.
 - **Periods:** each is labeled by the month it ends. FY = the company's fiscal year.

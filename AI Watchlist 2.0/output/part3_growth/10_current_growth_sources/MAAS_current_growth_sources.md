@@ -1,8 +1,12 @@
 # MAAS: Maase Inc.
 
-Currency: CNY · Sales (TTM): 183.69M CNY (about 27.38M USD at today's rate) · Market cap: 8.99B USD · Latest half-year: Jun 2026
+Currency: CNY · Sales (TTM): 183.69M CNY (about 27.45M USD at today's rate) · Market cap: 8.99B USD · Latest half-year: Jun 2026
 
 Reports half-yearly: periods are half-years, and TTM is the last two half-years.
+
+## Description
+
+Maase Inc., through its subsidiaries and consolidated variable interest entity, operates as an integrated provider and operator of AI-centric full-scene digital systems in China. The company focuses on flexible energy deployment and intelligent commercial network operations, offering closed-loop solutions that span computing infrastructure, smart hardware, and full-scene services. Through Huazhi Future (Chongqing) Technology Co., Ltd., acquired in March 2026, it provides computing power and AI algorithm solutions, including high-performance computing services, distributed intelligent computing, large language model applications, and enterprise AI platforms for government and enterprise customers. The company also sells mobile charging robots, charging piles, and energy storage systems, provides electric vehicle charging services, and offers health and wellness products, including bird's nest-based products and premium tea. The company exited its former wealth management and insurance agency businesses in 2025. Maase Inc. was formerly known as Highest Performances Holdings Inc. and Puyi Inc. and was incorporated in the Cayman Islands in 2018. The company is headquartered in Qingdao, China.
 
 ## Legend
 - **Amounts:** in the company's reporting currency, shown after the figure in the header. T = trillions, B = billions, M = millions.

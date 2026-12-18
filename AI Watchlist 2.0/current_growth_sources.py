@@ -10,7 +10,7 @@ Usage (from the repository root):
         Only these companies; the batches file is left as it is.
 
 Writes to part3_growth/10_current_growth_sources/ in the output folder: {SYMBOL}_current_growth_sources.md,
-with a legend, then 1. Sales and gross margin, 2. What's driving it (acquisitions and the revenue breakdown
+with the company's description (from confirmed_ai_companies.csv), a legend, then 1. Sales and gross margin, 2. What's driving it (acquisitions and the revenue breakdown
 from part2_confirmed_ai_companies/5_ai_role_sources/parts/{SYMBOL}_revenue.md), 3. How growth is financed.
 Figures come from FMP's income statements, cash flow statements and balance sheets, and its quote.
 A company whose latest two periods are more than 120 days apart reports half-yearly: its periods are half-years.
@@ -282,7 +282,7 @@ def financing_section(inc_a, cf_a, bal_a, inc_q, cf_q, bal_q, n, cols, shift):
     return out
 
 
-def build(symbol, name, out_dir):
+def build(symbol, name, description, out_dir):
     inc_q = rows_of(get("income-statement", symbol, period="quarter", limit=PERIODS))
     inc_a = rows_of(get("income-statement", symbol, period="annual", limit=YEARS))
     if not inc_q or not inc_a:
@@ -320,6 +320,7 @@ def build(symbol, name, out_dir):
     head.append(line)
     if n == 2:
         head += ["", "Reports half-yearly: periods are half-years, and TTM is the last two half-years."]
+    head += ["", "## Description", "", description or "Not in confirmed_ai_companies.csv."]
     text = "\n".join(head + ["", LEGEND, ""] + sales + [""] + drivers + [""] + financing) + "\n"
     return text, None
 
@@ -346,6 +347,7 @@ def main():
     path = os.path.join(out_dir, "confirmed_ai_companies.csv")
     rows = list(csv.DictReader(open(path, encoding="utf-8", newline=""))) if os.path.exists(path) else []
     names = {r["symbol"]: r["company_name"] for r in rows}
+    descriptions = {r["symbol"]: r["description"] for r in rows}
     step_dir = os.path.join(out_dir, STEP)
     os.makedirs(step_dir, exist_ok=True)
     if args:
@@ -358,7 +360,7 @@ def main():
         write_batches(rows, step_dir)
     print(f"{len(symbols)} companies")
     for symbol in symbols:
-        text, problem = build(symbol, names.get(symbol, ""), out_dir)
+        text, problem = build(symbol, names.get(symbol, ""), descriptions.get(symbol, ""), out_dir)
         if problem:
             print(f"{symbol}: FAILED, {problem}")
             continue
