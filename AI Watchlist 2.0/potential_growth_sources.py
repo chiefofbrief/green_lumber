@@ -281,12 +281,11 @@ def figure_sections(inc_q, inc_a, cf_q, cf_a, profile, n):
     years = inc_a[:YEARS][::-1]
     cf_by = by_date(cf_a)
     annual = [figures(r, cf_by.get(r["date"][:10])) for r in years]
-    if ttm_matches(cf_q, inc_q, n):
-        capex_ttm = flip(ttm_sum(cf_q, "capitalExpenditure", n))
-        annual.append((sales_ttm, capex_ttm, ttm_sum(cf_q, "depreciationAndAmortization", n),
-                       ttm_sum(inc_q, "researchAndDevelopmentExpenses", n)))
-    else:
-        annual.append((None, None, None, None))
+    cf_ok = ttm_matches(cf_q, inc_q, n)
+    annual.append((sales_ttm,
+                   flip(ttm_sum(cf_q, "capitalExpenditure", n)) if cf_ok else None,
+                   ttm_sum(cf_q, "depreciationAndAmortization", n) if cf_ok else None,
+                   ttm_sum(inc_q, "researchAndDevelopmentExpenses", n)))
     cols = [f"FY {month(r['date'])}" for r in years] + ["TTM"]
     out += ["## 2. Investment", "", "Annual figures", ""]
     out += table([""] + cols, investment_rows(annual))

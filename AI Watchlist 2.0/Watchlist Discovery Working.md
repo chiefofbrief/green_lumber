@@ -11,7 +11,7 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 
 ## Status
 - Parts 1 and 2 (steps 1 to 9) are built and tested. `AI Watchlist README.md` describes every step.
-- Steps 1 to 9 have been run: `ai_market_screen.csv`, 985 companies; 639 matched in step 2; `potential_ai_companies.csv`, 360 companies; `confirmed_ai_companies.csv`, 330 companies.
+- Steps 1 to 9 have been run: `ai_market_screen.csv`, 985 companies; 639 matched in step 2; `potential_ai_companies.csv`, 360 companies; `confirmed_ai_companies.csv`, 330 companies, then 329 after TCPA was removed by hand (see To address).
 - Steps 10 (current growth sources) and 11 (current growth read) are built and tested on 7 companies, not yet run in full. `AI Watchlist README.md` describes them.
 - Next: run steps 10 and 11, then design potential growth.
 
@@ -38,7 +38,7 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 - So an orchestrator's starting message must hold nothing that could steer a judgment: no company names, no expected results. Ask for those checks in a later message, after the agents have finished.
 
 ## After Part 2 (agreed, not built)
-There are 330 confirmed AI companies, so growth has to do most of the narrowing.
+There are 329 confirmed AI companies, so growth has to do most of the narrowing.
 1. **Current growth:** built as steps 10 and 11. The script gathers, from FMP: sales, growth, acceleration and gross margin for 8 quarters and 5 fiscal years plus TTM; acquisitions; free cash flow, net cash and shares; and the step 5 revenue breakdown, with a legend giving every formula. The read describes the sales trajectory, what's driving it and how it's financed, without judging.
 2. **Potential growth:** its own step, after current growth. It reads the current growth read, the AI role read and `AI Sub-Sectors.md`, plus two new filing searches:
    - shortage, pricing and backlog: the contracted future (backlog, RPO, multiyear deals, design wins);
@@ -66,4 +66,5 @@ From what this session's AI Role tests showed. The searches are in `AI Data Extr
 - Graphs: `AI Sub-Sectors.md` names knowledge graphs only among companies that make data usable. Consider saying in the Data section that a holder whose data is already structured as a graph (e.g., Red Violet's identity graph) is closer to what models and agents can use.
 - Applications: no sub-sector in `AI Sub-Sectors.md` covers companies whose product is an AI application (e.g., SoundHound). Decide whether to add one.
 - Data centers: no sub-sector covers companies that build and lease AI data centers. In the step 8 run, two were kept with no sub-sector. Decide whether to add one.
+- Market screen: step 1 let in TCPA, a TransCanada PipeLines security that duplicates its parent, TC Energy (TRP), and whose FMP data stops in 2022. It was removed from `confirmed_ai_companies.csv` by hand. Exclude such securities in the screen before the next run.
 - Step 5's revenue tables can show the filing's internal unit codes (for example `UREF_…`) in place of the currency. The numbers are right; the label comes from the XBRL unit ID.
