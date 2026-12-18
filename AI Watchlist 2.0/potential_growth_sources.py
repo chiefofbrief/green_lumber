@@ -1,16 +1,24 @@
 #!/usr/bin/env python3
 """
-Potential growth sources: the material the potential growth read works from, one file per company.
+Potential growth sources: the figures and filing passages the potential growth read works from, one file per company.
 
 Usage (from the repository root):
+    python3 "AI Watchlist 2.0/potential_growth_sources.py" [--out DIR]
+        Every company in confirmed_ai_companies.csv at the top of the output folder. Also writes
+        potential_growth_read_batches.md: every company, in industry order, in batches of BATCH_SIZE.
     python3 "AI Watchlist 2.0/potential_growth_sources.py" SYMBOL [SYMBOL ...] [--out DIR]
+        Only these companies; the batches file is left as it is.
 
-Writes to part3_growth/12_potential_growth_sources/ in the output folder: {SYMBOL}_potential_growth_sources.md.
-For each company: fetches its latest annual report (10-K, 20-F or 40-F) and latest 10-Q from SEC EDGAR
+Writes to part3_growth/12_potential_growth_sources/ in the output folder: {SYMBOL}_potential_growth_sources.md,
+with a legend, then 1. Size (sales TTM and market cap), 2. Investment (capex, D&A and R&D, for 5 fiscal years,
+TTM and the last 8 quarters), 3. Filing passages.
+Figures come from FMP's income statements, cash flow statements and company profile.
+A company whose latest two periods are more than 120 days apart reports half-yearly: its periods are half-years.
+Filing passages: fetches the latest annual report (10-K, 20-F or 40-F) and latest 10-Q from SEC EDGAR
 (either one alone is enough; filings older than two years are ignored) and runs three searches: contracted
 demand, AI investments and customer concentration. Each filing's passages are in document order, every passage tagged.
 A company with none of these filings gets the No SEC filings flag.
-Default output folder: AI Watchlist 2.0/output.
+Needs the FMP_API_KEY environment variable. Default output folder: AI Watchlist 2.0/output.
 """
 
 import csv
@@ -22,6 +30,8 @@ import time
 import urllib.request
 from datetime import date, timedelta
 from html.parser import HTMLParser
+
+import requests
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
@@ -104,6 +114,175 @@ def fetch_filings(symbol):
             out.append((d["form"], d["filingDate"], d["reportDate"] or "", sec_get(url)))
     return out
 
+
+
+# ---------------------------------------------------------------------------
+# FMP figures
+# ---------------------------------------------------------------------------
+
+BASE = "https://financialmodelingprep.com/stable"
+API_KEY = os.environ.get("FMP_API_KEY")
+DELAY = 0.25          # seconds between FMP requests
+RETRIES = 3
+YEARS = 5             # fiscal years shown
+QUARTERS_SHOWN = 8    # quarters in each quarterly table
+BATCH_SIZE = 30       # companies per potential growth read session
+
+LEGEND = """## Legend
+- **Amounts:** in the company's reporting currency, shown in the header; market cap is in the currency shown beside it. T = trillions, B = billions, M = millions.
+- **Periods:** each is labeled by the month it ends. FY = the company's fiscal year.
+- **Half-yearly reporters:** a company that reports every six months has half-years in place of quarters, and its TTM is the last two half-years. The header says so.
+- **TTM:** the last four reported quarters together.
+- **Market cap:** share price × shares outstanding, on the date shown.
+- **Capex:** cash spent on property, plant and equipment.
+- **Capex % of sales:** capex ÷ sales × 100
+- **D&A:** depreciation and amortization: the charge for the wear of physical assets and the write-down of intangible assets, including those that came with acquisitions.
+- **Capex / D&A:** capex ÷ D&A. Acquisitions raise D&A through the amortization of acquired intangibles, which lowers this ratio; capex % of sales is then the cleaner measure.
+- **R&D:** research and development expense.
+- **R&D % of sales:** R&D ÷ sales × 100
+- **n/a:** the figure is not available, or a period is missing from FMP's data. FMP shows a figure the company does not report separately, such as R&D, as zero; it is shown here as n/a."""
+
+
+def get(endpoint, symbol, **params):
+    query = "".join(f"&{k}={v}" for k, v in params.items())
+    url = f"{BASE}/{endpoint}?symbol={requests.utils.quote(symbol)}{query}&apikey={API_KEY}"
+    for attempt in range(RETRIES):
+        time.sleep(DELAY)
+        try:
+            r = requests.get(url, timeout=60)
+            if r.status_code == 429:
+                time.sleep(5 * (attempt + 1))
+                continue
+            if r.status_code != 200:
+                return None
+            return r.json()
+        except requests.exceptions.RequestException:
+            time.sleep(2 * (attempt + 1))
+    return None
+
+
+def rows_of(data):
+    rows = [r for r in data if isinstance(r, dict) and r.get("date")] if isinstance(data, list) else []
+    return sorted(rows, key=lambda r: r["date"], reverse=True)
+
+
+def num(v):
+    try:
+        return None if v is None else float(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def days(newer, older):
+    return (date.fromisoformat(newer["date"][:10]) - date.fromisoformat(older["date"][:10])).days
+
+
+def month(d):
+    return date.fromisoformat(d[:10]).strftime("%b %Y")
+
+
+def amount(v):
+    if v is None:
+        return "n/a"
+    if abs(v) < 5e3:
+        return "0"
+    for div, unit in ((1e12, "T"), (1e9, "B"), (1e6, "M")):
+        if abs(v) >= div:
+            return f"{v / div:,.2f}{unit}".replace("-", "−")
+    return f"{v / 1e6:,.2f}M".replace("-", "−")
+
+
+def table(header, rows):
+    out = ["| " + " | ".join(header) + " |", "|" + "|".join("---" for _ in header) + "|"]
+    out += ["| " + " | ".join(r) + " |" for r in rows]
+    return out
+
+
+def flip(v):
+    return None if v is None else -v
+
+
+def by_date(rows):
+    return {r["date"][:10]: r for r in rows}
+
+
+def ttm_matches(rows, inc_q, n):
+    """True if rows hold the same n periods as the income statements."""
+    return len(rows) >= n and [r["date"][:10] for r in rows[:n]] == [r["date"][:10] for r in inc_q[:n]]
+
+
+def unit_label(n):
+    return "Half-yearly" if n == 2 else "Quarterly"
+
+
+def reported(v):
+    """FMP shows a figure the company does not report as zero; treat it as missing."""
+    return None if v is None or v == 0 else v
+
+
+def ttm_sum(rows, key, n):
+    vals = [reported(num(r.get(key))) for r in rows[:n]]
+    return None if len(vals) < n or any(v is None for v in vals) else sum(vals)
+
+
+def share(part, whole):
+    return None if part is None or whole is None or whole <= 0 else part / whole * 100
+
+
+def pct1(v):
+    return "n/a" if v is None else f"{v:.1f}%"
+
+
+def times(v):
+    return "n/a" if v is None else f"{v:.1f}x"
+
+
+def figures(inc, cf):
+    """(sales, capex, D&A, R&D) for one period, from its income and cash flow statement rows."""
+    sales = num(inc.get("revenue")) if inc else None
+    rd = reported(num(inc.get("researchAndDevelopmentExpenses"))) if inc else None
+    capex = flip(reported(num(cf.get("capitalExpenditure")))) if cf else None
+    da = reported(num(cf.get("depreciationAndAmortization"))) if cf else None
+    return sales, capex, da, rd
+
+
+def investment_rows(cells):
+    rows = [["Capex"], ["Capex % of sales"], ["D&A"], ["Capex / D&A"], ["R&D"], ["R&D % of sales"]]
+    for sales, capex, da, rd in cells:
+        rows[0].append(amount(capex))
+        rows[1].append(pct1(share(capex, sales)))
+        rows[2].append(amount(da))
+        rows[3].append(times(capex / da if capex is not None and da else None))
+        rows[4].append(amount(rd))
+        rows[5].append(pct1(share(rd, sales)))
+    return rows
+
+
+def figure_sections(inc_q, inc_a, cf_q, cf_a, profile, n):
+    cur = inc_q[0].get("reportedCurrency") or ""
+    sales_ttm = ttm_sum(inc_q, "revenue", n)
+    cap, cap_cur = num(profile.get("marketCap")), profile.get("currency") or ""
+    out = ["## 1. Size", "",
+           f"- Sales TTM (to {month(inc_q[0]['date'])}): {amount(sales_ttm)} {cur}".rstrip(),
+           f"- Market cap ({date.today().strftime('%d %b %Y')}): {amount(cap)} {cap_cur}".rstrip(), ""]
+    years = inc_a[:YEARS][::-1]
+    cf_by = by_date(cf_a)
+    annual = [figures(r, cf_by.get(r["date"][:10])) for r in years]
+    if ttm_matches(cf_q, inc_q, n):
+        capex_ttm = flip(ttm_sum(cf_q, "capitalExpenditure", n))
+        annual.append((sales_ttm, capex_ttm, ttm_sum(cf_q, "depreciationAndAmortization", n),
+                       ttm_sum(inc_q, "researchAndDevelopmentExpenses", n)))
+    else:
+        annual.append((None, None, None, None))
+    cols = [f"FY {month(r['date'])}" for r in years] + ["TTM"]
+    out += ["## 2. Investment", "", "Annual figures", ""]
+    out += table([""] + cols, investment_rows(annual))
+    q = inc_q[:QUARTERS_SHOWN][::-1]
+    cf_q_by = by_date(cf_q)
+    quarterly = [figures(r, cf_q_by.get(r["date"][:10])) for r in q]
+    out += ["", f"{unit_label(n)} figures", ""]
+    out += table([""] + [month(r["date"]) for r in q], investment_rows(quarterly))
+    return out
 
 # ---------------------------------------------------------------------------
 # Searches
@@ -196,7 +375,7 @@ def filing_section(symbol):
     if not docs:
         return [NO_FILINGS]
     names = list(SEARCHES)
-    lines = ["## Filing passages", "", f"Searches: {', '.join(names)}.", ""]
+    lines = ["## 3. Filing passages", "", f"Searches: {', '.join(names)}.", ""]
     for form, filed, period, html in docs:
         ps = passages(re.sub(r"\s+", " ", html_to_text(html)), names)
         words = sum(len(p.split()) for _, _, p in ps)
@@ -206,6 +385,37 @@ def filing_section(symbol):
     return lines
 
 
+
+def build(symbol, name):
+    inc_q = rows_of(get("income-statement", symbol, period="quarter", limit=QUARTERS_SHOWN))
+    inc_a = rows_of(get("income-statement", symbol, period="annual", limit=YEARS))
+    head = [f"# {symbol}" + (f": {name}" if name else ""), ""]
+    if inc_q and inc_a:
+        cf_q = rows_of(get("cash-flow-statement", symbol, period="quarter", limit=QUARTERS_SHOWN))
+        cf_a = rows_of(get("cash-flow-statement", symbol, period="annual", limit=YEARS))
+        profile = get("profile", symbol)
+        profile = profile[0] if isinstance(profile, list) and profile and isinstance(profile[0], dict) else {}
+        gap = days(inc_q[0], inc_q[1]) if len(inc_q) > 1 else 0
+        n, unit = (2, "half-year") if gap > 120 else (4, "quarter")
+        cur = inc_q[0].get("reportedCurrency") or ""
+        head.append(f"Currency: {cur or 'n/a'} · Latest {unit}: {month(inc_q[0]['date'])}")
+        if n == 2:
+            head += ["", "Reports half-yearly: periods are half-years, and TTM is the last two half-years."]
+        body = figure_sections(inc_q, inc_a, cf_q, cf_a, profile, n)
+    else:
+        body = ["## 1. Size", "", "Not available from FMP.", "", "## 2. Investment", "", "Not available from FMP."]
+    return "\n".join(head + ["", LEGEND, ""] + body + [""] + filing_section(symbol)) + "\n"
+
+
+def write_batches(rows, step_dir):
+    rows = sorted(rows, key=lambda r: (r["industry"], r["company_name"]))
+    symbols = [r["symbol"] for r in rows]
+    lines = [f"Batch {k // BATCH_SIZE + 1}: {', '.join(symbols[k:k + BATCH_SIZE])}"
+             for k in range(0, len(symbols), BATCH_SIZE)]
+    with open(os.path.join(step_dir, "potential_growth_read_batches.md"), "w", encoding="utf-8") as fh:
+        fh.write("\n".join(lines) + "\n")
+
+
 def main():
     args = sys.argv[1:]
     out_dir = OUT
@@ -213,22 +423,31 @@ def main():
         i = args.index("--out")
         out_dir = args[i + 1]
         del args[i:i + 2]
-    if not args:
-        print(__doc__)
+    if not API_KEY:
+        print("FMP_API_KEY is not set.")
         sys.exit(1)
     path = os.path.join(out_dir, "confirmed_ai_companies.csv")
     rows = list(csv.DictReader(open(path, encoding="utf-8", newline=""))) if os.path.exists(path) else []
     names = {r["symbol"]: r["company_name"] for r in rows}
     step_dir = os.path.join(out_dir, STEP)
     os.makedirs(step_dir, exist_ok=True)
-    for symbol in [a.strip().upper() for a in args]:
+    if args:
+        symbols = [a.strip().upper() for a in args]
+    else:
+        if not rows:
+            print("No confirmed_ai_companies.csv in the output folder.")
+            sys.exit(1)
+        symbols = [r["symbol"] for r in rows]
+        write_batches(rows, step_dir)
+    print(f"{len(symbols)} companies")
+    for symbol in symbols:
         try:
-            lines = [f"# {symbol}: {names.get(symbol, '')}", ""] + filing_section(symbol)
+            text = build(symbol, names.get(symbol, ""))
         except Exception as e:
             print(f"{symbol}: FAILED, {type(e).__name__}: {e}")
             continue
         with open(os.path.join(step_dir, f"{symbol}_potential_growth_sources.md"), "w", encoding="utf-8") as fh:
-            fh.write("\n".join(lines) + "\n")
+            fh.write(text)
         print(f"{symbol}: written")
 
 
