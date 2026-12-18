@@ -14,6 +14,8 @@ with the company's description (from confirmed_ai_companies.csv), a legend, then
 from part2_confirmed_ai_companies/5_ai_role_sources/parts/{SYMBOL}_revenue.md), 3. How growth is financed.
 Figures come from FMP's income statements, cash flow statements and balance sheets.
 A company whose latest two periods are more than 120 days apart reports half-yearly: its periods are half-years.
+A quarterly cash flow row identical to a fiscal-year row is FMP filling the quarter with the year: its figures show as n/a.
+If FMP's latest fiscal year ends more than 15 months before the latest quarter, annual figures are left out, with a note.
 Needs the FMP_API_KEY environment variable. Default output folder: AI Watchlist 2.0/output.
 """
 
@@ -37,6 +39,7 @@ PERIODS = 20          # quarters fetched: 3 trailing-year windows, each with its
 YEARS = 6             # fiscal years fetched: 5 shown, plus the year before the first for its growth
 QUARTERS_SHOWN = 8    # quarters in each quarterly table
 BATCH_SIZE = 30       # companies per current growth read session
+STALE = 456           # days (15 months); a latest fiscal year ending longer before the latest quarter is out of date
 
 LEGEND = """## Legend
 - **Amounts:** in the company's reporting currency, shown in the header. T = trillions, B = billions, M = millions.
@@ -64,6 +67,7 @@ LEGEND = """## Legend
   - Negative means net debt.
 - **Shares outstanding:** diluted weighted-average shares.
   - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; for a quarter, and in the TTM column, against the same quarter a year earlier.
+- **Annual and quarterly figures:** they come from separate FMP statements and do not always add up. A company can restate a year after reporting its quarters, and FMP's data has errors. Small gaps are normal; a sharp gap means one of the figures is wrong.
 - **n/a:** the figure is not available, or a period is missing from FMP's data."""
 
 
@@ -240,6 +244,15 @@ def quarter_columns(inc_q):
 def unit_label(n):
     return "Half-yearly" if n == 2 else "Quarterly"
 
+CF_KEYS = ["operatingCashFlow", "capitalExpenditure"]   # identical in a quarter and a fiscal year = FMP filled the quarter with the year
+
+
+def drop_copies(q_rows, a_rows):
+    """Quarterly cash flow rows identical to a fiscal-year row are dropped, so their figures show as n/a."""
+    years = {tuple(r.get(k) for k in CF_KEYS) for r in a_rows}
+    return [r for r in q_rows if not (all(r.get(k) for k in CF_KEYS) and tuple(r.get(k) for k in CF_KEYS) in years)]
+
+
 
 def drivers_section(inc_a, cf_a, cf_q, inc_q, n, cols, revenue_md):
     years = inc_a[:5][::-1]
@@ -310,8 +323,13 @@ def build(symbol, name, description, out_dir):
     cf_q = rows_of(get("cash-flow-statement", symbol, period="quarter", limit=QUARTERS_SHOWN))
     bal_a = rows_of(get("balance-sheet-statement", symbol, period="annual", limit=YEARS))
     bal_q = rows_of(get("balance-sheet-statement", symbol, period="quarter", limit=QUARTERS_SHOWN))
+    cf_q = drop_copies(cf_q, cf_a)
     gap = days(inc_q[0], inc_q[1]) if len(inc_q) > 1 else 0
     n, unit = (2, "half-year") if gap > 120 else (4, "quarter")
+    stale_note = ""
+    if days(inc_q[0], inc_a[0]) > STALE:
+        stale_note = f"Annual figures left out: FMP's latest fiscal year ends {month(inc_a[0]['date'])}, more than 15 months before the latest {unit}."
+        inc_a, cf_a, bal_a = [], [], []
 
     def shift(rows, i, k):
         """True if rows[i + k] ends about k periods before rows[i] (no missing period in between)."""
@@ -331,6 +349,8 @@ def build(symbol, name, description, out_dir):
     head.append(f"Currency: {cur or 'n/a'} · Latest {unit}: {month(inc_q[0]['date'])}")
     if n == 2:
         head += ["", "Reports half-yearly: periods are half-years, and TTM is the last two half-years."]
+    if stale_note:
+        head += ["", stale_note]
     head += ["", "## Description", "", description or "Not in confirmed_ai_companies.csv."]
     text = "\n".join(head + ["", LEGEND, ""] + sales + [""] + drivers + [""] + financing) + "\n"
     return text, None

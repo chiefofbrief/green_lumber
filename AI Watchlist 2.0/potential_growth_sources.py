@@ -14,6 +14,8 @@ with a legend, then 1. Size (sales TTM and market cap), 2. Investment (capex, D&
 TTM and the last 8 quarters), 3. Filing passages.
 Figures come from FMP's income statements, cash flow statements and company profile.
 A company whose latest two periods are more than 120 days apart reports half-yearly: its periods are half-years.
+A quarterly cash flow row identical to a fiscal-year row is FMP filling the quarter with the year: its figures show as n/a.
+If FMP's latest fiscal year ends more than 15 months before the latest quarter, annual figures are left out, with a note.
 Filing passages: fetches the latest annual report (10-K, 20-F or 40-F) and latest 10-Q from SEC EDGAR
 (either one alone is enough; filings older than two years are ignored) and runs three searches: contracted
 demand, AI investments and customer concentration. Each filing's passages are in document order, every passage tagged.
@@ -127,6 +129,7 @@ RETRIES = 3
 YEARS = 5             # fiscal years shown
 QUARTERS_SHOWN = 8    # quarters in each quarterly table
 BATCH_SIZE = 30       # companies per potential growth read session
+STALE = 456           # days (15 months); a latest fiscal year ending longer before the latest quarter is out of date
 
 LEGEND = """## Legend
 - **Amounts:** in the company's reporting currency, shown in the header; market cap is in the currency shown beside it. T = trillions, B = billions, M = millions.
@@ -134,12 +137,13 @@ LEGEND = """## Legend
 - **Half-yearly reporters:** a company that reports every six months has half-years in place of quarters, and its TTM is the last two half-years. The header says so.
 - **TTM:** the last four reported quarters together.
 - **Market cap:** share price × shares outstanding, on the date shown.
-- **Capex:** cash spent on property, plant and equipment.
+- **Capex:** cash spent on property, plant and equipment. Equipment acquired through finance leases is not included, so capex can understate investment for companies that lease their equipment.
 - **Capex % of sales:** capex ÷ sales × 100
 - **D&A:** depreciation and amortization: the charge for the wear of physical assets and the write-down of intangible assets, including those that came with acquisitions.
 - **Capex / D&A:** capex ÷ D&A. Acquisitions raise D&A through the amortization of acquired intangibles, which lowers this ratio; capex % of sales is then the cleaner measure.
 - **R&D:** research and development expense.
 - **R&D % of sales:** R&D ÷ sales × 100
+- **Annual and quarterly figures:** they come from separate FMP statements and do not always add up. A company can restate a year after reporting its quarters, and FMP's data has errors. Small gaps are normal; a sharp gap means one of the figures is wrong.
 - **n/a:** the figure is not available, or a period is missing from FMP's data. FMP shows a figure the company does not report separately, such as R&D, as zero; it is shown here as n/a."""
 
 
@@ -213,6 +217,15 @@ def ttm_matches(rows, inc_q, n):
 
 def unit_label(n):
     return "Half-yearly" if n == 2 else "Quarterly"
+
+CF_KEYS = ["operatingCashFlow", "capitalExpenditure"]   # identical in a quarter and a fiscal year = FMP filled the quarter with the year
+
+
+def drop_copies(q_rows, a_rows):
+    """Quarterly cash flow rows identical to a fiscal-year row are dropped, so their figures show as n/a."""
+    years = {tuple(r.get(k) for k in CF_KEYS) for r in a_rows}
+    return [r for r in q_rows if not (all(r.get(k) for k in CF_KEYS) and tuple(r.get(k) for k in CF_KEYS) in years)]
+
 
 
 def reported(v):
@@ -395,12 +408,19 @@ def build(symbol, name):
         cf_a = rows_of(get("cash-flow-statement", symbol, period="annual", limit=YEARS))
         profile = get("profile", symbol)
         profile = profile[0] if isinstance(profile, list) and profile and isinstance(profile[0], dict) else {}
+        cf_q = drop_copies(cf_q, cf_a)
         gap = days(inc_q[0], inc_q[1]) if len(inc_q) > 1 else 0
         n, unit = (2, "half-year") if gap > 120 else (4, "quarter")
+        stale_note = ""
+        if days(inc_q[0], inc_a[0]) > STALE:
+            stale_note = f"Annual figures left out: FMP's latest fiscal year ends {month(inc_a[0]['date'])}, more than 15 months before the latest {unit}."
+            inc_a, cf_a = [], []
         cur = inc_q[0].get("reportedCurrency") or ""
         head.append(f"Currency: {cur or 'n/a'} · Latest {unit}: {month(inc_q[0]['date'])}")
         if n == 2:
             head += ["", "Reports half-yearly: periods are half-years, and TTM is the last two half-years."]
+        if stale_note:
+            head += ["", stale_note]
         body = figure_sections(inc_q, inc_a, cf_q, cf_a, profile, n)
     else:
         body = ["## 1. Size", "", "Not available from FMP.", "", "## 2. Investment", "", "Not available from FMP."]
