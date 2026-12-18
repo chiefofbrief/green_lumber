@@ -12,8 +12,8 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 ## Status
 - Parts 1 and 2 (steps 1 to 9) are built and tested. `AI Watchlist README.md` describes every step.
 - Steps 1 to 9 have been run: `ai_market_screen.csv`, 985 companies; 639 matched in step 2; `potential_ai_companies.csv`, 360 companies; `confirmed_ai_companies.csv`, 330 companies, then 329 after TCPA was removed by hand (see To address).
-- Steps 10 (current growth sources) and 11 (current growth read) are built and tested on 7 companies, not yet run in full. `AI Watchlist README.md` describes them.
-- Next: run steps 10 and 11, then design potential growth.
+- Steps 10 and 11 (current growth) are built and tested on 7 companies, and step 12 (potential growth sources) on 10. None has been run in full. `AI Watchlist README.md` describes them.
+- Next: write the potential growth read prompt (step 13), then run steps 10 to 13.
 
 ## Design decisions (Parts 1 and 2)
 - Each step gets source material, not the previous step's conclusions. Conclusions are saved for review and training.
@@ -40,10 +40,14 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 ## After Part 2 (agreed, not built)
 There are 329 confirmed AI companies, so growth has to do most of the narrowing.
 1. **Current growth:** built as steps 10 and 11. The script gathers, from FMP: sales, growth, acceleration and gross margin for 8 quarters and 5 fiscal years plus TTM; acquisitions; free cash flow, net cash and shares; and the step 5 revenue breakdown, with a legend giving every formula. The read describes the sales trajectory, what's driving it and how it's financed, without judging.
-2. **Potential growth:** its own step, after current growth. It reads the current growth read, the AI role read and `AI Sub-Sectors.md`, plus two new filing searches:
-   - shortage, pricing and backlog: the contracted future (backlog, RPO, multiyear deals, design wins);
-   - AI investments: the prepared future (capacity, new facilities, AI acquisitions). Step 5 ran no investment search.
-   - No search for guidance (rarely in filings; the news covers it) or growth drivers (too much for a screener).
+2. **Potential growth:** its own steps, after current growth.
+   - Step 12, built, gathers each company's size (sales TTM, market cap), investment figures (capex, D&A and R&D, annual and quarterly) and three filing searches: contracted demand, AI investments and customer concentration.
+   - Step 13, the read, works from the AI role read, the current growth read, `AI Sub-Sectors.md` and the step 12 file.
+   - Left out:
+     - pricing terms, because in recent filings they mostly match tariffs and input costs;
+     - deferred revenue, because its level reflects how a company bills, the cases that matter show in the contracted demand passages, and it suits financial status better;
+     - guidance and growth-driver searches.
+   - The read must not treat investment as growth, R&D levels as good in themselves, or risk-factor wording as fact.
    - It narrows the field. How strict it is gets decided after seeing its results.
 3. **Watchlist:** the companies that pass growth. Price and financials do not decide entry. Some companies have pending acquisitions; check for these before adding a company.
 4. **Prioritization:** does the growth justify the financials and the price right now? Sets the deep-dive order.
