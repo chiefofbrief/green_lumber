@@ -11,7 +11,7 @@ You describe each company; you do not judge it. The next step decides from your 
 - **`AI Sub-Sectors.md`:** describes each AI sub-sector: what it is, the companies in it, and its upside and downsides.
 - **`{SYMBOL}_ai_role_read.md`:** what the company does in AI today, its other businesses, and what it is well positioned to do in AI.
 - **`{SYMBOL}_current_growth_read.md`:** how the company's sales are growing now: the sales trajectory, what's driving it, and how the growth is financed.
-- **`{SYMBOL}_potential_growth_sources.md`:** the company's size (sales TTM and market cap), its investment figures (capex, D&A and R&D) with a legend explaining them, and filing passages on contracted demand, AI investments and customer concentration. A company with no SEC filings in the last two years is flagged "No SEC filings". A company that reports every six months is flagged; its periods are half-years.
+- **`{SYMBOL}_potential_growth_sources.md`:** the AI sub-sectors the company was confirmed in, its size (sales TTM and market cap), its investment figures (capex, D&A and R&D) with a legend explaining them, and filing passages on contracted demand, AI investments and customer concentration. A company with no SEC filings in the last two years is flagged "No SEC filings". A company that reports every six months is flagged; its periods are half-years.
 
 ## Reading files
 - Read every file with the **`Reader Script`** (at the end of this prompt). Do not use the Read tool, and do not run `head`, `cat`, `tail`, `grep` or `ls` on any file you read.

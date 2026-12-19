@@ -547,7 +547,7 @@ python3 "AI Watchlist 2.0/potential_growth_sources.py"
 
    Each match keeps about 200 characters on either side, widened to whole sentences, and overlapping matches merge into one passage. Passages are listed by filing, in document order, each tagged with the filing, the searches that found it and the matched terms, for example `[10-K, period ended 2025-12-31 | Contracted demand | backlog]`.
 4. **Writes one file per company.** Every amount is in the company's reporting currency, except market cap, and every period is labeled by the month it ends. The file has:
-   - **A header:** the reporting currency and the latest period's end month, and the half-yearly and out-of-date notes where they apply.
+   - **A header:** the company's sub-sectors, the reporting currency and the latest period's end month, and the half-yearly and out-of-date notes where they apply.
    - **A legend:** how every figure in the file is calculated, with its formula, and cautions on reading them.
    - **Size:** sales over the last four quarters (TTM), in the reporting currency, and market cap on the day of the run, in the currency FMP gives (US dollars).
    - **Investment**, in an annual table (the last 5 fiscal years and the TTM) and a quarterly table (the last 8 quarters), each with:

@@ -10,7 +10,7 @@ Usage (from the repository root):
         Only these companies; the batches file is left as it is.
 
 Writes to part3_growth/12_potential_growth_sources/ in the output folder: {SYMBOL}_potential_growth_sources.md,
-with a legend, then 1. Size (sales TTM and market cap), 2. Investment (capex, D&A and R&D, for 5 fiscal years,
+with the company's sub-sectors and a legend, then 1. Size (sales TTM and market cap), 2. Investment (capex, D&A and R&D, for 5 fiscal years,
 TTM and the last 8 quarters), 3. Filing passages.
 Figures come from FMP's income statements, cash flow statements and company profile.
 A company whose latest two periods are more than 120 days apart reports half-yearly: its periods are half-years.
@@ -398,10 +398,10 @@ def filing_section(symbol):
 
 
 
-def build(symbol, name):
+def build(symbol, name, subsectors):
     inc_q = rows_of(get("income-statement", symbol, period="quarter", limit=QUARTERS_SHOWN))
     inc_a = rows_of(get("income-statement", symbol, period="annual", limit=YEARS))
-    head = [f"# {symbol}" + (f": {name}" if name else ""), ""]
+    head = [f"# {symbol}" + (f": {name}" if name else ""), "", f"Sub-sectors: {subsectors or 'none'}", ""]
     if inc_q and inc_a:
         cf_q = rows_of(get("cash-flow-statement", symbol, period="quarter", limit=QUARTERS_SHOWN))
         cf_a = rows_of(get("cash-flow-statement", symbol, period="annual", limit=YEARS))
@@ -448,6 +448,7 @@ def main():
     path = os.path.join(out_dir, "confirmed_ai_companies.csv")
     rows = list(csv.DictReader(open(path, encoding="utf-8", newline=""))) if os.path.exists(path) else []
     names = {r["symbol"]: r["company_name"] for r in rows}
+    subs = {r["symbol"]: r["subsectors"] for r in rows}
     step_dir = os.path.join(out_dir, STEP)
     os.makedirs(step_dir, exist_ok=True)
     if args:
@@ -461,7 +462,7 @@ def main():
     print(f"{len(symbols)} companies")
     for symbol in symbols:
         try:
-            text = build(symbol, names.get(symbol, ""))
+            text = build(symbol, names.get(symbol, ""), subs.get(symbol, ""))
         except Exception as e:
             print(f"{symbol}: FAILED, {type(e).__name__}: {e}")
             continue
