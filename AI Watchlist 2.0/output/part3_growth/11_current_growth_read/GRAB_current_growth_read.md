@@ -1,0 +1,13 @@
+# GRAB: Grab Holdings Limited
+
+## Sales trajectory
+
+Grab's sales are growing at a little over 20% and have edged up over the past year. Trailing-year growth was 21.6% to Sep 2024, 20.2% to Sep 2025 and 22.9% to Sep 2026. Quarterly growth has moved in a band of roughly 17% to 27%: 17.0% in Dec 2024, 18.4% to 23.3% through 2025, then 23.5% in Mar 2026, 21.7% in Jun 2026 and 27.4% in Sep 2026, the fastest quarter in the table. Accelerations alternate between about +5pp and −3pp, so growth is moderately choppy quarter to quarter; the latest +5.6pp jump is a single quarter, but the four latest quarters (average about 23%) run ahead of the four before them (about 20%), so a mild speed-up is visible across several quarters. Against its own history, today's growth is far below the early years: sales grew 43.9% in FY Dec 2021, 112.3% in FY 2022 and 64.6% in FY 2023, then settled at 18.6% in FY 2024 and 20.5% in FY 2025. Sales rose from 675.00M in FY 2021 to 3.97B over the trailing year.
+
+## What's driving it
+
+The 20-F breakdown covers all sales. In FY Dec 2025, Deliveries (53% of sales) grew 21% and contributed about 307M of the 573M increase, Mobility (36%) grew 16%, and Financial Services, still only 10% of sales, grew fastest at 37% after 43% the year before. The FMP version of the same breakdown gives different FY 2023 figures (Deliveries 1,194M against 1,310M, plus an "Enterprise and new initiatives" line), so the FY 2024 segment growth rates depend on which is right. Acquisitions are small next to sales: 100.00M in FY 2025 and a net 26.00M over the trailing year, although the quarterly figures (164M across the four 2025 quarters, −118M in Jun 2026 and 137M in Sep 2026) do not match the annual totals. No easy comparison is involved; year-earlier quarters grew 17% to 23%. Gross margin has risen with sales, from 42% in Mar 2025 to 46% in Sep 2026, which may reflect better pricing, lower incentives or a mix shift toward financial services (an inference). The leap from −59% in FY 2021 to 36% in FY 2023 reflects falling incentives, which Grab nets against revenue (background knowledge), and that also inflated the early growth rates.
+
+## How growth is financed
+
+Grab's free cash flow is positive but thin: 775.00M in FY 2024, 134.00M in FY 2025 and 123.00M over the trailing year. Net cash remains large but has fallen from 5.26B at Dec 2024 to 3.59B at Sep 2026, far more than free cash flow and acquisitions explain, so other uses of cash (such as lending in its financial-services arm, buybacks or new debt, which the figures do not separate) are drawing it down (an inference). The share count rose 5.3% in FY 2025 and 4.9% over the trailing year.
