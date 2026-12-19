@@ -11,13 +11,7 @@ You describe each company; you do not judge it. The next step decides from your 
 - **`AI Sub-Sectors.md`:** describes each AI sub-sector: what it is, the companies in it, and its upside and downsides.
 - **`{SYMBOL}_ai_role_read.md`:** what the company does in AI today, its other businesses, and what it is well positioned to do in AI.
 - **`{SYMBOL}_current_growth_read.md`:** how the company's sales are growing now: the sales trajectory, what's driving it, and how the growth is financed.
-- **`{SYMBOL}_potential_growth_sources.md`:** one file per company, holding:
-  - **Size:** sales over the last four quarters (TTM) and market cap.
-  - **Investment:** capex, D&A and R&D, by fiscal year and by quarter.
-  - **Filing passages:** passages from its latest annual report and 10-Q that matched three searches (contracted demand, AI investments and customer concentration), each tagged with the filing, the search and the terms matched. A company with no SEC filings in the last two years is flagged "No SEC filings".
-  - **Legend:** how every figure is calculated, and cautions on reading them. Use it whenever a figure's meaning is not obvious.
-
-  A company that reports every six months is flagged at the top of its file; its periods are half-years.
+- **`{SYMBOL}_potential_growth_sources.md`:** the company's size (sales TTM and market cap), its investment figures (capex, D&A and R&D) with a legend explaining them, and filing passages on contracted demand, AI investments and customer concentration. A company with no SEC filings in the last two years is flagged "No SEC filings". A company that reports every six months is flagged; its periods are half-years.
 
 ## Reading files
 - Read every file with the **`Reader Script`** (at the end of this prompt). Do not use the Read tool, and do not run `head`, `cat`, `tail`, `grep` or `ls` on any file you read.
@@ -38,18 +32,22 @@ Do the first batch not marked done. If you were given a batch number, do that ba
 Read `AI Sub-Sectors.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
 `python3 - "AI Sub-Sectors.md" <chunk number> <<'PY'`
 
-### 3. Read and write each company, in groups of five
-Take the batch's symbols in order, five at a time. Before each group, review the **Output** and **Common mistakes to avoid** sections. For each symbol in the group:
+### 3. Read and write each company
+For each symbol in the batch, in order:
 1. Read `{SYMBOL}_ai_role_read.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
    `python3 - "AI Watchlist 2.0/output/part2_confirmed_ai_companies/6_ai_role_read/{SYMBOL}_ai_role_read.md" <chunk number> <<'PY'`
 2. Read `{SYMBOL}_current_growth_read.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
    `python3 - "AI Watchlist 2.0/output/part3_growth/11_current_growth_read/{SYMBOL}_current_growth_read.md" <chunk number> <<'PY'`
 3. Read `{SYMBOL}_potential_growth_sources.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
    `python3 - "AI Watchlist 2.0/output/part3_growth/12_potential_growth_sources/{SYMBOL}_potential_growth_sources.md" <chunk number> <<'PY'`
-4. Write **Its AI growth opportunity**, **The growth it's capturing now** and **The growth still ahead**, in that order, as defined in the **Output** section.
+4. Write **Its AI growth opportunity**, **The growth it's capturing now** and **The growth still ahead** as defined in the **Output** section.
 5. Save the read with the Write tool at `AI Watchlist 2.0/output/part3_growth/13_potential_growth_read/{SYMBOL}_potential_growth_read.md`, in the format shown in the **Output** section.
-
-After each group, report your progress: how many companies you have read so far.
+6. Move to the next company. After the fifth and the tenth company, before moving on:
+   1. Report your progress: how many companies you have read so far.
+   2. Read this prompt, `Potential Growth Read Prompt.md`, in full with the **`Reader Script`** (at the end of this prompt), run as:
+      `python3 - "AI Watchlist 2.0/Potential Growth Read Prompt.md" <chunk number> <<'PY'`
+   3. Read `AI Sub-Sectors.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
+      `python3 - "AI Sub-Sectors.md" <chunk number> <<'PY'`
 
 ### 4. Mark the batch done
 After the last company's read is saved, use the Edit tool to make the batch's line in `potential_growth_read_batches.md` end with ` — done`. Change nothing else in the file.
@@ -67,13 +65,13 @@ Each section builds on the one before. The points under each section are things 
 
   ## The growth still ahead
   ```
-- **Its AI growth opportunity** (about 200 words): how much AI growth could reach the company, given the sub-sectors it is in and where it sits in them.
+- **Its AI growth opportunity** (one to three paragraphs, up to 250 words): how much AI growth could reach the company, given the sub-sectors it is in and where it sits in them.
   - Take the growth from the Upside of each of its sub-sectors in `AI Sub-Sectors.md`, with the description above it as context.
   - The growth in a sub-sector does not reach every company in it evenly. Say whether what the company does in AI sits where the Upside says demand is growing.
-- **The growth it's capturing now** (about 200 words): how much of its AI growth opportunity the company is already capturing in its sales.
+- **The growth it's capturing now** (one to three paragraphs, up to 250 words): how much of its AI growth opportunity the company is already capturing in its sales.
   - Work out how much of the growth comes from AI by comparing what drives the growth in the current growth read with the company's AI businesses in the AI role read. Where the AI role read gives figures for the AI business that differ from the company's total growth, explain the difference and say which better reflects the AI business.
   - A company that sits where demand is growing and whose sales are growing fast is likely capturing that growth. A company whose sales are growing slowly may not be capturing it, or the growth may not have reached it yet.
-- **The growth still ahead** (about 300 words): how much of its AI growth opportunity is still ahead of the company, beyond what it is already capturing.
+- **The growth still ahead** (one to three paragraphs, up to 400 words): how much of its AI growth opportunity is still ahead of the company, beyond what it is already capturing.
   - **Size.** The same opportunity adds far more to a small company's growth than to a large one's, so weigh it against the company's sales (Sales TTM). Market cap is useful context alongside it, since it is how investors usually gauge a company's size, but judge the effect on growth against sales. The more of the business its AI role is, the more of the company's own growth depends on it.
   - **Whether today's growth can last.** Use what the current growth read shows about what drives the growth and how it is paid for. If it notes margins far above history, part of the growth may be temporary. If the growth is paid for with debt or new shares, it depends on that funding continuing. Where the filing passages show that a few customers account for a large share of sales, say how much of the growth depends on them.
   - **Growth already locked in.** Where the filing passages give backlog, remaining performance obligations, multiyear agreements or customer deposits, say how much it is relative to sales and, where stated, how much converts within a year and whether it can be cancelled or delayed.
