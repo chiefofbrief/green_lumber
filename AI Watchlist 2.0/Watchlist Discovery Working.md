@@ -53,6 +53,18 @@ There are 329 confirmed AI companies, so growth has to do most of the narrowing.
 4. **Prioritization:** does the growth justify the financials and the price right now? Sets the deep-dive order.
 5. **Deep dive:** the full analysis.
 
+## Potential growth judge, step 15 (in design)
+Agreed so far:
+- **Structure:** like Part 2. Step 14 (script, built and tested) checks every potential growth read and writes judge batches of 30. Step 15 is the judge (prompt). Step 16 (script) writes the kept list; its name and output file still need a name that fits the tier frame.
+- **Tiers:** the screen; a meaningful AI role; high growth potential. Step 15 decides the third. Whether it is called a watchlist, and how valuation and financial status come in after it, is not decided.
+- **Objective:** decide which confirmed AI companies have high potential for sales growth from AI. Keep those and drop the rest. The kept companies form the next tier.
+- **Question:** does the company have high potential for sales growth from AI?
+- **Input:** the potential growth read only.
+- **Not judged:** valuation and financial status.
+- **Strictness:** not eliminating companies for the sake of it, and not keeping everything. How strict it is gets decided after seeing its results.
+
+Next: the criteria, starting with what "high" means. One option to consider: relative to the company's size, as the AI role judge defined "meaningful" as large enough to matter to the company as a whole.
+
 ## To do: deep dive search changes (agreed, not yet made)
 Also in `AI Deep Dive/Deep Dive Working.md`. Do these after the watchlist work is finished.
 From what this session's AI Role tests showed. The searches are in `AI Data Extraction Prompt.md`.
