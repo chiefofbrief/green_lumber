@@ -1,6 +1,6 @@
 # AI Watchlist 2.0
 
-Builds the list of confirmed AI companies from every stock on US exchanges, then narrows it by growth, in three parts. Part 3 is being built: current growth is done; potential growth has its sources step, and its read is next.
+Builds the list of confirmed AI companies from every stock on US exchanges, then narrows it by growth, in three parts. Part 3 is being built: current growth is done; potential growth has its sources step and its read, and its judge is next.
 
 ## Map
 
@@ -22,17 +22,18 @@ Builds the list of confirmed AI companies from every stock on US exchanges, then
 
 Current growth gathers each company's sales, margin, acquisition and financing figures, and the model writes an account of how its sales are growing now.
 
-Potential growth gathers each company's size, investment figures and filing passages on committed demand, investments and customer concentration, for the potential growth read, which narrows the list. The read is not yet built.
+Potential growth gathers each company's size, investment figures and filing passages on committed demand, investments and customer concentration. From these, and from the AI role and current growth reads, the model writes an account of how much sales growth each company has ahead of it from AI. A judge, not yet built, will narrow the list from those accounts.
 
 10. Current growth sources (script)
 11. Current growth read (prompt, one session per batch)
 12. Potential growth sources (script)
+13. Potential growth read (prompt, one session per batch)
 
 ## Running it
 - Run the steps in order. Each step's How to run says when it can start.
 - Run scripts from the repository root, as `python3 "AI Watchlist 2.0/{script}"`. Steps 1, 5, 10 and 12 need the `FMP_API_KEY` environment variable.
 - For prompt steps, give the prompt file to the model. It also runs its commands from the repository root.
-- `AI Sub-Sectors.md`, at the repository root, is read by steps 3, 6 and 8.
+- `AI Sub-Sectors.md`, at the repository root, is read by steps 3, 6, 8 and 13.
 - Everything is written to `AI Watchlist 2.0/output/`. Every script takes `--out DIR` to write somewhere else.
 - **Before a full rerun, move or delete the old `output/` folder.** Steps 7 and 9 can't tell an old run's files from new ones.
 
@@ -54,6 +55,7 @@ Potential growth gathers each company's size, investment figures and filing pass
   - `10_current_growth_sources/`
   - `11_current_growth_read/`
   - `12_potential_growth_sources/`
+  - `13_potential_growth_read/`
 
 Each step's Output section lists its files.
 
@@ -417,7 +419,7 @@ Narrows the confirmed AI companies by growth.
 
 Current growth gathers each company's sales, margin, acquisition and financing figures, and the model writes an account of how its sales are growing now.
 
-Potential growth gathers each company's size, investment figures and filing passages on committed demand, investments and customer concentration, for the potential growth read, which narrows the list. The read is not yet built.
+Potential growth gathers each company's size, investment figures and filing passages on committed demand, investments and customer concentration. From these, and from the AI role and current growth reads, the model writes an account of how much sales growth each company has ahead of it from AI. A judge, not yet built, will narrow the list from those accounts.
 
 ### Step 10: Current growth sources
 
@@ -579,3 +581,42 @@ In `output/part3_growth/12_potential_growth_sources/`:
 - `potential_growth_read_batches.md`: the read batches (see What it does).
 
 It prints each company as written, or FAILED with the reason.
+
+### Step 13: Potential growth read
+
+#### What it's for
+For each confirmed AI company, the model writes an account of how much sales growth it has ahead of it from AI: its AI growth opportunity, how much of it the company is already capturing, and how much is still ahead. It describes; it doesn't judge. The judge that follows decides from it which companies have high growth potential.
+
+#### How to run
+Give `Potential Growth Read Prompt.md` to the model. It does the first batch in `potential_growth_read_batches.md` not marked done, then marks it done.
+- Repeat, one session per batch, until every batch is marked done.
+- To run batches in parallel, give each session its own batch number, for example "Do batch 3." Sessions left to choose would all pick the same first unmarked batch.
+- Run it after steps 11 and 12.
+
+#### What it does
+1. Reads `potential_growth_read_batches.md` to find its batch.
+2. Reads `AI Sub-Sectors.md` in full.
+3. For each company in the batch, in order: reads its AI role read, its current growth read and its `{SYMBOL}_potential_growth_sources.md` in full, then writes and saves its read before moving on. The read answers this question: *"How much sales growth does the company have ahead of it from AI?"*
+
+   It answers in three parts:
+   - **Its AI growth opportunity:** how much AI growth could reach the company, given the sub-sectors it is in and where it sits in them.
+   - **The growth it's capturing now:** how much of that opportunity it is already capturing in its sales, separating AI growth from total growth.
+   - **The growth still ahead:** how much is still ahead, weighing the company's size, whether today's growth can last, growth already locked in, and what it is building.
+4. After the fifth and tenth companies, rereads the prompt and `AI Sub-Sectors.md` in full, so the later companies are read with the same care.
+5. Marks the batch done.
+
+Points from the model's own knowledge are labeled "(background knowledge)".
+
+#### Known limitations
+- It works from the two earlier reads, not their sources, so anything they miss or get wrong carries into it.
+- Anything this read misses or gets wrong carries forward to the judge.
+- Not yet tested: the batch size (15), the word limits and the rereads after the fifth and tenth companies.
+
+#### Output
+In `output/part3_growth/13_potential_growth_read/`:
+- `{SYMBOL}_potential_growth_read.md`: one per company, starting `# SYMBOL: Company Name`, with three sections:
+  - Its AI growth opportunity (up to 250 words);
+  - The growth it's capturing now (up to 250 words);
+  - The growth still ahead (up to 400 words).
+
+The model's reply gives the batch number out of the total, the companies read, and the next batch.
