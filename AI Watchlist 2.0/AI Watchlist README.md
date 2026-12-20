@@ -38,7 +38,7 @@ Potential growth gathers each company's size, investment figures and filing pass
 - For prompt steps, give the prompt file to the model. It also runs its commands from the repository root.
 - `AI Sub-Sectors.md`, at the repository root, is read by steps 3, 6, 8 and 13.
 - Everything is written to `AI Watchlist 2.0/output/`. Every script takes `--out DIR` to write somewhere else.
-- **Before a full rerun, move or delete the old `output/` folder.** Steps 7 and 9 can't tell an old run's files from new ones.
+- **Before a full rerun, move or delete the old `output/` folder.** Some steps can't tell an old run's files from new ones.
 
 ## Output layout
 - **At the top of `output/`:** the four lists.
