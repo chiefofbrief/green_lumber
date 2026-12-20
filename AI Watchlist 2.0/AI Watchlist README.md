@@ -1,6 +1,6 @@
 # AI Watchlist 2.0
 
-Builds the list of confirmed AI companies from every stock on US exchanges, then narrows it by growth, in three parts. Part 3 is being built: current growth is done; potential growth has its sources step, its read and its judge, and the script that writes the kept list is next.
+Builds the list of confirmed AI companies from every stock on US exchanges, then narrows it by growth, in three parts. All three parts are built; steps 13 to 16 are the next to run.
 
 ## Map
 
@@ -18,7 +18,7 @@ Builds the list of confirmed AI companies from every stock on US exchanges, then
 8. AI role judge (prompt, one session per batch)
 9. Confirmed AI companies (script) → `confirmed_ai_companies.csv`
 
-**Part 3: Growth.** Narrows the confirmed AI companies by growth.
+**Part 3: Growth.** Narrows the confirmed AI companies by growth. The kept companies are the high growth potential AI companies.
 
 Current growth gathers each company's sales, margin, acquisition and financing figures, and the model writes an account of how its sales are growing now.
 
@@ -30,6 +30,7 @@ Potential growth gathers each company's size, investment figures and filing pass
 13. Potential growth read (prompt, one session per batch)
 14. Potential growth judge batches (script)
 15. Potential growth judge (prompt, one session per batch)
+16. High growth potential AI companies (script) → `high_growth_potential_ai_companies.csv`
 
 ## Running it
 - Run the steps in order. Each step's How to run says when it can start.
@@ -40,10 +41,11 @@ Potential growth gathers each company's size, investment figures and filing pass
 - **Before a full rerun, move or delete the old `output/` folder.** Steps 7 and 9 can't tell an old run's files from new ones.
 
 ## Output layout
-- **At the top of `output/`:** the three lists.
+- **At the top of `output/`:** the four lists.
   - `ai_market_screen.csv`
   - `potential_ai_companies.csv`
   - `confirmed_ai_companies.csv`
+  - `high_growth_potential_ai_companies.csv`
 - **`part1_potential_ai_companies/`**
   - `2_keyword_match/`
   - `3_description_pass/`
@@ -60,6 +62,7 @@ Potential growth gathers each company's size, investment figures and filing pass
   - `13_potential_growth_read/`
   - `14_potential_growth_judge_batches/`
   - `15_potential_growth_judge/`
+  - `16_high_growth_potential_ai_companies/`
 
 Each step's Output section lists its files.
 
@@ -419,7 +422,7 @@ It prints the number judged, kept and dropped, and how many were kept with no su
 
 ## Part 3: Growth
 
-Narrows the confirmed AI companies by growth.
+Narrows the confirmed AI companies by growth. The kept companies are the high growth potential AI companies.
 
 Current growth gathers each company's sales, margin, acquisition and financing figures, and the model writes an account of how its sales are growing now.
 
@@ -696,3 +699,40 @@ In `output/part3_growth/15_potential_growth_judge/`:
   - `Reason:` three to five sentences.
 
 The model's reply gives the batch number out of the total, the number judged, kept and dropped, and the next batch.
+
+### Step 16: High growth potential AI companies
+
+#### What it's for
+Checks every potential growth judgment and writes the high growth potential AI companies: the kept list, which is the next tier.
+
+#### How to run
+```bash
+python3 "AI Watchlist 2.0/high_growth_potential_ai_companies.py"
+```
+- Run it once every batch in `potential_growth_judge_batches.md` is marked done. It reads `confirmed_ai_companies.csv` and the judge files.
+
+#### What it does
+1. Checks every company's judge file (see Checks).
+2. Writes the kept companies, with the columns of `confirmed_ai_companies.csv`.
+3. Writes every judgment into one file, for reference.
+
+#### Checks
+It stops, listing every problem, and writes nothing if any company's judge file:
+- is missing;
+- doesn't start with `# SYMBOL:`;
+- has a Decision or Reason line missing or empty;
+- has a Decision other than keep or drop.
+
+#### API calls
+None.
+
+#### Known limitations
+- It checks each judgment's form, not its quality.
+- It can't tell a judgment from an earlier run from a new one, so a full rerun must start with an empty `output/` folder.
+- A reason written on the line below `Reason:` rather than on the same line is reported as empty, and the run stops.
+
+#### Output
+- `high_growth_potential_ai_companies.csv`, at the top of `output/`: one row per kept company, with the columns of `confirmed_ai_companies.csv`: `symbol`, `company_name`, `industry`, `description`, `subsectors`.
+- `potential_growth_judged_all.md`, in `output/part3_growth/16_high_growth_potential_ai_companies/`: every company's judge file (heading, Decision, Reason), in industry order. For reference only.
+
+It prints the number judged, kept and dropped.
