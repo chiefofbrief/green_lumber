@@ -35,3 +35,6 @@ For each symbol in the batch, in order:
 2. Decide the **Decision**, and write the **Reason**, as defined in the **Output** section.
 3. Save the file with the Write tool at `AI Watchlist 2.0/output/part3_growth/15_potential_growth_judge/{SYMBOL}_potential_growth_judge.md`, in the format shown in the **Output** section.
 4. Move to the next company.
+
+### 3. Mark the batch done
+After the last company's file is saved, use the Edit tool to make the batch's line in `potential_growth_judge_batches.md` end with ` — done`. Change nothing else in the file.
