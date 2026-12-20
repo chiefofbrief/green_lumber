@@ -53,3 +53,8 @@ After the last company's file is saved, use the Edit tool to make the batch's li
   - **Growth that may not last.** Where the read shows that part of today's growth may be temporary, count only what can last toward the growth still ahead.
 - **Reason:** three to five sentences: why the AI growth still ahead of the company is or is not large enough to drastically increase its total sales, citing the facts from the read that decided it.
 - **In your reply:** the batch number out of the total, the number of companies judged, kept and dropped, and the next batch.
+
+## Common mistakes to avoid
+- **Judging a company against the others in its batch.** The batch is sorted by industry, so similar companies come one after another. Judge each one against the question alone, not against the companies before it.
+- **Judging the company's valuation or financial status.** Later steps do that.
+- **Judging the later companies less carefully than the early ones.**
