@@ -51,3 +51,4 @@ After the last company's file is saved, use the Edit tool to make the batch's li
   - **Size.** Judge the growth the company could add to its sales, not the company's size. A small company clears the bar more easily, but being small is not enough, and a large company is not excluded for being large.
   - **Growth already showing.** Fast growth today is strong evidence that the company can capture its opportunity, but the bar is the growth still ahead. Fast growth now with little still ahead does not clear it, and little showing yet does not rule a company out if the growth still ahead is large.
   - **Growth that may not last.** Where the read shows that part of today's growth may be temporary, count only what can last toward the growth still ahead.
+- **Reason:** three to five sentences: why the AI growth still ahead of the company is or is not large enough to drastically increase its total sales, citing the facts from the read that decided it.
