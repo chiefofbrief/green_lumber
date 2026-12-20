@@ -19,3 +19,11 @@ Each potential growth read describes a company without judging it: its AI growth
 - Start at chunk 1 and continue in sequence through the last chunk, the one marked "end of file". Each chunk's header says which chunk it is and how many there are in total.
 - Run one chunk per command, and wait for each chunk's output before running the next. Do not loop or run several chunks together.
 - Never assume a chunk's contents or skip ahead.
+
+## Steps
+
+### 1. Find the batch
+Read `potential_growth_judge_batches.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
+`python3 - "AI Watchlist 2.0/output/part3_growth/14_potential_growth_judge_batches/potential_growth_judge_batches.md" <chunk number> <<'PY'`
+
+Do the first batch not marked done. If you were given a batch number, do that batch instead. Note the batch's symbols and the total number of batches. If you were not given a number and every batch is marked done, say so and stop.
