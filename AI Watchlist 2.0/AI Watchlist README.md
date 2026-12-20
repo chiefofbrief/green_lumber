@@ -658,3 +658,39 @@ In `output/part3_growth/14_potential_growth_judge_batches/`:
 - `potential_growth_reads_all.md`: every read, in industry order. For reference only; no later step uses it.
 
 It prints the number of reads checked and the number of batches.
+
+### Step 15: Potential growth judge
+
+#### What it's for
+For each confirmed AI company, the model decides from its potential growth read whether it has high potential for sales growth from AI. The companies it keeps form the next tier. It doesn't judge valuation or financial status; later steps do.
+
+#### How to run
+Give `Potential Growth Judge Prompt.md` to the model. It does the first batch in `potential_growth_judge_batches.md` not marked done, then marks it done.
+- Repeat, one session per batch, until every batch is marked done.
+- To run batches in parallel, give each session its own batch number, for example "Do batch 3." Sessions left to choose would all pick the same first unmarked batch.
+- Run it after step 14.
+
+#### What it does
+1. Reads `potential_growth_judge_batches.md` to find its batch.
+2. For each company in the batch, in order: reads its `{SYMBOL}_potential_growth_read.md` in full, then decides and saves its judgment before moving on. Each judgment answers this question: *"Does the company have high potential for sales growth from AI?"* High means the AI growth still ahead of the company is large enough to drastically increase its total sales.
+
+   In deciding, it:
+   - judges the growth the company could add to its sales, not the company's size;
+   - treats fast growth today as evidence the company can capture its opportunity, but decides on the growth still ahead;
+   - counts only the part of today's growth that can last.
+3. Marks the batch done.
+
+It judges from the read alone. Points the read marks "(background knowledge)" keep the label.
+
+#### Known limitations
+- It judges from the read only, so it inherits any gaps in the read. A company whose read is too thin to show high potential is dropped.
+- "Drastically" is left to the model, with no number. How strict the judge is will be checked against its results.
+- Each batch holds up to 30 companies from the same industries, so the judge could compare them with each other, or judge the later ones less carefully.
+
+#### Output
+In `output/part3_growth/15_potential_growth_judge/`:
+- `{SYMBOL}_potential_growth_judge.md`: one per company, starting `# SYMBOL: Company Name`, then two lines:
+  - `Decision:` keep or drop;
+  - `Reason:` three to five sentences.
+
+The model's reply gives the batch number out of the total, the number judged, kept and dropped, and the next batch.
