@@ -65,8 +65,11 @@ Agreed so far:
 - **High (verbatim):** High means the AI growth still ahead of the company is large enough to drastically increase its total sales.
   - No numbers, and no wording about the company's size: total sales brings size in already, and naming it could tilt the judge toward small companies.
   - Edge cases, such as AI leading modest growth or a fast AI segment inside a large group, go in the criteria or Common mistakes, and only if a test shows they're needed.
+- **Batch size:** 30. Drift risk is low (a batch of reads is about 32K tokens). The larger risk is judging each company against the others in its batch, since batches are sorted by industry; it goes in Common mistakes. The step 15 test checks a full batch of 30, first ten against last ten.
+- **Potential:** not defined in the prompt. The reads already keep to the evidence (checked in the step 13 test), and a definition of how certain the growth must be would push the judge toward keeping more.
+- **Guidance to place as the prompt is written:** size (judge the growth a company would add, not its size); growth already showing against growth still ahead; growth that may not last; thin reads; the line with financial status.
 
-Next: the rest of the criteria, starting with how certain the potential has to be.
+The prompt is being written in `Potential Growth Judge Prompt.md`, one approved piece at a time.
 
 ## To do: deep dive search changes (agreed, not yet made)
 Also in `AI Deep Dive/Deep Dive Working.md`. Do these after the watchlist work is finished.
