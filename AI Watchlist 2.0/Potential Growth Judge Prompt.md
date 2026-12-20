@@ -60,7 +60,8 @@ After the last company's file is saved, use the Edit tool to make the batch's li
 - **Judging the later companies less carefully than the early ones.**
 
 ## Rules
-- Judge each company from its read. Where you use a point the read marks "(background knowledge)", keep the marking in the reason.
+- Judge each company from its read. Take the read's account of its sub-sectors and where their demand is growing as given: it reflects our view of the AI landscape, so do not replace it with your own.
+- Where you use a point the read marks "(background knowledge)", keep the marking in the reason.
 - Use only the files this prompt names. Do not look anything up.
 - If your context has been compacted, reread this prompt, `AI Watchlist 2.0/Potential Growth Judge Prompt.md`, in full, then every document it tells you to read, before doing anything else.
 - Never alter the read files. Write only the judge files and the done mark in `potential_growth_judge_batches.md`.
