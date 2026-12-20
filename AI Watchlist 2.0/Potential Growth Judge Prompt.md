@@ -58,3 +58,39 @@ After the last company's file is saved, use the Edit tool to make the batch's li
 - **Judging a company against the others in its batch.** The batch is sorted by industry, so similar companies come one after another. Judge each one against the question alone, not against the companies before it.
 - **Judging the company's valuation or financial status.** Later steps do that.
 - **Judging the later companies less carefully than the early ones.**
+
+## Rules
+- Judge each company from its read. Where you use a point the read marks "(background knowledge)", keep the marking in the reason.
+- Use only the files this prompt names. Do not look anything up.
+- If your context has been compacted, reread this prompt, `AI Watchlist 2.0/Potential Growth Judge Prompt.md`, in full, then every document it tells you to read, before doing anything else.
+- Never alter the read files. Write only the judge files and the done mark in `potential_growth_judge_batches.md`.
+- Run every command from the repository root.
+
+## Reader Script
+```bash
+python3 - "<path>" <chunk number> <<'PY'
+import sys
+
+path, n = sys.argv[1], int(sys.argv[2])
+LIMIT = 20000
+lines = open(path, encoding="utf-8", errors="ignore").read().split("\n")
+chunks, cur, size = [], [], 0
+for i, line in enumerate(lines, 1):
+    s = f"{i}: {line}"
+    if cur and size + len(s) + 1 > LIMIT:
+        chunks.append(cur)
+        cur, size = [], 0
+    cur.append(s)
+    size += len(s) + 1
+if cur:
+    chunks.append(cur)
+total = len(chunks)
+if n < 1 or n > total:
+    print(f"No chunk {n}. This file has {total} chunks.")
+    sys.exit()
+print(f"=== chunk {n} of {total} ===")
+print("\n".join(chunks[n - 1]))
+if n == total:
+    print("=== end of file ===")
+PY
+```
