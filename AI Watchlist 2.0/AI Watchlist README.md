@@ -1,6 +1,6 @@
 # AI Watchlist 2.0
 
-Builds the list of confirmed AI companies from every stock on US exchanges, then narrows it by growth, in three parts. Part 3 is being built: current growth is done; potential growth has its sources step and its read, and its judge is next.
+Builds the list of confirmed AI companies from every stock on US exchanges, then narrows it by growth, in three parts. Part 3 is being built: current growth is done; potential growth has its sources step, its read and its judge, and the script that writes the kept list is next.
 
 ## Map
 
@@ -22,13 +22,14 @@ Builds the list of confirmed AI companies from every stock on US exchanges, then
 
 Current growth gathers each company's sales, margin, acquisition and financing figures, and the model writes an account of how its sales are growing now.
 
-Potential growth gathers each company's size, investment figures and filing passages on committed demand, investments and customer concentration. From these, and from the AI role and current growth reads, the model writes an account of how much sales growth each company has ahead of it from AI. A judge, not yet built, will narrow the list from those accounts.
+Potential growth gathers each company's size, investment figures and filing passages on committed demand, investments and customer concentration. From these, and from the AI role and current growth reads, the model writes an account of how much sales growth each company has ahead of it from AI. A judge then keeps the companies with high potential for sales growth from AI.
 
 10. Current growth sources (script)
 11. Current growth read (prompt, one session per batch)
 12. Potential growth sources (script)
 13. Potential growth read (prompt, one session per batch)
 14. Potential growth judge batches (script)
+15. Potential growth judge (prompt, one session per batch)
 
 ## Running it
 - Run the steps in order. Each step's How to run says when it can start.
@@ -58,6 +59,7 @@ Potential growth gathers each company's size, investment figures and filing pass
   - `12_potential_growth_sources/`
   - `13_potential_growth_read/`
   - `14_potential_growth_judge_batches/`
+  - `15_potential_growth_judge/`
 
 Each step's Output section lists its files.
 
@@ -421,7 +423,7 @@ Narrows the confirmed AI companies by growth.
 
 Current growth gathers each company's sales, margin, acquisition and financing figures, and the model writes an account of how its sales are growing now.
 
-Potential growth gathers each company's size, investment figures and filing passages on committed demand, investments and customer concentration. From these, and from the AI role and current growth reads, the model writes an account of how much sales growth each company has ahead of it from AI. A judge, not yet built, will narrow the list from those accounts.
+Potential growth gathers each company's size, investment figures and filing passages on committed demand, investments and customer concentration. From these, and from the AI role and current growth reads, the model writes an account of how much sales growth each company has ahead of it from AI. A judge then keeps the companies with high potential for sales growth from AI.
 
 ### Step 10: Current growth sources
 
