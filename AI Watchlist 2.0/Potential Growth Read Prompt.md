@@ -7,7 +7,7 @@ The read answers it in three parts: its AI growth opportunity (the growth its su
 You describe each company; you do not judge it. The next step decides from your read whether each company has high growth potential, so the read must be accurate, complete and grounded in evidence.
 
 ## Inputs
-- **`potential_growth_read_batches.md`:** the companies to read, one line per batch of up to 15, e.g. `Batch 7: ANET, CSCO, ...`. A finished batch ends with ` — done`. Do the first batch not marked done. If you were given a batch number, do that batch instead, even if it is marked done.
+- **`potential_growth_read_batches.md`:** the companies to read, one line per batch of up to 10, e.g. `Batch 7: ANET, CSCO, ...`. A finished batch ends with ` — done`. Do the first batch not marked done. If you were given a batch number, do that batch instead, even if it is marked done.
 - **`AI Sub-Sectors.md`:** describes each AI sub-sector: what it is, the companies in it, and its upside and downsides.
 - **`{SYMBOL}_ai_role_read.md`:** what the company does in AI today, its other businesses, and what it is well positioned to do in AI.
 - **`{SYMBOL}_current_growth_read.md`:** how the company's sales are growing now: the sales trajectory, what's driving it, and how the growth is financed.

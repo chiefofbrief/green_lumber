@@ -128,7 +128,7 @@ DELAY = 0.25          # seconds between FMP requests
 RETRIES = 3
 YEARS = 5             # fiscal years shown
 QUARTERS_SHOWN = 8    # quarters in each quarterly table
-BATCH_SIZE = 15       # companies per potential growth read session
+BATCH_SIZE = 10       # companies per potential growth read session
 STALE = 456           # days (15 months); a latest fiscal year ending longer before the latest quarter is out of date
 
 LEGEND = """## Legend
