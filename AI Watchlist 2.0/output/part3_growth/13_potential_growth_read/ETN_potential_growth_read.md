@@ -1,0 +1,23 @@
+# ETN: Eaton Corporation plc
+
+## Its AI growth opportunity
+
+Eaton is in Electrical equipment and Cooling. In Electrical equipment, the Upside is that demand grows with the number of data centers built and the power per rack: every site needs equipment to connect to the grid and distribute power inside, equipment is ordered well ahead of construction, long lead times keep it scarce, and 800 V DC designs could add newer power conversion equipment. Eaton sits across most of that list. Its Electrical segments sell switchgear, circuit protection, power distribution and assemblies, UPS and power quality, and utility distribution, with data centers named among their principal markets, and it has added modular power enclosures (Fibrebond), standardized power modules (a 49% stake in NordicEPOD) and solid-state transformer technology (Resilient) aimed at future data center uses (AI role read, 10-K). In September 2026 it agreed to buy COL Group, a medium-voltage switchgear and modular power maker. The shift to 800 V DC could reduce demand for its UPS and AC distribution, but Resilient gives it a route into the DC conversion equipment that would replace them; from background knowledge, Eaton works with Nvidia on 800 V DC architecture (AI role read).
+
+In Cooling, the Upside is that liquid cooling grows as accelerators get denser. Eaton bought Boyd Thermal on March 12, 2026, which the 10-K says adds "critical liquid cooling technology, enabling the Company to serve hyperscale and colocation customers from the chip to the grid." That places it where cooling demand grows fastest, though Boyd also serves aerospace and other markets.
+
+## The growth it's capturing now
+
+Eaton is capturing this growth now, both organically and through acquisitions. TTM sales grew 20.1% to $31.98B to Sep 2026, with quarterly growth rising for seven quarters to +28.0%. Electrical Americas grew 22% in the Sep 2026 quarter, all organic, "due to strength in data center, machine OEM, and commercial & institutional end-markets." Electrical Global grew 58%, of which 27% was organic and 31% from the Boyd acquisition, with "particular strength in data center." The 10-K credits "strength in data center end-markets" for 2025 organic growth in both segments.
+
+Data center revenue is not broken out, so the AI share cannot be measured, but data centers are named first in every segment explanation, so they are the main driver of Electrical growth (inference). Aerospace (+11%) and Mobility, about a quarter of sales, add little AI growth. Acquired revenue counts: Boyd adds liquid cooling sales directly tied to the opportunity, and the organic rates show the underlying demand. Gross margin fell from 38–39% to 33–36% in 2026, so growth is volume, not price; the acquired businesses may carry lower margins (current growth read).
+
+## The growth still ahead
+
+Eaton is large ($31.98B of TTM sales, $130.28B market cap), but its Electrical segments, about three quarters of sales, are where data center demand lands, so AI growth moves a large share of the company. Orders show more ahead than sales do: Electrical Americas organic orders rose 39% and Electrical Global 51% over the trailing twelve months, with book-to-bill of 1.3 and 1.1. News reports data center equipment orders more than doubling over 12 months (AI role read).
+
+A good deal is locked in. Total backlog was $26.2B at Sep 30, 2026, up from $19.8B at year-end 2025, about 82% of TTM sales, with 72% targeted for delivery within twelve months (about $18.9B, worked from those figures). Electrical Americas backlog rose 33% organically to $16.0B, and Electrical Global backlog rose 121% to $4.38B, 77% organically. Backlog counts only orders "to which customers are firmly committed"; the filings do not say whether these can be cancelled. Deferred revenue, including customer deposits, rose from $618M at end-2024 to $1.20B.
+
+The growth does not depend on a few customers (none above 10% of sales) or on unusual margins. The acquisitions were financed with debt: net debt rose from $7.74B in Dec 2024 to $20.10B in Sep 2026, with $9.87B of new borrowing in 2026, while free cash flow of $3.79B covers organic growth. Further acquired growth such as COL Group depends on continued borrowing capacity.
+
+Eaton is building capacity. It plans to "increase capital expenditures over the next several years to expand production capacity," with about $1.15B in 2026, up from $919M in 2025 and $757M in 2023. Electrical Global capex more than doubled in the Sep 2026 quarter ($109M against $44M). Capex/D&A has fallen to 0.6x only because Boyd's intangible amortization lifted D&A, so capex at 3.5% of sales is the cleaner measure, and it is rising. R&D rose to $879M TTM, steady at 2.7% of sales.

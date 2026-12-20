@@ -1,0 +1,21 @@
+# EXLS: ExlService Holdings, Inc.
+
+## Its AI growth opportunity
+
+EXL is in Data, on both sides the sub-sector describes. The Data Upside says demand for task-specific data grows with agent adoption, that messy enterprise data creates demand for vendors that clean and structure it, and that holders of hard-to-replicate domain data can build models and applications on it. EXL makes enterprise data agent-ready through EXLData.AI, working with Databricks, Snowflake and AWS, which is the "make data usable" role where the Upside says usable data is what is scarce. It also holds proprietary insurance and clinical data from running clients' claims, payment integrity and servicing work, and has built an Insurance LLM, Xtrakto.AI and PayMentor on it. Its contracts seek rights to anonymized client data and to reuse the models it builds. Accumulated judgment about how claims and payments are handled is the kind of domain data the Upside calls hard to reproduce.
+
+The iMerit acquisition (July 2026) adds model training, evaluation and reinforcement learning work for foundation model builders, close to the Data section's companies that build data deliberately for the labs. Overall, what EXL does sits where the Data Upside says demand is growing. Two parts of the Data downsides bear on it directly: models getting better at messy data would reduce the need for cleanup services, and AI-native entrants could compete on price. Its digital operations business also faces AI replacing the human-run services it sells, which the 10-K names as a risk.
+
+## The growth it's capturing now
+
+EXL is capturing a growing share of the opportunity. Its data and AI-led revenue grew +18% in 2025 to $1.16B (55% of revenue), +31% in the first nine months of 2026 and +36% in the Sep 2026 quarter, to $407M or 64% of revenue, supplying more than all of the quarter's $104M increase in total revenue. Digital operations fell 2%. Total trailing-year growth was +15.6%, with the latest quarter at +19.7%.
+
+The total growth rate understates the AI business, because the shrinking operations business pulls it down; the data and AI-led figure better reflects it. Two cautions apply. "Data and AI-led" is EXL's own broad label and includes integrated operations such as payment integrity, so not all of it is AI in the narrow sense. Part of the latest quarter's step-up came with the iMerit acquisition, which closed July 31, 2026, so two months of iMerit revenue are in the quarter; acquired revenue counts, but the organic rate is somewhat lower. Gross margin has held at 37–39%, so the growth is not from pricing.
+
+## The growth still ahead
+
+At $2.34B of TTM sales (market cap $6.72B), EXL is mid-sized, and data and AI-led work is already about two-thirds of revenue in the latest quarter, so its own growth depends heavily on AI. Management raised 2026 guidance each quarter, most recently to $2.43–2.44B of revenue (per Seeking Alpha), which is the company's outlook rather than contracted demand. The filings do not disclose remaining performance obligations or backlog, so the inputs give no measure of locked-in growth; that is missing information.
+
+Today's growth looks sustainable in how it is paid for and in whom it depends on. No customer exceeded 10% of revenue in 2025 or 2026, though the 10-K says losing any top-ten client could be material. Free cash flow of $271M covered the iMerit purchase, and borrowing (net debt up from $33M to $283M) funded buybacks that cut the share count 5.7%. Margins are stable, not inflated. The main drag on how much AI growth reaches the total is that AI is also substituting for its operations revenue, which fell 2% in 2026; how fast that business shrinks will partly offset the AI gains.
+
+EXL is building mainly through acquisitions and people rather than physical capacity, which fits a services company. It bought iMerit ($170M base consideration) and Aimpoint Digital, a data and AI consultancy (November 2026), became an OpenAI Select Partner, and increased spending on digital and generative AI capabilities by $7.9M in the first nine months of 2026. Capex is modest at about 2.3% of sales, guided at $58–62M for 2026, up from $50–55M at the start of the year. The 10-K notes that a shortage of AI and data talent could limit its ability to deliver, which is the relevant capacity constraint for it.

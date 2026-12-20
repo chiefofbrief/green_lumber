@@ -1,0 +1,23 @@
+# ON: ON Semiconductor Corporation
+
+## Its AI growth opportunity
+
+onsemi is in the Electrical equipment sub-sector, as a maker of power conversion chips. Demand there grows with the number of data centers built and with the power per rack, which is rising as accelerators are packed more densely, so each rack needs more equipment. The sub-sector names the power chips in rectifiers, solid-state transformers and in-rack DC-DC converters as part of the newer 800 V DC designs, which add demand if they reach scale, though when is unclear.
+
+onsemi sits squarely where that demand is growing per rack. Its silicon carbide switches serve the high-voltage stages of rack power supplies, and its multi-phase controllers and DC-DC converters serve the last step to the processor; the 10-Q describes a portfolio covering "the complete power tree from the grid to the core." It also targets solid-state transformers and 800 V designs, and has added SiC JFET technology for AI power supply units and Vcore power technology from Aura Semiconductor (October 2025). Because its content scales with power per rack rather than only with the number of sites, rising rack density is a direct tailwind. The rest of the company, automotive (51% of 2025 revenue) and industrial (28%), is outside this opportunity, and its image sensors give only a smaller role in robots.
+
+## The growth it's capturing now
+
+onsemi is capturing the AI opportunity fast in its AI line, but it is still a small part of the company. AI data center revenue was $180.2M in the quarter to Oct 2026, up from $65.6M a year earlier (about 175%), and $413.2M over nine months, about 9% of the $4.84B nine-month total. Company sales grew just 2.9% TTM to $6.37B and 11.1% in the latest quarter, after falling 15.3% in FY2025 and 14.2% in FY2024.
+
+The two figures differ because AI is small against automotive and industrial, which are recovering from a downturn. In the Oct 2026 quarter, AI data center added about $115M of the $171.4M revenue increase (worked out as $180.2M less $65.6M), roughly two thirds, while automotive fell as onsemi moved supply to industrial and AI customers. So the AI line's own growth, not the company total, better reflects the AI business; the total is dominated by the auto cycle and an easy comparison against quarters that fell 12–22%. Gross margin recovering to 41% from 33% in FY2025 reflects factory utilization returning, not pricing power.
+
+## The growth still ahead
+
+AI data center revenue is running at about $720M a year on the latest quarter (four times $180.2M), around 11% of TTM sales of $6.37B (market cap $27.95B). Management, according to news reports, expects AI data center revenue to more than double in 2026 and double again in 2027 and targets $2.5B; if that came through it would be a large addition to a company of this size, but the input files do not support putting a figure on it. Because AI is still about a tenth of revenue, the company's overall growth will continue to depend heavily on automotive and industrial demand, which the AI role read says will weigh on results.
+
+Today's AI growth looks durable on how it is paid for: free cash flow of $1.62B TTM funds the business and buybacks, and margins are below, not above, their FY2022 level of 49%. The nine months to Oct 2026 show $650.5M of cash provided by financing, which the sources do not explain; news reports of a pending $5.7B cash purchase of Synaptics and a $600M purchase of Ferric suggest acquisitions may add revenue, partly outside AI. One distributor accounted for about 15% of revenue in the latest quarter, up from 12%, so some of the growth runs through a single channel partner.
+
+A meaningful amount is under contract. Long-term supply agreements carried remaining performance obligations of about $5.5B at Oct 2026, with about 39% (about $2.1B) expected in the next 12 months, roughly a third of TTM sales. The 10-Q says their timing, pricing or amounts may be modified or canceled, and some were modified in 2025 as demand changed; the sources do not say how much of this relates to AI data centers rather than automotive and industrial customers. Some LTSAs include non-cancellable capacity payments.
+
+onsemi is not building new capacity now: capex fell from $1.54B (19% of sales) in FY2023 to $341.2M in FY2025, and it expects 2–3% of revenue in 2026. The quarterly capex figures include a negative $225.8M quarter that does not fit the annual total, so they should not be relied on. Its earlier SiC buildout appears to leave room to serve AI demand from existing fabs, and it is investing through acquisitions (Aura Vcore, Codasip RISC-V IP) and R&D of about $564M TTM (8.9% of sales), with its fourth-generation EliteSiC M4 launched in November 2026.

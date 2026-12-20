@@ -1,0 +1,23 @@
+# ADBE: Adobe Inc.
+
+## Its AI growth opportunity
+
+Adobe is in Data and Tools. The Data Upside says demand for task-specific data grows with agent adoption, that holders with proprietary data and existing customers can build models and applications on it, and that the harder data is to replicate, the more valuable it is; how widely such products are adopted is unclear. The Tools Upside says companies that make their software and data available to agents gain as agents use them more, which is the near-term upside, and that companies adopting protocols are better positioned.
+
+Adobe sits in both places, in different ways. As a data holder, it trains its own Firefly models on licensed content it has rights to use, offers IP indemnification, and lets enterprises train custom models on their brand assets (Disney signed a multi-year deal in November 2026); Experience Platform holds enterprise customer data on which its marketing agents run. Licensed creative content and accumulated customer data are harder to replicate than transaction records, but much of what Creative Cloud does can now be produced by AI-native generators, so part of its creative opportunity is contested rather than protected. As a tool, it has done what the Tools Upside rewards: it launched an MCP server, put its CX Enterprise Coworker agent inside ChatGPT, Claude, Gemini, Copilot and Databricks, put Acrobat into Google Workspace, and launched tools for brands to sell to shopping agents. Through Semrush it also sells AI-search optimization. The Tools section notes that companies built for human users must adapt, possibly moving pricing from seats toward usage, which applies directly to Adobe's seat-based subscriptions.
+
+## The growth it's capturing now
+
+Adobe is capturing a small but fast-growing part of this opportunity. AI-first ARR grew over 150% to about $650M in Q3 FY2026 (news, per the AI role read), about 2.4% of total ARR of $27.5B. Total sales grew 12.1% to $26.64B in FY2026, almost entirely organic and subscription-driven, and annual growth has stayed between 10.2% and 12.1% for five years.
+
+The AI-first ARR figure better reflects the AI business than total growth, but it is too small to explain much of the total. Adding $650M of AI-first ARR on a 150% growth rate implies roughly $390M of new AI-first ARR over the year (worked out from the reported rate), a modest share of the $2.9B of added sales. AI is also built into existing Creative Cloud and Acrobat plans, and some of their growth may be AI-driven pricing or upgrades, but gross margin has held at 88–90% and the sources do not separate it. The inference is that AI has so far helped Adobe hold its long-run growth rate rather than raise it: quarterly growth eased to +10.8% in November 2026, net new ARR fell about 36% in Q3, and FY2027 guidance came in below expectations.
+
+## The growth still ahead
+
+At $26.64B of sales (market cap $79.82B), the AI products that are measured separately are a small part of the business, so even fast growth in them adds only a few points to company growth for now; most of Adobe's growth still depends on its core subscriptions holding up as AI-native tools lower the cost of what Creative Cloud sells.
+
+Growth is well funded: free cash flow was $10.22B in FY2026, and no new shares were issued; cash and some borrowing went to buybacks. No customer is 10% of revenue. Rising inference costs, which analysts cite and which the filings place in cost of revenue, could weigh on how AI features are priced, though margins have not yet moved.
+
+A large share of near-term revenue is contracted: remaining performance obligations were $22.16B at August 2026, about 83% of trailing sales, with about 67% due within twelve months. But RPO grew only 8% year on year against 13% revenue growth, which suggests contracted demand is growing more slowly than current sales (inference). Refundable customer deposits are small ($74M).
+
+Adobe is investing through R&D and acquisitions rather than capex. R&D rose from $2.99B in 2022 to $4.83B in FY2026 (18% of sales), and the filings place AI training there. Capex is only $230M, but it has $6.82B of non-cancellable purchase obligations, mainly for third-party hosting and data center services through 2029, which is how it secures the compute to train and serve Firefly. It agreed to buy Semrush for about $1.9B and Topaz Labs, an AI image and video enhancement model company, for about $340M; acquisition spending in the current growth read is only $296M in the November 2026 quarter, so the figures do not show whether Semrush has closed, but its revenue will count once it does.

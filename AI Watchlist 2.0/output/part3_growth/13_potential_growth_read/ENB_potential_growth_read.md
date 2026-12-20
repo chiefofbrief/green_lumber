@@ -1,0 +1,23 @@
+# ENB: Enbridge Inc.
+
+## Its AI growth opportunity
+
+Enbridge sits in Power. The Upside there is that data centers need power, that natural gas is the only source that reliably supplies on-site power now and captures the near-term demand, that the processing, gathering and transmission infrastructure is where the shortage sits and demand is felt most, and that other sources, including solar and batteries, are further out but may provide value in the near term.
+
+Enbridge sits in two of those places. Its Gas Transmission segment (C$6.4 billion in 2025) runs interstate and Canadian pipelines and storage, which the 10-K describes as fully subscribed and highly utilized, the transmission capacity the Upside says is short. Its renewables arm builds contracted solar: the 815 MW Sequoia Solar project, whose first phase entered service in Q4 2025, and the 600 MW Clear Fork Solar project, fully contracted, with output going to Meta (background knowledge, as the AI role read marks it). The 10-K says it plans to "capitalize on North American electrification trends, including the expansion of data centers," offering "integrated customer solutions through our natural gas and renewable power businesses," and expects growth in gas demand "from the data center build-out." The largest segment, Liquids Pipelines, carries crude oil and is outside the opportunity. So a good part of Enbridge sits where the Upside points, but the filings frame data centers as a strategy, not a contracted business: they name no data center customer and give no data center volumes or revenue.
+
+## The growth it's capturing now
+
+Little of Enbridge's current growth is visibly from AI. FMP shows TTM sales up 40.0% to C$89.93 billion, but the current growth read shows that is almost all pass-through commodity marketing, up 94% over nine months. The better measure of the business is segment revenue, which excludes those sales: flat in Q3 2026 at C$6,119 million and up 1% over nine months, after +13% in 2025.
+
+The 2025 growth came mostly from acquired US gas utilities (Gas Distribution +40%), which counts but is not AI demand. In 2026, Gas Transmission grew 5–6%, steadily, and Renewables rose 17% but are about 1% of revenue (C$232 million of electricity revenue in 2025). It is reasonable to infer that rising gas demand for power, including from data centers, supports the high utilization of the gas pipelines, but the inputs do not separate it, and the contracted solar for data centers is mostly not yet in service. On this evidence Enbridge's AI opportunity is largely not yet in its sales.
+
+## The growth still ahead
+
+Against Enbridge's size, the data center opportunity looks small. Segment revenue is roughly C$29 billion a year (C$29.3 billion in 2025), and the market cap is US$105.85 billion; TTM FMP sales of C$89.93 billion overstate the base because of commodity marketing. A 600 MW solar project or a few gas laterals for power plants would add a small fraction of that, so even a meaningful data center business would move company growth modestly. The inputs give no data center revenue, so they do not support a figure.
+
+Today's slow core growth looks steady but is now funded by debt. Most assets are under long-term contracts, cost-of-service tolls and PPAs, so revenue is predictable. But free cash flow fell from C$9.32 billion in 2023 to C$329 million TTM, with two negative quarters in 2026, and net debt rose to C$109.39 billion, so continued investment depends on borrowing. The filing passages give no customer concentration figures.
+
+A large amount is locked in. The 10-K shows C$59.1 billion of remaining performance obligations, about twice annual segment revenue, with C$9.7 billion due within one year, C$24.6 billion over years two to five and C$24.8 billion thereafter, and it notes that a significant portion of revenue is excluded from that figure. The renewables are mostly sold under long-term fixed-price PPAs. None of this is identified as data center demand.
+
+On building for the future, Enbridge is stepping up spending in exactly the segments tied to the opportunity. Capex was C$9.04 billion in the first nine months of 2026 against C$6.04 billion a year earlier, and TTM capex is 2.1x D&A against 1.3x in 2024. Gas Transmission capex rose to C$3,555 million from C$2,228 million, and Renewable Power Generation to C$1,634 million from C$532 million, while it has 1,015 MW of solar under construction, including Sequoia's second phase (late 2026) and Clear Fork (2027). That suggests capacity aimed at power demand, including data centers, will come online over 2026–2027, though the filings tie the spending to the broader gas and power build rather than to named data center contracts.

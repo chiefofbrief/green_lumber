@@ -1,0 +1,25 @@
+# PUBM: PubMatic, Inc.
+
+## Its AI growth opportunity
+
+PubMatic is in Data and Tools. In Data, the upside goes to platforms, networks and marketplaces that generate proprietary data about users, transactions and activity as a byproduct of operating, and that build applications on it. PubMatic's sell-side exchange sees bid, impression and audience data from over a hundred billion daily auctions, and it builds AI products on that data: Intelligent Yield, which automates publisher pricing with adaptive learning models, and AI Insights. That fits the Data upside, though auction data is largely transaction records, which the sub-sector file calls easier to replicate than accumulated domain judgment; its scale and direct publisher integrations are what make it hard to copy (an inference).
+
+In Tools, the upside goes to companies whose software agents must call to act, and to those adopting agent protocols. PubMatic is positioning as the exchange that advertisers' buying agents transact through: it offers agentic buyer and publisher platforms (which a Seeking Alpha note calls AgenticOS), contributes to the IAB Tech Lab's Ad Creative Protocol for agentic buying, and its Decision Fabric lets partners run AI targeting models inside its platform. This sits where the Tools upside says demand grows if agentic ad buying spreads, though the protocols are still evolving, which the sub-sector file flags as a risk for companies built around one.
+
+The opportunity carries a specific threat that cuts against both roles. The 10-K warns that AI assistants and "zero-click" discovery could shrink open-web ad traffic, the inventory PubMatic sells, and that buyers' AI agents could push down prices. So AI could both add new products and shrink its core market.
+
+## The growth it's capturing now
+
+PubMatic's sales are growing again after a year of decline: trailing-year growth was 4.3% to Sep 2026, with quarterly growth of 10.5% in Jun 2026 and 17.1% in Sep 2026 after four of five negative quarters. Much of the rebound is an easy comparison against weak 2025 quarters, when a large buyer changed its bidding; the current growth read estimates Sep 2026 sales are about 11% above their Sep 2024 level, a recovery more than a breakout. There are no acquisitions in the growth.
+
+The 10-K says revenue is "not yet heavily dependent on AI-specific products," and the sources give no AI revenue figure. Management guided 2026 growth partly from "new revenue streams including AI products," and early agentic results (2x reach per dollar, 87% faster campaign setup, per Seeking Alpha) are reported, but the inputs do not separate how much of the recent rebound is AI. AI is embedded in how the exchange prices and allocates every auction, so it supports the core business, but the new AI products are not yet visible in the figures. Gross margin rose from 58% in Mar 2026 to 70% in Sep 2026, which the current growth read attributes more likely to fixed infrastructure costs spread over more revenue than to higher prices.
+
+## The growth still ahead
+
+PubMatic is small, with sales of 300.78M USD over the trailing year and a market cap of 1.11B USD, so AI products or a meaningful share of agentic ad buying would add noticeably to its growth. Its AI role runs through the whole exchange rather than being a separate line, so the company's growth depends on it, both on the upside (new AI products, agentic buying) and on the downside (AI surfaces drawing traffic and spend away from the open web).
+
+Whether today's growth can last is uncertain. The rebound is two quarters old after very volatile growth (quarterly swings of −11.7pp to +12.5pp), and part of it is an easy comparison. The 2025 decline came from a single large buyer's bidding change, which shows how much the growth can depend on a few demand-side buyers, though the filing passages give no customer concentration figures. The growth is paid for from its own cash: free cash flow was 41.74M over the trailing year and net cash was 105.06M at Sep 2026, with no net debt.
+
+No growth is visibly locked in. The filing passages give no backlog or remaining performance obligations, which is expected for an auction-based exchange where revenue is earned per transaction; the absence is missing information, not evidence of weak demand.
+
+For the future, PubMatic invests in its own infrastructure, running its own hardware in colocation sites, and the 10-K notes that AI-driven demand for data center space may make colocation harder to secure on reasonable terms. Capex was 44.73M over the trailing year (14.9% of sales), but the figures do not fit together: FY 2025 capex is 14.35M in the annual table while the four 2025 quarters add to about 48.5M, so no trend is drawn from capex. R&D was 31.38M over the trailing year, about 10% of sales, a modest amount for building new AI products, though it does not include cost of revenue spent on the platform (an inference). Its AdCP work and Decision Fabric show it building for agentic buying, but the scale of investment is small.

@@ -1,0 +1,21 @@
+# IDA: IDACORP, Inc.
+
+## Its AI growth opportunity
+
+IDACORP sits in Power, where demand grows as data centers are planned and built, some of it contracted before a site is finished. The Upside puts the near-term demand mainly with natural gas and its supply chain, with nuclear, solar, batteries and geothermal further out but possibly of value in the near term.
+
+Through Idaho Power, it is a vertically integrated utility for southern Idaho and part of eastern Oregon, so it supplies data centers as the local grid and generator rather than as an on-site gas supplier. Its one disclosed data center link sits with solar, a source the Upside places further out: a special contract with Brisbie, LLC to supply its facility with 100% renewable energy, backed by a 320 MW solar PPA approved in April 2025 and online as early as December 2027, whose costs pass to Brisbie. Brisbie is Meta's data center project near Boise (background knowledge, as marked in the AI role read). Micron's memory chip expansion in Boise is another large load (background knowledge), which would tie it indirectly to Memory capacity, but this is not in the sources. Its own new supply includes gas as well as solar and batteries: 167 MW of gas capacity at Bennett Mountain under construction since May 2026, and a CPCN request for two more gas plants of 222 MW and 430 MW. So the opportunity reaching it is its own territory's load growth, with one hyperscale customer identified.
+
+## The growth it's capturing now
+
+Sales are growing slowly: TTM sales of 1.89B are up 4.4% after a 0.7% decline in FY2025, and the recovery rests mostly on one quarter, Sep 2026, up 15.9% against a −0.8% quarter a year earlier. Retail electricity revenue, about 89–92% of sales, drives it, up 9% over nine months and 16% in the Sep 2026 quarter, and the current growth read infers that higher retail rates contribute, since IDACORP has received rate increases in Idaho (background knowledge).
+
+The AI role read finds nothing tying the recent growth to data centers, and the Brisbie solar supply is not yet online. So there is no evidence it is capturing AI growth in its sales today; on the inputs, growth is low single digits with one strong quarter, and the data center demand that reaches it has not yet shown up.
+
+## The growth still ahead
+
+IDACORP is small, with TTM sales of 1.89B against a market cap of 7.94B, so a hyperscale load such as Brisbie would be large relative to its sales. But because its revenue is regulated, the growth would come mainly through a larger rate base and higher retail volumes over several years (background knowledge), and the sources give no load figure or revenue for Brisbie, so its size cannot be measured.
+
+What it is building is large relative to its size. Capex has risen from 300M in FY2021 (21% of sales) to 1.18B in FY2025 (65%) and 1.53B over the TTM (81%), with capex at 5.5x D&A; the quarterly figures add up. The 10-K estimates 6.3B to 7.2B of capital spending from 2026 to 2030, explicitly driven in part by the need to add power supply and transmission to meet growing demand, including more than 1.7B for resource additions to cover projected energy and capacity deficits. New contracts in 2026 include a 200 MW solar PPA and 100 MW battery storage (796M of obligations over 20 years), 1.6B of fuel agreements from 2030, and the B2H and Gateway West transmission lines. Two solar PPAs totalling 445 MW are to be sold exclusively to a large industrial customer under its Clean Energy Your Way program, a customer the sources do not name.
+
+Little of the AI demand is locked in on the inputs. The Brisbie contract is a long-term arrangement, but its value is not given. Advances from customers rose from 165M to 226M (about 12% of TTM sales), and transmission customer deposits increased in 2025, which is consistent with new large customers paying ahead for connections (inference), but the sources do not tie them to data centers. Whether the growth can last depends on funding: free cash flow was −1.15B over the TTM, net debt rose from 2.70B to 3.89B in under two years, and the share count rose 6.5% over the TTM, so the buildout relies on both debt and new shares. The 10-K also notes regulatory lag, with costs incurred before regulators approve recovery.

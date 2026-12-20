@@ -1,0 +1,23 @@
+# NLST: Netlist, Inc.
+
+## Its AI growth opportunity
+
+Netlist is in Memory. The Upside says memory demand grows with inference, that more accelerators need more HBM beside them and more DRAM and flash in the servers around them, that agents add demand for bandwidth and capacity, and that tight supply in every tier "supports volumes and prices for the memory makers." Netlist is not a memory maker; it reaches this demand in two other ways. Most of its sales are resale of other makers' memory and SSDs (95% of 2025 product sales) plus some modules of its own, so it gains from the shortage through volume and price but adds little of its own technology. Its second route is licensing: it holds patents it says cover DDR5 modules and HBM, and since July 2026 it has licensed them to Samsung, with royalties based on Samsung's revenue. If those patents keep reading on DDR5 and HBM, its royalty income grows with the very HBM and server DRAM volumes the Upside describes, which is the part of its position most directly tied to AI.
+
+Its own AI-oriented products, LIGHTNING low-latency DDR5 RDIMMs for agentic AI servers and proof-of-concept CXL memory for KV-cache management, sit where the Upside says context moving down the tiers adds demand, but they are early. The sub-sector's "new capacity" downside bears directly on the resale business, which depends on the shortage.
+
+## The growth it's capturing now
+
+Netlist is capturing the opportunity through resale and, now, licensing. TTM sales of $395.6M are up 168.7%, and product sales rose $162M in the first nine months of 2026, mostly RDIMMs and memory components, "primarily due to strong customer demand in support of AI and data center applications." So the product growth is AI-driven, but it is largely resale of other makers' chips, with gross margin rising from 1-4% to about 21% as memory prices climbed (an inference in the current growth read), which points to shortage pricing more than to Netlist's own technology.
+
+The two inputs read the September 2026 quarter differently. The current growth read treats the $45M license line as possibly one-time and notes product sales fell to about $60M from $105-110M in the prior two quarters. The filing passages show the license is recurring: $227.5M of the upfront license fee remains deferred and will be recognized through July 2031 ($47.9M within the next twelve months), and sales-based royalties are added quarterly over the same term. The $44.9M recognized in the quarter is well above that run rate, so part of it is likely a one-off catch-up (an inference), but the licensing itself continues. The product fall in the latest quarter is real and cuts against the trend.
+
+## The growth still ahead
+
+Netlist is small, with $395.6M of TTM sales and a $2.11B market cap, so recurring royalties can matter a great deal to it. The AI role read reports (from news) management's expectation of $292M of annual licensing revenue from Samsung and Micron and about $1.35B of fees contracted; the filing passages confirm only the Samsung agreement and the deferred amounts above, so the Micron figure rests on news. Royalties at that scale would rival today's total sales and carry far higher margins than resale.
+
+The resale growth is less durable. It depends on a shortage the 10-Q expects to last until new fab capacity arrives, potentially in 2028, after which prices and volumes could fall; product orders are placed on stand-alone purchase orders often no more than two weeks ahead and can be cancelled. Customer concentration is high: two customers took 30% and 13% of 2025 product sales, the Samsung license alone was 43% of quarterly revenue, and one supplier provided 92% of purchases, so both sides of the business rest on a few counterparties, including Samsung as licensee and supplier. Until 2026 the business was funded by new shares (the share count rose 40.4% in a year); the $263.6M of free cash flow in the latest quarter reflects the upfront license receipt, so it does not show the business now funds itself from ongoing operations.
+
+Locked-in revenue is the deferred license fee of $227.5M, about 58% of TTM sales, recognized over roughly five years, plus $30.5M of customer advances for orders shipped the next quarter. Royalties beyond that are variable and not in the RPO.
+
+Netlist is not building capacity or products at scale: R&D was only $4.15M TTM (1.0% of sales) and capex negligible. Its future growth rests on its patents and on further licensing or litigation outcomes, including the import-ban cases against Samsung and Micron products and ongoing litigation with Google, rather than on investment.

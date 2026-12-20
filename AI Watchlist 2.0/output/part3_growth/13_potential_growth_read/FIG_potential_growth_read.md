@@ -1,0 +1,23 @@
+# FIG: Figma, Inc.
+
+## Its AI growth opportunity
+
+Figma was confirmed in two sub-sectors, Tools and Data. The Tools Upside says companies that make their software, data or tools available to agents gain as agents use them more, which is the near-term upside, and that companies adopting protocols such as MCP are better placed. The Data Upside says holders can build applications on their own data, that applications are where the value ends up, and that how widely such products are adopted is unclear.
+
+Figma sits where the Tools Upside describes demand growing. Its Dev Mode MCP server lets coding agents read designs and turn them into code, and since March 2026 third-party agents can create and edit design assets in Figma files. As agents write more software, design context is an input they need, and Figma holds it (inference from the AI role read). In Data, its design files are a store of structured design data, and it builds applications on it: Figma Make turns prompts or designs into working prototypes and web apps, the Figma agent runs agentic workflows, and Figma Weave combines third-party image and video models with editing tools. The Tools sub-sector's specific downside applies with force: companies built for human users have to adapt to agents, and the 10-Q names the risks that model providers' prompt-to-product tools compete directly and that outside agents could reduce paid seats. Its pricing is already shifting toward usage through AI credits, which is the adaptation the sub-sector describes.
+
+## The growth it's capturing now
+
+Figma is growing fast: trailing sales rose 44.4% to $1.40B, and quarterly growth ran 38–48% over the last two years, ending at 42.8% in September 2026. Acquisitions (Weavy for $85.3M and a smaller AI design asset) are too small to matter, so growth is organic. There are no customers above 10% of revenue.
+
+How much of that is AI cannot be measured: the inputs give no product breakdown or AI revenue figure. The growth rate held in the 40s before and after its main AI launches, so the core seat-based design business is clearly carrying most of it. Two signs point to AI adding something. Growth rose from 38% in September 2025 to 48% in June 2026, after AI credits were introduced and then enforced in March 2026 with paid add-ons, and spending on credits is reportedly rising, though enforcement also cut some usage. At the same time AI is a heavy cost: AI and usage-related hosting drove a $90.3M rise in cost of revenue in nine months, and gross margin fell from 91–92% to 79–84%. The most reasonable reading is that Figma is beginning to earn directly from AI through credits, on top of a fast-growing core, but that the share is not visible in the figures (inference).
+
+## The growth still ahead
+
+With $1.40B of trailing sales and a $7.18B market cap, Figma is mid-sized, and AI sits inside its core product rather than beside it, so both the upside and the risk from agents reach the whole business. If AI credits and tools such as Make become a meaningful paid layer, they could add to growth; if outside agents reduce seat counts, they could subtract from it. The inputs do not show which is larger.
+
+Today's growth looks self-funded and broad. Free cash flow was $223M over the last four quarters with net cash of $1.62B and no debt; no customer reaches 10% of revenue. The pressure is on margins rather than funding: management expects AI to weigh on margins in the short term, and is counting on AI credits and an in-house model to improve them.
+
+Much of the next year is contracted. RPO was $677.5M at September 2026, about 48% of trailing sales, with the substantial majority expected within twelve months. It rose only modestly from $647.9M at December 2025, a period when revenue grew more than 40%, though year-end billing seasonality may explain part of that (inference).
+
+It is building for the opportunity. Figma bought Weavy for AI media editing and an AI design tool, launched Make, the agent and MCP write access, and is developing a first-party model. R&D was $741M over the trailing year, 53% of sales, but FMP's R&D figures are distorted by stock compensation around the 2025 listing (one quarter shows $681M, 248% of sales), so the ratio should not be read as underlying spending. Capex is small but rising, from $3.7M to $21.4M in the first nine months of 2026, and its hosting runs on a third-party partner with purchase commitments to a few model providers. The inputs show the products already in market and spending rising; how fast AI credit revenue grows relative to the risk to seats is what they leave open.

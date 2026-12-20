@@ -1,0 +1,23 @@
+# FSLY: Fastly, Inc.
+
+## Its AI growth opportunity
+
+Fastly was confirmed in three sub-sectors: Trust, Tools and Runtime. The Trust Upside says demand for controls, with security the most discussed, grows as agents are adopted and given more access. The Tools Upside says companies that make their software available to agents gain as agents use them more, and that protocol adopters are better placed. The Runtime Upside says demand grows for infrastructure that keeps agents and models running and for software that serves models efficiently. All three depend on agent adoption, which is early.
+
+Fastly's strongest fit is Trust, from an unusual angle: rather than controlling a company's own agents, it controls the agents that visit its customers' websites. It already sits in the path of its customers' traffic, and its 10-K says autonomous agents are driving the bulk of internet traffic. AI Bot Management identifies AI crawlers and agents and lets sites block, rate-limit or charge them (with a Tollbit paywall), it launched an AI firewall in September 2026, and its security line is its fastest-growing major business. In Tools, an open-source MCP server lets AI assistants manage Fastly services, and the Tollbit integration touches agent payments. In Runtime, semantic caching of LLM responses and edge compute offer a smaller opening, but compute was only about $21M of 2025 revenue. More machine traffic also adds to delivery volumes, which is not in the sub-sector Upsides but is a direct channel for a network company (inference). Larger rivals such as Cloudflare compete in the same space (background knowledge).
+
+## The growth it's capturing now
+
+Fastly's growth has recovered sharply, and the timing fits AI traffic. Trailing sales grew 21.5% to $719M, after 9.4% a year earlier; quarterly growth climbed from 2.0% in December 2024 to about 20–23% through 2026. Part of the 2025 rebound came against a weak base, but 2026 quarters still grew about 20% against tougher comparisons. Net retention rose from 105.8% to 118.9%, so the growth comes mainly from existing customers using more.
+
+In 2025, network services added about $50M and security about $22M (up 21%) of the $80M increase. The inputs give no AI revenue figure, and the 2026 filings give only totals, so how much of the acceleration comes from AI traffic and AI security cannot be measured. Management ties its record third quarter and 2029 targets to AI traffic and calls security its nearest-term way to earn from it, which suggests AI is part of the acceleration (inference), but the larger part of the dollars still comes from delivery. Gross margin rising from 53% to 63% is consistent with more traffic over a largely fixed network.
+
+## The growth still ahead
+
+Fastly is small: $719M of trailing sales against a $3.41B market cap. A modest gain in AI traffic or AI security has a large effect on growth at this size, and management's 2029 target of $1.1–1.3B of revenue, citing AI traffic, implies sales growing roughly 50–80% from today's trailing level over about three years (worked from $719M). That is the company's target, not a figure the filings support independently.
+
+How long today's growth lasts depends heavily on a few customers. The 10 largest generated 39% of revenue in the September 2026 quarter, up from 32% a year earlier, and one customer reached 12%. TikTok was among its largest in 2025 and its US restructuring has an unknown effect on traffic. The 10-K warns that many large customers' minimum commitments are low relative to their usage, so they can reallocate traffic quickly; most revenue is usage-based. Growth is paid for by modest free cash flow ($49M over four quarters) with steady share issuance, the share count up 8% in the past year, largely stock compensation (inference).
+
+Little is locked in. RPO was $333.5M at September 2026, about 46% of trailing sales, with 81% (about $270M) expected within 12 months; contracts typically run one year, and RPO fell from $353.8M in December 2025. That gives some visibility into next year's base, but most growth must come from usage above commitments.
+
+It is building capacity. Capex rose to $81M over the trailing year, 11.3% of sales, from 4.6% in FY 2025, with $25–32M in each of the March and June 2026 quarters; the 10-Q notes AI adoption may raise its own server and network needs. Capex can understate investment because networking equipment is partly on finance leases. R&D was $168M, 23.4% of sales, falling as a share as sales grow. The step-up in capex suggests it is adding network capacity for more traffic (inference), while its AI security and bot management products are already in market.

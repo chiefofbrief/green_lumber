@@ -1,0 +1,21 @@
+# PPL: PPL Corporation
+
+## Its AI growth opportunity
+
+PPL sits in Power, where demand grows as data centers are planned and built, some of it contracted before a site is finished. The Upside places the near-term demand mainly with natural gas, as the only source that reliably supplies power on site, and notes that where a grid connection is slow, demand shifts to on-site generation.
+
+PPL reaches this demand in two ways. As a regulated utility it delivers power in Pennsylvania, where it owns wires only, and generates and delivers it in Kentucky; the 10-K says much of its demand growth comes from connecting and powering data centers and large loads to support AI. This is the grid side of Power, earning regulated returns on the transmission and generation needed to serve that load. Second, through Invitium, a joint venture 51% owned by PPL and 49% by Blackstone Infrastructure, it aims to build new gas-fired generation for data centers in Pennsylvania under long-term energy services agreements. That part sits squarely where the Upside says near-term demand is growing, in gas generation dedicated to data centers, but as of the 10-Q no agreements with hyperscalers had been signed and construction is contingent on them. In Kentucky, it is also building new gas units (645 MW combined-cycle units at Mill Creek and E.W. Brown), so its regulated generation is gas-led as well. Its grid software partnership with Camus Energy for flexible interconnection could help it connect data centers faster.
+
+## The growth it's capturing now
+
+Sales are growing at a high single-digit rate: TTM sales of 9.66B are up 7.5% after 6.9% in FY2025, all organic since FY2022, and at the top of the company's own range outside the FY2022 acquisition year. In the Sep 2026 quarter, Pennsylvania (+18%) and Kentucky (+12%), the two regions with data center demand, led while Rhode Island slipped 1%.
+
+The sources do not attribute the growth to data centers or give gigawatt figures, and the current growth read notes that rate increases are the usual driver for a regulated utility (background knowledge). It is a reasonable inference that data center load contributes to the faster growth in Pennsylvania and Kentucky, given the 10-K's statement that much of its demand growth comes from data centers, but how much cannot be measured. Invitium has no revenue yet. So PPL appears to be capturing some of the opportunity, mostly through rising investment that will earn regulated returns, with the bulk still ahead.
+
+## The growth still ahead
+
+Against TTM sales of 9.66B (market cap 24.71B), the regulated data center build adds to growth gradually through rate base, while Invitium, if it signs agreements, could add a contracted generation business that the current sales do not include. The AI role read cites coverage that management raised its long-term EPS growth target to 7%–9% on a $25 billion capital plan through 2030, up from $23 billion, citing a growing data center pipeline.
+
+The investment figures show it building. Capex rose from 2.81B in FY2024 to 4.03B in FY2025 and 4.69B over the TTM (49% of sales, 3.0x D&A), and the quarterly figures fit. The 10-Q raised the 2026–2028 projection to 18.2B from 17.35B in the 10-K, with generating facilities up from 4.2B to 5.0B, and spending rising to 6.35B in 2027 and 6.68B in 2028, about 40% above the TTM level. The Kentucky generation proposals alone were projected at 3.7B. Invitium has secured land and placed deposits on turbines, which shows preparation, but its spending is not separated in the sources.
+
+Little is locked in on the inputs. No energy services agreements have been signed, so Invitium's growth depends on hyperscaler contracts that may or may not come. Customer advances at PPL Electric rose from 25M at end-2024 to 92M at end-2025 and 147M at Sep 2026, which is consistent with large customers paying ahead for connections in Pennsylvania (inference), but this is small against sales. The growth is paid for mainly with debt: free cash flow was −2.09B over the TTM and net debt rose from 16.50B to 20.50B since Dec 2024, with the share count up 1.5%. Its continuation therefore depends on access to debt and on regulators allowing recovery of the spending.

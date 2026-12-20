@@ -1,0 +1,21 @@
+# GPN: Global Payments Inc.
+
+## Its AI growth opportunity
+
+Global Payments was confirmed in Tools. The Tools Upside says demand grows as agents are adopted, and it names "payment networks and processors building for agent purchases" among the companies whose product is access. The near-term upside goes to companies that make their services available to agents, since access already exists; companies that adopt agent protocols are "better positioned," though which protocols matter is less certain. The Tools section also notes that micropayments are only viable if transactions get cheaper, which is why new payment protocols are being pursued.
+
+Global Payments sits in that category as a large merchant acquirer. Its stated priority is "investing in AI capabilities and strategic partnerships to position our platforms to support agent-driven commerce" (10-K), and by the third quarter of 2026 its offerings included "emerging AI-driven commerce platforms" (10-Q). In November 2026 it added Visa's IDX API to its AI-powered authentication platform to raise approval rates and cut false declines (news), which also touches the Trust sub-sector's security and identity controls for agent transactions. Its embedded-payments relationships with software platforms give it a route to place agent-ready acceptance inside partner software. So it sits where the Upside expects demand, but in an area that is still early: agent purchases are a small part of commerce today, the protocols are unsettled, and the card networks and other processors are competing for the same role.
+
+## The growth it's capturing now
+
+Global Payments is capturing little or none of this opportunity in its sales so far. Reported sales grew 29.3% to $11.49B in the year to Sep 2026 and about 65% in the last two quarters, but the current growth read shows that this reflects the Worldpay acquisition and the sale of the Issuer business, not a faster pace in the underlying business. Enterprise (+436%) and Platforms (+123%) in the Sep 2026 quarter mostly reflect acquired revenue, which counts, but the organic rate cannot be isolated.
+
+Before the deal, the comparable business was barely growing: Merchant Solutions revenue was flat in FY 2025, with integrated and embedded payments up 7%, core payments down 2% and point-of-sale software down 13%. The AI role read finds no revenue, volume or spending figures for the AI efforts, and the filings describe them as emerging. None of the growth can be traced to agent commerce. That is consistent with the Tools Upside, where agent adoption is still early and the growth may not have reached the company yet.
+
+## The growth still ahead
+
+Global Payments is large: sales of $11.49B TTM, which includes only part of a year of Worldpay, and a market cap of $23.24B. Agent-driven commerce would have to become a substantial share of card payments to move growth on a base this size. Its AI role is a small, early part of the business, so its own growth depends mainly on its existing merchant processing, which grew slowly before the merger.
+
+The current growth is acquired rather than organic, and the deal was funded with debt and new shares: net debt rose from $13.53B to $18.13B and the share count by 10.4%, while free cash flow turned negative (−$169M TTM) during the integration. Once Worldpay is in the comparison base, reported growth will fall back toward the organic rate, which the sources do not give. The filing passages give no backlog figures (the RPO tables are referenced but not quoted) and nothing on customer concentration; that is missing information, not evidence either way.
+
+Global Payments is investing heavily in its platforms. Capex rose to $897M TTM (7.8% of sales) and is expected to reach about $1.0B in 2026, covering software and hardware for "the development of new technologies," platform consolidation and "new product development and innovation" (10-Q). The quarterly D&A jump to about $884M reflects amortization of Worldpay's intangibles, so capex to D&A is not a meaningful measure here. The filings do not say how much of the investment targets agent commerce, so whether it is building specifically for that opportunity cannot be judged from the sources beyond the authentication work with Visa and the stated priority.

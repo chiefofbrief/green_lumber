@@ -1,0 +1,23 @@
+# SITM: SiTime Corporation
+
+## Its AI growth opportunity
+
+SiTime is in the Networking sub-sector. Networking demand grows as more accelerators are deployed and clusters get larger, because every added accelerator has to be linked in; optical beyond the rack keeps adding links as scale out and scale across grow, and inference adds demand because faster links help clusters work around memory limits.
+
+SiTime does not sell links themselves but the precision timing inside them. Its 10-K lists switches, network interface cards, accelerator cards, server boards, optical modules, retimers and active electrical cables as uses, so its content rises with every networking device the Upside says is being added, whether optical or copper, pluggable or co-packaged. Faster lanes need tighter timing that sells at higher prices, so each move to faster Ethernet and PCIe adds value per device; it sizes its new FemtoClock 4 and VersaClock 8 families as a $2B opportunity. Its TimeFabric synchronization software adds a smaller lever on cluster utilization. Because it sits on nearly every networking component rather than in one link design, it is less exposed to which optical design wins. News credits it with about 80% of AI data center and optical module timing, a figure not in the filings; if accurate, its gains must come from volume and content rather than share. Its mobile, automotive, industrial and consumer businesses, including Apple as its largest end customer, sit outside the AI opportunity.
+
+## The growth it's capturing now
+
+SiTime is capturing this opportunity strongly. FY2025 revenue rose 61% to $326.7M, "primarily driven by demand for our products in AI and datacenter applications," on higher prices from mix and 14% more units. In the Sep 2026 quarter revenue rose 257% to $298.7M, including $86.3M from the Renesas timing business acquired on July 1, 2026. Without it, revenue was about $212.4M, up about 154% on $83.6M (worked out from the 10-Q figures, matching news reports), and growth had sped up in each quarter before the deal.
+
+The acquired revenue counts, but the organic rate of about 154% better reflects the AI-driven business, since the Renesas clocks serve a broad base of over 10,000 customers. The sources give no AI revenue figure, but the filings name AI and data center as the main driver, so most of the organic growth is likely AI networking (inference). Gross margin rose from 50% to 63% before the deal, consistent with richer mix and pricing, then fell to 52% with acquired lower-margin revenue and amortization.
+
+## The growth still ahead
+
+SiTime is small against its valuation: TTM sales of $683.0M against a market cap of $15.87B, so each step up in AI networking volume or timing content adds substantially to its growth. With the Renesas business folded in, the next year's sales will be much larger than TTM, and AI networking becomes a smaller share of a broader clock business, so the company's growth will depend somewhat less on AI than its organic rate suggests.
+
+Whether today's growth lasts depends on funding, supply and customers. Free cash flow is small ($40.5M TTM), so growth and the acquisition have been funded by new shares (the count rose 20.6% TTM to 93.5M) and now debt (net debt of $994.8M at Sep 2026), so continued expansion relies on that funding. News reports wafer supply constraints lasting through 2027, which may cap shipments; Renesas has committed to specified annual wafer capacity for the acquired products. The filings also note that customers who cannot get memory may ship fewer systems. Concentration is high: three distributors took 53% of the latest quarter's revenue and the ten largest end customers 56%; Apple was 17% of 2025 revenue, outside AI.
+
+Little is locked in. SiTime sells on purchase orders through distributors and does not disclose backlog or remaining performance obligations; the Renesas deal brought an order-backlog intangible of $46.0M amortized over one year. Its visibility instead comes from design wins, which it says usually take a year or more to produce meaningful revenue, and which customers rarely change until the next technology generation.
+
+It is building for growth mainly through R&D and the acquisition. R&D rose from $106.9M in FY2024 to $159.6M TTM, with the Sep 2026 quarter at $62.4M after the deal. Capex is $49.3M TTM, below FY2025's $52.0M, and TTM D&A jumped to $106.6M from the deal's amortization, so capex / D&A understates investment. It has a multi-year agreement to buy minimum quantities of MEMS wafers, with $62.9M of non-cancelable purchase commitments through 2029.

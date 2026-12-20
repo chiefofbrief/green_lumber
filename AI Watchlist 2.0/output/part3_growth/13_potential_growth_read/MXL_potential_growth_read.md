@@ -1,0 +1,23 @@
+# MXL: MaxLinear, Inc.
+
+## Its AI growth opportunity
+
+MaxLinear is in Networking, as a supplier of optical DSP chips (with related analog and power parts) to the module makers that build pluggable transceivers for hyperscale data centers. The Networking Upside says demand grows as more accelerators are deployed and clusters get larger, and that optical beyond the rack keeps adding links as scale out and scale across grow. MaxLinear's DSPs sit inside those links: the 10-K names Meta, Amazon, Microsoft, Google, Oracle, Alibaba, Bytedance and Tencent as operators of the data centers its transceivers serve, and its Keystone 800G DSP is ramping, with the Rushmore 1.6T DSP and the Jeju power chip for 1.6T modules aimed at the next speed step.
+
+Where it sits within the sub-sector limits how much of the growth reaches it over time. The Upside notes that lasers are needed by every design and silicon photonics may gain under co-packaged optics, while DSP chips are tied to pluggables, which co-packaged designs would largely remove. MaxLinear's AI position rests entirely on pluggable DSPs, and the sources show no co-packaged or linear-drive product. Because co-packaged optics and copper are expected to coexist with pluggables and the shift is gradual, the near-term opportunity from pluggable scale-out links is real, but the longer-term part of the Upside, optical inside the rack and CPO, is the part it is least placed for. Its "AI-ready" broadband gateway products are outside the sub-sectors.
+
+## The growth it's capturing now
+
+MaxLinear is capturing the opportunity from a small base. TTM sales of $660.5M are up 56.0%, and the Sep 2026 quarter grew 72.4% to $218.1M. Infrastructure, which holds the data center optical products along with wireless backhaul and high-performance analog, rose 210% to $125M (57% of sales) and added about $85M of the $92M quarterly increase, driven, the AI role read reports, by "optical, products for data center applications." Broadband, the former core, fell 8%. So nearly all the growth comes from the AI business; Infrastructure growth reflects it better than the total, though the category also includes non-AI products, so it slightly overstates the optical part. The AI role read reports (from news) a 2026 optical data center revenue outlook of $250-270M, which would be roughly 40% of TTM sales.
+
+Part of the high rate is recovery: sales fell 38.1% and 48.0% in FY2023 and FY2024, and trailing sales are still only about 60% of the FY2022 peak. But the latest quarter is measured against +55.9% a year earlier, so it is not flattered by an easy comparison. Growth is organic.
+
+## The growth still ahead
+
+MaxLinear is small, with $660.5M of TTM sales and a $4.85B market cap, and its AI role is already more than half of sales, so further gains in optical links move its growth sharply. The 1.6T transition is the next step: the AI role read reports (from news) Rushmore 1.6T DSPs due to ramp in 2027 and customer orders stretching into 2028, which the filings do not confirm with figures.
+
+Whether the growth lasts depends on funding as well as demand. Growth is not self-funded: free cash flow was −$20.6M TTM, net cash of $51.3M in FY2022 became net debt of $104.9M, and the share count rose 12.1% in a year, with 8.9M shares added in the latest quarter. Continued growth depends on that funding continuing until cash flow turns. The AI role read also reports (from news) supply constraints. Concentration is high but easing: two customers took 28% of FY2025 revenue and the ten largest 65%; in the first nine months of 2026 one customer took 10% and the ten largest 56%. Sales go mainly to Asian module makers and ODMs (85% of shipments to Asia), and the end demand comes from the few hyperscalers named above, so the growth depends on their scale-out spending and on module makers continuing to choose its DSPs against other suppliers, whose share the sources do not show.
+
+Little is locked in. Contract liabilities fell to $0.3M, and the passages give no backlog. Inventory purchase obligations rose from $168.5M at December 2025 to $273.0M at September 2026, with $184.3M due in 2027, which suggests it expects higher volume next year but commits MaxLinear rather than its customers.
+
+Investment is product-focused and modest. R&D was $221.5M TTM, 33.5% of sales, and grew only slightly in absolute terms as sales rose, so its share of sales fell from 55.6% to 27.8% over two years. Capex is minimal ($13.4M TTM), as expected for a fabless company, and planned capex at December 2025 was "not material." The DSP roadmap, not capacity, is what positions it for the next speed generation.

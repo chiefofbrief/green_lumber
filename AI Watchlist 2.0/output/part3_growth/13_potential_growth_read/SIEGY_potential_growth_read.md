@@ -1,0 +1,21 @@
+# SIEGY: Siemens AG
+
+## Its AI growth opportunity
+
+Siemens is in Electrical equipment and Data. In Electrical equipment, the Upside says demand grows with the number of data centers built and the power per rack, with long lead times keeping equipment scarce and orders arriving as sites are planned. Siemens' Smart Infrastructure sells medium- and low-voltage switchgear, power distribution and building automation to data center operators (background knowledge, as marked in the AI role read), which sits in the connect-and-distribute part of that list where demand is growing. Building controls touch the edges of Cooling but are not where the Cooling Upside places most of its growth.
+
+In Data, the Upside says holders of proprietary, hard-to-replicate data can build domain-specific models and applications on it, with adoption the open question. Siemens holds operational data from a large installed base of factory automation and an industrial software portfolio expanded by Altair and Dotmatics (background knowledge), and sells an Industrial Copilot built with Microsoft (background knowledge). Accumulated judgment about how factories are engineered and run is the kind of domain data the Upside calls hard to reproduce, so Siemens sits in a favourable part of Data, but how widely these products are adopted is unclear. Overall, both positions point at growing demand, but neither is the core of a company whose largest businesses include healthcare equipment, rail and factory automation.
+
+## The growth it's capturing now
+
+Siemens is capturing some of the opportunity, but the inputs cannot say how much. Trailing-year sales growth was +6.5% to Sep 2026 (about +5.6% on the annual figure), and quarterly growth rose to +9.1% and +10.5% in the last two quarters, the fastest since fiscal 2022. At its fiscal Q4 2026 results, per the AI role read, Siemens raised its medium-term targets and forecast faster fiscal 2027 growth, citing data center equipment alongside industrial software and automation. That links the pickup partly to AI-related demand, but it is an inference: there is no revenue breakdown and no data center or AI revenue figure in the sources.
+
+The pickup also flatters itself somewhat, since the last two quarters are compared with weak quarters a year earlier (+2.5% and +3.0%), and acquisitions of Altair and Dotmatics added perhaps about a point of growth while they were being lapped (an inference in the current growth read). The company-wide rate is a blend across segments that are not AI-related, so it probably understates growth in data center electrical equipment, but no figure measures the gap.
+
+## The growth still ahead
+
+At €84.04B of TTM sales (market cap $213.08B), Siemens is very large, and its AI-linked businesses are a minority of it, so even strong growth in data center equipment or AI software would move group growth only modestly. Smart Infrastructure is one of its largest segments (background knowledge), but data centers are only part of that segment, and the sources give no figure for their size. Industrial AI software is newer and its revenue is not shown. The company's own growth depends much less on AI than that of a pure-play supplier.
+
+Today's growth does not rest on unusual margins or new funding. Gross margin has been stable at 38% to 41%, free cash flow of €11B to €12B a year covers the business, and buybacks cut the share count 1.7% over the year; debt that funded the fiscal 2025 acquisitions has since been paid back down. There are no filing passages, so the inputs give no backlog, multiyear agreements or customer concentration; that is missing information, not evidence that none exists. The raised medium-term targets are the company's own outlook, not locked-in demand.
+
+Siemens' investment is steady rather than stepped up. Capex has held at about 3% of sales and 0.7x D&A, though it rose to €915M (3.9% of sales, 1.0x D&A) in the Sep 2026 quarter, one quarter only. R&D is high and rising, from €5.59B (7.8% of sales) in fiscal 2022 to €6.96B (8.3%) TTM, which supports its industrial software and AI products; the Altair and Dotmatics purchases added AI-driven engineering software. The inputs do not show a capacity build specifically for data center equipment.

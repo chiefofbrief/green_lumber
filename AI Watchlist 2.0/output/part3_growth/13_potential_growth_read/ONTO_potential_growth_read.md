@@ -1,0 +1,23 @@
+# ONTO: Onto Innovation Inc.
+
+## Its AI growth opportunity
+
+Onto is an equipment supplier in Wafers and advanced packaging, with reach into Memory. In Wafers and advanced packaging, demand tracks accelerator volume, which is expected to keep growing, and advanced packaging is tight and concentrated at TSMC, which reportedly plans to roughly double that capacity by 2028; equipment suppliers gain from more wafers and more packaging. In Memory, equipment suppliers gain from volume as makers build HBM and DRAM capacity.
+
+Onto sits close to the centre of that demand. Its advanced packaging inspection tools check stacked and side-by-side die, its packaging lithography serves fine-pitch redistribution layers for multi-die packages, and its 10-K says AI has "generated significant demand and new technology requirements in the advanced packaging segment at both the wafer process and panel process levels," as well as in advanced-node logic and memory. Its inspection rates are high at every assembly step, so its revenue follows packaging volume, which is the part of the sub-sector the Upside says is tightest. Its panel-level tools fit the move toward larger substrates for AI packages, and its Atlas metrology adds a route through leading-edge logic and memory nodes. Its other markets (power devices, image sensors, MEMS, RF) sit outside the AI opportunity.
+
+## The growth it's capturing now
+
+Onto is capturing this opportunity strongly at present, after a pause. Trailing sales of $1.31B are up 30.9% to Sep 2026, and the Sep 2026 quarter grew 87.8% to a record $409.8M, with systems and software up 106%; growth has sped up in each of the last four quarters. The AI role read ties the earlier wave to AI too: systems revenue rose $167.1M in 2024 on inspection tools for "chips used in AI applications," then FY2025 was flat (+1.8%) when those shipments fell.
+
+Two things flatter the latest figure. The Sep 2025 comparison quarter was the weakest in the period (−13.5%), and the $436.1M Semilab acquisition (background knowledge, per the current growth read) adds sales that the breakdown does not separate; its revenue still counts, but the organic rate is lower than 87.8% by an amount the sources cannot measure. Even so, the scale of the jump in Taiwan revenue, from $59.2M to $175.0M in the quarter, and news reports of Dragonfly G5 adoption and OSAT orders tied to AI packaging and HBM, suggest most of the growth comes from AI packaging. Gross margin returning to 55% fits volume recovery rather than unusual pricing.
+
+## The growth still ahead
+
+With TTM sales of $1.31B (market cap $9.25B), Onto is small enough that AI packaging and HBM capacity additions move its total growth substantially, and since packaging inspection is the core of its systems business, most of its own growth depends on that buildout. TSMC's planned doubling of packaging capacity and the move to panel substrates leave room for more orders, though the sub-sector notes that once capacity catches up the equipment shortage ends, and the 2023 and 2025 dips show its sales swing with a few customers' programs.
+
+That concentration is high. In the nine months to Sep 2026, four customers each took 10% or more of revenue: 16.8%, 14.5%, 14.3% and 11.5%, about 57% together, and Taiwan alone was 46% of the latest quarter's revenue. A large part of the growth therefore depends on a handful of chipmakers and packagers continuing their programs, and the 10-K warns revenue could fall considerably if one delays or cancels a large order. Growth is funded from operations (free cash flow $247.6M TTM), but cash has gone into deals: the Semilab purchase and a $719.5M equity investment in Rigaku in 2026, which explains most of the move from net cash to net debt of $221.7M.
+
+Little is locked in by filing disclosures: Onto does not disclose remaining performance obligations for contracts under a year, and customer deposits were only $7.4M at the start of 2026. News reports cited in the AI role read put backlog above $1.3B, about one year of TTM sales, with volume purchase agreements and OSAT orders into 2027; the sources do not say how much can be cancelled. Purchase obligations of $256.4M, almost all due within a year, show it is buying components ahead of shipments.
+
+Onto builds through R&D and acquisitions rather than capex. R&D rose to $155.2M TTM (11.8% of sales), and capex is about 1% of sales. TTM D&A jumped to $102.4M from about $60M, consistent with amortizing the acquired intangibles, so capex / D&A understates investment. Rigaku is an X-ray metrology maker (background knowledge), so the stake may tie Onto to technology relevant to packaging and memory, though the sources do not say what the investment is for.

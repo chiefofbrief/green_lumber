@@ -1,0 +1,23 @@
+# TXN: Texas Instruments Incorporated
+
+## Its AI growth opportunity
+
+Texas Instruments is in electrical equipment. The Upside says demand grows with the number of data centers built and with power per rack, which is rising as accelerators are packed more densely, and that 800 V DC designs add newer power conversion equipment, including the DC-DC converters in the racks and the power chips in them, if they reach scale; when that happens is unclear.
+
+TI sits in the part of electrical equipment that grows with power per rack rather than with grid connections: power management chips for servers and racks, along with signal chain, interface and clock parts (AI role read). Every step of converting and regulating power inside a rack needs analog power chips, so rising power density adds content per rack, and an 800 V DC shift would add more conversion stages that use its chips. It does not make the transformers or switchgear whose scarcity the Upside highlights, so its gain comes from content per rack and from 800 V DC rather than from lead-time scarcity. The sources give no data center revenue total or market share, and do not compare TI with specialist power-chip rivals, so how much of this opportunity reaches TI rests mainly on news and an analyst estimate of about $200M of TI revenue per gigawatt of Nvidia-based capacity (not company guidance). Its embedded processors and analog parts also give it an exposure to robots, outside its confirmed sub-sector.
+
+## The growth it's capturing now
+
+TI is capturing some AI growth, but most of its current growth is a cyclical recovery. News in the AI role read says data center end-market revenue grew 95% year on year in Q3 2026, against total growth of 28% to $6.06B, and coverage describes AI demand "spilling into analog" with tight supply and longer lead times. The data center figure better reflects the AI business, but its size is not given, so how much of the total it explains cannot be worked out from the sources.
+
+The current growth read shows trailing sales of $20.77B, up 20.3%, accelerating for three quarters to +27.7%, driven by Analog (+27% over nine months). Industrial and automotive are TI's main markets and are recovering after sales fell 12.5% and 10.7% in 2023 and 2024; trailing sales are only slightly above the 2022 peak of $20.03B. The 10-K and 10-Q attribute growth to Analog demand generally and do not mention AI. The inference is that AI is a fast-growing but still minority contributor within a broad analog upturn.
+
+## The growth still ahead
+
+Against $20.77B of sales (market cap $274.04B), the AI opportunity is a minority of the business. If the analyst forecast of $5.06B of data center revenue in 2028 were met, it would be roughly a quarter of today's sales, but that figure is an outside estimate tied to 800 V adoption, whose timing the Upside calls unclear, so the inputs do not support putting a figure on it. TI's growth will continue to depend mostly on industrial and automotive demand.
+
+Part of today's growth is cyclical: it is a recovery from two years of decline, and gross margin rose from 56% to 64% largely as factory loadings rose, which the 10-Q says spreads fixed costs; it remains below the 67–69% of 2021–2022, so it is not far above history. Growth is now paid for by its own cash: free cash flow (including CHIPS Act proceeds) was $8.42B over the last twelve months, and net debt, which rose to $10.51B during the heavy-capex years, has fallen to $5.41B, so it does not depend on new funding. One end customer accounted for 12% of revenue in 2025 and 2024, and products shipped into China were about 50% of 2025 revenue; neither is tied to AI in the passages.
+
+No backlog, remaining performance obligations or customer deposits appear in the passages; TI sells through distributors and its website, so this is missing information rather than evidence of weak demand.
+
+TI has already built the capacity for the growth ahead. It is near the end of a six-year elevated capex cycle (about $24B of capex from 2016 to 2025), with new 300mm fabs in Richardson and Sherman, Texas, and Lehi, Utah, ramping, and says 300mm chips cost about 40% less than 200mm ones. Capex fell from $4.55B in 2025 to $2.58B trailing and is guided to $2–3B for 2026, with D&A rising to $2.26B; the falling capex reflects the cycle ending, not a pullback. This leaves TI with spare low-cost capacity while analog supply is tight, which positions it to supply more data center power chips without new building. R&D is steady at about $2.1B. The 10-Q also notes a planned acquisition of Silicon Labs, whose revenue would count toward growth once completed.
