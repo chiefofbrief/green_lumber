@@ -604,15 +604,14 @@ Give `Potential Growth Read Prompt.md` to the model. It does the first batch in 
    - **Its AI growth opportunity:** how much AI growth could reach the company, given the sub-sectors it is in and where it sits in them.
    - **The growth it's capturing now:** how much of that opportunity it is already capturing in its sales, separating AI growth from total growth.
    - **The growth still ahead:** how much is still ahead, weighing the company's size, whether today's growth can last, growth already locked in, and what it is building.
-4. After the fifth and tenth companies, rereads the prompt and `AI Sub-Sectors.md` in full, so the later companies are read with the same care.
-5. Marks the batch done.
+4. Marks the batch done.
 
 Points from the model's own knowledge are labeled "(background knowledge)".
 
 #### Known limitations
 - It works from the two earlier reads, not their sources, so anything they miss or get wrong carries into it.
 - Anything this read misses or gets wrong carries forward to the judge.
-- Not yet tested: the batch size (10), the word limits and the rereads after the fifth and tenth companies.
+- Not yet tested: the batch size (10) and the word limits.
 
 #### Output
 In `output/part3_growth/13_potential_growth_read/`:

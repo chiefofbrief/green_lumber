@@ -42,12 +42,7 @@ For each symbol in the batch, in order:
    `python3 - "AI Watchlist 2.0/output/part3_growth/12_potential_growth_sources/{SYMBOL}_potential_growth_sources.md" <chunk number> <<'PY'`
 4. Write **Its AI growth opportunity**, **The growth it's capturing now** and **The growth still ahead** as defined in the **Output** section.
 5. Save the read with the Write tool at `AI Watchlist 2.0/output/part3_growth/13_potential_growth_read/{SYMBOL}_potential_growth_read.md`, in the format shown in the **Output** section.
-6. Move to the next company. After the fifth and the tenth company, before moving on:
-   1. Report your progress: how many companies you have read so far.
-   2. Read this prompt, `Potential Growth Read Prompt.md`, in full with the **`Reader Script`** (at the end of this prompt), run as:
-      `python3 - "AI Watchlist 2.0/Potential Growth Read Prompt.md" <chunk number> <<'PY'`
-   3. Read `AI Sub-Sectors.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-      `python3 - "AI Sub-Sectors.md" <chunk number> <<'PY'`
+6. Move to the next company.
 
 ### 4. Mark the batch done
 After the last company's read is saved, use the Edit tool to make the batch's line in `potential_growth_read_batches.md` end with ` — done`. Change nothing else in the file.
