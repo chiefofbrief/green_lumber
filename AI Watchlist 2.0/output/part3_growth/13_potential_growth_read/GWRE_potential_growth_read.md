@@ -1,0 +1,25 @@
+# GWRE: Guidewire Software, Inc.
+
+## Its AI growth opportunity
+
+Guidewire was confirmed in Data and Tools. In Data it is the kind of vertical software holder the sub-sector file names: policies, billing and claims run inside its systems, and it holds what it calls one of the largest pooled, anonymized datasets in property and casualty insurance, on which its Industry Intel models are trained. The Data Upside says holders with proprietary data and existing customers can build domain-specific models and applications on it, and that accumulated judgment about how work gets done is hardest to replicate. Underwriting and claims decisions across many insurers fit that better than transaction records do. In Tools it is a system where work runs: agents that underwrite, price or handle claims have to act on the records its software holds, so the Tools Upside, that such systems gain as agents call them, applies directly.
+
+Its AI products sit where the demand is described. UnderwritingCenter is an agentic underwriting application, ProNavigator an assistant inside its core applications, Concierge (December 2026) a set of claims-intake agents, and its October 2026 "agentic insurance" platform adds governed agents. The acquisition of hyperexponential, an AI-native underwriting and pricing company, extends this into commercial and specialty insurance. The opportunity is confined to one industry, which bounds its size, and the 10-K warns that insurers may build their own AI tools and that AI start-ups and enterprise AI platforms may compete.
+
+## The growth it's capturing now
+
+Guidewire's growth comes from its cloud transition rather than from identifiable AI sales. The current growth read shows subscription revenue growing 37% in FY Jul 2026 and 33% in the Oct 2026 quarter, rising to 62% of sales, while term licenses, support and, recently, services shrink; total growth was 22.7% in FY 2026 but slowed to about 15% in the last two quarters, largely because of lumpy license revenue and lower services.
+
+No AI revenue figure is available in the sources, and the AI products are recent: Concierge and the agentic platform launched in late 2026, after the latest reported quarter or within it. So the subscription growth reflects insurers moving their core systems to Guidewire's cloud, which the AI role read says makes AI products easier to deploy, rather than AI demand itself (an inference). AI is visibly affecting sales in one direction already: in December 2026 Guidewire cut its professional services forecast because AI tools make implementation work more efficient, a small drag on a line that was 18% of FY 2026 revenue ($270 million of $1,475 million).
+
+On this evidence, Guidewire is positioned where demand is growing but is capturing little of its AI opportunity in sales yet; its growth is the cloud migration that prepares the ground.
+
+## The growth still ahead
+
+Most of the AI opportunity appears to be ahead. Against TTM sales of 1.52B (market cap 11.01B), AI agents sold into an installed base of insurers that already run their policies and claims on Guidewire could add meaningfully to growth if priced as new subscriptions, though the sources give no pricing or adoption figures. The largest near-term addition is hyperexponential, completed on December 16, 2026 for about $1.7 billion at closing (up to about $2.1 billion), whose revenue will count toward growth from that date; the sources give no figure for its revenue, so its effect on the growth rate cannot be sized.
+
+Today's growth looks durable in its funding. The current growth read shows free cash flow of 284.97M over the trailing year and a falling share count, so growth does not depend on new shares; the 10-K shows about $720 million of debt payments, mostly due in fiscal 2030. Gross margin rose from 46% to 65% over four years, which the current growth read ties to the subscription shift rather than to temporary pricing. Customer concentration is moderate: the ten largest customers were 21% of FY 2026 revenue and 20% of ARR, with no single customer above 10%.
+
+A large amount of revenue is contracted. Remaining performance obligations were about $4.2 billion at October 2026, about 2.8 times TTM sales by my arithmetic; the passages give no figure for how much converts within a year, but support and professional services are generally satisfied within a year, and time-and-materials services, which can be cancelled, are excluded. That backlog mostly locks in the cloud migration rather than AI-specific demand.
+
+The investment figures show steady product building rather than capacity building. R&D was 349.88M over the trailing year, about 23% of sales, and the 10-K says it may rise with costs to use AI tools and develop AI-driven solutions; capex is about 1% of sales, as expected for a software company that leases its facilities. Purchase commitments of $218 million fall due in fiscal 2027, but the passages do not say how much is cloud hosting. Whether the opportunity turns into growth depends on insurers buying Guidewire's agents rather than building their own, which the sources leave open.

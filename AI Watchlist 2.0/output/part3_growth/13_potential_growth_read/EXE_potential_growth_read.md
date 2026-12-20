@@ -1,0 +1,21 @@
+# EXE: Expand Energy Corporation
+
+## Its AI growth opportunity
+
+Expand is in Power. The Upside says demand for power grows as data centers are planned and built, that natural gas captures the near-term demand because it is the only source that reliably supplies power on site now, and that the processing, gathering and transmission infrastructure is where the shortage sits, so that is where demand is felt most. Fuel producers are among the sub-sector's companies.
+
+Expand is described as the largest independent natural gas producer in North America, producing from the Marcellus in Pennsylvania and the Haynesville and Bossier in northwest Louisiana, near Gulf Coast LNG and power markets. Natural gas sales were $7.4 billion in 2025 (61% of revenue). It also markets gas, its own and others', through a platform expanded with the Twin Eagle acquisition, which management said should help it prepare for demand from LNG, data centers, industry and electrification. Management expects "structural demand growth, led by new LNG export capacity, industrial demand, and power demand from data center expansion" to tighten the gas market. That puts Expand at the fuel end of the chain the Upside describes, and its scale and marketing arm give it the means to contract with generators or developers. But the sources show no signed data center supply contracts, volumes or power ventures, so its exposure is indirect, through gas demand and prices across its whole output rather than a distinct business. Its enterprise AI programme with Thoughtworks is for internal use and is not a source of sales growth.
+
+## The growth it's capturing now
+
+Expand's sales growth does not show AI demand distinctly. FY 2025 sales rose 176% to $11.65B, but that surge is mostly the all-stock combination of Chesapeake with Southwestern Energy in late 2024 (background knowledge, from the current growth read), which counts as acquired growth, plus a recovery from a very weak, low-price 2024 base. In 2026, growth slowed to 20% over nine months and 11% in Sep 2026, and in that quarter E&P oil and gas revenue rose only 2% while gas sales fell 3%; the growth came from marketing and from oil and NGL sales. Gross margin rose from 27% in FY 2024 to 63% TTM, consistent with higher gas prices rather than volume.
+
+How much of the higher gas price reflects data center demand cannot be measured from the inputs. It is a reasonable inference that data center demand is one of several forces management cites alongside LNG and industry, but nothing in the sales figures separates it, and Expand is not yet capturing data center demand in a way distinct from other gas producers.
+
+## The growth still ahead
+
+Expand is large: TTM sales of $13.69B and a market cap of $19.17B. Even a sizeable data center supply deal would be a modest share of its sales, so data center demand would move its growth mainly through its effect on gas prices and on volumes across the whole company; the inputs give no basis for a figure.
+
+On whether today's growth can last, it rests on gas prices and on the size gained through the merger, and margins well above FY 2024 suggest part of it would reverse if prices fell. Expand funds its operations from its own cash (free cash flow $2.46B TTM); the $1.40B acquisition in Sep 2026 was debt-funded, raising net debt to $4.51B, and the merger was paid in shares. Customer concentration is low: one purchaser was 11% of 2025 revenue before hedging. A little growth is locked in: about $536M of unsatisfied performance obligations at September 2026 on natural gas sales with a fixed price component and terms longer than one year, around 4% of TTM sales. The filings do not say how much converts within a year. Most sales carry variable pricing and are excluded from this figure, so it understates the volumes under contract; that is missing information, not evidence of none.
+
+On what it is building, capex is steady at about 23% of sales and close to D&A (1.1x TTM), guided at about $3.0 billion for 2026 to turn in line 205 to 235 gross wells with 11 to 12 rigs. The 10-K also plans about $4.2 billion over five years to develop proved undeveloped reserves. This sustains and modestly grows production across both basins; nothing in the inputs shows investment aimed specifically at data center supply.

@@ -1,0 +1,23 @@
+# TTAN: ServiceTitan, Inc.
+
+## Its AI growth opportunity
+
+ServiceTitan is confirmed only in Data. The Data Upside says demand for task-specific data grows with agent adoption, and that holders with proprietary data and existing customers can build domain-specific applications on it, which is where the value ends up. ServiceTitan is the kind of holder the sub-sector file describes as vertical software: it is the system of record for trades contractors' scheduling, dispatch, estimates, invoicing and payments, and claims "the largest proprietary data asset in our industry". It uses that data to build trade-specific AI (Titan Intelligence and the agentic layer Atlas) and sells it as paid add-ons: Virtual Agents for calls, Contact Center Pro, Dispatch Pro, Field Pro coaching, and Max, a package for "end-to-end AI automation" made available to all residential contractors in October 2026.
+
+This sits where the Data Upside says demand grows, with one qualification from the Upside: transaction records and configuration settings are easier to replicate than accumulated judgement about how work gets done. ServiceTitan's data mixes both, and features like technician matching and coaching draw on the harder-to-copy kind (an inference). Its opportunity is confined to the trades, which the AI role read says is where the evidence points. Homh, a consumer platform letting homeowners' AI agents book contractors, would add a Tools-like role, but it is early and unproven. The named risks, slow AI adoption by contractors and competition from general-purpose agents and "vibe-coded" software, bear on how much of the opportunity it captures.
+
+## The growth it's capturing now
+
+Sales grew 21.3% over the trailing year to Oct 2026, slowing from 26.5% a year earlier, and quarterly growth fell to 18.8% in Oct 2026. The slowdown comes from subscription revenue (74% of sales), which grew 26% in FY Jan 2026 but 20% in the Oct 2026 quarter, while usage revenue (payments and transactions, 24%) held at 23%. No acquisitions contribute.
+
+The filings give no AI revenue figure. AI features are sold inside subscription add-ons, so they sit in the subscription line that is slowing. News cited in the AI role read says Max is at about 500 locations, with 800 targeted by fiscal 2027, and that migration to Max is weighing on subscription growth; the stock fell nearly 30% on September 9, 2026 and law firms are investigating disclosures about Max. On this evidence, ServiceTitan is not yet capturing AI growth in its sales: its AI products are being rolled out, and the transition to Max appears, for now, to be a drag on subscription growth rather than a lift (an inference from the news reports and the subscription slowdown).
+
+## The growth still ahead
+
+Size makes AI potentially significant. Trailing sales are $1.11B and the market cap $5.92B, and the whole business is the trades platform the AI is built into, so successful AI add-ons sold to its roughly 10,800 Active Customers would show up directly in company growth. Over 2,000 customers have annualised billings above $100,000 and make up more than 60% of billings, so the largest customers, who are growing through consolidation, are the most likely early buyers of Max (an inference). The inputs do not support a figure for how much Max could add.
+
+Locked-in growth is limited by the contract structure. RPO was $562.9M at Oct 2026, about half of trailing sales, with about 52% (about $293M, roughly 26% of trailing sales) expected within 12 months; it excludes usage, upsell and payments fees. RPO rose from $492.4M at Jan 2026. Many contracts are monthly or renew for one-year terms, and the company itself says RPO is less applicable to it than to peers.
+
+On durability, growth is financed from its own cash: free cash flow was 149.04M over the trailing year and net cash has risen to 490.96M, with the share count up 3.8%, mostly stock compensation. Gross margin has levelled off at about 71%, so growth is not price-led. Fees from one third-party payment processor are about 12% of revenue, so part of usage growth depends on that relationship. Most customers are small and medium-sized businesses, which the filings note are harder to retain and more exposed to the economy.
+
+ServiceTitan is investing in the AI products. R&D was $371.78M over the trailing year (33.4% of sales), rising from $78.52M in the Oct 2025 quarter to $101.27M in Oct 2026, and the 10-Q cites $11.5M more technology spend on AI over nine months plus inference costs. Capex is negligible because it runs on cloud hosting and third-party models from Microsoft and OpenAI. Whether this spending turns the Max transition from a drag into growth is the open question the inputs cannot answer.

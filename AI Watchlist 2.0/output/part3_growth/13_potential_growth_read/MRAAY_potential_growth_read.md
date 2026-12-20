@@ -1,0 +1,21 @@
+# MRAAY: Murata Manufacturing Co., Ltd.
+
+## Its AI growth opportunity
+
+Murata is confirmed in Racks and servers, where the Upside says demand grows as more accelerators are bought and more data centers built, because every accelerator has to be deployed in a rack, and the companies that assemble the whole system get the volume. Murata does not assemble servers or racks; it sits one level down, as a component supplier. From background knowledge, it is the world's largest maker of multilayer ceramic capacitors (MLCCs), and AI servers use far more MLCCs per board than conventional servers to stabilize power to accelerators; it also sells power supply modules for data center and server use (background knowledge). So the rack-and-server growth reaches it through rising component content per AI board rather than through system volume, and rising power density per rack would add to that content (inference).
+
+The sources themselves show none of this. Murata has no SEC filings, no revenue breakdown was available, its description does not mention data centers or AI, and there were no AI news articles in 13 weeks. Its largest markets are smartphones and automotive (background knowledge), so AI servers are one end market among many. The opportunity is plausible, and its size relative to Murata's business cannot be gauged from the inputs.
+
+## The growth it's capturing now
+
+Sales growth has picked up: trailing sales of 2.04T yen are up 15.3% after 3.4% a year earlier, and quarterly growth went from −1.3% to 7.3% in 2025 to 13.9%, 22.3% and 18.7% in the three quarters to Sep 2026. Gross margin rose from 39% in FY2024 to 46% in Jun–Sep 2026, which suggests better pricing, mix or utilisation alongside volume. None of the growth is acquired.
+
+The sources cannot show how much of this comes from AI. With no product or market breakdown, the acceleration could reflect AI server MLCC demand, which Murata has cited in its own recent results (background knowledge), a smartphone or automotive recovery, yen movements, or an easy comparison (the 22.3% quarter was measured against one that fell 1.3%). The coincidence of faster growth and a higher gross margin fits with stronger demand for high-end capacitors, which is where AI server demand would show (inference), but this is not evidenced. The most that can be said is that Murata's growth is consistent with capturing some AI server demand, with the share unknown.
+
+## The growth still ahead
+
+Murata is large: 2.04T yen of TTM sales, roughly $13–14B at recent exchange rates (background knowledge), and a 63.24B USD market cap. AI servers are one market alongside smartphones, autos, industrial and telecom, so even fast-growing AI demand for components would be diluted in total growth unless AI-related products become a large share, and the sources do not say how large they are now.
+
+Today's growth looks self-funded and durable on its financing: free cash flow was 231.74B yen TTM, net cash is 549.02B yen and unchanged over two years, and the share count is falling through buybacks. The current growth read notes the gross margin is well above FY2024's 39%; if part of that reflects a tight component market, part of the margin lift could be temporary, though that bears more on profit than on sales. There are no filing passages, so nothing is known about customer concentration, backlog or multiyear agreements; that is missing information, not evidence that none exists.
+
+Murata is investing heavily for a component maker. Capex rose to 259.37B yen in FY Mar 2026 (13.4% of sales) and 258.56B TTM, with capex/D&A of 1.4x, so it is adding capacity rather than just maintaining it, and R&D has risen steadily from 6.1% of sales in FY2022 to about 8.5%. The Mar 2026 quarter's capex of 112.99B (24.1% of sales) stands out. The Sep 2025 quarter's capex (277.70M) and R&D (258.87M) are clearly wrong in FMP's data and should not be relied on. The sources do not say what the capacity is for, so whether it is aimed at AI server components cannot be determined; from background knowledge, Murata has been expanding MLCC capacity. The inference is that Murata is building capacity into rising demand, which positions it to supply more if AI server content keeps rising, but how much of its future growth that adds cannot be sized from the inputs.

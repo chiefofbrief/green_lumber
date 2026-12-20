@@ -1,0 +1,21 @@
+# CRK: Comstock Resources, Inc.
+
+## Its AI growth opportunity
+
+Comstock is in Power. The Upside says demand for power grows as data centers are planned and built, some of it contracted before a site is finished, that natural gas captures the near-term demand because it is the only source that reliably supplies power on site now, and that the processing, gathering and transmission infrastructure is where the shortage sits. The Power section also names last-mile connections from a main pipeline as a constraint that can take a year or more.
+
+Comstock is a Haynesville and Bossier shale gas producer with about 1.07 million acres in North Louisiana and East Texas, and it has one project aimed directly at data centers: its 10-K says it is partnering with NextEra Energy Resources to supply natural gas for new power generation in its Western Haynesville area to support hyperscaler data center development, with initial capacity of 2 GW and potential expansion to 8 GW. Supplying gas from acreage near the generation site addresses the last-mile constraint, and Comstock builds midstream in the Western Haynesville, which puts it partly in the gathering infrastructure the Upside names. That gives it a more direct route to data center demand than a producer selling only into general markets. Management also cites access to Gulf Coast demand from LNG exports, "expansion of power generation for data centers" and petrochemicals. Beyond the NextEra project, its AI exposure is indirect, through gas prices and volumes.
+
+## The growth it's capturing now
+
+Comstock is not capturing AI growth in its sales yet. Sales rose 53.8% in FY 2025 (FMP) but have turned down: −25.2% in Jun 2026 and −14.6% in Sep 2026, with filing revenue down 7% over nine months. The 2025 rebound came from higher gas prices against a weak 2024 and from gas services (marketing of purchased gas, +143%), and the 10-K total included a $292M gain on asset sales. In 2026, gas production revenue is roughly flat (−3% over nine months), and the decline comes from gas services (−54% in Q3).
+
+The sources give no timing, volumes, contract terms or revenue for the NextEra partnership, and the Q3 2026 10-Q and recent news add nothing on it, so it has not reached revenue. Whether data center demand contributed to higher gas prices in 2025 cannot be measured from the inputs. Comstock's AI opportunity is therefore ahead of it, not in today's sales.
+
+## The growth still ahead
+
+Comstock has TTM sales of $2.11B and a market cap of $3.13B. Gas to supply 2 GW of continuously running generation, and potentially 8 GW, is likely a meaningful volume against a company of this size, and the AI link would then cover a dedicated part of its output rather than only the gas price. The inputs give no price, volume or start date, so the effect on growth cannot be put in figures, and the partnership is described without signed volumes.
+
+Nothing is locked in under disclosed backlog or contracts. The filing passages contain no remaining performance obligations, take-or-pay terms or customer concentration figures; this is missing information, not evidence that there are none. On whether growth can last, today's sales move with gas prices and marketing volumes, and the 2025 gain included a one-off asset sale. Spending is funded externally: free cash flow was −$818.80M TTM and negative every year since FY 2023, net debt rose to $3.43B, and in 2026 Comstock drew $540M net on its bank facility and received $581.6M of contributions from noncontrolling interests, mainly a $600M investment for a 27% stake in its PGS subsidiary that funded the redemption of an earlier $445M interest. Continued development, including the Western Haynesville, depends on that funding continuing.
+
+On what it is building, investment is heavy and rising: capex of $1.67B TTM (78.9% of sales, 2.6x D&A), with 2026 guided at $1.4–1.5 billion, focused on Haynesville and Bossier development "including the exploration and development of our Western Haynesville acreage." Exploratory drilling and completion spending rose from $345M to $469M in the first nine months of 2026, and midstream spending was $223.6M in 2025 and $117.2M in nine-month 2026. That shows Comstock building production and gathering capacity in the area tied to the NextEra project, ahead of any disclosed contract.

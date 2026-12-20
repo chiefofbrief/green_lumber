@@ -1,0 +1,23 @@
+# DY: Dycom Industries, Inc.
+
+## Its AI growth opportunity
+
+Dycom is in two sub-sectors, Networking and Electrical equipment, both as a contractor. In Networking, the Upside says optical links beyond the rack keep growing, and that scale across, the fiber that links data centers, grows when a single site runs out of power and computing has to be spread across sites. Dycom's Communications segment builds fiber networks, and news cited in the AI role read reports a shift toward long-haul fiber and data center interconnect, with more than $2 billion of such work contracted. That sits in the scale-across part of the Upside, as the builder of the fiber rather than the maker of the optics where most of the value in optical links lies. Much of the segment still serves telecom and cable operators on fiber-to-the-home, wireless and maintenance, which is not AI demand.
+
+In Electrical equipment, the Upside names electrical contractors that install the equipment and says every new data center needs them. Dycom's Building Systems segment, formed by buying Power Solutions ($1.95 billion, electrical and energy management systems for data centers in the Washington D.C., Maryland and Virginia area) and National Technology Integrators ($275 million, low-voltage engineering), sits there, serving customers "who focus on data center infrastructure to support AI needs". Its concentration in Northern Virginia places it in one of the densest data center markets (background knowledge). It gains from site volume rather than equipment scarcity.
+
+## The growth it's capturing now
+
+Reported growth overstates what Dycom is capturing organically, but the acquired part is itself AI work. Sales rose 44.7% to $7.48 billion TTM. Building Systems, which had no sales before fiscal 2026, contributed $442 million (21%) in the October 2026 quarter and $1.23 billion over nine months, adding roughly 30 points to reported growth. That revenue is almost entirely data center electrical and cabling work and counts toward sales, so the AI business is a meaningful share of the company already.
+
+Communications, the organic core, grew 11% in the quarter and 17% over nine months, in line with its 13–16% pace of the prior two years. The AI role read attributes part of that segment's demand to hyperscaler and data center fiber, but the inputs do not separate it, and news notes fiber-to-the-home will fall in fiscal 2028 and AT&T has cut capex, which offsets it. Building Systems' growth therefore better reflects the AI business, and Communications' steady rate reflects a mix in which data center fiber is growing inside a broader telecom base.
+
+## The growth still ahead
+
+Weighed against its size, the AI opportunity matters a lot for Dycom. Sales TTM are $7.48 billion (market cap $5.46 billion, below annual sales). Building Systems at an annualised run rate of about $1.8 billion (four times the latest quarter) plus data center fiber within Communications puts a meaningful part of the company in AI work, and the long-haul and interconnect backlog is expected by news to be a key contributor in fiscal 2028.
+
+Backlog reached a record $12.91 billion at October 31, 2026, up from $9.54 billion in January, about 1.7 times TTM sales. Dycom expects 52% ($6.72 billion) within twelve months, about 90% of TTM sales. Building Systems backlog was $1.72 billion, $1.29 billion of it within twelve months; Communications backlog rose to $11.19 billion, with $5.42 billion within twelve months, so much of the increase is longer-dated work such as long-haul fiber. The filings stress that customers are generally not committed to specific volumes, that master service agreement backlog is estimated from the prior year's work, and that contracts can be cancelled, so it is less firm than a fixed order book.
+
+Today's growth depends on funding and on a few customers. The acquisitions were paid for mainly with debt: net debt rose from $955 million to $2.85 billion against TTM free cash flow of $266 million, and the share count rose 3.0%, so further acquired growth depends on borrowing capacity. The customer base is "highly concentrated" (AT&T is named, though its share is cut off in the passages), the hyperscaler and data center customers added with Power Solutions are themselves concentrated, and one customer, Brightspeed, disclosed going-concern doubt in the quarter. DSO rose to 112 days from 105.
+
+Dycom's investment is mostly fleet replacement: capex was $246 million TTM (3.3% of sales), guided at $210–220 million for fiscal 2027, with only $4.8 million in Building Systems over nine months. Its capacity to grow rests on its field workforce and acquisitions rather than plant, and the 10-K flags skilled labour for data center construction as a constraint.

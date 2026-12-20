@@ -1,0 +1,21 @@
+# OGE: OGE Energy Corp.
+
+## Its AI growth opportunity
+
+OGE sits in Power, where demand grows as data centers are planned and built, some of it contracted before a site is finished. The Upside places the near-term demand mainly with natural gas, as the only source that reliably supplies power on site, with nuclear, solar, batteries and geothermal further out.
+
+Through Oklahoma Gas and Electric, OGE is the vertically integrated utility for much of Oklahoma and western Arkansas, owning about 7,200 MW of coal, gas, wind and solar generation. It reaches data centers as the grid supplier and generator, not as an on-site gas provider, but its owned gas-heavy fleet in a gas-producing state puts it near the kind of reliable supply the Upside says captures near-term demand. Its one documented data center customer is Google, under a special contract with long-term commitments, minimum billing demand and energy charges, and upfront funding by the customer, and OG&E secured capacity from two solar facilities Google has under construction; a non-contested settlement was reached on September 9, 2026. Google has a large campus at Pryor, Oklahoma (background knowledge, as marked in the AI role read). The 10-K says interest from crypto mining and data mining to support AI has increased and such customers could become a significant portion of its revenue. The opportunity reaching it is therefore real but, on the sources, rests on one named customer with no load figures.
+
+## The growth it's capturing now
+
+Sales are growing slowly: TTM sales of 3.37B are up 2.4%, after about 10% in each of FY2024 and FY2025. Trailing growth fell from +18.0% to +2.4% as the quarters went flat to negative from Dec 2025 to Jun 2026, before a 13.2% rise in the Sep 2026 quarter. The current growth read ties the big swings to fuel costs passed through to customers rather than volume (inference), and FY2025 sales of 3.26B are still below FY2021's 3.65B.
+
+The sources do not tie any of the growth to data centers; the AI role read notes revenue rose 13% in the third quarter but only 4% over nine months, without attributing it. The Google contract was only settled in September 2026, so its revenue is likely still ahead (inference). On the inputs, OGE is not yet visibly capturing AI growth in its sales.
+
+## The growth still ahead
+
+Against TTM sales of 3.37B (market cap 10.21B), a hyperscale load could add meaningfully to a utility of OGE's size, but the sources give no size for the Google contract or any other pipeline, so the effect cannot be put in numbers. Because its revenue is regulated, growth would come mainly through rate base and sales volumes over several years (background knowledge).
+
+Its investment has not yet stepped up. Capex has been flat at about 1.05B to 1.18B a year since FY2022 (1.07B TTM, 32% of sales), with capex at about 1.9x D&A. The Sep 2025 quarterly capex of −523M conflicts with the 10-Q's segment figure of 229.5M, so that quarter is wrong in the data, but the annual and TTM figures agree with the filings. The 10-K plans 7.285B of capital spending from 2026 to 2030, about 1.4–1.5B a year, which would be roughly a third above today's level, including 600M for generation capacity projects and 1.33B for transmission, plus 695M of generation capacity construction commitments, most of it in 2027. OG&E is evaluating responses to its 2026 resource plan and expects to file for more preapprovals from late 2026, and the 10-Q says capital beyond the table, including incremental growth opportunities, will be evaluated. This suggests the plan could grow if data center load firms up (inference).
+
+Locked-in demand is limited on the sources. The Google contract's minimum billing demand and upfront customer funding mean part of that load is committed and paid for by the customer, but its value is not given. Customer deposits rose 14.5% in 2025 to 127M, which the 10-K attributes to more large commercial customers, and were 122M at Sep 2026, under 4% of sales. Funding depends partly on debt and new shares: free cash flow was −142M over the TTM, net debt rose from 4.84B in FY2023 to 5.85B, and the share count rose 3.0% over the TTM, with the 10-Q listing forward sale agreements and stock sales among future financing sources.
