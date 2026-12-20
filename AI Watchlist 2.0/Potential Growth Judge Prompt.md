@@ -38,3 +38,12 @@ For each symbol in the batch, in order:
 
 ### 3. Mark the batch done
 After the last company's file is saved, use the Edit tool to make the batch's line in `potential_growth_judge_batches.md` end with ` — done`. Change nothing else in the file.
+
+## Output
+- **Each judge file,** with the heading copied from the first line of the company's read:
+  ```
+  # SYMBOL: Company Name
+
+  Decision: keep
+  Reason: ...
+  ```
