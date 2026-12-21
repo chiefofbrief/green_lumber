@@ -513,6 +513,7 @@ Points from the model's own knowledge are labeled "(background knowledge)".
 - Potential growth sees only the read, so anything the read misses or gets wrong carries forward.
 - Where FMP's figures are inconsistent, the read says so and doesn't measure growth from them; those companies get thinner reads.
 - The batch size (30) was tested on one batch of 7 companies, not a full batch.
+- It can miss acquisitions or misread figures. In the step 13 run, the potential growth reads found several such errors in the filings, such as missed acquisitions and a growth rate that differed from the 10-K's, and used the filings' figures.
 
 #### Output
 In `output/part3_growth/11_current_growth_read/`:

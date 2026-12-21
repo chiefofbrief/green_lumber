@@ -88,6 +88,10 @@ From what this session's AI Role tests showed. The searches are in `AI Data Extr
 - Beyond searches: the deep dive's data summary could use the filings' revenue tags (segment and product revenue with growth), and its tags could show each passage's period.
 
 ## To address once the infrastructure is built
+- Pending deals: handle by hand once step 16 writes its list, checking each deal's status first. Signed deals can still fail, so these companies are judged like any other. From the step 13 reads (searched for deal language; a read that words its deal differently could be missed):
+  - Being bought: BRZE (Salesforce), CCC (taken private by a GTCR group), VRNS (Proofpoint; shareholder vote 22 December 2026), ZS (CrowdStrike, all-stock), CART (DoorDash), TXNM (Blackstone Infrastructure), LITE (Marvell, all-stock), MOD (Samsung).
+  - Merging: VECO (with Axcelis, all-stock), SHLS (with ARRAY; no terms in the sources), D (with NextEra).
+  - Unclear: RRC (the read says EQT "has agreed to, or proposed to" acquire it).
 - Graphs: `AI Sub-Sectors.md` names knowledge graphs only among companies that make data usable. Consider saying in the Data section that a holder whose data is already structured as a graph (e.g., Red Violet's identity graph) is closer to what models and agents can use.
 - Applications: no sub-sector in `AI Sub-Sectors.md` covers companies whose product is an AI application (e.g., SoundHound). Decide whether to add one.
 - Data centers: no sub-sector covers companies that build and lease AI data centers. In the step 8 run, two were kept with no sub-sector. Decide whether to add one.
