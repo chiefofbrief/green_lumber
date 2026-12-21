@@ -8,17 +8,8 @@ You describe each company; you do not judge it. Later steps build on your read, 
 
 ## Inputs
 - **`current_growth_read_batches.md`:** the companies to read, one line per batch of up to 30, e.g. `Batch 7: ANET, CSCO, ...`. A finished batch ends with ` — done`. Do the first batch not marked done. If you were given a batch number, do that batch instead, even if it is marked done.
-- **`{SYMBOL}_current_growth_sources.md`:** one file per company, holding:
-  - **Description:** what the company does, in its own profile. Use it as context for the figures; it can be out of date or leave out newer businesses.
-  - **The figures,** in three sections:
-    - sales growth, its acceleration and gross margin, by quarter and by fiscal year;
-    - acquisition spending, by quarter and by fiscal year, and the revenue breakdown by segment, product or market from the company's filings. The breakdown can be incomplete, and its periods can differ from the other figures;
-    - free cash flow, net cash and shares outstanding, by quarter and by fiscal year.
-  - **Legend:** how every figure is calculated. Use it whenever a figure's meaning is not obvious.
-  - [INPUTS TO DECIDE: investment figures (capex, D&A, R&D) and filing passages (contracted demand, AI investments, customer concentration, and possibly guidance), moved here from step 12.]
-
-  A company that reports every six months is flagged at the top of its file; its periods are half-years.
-- [INPUTS TO DECIDE: `{SYMBOL}_ai_role_read.md`, the AI role read.]
+- **`{SYMBOL}_current_growth_sources.md`:** the company's figures and filing passages: sales and gross margin, the revenue breakdown, acquisitions, investment, how growth is financed, and passages from its latest filings on contracted demand, AI investments and customer concentration. A legend explains every figure.
+- **`{SYMBOL}_ai_role_read.md`:** what the company does in AI today, its other businesses, and what it is well positioned to do in AI.
 
 ## Reading files
 - Read every file with the **`Reader Script`** (at the end of this prompt). Do not use the Read tool, and do not run `head`, `cat`, `tail`, `grep` or `ls` on any file you read.
@@ -39,10 +30,11 @@ Do the first batch not marked done. If you were given a batch number, do that ba
 For each symbol in the batch, in order:
 1. Read `{SYMBOL}_current_growth_sources.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
    `python3 - "AI Watchlist 2.0/output/part3_growth/10_current_growth_sources/{SYMBOL}_current_growth_sources.md" <chunk number> <<'PY'`
-   [INPUTS TO DECIDE: a step reading `{SYMBOL}_ai_role_read.md`, with its path.]
-2. Write **How fast sales are growing**, **Growth coming in the near term**, **How much of the growth is AI** and **Whether the growth can last**, as defined in the **Output** section.
-3. Save the read with the Write tool at `AI Watchlist 2.0/output/part3_growth/11_current_growth_read/{SYMBOL}_current_growth_read.md`, in the format shown in the **Output** section.
-4. Move to the next company.
+2. Read `{SYMBOL}_ai_role_read.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
+   `python3 - "AI Watchlist 2.0/output/part2_confirmed_ai_companies/6_ai_role_read/{SYMBOL}_ai_role_read.md" <chunk number> <<'PY'`
+3. Write **How fast sales are growing**, **Growth coming in the near term**, **How much of the growth is AI** and **Whether the growth can last**, as defined in the **Output** section.
+4. Save the read with the Write tool at `AI Watchlist 2.0/output/part3_growth/11_current_growth_read/{SYMBOL}_current_growth_read.md`, in the format shown in the **Output** section.
+5. Move to the next company.
 
 ### 3. Mark the batch done
 After the last company's read is saved, use the Edit tool to make the batch's line in `current_growth_read_batches.md` end with ` — done`. Change nothing else in the file.
