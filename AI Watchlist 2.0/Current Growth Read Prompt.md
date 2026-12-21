@@ -39,7 +39,7 @@ For each symbol in the batch, in order:
    `python3 - "AI Watchlist 2.0/output/part3_growth/10_current_growth_sources/{SYMBOL}_current_growth_sources.md" <chunk number> <<'PY'`
 2. Write **Sales trajectory**, **What's driving it** and **How growth is financed**, as defined in the **Output** section.
 3. Save the read with the Write tool at `AI Watchlist 2.0/output/part3_growth/11_current_growth_read/{SYMBOL}_current_growth_read.md`, in the format shown in the **Output** section.
-4. Move to the next company. Report your progress after every ten companies.
+4. Move to the next company.
 
 ### 3. Mark the batch done
 After the last company's read is saved, use the Edit tool to make the batch's line in `current_growth_read_batches.md` end with ` — done`. Change nothing else in the file.

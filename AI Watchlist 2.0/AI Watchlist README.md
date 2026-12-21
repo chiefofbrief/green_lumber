@@ -244,7 +244,7 @@ For each company, it runs three scripts, then combines their outputs.
    - Fetches the last 13 weeks of FMP news, one request per week.
    - Keeps an article if its title or excerpt mentions an AI term or a major AI lab, hyperscaler or chip maker. A company's own name doesn't count for its own news.
    - Keeps up to 4 a week, newest first: title, source, date and excerpt, not the full article.
-4. **Read batches.** With `--potential`, it also writes `ai_role_read_batches.md`: every potential AI company, in industry order, in batches of 15 (`BATCH_SIZE` in the script). Each batch is one AI role read session.
+4. **Read batches.** With `--potential`, it also writes `ai_role_read_batches.md`: every potential AI company, in industry order, in batches of 10 (`BATCH_SIZE` in the script). Each batch is one AI role read session.
 
 The source file puts the first three together under a header with the symbol and name, in this order: Description (from `potential_ai_companies.csv`), Revenue breakdown, Filing passages, News.
 
@@ -292,7 +292,7 @@ Points from the model's own knowledge are labeled "(background knowledge)".
 #### Known limitations
 - Later steps see only the read, so anything the read misses or gets wrong carries forward.
 - Thin sources (small companies, no SEC filings) make thin reads; the model's background knowledge fills some gaps but can be out of date.
-- The batch size (15) hasn't been tested on every mix of companies. A batch where many companies have large source files, such as big chip or networking companies, could push the session toward its context limit or leave later reads with less care.
+- The batch size (10) hasn't been tested on every mix of companies. A batch where many companies have large source files, such as big chip or networking companies, could push the session toward its context limit or leave later reads with less care.
 
 #### Output
 In `output/part2_confirmed_ai_companies/6_ai_role_read/`:

@@ -5,7 +5,7 @@
 You describe each company; you do not judge it. Later steps decide which companies to keep, and how much they could grow, from your read alone, without the sources, so the read must be accurate, complete and grounded in evidence.
 
 ## Inputs
-- **`ai_role_read_batches.md`:** the companies to read, one line per batch of up to 15, e.g. `Batch 7: ANET, CSCO, ...`. A finished batch ends with ` — done`. Do the first batch not marked done. If you were given a batch number, do that batch instead, even if it is marked done.
+- **`ai_role_read_batches.md`:** the companies to read, one line per batch of up to 10, e.g. `Batch 7: ANET, CSCO, ...`. A finished batch ends with ` — done`. Do the first batch not marked done. If you were given a batch number, do that batch instead, even if it is marked done.
 - **`AI Sub-Sectors.md`:** describes each AI sub-sector: what it is, the companies in it, and its upside and downsides.
 - **`{SYMBOL}_ai_role_sources.md`:** one file per company, holding:
   - **Description:** what the company does, in its own profile.
@@ -39,7 +39,7 @@ For each symbol in the batch, in order:
 2. Write **What it does in AI today** and **Its other businesses**, as defined in the **Output** section, from what the sources show.
 3. Write **What it is well positioned to do in AI**, as defined in the **Output** section, resting each point on the evidence in the first two sections.
 4. Save the read with the Write tool at `AI Watchlist 2.0/output/part2_confirmed_ai_companies/6_ai_role_read/{SYMBOL}_ai_role_read.md`, in the format shown in the **Output** section.
-5. Move to the next company. Report your progress after every five companies.
+5. Move to the next company.
 
 ### 4. Mark the batch done
 After the last company's read is saved, use the Edit tool to make the batch's line in `ai_role_read_batches.md` end with ` — done`. Change nothing else in the file.
