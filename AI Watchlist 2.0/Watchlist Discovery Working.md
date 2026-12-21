@@ -74,6 +74,17 @@ Agreed so far:
 
 The prompt is being written in `Potential Growth Judge Prompt.md`, one approved piece at a time.
 
+## Part 3 redesign: two growth lenses (in design)
+The step 15 run kept companies whose AI growth is already visible and quantified, through backlog, contracts or targets, and dropped those whose growth has not shown yet. Part 3 asked one growth question, potential, and fed it the current growth evidence, so the evidence crowded out the extrapolation. The step 15 output is kept for comparison.
+- **Objective:** from the confirmed AI companies, find those where AI could drive strong sales growth, either through growth that is under way now or coming in the near term, or through potential that has not shown yet. Later steps order them for deep dives by valuation and financial status.
+- **Two lenses, independent and allowed to overlap.** They are separated by the kind of reasoning, not by time: current growth is based on evidence, and potential growth is extrapolation. They are not mutually exclusive, because counting only growth beyond what a company already captures dropped companies such as MU. They are not nested, because that would bring the evidence back into potential growth.
+- **Current growth question (verbatim):** Is AI driving substantial sales growth at the company now or in the near term, and can that growth last?
+  - Whether it can last covers funding, temporary margins and customer concentration.
+- **Potential growth question (verbatim):** Could AI drastically increase the company's sales?
+  - No time limit. It extrapolates from the company's position and what it is doing, and leaves out downsides.
+- **Combining:** a company that clears both lenses is, all else equal, the most interesting. Whether clearing either one is enough to pass is not decided; it could let most physical companies through.
+- **Order of work:** the redesign starts at step 10: current growth sources, read and a new judge; then potential growth sources, read and judge; then combining.
+
 ## To do: deep dive search changes (agreed, not yet made)
 Also in `AI Deep Dive/Deep Dive Working.md`. Do these after the watchlist work is finished.
 From what this session's AI Role tests showed. The searches are in `AI Data Extraction Prompt.md`.
