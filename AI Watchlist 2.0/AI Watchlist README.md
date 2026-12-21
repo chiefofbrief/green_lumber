@@ -354,7 +354,7 @@ Give `AI Role Judge Prompt.md` to the model. It does the first batch in `ai_role
 #### What it does
 1. Reads `ai_role_judge_batches.md` to find its batch.
 2. Reads `AI Sub-Sectors.md` in full.
-3. Judges the batch's companies in groups of 10. For each one, it reads its `{SYMBOL}_ai_role_read.md` in full, then decides and saves its judgment before moving on.
+3. For each company in the batch, in order: reads its `{SYMBOL}_ai_role_read.md` in full, then decides and saves its judgment before moving on.
 4. Each judgment answers this question: *"does it belong on a watchlist of AI companies? To answer it, ask: based on its AI Role read, does the company have a meaningful role in the AI sub-sectors today, or a credible path to meaningfully benefit from their growth, and in which sub-sectors? Meaningful means large enough to matter to the company as a whole."*
 
    It works through the question in two parts:
@@ -368,7 +368,7 @@ Points from the model's own knowledge are labeled "(background knowledge)".
 - It judges from the read and its own knowledge only, so it inherits any gaps in the read.
 - Companies with thin reads, such as those without SEC filings, can be kept mainly on the model's own knowledge.
 - The sub-sectors it assigns can shift between runs. In testing, the keep and drop calls held, but two of 8 companies gained a sub-sector on a rerun.
-- The batch size (30) and the groups of 10 are estimates of what the model judges well in one session, not tested limits.
+- The batch size (30) is an estimate of what the model judges well in one session, not a tested limit.
 - Keeping companies whose role is real but unsized makes the list lean inclusive. That's by design: the growth step narrows it further.
 
 #### Output

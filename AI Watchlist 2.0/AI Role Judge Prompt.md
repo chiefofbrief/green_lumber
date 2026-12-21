@@ -35,14 +35,13 @@ Do the first batch not marked done. If you were given a batch number, do that ba
 Read `AI Sub-Sectors.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
 `python3 - "AI Sub-Sectors.md" <chunk number> <<'PY'`
 
-### 3. Judge each company, in groups of 10
-Take the batch's symbols in order, ten at a time. Before each group, review the definitions in the **Output** section. For each symbol in the group:
+### 3. Judge each company
+For each symbol in the batch, in order:
 1. Read `{SYMBOL}_ai_role_read.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
    `python3 - "AI Watchlist 2.0/output/part2_confirmed_ai_companies/6_ai_role_read/{SYMBOL}_ai_role_read.md" <chunk number> <<'PY'`
 2. Decide the **Sub-sectors** and the **Decision**, and write the **Reason**, as defined in the **Output** section.
 3. Save the file with the Write tool at `AI Watchlist 2.0/output/part2_confirmed_ai_companies/8_ai_role_judge/{SYMBOL}_ai_role_judge.md`, in the format shown in the **Output** section.
-
-After each group, report your progress: how many companies you have judged, kept and dropped so far.
+4. Move to the next company.
 
 ### 4. Mark the batch done
 After the last company's file is saved, use the Edit tool to make the batch's line in `ai_role_judge_batches.md` end with ` — done`. Change nothing else in the file.
@@ -79,6 +78,7 @@ After the last company's file is saved, use the Edit tool to make the batch's li
 - **Treating thin coverage as evidence against.** The news covers only 13 weeks, and covers large companies far more than small ones. For a smaller company, a sparse read is missing information, not a missing role.
 - **Favouring what already shows in results.** A role or path can matter before it shows in revenue.
 - **Holding digital paths to a different bar than physical ones.** Physical roles often show up in orders now; digital ones often show up in products and plans. Do not assume the digital upside comes later or is less certain.
+- **Judging a company against the others in its batch.** The batch is sorted by industry, so similar companies come one after another. Judge each one against the question alone, not against the companies before it.
 - **Judging the later companies less carefully than the early ones.**
 
 ## Rules
