@@ -1,0 +1,4 @@
+# RCRUY: Recruit Holdings Co., Ltd.
+
+Decision: drop
+Reason: The read finds no AI activity for Recruit in its sources, and its place in Data rests on background knowledge that Indeed and Glassdoor hold hiring data and are launching AI agents (background knowledge). Growth recovered to 14.7% TTM, but the read ties it to an easy comparison and possibly a weaker yen (background knowledge), not to AI, and no revenue breakdown shows which division drove it. On ¥4.09T of sales, AI would need to lift monetization across Indeed and Glassdoor broadly, and Staffing, the largest division by revenue (background knowledge), sits outside the opportunity and dilutes any gain, while AI-automated hiring could also shrink the demand its platforms serve. None of the growth ahead is sized, so the read does not show it large enough to drastically increase total sales.

@@ -1,0 +1,4 @@
+# KC: Kingsoft Cloud Holdings Limited
+
+Decision: keep
+Reason: Kingsoft Cloud rents GPU cloud to Chinese AI customers and offers a model API and agent runtime, which sit where the read says Runtime demand grows with model use and agent adoption. AI cloud gross billings rose 115% to RMB 1.68 billion in Q3 2026, about 48% of that quarter's revenue, pulling total growth to 40.4%, and the read judges that more of the opportunity is still ahead. With AI already about half of revenue and growing more than twice as fast as the total, continued AI demand can keep total sales growing fast on a RMB 12.01 billion base, enough to drastically increase them. The limits are GPU supply under export controls, two customers at 23% and 12% of revenue, and growth funded by debt and new shares, but these bear on how much it captures rather than on the size of the growth ahead.

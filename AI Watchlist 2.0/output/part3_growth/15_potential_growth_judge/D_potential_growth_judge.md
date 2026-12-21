@@ -1,0 +1,4 @@
+# D: Dominion Energy, Inc.
+
+Decision: keep
+Reason: Dominion is the utility for Loudoun County, the largest data center concentration in the world (background knowledge), and coverage says it has contracted about 54 GW of data center capacity, more than twice the peak load its Virginia system serves today (background knowledge). It is already capturing that demand, with Dominion Energy Virginia revenue up 29% over nine months and about 23% net of fuel, and total sales up 21.5% to $19.21B in the TTM. Much more is ahead: the $64.7 billion 2026–2030 capital plan, about two-thirds of TTM sales each year, is built to meet that demand, and regulated revenue follows rate base. A possible Virginia rate freeze and the pending NextEra merger add risk, but the AI growth still ahead is large enough to drastically increase total sales.

@@ -1,0 +1,4 @@
+# NTNX: Nutanix, Inc.
+
+Decision: drop
+Reason: Nutanix's private inference, model-routing and token-cost governance products sit in a narrow slice of the Runtime and Trust demand, on-premises and neocloud inference rather than the public clouds where most AI runs, and public clouds and larger vendors offer similar platforms. None of its 13–15% growth can be tied to AI: there is no AI revenue or customer figure, the key products were announced only in October 2026, and growth comes from the hybrid cloud core, likely helped by VMware migrations (background knowledge). The read says AI products would need to reach hundreds of millions of dollars just to move its growth by several points on 2.96B of sales, with no sign of that scale. The AI growth still ahead is not large enough to drastically increase total sales.

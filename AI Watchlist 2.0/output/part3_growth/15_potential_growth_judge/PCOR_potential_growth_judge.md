@@ -1,0 +1,4 @@
+# PCOR: Procore Technologies, Inc.
+
+Decision: drop
+Reason: Procore holds construction project data that carries some of the accumulated judgment the read calls hard to replicate, and it is building and buying AI on it (Procore AI agents, AI Go, Datagrid) with a way to charge for it. But the 10-Q says these developments are "not yet material", no AI revenue figure exists, and its organic growth of about 16% comes from core subscriptions and large customers. The read judges that on a base of about 1.5B, AI products would need wide adoption to add many points of growth, and general-purpose AI agents are named as competition, while its link to data center construction is unsized background knowledge. The AI growth still ahead is not shown to be large enough to drastically increase total sales.

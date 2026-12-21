@@ -1,0 +1,4 @@
+# ETR: Entergy Corporation
+
+Decision: keep
+Reason: Entergy is building dedicated generation for gigawatt-scale campuses, led by Meta's Hyperion, where regulators approved 5,278 MW of gas plants for about $12.9 billion in December 2026 with Meta paying its full power costs under 20-year minimum bills, plus Google's Arkansas campus and AWS in Mississippi. Planned capital investment of $17.24B in 2027 alone exceeds TTM sales of $14.04B, and regulated revenue follows rate base, so the read infers years of revenue growth as these plants enter service. Growth is already around 10–15% with data centers named as a driver, and customer advances of $4.2B show much of the build is committed. Dependence on a few AI customers is the main risk, but the AI growth still ahead is large enough to drastically increase total sales.

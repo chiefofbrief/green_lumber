@@ -1,0 +1,4 @@
+# PAY: Paymentus Holdings, Inc.
+
+Decision: drop
+Reason: Paymentus sits in a narrow corner of the Tools sub-sector, bill payment that assistants can call, and it already powers bill pay through a large retailer's voice assistant and PayPal's app, but it shows no adoption of agent payment protocols and calls its AI "not material at this time". Its +26.5% trailing growth predates any AI channel and comes mainly from adding billers and moving payments to digital, and that growth is slowing, to +19.8% in the September 2026 quarter, with gross margin sliding from 30% to 25%. The read says the size of any shift to agent-initiated bill payment is not supported by the inputs: the voice-assistant channel is not sized and no AI revenue is reported. With little locked in (RPO under 1% of sales) and R&D at a falling 4.4% of sales, the AI growth still ahead is not shown to be large enough to drastically increase its sales.

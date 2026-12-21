@@ -1,0 +1,4 @@
+# DELL: Dell Technologies Inc.
+
+Decision: keep
+Reason: Dell sits where the Racks and servers Upside says the volume goes, as a system assembler selling AI servers to hyperscalers, neoclouds and, through AI Factory, to enterprises its sales force and financing can reach. AI server revenue was $22.0 billion in the October 2026 quarter, up 291% and 40% of revenue, and is now roughly a third of $179 billion in trailing sales. The growth ahead is still large against that base: AI backlog of about $132 billion after about $60 billion of orders in one quarter (per news), remaining performance obligations of about $174 billion, and demand exceeding supply into 2027. Price competition, memory constraints, customer concentration and the memory-driven part of traditional server growth that may not last are real risks, but the AI growth still ahead is large enough to drastically increase its total sales.

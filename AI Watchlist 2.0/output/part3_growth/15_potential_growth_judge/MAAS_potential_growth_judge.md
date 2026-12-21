@@ -1,0 +1,4 @@
+# MAAS: Maase Inc.
+
+Decision: drop
+Reason: Maase sits at the edge of Runtime rather than at its center: it brokers compute on third-party servers it does not own and mostly resells AI servers, and its AI revenue of RMB 153.7M in fiscal 2026 was acquired with Huazhi, not grown. Its small RMB 183.69M sales base makes the bar easy to clear in principle, but the read shows no evidence the growth ahead is large: the new contracts are each a few percent of sales, no backlog or multiyear agreements are disclosed, and the 20-F says hardware and custom solution revenue is concentrated and may not recur. Gross margin near zero points to low-margin hardware resale, and the distributed computing center that would put it where Runtime demand grows is still in planning with no definitive partner agreement. Beyond a full year of the acquired business, the read gives no basis for AI growth large enough to drastically increase its total sales.

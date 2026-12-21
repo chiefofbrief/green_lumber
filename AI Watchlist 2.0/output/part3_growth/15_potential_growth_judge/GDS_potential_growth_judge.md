@@ -1,0 +1,4 @@
+# GDS: GDS Holdings Limited
+
+Decision: keep
+Reason: GDS leases data centers to China's largest cloud and internet companies, and the read says AI demand is arriving in its order book rather than its revenue: underlying sales growth is only about 6–11%, but it booked 686 MW by Q3 2026 toward a target of about 1 GW and expects a year-end backlog of 1.15 GW. The read calls a booking year of about 1 GW large against RMB 12.55B of TTM sales, and since colocation is effectively its whole business, delivering those bookings would drive its total sales. Capex rose to 72% of sales in the Sep 2026 quarter, showing it is building to deliver them. Export controls, dependence on three internet customers for over 80% of new business and reliance on outside funding could slow capture, but the booked growth still ahead is large enough to drastically increase its total sales.

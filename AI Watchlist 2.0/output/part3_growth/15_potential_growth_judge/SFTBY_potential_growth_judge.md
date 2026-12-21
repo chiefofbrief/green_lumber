@@ -1,0 +1,4 @@
+# SFTBY: SoftBank Group Corp.
+
+Decision: drop
+Reason: Within SoftBank's sales, the AI opportunity reaches mainly Arm, whose processor designs sit where the Processors Upside says CPU and custom-chip demand grows, but Arm is a small share of ¥8.40 trillion of group sales (background knowledge), so even fast Arm growth adds only a few points to the group. The largest source of sales, the Japanese telecom unit (background knowledge), is not in an AI sub-sector, and its biggest AI exposure, the $30 billion OpenAI stake, shows up in investment results, not sales. The inputs cannot show how much of its +11.3% growth comes from AI, and its large capex for infrastructure is not tied to any sales it will produce, while funding depends on heavy borrowing. The AI growth still ahead in its sales is not large enough to drastically increase its total sales.

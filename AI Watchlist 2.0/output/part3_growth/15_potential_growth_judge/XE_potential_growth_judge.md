@@ -1,0 +1,4 @@
+# XE: X-Energy, Inc. Class A Common Stock
+
+Decision: keep
+Reason: X-energy is not yet capturing AI demand in its sales, since its $198M of TTM revenue is likely mostly government cost-share and engineering work (background knowledge), but almost all of its AI opportunity is still ahead and it is very large against that base. Amazon has first-priority Xe-100 slots across 2031 to 2039 and is working toward at least 5 GW, including a proposed 960 MW, 12-unit plant with AEP, and the 10-Q pipeline exceeds 11 GWe and 144 reactors; the read infers a single such plant would be many times today's sales. Reactors and fuel are its whole business, so this growth would dominate its sales. The commitments are contingent rights that can be delayed or terminated, and the read places nuclear in longer-dated Power demand with first reactors in the early 2030s, but if even part of the pipeline converts, the growth ahead would drastically increase total sales.

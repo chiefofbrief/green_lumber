@@ -1,0 +1,4 @@
+# BEPC: Brookfield Renewable Corporation
+
+Decision: drop
+Reason: BEPC owns hydro, wind and solar generation sold under contracts, which the read places among the sources the Upside puts further out rather than where near-term data center demand is strongest. The read gives no AI-related revenue or named data center contracts, and its 27.8% TTM sales jump is likely low-margin or pass-through revenue after a weak 2025 rather than AI demand, against steady 4–10% growth before 2025. The group-wide Microsoft and Google frameworks (background knowledge, as marked in the AI role read) reach this listed vehicle only in part, and its large 2025 contracting at an average $42/MWh looks like existing assets rather than new capacity for data centers. With about 90% of 2026 generation already contracted, modest investment and no sized AI pipeline, the AI growth still ahead is not shown to be large enough to drastically increase its total sales.

@@ -1,0 +1,4 @@
+# FICO: Fair Isaac Corporation
+
+Decision: drop
+Reason: FICO's headline growth of 27.3% to $2.53B is mostly not AI: about $473M of the $544M increase came from business-to-business credit scores after a one-quarter price step (mortgage score royalty increases, background knowledge), which fades once lapped. Its AI business, the decisioning platform, grew 61% to $383M but is only about 15% of sales, much of that growth is migration of existing customers, and the 15% fall in non-platform software left total Software up only 7%. Even at its fiscal 2026 pace, platform growth adds only a few points to company growth, in a market concentrated in banks and lenders where LLM developers and customer-built tools increasingly compete. The AI growth still ahead is not large enough to drastically increase its total sales.

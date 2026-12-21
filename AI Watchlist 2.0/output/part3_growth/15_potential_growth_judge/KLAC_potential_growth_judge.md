@@ -1,0 +1,4 @@
+# KLAC: KLA Corporation
+
+Decision: keep
+Reason: KLA's inspection and metrology tools sit close to the centre of the leading-edge, HBM and advanced packaging buildout, and its content per wafer rises with each node and package generation as well as with wafer volume. Process control is about 90% of sales, so the AI buildout drives most of the company, and growth sped up to 28.9% in the Sep 2026 quarter with management guiding the December quarter up about 43% (per news) and expecting wafer fab equipment spending above $200B in 2027. Backlog of $12.57B, about 87% of trailing sales and attributed by the 10-K to the AI infrastructure buildout, shows a large amount of growth already in hand. The business is cyclical and the 10-K warns AI capital spending may not be sustainable, but the growth still ahead, on volume and mix rather than pricing, is large enough to drastically increase total sales even for a company of its size.

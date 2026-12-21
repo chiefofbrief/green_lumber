@@ -1,0 +1,4 @@
+# BOX: Box, Inc.
+
+Decision: drop
+Reason: Box sits where the Data, Tools and Trust Upsides all point, holding permissioned enterprise content and making it usable by agents, and AI is a main reason growth roughly doubled from about 5% to 10–11%. But the read calls that effect incremental, about five points of added growth on a large subscription base, with AI sold as upgrades and entitlements on the core platform rather than a new business, and UBS expects about 10% annual growth through fiscal 2030, the current rate rather than a further step up. Short-term RPO growth of 14% points to growth holding near its current rate, and Microsoft and Google can bundle agent access to content into their own suites. The AI growth still ahead looks like a steady lift, not enough to drastically increase total sales.

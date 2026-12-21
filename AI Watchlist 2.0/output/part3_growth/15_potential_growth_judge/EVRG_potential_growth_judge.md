@@ -1,0 +1,4 @@
+# EVRG: Evergy, Inc.
+
+Decision: drop
+Reason: Evergy has signed large-load contracts with $8.9 billion of remaining minimum consideration over a 15-year weighted average term, which the read works out to roughly $0.6 billion a year, about 9% of TTM sales of $6.37B once those customers are in service. Actual revenue would likely be somewhat higher than the minimums (inference), and the $21.6 billion five-year capital plan adds rate-base growth, but that is a solid lift to a utility rather than a drastic change in its sales. Its reach is limited to Kansas and western Missouri, a smaller data center market than Virginia or Texas (background knowledge), and the read calls the opportunity meaningful for Evergy's size rather than large in absolute terms. The AI growth still ahead is therefore not large enough to drastically increase total sales.

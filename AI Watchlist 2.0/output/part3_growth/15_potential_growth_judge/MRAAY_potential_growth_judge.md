@@ -1,0 +1,4 @@
+# MRAAY: Murata Manufacturing Co., Ltd.
+
+Decision: drop
+Reason: Murata reaches AI demand one level down, through rising MLCC and power module content per AI server board (background knowledge), and the sources themselves show no AI or data center products, revenue or news. Its largest markets are smartphones and automotive (background knowledge), so AI servers are one end market among many in a large business of 2.04T yen in sales, and the read says even fast AI component demand would be diluted unless AI products become a large share, which the sources cannot show. Its 15.3% growth may come from AI server demand but could equally reflect a smartphone or automotive recovery, yen moves or an easy comparison. Capacity spending is high, but what it is for is unknown, so the read gives no basis for AI growth still ahead large enough to drastically increase total sales.

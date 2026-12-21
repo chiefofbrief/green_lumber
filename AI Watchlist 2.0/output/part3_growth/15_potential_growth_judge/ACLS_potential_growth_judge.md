@@ -1,0 +1,4 @@
+# ACLS: Axcelis Technologies, Inc.
+
+Decision: drop
+Reason: Axcelis's ion implanters are used in memory and logic, but the sources tie none of its revenue, customers or products to AI, a cited article describes limited direct data-center exposure, and much of its recent systems demand came from silicon carbide power devices and mature-node chips outside where the Upside says AI capacity is being added (background knowledge). It shows little sign of capturing AI growth: TTM sales of $890 million are up only 4.3% after two years of decline, with new systems down 3% and the recovery resting on aftermarket services and easy comparisons. Its systems backlog fell from $646 million to $457 million, all cancellable, and the guided $275 million December 2026 quarter is not tied to AI and may include Veeco. The Korea plant is a possible bet on memory capacity, but on the read the AI growth still ahead is not shown to be large enough to drastically increase its total sales.

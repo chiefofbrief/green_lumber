@@ -1,0 +1,4 @@
+# MIR: Mirion Technologies, Inc.
+
+Decision: drop
+Reason: Mirion reaches AI demand one step removed, supplying instrumentation and monitoring to nuclear plants, and it gains only to the extent hyperscaler demand is met with nuclear power, which the read places further out than gas and calls not a five-year solution. Nuclear is close to half of its $1.08 billion of sales and growing, but the filings tie data center demand only to a small number of reactor restarts, and the read cannot separate AI-driven demand from broader life extensions, new builds abroad and policy. Its 2026 jump is partly acquired, and organic nuclear growth was 18% in 2025. With long sales cycles, RPO converting slowly over several years and no capacity build for a step change, the AI growth still ahead is not shown to be large enough to drastically increase total sales.

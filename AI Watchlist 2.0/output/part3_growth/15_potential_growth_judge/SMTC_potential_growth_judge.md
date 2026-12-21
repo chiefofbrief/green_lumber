@@ -1,0 +1,4 @@
+# SMTC: Semtech Corporation
+
+Decision: keep
+Reason: Semtech's Signal Integrity chips go into the 1.6T optical transceivers the read says keep being added for scale out, its HieFo lasers give it the part every optical design needs, and its copper interconnect chips (background knowledge) cover links inside the rack. Data center revenue rose 158% (per news) to $145M in the Oct 2026 quarter, already about 44% of $1.33B of trailing sales on an annualized basis, with record bookings and backlog, and the growth came from volume and mix rather than pricing. Management's target of data center revenue above $1B in fiscal 2028, against a $580M annual rate now, would add a large amount to a company this size. Concentration, the gradual shift to co-packaged optics and the 10-K's warning about AI overbuilding are risks, but the AI growth still ahead is large enough to drastically increase total sales.

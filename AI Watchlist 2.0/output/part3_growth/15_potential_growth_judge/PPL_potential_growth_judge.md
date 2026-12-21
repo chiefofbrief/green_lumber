@@ -1,0 +1,4 @@
+# PPL: PPL Corporation
+
+Decision: drop
+Reason: PPL's regulated data center build in Pennsylvania and Kentucky adds to sales gradually through rate base, and the read notes management's long-term EPS growth target of 7%–9% on a $25 billion capital plan through 2030, a pace of steady growth rather than a drastic increase. Its 7.5% TTM sales growth, led by Pennsylvania and Kentucky, cannot be attributed to data centers in amount and follows rate increases in the usual way for a utility (background knowledge). Spending of 6.35B in 2027 and 6.68B in 2028 is about 40% above the TTM level, but against 9.66B of TTM sales it grows the rate base rather than transforming revenue. The one piece that could add a step change, the Invitium gas generation joint venture with Blackstone, has no signed energy services agreements and no revenue, and its construction is contingent on hyperscaler contracts that may not come, so it cannot carry the case.

@@ -1,0 +1,4 @@
+# FN: Fabrinet
+
+Decision: keep
+Reason: Fabrinet manufactures optical transceivers, active optical cables and data center interconnect equipment for module makers and hyperscalers, so its sales follow the volume of optical links built for scale out and scale across, with a plausible role if co-packaged or in-rack optics scale. Data center work is already 53% of sales and grew 78% in the latest quarter, with company growth accelerating every quarter to 50.7%, organically and on volume rather than price. Growth ahead looks large relative to its 5.14B of sales: guidance implies about 43% growth next quarter, and capacity expansions are estimated to lift production capability to $9.8 billion by early 2027, almost double trailing sales, backed by capex at 4.9x D&A. Little is locked in, customers are concentrated and some growth is telecom rather than AI, but the AI growth still ahead is large enough to drastically increase total sales.

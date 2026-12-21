@@ -1,0 +1,4 @@
+# MTSI: MACOM Technology Solutions Holdings, Inc.
+
+Decision: keep
+Reason: MACOM's transimpedance amplifiers, drivers, lasers and photodetectors go into 800G, 1.6T and 3.2T transceivers, the optical part beyond the rack where the read says links keep being added, and its own laser fabrication ties it to what every optical design needs. Data Center revenue rose 74% to $510M in FY2026, about 38% of $1.33B of sales and about 60% of the company's increase, on comparisons that were not easy. Because the AI business is already a large and fast-growing share of a mid-sized company, continued growth in optical links and speed upgrades moves total sales considerably, and news reports (per the read) cite record backlog and management's expectation of faster data center growth in fiscal 2027. Concentration on a few hyperscalers and little locked-in demand are risks, but the AI growth still ahead is large enough to drastically increase total sales.

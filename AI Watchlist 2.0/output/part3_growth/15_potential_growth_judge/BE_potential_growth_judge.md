@@ -1,0 +1,4 @@
+# BE: Bloom Energy Corporation
+
+Decision: keep
+Reason: Bloom's gas-fired fuel cells sit squarely where the Power Upside says demand shifts when grid connections are slow, offering on-site power in about 90 days against interconnection waits it cites at 55 months. Its growth is AI-led and very fast, with TTM sales up 110.6% to $3.83 billion and named AI deals including AEP's framework for up to 1 GW, Oracle's AI campus, a 900 MW NTT agreement and a reported $4 billion Google project. The growth still ahead is large against its base: news reports backlog above $20 billion, about five times TTM sales, customer deposits rose from $78 million to $661 million, and it is doubling Fremont capacity to 2 GW a year with $5.8 billion of supplier commitments. Customer concentration, reliance on project financing and faster grid connections are risks, but the AI growth still ahead is large enough to drastically increase its total sales.

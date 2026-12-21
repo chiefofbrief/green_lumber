@@ -1,0 +1,4 @@
+# SDGR: Schrödinger, Inc.
+
+Decision: drop
+Reason: Schrödinger builds AI on simulation-generated molecular data, which fits the read's Data Upside, but its market is narrow (drug and materials discovery research teams), and AI-native drug discovery companies and open structure models such as AlphaFold3 compete for it. It is capturing little of the opportunity: sales grew 4.8%, driven by lumpy drug discovery milestones, while software shrank 15%, and hosted software at $17 million a quarter cannot be split between AI and delivery shifts. Bunsen, its agentic product, was not yet fully launched, and the read gives no figure for what it could add on a $269.20M base; remaining performance obligations fell from $239.9M to $186.7M. The AI growth still ahead is not shown to be large enough to drastically increase total sales.

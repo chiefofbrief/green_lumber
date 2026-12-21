@@ -1,0 +1,4 @@
+# CART: Maplebear Inc.
+
+Decision: drop
+Reason: Instacart could become the catalog and fulfillment layer shopping agents call, and it is testing that role with Meta's Muse agent, but nothing in the sources ties its sales acceleration to 16.6% to AI; growth comes from its marketplace and advertising, and AI Solutions is listed among initiatives with "lengthy return on investment time horizons." The read says agent ordering would need to bring substantial new grocery volume to change the growth rate on $4.15 billion of sales, with no sign of that scale yet. The opportunity also cuts both ways: orders arriving through outside agents could bypass the app where its advertising is sold, so agent adoption may shift the mix more than lift the total. With AI built within an existing R&D budget rather than a step-up in spending, the AI growth still ahead is not large enough to drastically increase its total sales.

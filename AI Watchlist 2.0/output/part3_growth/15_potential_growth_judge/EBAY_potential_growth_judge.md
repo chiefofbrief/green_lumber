@@ -1,0 +1,4 @@
+# EBAY: eBay Inc.
+
+Decision: drop
+Reason: eBay holds harder-to-replicate domain data in collectibles and other hard-to-catalog items, but it uses that data only on its own marketplace, and its Tools opportunity cuts both ways, with no APIs or protocols shown to open the marketplace to agents and a 10-K warning that agents could reduce its traffic. Its growth pickup to +15.7% comes from marketplace revenue and advertising, partly on easy comparisons with 2024, is already easing (+13.7% in September 2026), and is not tied to AI by the inputs; its AI tools improve an existing marketplace rather than create a new revenue line. The read finds no figure for what AI adds, and its investment points to steady AI product work rather than a large build for new demand. The AI growth still ahead is not shown to be large enough to drastically increase its $12.39 billion of sales.

@@ -1,0 +1,4 @@
+# MANH: Manhattan Associates, Inc.
+
+Decision: drop
+Reason: Manhattan's warehouse, transportation and order management software is a system where agents given supply chain tasks would act, and Agent Foundry and Active Agents give it products to sell as agent adoption grows. But its growth of 8.4% comes from customers moving to its cloud platform, not from AI products, and the AI-specific evidence is early: pilots converting to paid use and one Kesko win, with no AI revenue figure. The read says agentic add-ons could lift growth across the company but that how much they add is not shown, and they would be sold mainly into a cloud base of about 487M within 1.16B of total sales, while much of its data is easily replicated transaction records. On this evidence the AI growth still ahead is not large enough to drastically increase total sales.

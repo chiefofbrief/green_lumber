@@ -1,0 +1,4 @@
+# RDVT: Red Violet, Inc.
+
+Decision: drop
+Reason: Red Violet sells identity intelligence built on an entity-resolution graph, and it would gain if fraud, compliance and investigative workflows adopt agents, but the read says that link is an inference, with no product aimed at agents and much of its raw data licensed public records at the easier-to-replicate end. Its 20% growth has held at the same pace for three years, before and during the agent wave, which the read takes as demand for identity data and share gains rather than an AI-driven acceleration. On a 103.68M base, a modest gain in AI-driven identity demand would add materially, but the read does not size any such demand, and large incumbents and data-supply dependence bound it. The evidence does not show AI growth still ahead large enough to drastically increase total sales.

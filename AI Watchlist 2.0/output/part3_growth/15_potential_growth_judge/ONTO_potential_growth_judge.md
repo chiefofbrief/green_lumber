@@ -1,0 +1,4 @@
+# ONTO: Onto Innovation Inc.
+
+Decision: keep
+Reason: Onto's advanced packaging inspection and packaging lithography sit close to the centre of the tightest part of the sub-sector, with its 10-K saying AI has generated significant demand in advanced packaging at both wafer and panel level, and its revenue following packaging volume as TSMC roughly doubles that capacity by 2028. On a small base of $1.31B of trailing sales, the Sep 2026 quarter grew 87.8% with Taiwan revenue nearly tripling, though an easy comparison and the Semilab acquisition flatter that rate. News reports (per the read) put backlog above $1.3B, about a year of sales, with volume purchase agreements and OSAT orders into 2027. Concentration is high and sales have swung with a few customers' programs, but even setting aside the flattering parts, the AI growth still ahead is large enough to drastically increase total sales.

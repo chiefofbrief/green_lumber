@@ -1,0 +1,4 @@
+# KLIC: Kulicke and Soffa Industries, Inc.
+
+Decision: drop
+Reason: Kulicke and Soffa's direct AI line, APTURA thermo-compression bonding within Advanced Solutions, was only $113M of $1.18B in fiscal 2026 and added only about $40M of growth. The 80.9% surge came mainly from wire bonding sold to Chinese OSATs, which is not how accelerators or HBM are packaged, reflects broad chip-assembly capacity additions in which AI is one driver among several, and comes off a very easy comparison with sales still below FY2022. The read treats this surge as cyclical, with cancellable orders and a history of halving, so it should not count toward the growth still ahead. What can last is TCB share gains in a growing advanced packaging market, but the read shows no evidence of its share, so the AI growth still ahead does not look large enough to drastically increase total sales.

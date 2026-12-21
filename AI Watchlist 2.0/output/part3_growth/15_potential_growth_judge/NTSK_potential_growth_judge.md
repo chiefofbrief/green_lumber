@@ -1,0 +1,4 @@
+# NTSK: Netskope, Inc. Class A Common Stock
+
+Decision: keep
+Reason: Netskope's inline platform already governs what users reach across thousands of AI apps, and its AI security suite (AI Gateway, Agentic Broker, AI Guardrails, agent action control) sits where the Trust Upside says demand grows, with pricing by transactions or number of agents tying revenue to agent volume. It is growing about 27–29%, news says AI security purchases came faster than expected and helped record net new ARR of $960 million (up 27%), and remaining performance obligations of 1.5B are about 176% of TTM sales. The read notes AI is so far holding growth near its recent level rather than lifting it, and that clouds, model providers and larger vendors compete for the same controls. But at 851.81M of sales, where each 100M of new AI security revenue adds about 12 points of growth, the growth still ahead as agent traffic grows is large enough to drastically increase total sales.

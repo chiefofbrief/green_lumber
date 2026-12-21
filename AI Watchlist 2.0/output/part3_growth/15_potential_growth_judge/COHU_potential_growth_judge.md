@@ -1,0 +1,4 @@
+# COHU: Cohu, Inc.
+
+Decision: keep
+Reason: Cohu's thermal test handlers, test equipment, contactors and HBM inspection sit on the test step every accelerator and HBM stack must pass, so its opportunity scales with the number of AI chips made, with recurring interface revenue rising with test volume. Against trailing sales of only $569.3M, the HPC project pipeline of about $1 billion, up from about $750 million earlier in 2026, is nearly twice its sales, and Sep 2026 bookings rose 126% with systems bookings up 318%. Part of today's 34.0% growth is recovery from a deep trough and a return of industrial and automotive demand, and backlog is short and cancellable, so not all current growth will last. Even counting only the AI test program, the pipeline relative to its size is large enough to drastically increase total sales.

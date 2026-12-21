@@ -1,0 +1,4 @@
+# TPL: Texas Pacific Land Corporation
+
+Decision: drop
+Reason: TPL's West Texas land, gas and water put it where on-site gas power for data centers could be built, but its share would come as land sales, leases, easements and water income, and its data center and power agreements are still multi-year feasibility evaluations that may not proceed. The one disclosed deal, Project Kilby, is a $42.5 million land sale, about 4% of TTM sales of $967.85 million, and the read judges that payments from one or two large campuses could add noticeably to growth, not transform it. Today's acceleration comes mainly from oil and gas royalties, 61% of sales, and multi-gigawatt claims come from news commentary rather than the filings. The AI growth still ahead is therefore not large enough to drastically increase total sales.

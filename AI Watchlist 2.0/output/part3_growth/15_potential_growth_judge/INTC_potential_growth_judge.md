@@ -1,0 +1,4 @@
+# INTC: Intel Corp.
+
+Decision: drop
+Reason: Intel's Data Center and AI segment grew 78% in the Sep 2026 quarter, but the read shows that growth rested mainly on server ASPs up 54% from premium mix and firmer pricing in a supply-constrained market, while volume rose only 10%, so much of today's rate may not last. The lasting opportunity is server CPU volume from agent adoption, which is real but early and contested, with AMD gaining share and Intel limited by supply. On accelerators it sits outside where demand is growing, with a Gaudi write-down and unproven inference GPUs, and external foundry and packaging revenue is still small, with 14A expansion dependent on outside commitments not yet shown. Against $59.89B of trailing sales, including a declining client business, the AI growth that can last does not look large enough to drastically increase total sales.

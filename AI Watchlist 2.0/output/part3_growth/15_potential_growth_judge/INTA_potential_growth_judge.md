@@ -1,0 +1,4 @@
+# INTA: Intapp, Inc.
+
+Decision: drop
+Reason: Intapp sits close to growing demand in Data, Trust and Tools: it holds professional firms' relationship, deal and conflicts history, the hard-to-replicate judgment the read favours, and Walls for AI and Celeste agents fit governance in high-stakes work. But its market is deep and narrow, and it already serves about 97 of the Am Law 100 and 17 of the top 20 accounting firms, so the AI opportunity mostly means selling more to clients it already has, against AI-native start-ups and clients building their own agents. Its growth of 14.4% has slowed for three years, with no Celeste revenue figure and the SaaS growth fitting the cloud migration at least as well as AI. The read says the effect on a 600M base "could be meaningful" but gives no pricing or revenue to size it, which falls short of AI growth large enough to drastically increase total sales.

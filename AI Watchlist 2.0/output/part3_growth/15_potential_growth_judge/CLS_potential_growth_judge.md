@@ -1,0 +1,4 @@
+# CLS: Celestica Inc.
+
+Decision: keep
+Reason: Celestica sits close to the center of both its sub-sectors, as a design partner for rack-scale AI systems (including AMD's Helios and an OpenAI rack program ramping in late 2027) and as builder of hyperscalers' scale-out switches. It is capturing that demand fast: trailing sales of 18.23B are up 61.6%, with AI-driven CCS growing 102% to 84% of sales, organically and on volume rather than price. The growth still ahead is large: management's 2027 outlook of $40 billion, citing awarded programs, is about 2.2 times trailing sales, and capex has jumped to 4.7x D&A in line with key customers' multi-year capacity road maps. Heavy customer concentration, contracts that are not take-or-pay and the risk of vendor switching make that path uncertain, but the AI growth still ahead is large enough to drastically increase total sales.

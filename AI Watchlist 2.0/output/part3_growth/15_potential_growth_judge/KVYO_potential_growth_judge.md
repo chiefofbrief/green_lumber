@@ -1,0 +1,4 @@
+# KVYO: Klaviyo, Inc.
+
+Decision: drop
+Reason: Klaviyo's agent products and MCP server sit where the read says Data and Tools demand is growing, but its consumer purchase data is closer to the transaction records the read calls easy to replicate, and e-commerce platforms and larger CRM vendors could embed competing AI features. Its growth has eased every quarter to 24.6%, driven by new customers, geography and SMS rather than AI, and no AI revenue figure exists; Composer only became generally available after the latest quarter. The read says agent products "could add meaningfully" to growth on 1.47B of TTM sales but gives no adoption, pricing or revenue figure, and how much it earns depends on moving from profile-tier to consumption pricing. On this evidence the AI growth still ahead is not shown to be large enough to drastically increase total sales.

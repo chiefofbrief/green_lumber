@@ -1,0 +1,4 @@
+# SNDK: Sandisk Corporation
+
+Decision: drop
+Reason: Sandisk sits squarely in the Memory Upside as a NAND maker and is already capturing it to an extreme degree: revenue rose 378% in the October 2026 quarter, Datacenter revenue went from $269 million to $4.8 billion, and the read says the AI opportunity already drives nearly all of its growth. Most of that growth is price, not bits, with gross margin rising from 23% to 85%, so it counts toward the growth still ahead only as far as it can last. The multi-year contracts ($88.9 billion of obligations, floor prices for about half of 2027 bits and two-thirds of 2028, per news) mainly protect today's elevated revenue rather than add to it, and the filings show little capacity expansion, which limits how much volume it can add. With prices far above history and a record of sharp price falls, the AI growth still ahead beyond what it has already captured is not large enough to drastically increase its total sales.

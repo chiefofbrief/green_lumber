@@ -1,0 +1,4 @@
+# BKV: BKV Corporation
+
+Decision: keep
+Reason: BKV is developing new gas-fired generation for AI data centers at its Temple complex, with an equipment contract for up to about 1,230 MW backed by a hyperscaler's cost-reimbursement agreement and a separate Phase 1 development backed by a "Leading Frontier AI Lab." A gigawatt-scale contracted plant would be a major addition for a company with $1.56B of TTM sales whose power business earns about $300M a year today. None of today's revenue comes from AI customers, since current growth reflects gas prices and consolidating the power business, and no PPA is signed yet, so little is locked in. But BKV has committed $797.5M to generation equipment and nearly doubled its capital budget, and the growth still ahead, if the PPAs follow, is large enough to drastically increase total sales.

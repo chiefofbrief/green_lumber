@@ -1,0 +1,4 @@
+# AEHR: Aehr Test Systems
+
+Decision: keep
+Reason: Aehr is small, with TTM sales of $73 million, so a few AI processor and silicon photonics burn-in programs move its sales materially, and the Sep 2026 quarter tripled to $33.0 million, which the company attributes primarily to strong demand in the AI market. Backlog of $80.6 million at May 2026, up from $15.2 million a year earlier, is about 1.1 times TTM sales, and news cited in the AI role read puts fiscal 2027 revenue guidance at $130 to $150 million, roughly double TTM sales. Its position follows custom AI processors drawing 1,600 watts or more and silicon photonics, where it won a first production order from OpenLight Photonics. The growth depends heavily on a few customers and on burn-in staying a required step, with orders cancellable and only two strong quarters so far, but the AI growth still ahead is large enough to drastically increase its total sales.

@@ -1,0 +1,4 @@
+# ECG: Everus Construction Group, Inc.
+
+Decision: keep
+Reason: Everus is an electrical and mechanical contractor, the role the Electrical equipment and Cooling sub-sectors name for every new data center, and its E&M segment, which does the data center work, is about 80% of sales and grew 48% in the September 2026 quarter. Because it is small, with $4.66 billion of TTM sales, data center construction in its regions can move its total a great deal. The growth still ahead is building: backlog rose 86% to $5.48 billion, about 1.2 times TTM sales, and organic backlog was still up about 61% after excluding $742 million from acquisitions. One customer is about 17–18% of revenue and labour limits how fast it converts the backlog, but the AI growth still ahead is large enough to drastically increase its total sales.

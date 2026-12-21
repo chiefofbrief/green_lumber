@@ -1,0 +1,4 @@
+# P: Everpure, Inc.
+
+Decision: keep
+Reason: Everpure sells all-flash systems at the flash tier of Memory, reaching AI demand through FlashBlade//EXA for GPU clouds and neoclouds, PureKVA for holding inference context in flash, which is the tier shift the Upside describes, and hyperscale DirectFlash designs that matter in power-constrained AI data centers. Revenue grew 51% in the November 2026 quarter, partly from the hyperscale flash ramp, though the filings do not break out AI and news says enterprise storage drove most of it. Management's target of about $7 billion in fiscal 2028, underpinned by two signed hyperscalers, would be about 47% above its $4.76 billion trailing sales, and it is investing heavily in capex and R&D for that ramp. How much of the hyperscale demand is AI rather than disk replacement is not stated and design wins can be delayed or cancelled, but the AI-linked growth still ahead is large enough to drastically increase its total sales.

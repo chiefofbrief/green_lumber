@@ -1,0 +1,4 @@
+# SHLS: Shoals Technologies Group, Inc.
+
+Decision: drop
+Reason: Shoals supplies electrical balance of system equipment for utility-scale solar and storage, a part of Power the Upside places behind gas, so data center demand reaches it mostly indirectly and in an amount that cannot be measured. Its +49.2% growth reflects the solar and storage buildout and a recovery from the 2024 downturn, and no data center revenue or customer is disclosed. Its direct route, DC power distribution products such as the BESS Recombiner, is unproven: the company calls data centers an "emerging application" and warns that AI data center demand "may take years to materialize." Being small ($648 million of sales) means a modest stream of data center orders would add noticeably, but with backlog growing only 9.8% and growth depending mainly on solar and storage, the AI growth still ahead is not shown to be large enough to drastically increase its total sales.

@@ -1,0 +1,4 @@
+# LRCX: Lam Research Corporation
+
+Decision: drop
+Reason: Lam's etch, deposition and clean tools sit squarely where leading-edge, HBM and memory capacity is built, and it is capturing that clearly, with trailing sales of $26.13B up 33.4% and the Sep 2026 quarter up 54.4%. But the read finds that AI-driven spending already accounts for much of its business, so further AI growth adds to an already large base rather than transforming it. Management's expectation (per news) of wafer fab equipment spending above $200B in 2027 and advanced packaging growth above 70% shows the opportunity still expanding, yet little is locked in, with long contracts not material, about 34–35% of revenue from China exposed to export controls, and a history of capex swings such as the −14.5% FY2024. The AI growth still ahead is real but, relative to a business already largely riding it, does not look large enough to drastically increase total sales.

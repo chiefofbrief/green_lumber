@@ -1,0 +1,4 @@
+# META: Meta Platforms, Inc.
+
+Decision: drop
+Reason: Meta sits at the center of the Data Upside, and AI in ranking and ad tools appears, by inference, to be part of why advertising growth accelerated to the high twenties, with TTM sales up 27.5% to $241.6B. But the read shows that growth already captured, with quarterly growth easing for two quarters from its 33.1% peak, and does not show how much more advertising AI can add. The new lines that would add growth beyond it, Muse agent commerce, very low-priced API models and AI devices, are early and unsized, and website blocking, EU rules and training-data lawsuits could limit them. With no backlog and no figure supporting a large new revenue stream on a $241.6B base, the read does not show AI growth still ahead large enough to drastically increase its total sales.

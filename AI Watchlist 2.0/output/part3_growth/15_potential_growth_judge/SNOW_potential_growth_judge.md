@@ -1,0 +1,4 @@
+# SNOW: Snowflake Inc.
+
+Decision: keep
+Reason: Snowflake sits squarely where the read says Data and Tools demand grows, making enterprise data usable and retrievable by agents through Cortex, a managed MCP server and data agents, and its whole consumption-based platform is what AI usage runs on, so AI is not a side line. It is capturing the opportunity now: growth accelerated in each of the last four quarters to 43.1%, product revenue grew 45%, and filed figures fit AI driving it, with GPU and inference costs rising to 78% of product cost and net revenue retention up to 129%. The read judges continued AI-driven consumption could keep growth well above fiscal 2026's 29%, with $5.3B of RPO due within 12 months and customers consuming faster than they contract. Sustained growth at that pace on $5.96B of sales would drastically increase total sales, though clouds or model providers absorbing retrieval and data agents is the named risk.

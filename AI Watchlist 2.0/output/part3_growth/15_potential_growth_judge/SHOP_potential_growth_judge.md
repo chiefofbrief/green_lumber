@@ -1,0 +1,4 @@
+# SHOP: Shopify Inc.
+
+Decision: drop
+Reason: Shopify makes merchants' catalogs and checkout callable by agents through Agentic Storefronts and shopping-agent partnerships, which the read places where Tools demand grows, and agent orders carry the same economics as ordinary orders. But its 32.5% growth is driven by its existing commerce business and Shop Pay, with AI shopping agents an early and still small contributor whose dollar size is not given. Agent orders flow through the same merchant solutions revenue, so they largely add a new channel for online shopping Shopify already serves, and if agent platforms route shoppers elsewhere or capture checkout the exposure works against it. On $14.17B of sales, the read gives no basis for an AI growth still ahead large enough to drastically increase total sales.

@@ -1,0 +1,4 @@
+# SOUN: SoundHound AI, Inc.
+
+Decision: drop
+Reason: SoundHound's revenue is all AI, but the read finds its fit with the Data Upside mixed: the evidence for a data-holder role is thin, its interaction data is closer to the easily replicated kind, and big-tech voice assistants and model providers compete directly. Its 50.7% growth is largely bought, through SYNQ3, Amelia, Interactions and LivePerson, organic growth has slowed, and licensing and device royalties are falling. The 2027 guidance of $350–400 million mostly reflects a full year of LivePerson, whose revenue was declining before the deal and which SoundHound says it may not reverse, so the organic AI growth still ahead is not shown. On that evidence, the growth still ahead beyond acquisitions already made is not shown to be large enough to drastically increase total sales.

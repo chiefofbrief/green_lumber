@@ -1,0 +1,4 @@
+# CEG: Constellation Energy Corporation
+
+Decision: drop
+Reason: Constellation has contracted a great deal of data center demand, with 15- to 20-year hyperscaler PPAs delivering from 2027 onward and remaining performance obligations up to $12.12B, but the read judges the effect on its 34.25B of sales as meaningful but measured. Much of the nuclear contracting re-prices output already sold elsewhere, adding more to price than to sales, and the new capacity named (about 1,140 MW of uprates plus the Crane restart) is small next to a 22 GW fleet, the uprates alone about 5%. Its reported 37.9% growth is mostly the Calpine acquisition, with legacy revenue roughly flat, and the gas route through co-located data centers adds volume only at a handful of named sites so far. The AI growth still ahead is real and well secured, but not large enough to drastically increase total sales.

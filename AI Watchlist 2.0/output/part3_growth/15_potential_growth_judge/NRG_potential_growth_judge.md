@@ -1,0 +1,4 @@
+# NRG: NRG Energy, Inc.
+
+Decision: drop
+Reason: NRG is positioned in the gas generation the read says captures near-term data center demand, but its 35.00B of sales are almost all retail energy, so the opportunity is, in the read's words, sizeable relative to earnings but diluted in its sales. Its 17.5% growth is mostly the acquired LS Power fleet and retail pricing, with no data center contracts or revenue shown. The growth ahead rests on news estimates of a Texas data center plant that could add about $2.4B of EBITDA by 2032 if fully built, on a 2030s timeline and conditional on regulators, who have paused Texas data center hookups, as well as turbines, customers and further debt funding. With nothing data-center-related locked in, the AI growth still ahead is not large enough to drastically increase total sales.

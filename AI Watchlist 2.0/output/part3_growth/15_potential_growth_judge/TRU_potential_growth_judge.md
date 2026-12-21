@@ -1,0 +1,4 @@
+# TRU: TransUnion
+
+Decision: drop
+Reason: TransUnion holds hard-to-replicate credit data and is building AI analytics, agentic features and fraud and identity products on it, so its Data and Trust roles cover most of the business, but no AI revenue figure exists in the sources. Its step-up to 13.4% growth comes from US Financial Services, likely lending volumes and mortgage report pricing (background knowledge), and from partly acquired International revenue, both tied to the credit cycle rather than AI. OneTru's AI capability is still being completed and has yet to reach customers at scale, and the read gives no figure for how much the AI fraud, identity and analytics products could add. The AI growth still ahead is therefore not shown to be large enough to drastically increase its total sales of $5.04 billion.

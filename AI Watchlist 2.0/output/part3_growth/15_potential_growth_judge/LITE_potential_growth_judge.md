@@ -1,0 +1,4 @@
+# LITE: Lumentum Holdings Inc.
+
+Decision: keep
+Reason: Lumentum makes the indium phosphide laser chips (background knowledge) that every optical design needs, plus cloud transceivers, coherent pluggables and optical circuit switches, so it sits at the center of the Networking Upside and its external laser sources would supply co-packaged optics if they scale rather than be displaced. It is capturing this at a very fast pace, with September 2026 quarter revenue up 137% and cloud transceivers up more than 266%, and demand is outpacing its supply. Against trailing sales of $3.74 billion, December-quarter guidance of about $1.6 billion annualises well above current sales, management sees AI demand through 2028, and capex and R&D are rising sharply to capture it. Margins far above history may fade and customer concentration is high, but even counting only volume-driven growth, the AI growth still ahead is large enough to drastically increase its total sales.

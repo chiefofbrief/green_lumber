@@ -1,0 +1,4 @@
+# FLEX: Flex Ltd.
+
+Decision: drop
+Reason: Flex's Cloud and Power Infrastructure segment sits well in AI demand, spanning rack integration, liquid cooling and data center power, and grew 54% in the latest quarter, partly from acquisitions. But CPI is only about 30% of Flex's 30.95B of sales, so its growth lifted company growth by about 13 points in the latest quarter, while ITS and Regulated Manufacturing, 77% of FY2026 sales, grew little over the year. More decisively, the planned spin-off of CPI as Axiom Solutions International in early calendar 2027 means the AI growth still ahead, including the EPC Power purchase aimed at 800V designs, would largely belong to Axiom rather than to Flex. With little locked in and growing reliance on one CPI customer, the AI growth still ahead of Flex itself is not large enough to drastically increase its total sales.

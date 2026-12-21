@@ -1,0 +1,4 @@
+# CORZ: Core Scientific, Inc.
+
+Decision: keep
+Reason: Core Scientific leases its secured grid power as high-density colocation to AI customers, and that AI business is now essentially the whole company: colocation rose from 15M to 215M a quarter (93% of sales), roughly an 860M annual rate against 592.07M of TTM sales, and management says it will rise further as contracted capacity is delivered. Beyond the 920 MW portfolio, the AMD agreement adds about 1,120 MW under contract plus rights to up to 1,925 MW more (news), and customers pay fixed fees under contracts usually of 10 years or more. The growth depends heavily on one tenant, CoreWeave, and on continued outside funding and timely buildout, but the contracted capacity still to be delivered is large enough to drastically increase total sales.

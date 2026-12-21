@@ -1,0 +1,4 @@
+# ETN: Eaton Corporation plc
+
+Decision: keep
+Reason: Eaton sits across most of the Electrical equipment Upside, with switchgear, power distribution, UPS and modular power, plus Resilient's solid-state transformers as a route into 800 V DC and Boyd Thermal's liquid cooling, where cooling demand grows fastest. Data centers are named first in every segment's growth, quarterly growth has risen for seven quarters to +28.0%, and the Electrical segments where this demand lands are about three quarters of its $31.98 billion of sales, so AI growth moves a large share of the company. More is ahead than sales show: Electrical organic orders rose 39% and 51%, news reports data center equipment orders more than doubling, and backlog rose to $26.2 billion while capex is stepping up to expand capacity. The data center share is not broken out and the acquisitions were debt-funded, but the AI growth still ahead is large enough to drastically increase its total sales.

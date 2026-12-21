@@ -1,0 +1,4 @@
+# VRT: Vertiv Holdings Co
+
+Decision: keep
+Reason: Vertiv spans power, cooling and rack infrastructure where all three sub-sectors say data center demand is growing, and it is positioned for the 800 V DC shift and liquid cooling, the newer designs the sub-sectors describe. Most of its business appears tied to data centers, and sales growth accelerated to 61% in the September 2026 quarter, mostly organic, with organic orders more than doubling. Even at $13.12 billion of TTM sales the growth still ahead is large: backlog doubled to $15.0 billion, about 1.1 times TTM sales, and the 10-K says orders are being placed ahead of its ability to fulfil them. It is sharply raising capex to convert that demand, so the AI growth still ahead is large enough to drastically increase its total sales despite its size.

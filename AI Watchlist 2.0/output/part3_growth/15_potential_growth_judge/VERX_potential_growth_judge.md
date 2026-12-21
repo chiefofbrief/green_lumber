@@ -1,0 +1,4 @@
+# VERX: Vertex, Inc.
+
+Decision: drop
+Reason: Vertex holds hard-to-replicate global tax content and sits inside enterprise ERP and commerce systems, but the read calls the opportunity real but narrow: tax calculation is a niche function whose AI upside depends on commerce agents transacting through enterprise systems, and Vertex does not yet offer agent-facing access. None of it shows in sales: growth has slowed in steps from 17.3% to 10.4% TTM, the slowest in five years, and comes from migrating the core tax engine to the cloud, with no AI revenue figure and AI features embedded rather than sold. The read gives no basis for sizing the embedded compliance AI or agent-facing tax calculation, and its investment is modest. Even for a company with 808.60M of sales, the growth still ahead does not look large enough to drastically increase total sales.

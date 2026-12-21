@@ -1,0 +1,4 @@
+# BHE: Benchmark Electronics, Inc.
+
+Decision: drop
+Reason: Benchmark's AI links are indirect or peripheral: its most solid one is building subsystems for semiconductor toolmakers, a step removed from accelerator demand, and in AI systems it sits beside the hyperscale center, doing low-volume enterprise work with no products, customers or revenue disclosed. AI-linked work is a minority of sales (semi-cap 28% and computing 13% in 2025, not all AI), and the computing side shrank from 23% to 13% of sales through 2025. Its recent 17–19% quarterly growth is largely a rebound, leaving trailing sales only about 2% above FY2022, and little is locked in, with no backlog and cancellable orders. Raised capex points to some further growth, but the AI growth still ahead is too small a share of the business to drastically increase total sales.

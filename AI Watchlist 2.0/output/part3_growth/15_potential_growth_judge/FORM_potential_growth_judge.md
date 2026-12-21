@@ -1,0 +1,4 @@
+# FORM: FormFactor, Inc.
+
+Decision: keep
+Reason: FormFactor's probe cards test HBM stacks, GPUs, custom accelerators, server CPUs and networking chips, and because they are custom to each design and wear out, demand rises with both AI wafer volume and the number of new AI designs. Most of its 29.1% trailing growth comes from AI-driven DRAM (+45%) and foundry and logic (+32%) probe cards, with SK hynix and TSMC as large customers, on a small base of $980.1M. Capacity has been the limit, and the new Texas site only began production late in the Sep 2026 quarter, ramping through fiscal 2027 toward a target (per news) of $400M of annual probe card capacity, so much of the build-out and the volume it enables is still ahead. Margins far above history may fade and little is locked in, but counting only the volume growth, the AI growth still ahead is large enough to drastically increase total sales.

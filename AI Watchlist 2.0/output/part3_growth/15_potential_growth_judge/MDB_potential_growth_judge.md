@@ -1,0 +1,4 @@
+# MDB: MongoDB, Inc.
+
+Decision: drop
+Reason: MongoDB sits where the Data Upside says retrieval demand grows, with vector search and Voyage AI embeddings inside Atlas, but its fast growth is driven mainly by enterprise migration onto Atlas, with management calling AI upside and Voyage AI's revenue not material. Atlas has grown a steady 29% for six quarters rather than accelerating, which the read takes as AI adding at the margin, and management's 20%-plus target for fiscal 2028–2030 implies roughly today's pace rather than an AI-driven step up. Its agent-memory products are new and a step behind, retrieval could be built into clouds or agent frameworks, and AI coding tools are already reducing developer sign-ups. The AI growth still ahead could add meaningfully, but it is not shown to be large enough to drastically increase total sales.

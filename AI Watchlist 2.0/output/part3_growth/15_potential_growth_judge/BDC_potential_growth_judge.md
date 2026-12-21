@@ -1,0 +1,4 @@
+# BDC: Belden Inc.
+
+Decision: drop
+Reason: Belden's data center exposure is passive structured cabling and fiber connectivity, which the read says gains with the number and size of data centers rather than with the high-speed AI interconnects where the sub-sectors file places most of the Networking value. The size of its data center business is not disclosed, and its organic growth of about 14% comes mainly from industrial automation and smart buildings, with the recent jump driven by the RUCKUS acquisition. Its $100 million 2027 fiber agreement is about 3% of its $3.13 billion TTM sales, so wins of that size would need to multiply to change the company's trajectory, and the sources show no investment aimed at data center capacity. The AI growth still ahead is therefore not large enough to drastically increase its total sales.

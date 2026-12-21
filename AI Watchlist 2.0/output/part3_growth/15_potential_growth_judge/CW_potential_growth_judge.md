@@ -1,0 +1,4 @@
+# CW: Curtiss-Wright Corporation
+
+Decision: drop
+Reason: Curtiss-Wright supplies nuclear plant equipment, so AI power demand reaches it indirectly and mostly through new reactor construction, which the read places at the slowest end of Power, with the 10-K's AP1000 builds starting only before the end of the decade. None of its steady +10.7% growth can be tied to AI; no revenue, order or guidance figure links its business to data centers, and growth comes from naval defense, aerospace and existing-plant nuclear work. Power & Process, the segment an AI-driven nuclear build would lift, was $635 million in 2025, under a fifth of $3.74 billion in sales, and AI is only one driver among several behind its nuclear demand. The AI growth still ahead is therefore not large enough to drastically increase its total sales.

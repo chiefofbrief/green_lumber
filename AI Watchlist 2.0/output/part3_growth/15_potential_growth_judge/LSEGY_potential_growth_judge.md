@@ -1,0 +1,4 @@
+# LSEGY: London Stock Exchange Group plc
+
+Decision: drop
+Reason: LSEG holds hard-to-replicate financial data and benchmarks, its largest division sits in its Data and Tools roles, and its Microsoft partnership and data licensing to model providers (background knowledge) place it where agent demand for data is growing. But no AI revenue, spending or guidance appears in the sources, and group growth has stayed in a narrow +3.6% to +8.9% band, at the low end of its history, with subscription growth of 6.6% not attributed to AI. The opportunity is confined to financial users, and the read finds no basis for sizing what AI demand will add. Against 9.64 billion GBP of sales, the AI growth still ahead, while it may add a few points, is not shown to be large enough to drastically increase its total sales.

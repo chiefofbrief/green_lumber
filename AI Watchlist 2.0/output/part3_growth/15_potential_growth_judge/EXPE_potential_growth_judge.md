@@ -1,0 +1,4 @@
+# EXPE: Expedia Group, Inc.
+
+Decision: drop
+Reason: Expedia's B2B business already supplies travel inventory to about 75,000 partners, which puts it close to where the Tools Upside places near-term demand, and it has started to work with AI platforms, including a partnership with Meta's Muse agent. But its growth to +12.9% comes from B2B growth of about 20% a year that predates these agent links and reflects existing partners, and none of the AI features or partnerships has a revenue figure, so the opportunity has barely started to show. The read gives no figures for agent-driven volume, and the larger consumer business, 62% of sales, faces the risk that agents take the direct relationship with travelers, offsetting part of any gain. With steady, not stepped-up, investment and a weaker Data position, the AI growth still ahead is not shown to be large enough to drastically increase its $16.23 billion of sales.

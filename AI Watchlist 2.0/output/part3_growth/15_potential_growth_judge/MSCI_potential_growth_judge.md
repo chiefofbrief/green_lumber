@@ -1,0 +1,4 @@
+# MSCI: MSCI Inc.
+
+Decision: drop
+Reason: MSCI holds hard-to-replicate index, classification and risk data and is building AI products on it, such as AI Portfolio Insights and the acquired Vantager platform, but no AI revenue figure exists in the sources. Its growth of 12.3% comes mainly from asset-based fees that move with markets, while Analytics and Sustainability and Climate, the segments most tied to its AI products, grew only 5% and 4%. The one sign of AI demand, a reported 26% rise in subscription sales, may lift revenue later but is not sized, and its 10-K warns that AI lowers the barrier for clients and competitors to build custom indexes and analytics in-house. The AI growth still ahead is therefore not shown to be large enough to drastically increase its total sales of $3.43 billion.

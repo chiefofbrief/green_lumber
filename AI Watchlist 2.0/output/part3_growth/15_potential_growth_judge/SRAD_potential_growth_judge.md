@@ -1,0 +1,4 @@
+# SRAD: Sportradar Group AG
+
+Decision: drop
+Reason: Sportradar holds the hard-to-replicate data the read's Data Upside values, official league data, venue collection and a 20-year archive, but its AI mainly serves betting operators, media and teams, whose demand grows with betting and sports media rather than with agent adoption. Its 19.2% growth comes from its core sports-data business, partly boosted by the IMG Arena acquisition and easy comparisons, with no AI revenue figure and little traceable to broader AI demand. New AI-specific revenue, such as licensing data to AI platforms or agents, would start from nothing measurable and rests only on news speculation, while prediction markets threaten its licensing. The AI growth still ahead is not shown to be large enough to drastically increase its €1.46B of sales.

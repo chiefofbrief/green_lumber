@@ -1,0 +1,4 @@
+# OKTA: Okta, Inc.
+
+Decision: drop
+Reason: Okta sits where the Trust Upside places identity for agents, with Okta for AI Agents, Auth0 for AI Agents, the XAA protocol and the Permiso purchase, and management argues agent identity could exceed today's identity market, but the read says the inputs do not support that or any size. Its sales show little of the opportunity yet: growth has held in a 10.6–12.7% band for eight quarters, the agent product only became generally available in September 2026, and the read says revenue impact remains limited, with current RPO growth of 14.7% pointing to growth that may only hold or edge up. Okta would need a few hundred million dollars of agent identity revenue just to lift growth by several points on 3.17B of sales, while CrowdStrike, Microsoft and the clouds move into the same layer. The AI growth still ahead is not shown to be large enough to drastically increase total sales.

@@ -1,0 +1,4 @@
+# SMERY: Siemens Energy AG
+
+Decision: drop
+Reason: Siemens Energy's gas turbines and grid equipment sit where the read says power and transformer demand is scarcest, and sales growth has accelerated to +13.2% in fiscal 2026 and +17.5% to +23.0% in the last two quarters. But at €44.24B of TTM sales, data centers are one source of demand among several, alongside utility grid investment and wind, and the read gives no data center revenue or order figure, so the AI share of growth is an inference. The order backlog above €130B (background knowledge) is roughly three times sales, but its data center share is unknown, and part of today's margin gain may be scarcity pricing that eases as capacity is added. The AI growth still ahead should keep lifting sales at a solid pace but is not large enough relative to the whole company to drastically increase its total sales.

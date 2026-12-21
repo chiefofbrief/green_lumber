@@ -1,0 +1,4 @@
+# CRK: Comstock Resources, Inc.
+
+Decision: drop
+Reason: Comstock's one direct AI link is a partnership with NextEra to supply gas for 2 GW of generation for hyperscaler data centers in the Western Haynesville, with potential expansion to 8 GW, but the sources give no timing, volumes, prices or contract terms, and nothing on it appears in the latest 10-Q or news. The read judges that gas volume likely meaningful against $2.11B of TTM sales, but it would be gas sold into one more outlet, not a new business, and the rest of Comstock's AI exposure is only indirect through gas prices. Sales are falling in 2026, down 7% over nine months as gas services marketing shrank, and the 2025 rebound rested on gas prices and a one-off asset sale. With no signed volumes behind the partnership, the read does not show AI growth still ahead large enough to drastically increase total sales.

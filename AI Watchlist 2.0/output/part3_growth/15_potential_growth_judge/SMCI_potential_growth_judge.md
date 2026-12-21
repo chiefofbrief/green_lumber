@@ -1,0 +1,4 @@
+# SMCI: Super Micro Computer, Inc.
+
+Decision: keep
+Reason: Supermicro sits squarely in Racks and servers, assembling GPU servers and full liquid-cooled racks on Nvidia and AMD platforms, and AI systems are almost all of its business, so its growth is the AI rack cycle. It is capturing this at a very high rate, with the AI rack line accounting for about 89% of the FY2026 increase and Sep 2026 quarter sales up 297.5% to $19.95 billion. FY2027 guidance of $72–82 billion (per news) is about 97% above FY2026 and about 43% above TTM sales, with a pipeline above $60 billion and $33.3 billion of purchase commitments pointing to heavy shipments ahead, and continued accelerator demand keeps adding to it. Thin margins, easy switching between server vendors, a customer at 44% of the latest quarter and reliance on outside funding make the growth risky and lumpy, but the AI growth still ahead is large enough to drastically increase its total sales.

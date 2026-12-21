@@ -1,0 +1,4 @@
+# SNX: TD Synnex Corp
+
+Decision: drop
+Reason: TD Synnex's AI business is Hyve Solutions, a rack and server assembler for hyperscalers that sits where the Racks and servers Upside places demand and is growing fast (+52% in the August 2026 quarter). But Hyve is only about a fifth of $75.67 billion of trailing sales, so even at that pace it lifts company growth by about 10 points a year, while distribution, which is not in an AI sub-sector and is not tied to AI by the inputs, sets most of the company's pace. Hyve's growth is also less durable than it looks: it depends on a few hyperscale customers under contracts with limited or no volume guarantees, faces the price competition the sub-sector names for easily switched assemblers, and is being financed with debt as free cash flow turned to −$815 million. The AI growth still ahead is therefore not large enough to drastically increase the company's total sales.

@@ -1,0 +1,4 @@
+# DNOW: Dnow Inc.
+
+Decision: drop
+Reason: DNOW reaches AI demand one step removed, distributing pipe, valves and equipment for the gas pipelines and processing plants that data center power needs, and only its Midstream sector, about a fifth of sales, is exposed, with LNG and ordinary gathering also driving it. The read concludes that even fast growth in data center gas projects would move total growth by a few points rather than reshape it, since the business still depends mostly on upstream oil and gas activity and utility pipe replacement. Its 96.8% headline growth is a one-time step from the all-stock MRC Global merger, which added mainly non-AI sales. With little locked in and no AI-specific investment, the AI growth still ahead is not large enough to drastically increase total sales.

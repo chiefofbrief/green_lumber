@@ -1,0 +1,4 @@
+# TTAN: ServiceTitan, Inc.
+
+Decision: drop
+Reason: ServiceTitan holds trades contractors' operating data and sells trade-specific AI add-ons on it, which fits the read's Data Upside, but its opportunity is confined to the trades, where contractors may adopt AI slowly and general-purpose agents and vibe-coded software compete. It is not yet capturing AI in its sales: growth slowed to 18.8% in the latest quarter, the slowdown is in the subscription line where AI is sold, and the migration to Max, at about 500 locations, appears to be a drag rather than a lift, with law firms investigating disclosures about it. The read says AI add-ons would show directly on a $1.11B base but gives no figure for what Max could add, and whether the transition turns into growth is an open question. The AI growth still ahead is not shown to be large enough to drastically increase total sales.

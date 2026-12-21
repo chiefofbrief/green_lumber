@@ -1,0 +1,4 @@
+# MU: Micron Technology, Inc.
+
+Decision: drop
+Reason: Micron makes every memory tier the read describes and has already captured the opportunity on an extraordinary scale, with trailing sales of $183.16B up 332.9%. Much of that growth is shortage pricing rather than volume: non-data-center units grew almost as fast as data center on higher prices, and gross margin of 87% is far above the 22–45% of FY2022–25, so part of today's level could reverse as Micron and its competitors add capacity. The $172B of take-or-pay obligations, about 94% of trailing sales spread over up to seven years at minimum pricing, secures much of the current level rather than adding growth on top of it. At this size, the AI volume growth that can last, excluding pricing that may be temporary, is not large enough to drastically increase total sales beyond what it already captures.

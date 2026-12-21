@@ -1,0 +1,4 @@
+# SEI: Solaris Energy Infrastructure, Inc.
+
+Decision: keep
+Reason: Solaris sits at the centre of on-site gas generation for data centers, and Power Solutions, now 83% of revenue, grew from $38.6M in 2024 to $284.2M in Q3 2026 alone, driving total sales up 73.8% to $936M in the TTM. Much more is still ahead: the contracted Hatchbo (about 660 MW, up to 18 years) and second investment-grade AI customer (about 640 MW, ten years) roughly double the 900 MW Stateline commitment that drives most power revenue today, and both begin delivering from 2027. Capex of $1.64B in the TTM, 175% of sales, and secured turbine commitments are matched to those signed contracts. Part of the latest quarter came from lumpier equipment sales and the Omega acquisition, and one customer is 58% of revenue, but the contracted megawatts still ahead are large enough to drastically increase total sales.

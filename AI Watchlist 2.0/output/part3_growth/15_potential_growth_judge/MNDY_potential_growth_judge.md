@@ -1,0 +1,4 @@
+# MNDY: monday.com Ltd.
+
+Decision: drop
+Reason: monday.com sits where the Tools and Data Upsides say demand grows and is repositioning to do work for customers with AI, but its AI ARR is only about $36 million (news), around 2.4% of annualized revenue, and the read gives no basis for sizing it beyond that. Total growth has slowed in each of the last eight quarters to 19.2%, the lowest in its history, and AI is currently weighing on the core too, through lower search traffic for self-serve acquisition and the threat that agents displace per-seat pricing. The work context it holds is less specialized and easier to reproduce than vertical data, and larger platforms such as ServiceNow compete for the same role. On this evidence the AI growth still ahead is uncertain and may only offset the core slowdown, not drastically increase total sales.

@@ -1,0 +1,4 @@
+# NBIS: Nebius Group N.V.
+
+Decision: keep
+Reason: Nebius rents NVIDIA GPU clusters for training and inference, at the centre of the Runtime demand the read expects to keep growing, and its sales are effectively all AI, rising from 529.80M in FY 2025 to 2.19B over the trailing year. A great deal more is contracted: remaining performance obligations of 21.33B at December 2025, about 10 times trailing sales, before the roughly 12B Meta agreement, with management targeting 12B to 13B of revenue for 2027. That AI growth still ahead is many times its current sales, far beyond what is needed to drastically increase them. The risks are delivery and dependence, with growth limited by power and sites, funded by debt and new shares, and concentrated in Microsoft and Meta, but the size of the growth ahead clears the bar.

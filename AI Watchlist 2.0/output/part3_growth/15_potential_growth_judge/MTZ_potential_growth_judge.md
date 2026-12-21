@@ -1,0 +1,4 @@
+# MTZ: MasTec, Inc.
+
+Decision: drop
+Reason: MasTec reaches AI demand at several points, including data center electrical work, gas pipelines and fiber interconnection, but in each segment as a contractor and only as part of a broader mix that includes renewables, carrier wireless, grid hardening and LNG-related gas demand. The data center share of its $17.29 billion TTM sales is not disclosed, and Communications, where the fiber interconnection opportunity sits, fell 12% in the latest quarter. Its 18-month backlog rose 46% to $24.5 billion, but about 30% organically, partly from debt-funded acquisitions, and about a third sits under cancellable MSAs. With AI one driver among several in a large sales base, the AI growth still ahead is not large enough to drastically increase its total sales.

@@ -1,0 +1,4 @@
+# ALAB: Astera Labs, Inc. Common Stock
+
+Decision: keep
+Reason: Astera sits squarely in scale-up networking inside the rack, where the Upside says demand grows with every accelerator linked and larger clusters, and almost all of the company is AI and cloud infrastructure, so its total growth is its AI growth. It is capturing that now, with TTM sales of $1.56 billion up 115.2% and the Sep 2026 quarter up 153.7%, organic and volume-driven, led by Scorpio X-Series switches expected to exit 2026 above a $1 billion annualized run rate. The growth still ahead is large: December 2026 quarter guidance of $730–750 million implies growth of roughly 170% and annualizes to about $3 billion, nearly double TTM sales, with Aries 7 optical parts and Leo CXL controllers as further products. The growth depends heavily on one end customer and nothing is formally locked in, but the AI growth ahead is large enough to drastically increase its total sales.

@@ -1,0 +1,4 @@
+# ATEN: A10 Networks, Inc.
+
+Decision: drop
+Reason: A10's load balancers and traffic protection sit at the edge of Networking, where demand follows AI build-outs only loosely and large cloud providers offer their own load balancing, and its Trust position through the TrojAI acquisition starts from a very small base against much larger security vendors. Its recent acceleration to 22.6% quarterly growth is concentrated in one customer: Customer A's revenue rose roughly 70% while the rest of the business was roughly flat, and the read cannot say whether those purchases are for AI workloads. Large customers buy in big, irregular orders, so that growth may not last, and the read gives no AI revenue figure and no basis for sizing future AI growth. Although A10 is small, the durable AI growth still ahead is not shown to be large enough to drastically increase total sales.

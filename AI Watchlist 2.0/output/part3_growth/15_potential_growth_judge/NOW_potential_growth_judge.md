@@ -1,0 +1,4 @@
+# NOW: ServiceNow, Inc.
+
+Decision: drop
+Reason: ServiceNow is well placed in the parts of Tools, Trust and Data where the read says demand grows: its workflows are systems agents must call, and it sells agents, agent governance and identity security. It has a fast-growing AI business, with AI annual contract value targeted at $1.7 billion, about 11% of trailing sales, but total growth has held at the same low-20s pace for four years, so AI is so far sustaining its growth rather than lifting it. The read's illustration is that AI growth of a similar size again would add only several points to growth on $15.43B of sales, and cRPO growth of 20% shows no near-term acceleration, while seat-pricing pressure is a named risk. The AI growth still ahead is not large enough to drastically increase total sales.

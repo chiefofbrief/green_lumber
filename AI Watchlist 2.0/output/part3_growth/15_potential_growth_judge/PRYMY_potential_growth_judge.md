@@ -1,0 +1,4 @@
+# PRYMY: Prysmian S.p.A.
+
+Decision: drop
+Reason: Prysmian's AI-linked products are data center power cable, grid transmission cable whose demand is shared with renewables and general grid upgrades, and passive optical fiber, none of which sits in the scarce or high-value parts of its sub-sectors. Its sales of €22.64 billion TTM are spread across utilities, offshore wind, oil and gas, construction, industrial and telecom customers, so AI-related cabling would have to be very large in absolute terms to lift the total much. The recent re-acceleration to +25–27% came against easy comparisons and includes acquired revenue and copper price pass-through (background knowledge), which may not last. The only direct AI evidence is one Amazon cable contract, and no backlog or revenue breakdown shows a large AI stream still ahead, so the growth ahead is not shown to be large enough to drastically increase its total sales.

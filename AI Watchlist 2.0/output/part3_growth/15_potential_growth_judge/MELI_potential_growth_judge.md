@@ -1,0 +1,4 @@
+# MELI: MercadoLibre, Inc.
+
+Decision: drop
+Reason: MercadoLibre's very fast +47.1% growth comes from Brazil and Mexico, credit originations, payment volume and GMV, none of which is an AI business in itself, and the read says no figure separates what AI contributes. Its Data position uses AI inside its own lending and ads, with transaction records that are easier to replicate and no data licensing or API sales, and its Tools position as a system agents call shows no external agent access or protocol adoption, while the 10-K warns AI shopping tools could bypass its marketplace search. On $38.52 billion of sales, AI is a capability across the business rather than a new revenue stream, and the read finds no basis to put a number on what it adds. The AI growth still ahead is therefore not shown to be large enough to drastically increase its total sales.

@@ -1,0 +1,4 @@
+# S: SentinelOne, Inc.
+
+Decision: drop
+Reason: SentinelOne's AI security products (Prompt Security, Agentic Detection and Response, AI Security Posture Management) sit where the Trust Upside says demand grows, and its endpoint agent gives it a structural vantage point on agent behavior. But its sales do not yet show it capturing much of that demand: growth has held at +20% to +23% for seven quarters, the 2025 acquisitions did not visibly lift it, and although Prompt and Purple AI ARR tripled, total ARR grows at the same ~22% as revenue, implying the AI products are still a small share of the $1.2 billion base. The read says how large agent security can become for it is not supported by the inputs, and larger competitors and AI providers may build the same capabilities. Growth today reflects its endpoint, cloud, identity and SIEM business, so the AI growth still ahead is not shown to be large enough to drastically increase its $1.15 billion of sales.

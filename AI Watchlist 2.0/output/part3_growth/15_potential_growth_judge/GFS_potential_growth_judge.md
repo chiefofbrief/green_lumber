@@ -1,0 +1,4 @@
+# GFS: GLOBALFOUNDRIES Inc.
+
+Decision: drop
+Reason: GlobalFoundries' silicon photonics and SiGe chips sit where optical networking demand grows, but its AI business is small against $7.15B of trailing sales, and most of the company (mobile, automotive, IoT) is not exposed to AI demand. Data-center revenue grew 29% in 2025 to $745M but added only about 2.5 points to growth, and total revenue was flat. Management's silicon photonics run rate target (per news) of about $1B in 2027 would be roughly 14% of trailing sales, and the $2B TSMC interposer agreement ramps only from 2028 over several years, adding a few percent of sales per year. These make AI a meaningful contributor but not one large enough to drastically increase total sales, since the larger non-AI businesses will still set much of its growth.

@@ -1,0 +1,4 @@
+# CRM: Salesforce, Inc.
+
+Decision: drop
+Reason: Salesforce sits where the read says Tools, Data and Trust demand grows, with Agentforce, Data 360 and MuleSoft Agent Fabric, and AI bookings up 180%, but no separate Agentforce revenue figure exists and the AI business is not yet large enough to lift organic growth much above its pre-AI 8% to 10%. Much of the step-up to 12.4% is acquired Informatica revenue, while the core applications grow 9%. The read judges that on $45.31B of sales a few billion dollars of AI revenue would add only several points of growth, and part of the opportunity replaces seat revenue rather than adding to it, since agents may reduce user counts. Remaining performance obligations up 10% show no acceleration, so the AI growth still ahead is not large enough to drastically increase total sales.

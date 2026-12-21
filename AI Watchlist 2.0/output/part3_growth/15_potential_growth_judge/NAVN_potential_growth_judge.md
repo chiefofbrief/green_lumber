@@ -1,0 +1,4 @@
+# NAVN: Navan, Inc.
+
+Decision: drop
+Reason: Navan uses its travel and expense data to automate its own service rather than to sell models, data or agents, so the read says the AI opportunity reaches it mainly as a better, cheaper product and as margin rather than as a new AI revenue line. AI is clearly showing in cost, with gross margin rising from 53% to 74% and its assistant handling about 52% of interactions, but its 37.8% sales growth is tied to more customers and more travel and card spend, with the AI link to sales only an inference. The growth still ahead from AI rests on an inferred link between automation and winning unmanaged travel spend, and offering Cognition to others has no basis for sizing. General AI assistants entering travel and suppliers blocking third-party booking agents threaten it, so the AI growth still ahead is not shown to be large enough to drastically increase total sales.

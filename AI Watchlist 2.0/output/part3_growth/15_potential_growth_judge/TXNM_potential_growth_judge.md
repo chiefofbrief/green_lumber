@@ -1,0 +1,4 @@
+# TXNM: TXNM Energy, Inc.
+
+Decision: drop
+Reason: TXNM's AI exposure is one hyperscale customer, Meta in New Mexico, and it is a small share of sales today: if PNM's largest retail customer is Meta, as the read infers, it is under 80M, less than 4% of TXNM's 2.32B TTM sales, while most of the 10% growth comes from rate increases and Texas load. The next Meta phases, about 290 MW of solar and 268 MW of storage plus the Greater Kudo phase, would add sales, but their renewable cost passes through to Meta, so much of that revenue carries the cost of the resources, and the read gives no revenue figure. Capex has not stepped up, running at about 1.2B a year since FY2024, and the 10-K says remaining performance obligations are not material. Growth from one customer's pass-through supply is not large enough to drastically increase total sales, and TNMP's possible Texas data center exposure is undocumented.

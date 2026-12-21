@@ -1,0 +1,4 @@
+# WIX: Wix.com Ltd.
+
+Decision: drop
+Reason: Wix's clearest AI business, the Base44 vibe-coding app builder, reportedly reached $100 million ARR within a year (news), but that is about 4.5% of 2.20B of TTM sales, and the read gives no basis for how far it can grow. Total growth shows little AI acceleration, holding at 12.4–14.9% for eight quarters and slowing to 12.9% in the Sep 2026 quarter, while the CFO expects the core business to stay broadly flat. The same AI-native builders that compete with Base44 (Claude Code, Cursor, Lovable, per the 20-F) threaten the core website business, and the agentic-commerce partnerships show no revenue yet in a market the read calls early. With the AI upside partly offset by AI risk to the mature base, the growth still ahead does not look large enough to drastically increase total sales.

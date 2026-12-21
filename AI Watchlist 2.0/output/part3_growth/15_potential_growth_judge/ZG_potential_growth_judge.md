@@ -1,0 +1,4 @@
+# ZG: Zillow Group, Inc. Class A
+
+Decision: drop
+Reason: Zillow's valuation models and housing history fit the harder-to-replicate side of the Data Upside, and its Claude and ChatGPT integrations place it where the Tools Upside says agent demand grows, but none of its growth is identified as AI revenue. Its +15.1% TTM growth comes from rental and mortgage expansion, slowing to +7.1% in the Sep 2026 quarter as residential, 66% of sales, fell 4%. The AI growth ahead would come through more leads, conversion and software sales that the read does not size, and whether assistant integrations send transactions to Zillow or replace visits to its sites is open, with the 10-K naming traffic loss to AI as a risk. Much of its listing data is licensed from MLSs whose rules can restrict AI uses, and the read does not show AI growth ahead large enough to drastically increase its total sales.

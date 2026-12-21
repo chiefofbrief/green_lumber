@@ -1,0 +1,4 @@
+# ANET: Arista Networks, Inc.
+
+Decision: keep
+Reason: Arista sits directly in the scale-out and scale-across parts of the Networking Upside, with Etherlink switches and routing platforms connecting accelerators across racks and sites, and Ethernet taking share from InfiniBand would widen its reach, with open Ethernet scale-up as a further option. It is capturing this now: quarterly growth rose to 58.5% in September 2026, driven by volume rather than price. Management expects AI revenue to double from roughly $3.5 billion to about $7 billion in 2027, which alone would add about 29% to its $11.89 billion of trailing sales, and remaining performance obligations of $8.6 billion and $11.4 billion of purchase commitments show it preparing for much higher volumes. Two customers dominate and the latest quarter may reflect acceptance timing, but the AI growth still ahead is large enough to drastically increase its total sales.

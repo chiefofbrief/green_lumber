@@ -1,0 +1,4 @@
+# CARR: Carrier Global Corporation
+
+Decision: drop
+Reason: Carrier sits firmly in the chillers and air handling every new data center needs, with a less established position in chip-level liquid cooling, and its data center business is growing fast, with orders up about 300% and multi-billion-dollar long-term agreements carrying minimum volumes. But data centers are only about 9% of its $22.79 billion of sales, and management's outlook of sales rising from about $2 billion in 2026 to about $3 billion in 2027 would add roughly 4–5% of TTM sales. The read concludes data centers could lift total growth by several points while the rest of the business moves with housing, European heating and transport cycles, which kept total growth at 3.3%. The AI growth still ahead is meaningful but not large enough to drastically increase total sales.

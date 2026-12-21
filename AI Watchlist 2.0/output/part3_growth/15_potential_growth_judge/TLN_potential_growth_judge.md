@@ -1,0 +1,4 @@
+# TLN: Talen Energy Corporation
+
+Decision: drop
+Reason: Talen has locked in a large data center contract, the AWS PPA for up to 1,920 MW of Susquehanna output through 2042, valued at about $18B (news) and ramping from 240 MW in 2026 to full volume no later than 2032. But that power is existing nuclear output Talen would otherwise sell into PJM, so the read finds the addition to sales is the premium over market rather than the whole roughly $1B a year, and the contract mainly locks in premium, fixed pricing. Its 70.3% growth is mostly debt-funded gas plant acquisitions and higher PJM capacity prices, and it adds capacity by buying plants rather than building them. Beyond about 300 MW of uncontracted Susquehanna output and hoped-for repeats of the AWS model, which depend on FERC and PJM co-location rules, the AI growth still ahead is not large enough to drastically increase total sales.

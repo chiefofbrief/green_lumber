@@ -1,0 +1,4 @@
+# ZETA: Zeta Global Holdings Corp.
+
+Decision: keep
+Reason: Zeta's AI is built into everything it sells, so its whole 1.73B business rides on marketers adopting its AI-driven targeting, and that business is growing about 30% organically (news) on top of acquisitions that lifted TTM growth to 41.0%. Client AI usage reportedly rose 371% and Athena is used monthly by more than half of the largest customers, while net revenue retention rose to 128.0% in 2025. Even management's lower target of 23% annual growth through 2028 (news) would substantially enlarge sales, with Tealium adding roughly 10% more and AthenaOS extending beyond marketing. Its customer concentration, partly bought data and the bounded marketing function temper this, but the growth still ahead is large enough to drastically increase total sales.

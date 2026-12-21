@@ -1,0 +1,4 @@
+# PUBM: PubMatic, Inc.
+
+Decision: drop
+Reason: PubMatic is positioning as the exchange that advertisers' buying agents transact through, but the 10-K says revenue is "not yet heavily dependent on AI-specific products," no AI revenue figure exists, and its recent rebound to 17.1% growth is largely an easy comparison, leaving sales only about 11% above Sep 2024. The same AI that could add products threatens its core market: the 10-K warns AI assistants and zero-click discovery could shrink open-web ad traffic and buyers' agents could push down prices. Agentic ad protocols are still evolving, and its auction data is largely transaction records the read calls easy to replicate. Although a 300.78M base makes any win noticeable, the net AI growth still ahead is too uncertain to be large enough to drastically increase total sales.

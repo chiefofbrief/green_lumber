@@ -1,0 +1,4 @@
+# TEM: Tempus AI, Inc.
+
+Decision: drop
+Reason: Tempus holds hard-to-replicate clinical and genomic data squarely where the Data Upside places growing demand, and its Data and Applications line is growing +33% with remaining performance obligations up from $348.1M to $514.0M. But that line is about a quarter of $1.51B of sales, so at its current pace it adds only about 8–9 points a year to company growth, and the rest of growth depends on Diagnostics, where AI is part of the service rather than the product. Company growth has settled at +21.6% to +23.1% once acquisitions are lapped. Much of the model-building demand comes through a related party, Pathos, and the 10-K warns that models trained on its data could reduce repeat licensing. The AI growth still ahead should lift sales steadily but is not shown to be large enough to drastically increase them.

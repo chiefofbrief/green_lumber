@@ -1,0 +1,4 @@
+# UUUU: Energy Fuels Inc.
+
+Decision: drop
+Reason: Energy Fuels sells uranium, which places it under nuclear, a source the Power Upside says is further out than gas and "not a five-year solution," so data center demand would have to produce more nuclear generation before it reaches its sales. Its sales surge (uranium revenue +290% in the nine months) reflects its own production ramp, higher uranium prices and easy comparisons, and the read judges the AI share of that growth likely small and indirect. Part of today's growth rests on margins far above history (52% against 8% in FY2025) that could fall back with the uranium price, and its contracted sales are with utilities rather than data centers. Although it is very small, no figure for AI-driven growth is supported by the inputs and its investment is spread across critical minerals rather than aimed at AI power demand, so the AI growth still ahead is not large enough to drastically increase its total sales.

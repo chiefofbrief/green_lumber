@@ -1,0 +1,4 @@
+# MXL: MaxLinear, Inc.
+
+Decision: keep
+Reason: MaxLinear's optical DSPs sit inside the pluggable scale-out links that the read says keep being added as clusters grow, with the Keystone 800G DSP ramping and the Rushmore 1.6T DSP due to ramp in 2027 with customer orders (per news) stretching into 2028. On a small base of $660.5M of trailing sales, Infrastructure rose 210% in the Sep 2026 quarter and added nearly all of the growth, and the 2026 optical data center outlook (per news) of $250–270M is roughly 40% of sales, so further gains move total sales sharply. The read notes that co-packaged optics would largely remove DSPs over time, but that shift is gradual and coexists with pluggables, and part of today's rate is recovery from deep declines rather than lasting AI growth. Even with those limits, the AI growth still ahead from the 1.6T step is large enough to drastically increase total sales.

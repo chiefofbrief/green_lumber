@@ -1,0 +1,4 @@
+# AMSC: American Superconductor Corporation
+
+Decision: drop
+Reason: AMSC's grid power-quality products sit mostly upstream of the data center rather than in the switchgear, transformers and distribution gear where the Electrical equipment Upside places demand, and the sources show no data center customers, orders or revenue. Its fast +31.1% growth comes from new energy power systems, ship protection, wind and the Comtrafo acquisition, none of them data centers, and there is no AI-related news. Although it is small enough at $349 million of TTM sales that modest AI-tied orders would show, it has not captured any data center demand during several years of buildout, which the read says makes later capture less certain. The AI growth still ahead is plausible but unproven, and not shown to be large enough to drastically increase its total sales.
