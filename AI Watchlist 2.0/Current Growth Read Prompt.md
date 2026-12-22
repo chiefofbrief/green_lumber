@@ -32,7 +32,7 @@ For each symbol in the batch, in order:
    `python3 - "AI Watchlist 2.0/output/part3_growth/10_current_growth_sources/{SYMBOL}_current_growth_sources.md" <chunk number> <<'PY'`
 2. Read `{SYMBOL}_ai_role_read.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
    `python3 - "AI Watchlist 2.0/output/part2_confirmed_ai_companies/6_ai_role_read/{SYMBOL}_ai_role_read.md" <chunk number> <<'PY'`
-3. Write **How fast sales are growing**, **Growth coming in the near term**, **How much of the growth is AI** and **Whether the growth can last**, as defined in the **Output** section.
+3. Write the **Sales line**, **How fast sales are growing**, **Growth coming in the near term**, **How much of the growth is AI** and **Whether the growth can last**, as defined in the **Output** section.
 4. Save the read with the Write tool at `AI Watchlist 2.0/output/part3_growth/11_current_growth_read/{SYMBOL}_current_growth_read.md`, in the format shown in the **Output** section.
 5. Move to the next company.
 
@@ -46,6 +46,8 @@ The read answers the question ***Is AI driving substantial sales growth at the c
   ```
   # SYMBOL: Company Name
 
+  Sales TTM: {sales} {currency} (to {latest period})
+
   ## How fast sales are growing
 
   ## Growth coming in the near term
@@ -54,6 +56,7 @@ The read answers the question ***Is AI driving substantial sales growth at the c
 
   ## Whether the growth can last
   ```
+- **Sales line:** copy the TTM sales from the last column of the Annual sales and gross margin table, the currency and the latest period from the sources file's header, e.g. `Sales TTM: 361.81B USD (to Oct 2026)`.
 - **How fast sales are growing** (one or two paragraphs, up to 300 words): how fast the company's sales are growing today, and what is driving that growth.
   - **The growth itself:**
     - how fast sales are growing, from both the annual and the quarterly figures;
