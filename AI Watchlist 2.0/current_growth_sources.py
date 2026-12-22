@@ -156,8 +156,8 @@ SEARCHES = {
         rf"|joint ventures?.{{0,100}}{AI_WORDS}|{AI_WORDS}.{{0,100}}joint ventures?"
         rf"|(acquisitions?|acquired|acquire).{{0,100}}{AI_WORDS}|{AI_WORDS}.{{0,100}}(acquisitions?|acquired|acquire)"),
     "Customer concentration": (
-        r"customers?.{0,80}(accounted for|represented).{0,60}(%|percent)|top (10|ten) customers"
-        r"|customer concentration|largest customers?"),
+        r"(customers?|clients?|merchants?).{0,80}(accounted for|accounting for|represent(ed|ing|s)?|comprised?|made up|exceed(ed|ing)?|generated|amounted to).{0,60}(%|percent)"
+        r"|(?-i:\bCustomer [A-H]\b)|top (10|ten) customers|customer concentration|largest customers?"),
 }
 
 
