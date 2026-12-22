@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
 """
-Current growth sources: the figures and filing passages the current growth read works from, one file per company.
+Growth sources: the figures and filing passages the current growth read works from, one file per company.
 
 Usage (from the repository root):
-    python3 "AI Watchlist 2.0/current_growth_sources.py" [--out DIR]
+    python3 "AI Watchlist 2.0/growth_sources.py" [--out DIR]
         Every company in confirmed_ai_companies.csv at the top of the output folder. Also writes
         current_growth_read_batches.md and potential_growth_read_batches.md: every company, in industry order,
         in batches of BATCH_SIZE.
-    python3 "AI Watchlist 2.0/current_growth_sources.py" SYMBOL [SYMBOL ...] [--out DIR]
+    python3 "AI Watchlist 2.0/growth_sources.py" SYMBOL [SYMBOL ...] [--out DIR]
         Only these companies; the batches file is left as it is.
 
-Writes to part3_growth/10_current_growth_sources/ in the output folder: {SYMBOL}_current_growth_sources.md,
+Writes to part3_growth/10_growth_sources/ in the output folder: {SYMBOL}_growth_sources.md,
 with a header (currency, latest period, sub-sectors, notes), a legend, then Sales and gross margin, Revenue breakdown
 (from part2_confirmed_ai_companies/5_ai_role_sources/parts/{SYMBOL}_revenue.md), Acquisitions, Investment,
 How growth is financed and Filing passages.
@@ -39,7 +39,7 @@ import requests
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
-STEP = os.path.join("part3_growth", "10_current_growth_sources")
+STEP = os.path.join("part3_growth", "10_growth_sources")
 REVENUE_PARTS = os.path.join("part2_confirmed_ai_companies", "5_ai_role_sources", "parts")
 
 # ---------------------------------------------------------------------------
@@ -674,7 +674,7 @@ def main():
         if problem:
             print(f"{symbol}: FAILED, {problem}")
             continue
-        with open(os.path.join(step_dir, f"{symbol}_current_growth_sources.md"), "w", encoding="utf-8") as fh:
+        with open(os.path.join(step_dir, f"{symbol}_growth_sources.md"), "w", encoding="utf-8") as fh:
             fh.write(text)
         print(f"{symbol}: written")
 

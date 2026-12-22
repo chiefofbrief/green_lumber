@@ -24,7 +24,7 @@ Current growth gathers each company's sales, margin, acquisition and financing f
 
 Potential growth gathers each company's size, investment figures and filing passages on committed demand, investments and customer concentration. From these, and from the AI role and current growth reads, the model writes an account of how much sales growth each company has ahead of it from AI. A judge then keeps the companies with high potential for sales growth from AI.
 
-10. Current growth sources (script)
+10. Growth sources (script)
 11. Current growth read (prompt, one session per batch)
 12. Potential growth sources (script)
 13. Potential growth read (prompt, one session per batch)
@@ -56,7 +56,7 @@ Potential growth gathers each company's size, investment figures and filing pass
   - `8_ai_role_judge/`
   - `9_confirmed_ai_companies/`
 - **`part3_growth/`**
-  - `10_current_growth_sources/`
+  - `10_growth_sources/`
   - `11_current_growth_read/`
   - `12_potential_growth_sources/`
   - `13_potential_growth_read/`
@@ -428,17 +428,17 @@ Current growth gathers each company's sales, margin, acquisition and financing f
 
 Potential growth gathers each company's size, investment figures and filing passages on committed demand, investments and customer concentration. From these, and from the AI role and current growth reads, the model writes an account of how much sales growth each company has ahead of it from AI. A judge then keeps the companies with high potential for sales growth from AI.
 
-### Step 10: Current growth sources
+### Step 10: Growth sources
 
 #### What it's for
 For each confirmed AI company, gathers what the current growth read works from: how its sales are growing, what's driving them, how much it invests and how the growth is financed, from FMP's figures, and what its filings say about contracted demand, investments and customer concentration. They go into one file per company.
 
 #### How to run
 ```bash
-python3 "AI Watchlist 2.0/current_growth_sources.py"
+python3 "AI Watchlist 2.0/growth_sources.py"
 ```
 - Run it after step 9. It reads `confirmed_ai_companies.csv` and step 5's revenue tables. Needs `FMP_API_KEY`.
-- To refetch specific companies, name them: `python3 "AI Watchlist 2.0/current_growth_sources.py" APH NVDA`. Named companies don't rewrite the batches file.
+- To refetch specific companies, name them: `python3 "AI Watchlist 2.0/growth_sources.py" APH NVDA`. Named companies don't rewrite the batches file.
 
 #### What it does
 1. **Fetches each company's statements from FMP.** It takes the last 20 quarters and the last 6 fiscal years of income statements, and the last 8 quarters and the last 6 fiscal years of cash flow statements and balance sheets.
@@ -495,8 +495,8 @@ python3 "AI Watchlist 2.0/current_growth_sources.py"
 - Companies without SEC filings get the figures only.
 
 #### Output
-In `output/part3_growth/10_current_growth_sources/`:
-- `{SYMBOL}_current_growth_sources.md`: one per company, the file the current growth read reads.
+In `output/part3_growth/10_growth_sources/`:
+- `{SYMBOL}_growth_sources.md`: one per company, the file the current growth read reads.
 - `current_growth_read_batches.md` and `potential_growth_read_batches.md`: the read batches (see What it does).
 
 It prints each company as written, or FAILED with the reason.
@@ -514,7 +514,7 @@ Give `Current Growth Read Prompt.md` to the model. It does the first batch in `c
 
 #### What it does
 1. Reads `current_growth_read_batches.md` to find its batch.
-2. For each company in the batch, in order: reads its `{SYMBOL}_current_growth_sources.md` and its AI role read in full, then writes and saves its read before moving on. The read answers this question: *"Is AI driving substantial sales growth at the company now or in the near term, and can that growth last?"*
+2. For each company in the batch, in order: reads its `{SYMBOL}_growth_sources.md` and its AI role read in full, then writes and saves its read before moving on. The read answers this question: *"Is AI driving substantial sales growth at the company now or in the near term, and can that growth last?"*
 
    It answers in four parts:
    - **How fast sales are growing:** how fast sales are growing today and what is driving it: annual and quarterly growth, whether it is speeding up or slowing down, which segments account for it, how it compares with the company's history, and how much is organic.
