@@ -84,6 +84,7 @@ The step 15 run kept companies whose AI growth is already visible and quantified
   - No time limit. It extrapolates from the company's position and what it is doing, and leaves out downsides.
 - **Combining:** a company that clears both lenses is, all else equal, the most interesting. Whether clearing either one is enough to pass is not decided; it could let most physical companies through.
 - **Order of work:** the redesign starts at step 10: current growth sources, read and a new judge; then potential growth sources, read and judge; then combining.
+- **Old outputs during the redesign:** the old reads and judge outputs (steps 11, 13, 14 and 15) are kept in `output/archive_first_run/` for comparison with the new ones, above all the potential growth judge's before and after. Old script outputs are deleted before each rerun, since there is nothing to compare. Delete the archive once the pipeline is final.
 
 ## To do: deep dive search changes (agreed, not yet made)
 Also in `AI Deep Dive/Deep Dive Working.md`. Do these after the watchlist work is finished.
