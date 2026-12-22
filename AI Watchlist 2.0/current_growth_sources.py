@@ -5,7 +5,8 @@ Current growth sources: the figures and filing passages the current growth read 
 Usage (from the repository root):
     python3 "AI Watchlist 2.0/current_growth_sources.py" [--out DIR]
         Every company in confirmed_ai_companies.csv at the top of the output folder. Also writes
-        current_growth_read_batches.md: every company, in industry order, in batches of BATCH_SIZE.
+        current_growth_read_batches.md and potential_growth_read_batches.md: every company, in industry order,
+        in batches of BATCH_SIZE.
     python3 "AI Watchlist 2.0/current_growth_sources.py" SYMBOL [SYMBOL ...] [--out DIR]
         Only these companies; the batches file is left as it is.
 
@@ -635,8 +636,9 @@ def write_batches(rows, step_dir):
     symbols = [r["symbol"] for r in rows]
     lines = [f"Batch {k // BATCH_SIZE + 1}: {', '.join(symbols[k:k + BATCH_SIZE])}"
              for k in range(0, len(symbols), BATCH_SIZE)]
-    with open(os.path.join(step_dir, "current_growth_read_batches.md"), "w", encoding="utf-8") as fh:
-        fh.write("\n".join(lines) + "\n")
+    for name in ("current_growth_read_batches.md", "potential_growth_read_batches.md"):
+        with open(os.path.join(step_dir, name), "w", encoding="utf-8") as fh:
+            fh.write("\n".join(lines) + "\n")
 
 
 def main():
