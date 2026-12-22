@@ -16,7 +16,7 @@ Figures come from FMP's income statements, cash flow statements and company prof
 A company whose latest two periods are more than 120 days apart reports half-yearly: its periods are half-years.
 A quarterly cash flow row identical to a fiscal-year row is FMP filling the quarter with the year: its figures show as n/a.
 If FMP's latest fiscal year ends more than 15 months before the latest quarter, annual figures are left out, with a note.
-Filing passages: fetches the latest annual report (10-K, 20-F or 40-F) and latest 10-Q from SEC EDGAR
+Filing passages: fetches the latest annual report (10-K, 20-F or 40-F, with a 40-F's exhibits) and latest 10-Q from SEC EDGAR
 (either one alone is enough; filings older than two years are ignored) and runs three searches: contracted
 demand, AI investments and customer concentration. Each filing's passages are in document order, every passage tagged.
 A company with none of these filings gets the No SEC filings flag.
@@ -112,8 +112,16 @@ def fetch_filings(symbol):
         found = [f for f in filings if f["form"] in forms and f["primaryDocument"] and f["filingDate"] >= cutoff]
         if found:
             d = max(found, key=lambda f: f["filingDate"])
-            url = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{d['accessionNumber'].replace('-', '')}/{d['primaryDocument']}"
-            out.append((d["form"], d["filingDate"], d["reportDate"] or "", sec_get(url)))
+            base = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{d['accessionNumber'].replace('-', '')}"
+            html = sec_get(f"{base}/{d['primaryDocument']}")
+            if d["form"] == "40-F":
+                # A 40-F's main document is a cover form; the annual report is in its exhibits.
+                for it in sec_get(f"{base}/index.json", as_json=True)["directory"]["item"]:
+                    n = it["name"]
+                    if (n != d["primaryDocument"] and n.lower().endswith((".htm", ".html"))
+                            and "index" not in n.lower() and not re.fullmatch(r"R\d+\.htm", n)):
+                        html += "\n" + sec_get(f"{base}/{n}")
+            out.append((d["form"], d["filingDate"], d["reportDate"] or "", html))
     return out
 
 
