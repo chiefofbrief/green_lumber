@@ -310,7 +310,7 @@ AI_WORDS = r"(\bAI\b|artificial intelligence|data ?cent(er|re)s?|hyperscal|\brac
 
 SEARCHES = {
     "Contracted demand": (
-        r"(?<!acquired )\bbacklogs?\b|remaining performance obligations?|\bRPOs?\b|book-to-bill|bookings|order intake"
+        r"(?<!acquired )\bbacklogs?\b|(remaining |unsatisfied )+performance obligations?|\bRU?POs?\b|performance obligations?,?[^.]{0,60}associated with commitments|book-to-bill|bookings|order intake"
         r"|non-cancel(l)?able (customer )?(orders?|backlog|commitments?)"
         r"|multi-?year (agreements?|contracts?|visibility|programs?)|customer commitments?|design wins?"
         r"|power purchase agreements?|\bPPAs?\b"
