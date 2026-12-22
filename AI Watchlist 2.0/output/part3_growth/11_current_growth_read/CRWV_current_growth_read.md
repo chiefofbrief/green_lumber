@@ -1,0 +1,25 @@
+# CRWV: CoreWeave, Inc. Class A Common Stock
+
+## How fast sales are growing
+
+CoreWeave's sales are nearly tripling each year. They rose 168% in the quarter to September 2026, to $3.66 billion, and 130% over the trailing year, to $9.89 billion. Growth slowed steeply through 2025 as the company outgrew its tiny early base, from 420% in March to 110% in December. It then held at about 112% for two quarters and sped up by 56 points in the latest one. Sales rose 42% from the June quarter alone (worked out from the quarterly figures), so the pick-up reflects a large amount of new capacity coming into use. The company reports no segments, but its customer figures show where the growth came from. Its largest customer a year ago, Customer A, went from 67% to 24% of sales, which means it paid roughly the same amount as before. All of the growth therefore came from others. Customer B, now 30% of sales, supplied at least two-fifths of it.
+
+The history is short but consistently rapid: sales were $16 million in 2022, $229 million in 2023, $1.92 billion in 2024 and $5.13 billion in 2025. The comparison is not a weak one, since sales a year earlier were growing 134%. The growth is almost entirely organic. CoreWeave spent only $52 million in cash on acquisitions over the trailing year, though that understates its deals, since Monolith was bought in November 2025 mainly with $185 million of convertible notes. The larger $1.0 billion purchase of Weights & Biases, in May 2025, falls before the latest year's growth and brought sales that were small beside CoreWeave's (background knowledge).
+
+## Growth coming in the near term
+
+Contracts already signed would support several times today's sales. Remaining performance obligations were $132.3 billion in September 2026, up from $60.7 billion at the end of 2025 and about 13 times trailing-year sales. CoreWeave expects to recognize 36% within 24 months. That is about $48 billion, or $24 billion a year on average, 2.4 times the trailing year. Meta has committed up to $21.0 billion and OpenAI up to $6.5 billion, and Jane Street about $6 billion. News reports put 2026 revenue guidance at $13.0 to $13.3 billion, which implies about $4.8 billion in the December quarter, roughly triple a year earlier.
+
+Capacity, not demand, limits growth. Management says demand is 10 times capacity through 2027, according to news reports. Capex was $27.6 billion over the trailing year, 2.8 times sales, and news reports give guidance of $37 to $39 billion for 2026. Sales depend on data centers, power and GPUs arriving on time, and the filing names data center lead times and rising component costs as risks. FMP's R&D figure for the latest quarter, $2.02 billion, is out of line with the missing figures before it and is probably another expense, so it is not used here.
+
+## How much of the growth is AI
+
+Essentially all of the growth comes from supplying AI. CoreWeave rents out GPU computing, storage and networking to AI labs, large technology companies and enterprises that train and run AI models. It adds software for managing the machines and for developing models. Committed contracts, mostly for this computing, made up 98% of revenue in the latest quarter. The named customers, including Microsoft, OpenAI and Meta, are among the largest buyers of AI computing. The company mentions other uses, such as visual effects rendering, but gives no figures for them, and nothing suggests that they matter to growth.
+
+The near-term growth is AI to the same degree. The $132.3 billion of contracted revenue comes largely from AI developers, and capex goes into the newest Nvidia systems and the data centers to house them. The software side, including Weights & Biases, is also AI but is not reported separately and is likely still a small contributor. The sources give no sign that CoreWeave's own use of AI adds to its sales.
+
+## Whether the growth can last
+
+Outside funding is the weakest point. Free cash flow was −$20.4 billion over the trailing year, and net debt rose from $16.9 billion to $60.6 billion, more than six times sales. Shares rose 12%. The company had only $5.7 billion of undrawn loans in September, less than one quarter's capex. News reports describe bond yields of 14% to 18% and about $11 billion owed in 2027. Growth could therefore stall if lenders pull back, even with demand strong. Contracts with strong customers help: a loan backed by Meta's contract cost about 7%.
+
+Customers are less concentrated than they were, but still few: the top two made up 54% of sales in the latest quarter, against 67% from one customer a year earlier. Multiyear take-or-pay contracts protect revenue, but only as long as customers can pay, and some depend on outside funding themselves (background knowledge). Prices do not appear to drive growth. Gross margin fell from 73% to 68%, which points to volume, and the figure flatters the business because it appears to leave out most depreciation, which alone was about half of sales over the trailing year. Faster new chips could also lower what older ones earn once contracts end.
