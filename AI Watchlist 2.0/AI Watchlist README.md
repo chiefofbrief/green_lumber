@@ -431,7 +431,7 @@ Potential growth gathers each company's size, investment figures and filing pass
 ### Step 10: Current growth sources
 
 #### What it's for
-For each confirmed AI company, gathers the figures that show how its sales are growing now: their trajectory, what's driving them, and how the growth is financed. They go into one file, which the current growth read works from.
+For each confirmed AI company, gathers what the current growth read works from: how its sales are growing, what's driving them, how much it invests and how the growth is financed, from FMP's figures, and what its filings say about contracted demand, investments and customer concentration. They go into one file per company.
 
 #### How to run
 ```bash
@@ -441,15 +441,18 @@ python3 "AI Watchlist 2.0/current_growth_sources.py"
 - To refetch specific companies, name them: `python3 "AI Watchlist 2.0/current_growth_sources.py" APH NVDA`. Named companies don't rewrite the batches file.
 
 #### What it does
-1. **Fetches each company's statements from FMP.** It takes the last 20 quarters and the last 6 fiscal years of income statements, and the last 8 quarters and the last 6 fiscal years of cash flow statements and balance sheets. The extra fiscal year is only the base for the first year's growth.
+1. **Fetches each company's statements from FMP.** It takes the last 20 quarters and the last 6 fiscal years of income statements, and the last 8 quarters and the last 6 fiscal years of cash flow statements and balance sheets.
 2. **Handles the reporting periods and two FMP errors.**
    - **How often the company reports.** If its latest two periods end more than 120 days apart, it reports every six months. Its periods are then half-years, and "the last four quarters" becomes the last two half-years wherever it appears below.
    - **A quarter that copies the year.** A quarterly cash flow statement identical to a fiscal year's is FMP filling the quarter with the year's figures. That quarter's cash flow figures show n/a.
    - **Out-of-date annual figures.** If FMP's latest fiscal year ends more than 15 months before the latest quarter, the annual figures are left out, with a note in the header. The figures from the quarters, the TTM included, stay.
-3. **Writes one file per company.** Every figure is in the company's reporting currency, and every period is labeled by the month it ends. A comparison is made only when its periods' end dates line up: a year apart, give or take 45 days. If a period is missing from FMP's data, the figure shows n/a instead. Cash flow and balance sheet figures are matched to the income statement by end date. The file has:
-   - **A header:** the reporting currency and the latest period's end month, and the half-yearly and out-of-date notes where they apply.
-   - **The description,** from `confirmed_ai_companies.csv`.
-   - **A legend:** how every figure in the file is calculated, with its formula, and a caution that annual and quarterly figures don't always add up.
+3. **Searches the company's filings.** It takes the latest annual report (10-K, 20-F, or 40-F with its exhibits) and the latest 10-Q from SEC EDGAR, when they exist. Either one alone is enough, and filings older than two years are ignored. A company with none of these filings is flagged "No SEC filings". Three searches run for every company:
+   - **Contracted demand:** demand already committed, such as backlog and remaining performance obligations, and signs that demand is outrunning supply, such as products sold out or on allocation.
+   - **AI investments:** capital spending, new capacity and facilities, purchase commitments, and joint ventures and acquisitions tied to AI or data centers.
+   - **Customer concentration:** how much of sales comes from the largest customers.
+
+   Passages are listed by filing, in document order, each tagged with the filing, the searches that found it and the matched terms.
+4. **Writes one file per company.** Every figure is in the company's reporting currency, and every period is labeled by the month it ends. A comparison is made only when its periods' end dates line up: a year apart, give or take 45 days. If a period is missing from FMP's data, the figure shows n/a instead. The file has:
    - **Sales and gross margin**, in three tables:
      - **Trailing-year growth.** Sales over the last four quarters (the trailing year, or TTM) against the four quarters before, for the windows ending at the latest quarter and at the same quarter one and two years earlier. Each window's acceleration is its growth minus the growth of the window a year earlier, in percentage points.
      - **Quarterly growth.** The last 8 quarters, each with:
@@ -458,26 +461,38 @@ python3 "AI Watchlist 2.0/current_growth_sources.py"
        - its acceleration, which is that growth minus the previous quarter's growth;
        - its gross margin, which is gross profit divided by sales.
      - **Annual sales and gross margin.** The last 5 fiscal years and the TTM, each with sales, growth against the year before, and gross margin. The TTM's growth is against the four quarters before it.
-   - **What's driving it**, in three parts:
-     - **Annual acquisitions.** Cash spent buying businesses, net of the cash those businesses held, from the cash flow statement, for the last 5 fiscal years and the TTM. It's shown as a positive amount.
-     - **Quarterly acquisitions.** The same, for each of the last 8 quarters.
-     - **The revenue breakdown.** Step 5's `{SYMBOL}_revenue.md`, copied as it is: revenue by segment, product and market from the filings, with FMP's product figures as a check.
+   - **Revenue breakdown.** Step 5's `{SYMBOL}_revenue.md`, copied as it is: revenue by segment, product and market from the filings, with FMP's product figures as a check.
+   - **Acquisitions.** Cash spent buying businesses, net of the cash those businesses held, shown as a positive amount: an annual table (the last 5 fiscal years and the TTM) and a quarterly table (the last 8 quarters).
+   - **Investment**, in an annual table (the last 5 fiscal years and the TTM) and a quarterly table (the last 8 quarters), each with:
+     - capex, and capex as a % of sales;
+     - D&A;
+     - capex divided by D&A;
+     - R&D, and R&D as a % of sales.
    - **How growth is financed**, in an annual table (the last 5 fiscal years and the TTM) and a quarterly table (the last 8 quarters), each with:
-     - **free cash flow:** operating cash flow minus capital spending, from the cash flow statement, summed over the four quarters for the TTM;
-     - **net cash:** cash and short-term investments minus total debt (lease liabilities included), from the balance sheet at the period's end. The TTM uses the latest quarter's. A negative figure means net debt;
-     - **shares outstanding:** diluted weighted-average shares, from the income statement. The TTM uses the latest quarter's;
+     - **free cash flow:** operating cash flow minus capital spending, summed over the four quarters for the TTM;
+     - **net cash:** cash and short-term investments minus total debt (lease liabilities included), at the period's end. The TTM uses the latest quarter's. A negative figure means net debt;
+     - **shares outstanding:** diluted weighted-average shares. The TTM uses the latest quarter's;
      - **share change:** the change in shares outstanding against the same period a year earlier.
-4. **Writes the read batches.** With no companies named, it writes `current_growth_read_batches.md`: every company in `confirmed_ai_companies.csv`, in industry order, in batches of 30 (`BATCH_SIZE` in the script). Named companies don't rewrite it.
+   - **Filing passages.**
+5. **Writes the read batches.** With no companies named, it writes `current_growth_read_batches.md`: every company in `confirmed_ai_companies.csv`, in industry order, in batches of 10 (`BATCH_SIZE` in the script). Named companies don't rewrite it.
 
-#### API calls (FMP)
-- `income-statement` (quarterly and annual): two calls per company.
-- `cash-flow-statement` (quarterly and annual): two calls per company.
-- `balance-sheet-statement` (quarterly and annual): two calls per company.
+#### API calls
+- **FMP:**
+  - `income-statement` (quarterly and annual): two calls per company.
+  - `cash-flow-statement` (quarterly and annual): two calls per company.
+  - `balance-sheet-statement` (quarterly and annual): two calls per company.
+- **SEC EDGAR:**
+  - `sec.gov/files/company_tickers.json`: ticker to SEC ID.
+  - `data.sec.gov/submissions/CIK{id}.json`: the filing list.
+  - `sec.gov/Archives/edgar/data/...`: each filing.
 
 #### Known limitations
-- Growth is reported growth: sales from acquisitions and the effect of exchange rates are included, and the script doesn't separate them. Acquisitions are cash spent, so a deal paid in stock shows only partly.
-- FMP's standardized figures can be wrong or patchy for some companies, especially foreign ones. The date checks catch missing periods, and the script handles a quarter that copies the year and out-of-date annual figures. Other bad numbers, such as quarters that don't add up to the year, are not caught.
+- Growth is reported growth: sales from acquisitions and the effect of exchange rates are included, and the script doesn't separate them.
+- Acquisitions are cash spent, so a deal paid in stock is missed.
+- FMP's standardized figures can be wrong or patchy for some companies, especially foreign ones, and its quarterly and annual capex, D&A and R&D don't always agree.
 - The revenue breakdown is step 5's, with its gaps. Its unit labels can show the filing's internal codes (for example `UREF_…`); the numbers are unaffected.
+- The searches find only the terms they list, so disclosures worded differently are missed. The passages include risk-factor wording, which describes what could happen, not what has.
+- Companies without SEC filings get the figures only.
 
 #### Output
 In `output/part3_growth/10_current_growth_sources/`:
