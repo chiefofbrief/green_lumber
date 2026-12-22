@@ -504,7 +504,7 @@ It prints each company as written, or FAILED with the reason.
 ### Step 11: Current growth read
 
 #### What it's for
-For each confirmed AI company, the model writes a factual account of how its sales are growing now: the trajectory, what's driving it, and how it's financed. It describes; it doesn't judge. Potential growth works from this read, not the figures.
+For each confirmed AI company, the model writes a factual account of whether AI is driving substantial sales growth now or in the near term, and whether that growth can last. It describes; it doesn't judge. The current growth judge works from this read.
 
 #### How to run
 Give `Current Growth Read Prompt.md` to the model. It does the first batch in `current_growth_read_batches.md` not marked done, then marks it done.
@@ -514,28 +514,31 @@ Give `Current Growth Read Prompt.md` to the model. It does the first batch in `c
 
 #### What it does
 1. Reads `current_growth_read_batches.md` to find its batch.
-2. For each company in the batch, in order: reads its `{SYMBOL}_current_growth_sources.md` in full, then writes and saves its read before moving on. The read answers this question: *"How are the company's sales growing now?"*
+2. For each company in the batch, in order: reads its `{SYMBOL}_current_growth_sources.md` and its AI role read in full, then writes and saves its read before moving on. The read answers this question: *"Is AI driving substantial sales growth at the company now or in the near term, and can that growth last?"*
 
-   It answers in three parts:
-   - **Sales trajectory:** how fast sales are growing, from the annual and quarterly figures, read together with whether growth is speeding up or slowing down; how volatile it has been; and how it compares with the company's last five years.
-   - **What's driving it:** which segments, products or markets account for the growth; how much came from acquisitions, matching each quarter's acquisition spending to jumps in sales; whether it laps a weak period a year earlier; and whether gross margin rising with sales suggests higher prices.
-   - **How growth is financed:** whether free cash flow pays for the growth and acquisitions, or whether debt or new shares fill the gap. It says what pays, not whether the finances are healthy.
+   It answers in four parts:
+   - **How fast sales are growing:** how fast sales are growing today and what is driving it: annual and quarterly growth, whether it is speeding up or slowing down, which segments account for it, how it compares with the company's history, and how much is organic.
+   - **Growth coming in the near term:** what growth is lined up for the next year or two: committed demand relative to sales, investment in capacity or products, demand ahead of supply, and the company's guidance.
+   - **How much of the growth is AI:** how much of today's and the near term's growth comes from AI, either from supplying AI to others or from using AI to sell more of what the company already sells.
+   - **Whether the growth can last:** whether anything supporting the growth may not last: higher prices, funding from debt or new shares, or dependence on a few customers.
 3. Marks the batch done.
 
 Points from the model's own knowledge are labeled "(background knowledge)".
 
 #### Known limitations
-- Potential growth sees only the read, so anything the read misses or gets wrong carries forward.
-- Where FMP's figures are inconsistent, the read says so and doesn't measure growth from them; those companies get thinner reads.
-- The batch size (30) was tested on one batch of 7 companies, not a full batch.
-- It can miss acquisitions or misread figures. In the step 13 run, the potential growth reads found several such errors in the filings, such as missed acquisitions and a growth rate that differed from the 10-K's, and used the filings' figures.
+- The judge sees only the read, so anything the read misses or gets wrong carries forward.
+- It also works from the AI role read, so that read's errors can carry into it.
+- Where FMP's figures are inconsistent, the read says so and doesn't draw conclusions from them; those companies get thinner reads.
+- It can miss acquisitions or misread figures.
+- Not yet tested: the new four-part read, the batch size (10) and the word limits.
 
 #### Output
 In `output/part3_growth/11_current_growth_read/`:
-- `{SYMBOL}_current_growth_read.md`: one per company, starting `# SYMBOL: Company Name`, with three sections:
-  - Sales trajectory (up to 200 words);
-  - What's driving it (up to 200 words);
-  - How growth is financed (up to 100 words).
+- `{SYMBOL}_current_growth_read.md`: one per company, starting `# SYMBOL: Company Name`, with four sections:
+  - How fast sales are growing (up to 300 words);
+  - Growth coming in the near term (up to 200 words);
+  - How much of the growth is AI (up to 200 words);
+  - Whether the growth can last (up to 200 words).
 
 The model's reply gives the batch number out of the total, the companies read, and the next batch.
 
