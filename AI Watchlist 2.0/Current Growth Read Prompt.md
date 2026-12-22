@@ -7,7 +7,7 @@ The read answers it in four parts: how fast the company's sales are growing now,
 You describe each company; you do not judge it. Later steps build on your read, so it must be accurate and grounded in the evidence.
 
 ## Inputs
-- **`current_growth_read_batches.md`:** the companies to read, one line per batch of up to 30, e.g. `Batch 7: ANET, CSCO, ...`. A finished batch ends with ` — done`. Do the first batch not marked done. If you were given a batch number, do that batch instead, even if it is marked done.
+- **`current_growth_read_batches.md`:** the companies to read, one line per batch of up to 10, e.g. `Batch 7: ANET, CSCO, ...`. A finished batch ends with ` — done`. Do the first batch not marked done. If you were given a batch number, do that batch instead, even if it is marked done.
 - **`{SYMBOL}_current_growth_sources.md`:** the company's figures and filing passages: sales and gross margin, the revenue breakdown, acquisitions, investment, how growth is financed, and passages from its latest filings on contracted demand, AI investments and customer concentration. A legend explains every figure.
 - **`{SYMBOL}_ai_role_read.md`:** what the company does in AI today, its other businesses, and what it is well positioned to do in AI.
 
