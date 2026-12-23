@@ -474,7 +474,7 @@ python3 "AI Watchlist 2.0/growth_sources.py"
      - **shares outstanding:** diluted weighted-average shares. The TTM uses the latest quarter's;
      - **share change:** the change in shares outstanding against the same period a year earlier.
    - **Filing passages.**
-5. **Writes the read batches.** With no companies named, it writes `current_growth_read_batches.md` and `potential_growth_read_batches.md`, the same batches for each read: every company in `confirmed_ai_companies.csv`, in industry order, in batches of 10 (`BATCH_SIZE` in the script). Named companies don't rewrite it.
+5. **Writes the read batches.** With no companies named, it writes `current_growth_read_batches.md` and `potential_growth_read_batches.md`, the same batches for each read: every company in `confirmed_ai_companies.csv`, in industry order, in batches of 10 (`BATCH_SIZE` in the script). The potential growth batches give each company's sub-sectors. Named companies don't rewrite them.
 
 #### API calls
 - **FMP:**

@@ -6,7 +6,7 @@ Usage (from the repository root):
     python3 "AI Watchlist 2.0/growth_sources.py" [--out DIR]
         Every company in confirmed_ai_companies.csv at the top of the output folder. Also writes
         current_growth_read_batches.md and potential_growth_read_batches.md: every company, in industry order,
-        in batches of BATCH_SIZE.
+        in batches of BATCH_SIZE; the potential growth batches give each company's sub-sectors.
     python3 "AI Watchlist 2.0/growth_sources.py" SYMBOL [SYMBOL ...] [--out DIR]
         Only these companies; the batches file is left as it is.
 
@@ -633,10 +633,11 @@ def build(symbol, name, subsectors, out_dir):
 
 def write_batches(rows, step_dir):
     rows = sorted(rows, key=lambda r: (r["industry"], r["company_name"]))
-    symbols = [r["symbol"] for r in rows]
-    lines = [f"Batch {k // BATCH_SIZE + 1}: {', '.join(symbols[k:k + BATCH_SIZE])}"
-             for k in range(0, len(symbols), BATCH_SIZE)]
-    for name in ("current_growth_read_batches.md", "potential_growth_read_batches.md"):
+    groups = [rows[k:k + BATCH_SIZE] for k in range(0, len(rows), BATCH_SIZE)]
+    current = [f"Batch {i + 1}: " + ", ".join(r["symbol"] for r in g) for i, g in enumerate(groups)]
+    potential = [f"Batch {i + 1}: " + ", ".join(f"{r['symbol']} ({r['subsectors'] or 'none'})" for r in g)
+                 for i, g in enumerate(groups)]
+    for name, lines in (("current_growth_read_batches.md", current), ("potential_growth_read_batches.md", potential)):
         with open(os.path.join(step_dir, name), "w", encoding="utf-8") as fh:
             fh.write("\n".join(lines) + "\n")
 
