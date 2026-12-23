@@ -16,7 +16,7 @@ This read extrapolates. The current growth read covers the growth that already s
 - Read every file with the **`Reader Script`** (at the end of this prompt). Do not use the Read tool, and do not run `head`, `cat`, `tail`, `grep` or `ls` on any file you read.
 - Run it exactly as written: as a single inline command, every time, pasted from this prompt into the command. Do not save it to a file, run a saved copy, split it up or edit it. The only things you supply are the path and the chunk number.
 - Start at chunk 1 and continue in sequence through the last chunk, the one marked "end of file". Each chunk's header says which chunk it is and how many there are in total.
-- Run one chunk per command, and wait for each chunk's output before running the next. Do not loop or run several chunks together.
+- Read one file at a time. Run one chunk per command, and wait for each chunk's output before running the next. Do not loop or run several chunks together.
 - Never assume a chunk's contents or skip ahead.
 
 ## Steps
