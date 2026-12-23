@@ -1,0 +1,27 @@
+# LITE: Lumentum Holdings Inc.
+
+Sales TTM: 3.74B USD (to Sep 2026)
+
+## How fast sales are growing
+
+Lumentum's sales more than doubled in the four quarters to September 2026, up 103.2% to $3.74 billion, after growing 33.6% in the four quarters before. Growth has sped up in every one of the last eight quarters, from 9.7% in December 2024 to 58.4% in September 2025, 109.3% in June 2026 and 136.5% in September 2026. The latest speed-up, 27 percentage points, was also the largest since June 2025. Sales rose about 25% from the June to the September quarter alone. The year-earlier quarters for June and September were already growing 56% to 58%, so an easy comparison does not explain the pace. The company's history is volatile, however: sales fell 23.1% in fiscal 2024 and grew no more than 3.2% in the two years before that. Fiscal 2026 sales of $3.01 billion were 70% above the fiscal 2023 level.
+
+Both segments are growing fast in the latest quarter: Components, mainly laser chips and assemblies, rose 99% to $754 million, and Systems, including cloud transceivers and optical circuit switches, rose 229% to $508 million. Components added about $375 million of the quarter's $729 million increase and Systems about $353 million. The annual split does not fit with this. It shows Systems at $2,006 million and Components down 10% to $1,008 million in fiscal 2026, which would mean Components averaged about $210 million in the last three quarters of the year, between quarters of $379 million and $754 million. The two labels may be swapped, so this read relies on the quarterly split. The growth is organic: acquisition spending was only $38 million in fiscal 2026. The $701 million spent in fiscal 2024 (Cloud Light, background knowledge) brought in the transceiver business that is now growing.
+
+## Growth coming in the near term
+
+Growth is set to continue at a similar pace in the next quarter. News reports guidance of about $1.6 billion for December 2026, which would be about 140% above the $665.5 million of a year earlier and 27% above the September quarter. Demand exceeds supply: the filing says AI and cloud demand is outpacing supply, forcing the company to allocate product. Optical circuit switches, a new product, brought in more than $108 million in the September quarter, against more than $90 million in all of fiscal 2026.
+
+The passages give no figure for backlog or remaining performance obligations, and the company says most customers have no contractual purchase commitments. Some commitments are appearing, though: non-current customer deposits and deferred revenue rose from $1.4 million to $109.5 million in one quarter, and news reports a multi-billion-dollar Nvidia purchase commitment with capacity rights. Lumentum is building capacity quickly. Capex reached $229.8 million in the September quarter, three times the year-earlier level and 18% of sales, and purchase obligations rose to $2.95 billion from $2.4 billion in June. Management says it sees AI infrastructure demand through 2028. The pending sale to Marvell, announced in November 2026, could end its separate reporting.
+
+## How much of the growth is AI
+
+AI appears to drive the great majority of the growth, through supplying lasers, transceivers and optical switches for AI data centers. Lumentum does not split AI from telecom or industrial sales, so this is an inference. Cloud transceivers rose more than 266% in the September 2026 quarter, and optical circuit switches contributed more than $108 million, about 15% of the quarter's sales increase if they were negligible a year earlier. Component demand is also tied to AI: the laser chips go to transceiver makers, cloud operators and AI infrastructure providers, and the filing names AI and cloud as the demand it cannot fully meet.
+
+Telecom components also sell into long-haul and data center interconnect links, some of which serve AI, so the boundary is unclear. Industrial lasers and 3D sensing are not broken out, but lasers were only $209 million in fiscal 2023, too small to explain an increase of $1.9 billion in trailing sales. Near-term growth is similarly AI-led, through faster transceivers, optical switches and high-power lasers for co-packaged optics. The sources show no contribution from Lumentum's own use of AI.
+
+## Whether the growth can last
+
+Customer concentration is the main exposure. One end customer supplied 37% of sales in the September 2026 quarter and a second 11%; in fiscal 2026 the largest supplied 26.6%, up from 15.4%. That customer's purchases rose from about $253 million to about $802 million, or 40% of the year's growth. Most customers have no volume commitments, and past over-ordering was followed by weaker orders.
+
+Higher prices may be part of the growth. Gross margin rose from 34% to 51% in a year while product was on allocation, which is consistent with firmer pricing, but better factory use and a richer product mix could also explain it, and lower amortization accounts for about 13% of the latest quarter's rise. The filing warns of possible downward pressure on margins. Operations now cover the investment: free cash flow was $356 million over four quarters after $605 million of capex, though only $38 million in the latest quarter. The balance sheet moved from net debt of $2.16 billion to net cash of $549 million, helped by outside capital, with financing bringing in $1.56 billion in fiscal 2026. Shareholders bore part of that, as the diluted share count rose 29.9% in a year.
