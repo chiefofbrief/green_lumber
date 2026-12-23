@@ -1,6 +1,6 @@
 # AI Watchlist 2.0
 
-Builds the list of confirmed AI companies from every stock on US exchanges, then narrows it by growth, in three parts. All three parts are built; steps 13 to 16 are the next to run.
+Builds the list of confirmed AI companies from every stock on US exchanges, then narrows it by growth, in three parts.
 
 ## Map
 
@@ -20,23 +20,22 @@ Builds the list of confirmed AI companies from every stock on US exchanges, then
 
 **Part 3: Growth.** Narrows the confirmed AI companies by growth. The kept companies are the high growth potential AI companies.
 
-Current growth gathers each company's sales, margin, acquisition and financing figures, and the model writes an account of how its sales are growing now.
+Current growth gathers each company's sales, margin, acquisition, investment and financing figures, and filing passages on contracted demand, investments and customer concentration. From these and the AI role read, the model writes an account of whether AI is driving substantial sales growth at the company now or in the near term, and whether that growth can last.
 
-Potential growth gathers each company's size, investment figures and filing passages on committed demand, investments and customer concentration. From these, and from the AI role and current growth reads, the model writes an account of how much sales growth each company has ahead of it from AI. A judge then keeps the companies with high potential for sales growth from AI.
+Potential growth reasons beyond the growth that already shows. From the AI role and current growth reads and the AI sub-sectors, the model writes an account of whether AI could drastically increase the company's sales.
 
 10. Growth sources (script)
 11. Current growth read (prompt, one session per batch)
-12. Potential growth sources (script)
-13. Potential growth read (prompt, one session per batch)
+12. Potential growth read (prompt, one session per batch)
 14. Potential growth judge batches (script)
 15. Potential growth judge (prompt, one session per batch)
 16. High growth potential AI companies (script) → `high_growth_potential_ai_companies.csv`
 
 ## Running it
 - Run the steps in order. Each step's How to run says when it can start.
-- Run scripts from the repository root, as `python3 "AI Watchlist 2.0/{script}"`. Steps 1, 5, 10 and 12 need the `FMP_API_KEY` environment variable.
+- Run scripts from the repository root, as `python3 "AI Watchlist 2.0/{script}"`. Steps 1, 5 and 10 need the `FMP_API_KEY` environment variable.
 - For prompt steps, give the prompt file to the model. It also runs its commands from the repository root.
-- `AI Sub-Sectors.md`, at the repository root, is read by steps 3, 6, 8 and 13.
+- `AI Sub-Sectors.md`, at the repository root, is read by steps 3, 6, 8 and 12.
 - Everything is written to `AI Watchlist 2.0/output/`. Every script takes `--out DIR` to write somewhere else.
 - **Before a full rerun, move or delete the old `output/` folder.** Some steps can't tell an old run's files from new ones.
 
@@ -58,8 +57,7 @@ Potential growth gathers each company's size, investment figures and filing pass
 - **`part3_growth/`**
   - `10_growth_sources/`
   - `11_current_growth_read/`
-  - `12_potential_growth_sources/`
-  - `13_potential_growth_read/`
+  - `12_potential_growth_read/`
   - `14_potential_growth_judge_batches/`
   - `15_potential_growth_judge/`
   - `16_high_growth_potential_ai_companies/`
@@ -424,9 +422,9 @@ It prints the number judged, kept and dropped, and how many were kept with no su
 
 Narrows the confirmed AI companies by growth. The kept companies are the high growth potential AI companies.
 
-Current growth gathers each company's sales, margin, acquisition and financing figures, and the model writes an account of how its sales are growing now.
+Current growth gathers each company's sales, margin, acquisition, investment and financing figures, and filing passages on contracted demand, investments and customer concentration. From these and the AI role read, the model writes an account of whether AI is driving substantial sales growth at the company now or in the near term, and whether that growth can last.
 
-Potential growth gathers each company's size, investment figures and filing passages on committed demand, investments and customer concentration. From these, and from the AI role and current growth reads, the model writes an account of how much sales growth each company has ahead of it from AI. A judge then keeps the companies with high potential for sales growth from AI.
+Potential growth reasons beyond the growth that already shows. From the AI role and current growth reads and the AI sub-sectors, the model writes an account of whether AI could drastically increase the company's sales.
 
 ### Step 10: Growth sources
 
@@ -504,7 +502,7 @@ It prints each company as written, or FAILED with the reason.
 ### Step 11: Current growth read
 
 #### What it's for
-For each confirmed AI company, the model writes a factual account of whether AI is driving substantial sales growth now or in the near term, and whether that growth can last. It describes; it doesn't judge. The current growth judge works from this read.
+For each confirmed AI company, the model writes a factual account of whether AI is driving substantial sales growth now or in the near term, and whether that growth can last. It describes; it doesn't judge. Later steps, starting with the potential growth read, work from this read.
 
 #### How to run
 Give `Current Growth Read Prompt.md` to the model. It does the first batch in `current_growth_read_batches.md` not marked done, then marks it done.
@@ -530,11 +528,10 @@ Points from the model's own knowledge are labeled "(background knowledge)".
 - It also works from the AI role read, so that read's errors can carry into it.
 - Where FMP's figures are inconsistent, the read says so and doesn't draw conclusions from them; those companies get thinner reads.
 - It can miss acquisitions or misread figures.
-- Not yet tested: the new four-part read, the batch size (10) and the word limits.
 
 #### Output
 In `output/part3_growth/11_current_growth_read/`:
-- `{SYMBOL}_current_growth_read.md`: one per company, starting `# SYMBOL: Company Name`, with four sections:
+- `{SYMBOL}_current_growth_read.md`: one per company, starting `# SYMBOL: Company Name`, then a `Sales TTM:` line with the TTM sales, currency and latest period, then four sections:
   - How fast sales are growing (up to 300 words);
   - Growth coming in the near term (up to 200 words);
   - How much of the growth is AI (up to 200 words);
@@ -542,109 +539,45 @@ In `output/part3_growth/11_current_growth_read/`:
 
 The model's reply gives the batch number out of the total, the companies read, and the next batch.
 
-### Step 12: Potential growth sources
+### Step 12: Potential growth read
 
 #### What it's for
-For each confirmed AI company, gathers what the potential growth read needs beyond the AI role and current growth reads: the company's size, how much it invests, and what its filings say about committed demand, investments and customer concentration. They go into one file per company.
-
-#### How to run
-```bash
-python3 "AI Watchlist 2.0/potential_growth_sources.py"
-```
-- Run it after step 9. It reads `confirmed_ai_companies.csv`. Needs `FMP_API_KEY`.
-- To refetch specific companies, name them: `python3 "AI Watchlist 2.0/potential_growth_sources.py" APH NVDA`. Named companies don't rewrite the batches file.
-
-#### What it does
-1. **Fetches each company's figures from FMP.** It takes the last 8 quarters and the last 5 fiscal years of income statements and cash flow statements, and the company profile, for market cap.
-2. **Handles the reporting periods and two FMP errors.**
-   - **How often the company reports.** If its latest two periods end more than 120 days apart, it reports every six months. Its periods are then half-years, and "the last four quarters" becomes the last two half-years.
-   - **A quarter that copies the year.** A quarterly cash flow statement identical to a fiscal year's is FMP filling the quarter with the year's figures. That quarter's cash flow figures show n/a.
-   - **Out-of-date annual figures.** If FMP's latest fiscal year ends more than 15 months before the latest quarter, the annual figures are left out, with a note in the header. The TTM, from the quarters, stays.
-3. **Searches the company's filings.** It takes the latest annual report (10-K, 20-F or 40-F) and the latest 10-Q from SEC EDGAR, when they exist. Either one alone is enough, and filings older than two years are ignored. A company with neither is flagged "No SEC filings". Three searches run for every company:
-   - **Contracted demand:**
-     - demand already committed: backlog (but not backlog acquired with a business), remaining performance obligations (RPO), book-to-bill, bookings and order intake, non-cancelable orders, multiyear agreements, customer commitments, design wins, power purchase agreements, and customer deposits and advance payments;
-     - signs that demand is outrunning supply: sold out, on allocation, supply- or capacity-constrained, extended lead times, and shortages or lead times named with a product such as memory, wafers, optical or chips.
-   - **AI investments:**
-     - capital spending named with an amount;
-     - capacity expansion, new facilities, plants and fabs, production ramps, and greenfield and brownfield projects;
-     - purchase commitments named with an amount;
-     - joint ventures and acquisitions named with AI, data center, rack, networking, compute or server terms.
-   - **Customer concentration:** customers accounting for a share of sales, top ten customers, customer concentration, largest customers.
-
-   Each match keeps about 200 characters on either side, widened to whole sentences, and overlapping matches merge into one passage. Passages are listed by filing, in document order, each tagged with the filing, the searches that found it and the matched terms, for example `[10-K, period ended 2025-12-31 | Contracted demand | backlog]`.
-4. **Writes one file per company.** Every amount is in the company's reporting currency, except market cap, and every period is labeled by the month it ends. The file has:
-   - **A header:** the company's sub-sectors, the reporting currency and the latest period's end month, and the half-yearly and out-of-date notes where they apply.
-   - **A legend:** how every figure in the file is calculated, with its formula, and cautions on reading them.
-   - **Size:** sales over the last four quarters (TTM), in the reporting currency, and market cap on the day of the run, in the currency FMP gives (US dollars).
-   - **Investment**, in an annual table (the last 5 fiscal years and the TTM) and a quarterly table (the last 8 quarters), each with:
-     - capex, and capex as a % of sales;
-     - D&A;
-     - capex divided by D&A;
-     - R&D, and R&D as a % of sales.
-
-     Each TTM figure is the sum of the last four quarters, and it shows n/a if any of those quarters is missing.
-   - **Filing passages.**
-5. **Writes the read batches.** With no companies named, it writes `potential_growth_read_batches.md`: every company in `confirmed_ai_companies.csv`, in industry order, in batches of 10 (`BATCH_SIZE` in the script). Named companies don't rewrite it.
-
-#### API calls
-- **FMP:**
-  - `income-statement` (quarterly and annual): two calls per company.
-  - `cash-flow-statement` (quarterly and annual): two calls per company.
-  - `profile`: one call per company.
-- **SEC EDGAR:**
-  - `sec.gov/files/company_tickers.json`: ticker to SEC ID.
-  - `data.sec.gov/submissions/CIK{id}.json`: the filing list.
-  - `sec.gov/Archives/edgar/data/...`: each filing.
-
-#### Known limitations
-- The searches find only the terms they list. Committed demand or investment plans described in other words are missed. The passages include risk-factor wording, which describes what could happen, not what has.
-- FMP's quarterly and annual capex, D&A and R&D don't always agree. In a scan of every confirmed AI company, a fiscal year's quarters and FMP's annual figure differed by more than 2% in 169 cases, mostly capex and D&A. The script handles only a quarter that copies the year and out-of-date annual figures.
-- Companies without SEC filings get the figures only.
-
-#### Output
-In `output/part3_growth/12_potential_growth_sources/`:
-- `{SYMBOL}_potential_growth_sources.md`: one per company, the file the potential growth read reads.
-- `potential_growth_read_batches.md`: the read batches (see What it does).
-
-It prints each company as written, or FAILED with the reason.
-
-### Step 13: Potential growth read
-
-#### What it's for
-For each confirmed AI company, the model writes an account of how much sales growth it has ahead of it from AI: its AI growth opportunity, how much of it the company is already capturing, and how much is still ahead. It describes; it doesn't judge. The judge that follows decides from it which companies have high growth potential.
+For each confirmed AI company, the model reasons about whether AI could drastically increase its sales, looking beyond the growth that already shows. Later steps work from this read.
 
 #### How to run
 Give `Potential Growth Read Prompt.md` to the model. It does the first batch in `potential_growth_read_batches.md` not marked done, then marks it done.
 - Repeat, one session per batch, until every batch is marked done.
 - To run batches in parallel, give each session its own batch number, for example "Do batch 3." Sessions left to choose would all pick the same first unmarked batch.
-- Run it after steps 11 and 12.
+- Run it after step 11.
 
 #### What it does
-1. Reads `potential_growth_read_batches.md` to find its batch.
+1. Reads `potential_growth_read_batches.md` to find its batch and each company's sub-sectors.
 2. Reads `AI Sub-Sectors.md` in full.
-3. For each company in the batch, in order: reads its AI role read, its current growth read and its `{SYMBOL}_potential_growth_sources.md` in full, then writes and saves its read before moving on. The read answers this question: *"How much sales growth does the company have ahead of it from AI?"*
+3. For each company in the batch, in order: reads its AI role read and its current growth read in full, then writes and saves its read before moving on. The read answers this question: *"Could AI drastically increase the company's sales?"* It extrapolates: the current growth read covers the growth that already shows, and this read reasons beyond it.
 
-   It answers in three parts:
-   - **Its AI growth opportunity:** how much AI growth could reach the company, given the sub-sectors it is in and where it sits in them.
-   - **The growth it's capturing now:** how much of that opportunity it is already capturing in its sales, separating AI growth from total growth.
-   - **The growth still ahead:** how much is still ahead, weighing the company's size, whether today's growth can last, growth already locked in, and what it is building.
+   It answers in four parts:
+   - **The AI opportunity:** where the company's sub-sectors are heading, what upside AI is creating in them, and how well positioned the company is to benefit, given its AI work today, its core competencies and its capabilities.
+   - **Ability to execute:** whether benefiting from AI would extend the company's current businesses or require building something new or reinventing the company, and whether its capabilities and track record show it could build something substantial rather than an add-on.
+   - **Impact on sales:** set against the company's sales today, whether AI could transform its sales or add at the margin.
+   - **Timing:** given the company's size, its core competencies and what it is already doing in AI, when AI growth could start to show in its sales.
 4. Marks the batch done.
 
 Points from the model's own knowledge are labeled "(background knowledge)".
 
 #### Known limitations
 - It works from the two earlier reads, not their sources, so anything they miss or get wrong carries into it.
-- Anything this read misses or gets wrong carries forward to the judge.
-- Not yet tested: the batch size (10) and the word limits.
+- The model's own knowledge, which the read draws on more than the earlier reads do, can be out of date.
+- Not yet tested: the four-part read, the batch size (10) and the word limits.
 
 #### Output
-In `output/part3_growth/13_potential_growth_read/`:
-- `{SYMBOL}_potential_growth_read.md`: one per company, starting `# SYMBOL: Company Name`, with three sections:
-  - Its AI growth opportunity (up to 250 words);
-  - The growth it's capturing now (up to 250 words);
-  - The growth still ahead (up to 400 words).
+In `output/part3_growth/12_potential_growth_read/`:
+- `{SYMBOL}_potential_growth_read.md`: one per company, starting `# SYMBOL: Company Name`, with four sections:
+  - The AI opportunity (up to 300 words);
+  - Ability to execute (up to 300 words);
+  - Impact on sales (up to 200 words);
+  - Timing (up to 200 words).
 
-The model's reply gives the batch number out of the total, the companies read, and the next batch.
+The model's reply gives the batch number out of the total, the companies read, the files written, and the next batch.
 
 ### Step 14: Potential growth judge batches
 
