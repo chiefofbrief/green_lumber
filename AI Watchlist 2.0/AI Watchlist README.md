@@ -558,7 +558,7 @@ Give `Potential Growth Read Prompt.md` to the model. It does the first batch in 
    It answers in four parts:
    - **The AI opportunity:** where the company's sub-sectors are heading, what upside AI is creating in them, and how well positioned the company is to benefit, given its AI work today, its core competencies and its capabilities.
    - **Ability to execute:** whether benefiting from AI would extend the company's current businesses or require building something new or reinventing the company, and whether its capabilities and track record show it could build something substantial rather than an add-on.
-   - **Impact on sales:** set against the company's sales today, whether AI could transform its sales or add at the margin.
+   - **Impact on sales:** set against the company's sales today, how much AI could add to the company's sales.
    - **Timing:** given the company's size, its core competencies and what it is already doing in AI, when AI growth could start to show in its sales.
 4. Marks the batch done.
 
