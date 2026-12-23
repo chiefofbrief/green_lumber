@@ -1,0 +1,21 @@
+# PDFS: PDF Solutions, Inc.
+
+## The AI opportunity
+
+PDF Solutions has two sub-sectors. In Wafers and advanced packaging, demand tracks accelerator volume, leading-edge capacity is tight and concentrated at TSMC, and other foundries and new entrants such as Rapidus are adding capacity. Every new fab and node ramp needs yield analytics, process control, characterization and inspection, which is what PDF sells, and its September 2026 filing says the new AI-driven capacity "increases the market for our offerings". In Data, it is a vendor that makes messy industrial data usable: semiconductor manufacturing generates billions of measurements per wafer across fab, test, assembly and equipment, and agents and AI analysis need that data aligned before they can act on it.
+
+The company is well positioned on the data side and indirectly positioned on the wafer side. Its proprietary semantic data model, its Sapience hub linking MES, ERP, PLM and EDA systems, and equipment connectivity standards embedded across toolmakers give it hard-to-replicate access to cross-supply-chain manufacturing data. It is rebuilding an AI-ready platform to handle millions of parameters per device and aims to let AI automate up to 90% of analysis under human governance, which fits the sub-sector file's point that usable data is scarcer than data that exists. Its exposure to AI chip capacity is real but diluted, because its products serve chips of every kind, and the dominant foundry's share limits its characterization business at the leading nodes where AI chips are concentrated. Models getting better at messy data, or chipmakers and equipment makers building their own analytics, could narrow the opportunity.
+
+## Ability to execute
+
+Benefiting from AI would extend PDF Solutions' current business. Selling to more fabs as AI capacity is added is its existing model, and adding AI and agentic analysis to Exensio deepens a platform customers already run. The more ambitious goal, a platform "to enable the scaling of AI across the semiconductor ecosystem," would require it to become the shared data layer across chipmakers, equipment makers and packagers, which is a step beyond being a yield vendor.
+
+Its capabilities support building something substantial in that niche: decades of yield expertise, proprietary test-chip and e-beam inspection IP, patents on AI and machine learning, a schema that already spans fab to field, and Fortune 500 chip customers worldwide. It has also shown it can buy and integrate, with the $130 million secureWISE acquisition. The constraints are scale and concentration. With about $250 million of sales, it invests heavily relative to its size, free cash flow is about zero, its share count rose 8.5% in a year, and three customers were 53% of 2025 revenue, with the largest alone accounting for most of that year's growth. That suggests it can build meaningful AI products but depends on a few large chipmakers adopting them.
+
+## Impact on sales
+
+PDF Solutions' sales were about $252 million over the last twelve months, growing about 22%. AI could add through two channels: more fabs and process ramps buying its analytics and inspection as AI chip capacity expands, and higher-value AI and agentic analysis products sold to existing customers. Together these could plausibly sustain growth near 20% for several more years and add perhaps $100 million to $250 million of annual sales over that time, a large increase relative to today's base. A drastic change beyond that would require its platform to become the standard data layer for AI across semiconductor manufacturing, which is possible but unproven.
+
+## Timing
+
+Some AI effect is probably already in the current growth, through chipmakers expanding leading-edge capacity, though the company gives no figure. Further gains from new fabs follow the multiyear schedule of capacity buildouts, including new entrants, so they would show gradually over the next two to four years. Revenue from AI and agentic analysis products depends on the AI-ready data platform, under rebuild since 2024, reaching customers in volume, and on a few large customers adopting it. That points to the second half of the decade for a clearly visible contribution, with flat remaining obligations giving no sign of a near-term step-up.

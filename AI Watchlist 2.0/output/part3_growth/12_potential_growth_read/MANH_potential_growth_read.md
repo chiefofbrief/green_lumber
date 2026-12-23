@@ -1,0 +1,21 @@
+# MANH: Manhattan Associates, Inc.
+
+## The AI opportunity
+
+Manhattan sits in two digital sub-sectors. In Tools, agents that run supply chains will have to act through the systems where warehouse, transportation, order and store work already runs, and Manhattan Active is one of those systems. In Data, Manhattan holds operational data from customers' warehouses, orders and stores as a byproduct of running their execution, which is the kind of structured, domain-specific data the sub-sector file describes as closer to agent ready than typical enterprise data. As agents spread, the upside in both is that the execution system becomes the place where supply chain agents are built and priced, rather than a layer they skip.
+
+Manhattan is reasonably well placed to capture that. Agent Foundry lets customers build their own domain agents on its platform, Maven targets retail customer service, and AI is already embedded across its execution, planning and commerce applications. Its single versionless cloud codebase means new agent capabilities reach every cloud customer each quarter. Its own research says siloed data and fragmented decisions limit what agents can do in supply chains, which argues for a vendor that spans warehouse, transportation and orders in one platform. The limits are that it relies on third-party models, so its edge is its domain software and data rather than AI technology, and that the supply chain software market is a bounded niche next to the broad enterprise platforms.
+
+## Ability to execute
+
+Benefiting from AI would extend Manhattan's current business rather than require reinventing it. The agents run on the same platform, sell to the same installed base of retailers, grocers, wholesalers, manufacturers and 3PLs, and can be packaged as add-ons such as Active Agents or bundled into system replacements, as in the Kesko warehouse win.
+
+Its track record supports building something substantial within that scope. It rebuilt its product line as the cloud-native Manhattan Active platform and is now growing cloud subscriptions in the mid-to-high 20s percent with about $2.6 billion of contracted obligations, which shows it can carry a large platform transition through a demanding customer base. Pilots converting to paid use at a reported 100% suggest customers are willing to pay for the agent features, though no pilot count or dollar value is given. Against that, research and development of about $146 million a year has barely grown, the generative and agentic tools come mostly from third parties, and large services revenue ties growth to the pace of customers' projects. Manhattan looks more likely to build agentic capability that deepens and prices up its platform than a separate AI business of its own.
+
+## Impact on sales
+
+Manhattan's sales were about $1.16 billion over the last twelve months, with cloud subscriptions growing about 28% and making up 44% of sales. AI is most likely to add to sales through higher prices per customer for agent add-ons, faster replacement of legacy systems that agents cannot work with, and new smaller customers through Editions. If agent modules reached a modest attach rate across the cloud base and helped sustain cloud growth in the 20s for longer, AI could plausibly add a few hundred million dollars of annual sales over several years, perhaps 15% to 30% on today's base. That is meaningful, but it would not drastically change the company's scale, because its market is supply chain execution and the agents mainly deepen spending within it.
+
+## Timing
+
+Some AI effect may already be showing at the margin, since agentic capability was part of the Kesko win and pilots are converting to paid use, but the company reports no AI revenue and cloud growth is better explained by the move from licensed software to the cloud. Because Manhattan ships agents as add-ons on a platform its cloud customers already run, a measurable contribution could appear within one to two years, mostly within cloud subscription growth. A larger effect depends on supply chain agents moving from pilots to production at scale, and on customers fixing the siloed data the company's own research identifies, which points to the second half of the decade.
