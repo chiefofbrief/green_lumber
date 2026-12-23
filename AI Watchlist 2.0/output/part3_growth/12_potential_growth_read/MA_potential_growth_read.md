@@ -1,0 +1,27 @@
+# MA: Mastercard Incorporated
+
+## The AI opportunity
+
+Mastercard sits in three digital sub-sectors. In Tools, payment networks are among the companies whose product is access, and new protocols are being built so agents can execute transactions; if agents come to shop and pay on people's behalf, every one of those purchases still has to run over a rail. In Trust, an agent that spends money needs its own identity, limits on what it can buy and a record of what it did, which is the authentication and fraud work Mastercard already does for people. In Data, its transaction records across billions of payments are proprietary context that fraud, identity and analytics models need. The upside is that agentic commerce adds purchases that would not otherwise happen, shifts some spending from cash or other rails onto cards, and creates demand for new services that verify who and what an agent is acting for.
+
+Mastercard is well placed to capture this. Agent Pay already runs on its acceptance network, was enabled for all US cardholders in 2025 and was scheduled for global launch in early 2026, and it is built on Agentic Tokens and existing dispute management. The October 2026 OpenAI partnership places it inside a leading AI assistant, and the September 2026 trust and intelligence services already combine identity, intent, behavioral and fraud signals for AI-initiated transactions. Its global network, franchise rules, settlement guarantee and tokenization are hard to replicate. The limit is that Visa is building nearly the same thing, so agentic commerce is more likely to grow the card-network pie than to shift share toward Mastercard, and newer payment protocols such as x402 could route some agent micropayments around card rails.
+
+## Ability to execute
+
+Benefiting from AI would extend Mastercard's existing businesses rather than require a new one. An agent purchase is still a card transaction authorized, cleared and settled on the same network, earning the same kinds of fees, and the trust and fraud services for agents are an extension of the value-added services it already sells. Nothing about the opportunity asks Mastercard to reinvent itself.
+
+Its track record supports building something substantial. Value-added services and solutions grew from a smaller base into a $13.3 billion business in 2025, growing 23% that year and 19% in the latest quarter, and now supply over half of added revenue. It has used machine learning in fraud detection for many years (background knowledge), it built tokenization into a standard across the industry (background knowledge), and it has bought capabilities such as Recorded Future when it needed them. It has moved quickly on agents: Agent Pay, Agentic Tokens, the trust services, and partnerships with OpenAI, Tencent and others all came within roughly two years. Capex has also stepped up, to 3.3% of sales, though its purpose is not disclosed.
+
+The main constraint on execution is not capability but structure. Mastercard does not control the agents or the merchants; it depends on AI assistants, issuers and merchants adopting its framework, and on protocols that are still unsettled. Its duopoly with Visa means both will likely be built in, so the effort is likely to protect and modestly extend its position rather than to create a business that competitors cannot match.
+
+## Impact on sales
+
+Mastercard's sales were $36.29 billion over the trailing year, growing about 14% to 15%. Agentic commerce is mostly a channel shift: an agent buying a pair of shoes replaces a person buying them, so the network fee is the same either way. The added sales come from purchases agents make that people would not have, from spending pulled onto cards from other methods, and from new fees for agent tokens, identity verification and fraud scoring. Over several years these could plausibly add a few percentage points to annual growth, but they are unlikely to change the size of the company on their own.
+
+The larger long-run contribution is in value-added services, already 41% of sales and the faster-growing part. If AI-driven fraud, identity and analytics products keep that segment growing near 20%, AI would be a meaningful source of the services growth, adding billions of dollars over several years. Even so, against a base this large and a network that grows with ordinary consumer spending, AI is more likely to sustain mid-teens growth than to drastically increase sales.
+
+## Timing
+
+Mastercard is large, and its revenue tracks broad consumer spending, so new AI revenue has to be sizable before it shows. Agent Pay volumes look very small today; the reported uses are single purchases. Agentic commerce depends on consumers trusting agents to spend their money, on merchants and AI assistants adopting the frameworks, and on protocols settling, all of which take time. A measurable contribution from agent payments is unlikely within the next year or two and is more plausible later in the decade.
+
+AI in value-added services is already part of growth, though it cannot be separated from fraud tools that predate this wave. That contribution should continue to show gradually through the services segment, and agent-specific trust services launched in 2026 could begin to add to it over the next two to three years. AI is therefore likely to appear first as steadier services growth rather than as a visible step up in total sales.

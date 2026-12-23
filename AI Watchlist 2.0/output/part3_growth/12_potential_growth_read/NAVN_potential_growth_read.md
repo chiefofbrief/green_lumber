@@ -1,0 +1,21 @@
+# NAVN: Navan, Inc.
+
+## The AI opportunity
+
+Navan's sub-sector is Data. It holds booking, payment, expense and reconciliation data on corporate travel as a byproduct of running that work, plus direct supplier relationships and real-time API integrations. The sub-sector file says holders with proprietary data and existing customers can build domain-specific models and applications on it, and that applications are where the value ends up. In corporate travel that means agents that book, change, cancel and reconcile trips end to end, with humans handling only the exceptions. That upside is large in a market where Navan puts about 65% of global business travel spending outside any travel management system.
+
+Navan is well placed to benefit, because it is already doing this rather than planning it. Navan Cognition runs a graph of specialized agents, routes tasks between agents and human experts in real time, and combines third-party models with its own; the Ava agent handled about 52% of user interactions, and it put a tuned open model into production in about three weeks. That lets it serve more trips at lower cost and makes its product more attractive than older travel agencies. A second, less certain opening is to become a Tools-type system that outside AI assistants call to book corporate travel, using its supplier connections and payment rails, or to let outside organizations build agents on Cognition, which management names only as a possibility. The threats run the other way: suppliers may ban AI agents, as a US airline did in November 2026, and general assistants such as Meta's Muse could reach travellers directly, which could make Navan's interface a layer agents skip.
+
+## Ability to execute
+
+For Navan, benefiting from AI extends its current business. Its agents do the work its customers already pay for, booking travel and handling expenses, and the gain flows through the same usage-based revenue from bookings and card payments. Offering Cognition to outside organizations or selling access to its booking rails to third-party agents would be new businesses, and the evidence shows neither built yet.
+
+Its track record is strong for a company of its size. It built a multi-agent framework that already handles about half of user interactions at high satisfaction, and gross margin rose from 53% to 74% over roughly three years, which the filings link to AI-powered support. Research and development is about 19% of sales and rising, and it is winning large enterprise customers such as Ingersoll Rand, Wise and Investec. That shows it can build AI that changes the economics of its core business, not an add-on. The open question is whether it can hold its position as the channel through which corporate travel is booked if suppliers restrict agents and large assistants compete for the same task.
+
+## Impact on sales
+
+Navan's sales were about $904 million over the last twelve months, growing about 38%, almost all from bookings and card payments. AI mainly adds to sales indirectly: cheaper service lets Navan take more of the corporate travel spending held by older agencies and unmanaged booking, and a better agent-driven product helps it win and expand customers. If that sustains growth in the 30s for several more years, AI could plausibly be part of what roughly doubles or triples sales, though most of that growth would come from share gains AI supports rather than from AI products sold separately. A direct AI revenue line, from licensing Cognition or serving outside agents, could add more but is speculative and, on the evidence, small for now.
+
+## Timing
+
+AI is already showing, but in margins rather than as a separate sales line: gross margin has risen sharply and support scales without matching headcount. Its effect on sales is likely already embedded in the current 35% to 40% growth, through better service and lower cost per trip, though the company does not quantify it. Because Navan is mid-sized, fast-growing and already runs agents in production, further AI-driven share gains could keep showing over the next one to three years. Any direct AI revenue from outside use of its platform would come later, and supplier bans or competing assistants could slow the whole effect.

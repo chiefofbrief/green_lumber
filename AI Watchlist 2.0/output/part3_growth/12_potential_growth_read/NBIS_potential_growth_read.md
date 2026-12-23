@@ -1,0 +1,21 @@
+# NBIS: Nebius Group N.V.
+
+## The AI opportunity
+
+Nebius is a Runtime company: a cloud provider built for AI training, fine-tuning and inference. The sub-sector file says runtime demand grows with agent adoption and with the number of models and accelerators in use, and that cloud providers are rebuilding for stateful, long-running work and routing requests across models and chips. Underneath that, the physical sub-sectors expect accelerator volume and inference to keep growing, driven by agents that generate far more tokens per task than chat. A specialized cloud that can stand up GPU capacity quickly sells directly into that demand, and the shortage of GPUs and power relative to demand has so far favoured whoever can deliver capacity first.
+
+Nebius is very well positioned for the infrastructure side of this. It designs its own servers and racks, deploys new NVIDIA generations quickly, holds Reference Platform NVIDIA Cloud Partner status, and has contracted more than 2 GW of power against about 170 MW active at the end of 2025. Its contracts with Microsoft and Meta, worth tens of billions of dollars, shows hyperscalers and labs trust it to deliver. It is also moving up the stack: Token Factory sells managed inference priced per token, Inferize speeds the start of inference jobs, and Tavily and the planned Tendem integration give it agent search and human validation through MCP, a foothold in Tools and agent runtime. Its sites in Europe and Israel support sovereign AI demand. The risks are the shared ones for Runtime and the physical layer: funding pullback, power and GPU supply, efficiency gains that reduce the computing needed, and hyperscalers building enough of their own capacity to need neoclouds less.
+
+## Ability to execute
+
+AI is not an extension of Nebius's business; it is the business. The AI cloud was 91% of 2025 revenue and almost all of its growth. What benefiting further requires is not reinvention but building at an enormous scale: capex was $17.5 billion over the last twelve months, guided to about $27 billion for 2026, with $40 billion to $45 billion flagged for 2027.
+
+Its capabilities and track record support that it can build something substantial. Its roughly 1,500 mostly engineering staff carry Yandex experience in data centers, in-house hardware and cloud software, and it took AI cloud revenue from $68 million in 2024 to about $1 billion a quarter by September 2026. It has raised capital repeatedly, more than $5 billion in 2025 and $4 billion of convertibles in March 2026, and secured large customer prepayments. The weaknesses are financial and operational rather than technical. Free cash flow was about −$12.4 billion over the last twelve months, net debt reached $8.65 billion, the share count rose 18%, and the company says it has limited experience delivering contracts at this scale. Two customers were 40% of 2025 revenue. Execution therefore depends on continued access to capital, power and GPUs as much as on engineering.
+
+## Impact on sales
+
+Nebius's sales were about $2.19 billion over the last twelve months, essentially all from AI. Management targets $12 billion to $13 billion in 2027, about four times its 2026 guidance near $3 billion, and $21.3 billion of remaining obligations at December 2025, before a further Meta agreement for about $12 billion, supports a multiyear path beyond that. AI is therefore not a potential addition to Nebius's sales but the whole of them, and it could multiply them several times again. If the buildout is funded and delivered, annual sales in the tens of billions are plausible within a few years. Managed inference, Token Factory and agent tools could add a higher-margin layer, but they are small beside the capacity contracts.
+
+## Timing
+
+The AI growth is already showing in full: sales rose about 570% in the September 2026 quarter. The next step-up is scheduled rather than speculative, since the Meta capacity agreement starts in early 2027 and management's 2027 target implies sales about four times 2026's. Guidance for the December 2026 quarter implies little rise over September, so growth may come in steps as new data center capacity goes live, not smoothly. The pace through 2027 and 2028 depends on power and GPUs arriving on schedule and on funding staying available during a selloff in similar companies.
