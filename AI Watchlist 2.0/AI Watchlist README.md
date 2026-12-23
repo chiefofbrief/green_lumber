@@ -567,7 +567,6 @@ Points from the model's own knowledge are labeled "(background knowledge)".
 #### Known limitations
 - It works from the two earlier reads, not their sources, so anything they miss or get wrong carries into it.
 - The model's own knowledge, which the read draws on more than the earlier reads do, can be out of date.
-- Not yet tested: the four-part read, the batch size (10) and the word limits.
 
 #### Output
 In `output/part3_growth/12_potential_growth_read/`:
