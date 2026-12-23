@@ -57,7 +57,7 @@ The read answers the question ***Is AI driving substantial sales growth at the c
   ## Whether the growth can last
   ```
 - **Sales line:** copy the TTM sales from the last column of the Annual sales and gross margin table, the currency and the latest period from the sources file's header, e.g. `Sales TTM: 361.81B USD (to Oct 2026)`.
-- **How fast sales are growing** (one or two paragraphs, up to 300 words): how fast the company's sales are growing today, and what is driving that growth.
+- **How fast sales are growing** (one to two paragraphs, up to 300 words): how fast the company's sales are growing today, and what is driving that growth.
   - **The growth itself:**
     - how fast sales are growing, from both the annual and the quarterly figures;
     - whether growth is speeding up or slowing down;
@@ -65,17 +65,17 @@ The read answers the question ***Is AI driving substantial sales growth at the c
   - **Context for that growth:**
     - how today's growth compares over time and with the company's own history: how volatile growth has been, how it compares with the last five years, and whether part of it comes from an easy comparison with a weak period a year earlier;
     - how much of the growth is organic, judged from the acquisition spending and the timing of jumps in sales.
-- **Growth coming in the near term** (one or two paragraphs, up to 200 words): what sales growth is already lined up for the next year or two, beyond what shows in sales today.
+- **Growth coming in the near term** (one to two paragraphs, up to 200 words): what sales growth is already lined up for the next year or two, beyond what shows in sales today.
   - **Commitments:**
     - **Committed demand:** where the filing passages give backlog, remaining performance obligations, multiyear agreements or customer deposits, say how much it is relative to sales.
     - **Investment:** the investment figures and the filing passages on investment show whether the company is building the capacity or products to capture the growth ahead.
   - **Other signals:**
     - **Demand ahead of supply:** signs that customers want more than the company can deliver, such as products sold out, on allocation or in short supply.
     - **The company's expectations:** guidance or targets the company has given for the next year or two.
-- **How much of the growth is AI** (one or two paragraphs, up to 200 words): how much of the company's growth today and in the near term comes from AI. AI drives growth in two ways:
+- **How much of the growth is AI** (one to two paragraphs, up to 200 words): how much of the company's growth today and in the near term comes from AI. AI drives growth in two ways:
   - **Supplying AI:** growth from selling the hardware, infrastructure, software or services that others use to build and run AI.
   - **Using AI in its own business:** growth from using AI to sell more of what the company already sells. This is seldom reported, so it is an inference; say what evidence supports it.
-- **Whether the growth can last** (one or two paragraphs, up to 200 words): whether anything supporting the company's growth, today and in the near term, may not last.
+- **Whether the growth can last** (one to two paragraphs, up to 200 words): whether anything supporting the company's growth, today and in the near term, may not last.
   - **Prices:** whether gross margin rising with sales suggests that part of the growth comes from higher prices rather than more volume.
   - **Funding:** whether the company's own cash (free cash flow) pays for its growth and acquisitions, or whether falling net cash, rising net debt or a rising share count shows that debt or new shares fill the gap.
   - **Customers:** how much of the growth depends on a few customers, where the filing passages show them accounting for a large share of sales.
