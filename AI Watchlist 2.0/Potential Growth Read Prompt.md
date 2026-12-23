@@ -66,7 +66,7 @@ The read answers the question ***Could AI drastically increase the company's sal
   - Would benefiting from AI extend the company's current businesses, or require building something new or reinventing the company?
   - Do the company's capabilities and track record show it could build something substantial, rather than an add-on?
 - **Impact on sales** (one to two paragraphs, up to 200 words):
-  - Set against the company's sales today, could AI transform the company's sales, or add at the margin?
+  - Set against the company's sales today, how much could AI add to the company's sales?
 - **Timing** (one to two paragraphs, up to 200 words):
   - Given the company's size, its core competencies and what it is already doing in AI, when could AI growth start to show in the company's sales?
 - **In your reply:** the batch number out of the total, the companies read, the files written, and the next batch.
