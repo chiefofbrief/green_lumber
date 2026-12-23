@@ -515,10 +515,10 @@ Give `Current Growth Read Prompt.md` to the model. It does the first batch in `c
 2. For each company in the batch, in order: reads its `{SYMBOL}_growth_sources.md` and its AI role read in full, then writes and saves its read before moving on. The read answers this question: *"Is AI driving substantial sales growth at the company now or in the near term, and can that growth last?"*
 
    It answers in four parts:
-   - **How fast sales are growing:** how fast sales are growing today and what is driving it: annual and quarterly growth, whether it is speeding up or slowing down, which segments account for it, how it compares with the company's history, and how much is organic.
-   - **Growth coming in the near term:** what growth is lined up for the next year or two: committed demand relative to sales, investment in capacity or products, demand ahead of supply, and the company's guidance.
-   - **How much of the growth is AI:** how much of today's and the near term's growth comes from AI, either from supplying AI to others or from using AI to sell more of what the company already sells.
-   - **Whether the growth can last:** whether anything supporting the growth may not last: higher prices, funding from debt or new shares, or dependence on a few customers.
+   - **How fast sales are growing:** how fast sales are growing today, and what is driving it.
+   - **Growth coming in the near term:** what growth is lined up for the next year or two.
+   - **How much of the growth is AI:** how much of the growth comes from AI.
+   - **Whether the growth can last:** whether what supports the growth may not last.
 3. Marks the batch done.
 
 Points from the model's own knowledge are labeled "(background knowledge)".
@@ -556,10 +556,10 @@ Give `Potential Growth Read Prompt.md` to the model. It does the first batch in 
 3. For each company in the batch, in order: reads its AI role read and its current growth read in full, then writes and saves its read before moving on. The read answers this question: *"Could AI drastically increase the company's sales?"* It extrapolates: the current growth read covers the growth that already shows, and this read reasons beyond it.
 
    It answers in four parts:
-   - **The AI opportunity:** where the company's sub-sectors are heading, what upside AI is creating in them, and how well positioned the company is to benefit, given its AI work today, its core competencies and its capabilities.
-   - **Ability to execute:** whether benefiting from AI would extend the company's current businesses or require building something new or reinventing the company, and whether its capabilities and track record show it could build something substantial rather than an add-on.
-   - **Impact on sales:** set against the company's sales today, how much AI could add to the company's sales.
-   - **Timing:** given the company's size, its core competencies and what it is already doing in AI, when AI growth could start to show in its sales.
+   - **The AI opportunity:** what upside AI is creating in the company's sub-sectors, and how well positioned the company is to benefit.
+   - **Ability to execute:** whether the company could build what benefiting from AI would take.
+   - **Impact on sales:** how much AI could add to the company's sales.
+   - **Timing:** when AI growth could show in the company's sales.
 4. Marks the batch done.
 
 Points from the model's own knowledge are labeled "(background knowledge)".
