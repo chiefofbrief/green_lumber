@@ -37,6 +37,7 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 - The harness gives the orchestrator session's starting message to every agent it starts, even general-purpose ones. In the step 3 run, the agents saw company names from that message.
 - So an orchestrator's starting message must hold nothing that could steer a judgment: no company names, no expected results. Ask for those checks in a later message, after the agents have finished.
 - Every orchestrator's starting message tells it to have each agent read the prompt with the Reader Script, with the script and the exact command in the agent's launch message. At the end, it reports for each batch any file read without the Reader Script and any other departure from the prompt, and reruns nothing until we decide.
+- Every orchestrator message spells out, word for word and in its own code block, the exact message the orchestrator sends each agent, with an instruction to copy and paste it unchanged except for the batch number.
 
 ## After Part 2 (agreed, not built)
 There are 329 confirmed AI companies, so growth has to do most of the narrowing.
