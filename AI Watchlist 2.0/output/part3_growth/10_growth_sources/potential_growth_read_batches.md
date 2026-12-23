@@ -31,4 +31,4 @@ Batch 30: FFIV (trust, runtime), FTNT (trust, networking), KSPI (data), MQ (tool
 Batch 31: PGY (data), PLTR (data, tools, trust), PANW (trust), PAY (tools), QLYS (trust), RDWR (trust), RBRK (trust, data), SAIL (trust), IOT (data, tools), S (trust)
 Batch 32: SNPS (processors, wafers), TOST (data, tools), TWLO (tools, trust), PATH (runtime, trust, tools), VRNS (trust), ZS (trust), CART (tools, data), NXT (power), SHLS (power, electrical), SEDG (electrical)
 Batch 33: AMZN (runtime, processors, data, tools), MELI (data, tools), EBAY (data, tools), PAYX (data, tools), SNX (racks), SFTBY (processors), ABNB (data, tools), EXPE (tools, data), UUUU (power)
-Batch 34: META (data), CRM (tools, data, trust), INTU (data, tools), NVDA (processors, networking, racks, runtime), MU (memory), GNRC (electrical), ENB (power), ICE (data, tools), APP (data), U (data) — done
+Batch 34: META (data), CRM (tools, data, trust), INTU (data, tools), NVDA (processors, networking, racks, runtime), MU (memory), GNRC (electrical), ENB (power), ICE (data, tools), APP (data), U (data)
