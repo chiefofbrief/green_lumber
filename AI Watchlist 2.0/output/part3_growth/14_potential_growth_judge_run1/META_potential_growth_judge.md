@@ -1,0 +1,4 @@
+# META: Meta Platforms, Inc.
+
+Decision: yes
+Reason: Against trailing sales of about 242 billion dollars, the read estimates AI could add on the order of 50 to 100 billion dollars a year over three to five years, mostly by keeping advertising growth several points above what the ad market alone would give, plus billions to low tens of billions each from agentic commerce, WhatsApp business agents and AI devices. That would raise sales by something like a third or more, which is a drastic change in how fast they grow. The support is already visible: AI-driven ranking and ad tools lifted growth from 16.1% to above 26% within about a year, on 3.6 billion daily users and an unmatched data set. It is not a multiple of today's sales, though, because the core gain extends an ad business that is already huge and the newer businesses have no reported sales yet, so it stops short of yes, extreme.

@@ -1,0 +1,4 @@
+# ANET: Arista Networks, Inc.
+
+Decision: yes
+Reason: Against trailing sales of about $11.9 billion, management expects AI revenue to double to about $7 billion in 2027, adding roughly $3.5 billion, about 30% of today's sales, in one year. If AI networking keeps growing as clusters get larger and Ethernet takes share from InfiniBand, the read says AI could become the majority of sales and total sales could reach roughly twice today's level within a few years, which it calls a drastic increase. The support is Arista's lead in high-speed scale-out switching with the largest cloud and AI customers, more than 100 AI customers, growth of 58.5% in the September 2026 quarter and $8.6 billion of contracted revenue. It stops at yes rather than yes, extreme because the base case is about a doubling, and the larger scale-up market is unproven upside that depends on open Ethernet standards displacing proprietary links.

@@ -1,0 +1,4 @@
+# RYCEY: Rolls-Royce Holdings plc
+
+Decision: no
+Reason: Against trailing sales of £23.1 billion, the read finds that AI reaches Rolls-Royce mainly through Power Systems, about a quarter of group revenue, where mtu backup and on-site gas generators for data centers are growing fast. Even if that continues strongly, the read says it would add a meaningful but minority share of group growth, since Civil Aerospace is the larger driver. A successful SMR program could become a substantial new business, but only in the 2030s, and the read judges it would lift sales of a group this size by a fraction rather than drastically. The inputs contain no figures for any of these opportunities, and taken together they support an addition at the margin of Rolls-Royce's sales rather than a change in how fast they grow.

@@ -1,0 +1,4 @@
+# ENB: Enbridge Inc.
+
+Decision: no
+Reason: Measured against contract revenue of about 29.6B, the relevant base since headline sales of 89.9B are inflated by commodity resale, the read estimates AI-linked projects might add something like 1B to 2B a year over several years, a few percent of that base. Its pipeline expansions for gas plants serving data centers, utility hookups for large loads and contracted solar such as Clear Fork for Meta are real, but each project earns hundreds of millions at most against a very large company. Funding is also a constraint, with free cash flow down to 0.33B and net debt at 109.4B. The read concludes AI is unlikely to drastically increase Enbridge's sales, though it could noticeably lift growth in its gas transmission and renewable segments, so the gain is at the margin.

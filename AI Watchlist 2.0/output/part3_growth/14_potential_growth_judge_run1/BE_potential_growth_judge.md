@@ -1,0 +1,4 @@
+# BE: Bloom Energy Corporation
+
+Decision: yes, extreme
+Reason: Against sales of $3.83B over the last twelve months, the read says a backlog above $20B, more than five times trailing sales, and gigawatt-scale deals with NTT, Google, Oracle, AEP and SpaceX mean AI could plausibly lift annual sales to several times today's level over the next few years if factory capacity of 2 GW, and later up to 5 GW, is filled. Bloom's gas fuel cells install quickly, follow spiky AI loads and suit 800 V DC designs, so it captures on-site power demand that slow grid connections and supply-constrained turbines leave waiting. The record supports it: sales more than doubled in a year and product revenue rose 179% in the latest quarter, versus 10-23% growth a year before AI. The range is wide, since firm performance obligations are only $661M and some commitments are nonbinding or depend on customer financing, but the read supports AI taking sales to multiples of today's.

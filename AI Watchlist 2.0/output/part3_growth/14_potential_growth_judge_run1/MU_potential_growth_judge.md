@@ -1,0 +1,4 @@
+# MU: Micron Technology, Inc.
+
+Decision: no
+Reason: AI has already transformed Micron's sales to $183 billion over the last four quarters, about six times the fiscal 2022 level, mostly through higher memory prices rather than more bits. Measured against that size, the read concludes AI could hold sales well above any past cycle and add modestly through volume from new fabs and packaging plants from 2027, but that a further drastic increase from this level is unlikely. It also warns that sales could fall from today's peak as new industry capacity arrives and prices normalize, even while AI demand keeps growing, and the company's own filings flag the risk of oversupply. Micron is among the best positioned in memory, but from today's base the read supports only a marginal further gain, with downside risk.

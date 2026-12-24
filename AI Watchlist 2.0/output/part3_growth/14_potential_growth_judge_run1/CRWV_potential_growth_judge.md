@@ -1,0 +1,4 @@
+# CRWV: CoreWeave, Inc.
+
+Decision: yes, extreme
+Reason: AI is all of CoreWeave's business, and against trailing sales of $9.89B, the roughly $48B of obligations due within 24 months averages about $24B a year, so the read expects annual sales could more than double within two years if capacity opens on schedule. The $132.3B backlog from Microsoft, OpenAI, Meta and others under take-or-pay contracts supports sales well above today's for about five years, and management says demand is ten times capacity through 2027. The record backs the speed: sales went from $16M in 2022 to $5.13B in 2025 and rose 168% in the September 2026 quarter. The risks are financial, with free cash flow of −$20.4B, net debt of $60.6B and heavy customer concentration, but the limit the read names is delivering capacity and getting paid, not demand, which puts sales at multiples of today's level.

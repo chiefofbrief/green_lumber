@@ -1,0 +1,4 @@
+# CRM: Salesforce, Inc.
+
+Decision: no
+Reason: Against trailing sales of $45.3 billion, the read's realistic range is that AI adds 10% to 25% over several years, and it explicitly calls that less than a drastic change. That gain is also net of a real offset: agents that replace service and sales workers remove the seats Salesforce's largest products are priced on, so part of the gross agent revenue cancels out lost seat revenue. The core Apps line, the biggest part of the business, still grows only 9%, and while AI bookings rose 180%, much of the faster-growing Data 360 and Platform line is acquired. Salesforce is well placed in tools, data and trust and AI should help it, but the read supports a meaningful addition at the margin of a large business rather than a change in how fast its sales grow.

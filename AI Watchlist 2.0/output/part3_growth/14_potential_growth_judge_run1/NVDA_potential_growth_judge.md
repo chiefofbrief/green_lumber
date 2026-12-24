@@ -1,0 +1,4 @@
+# NVDA: NVIDIA Corporation
+
+Decision: yes
+Reason: Against trailing sales of $361.8 billion, the read sees sales plausibly reaching $500 billion to $700 billion a year within two to three years, with AI accounting for nearly all of the increase. That is roughly 40% to 90% more than today, which would make NVIDIA's sales much larger. The support is strong: the October 2026 quarter already ran at about $463 billion a year, demand still exceeds supply, Rubin has begun shipping, and $390 billion of supply commitments, $203 billion of them in fiscal 2028, show management expects sales to keep rising. It falls short of yes, extreme because the read itself says a further drastic percentage increase is harder at this size, and growth now depends on total industry spending, customer financing, power and data center construction rather than on NVIDIA's position alone.

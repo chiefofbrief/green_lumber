@@ -1,0 +1,4 @@
+# PCTY: Paylocity Holding Corporation
+
+Decision: no
+Reason: Against sales of about $1.81 billion growing about 11%, the read estimates that agent products such as Recruiting Optimizer, more modules per client and better win rates could lift growth a few points a year and add perhaps $150 million to $350 million of annual sales by the end of the decade, roughly 10% to 20% of today's base. Part of that could be offset if automation reduces headcount at client companies, which is what Paylocity's revenue depends on. Its single employee record and Ignite AI agents give it a reasonable position, but payroll and HR software is crowded with similar agents, and its data covers routine transactions that are easier to replicate. The read concludes AI will support sales meaningfully but not increase them drastically, pointing to deeper upselling rather than a change in how fast Paylocity grows.

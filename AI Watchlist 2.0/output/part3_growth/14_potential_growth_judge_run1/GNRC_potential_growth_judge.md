@@ -1,0 +1,4 @@
+# GNRC: Generac Holdings Inc.
+
+Decision: yes
+Reason: Against TTM sales of about $4.62 billion, the read estimates that if Generac fills its planned $4 billion of annual large-generator capacity by late 2027, data center sales could reach $3 billion to $4 billion a year, roughly 65% to 85% of today's sales, nearly doubling the company. The support is concrete: the data center backlog rose from $1.6 billion to $4.5 billion in one quarter, nearly a year of total sales, and Amazon's agreement alone adds about $1.2 billion a year in 2027 and 2028. That would change how fast Generac grows and make its sales much larger. It stops short of yes, extreme because the gain is less than a multiple of today's sales and depends on tripling capacity on time, on a short track record in large generators, and on hyperscalers ordering beyond the current backlog.
