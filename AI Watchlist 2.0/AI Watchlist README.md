@@ -18,7 +18,7 @@ Builds the list of confirmed AI companies from every stock on US exchanges, then
 8. AI role judge (prompt, one session per batch)
 9. Confirmed AI companies (script) → `confirmed_ai_companies.csv`
 
-**Part 3: Growth.** Narrows the confirmed AI companies by growth. The kept companies are the high growth potential AI companies.
+**Part 3: Growth.** Narrows the confirmed AI companies by growth, through two lenses that can overlap: current growth and potential growth. A judge answers each lens's question for every company, and a company either judge says yes to is kept. The kept companies are the high growth AI companies.
 
 Current growth gathers each company's sales, margin, acquisition, investment and financing figures, and filing passages on contracted demand, investments and customer concentration. From these and the AI role read, the model writes an account of whether AI is driving substantial sales growth at the company now or in the near term, and whether that growth can last.
 
@@ -27,9 +27,9 @@ Potential growth reasons beyond the growth that already shows. From the AI role 
 10. Growth sources (script)
 11. Current growth read (prompt, one session per batch)
 12. Potential growth read (prompt, one session per batch)
-14. Potential growth judge batches (script)
-15. Potential growth judge (prompt, one session per batch)
-16. High growth potential AI companies (script) → `high_growth_potential_ai_companies.csv`
+13. Growth judge batches (script)
+14. Current and potential growth judges (a prompt for each, one session per batch)
+15. High growth AI companies (script) → `high_growth_ai_companies.csv`
 
 ## Running it
 - Run the steps in order. Each step's How to run says when it can start.
@@ -44,7 +44,7 @@ Potential growth reasons beyond the growth that already shows. From the AI role 
   - `ai_market_screen.csv`
   - `potential_ai_companies.csv`
   - `confirmed_ai_companies.csv`
-  - `high_growth_potential_ai_companies.csv`
+  - `high_growth_ai_companies.csv`
 - **`part1_potential_ai_companies/`**
   - `2_keyword_match/`
   - `3_description_pass/`
@@ -58,9 +58,10 @@ Potential growth reasons beyond the growth that already shows. From the AI role 
   - `10_growth_sources/`
   - `11_current_growth_read/`
   - `12_potential_growth_read/`
-  - `14_potential_growth_judge_batches/`
-  - `15_potential_growth_judge/`
-  - `16_high_growth_potential_ai_companies/`
+  - `13_growth_judge_batches/`
+  - `14_current_growth_judge/`
+  - `14_potential_growth_judge/`
+  - `15_high_growth_ai_companies/`
 
 Each step's Output section lists its files.
 
@@ -420,7 +421,7 @@ It prints the number judged, kept and dropped, and how many were kept with no su
 
 ## Part 3: Growth
 
-Narrows the confirmed AI companies by growth. The kept companies are the high growth potential AI companies.
+Narrows the confirmed AI companies by growth, through two lenses that can overlap: current growth and potential growth. A judge answers each lens's question for every company, and a company either judge says yes to is kept. The kept companies are the high growth AI companies.
 
 Current growth gathers each company's sales, margin, acquisition, investment and financing figures, and filing passages on contracted demand, investments and customer concentration. From these and the AI role read, the model writes an account of whether AI is driving substantial sales growth at the company now or in the near term, and whether that growth can last.
 
