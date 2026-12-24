@@ -1,0 +1,4 @@
+# PAYX: Paychex, Inc.
+
+Decision: no
+Reason: The read estimates that AI might add a point or two to Paychex's annual growth over several years, roughly $70 million to $130 million a year against trailing sales of $6.67 billion. Paychex has moved quickly, with about 600 AI features and agents on its WISE engine, sellable agentic products such as WISE Hire and a tax penalty service, and a connector that lets outside agents call its payroll and HR systems. But payroll and HR for small and mid-sized employers is a mature, per-employee market, so AI is more likely to raise what each client buys and improve retention than to open a large new market. Its record is one of steady 4% to 6% organic growth and acquisitions rather than building large new businesses, and the read finds a drastic increase, through taking over far more of clients' back-office work, possible but not shown.

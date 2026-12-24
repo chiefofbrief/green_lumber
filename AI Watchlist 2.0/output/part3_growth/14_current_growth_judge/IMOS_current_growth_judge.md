@@ -1,0 +1,4 @@
+# IMOS: ChipMOS TECHNOLOGIES Inc.
+
+Decision: no
+Reason: ChipMOS's sales are growing fast, up 28.8% over the last four quarters and 36.7% in the September 2026 quarter, though partly against an easy, flat-to-falling comparison. AI drives part of this only indirectly, through a memory upturn the 20-F attributes to data center and AI demand alongside the end of life of DDR4, and the company has no measured AI revenue, no high-bandwidth memory or accelerator packaging work, and only small, unsized direct AI links. Lasting is doubtful: the company's record is sharply cyclical, prices are set order by order and could fall if memory demand eases, and there is no backlog or guidance beyond three-month non-binding forecasts. Free cash flow is negative, net debt is rising and growth leans heavily on a few customers, so this looks like a cyclical memory upswing rather than durable AI-driven growth.

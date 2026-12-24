@@ -1,0 +1,4 @@
+# ECG: Everus Construction Group, Inc.
+
+Decision: yes
+Reason: The read judges that if data center building and rack density keep rising, Everus's electrical and mechanical business could plausibly double again over several years, taking total sales from $4.66 billion toward $7 billion to $9 billion, which it calls a drastic increase for a company of this size. AI-related data center and semiconductor fit-out work already supplied about 93% of the 2026 sales increase, and backlog rose 86% to $5.48 billion, with $4.43 billion due within twelve months. Its skilled workforce and its transmission and distribution crews let it work on both sides of the meter as liquid cooling and denser racks add scope per site. It falls short of more than doubling total sales because its regional footprint, crew capacity and heavy customer concentration, with one customer at 17.9% of sales, cap how far it can grow.

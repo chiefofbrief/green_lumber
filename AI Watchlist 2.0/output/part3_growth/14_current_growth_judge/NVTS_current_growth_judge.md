@@ -1,0 +1,4 @@
+# NVTS: Navitas Semiconductor Corp
+
+Decision: no
+Reason: Navitas's sales have only just returned to growth, rising 38.4% in the September 2026 quarter against a very weak comparison, while sales over the last four quarters still fell 28.6% and trailing sales are about half of 2024's. The AI share of the recovery cannot be measured: high-power sales rose, but those markets include grids and industrial equipment, and the inputs show no volume production for AI yet. Management expects AI infrastructure sales to triple in 2027 on 800-volt data center racks, the NVIDIA power board and the Claros purchase, but the current base is unknown, adoption timing is uncertain and orders can be cancelled. With one quarter of growth, heavy reliance on two distributors, cash burn nearly twice sales and growth funded by new shares, sales are not yet growing substantially and AI is not yet a proven driver.

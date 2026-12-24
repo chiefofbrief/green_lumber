@@ -1,0 +1,4 @@
+# EBAY: eBay Inc.
+
+Decision: no
+Reason: The read estimates that AI-driven improvements in listing, search and ad relevance might add a point or two to annual growth against trailing sales of $12.4 billion, with advertising the line most likely to benefit. eBay's 30 years of data in hard-to-catalog categories such as collectibles and its authentication services are real assets that outside shopping agents might want to reach. But it depends on outside traffic, its own 10-K warns that chatbots and agents may send fewer referrals and draw advertisers away, and the read finds no APIs or protocols opening its marketplace to agents. The larger agent effect could therefore run either way, gaining buyers or losing traffic, and its record of turning AI into more than marketplace improvements is thin. AI looks likely to add modestly to sales, not drastically.

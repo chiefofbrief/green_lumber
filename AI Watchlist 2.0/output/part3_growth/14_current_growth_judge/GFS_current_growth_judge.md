@@ -1,0 +1,4 @@
+# GFS: GLOBALFOUNDRIES Inc.
+
+Decision: no
+Reason: GlobalFoundries' sales rose only 5.3% over the last four quarters, accelerating to 12.5% in the September 2026 quarter, and trailing sales remain about 12% below the 2022 peak, with part of the recent gain coming from acquisitions. AI is a real but minority contributor, through silicon photonics and data center communications chips, a market that was only 11% of 2025 sales and added less than automotive did that year. Silicon photonics targets of a $500 million run rate in 2026 and $1 billion in 2027 would raise AI's share, but they are targets rather than contracts and partly built on acquired businesses, while the large TSMC interposer deal only ramps in 2028. The largest market, smart mobile devices, was shrinking, pricing faces pressure from Chinese capacity, and free cash flow has fallen, so sales are not yet growing substantially and AI is not the main reason they are growing.

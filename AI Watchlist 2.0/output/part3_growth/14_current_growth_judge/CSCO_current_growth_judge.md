@@ -1,0 +1,4 @@
+# CSCO: Cisco Systems, Inc.
+
+Decision: yes
+Reason: Cisco's sales grew 16.1% over the four quarters to October 2026, accelerating to 24.4% in the latest quarter, almost all of it from Networking, which grew 43%. Hyperscaler AI infrastructure revenue rose from under about $1.1 billion to roughly $3.8 billion in fiscal 2026, about 40% of the company's sales increase, and grew at triple-digit rates in the latest quarter. Management's raised target of $9 billion for fiscal 2027 would add around 8 percentage points of growth on its own, and purchase commitments of $21.9 billion show Cisco preparing for that volume. AI is a main reason for the growth and the near-term outlook supports it, though it depends on a few hyperscalers that can change the timing of their purchases or build their own equipment, while the rest of the business grows only slowly.

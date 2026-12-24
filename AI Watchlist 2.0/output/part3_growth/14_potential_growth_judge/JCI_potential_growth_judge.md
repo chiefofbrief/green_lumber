@@ -1,0 +1,4 @@
+# JCI: Johnson Controls International plc
+
+Decision: no
+Reason: Johnson Controls makes and services the chillers and heat rejection plant every AI data center needs, and data centers led a 35% rise in orders and a 43% rise in backlog in fiscal 2026, against trailing sales of $25.67 billion. The read says AI could lift company growth into the low to mid teens for several years and add perhaps several billion dollars of annual sales, which it calls meaningful but not a transformation. Building controls, fire, security, refrigeration and services are large and follow ordinary construction, so even a much larger data center business would remain one part of a broad company. Its liquid cooling position at the chip rests on a small new acquisition against earlier rivals and is not yet a substantial business.

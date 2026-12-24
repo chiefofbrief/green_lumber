@@ -1,0 +1,4 @@
+# FIS: Fidelity National Information Services, Inc.
+
+Decision: no
+Reason: Reported trailing-year sales rose 23.6%, but roughly four-fifths of the latest quarter's increase appears to come from the card issuing processing business bought in early 2026, leaving organic growth near 5%. Reported growth will fall back toward that organic rate from the March 2027 quarter, when the acquisition is in both years. Very little of today's growth can be linked to AI: the sources give no AI revenue, and the new AI agents for anti-money-laundering and finance departments launched only in October 2026, after the latest reported quarter. Even a successful launch would add little to $12.94 billion of sales. The underlying business is stable, with large recurring contracts, but its growth is modest and not driven by AI.

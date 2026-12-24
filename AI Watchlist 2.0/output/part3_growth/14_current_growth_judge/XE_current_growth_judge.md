@@ -1,0 +1,4 @@
+# XE: X-Energy, Inc. Class A Common Stock
+
+Decision: no
+Reason: Trailing-year sales more than doubled to $198 million, but from a weak base after a 31% drop in 2024, and the revenue is development and government cost-share work rather than reactor or power sales, which are not expected until the early 2030s. Current revenue appears to come mainly from work on the Dow project, which will power a chemical plant, so AI accounts for only an unknown part of today's growth. The AI link is strong for the future through Amazon's stake, manufacturing slots and funding of the Indiana plant, but that turns into product sales well beyond the near term. The growth is not self-sustaining: gross margin is −53%, free cash flow was −$489 million and widening, and the main customer can terminate for convenience. AI is a key reason for the company's long-term prospects, not for substantial and lasting sales growth now or in the near term.

@@ -1,0 +1,4 @@
+# ORCL: Oracle Corporation
+
+Decision: yes, multiplying
+Reason: Against sales of $77.8 billion, Oracle holds a $638 billion backlog, with about $96 billion due within twelve months and some $124 billion a year in the two years after. The read estimates that if contracts are delivered and paid, AI could lift annual sales to $150 billion to $200 billion within three to four years, roughly doubling or more than doubling today's base, almost all of it from OCI. That is already underway: OCI revenue rose 146% to $10.0 billion in the November 2026 quarter, about 850 MW of AI capacity was delivered in one quarter at 97.9% utilization, and total growth accelerated from 6% to 38%. The main risks are financial and concentrated, with net debt of $138 billion, deeply negative free cash flow and heavy reliance on OpenAI, but the contracted backlog supports AI changing Oracle's trajectory and taking its sales past double.

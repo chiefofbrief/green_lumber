@@ -1,0 +1,4 @@
+# AEIS: Advanced Energy Industries, Inc.
+
+Decision: yes
+Reason: Sales grew 31.7% over the trailing year and accelerated to 50.3% in the September 2026 quarter, rising 21% from June, and management raised its 2026 growth outlook to about 40%, implying about 50% growth in the December quarter. Data center computing, which the company ties to AI investment by hyperscale customers, supplied 36% of the added revenue, and semiconductor equipment power products, attributed to leading-edge logic and memory for AI, supplied 54%, so AI likely accounts for well over half of the growth, though part of the chip equipment rise is a cyclical recovery. Capacity expansion, new high-power AI rack products, inventory building and industry-wide supply tightness point to further strong growth. The main doubt is durability, since sales fell about 10% a year in 2023 and 2024, three customers make up 54% of revenue with no long-term purchase commitments, and free cash flow has thinned.

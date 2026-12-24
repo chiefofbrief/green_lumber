@@ -1,0 +1,4 @@
+# GTLB: GitLab Inc.
+
+Decision: no
+Reason: GitLab's sales grew about 22% over the last twelve months and 20% in the latest quarter, and growth has slowed steadily for several years as the self-managed business fades. The contracted backlog is only modestly above January's level, so it does not point to faster growth, though net new ARR and a small guidance raise are encouraging. AI consumption has jumped to a run rate of over $160M, about 15% of sales, but it has barely shown up in reported revenue yet, and most of today's growth still comes from ordinary DevSecOps subscriptions. AI could become a larger driver over the next year, but it is not yet a main reason sales are growing, and usage revenue, falling gross margin and competition from GitHub and AI-native coding tools make its durability uncertain.

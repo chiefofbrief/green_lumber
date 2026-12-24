@@ -1,0 +1,4 @@
+# VRNS: Varonis Systems, Inc.
+
+Decision: no
+Reason: Varonis's sales grew 17.6% in the year to September 2026 and 17.3% in the latest quarter, partly flattered by the switch to SaaS and an easy comparison, while SaaS recurring revenue excluding conversions grew a healthier 24%. The near-term picture is supported by contracted revenue covering most of next year, but the boost from conversions ends in December 2026. AI prompts some demand as companies secure data exposed to copilots and agents, yet the company reports no AI revenue, the effect cannot be separated from compliance and cloud demand, and its direct AI product Atlas is too new to add much. The underlying growth looks durable, but AI is a supporting factor rather than a main reason for it, and the pending Proofpoint takeover may end its life as a listed company.

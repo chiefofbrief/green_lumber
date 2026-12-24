@@ -1,0 +1,4 @@
+# DELL: Dell Technologies Inc.
+
+Decision: yes, multiplying
+Reason: Dell's sales grew 72.1% over the four quarters to October 2026 and doubled in the latest quarter to $54.94 billion, far outside its past range of −13.6% to +18.8% a year. AI servers, reported separately, rose 247% over nine months and supplied 59% of the increase, and a further large share came from traditional server prices driven up by AI-related memory shortages. Remaining performance obligations of about $174 billion, roughly three-quarters of it reported as AI backlog, and demand exceeding supply into 2027 point to a much higher level of sales ahead. AI has changed the company's trajectory, though the price-driven part of the growth could reverse if memory prices fall, and rising customer concentration and Dell's growing lending to customers add risk.

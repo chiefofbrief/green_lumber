@@ -1,0 +1,4 @@
+# DOCN: DigitalOcean Holdings, Inc.
+
+Decision: yes, multiplying
+Reason: DigitalOcean's trailing sales are $1.10B, and management guides to at least 60% growth in 2027, which would take them to roughly $1.9B with AI computing contracts behind most of the increase; the read estimates that if AI demand holds, sales could more than double within two to three years. That is backed by what already shows: AI customer run-rate revenue nearly quadrupled to $376M, growth accelerated for five straight quarters to 39.9%, and remaining performance obligations jumped from $134M to $800M in nine months. Its AI-native cloud, Gradient platform and Managed Agents sell inference and agent runtime to the developers and digital-native companies it already serves. The core cloud grows only about 11%, so this is AI changing the company's trajectory, though it depends on a concentrated group of young customers and on financing new capacity with rising debt.

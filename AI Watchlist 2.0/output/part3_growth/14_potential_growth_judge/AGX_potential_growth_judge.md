@@ -1,0 +1,4 @@
+# AGX: Argan, Inc.
+
+Decision: no
+Reason: Against trailing sales of $1.35 billion, the read estimates that winning a few more large gas plants a year, or on-site plants for data center developers, could lift annual sales by several hundred million dollars to around half again over a few years. Argan is well placed as a scarce EPC builder of gas-fired plants, with about 15 GW built, net cash and sales up 64% in the latest quarter on rising electricity demand that management ties to AI data centers. But its scale is set by how many plants it can build at once, limited by craft labor and turbine supply, so AI keeps its sales high rather than changing its trajectory. Backlog has already fallen from $2.9 billion to $2.2 billion, with only about $1.2 billion due in the next year, and its link to AI runs mostly through utilities rather than direct data center work, which leaves the likely addition meaningful but short of drastic.

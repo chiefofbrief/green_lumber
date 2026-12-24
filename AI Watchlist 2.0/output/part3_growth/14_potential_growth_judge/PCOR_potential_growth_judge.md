@@ -1,0 +1,4 @@
+# PCOR: Procore Technologies, Inc.
+
+Decision: no
+Reason: Against sales of about $1.49 billion growing about 17%, the read sees AI adding roughly $300 million to $600 million of annual sales over four to five years by keeping growth near 20% rather than letting it drift toward the mid-teens. Procore is well placed, holding project data across many stakeholders, already selling AI packages and digital coworkers, and adding agentic and reality-capture capability through Datagrid and DroneDeploy. But AI is not yet visible in sales, construction customers adopt tools slowly, general-purpose agents compete for the same work, and heavy acquisition spending limits further buying. The read calls the result a meaningful acceleration but not a drastic change in scale, so AI adds to sales without transforming them.

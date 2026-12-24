@@ -1,0 +1,4 @@
+# SPXC: SPX Technologies, Inc.
+
+Decision: yes
+Reason: SPX makes the cooling towers, fluid coolers and air handlers every AI data center needs to reject heat, whether its racks are cooled by air or liquid, and its trailing sales were $2.60 billion. News cites a target of $1.1 billion of data center revenue capacity, which if filled would equal about 40% of today's sales, and the read says data center cooling could plausibly add several hundred million to around a billion dollars of annual sales over a few years. The read calls that a large change for a company this size, enough to make data center cooling the biggest driver of the business. The cooling line already grew 43% in the latest quarter and HVAC backlog rose 69% organically, but SPX has no chip-level liquid cooling and the rest of the company has little to do with AI, which keeps the gain well short of doubling.

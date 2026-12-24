@@ -1,0 +1,4 @@
+# NOW: ServiceNow, Inc.
+
+Decision: yes
+Reason: Against sales of $15.4 billion, the read sees AI plausibly reaching a quarter to a third of sales over the next several years, adding perhaps $4 billion to $6 billion a year, with an upside case where agents priced on consumption or outcomes take on IT and HR staff work and add more. That is supported by AI annual contract value already at about $1.7 billion, thousands of ready-made agents running on workflows enterprises have standardized on, and governance and agent-identity products in the AI Control Tower, Veza and Armis. AI has so far sustained rather than raised growth near 20% to 24%, and seat losses mean the net gain is smaller than the gross, but the read expects AI could start lifting the reported rate in 2027 and 2028. An addition of that size from among the best-positioned software companies for agents would make ServiceNow much larger than it is today.

@@ -1,0 +1,4 @@
+# FROG: JFrog Ltd.
+
+Decision: yes
+Reason: JFrog's sales grew about 28% over the last twelve months and 31% in the latest quarter, accelerating from 19% two years ago against a demanding comparison. The acceleration comes from usage-based cloud revenue, which sped up from 45% to 60% growth, and the 10-Q says customers' AI coding agents have accelerated the volume of packages the platform must manage, with Barron's calling AI coding the biggest growth driver of the quarter. Contracted demand rose 44% in nine months, so near-term growth looks well supported as AI-generated packages keep rising. The growth can likely last given strong cash flow, no customer concentration and rising commitments, though usage can be cut quickly and comparisons will get harder, and sales are growing faster rather than multiplying.

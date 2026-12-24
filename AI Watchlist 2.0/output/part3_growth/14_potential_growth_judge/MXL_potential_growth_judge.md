@@ -1,0 +1,4 @@
+# MXL: MaxLinear, Inc.
+
+Decision: yes
+Reason: Against sales of $661 million over the last four quarters, optical DSP sales could plausibly grow from $250–270 million expected in 2026 to $400–600 million a year, carrying total sales back toward or past the previous peak of $1.12 billion and making AI the company's largest business by far. Infrastructure already grew 210% in the September 2026 quarter on the Keystone 800G ramp and supplied nearly all the company's growth. The read supports the next step with the Rushmore 1.6T DSP and Jeju power chip due in 2027, purchase obligations of $184 million for 2027 and orders reportedly reaching into 2028. It is not multiplying because MaxLinear is a small player against Marvell and Broadcom, its window lasts only until co-packaged or linear-drive optics remove the DSP, and its weak cash flow and volatile history add execution risk.

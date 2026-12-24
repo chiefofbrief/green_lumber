@@ -1,0 +1,4 @@
+# TTMI: TTM Technologies, Inc.
+
+Decision: yes
+Reason: TTM's trailing sales are $3.83 billion, and the read estimates that AI boards could double again over a few years, adding $2 billion or more a year and taking total sales to $6 billion or more, well above half again today's level. That is a drastic increase, supported by data center and networking more than doubling to 41% of revenue, a shift toward higher-value N+M AI server boards, and more than $1.3 billion of investment in AI PCB capacity in Wisconsin and Malaysia. It stops short of multiplying, because the read's outcome is roughly 1.6 times today's sales rather than double, and the defense business, though steady, is not driven by AI. Thin free cash flow, rising debt and one customer at about 20% of sales add risk to filling the new capacity on time.

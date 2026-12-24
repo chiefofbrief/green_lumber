@@ -1,0 +1,4 @@
+# SITM: SiTime Corporation
+
+Decision: yes, multiplying
+Reason: The read sees SiTime's organic sales, mostly AI-driven, plausibly reaching $1.2B to $1.5B within a few years, which alone would be about double its trailing sales of $682.95M, and with the acquired Renesas business total sales could reach $1.5B to $2B, two to three times today. Organic sales already rose about 154% in the September 2026 quarter, and 2025 growth of 61% was driven mainly by AI and data center demand. The read supports this with MEMS timing in every switch, NIC, optical module and active cable, a reported 80% share of AI data center and optical module timing, timing content rising with each speed step, and new clock families aimed at Ethernet and PCIe upgrades. The risks are wafer shortages capping supply through 2027, integration of the much larger Renesas business, and an inventory correction like 2023's.

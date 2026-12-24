@@ -1,0 +1,4 @@
+# FTNT: Fortinet, Inc.
+
+Decision: no
+Reason: Against sales of $7.88 billion, the read estimates that AI could add 10% to 20% over several years, through firewalls for AI data centers, an AI-driven refresh of the installed base and the subscriptions attached to that hardware, with AI security products adding a smaller amount. Fortinet's custom ASICs give it a real cost and throughput edge in AI data centers, and AI infrastructure deployments already helped product revenue rise 43% in the first nine months of 2026. But security is a small share of AI capital spending, most of Fortinet's revenue is subscriptions and support that AI lifts only indirectly, and in agent security it is one capable participant among many. AI looks more likely to extend a hardware upcycle than to drastically increase Fortinet's sales.

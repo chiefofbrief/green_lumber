@@ -1,0 +1,4 @@
+# AEP: American Electric Power Company, Inc.
+
+Decision: yes
+Reason: AEP's sales grew 8.9% over the last twelve months and 13.7% in the latest quarter, with commercial sales, where most data centers sit, growing 16% to 18% and supplying about 30% of the increase. The company says much of its demand growth comes from data centers and other large loads supporting AI, and it has letters of agreement for about 49 GW of new Texas load by 2031, rising customer deposits and a 702 MW fuel cell project under a 20-year agreement with Google. Construction spending has jumped, with a $100 billion five-year plan and rate base growth targeted above 13% a year, so AI-driven load should account for a growing share of sales growth. The growth relies on heavy debt and equity funding and regulatory approval, and part comes from higher rates, but the contracted data center demand makes it likely to last.

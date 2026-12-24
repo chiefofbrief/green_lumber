@@ -1,0 +1,4 @@
+# MELI: MercadoLibre, Inc.
+
+Decision: no
+Reason: The read estimates that AI might plausibly add a few points to MercadoLibre's annual growth, worth a few billion dollars a year within several years, against trailing sales of $38.5 billion, rather than multiply them. AI would act through lines that are already large: credit models built on hard-to-replicate lending data applied to a financial income business of more than $12 billion a year, better ad targeting and an agent-ready wallet and marketplace. Its record of building new businesses and its deep in-house AI capabilities support execution, but it sells no AI to others, falling lending margins mean AI-driven credit growth carries risk, and agent commerce is further out. Much of the agent effect may be defensive, keeping growth that AI shopping tools could otherwise divert, so AI adds to an already strong trajectory rather than drastically increasing sales.

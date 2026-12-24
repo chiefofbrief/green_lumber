@@ -1,0 +1,4 @@
+# TEAM: Atlassian Corporation
+
+Decision: no
+Reason: Atlassian's sales grew 26.6% over the trailing year and 23.7% in the September 2026 quarter, but growth peaked at 31.7% in March and quarterly sales have been flat for three quarters, with the Data Center line being phased out set to drag total growth below cloud's 31%. AI is a supporting contributor rather than a main reason: Rovo is bundled at no extra cost, its benefit comes indirectly through upgrades and renewals, and cloud was already growing 28% before it, driven also by migration from Data Center, price changes and larger customers. Indicators such as Rovo adopters' faster ARR growth are favorable but may reflect which customers adopt first, and the AI share of growth is unknown. The cloud business looks durable, but part of today's growth is a one-time migration and AI-assisted in-house tools are an emerging threat.

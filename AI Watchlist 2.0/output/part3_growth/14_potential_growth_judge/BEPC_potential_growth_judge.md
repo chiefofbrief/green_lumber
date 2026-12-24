@@ -1,0 +1,4 @@
+# BEPC: Brookfield Renewable Corporation
+
+Decision: no
+Reason: The read estimates that if BEPC builds or acquires a meaningful share of the capacity the Brookfield group has promised hyperscalers, AI-related supply could add perhaps $0.5 billion to $1 billion of annual sales by the end of the decade, roughly 10% to 20% of today's $4.83 billion. BEPC is well placed, with scarce hydro assets, the group's capital and development reach, and framework agreements with Microsoft and Google at the group level. But how much of that hyperscaler activity falls to BEPC rather than its parent partnership is not stated, and about 35% of its cash flow comes from South America with no AI role. Growth also depends on debt, asset sales and possibly new equity. The read itself calls this a solid addition rather than a drastic change.

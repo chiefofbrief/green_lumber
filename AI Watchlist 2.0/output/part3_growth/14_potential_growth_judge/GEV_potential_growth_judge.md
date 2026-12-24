@@ -1,0 +1,4 @@
+# GEV: GE Vernova Inc.
+
+Decision: no
+Reason: The read estimates that AI-driven data center and utility demand could add roughly $5 billion to $13 billion to GE Vernova's sales by around 2029, about 12% to 30% of its $44 billion base. GE Vernova is among the best positioned companies in power and grid equipment, with turbine capacity reported sold out through 2030, $196.7 billion of remaining performance obligations, and Electrification as its fastest-growing segment. But turbine output is the limit, with deliveries rising only about 5% while orders run at nearly three times deliveries, so sales will grow as fast as capacity allows rather than jump. AI's share also cannot be separated from grid upgrades, plant replacement and demand outside the United States, so it is a large dollar addition and years of growth but not a drastic increase for a $44 billion business.

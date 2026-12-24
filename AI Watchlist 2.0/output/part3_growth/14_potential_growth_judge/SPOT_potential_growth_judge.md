@@ -1,0 +1,4 @@
+# SPOT: Spotify Technology S.A.
+
+Decision: no
+Reason: Trailing sales are €18.81 billion, and the read estimates AI could raise them by perhaps a tenth over several years, around a billion euros from a few extra points of subscription growth plus possibly another billion euros or more from a paid AI tier such as remixes. Spotify's listening data and personalization skill are strong assets, and it has shown it can ship AI features quickly and make itself available to agents through ChatGPT. But most of AI's effect is indirect, improving retention, conversion and pricing power inside the existing subscription. New AI products need rights holders' consent and revenue share, device makers with their own assistants could steer agent requests elsewhere, and management expects no significant near-term revenue from new AI monetization. That makes AI a modest addition rather than a drastic increase.

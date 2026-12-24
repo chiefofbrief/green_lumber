@@ -1,0 +1,4 @@
+# PINS: Pinterest, Inc.
+
+Decision: no
+Reason: Trailing sales are $4.68 billion, and the read estimates AI could add something like 10% to 25% to sales over several years by keeping growth in the mid-teens rather than letting it slow. Pinterest holds a valuable asset in its image-rich data and first-party record of purchase intent, and it already uses AI in recommendations, Performance+ ad automation and shopping features such as Beauty Guides. But the downside is of similar size, since its own filings warn that chatbots and AI search could take product searches and cut the traffic its sales depend on. Its model and compute scale is far below the larger platforms it competes with, growth slowed to 11.9% just as its AI reorganization finished, and no data licensing deal exists. That makes AI a moderate and contested addition rather than a drastic increase.

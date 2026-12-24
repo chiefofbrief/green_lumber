@@ -1,0 +1,4 @@
+# TXN: Texas Instruments Incorporated
+
+Decision: no
+Reason: Texas Instruments' sales grew 20.3% over the four quarters to September 2026 and accelerated to 27.7% in the latest quarter, with tight analog supply and guidance above estimates pointing to more growth in the near term. Much of this is a cyclical recovery, though: TTM sales are only about 4% above the 2022 peak after two years of decline, and most of the increase comes from industrial, automotive and other analog markets recovering. AI contributes through data center power and signal chips, which grew 95% in the quarter, but a rough estimate puts that at only about 30% of the quarter's increase, so AI is a fast-growing minority rather than a main reason. The growth is well funded, but it rests mainly on a recovery that has reversed sharply before, with gross margin and possible over-ordering both exposed if demand softens.

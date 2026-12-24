@@ -1,0 +1,4 @@
+# ADI: Analog Devices, Inc.
+
+Decision: no
+Reason: Analog Devices' sales grew 37.7% in fiscal 2026 and 42.2% in the latest quarter, now well above the previous peak, with management guiding to double-digit growth in fiscal 2027. AI is a significant contributor through power, monitoring and connectivity chips for data centers and parts for AI chip test equipment, but analysis puts AI and data center revenue under 20% of sales, so most of the growth reflects recovery and expansion in industrial, automotive and other markets. AI's share should rise with data center demand and the Empower acquisition, yet it is still one driver among several rather than the main reason. Growth is well funded, but the business is cyclical and customers may again overstock, so the growth is substantial but not mainly AI-driven.

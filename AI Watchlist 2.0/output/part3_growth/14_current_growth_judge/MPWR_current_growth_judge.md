@@ -1,0 +1,4 @@
+# MPWR: Monolithic Power Systems, Inc.
+
+Decision: yes
+Reason: Monolithic Power's sales rose 40.5% over the last four quarters and 63.1% in the September 2026 quarter, accelerating every quarter for a year, on top of a record of growth without a down year since 2021. AI is now the main driver: Enterprise Data, whose growth the company attributes primarily to power management for AI and server applications, rose 164.6% and supplied about 68% of the latest quarter's increase, while other markets grew a healthy 27%. Management reportedly raised its 2026 Enterprise Data growth floor to 130%, content per AI server is rising, and purchase commitments, capex and R&D are all climbing to meet demand. Enterprise Data has swung with a few customers' server programs and shrank in 2025, so 2027 comparisons will be harder, but stable margins, volume-led growth, strong free cash flow and a diversified non-AI base suggest the growth can last.

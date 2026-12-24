@@ -1,0 +1,4 @@
+# PROSF: Prosus N.V.
+
+Decision: no
+Reason: Trailing sales are $11.77 billion, and the read estimates AI could add perhaps 5% to 15% to sales over several years by raising order frequency and conversion across its food delivery, classifieds and payments businesses. Its platforms, including iFood, Just Eat Takeaway, OLX and PayU, hold large volumes of transaction and listing data, and it runs a central AI team, but this position rests on background knowledge because the sources show no AI activity or revenue. Any gain depends on many separately run companies adopting AI, which tends to produce improvements spread across the group rather than one large new product, and lower support and logistics costs would help margins more than sales. Acquisitions remain the larger lever on reported sales, so AI looks like a modest addition rather than a drastic increase.

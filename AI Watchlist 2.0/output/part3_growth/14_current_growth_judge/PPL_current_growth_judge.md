@@ -1,0 +1,4 @@
+# PPL: PPL Corporation
+
+Decision: no
+Reason: PPL's sales grew a moderate 7.5% in the latest four quarters, high for the company but not substantial, with growth led by its Pennsylvania and Kentucky utilities. The 10-K says much of its demand growth comes from data centers and other AI loads, but no data center revenue is disclosed and power cost pass-through in Pennsylvania may explain part of the rise, so AI's direct share of current growth is probably modest. AI should matter more as transmission and Kentucky generation spending enters rates, though some of that spending replaces retiring coal plants and the Invitium venture has no signed contract. Growth depends on regulators approving rate recovery and on rising debt, so this remains steady regulated growth rather than substantial AI-driven growth.

@@ -1,0 +1,4 @@
+# GDS: GDS Holdings Limited
+
+Decision: yes
+Reason: Trailing sales are 12.55B CNY, and the read infers that the roughly 1 GW of AI-driven 2026 bookings could, once built and occupied, add sales on the order of half to all of today's base over several years. That is a sharp break from a business growing around 10% a year whose backlog had been shrinking before 2026, and the read calls it a drastic change. GDS builds hyperscale capacity in-house, holds powered sites in tier-one markets and serves China's largest internet and cloud companies, so the AI build extends what it already does. The gain stops short of clearly more than doubling sales, because GDS does not translate bookings into revenue, large AI leases earn less per megawatt, and export controls, customer concentration and heavy reliance on outside funding could each keep part of it from arriving.

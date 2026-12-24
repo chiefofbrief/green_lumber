@@ -1,0 +1,4 @@
+# NBIS: Nebius Group N.V.
+
+Decision: yes, multiplying
+Reason: Against sales of about $2.19 billion, essentially all from AI, management targets $12 billion to $13 billion in 2027, about four times 2026 guidance near $3 billion. The read supports that with $21.3 billion of remaining obligations at December 2025 plus a further Meta agreement for about $12 billion, more than 2 GW of contracted power against about 170 MW active, and AI cloud revenue already rising from $68 million in 2024 to about $1 billion a quarter. If the buildout is funded and delivered, the read sees annual sales in the tens of billions within a few years, several times today's level. The risks are financial and operational, with free cash flow of about -$12.4 billion, rising debt and two customers making up 40% of 2025 revenue, but they bear on whether the multiplication is delivered, not on whether AI could cause it.

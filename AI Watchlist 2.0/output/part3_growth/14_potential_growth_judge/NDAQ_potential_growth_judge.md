@@ -1,0 +1,4 @@
+# NDAQ: Nasdaq, Inc.
+
+Decision: no
+Reason: Against trailing sales of $9.14 billion, the read estimates that agents in Verafin, AxiomSL and Calypso could keep Financial Technology, about $2 billion a year, growing in the high teens or above, adding several hundred million dollars, and that AI could plausibly add a few points to Nasdaq's underlying growth. Nasdaq is well positioned, with consortium financial-crime data across more than 2,800 institutions, software embedded in regulated bank workflows, newly launched agentic layers, and a listings and index franchise that gains as AI companies grow and go public. But the agent launches are only months old, contracted backlog has not grown since December 2025, and it is unproven that banks will pay substantially more for agents rather than renew existing contracts. Listings and index gains depend on markets and can reverse, so AI looks like a meaningful lift rather than a drastic increase in total sales.

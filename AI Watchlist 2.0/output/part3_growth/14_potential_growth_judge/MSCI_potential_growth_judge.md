@@ -1,0 +1,4 @@
+# MSCI: MSCI Inc.
+
+Decision: no
+Reason: Against trailing sales of $3.43 billion, the read estimates that AI-driven and systematic investing could lift subscription growth from 8% to around 10% or 11%, adding roughly $50 million to $75 million of extra sales a year and one and a half to two points of group growth. MSCI's benchmark indices, GICS standard and Barra risk models are hard to replicate, it has built AI tools such as AI Portfolio Insights, and a 26% rise in new subscription sales tied to AI and systematic investing suggests demand is arriving. But its AI products are add-ons to existing content, analytics has grown only 5% to 6%, and asset-based fees depend on fund assets that AI affects only indirectly. The 10-K warns AI could let clients build custom indexes, analytics and climate data themselves, so AI looks likely to make growth stronger and steadier rather than drastically larger.

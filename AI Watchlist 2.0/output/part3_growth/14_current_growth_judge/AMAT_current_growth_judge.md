@@ -1,0 +1,4 @@
+# AMAT: Applied Materials, Inc.
+
+Decision: yes
+Reason: Applied's quarterly sales growth has climbed from a 2.1% decline in January 2026 to 53.1% in October 2026, with fiscal 2026 sales up 21.4% after several years of 2.5% to 4.4% growth. AI is probably behind most of the growth: management attributes the increase to leading-edge logic serving AI data centers and to DRAM transitions tied to high-bandwidth memory and server memory, and calls AI a significant demand driver, though the link is indirect and no AI revenue figure is given. A $25.8B backlog, rising customer advances, a forecast of more than 30% wafer fab equipment growth in 2027 and heavier investment support continued growth in the near term. Growth is self-funded and volume-driven, though equipment demand is cyclical and concentrated on three large customers, so this is lasting AI-driven growth rather than a multiplying of sales.

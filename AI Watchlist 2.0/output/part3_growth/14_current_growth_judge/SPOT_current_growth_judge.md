@@ -1,0 +1,4 @@
+# SPOT: Spotify Technology S.A.
+
+Decision: no
+Reason: Spotify's quarterly growth has recovered from 6.8% to 16.3% over the last year, though trailing growth is 11.3% and part of the pickup reflects easier comparisons, currency and price increases. Subscriptions are the likely main driver, through more paying users and higher prices. None of the growth is shown to come from supplying AI, and the 20-F says AI monetization is at an early stage with no significant near-term revenue expected, with the first paid AI product not due until 2027. AI-driven recommendations and features such as AI DJ may help retain subscribers and support price increases, but personalization long predates the acceleration and the inputs do not link the two. AI supports Spotify's growth but is not a main reason for it.

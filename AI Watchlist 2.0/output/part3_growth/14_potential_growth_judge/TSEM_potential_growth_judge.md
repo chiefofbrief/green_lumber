@@ -1,0 +1,4 @@
+# TSEM: Tower Semiconductor Ltd.
+
+Decision: yes, multiplying
+Reason: Tower is a leading merchant foundry for silicon photonics and SiGe, which go into the optical links that multiply as AI clusters grow. Management's 2028 target of $3.6B of revenue is almost twice the $1.84B of the last four quarters and more than double 2025's $1.57B, with nearly all of the increase from AI optical links, so AI optics would grow from a small part to well over half of sales. The plan to triple 300mm capacity by late 2027 and keep adding to 2029, funded by $1.32B of net cash, and customers prepaying to reserve capacity through 2028 support that scale. The risks are delays in Israel and Japan and larger foundries entering silicon photonics, but AI could change Tower's trajectory and take its sales to about double today's and beyond.

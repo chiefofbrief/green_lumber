@@ -1,0 +1,4 @@
+# RCRUY: Recruit Holdings Co., Ltd.
+
+Decision: no
+Reason: Recruit's sales growth has risen to 17.6% in the latest quarter and 14.7% over the trailing year after two flat years, but part of the speed-up comes from easy comparisons, and growth should slow over the next few quarters as those comparisons get harder. The files do not show how much of the growth comes from AI: there is no AI revenue, spending or division breakdown, and Recruit does not sell AI to others. Indeed's AI matching and agents may contribute, and rising gross margin would fit that, but the same pattern could come from price increases, a shift away from staffing, recovering hiring or a weaker yen. Sales follow the hiring cycle, as the flat years showed, so the current pace probably overstates the lasting one. AI is at most a possible contributor of unknown size, not a demonstrated main reason for the growth.

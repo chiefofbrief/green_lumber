@@ -1,0 +1,4 @@
+# COHU: Cohu, Inc.
+
+Decision: yes
+Reason: Cohu's high-performance computing pipeline of about $1 billion is large next to sales of $569.31M over the last four quarters, and converting even half over a few years could add several hundred million dollars a year. That would take sales past the 2021 peak of $887.21M and possibly well above it, making AI the company's main driver. The read supports this with thermal-controlled handlers, contactors and HBM inspection that fit the hottest AI chips, systems bookings up 318%, a new fabless customer win and recurring interface revenue that follows installed equipment. It falls short of multiplying because the read's own range is wide, pipeline conversion is uncertain, part of current growth is cyclical recovery, and larger rivals compete for the same test sockets.

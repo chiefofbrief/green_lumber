@@ -1,0 +1,4 @@
+# NLST: Netlist, Inc.
+
+Decision: no
+Reason: Netlist's sales rose 168.7% over the last four quarters, but they have been flat quarter to quarter through 2026, and in the September quarter a first patent license payment from Samsung masked a roughly 45% drop in product sales from June. AI is behind much of the product growth only indirectly: Netlist mostly resells other makers' memory, so it benefits from an AI-driven shortage and higher prices rather than from an AI product of its own. License income from Samsung, and reportedly Micron, is more durable and partly tied to AI memory royalties, but much of it is a fixed spread of upfront fees resting on patents. Product sales are unsteady, priced off a shortage the company expects could ease by 2028, concentrated in a few customers and one supplier, and funded historically by new shares, so the growth is neither clearly AI-led nor likely to last at a substantial rate.

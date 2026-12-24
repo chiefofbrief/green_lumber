@@ -1,0 +1,4 @@
+# IESC: IES Holdings, Inc.
+
+Decision: yes
+Reason: Sales rose 32.8% in fiscal 2026 and accelerated to 39.6% in June and 54.8% in September, against steady year-earlier comparisons, and most of the growth appears organic. Backlog more than doubled to $4.96B, which the 10-K attributes mainly to data center demand, and $3.43B is due in fiscal 2027 before short-cycle work, with the DBM Global purchase adding a further acquired step. The three segments that serve data centers produced all of the net growth, and the 10-K names data centers as their key end market, so AI-driven data center construction is probably the main force, though AI is not separated from cloud and co-location demand. Volume-driven growth, net cash and rising capacity support it lasting, but it now rests on one end market, and part of the backlog is not yet enforceable.

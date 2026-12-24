@@ -1,0 +1,4 @@
+# MSFT: Microsoft Corporation
+
+Decision: yes
+Reason: Microsoft's sales are growing about 18% a year at $346B of sales, edging up to 18.8% in the September 2026 quarter, which is substantial at this scale. Azure, growing 48%, supplied about three-quarters of the added revenue, and AI training and inference plausibly account for most of that, so AI likely drives more than half of today's growth, though Microsoft does not split it out. Commercial remaining performance obligations of $677B, up 73% and about twice trailing sales, together with capacity-constrained demand and record capex, point to AI's share rising in the near term. The growth depends on heavy debt-supported spending and on large AI customers such as OpenAI paying, but it is contracted, so it can last, while the size of the base means growth is accelerating modestly rather than multiplying.

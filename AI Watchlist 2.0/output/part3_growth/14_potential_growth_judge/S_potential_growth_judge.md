@@ -1,0 +1,4 @@
+# S: SentinelOne, Inc.
+
+Decision: no
+Reason: The read estimates that AI security could plausibly add a few hundred million dollars a year over several years against sales of $1.15 billion, a meaningful share that would lift growth rather than transform the company. SentinelOne is well positioned, since its agent already sits on the endpoints and cloud workloads where AI agents run, and Prompt Security, AI posture management and Agentic Detection and Response extend its platform to guard and police agents. But AI security revenue, though reported to have tripled, has not visibly raised total growth, which has held near 21% for seven quarters. Its weak finances, with a large net loss and thin free cash flow, and competition from broader security platforms and AI providers limit how much of the opportunity it can capture. AI could add to sales, but not drastically.

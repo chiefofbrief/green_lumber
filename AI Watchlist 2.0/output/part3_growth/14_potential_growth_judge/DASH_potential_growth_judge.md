@@ -1,0 +1,4 @@
+# DASH: DoorDash, Inc.
+
+Decision: no
+Reason: Trailing sales are $17.06 billion, and the read expects AI to add modestly, a few percent from better recommendations, dispatch and conversion, rising at most to a high single-digit to low double-digit share of sales over several years in a scenario where agents take a large share of local commerce. DoorDash is reasonably well positioned, with deep order and merchant data and a marketplace open to third-party agents while Amazon and Walmart restrict them. But agent ordering is likely to route existing demand as much as create new demand, rivals can open to agents too, and its own 10-Q warns agents could shift consumers toward competitors or reduce fees. Drone and autonomous delivery mainly lower costs rather than add sales directly. That makes AI an addition to a business already growing fast on its own, not a drastic increase.

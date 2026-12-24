@@ -1,0 +1,4 @@
+# XMTR: Xometry, Inc.
+
+Decision: yes, multiplying
+Reason: Xometry's trailing sales are about $879 million, and the read estimates that if marketplace growth of 30% to 40% a year holds for three more years, sales could reach roughly $2 billion to $2.4 billion, more than doubling today's level. Because its AI quoting engine and matching algorithm set the price and pick the supplier on every marketplace order, that growth is AI-driven, and enterprise procurement integrations such as Siemens and agent-driven ordering could add more. The read supports this with marketplace revenue up 43% in the latest quarter, gross margin rising while growth sped up, a network of about 82,000 buyers and 5,000 suppliers, and a very large, mostly offline market to take share from. The main risk is that agents let buyers reach suppliers directly and bypass the platform, along with negative free cash flow and dilution, but the plausible outcome is still more than double today's sales.

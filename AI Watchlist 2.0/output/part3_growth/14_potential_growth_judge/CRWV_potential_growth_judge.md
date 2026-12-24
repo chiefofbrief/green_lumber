@@ -1,0 +1,4 @@
+# CRWV: CoreWeave, Inc.
+
+Decision: yes, multiplying
+Reason: All of CoreWeave's sales come from AI, and its contracted backlog implies they could more than double again from trailing sales of $9.89B within two years: about $48B of obligations fall due within 24 months, averaging about $24B a year, and 2026 guidance implies a December quarter of $4.7B to $5.0B. Beyond that, remaining performance obligations of $132.3B support sales well above today's for about five years, and management says demand is ten times capacity through 2027. Its record of growing sales from $16M in 2022 to $5.13B in 2025 shows it can build at this speed. The limits are delivering capacity and getting paid, given about $60.6B of net debt, heavy reliance on a few customers and on NVIDIA, but the contracts themselves take sales to more than double today's.

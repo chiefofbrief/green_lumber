@@ -1,0 +1,4 @@
+# RDWR: Radware Ltd.
+
+Decision: no
+Reason: The read estimates that AI could plausibly add tens of millions of dollars a year to Radware's $326.7 million in sales, lifting growth from about 11% into the high teens. That comes from LLM Firewall, Agent Trust Management and MCP Server Protection sold as add-ons to existing cloud application protection customers, and from agentic commerce raising demand for bot management, where Radware's behavioral detection expertise is relevant. This would be a meaningful share of a small base but not a change that makes the company much larger than it is today. A drastic increase would require winning customers well beyond its base against larger vendors and cloud providers that bundle AI security, which the read finds little basis to expect, and its record on scale is weak, with sales only recently back above their 2022 level.

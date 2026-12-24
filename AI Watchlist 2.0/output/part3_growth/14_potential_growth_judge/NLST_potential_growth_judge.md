@@ -1,0 +1,4 @@
+# NLST: Netlist, Inc.
+
+Decision: no
+Reason: The read sees Netlist's sales plausibly reaching $500–700 million a year within a couple of years, against $396 million over the last four quarters, but most of that rise comes from patent licensing won through litigation rather than from AI itself. The expected $292 million a year from Samsung and Micron licenses rests on settlements, and AI adds to it only as royalties tied to DDR5 and HBM rise with server builds. The other AI gain, reselling other makers' memory into the shortage, carries little technology of its own, already fell 45% in a single quarter, and is likely to fade as new capacity arrives around 2028. Its own LIGHTNING and CXL products are at the proof-of-concept or launch stage, with R&D of only $4.2 million, so AI adds to sales without drastically enlarging them.

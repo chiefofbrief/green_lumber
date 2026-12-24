@@ -1,0 +1,4 @@
+# MRAAY: Murata Manufacturing Co., Ltd.
+
+Decision: no
+Reason: Murata's sales grew 15.3% over the twelve months to September 2026 and 18.7% in the latest quarter, a clear step up from recent years, though inconsistent quarterly figures make the rates approximate and currency may be flattering them. The sources give no product breakdown, filing passages or AI revenue, so AI's share can only be inferred from background knowledge about capacitors for AI servers, and confidence in it is low. Smartphones and cars remain Murata's largest markets, and a recovery there or a weaker yen could explain much of the increase, so AI cannot be shown to be a main reason for the growth. There is no committed backlog or guidance, the passive components business is cyclical, and part of the gain may come from prices or mix that could reverse when new capacity arrives.

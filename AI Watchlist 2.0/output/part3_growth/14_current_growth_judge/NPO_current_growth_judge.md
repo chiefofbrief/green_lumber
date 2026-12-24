@@ -1,0 +1,4 @@
+# NPO: EnPro Industries, Inc.
+
+Decision: no
+Reason: EnPro's sales grew 16.4% over the twelve months to September 2026 and 22.4% in the latest quarter, with organic growth probably at least 14% and a backlog up 76% in nine months pointing to growth over the next few quarters. AI is linked only indirectly, through cleaning, coating and refurbishing parts for chipmaking equipment, and the sources do not tie that business to AI; semiconductors supplied almost half of the latest increase, which is an upper limit on AI's share and also reflects recovery from the 2024 downturn and non-AI chips. The rest of the growth comes from industrial markets and acquisitions with no visible AI link. The semiconductor business is cyclical and one equipment customer is about 24% of sales, so AI cannot be shown to be a main reason for substantial, lasting growth.

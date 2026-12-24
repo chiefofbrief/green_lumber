@@ -1,0 +1,4 @@
+# FROG: JFrog Ltd.
+
+Decision: yes
+Reason: Against sales of about $640M, the read sees AI plausibly adding several hundred million dollars a year within a few years, keeping growth near or above 30%. That is supported by AI already showing: coding agents have accelerated the volume of binaries Artifactory manages, usage-based SaaS growth sped up from 45% to 60%, and contracted obligations rose 44% in nine months. JFrog sits where agent-written code and outside models must be stored, scanned and governed, with usage pricing that ties revenue to that volume and new products such as AI-SEC and the AI Catalog sold to the same teams. Usage can fall if customers cap AI spending and GitLab competes directly, but an addition of that size would make the company much larger than it is today without clearly doubling it.

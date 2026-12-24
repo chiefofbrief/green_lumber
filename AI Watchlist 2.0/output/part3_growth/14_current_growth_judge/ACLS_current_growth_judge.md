@@ -1,0 +1,4 @@
+# ACLS: Axcelis Technologies, Inc.
+
+Decision: no
+Reason: Axcelis is only recovering from a two-year decline, with sales up 4.3% over the latest four quarters and 11.3% in the September 2026 quarter against easy comparisons, and trailing sales still about 21% below the 2023 peak. Very little of the growth can be tied to AI: the company makes ion implantation tools for memory, logic and power chips, links no revenue to AI, and is described as having limited direct data center exposure. All the growth came from aftermarket parts and services, which may get some indirect help from DRAM capacity for AI servers, while new systems sales were flat. Guidance implies about 15% growth in the December quarter, but backlog was down sharply at the end of 2025 and orders are cyclical and cancellable, so sales are neither growing substantially nor driven by AI.

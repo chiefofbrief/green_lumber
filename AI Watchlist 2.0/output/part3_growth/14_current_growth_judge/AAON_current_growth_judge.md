@@ -1,0 +1,4 @@
+# AAON: AAON, Inc.
+
+Decision: yes
+Reason: AAON's sales rose 71.5% over the twelve months to September 2026 and 84.1% in the latest quarter, all organic, and raised guidance of 72% to 75% growth for 2026 implies the December quarter still grows about 50% to 60%. AI drives most of it: BASX data center cooling, whose liquid cooling, chillers and air handlers the company ties to AI and high-performance computing, supplied about 84% of the latest increase and now makes up 56% of sales and 73% of the backlog. The backlog of $1.85 billion, about 82% of trailing sales, supports elevated sales well into 2027, and new capacity in Memphis is being added. The growth should continue but slow, because the backlog has barely grown since December 2025 and BASX orders are running only slightly ahead of shipments, while three large customers, falling margins and debt-funded expansion add risk.

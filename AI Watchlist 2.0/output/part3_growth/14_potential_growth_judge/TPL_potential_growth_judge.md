@@ -1,0 +1,4 @@
+# TPL: Texas Pacific Land Corporation
+
+Decision: no
+Reason: TPL owns about 880,000 acres in the Permian with water rights and an easement business, and it is moving into data centers and power through multi-year evaluation agreements, the Project Kilby land sale and new land near Abilene. The read estimates that several multi-gigawatt campuses could add $100 million or more a year in rent, easement and water payments, around a tenth of today's $968 million in sales or somewhat more. That would be a material, very high-margin addition, but oil, gas and water royalties would remain the main driver of sales, and their swings with commodity prices could outweigh the AI contribution in any year. It would add to TPL's sales without drastically increasing them, and the scale rests on deals whose terms are not disclosed.

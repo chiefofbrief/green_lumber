@@ -1,0 +1,4 @@
+# APPN: Appian Corporation
+
+Decision: yes
+Reason: Appian's growth has risen from 13% in 2024 to 22% as it has sold AI features, and the read's plausible case is that AI keeps growth near 20% rather than fading to the low teens, which compounds to several hundred million dollars of added annual sales over five years against $843M today. That rests on Appian becoming the place regulated customers and governments run governed agents, with its process engine, data fabric and new agent control plane raising spending per customer and pushing more of them into the premium tier. Because Appian is small, that change in growth rate would make its sales much larger than they are today. More than doubling well ahead of trend would need the control plane to be used widely beyond Appian's own processes, which the read calls uncertain given larger competitors, reliance on third-party models and the risk that AI coding tools erode low-code demand.

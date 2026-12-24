@@ -1,0 +1,4 @@
+# DELL: Dell Technologies Inc.
+
+Decision: yes
+Reason: Dell is among the best placed server makers for AI, with $54.6 billion of AI server sales in nine months and AI servers already 40% of revenue, and AI was the main reason trailing sales of about $179 billion grew 72% in a year. An AI backlog of about $132 billion and quarterly AI orders near $60 billion suggest annual AI server sales could exceed $100 billion within a year or two, against about $25 billion in fiscal 2026. The read says that would make AI the majority of sales and roughly double the company from its fiscal 2026 size, a drastic increase, though much of that doubling is already in today's trailing sales. Thin margins, a few large buyers and memory supply limit how far beyond that it goes, so the gain from here makes Dell much larger without clearly doubling it again.

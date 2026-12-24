@@ -1,0 +1,4 @@
+# ABNB: Airbnb, Inc.
+
+Decision: no
+Reason: The read concludes that against trailing sales of $13.9 billion, AI is more likely to add a few points of growth than to drastically increase Airbnb's sales. Its clearest new revenue, sponsored listings opened up by AI search, could add several hundred million dollars to over a billion a year if they reach advertising rates seen at other marketplaces, which is under a tenth of today's sales. Airbnb is better placed than most travel companies because its supply of individually owned homes is exclusive, so outside agents must go through it, and its planned AI travel agent could book off-platform, but that puts it against established online travel agencies where its record of building new businesses is thin. Outside agents diverting guests could also subtract from bookings, making the net effect uncertain. AI could add to sales, but not drastically.

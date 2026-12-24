@@ -1,0 +1,4 @@
+# BZ: Kanzhun Limited
+
+Decision: no
+Reason: Trailing sales are 8.95 billion CNY, and the read infers that AI could lift sales by something like 20% to 40% beyond the current trend over several years, and only if BOSS Zhipin succeeds in charging for completed hires. Kanzhun is well placed, with rich proprietary chat and hiring data across job types, its own hiring-trained Nanbeige model and 6.8 million paying employers to sell to. Without that shift to outcome-based pricing, the read expects only a few points of growth a year from upselling, and growth has so far tracked paying employers rather than accelerating after its AI tools arrived. AI could also reduce hiring demand or bring rival job-search agents that bypass the platform, offsetting part of any gain. That makes AI a meaningful possible addition, but not a drastic increase in the company's sales.

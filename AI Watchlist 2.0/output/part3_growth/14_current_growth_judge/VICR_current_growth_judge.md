@@ -1,0 +1,4 @@
+# VICR: Vicor Corporation
+
+Decision: yes
+Reason: Excluding a one-time 2025 patent settlement, Vicor's sales grew about 41% over the twelve months to September 2026 and 78.5% in the latest quarter, with product sales up 47% and a product backlog up 166% to about 72% of trailing sales. AI appears to drive most of it: Advanced Products, which deliver power to AI processors for data center and hyperscaler customers, supplied about 84% of the latest increase, and the royalties in that segment come largely from licensing the same power technology. About half of the latest quarter's jump came from royalties that tripled and may include one-off payments, so the headline pace overstates the repeatable growth. Growth should last into 2027 given the backlog, supply constraints and planned fabs with about five times today's capacity from mid-2027, funded from Vicor's own cash, though lumpy royalties, customer concentration and the timing of the new fabs are real risks.

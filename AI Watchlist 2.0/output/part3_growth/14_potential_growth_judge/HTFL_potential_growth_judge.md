@@ -1,0 +1,4 @@
+# HTFL: Heartflow, Inc.
+
+Decision: yes, multiplying
+Reason: Trailing sales are $239 million, all of them from AI products, and the read expects deeper use of FFRct and plaque analysis in existing accounts could plausibly double sales within a few years. Beyond that, testing people without symptoms, a market the company estimates at $6 billion a year, plus other vascular conditions its patents cover, could take sales to several times today's level. Heartflow has a strong base for this, with more than 160 million annotated images, about 617 patents, FDA-authorized products, coverage reaching about 75% of US covered lives and sales growing about 50% a year. The largest step depends on trials, authorization and payer coverage that are unlikely to produce revenue before about 2029, and competitors such as Cleerly and pricing pressure are real risks. Even so, AI is the company's entire business and could take its sales well beyond double today's level.

@@ -1,0 +1,4 @@
+# SDGR: Schrödinger, Inc.
+
+Decision: yes
+Reason: Against sales of $269 million, the read sees AI adding 25% to 50% or more to sales over several years in a favorable case. Bunsen, its agentic co-scientist priced on throughput, and hosted machine-learning tools could lift software revenue of about $200 million by tens of millions of dollars, and a single milestone or royalty stream from an AI-designed drug could be worth more than its annual software sales. Its physics-based simulations generate scarce training data that general models lack, and it already pairs physics with machine learning across its products and its own pipeline. The outcome is far from assured, with AI-native rivals and open structure models competing, R&D cut and drug revenue lumpy, but the question is what AI could do, and the read shows it could make sales much larger than today.

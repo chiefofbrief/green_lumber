@@ -1,0 +1,4 @@
+# BKV: BKV Corporation
+
+Decision: yes
+Reason: BKV combines gas production, midstream and the Temple gas plants in ERCOT, and it has ordered about 1,230 MW of gas-fired generation with a hyperscaler reimbursing part of the cost and a frontier AI lab funding a modular power development at Temple. The read estimates that if that generation is built and contracted, it could add about $0.6 billion to $1.1 billion a year, roughly 40% to 75% of today's sales of about $1.45 billion to $1.56 billion. That would make the company much larger and change what drives its growth, and it would also give its own gas production a steady outlet. It stops short of a likely doubling, and it depends entirely on power purchase agreements that are not yet signed, with the large new generation unlikely to produce sales before late 2028 or 2029.

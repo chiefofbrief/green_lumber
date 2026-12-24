@@ -1,0 +1,4 @@
+# WGS: GeneDx Holdings Corp.
+
+Decision: yes
+Reason: Trailing sales are $461 million, and the read estimates that if AI-supported interpretation helped genome sequencing spread into hospitals and newborn screening, testing volume could add a few hundred million dollars over several years, a large share of today's sales. GeneDx holds one of the world's largest rare disease datasets, the kind of accumulated domain data models cannot replicate, along with machine learning interpretation tools, Fabric Genomics software and paid biopharma data collaborations. Against growth that has slowed to 5%, a gain of that size would change how fast the company grows and make it much larger. The gain depends on slow-moving clinical adoption and insurer payment, software and data revenue are starting from only a few million dollars a quarter, and cash flow is negative, so it is unlikely to show clearly before 2028 and is not enough to more than double sales.

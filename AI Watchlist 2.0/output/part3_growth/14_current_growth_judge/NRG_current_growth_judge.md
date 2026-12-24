@@ -1,0 +1,4 @@
+# NRG: NRG Energy, Inc.
+
+Decision: no
+Reason: NRG's sales rose 17.5% over the twelve months to September 2026 and 24.0% in the latest quarter, but about half of the latest growth came from the LS Power plant acquisition, and the rest, around 12%, came mainly from retail power and gas sales that move with energy prices and weather. Little of the growth can be tied to AI: NRG has disclosed no data center power contracts or revenue, and any lift from AI-driven capacity prices in PJM cannot be separated from the added plants. Its data center plans, including a large Texas plant, lie mostly beyond the near term and depend on contracts, turbines and regulators. The acquired growth ends in early 2027, a planned plant sale may reduce sales, and past declines after high-price years show the organic growth can reverse, so AI is not driving substantial lasting growth.

@@ -1,0 +1,4 @@
+# MTZ: MasTec, Inc.
+
+Decision: no
+Reason: Sales grew 25.7% over the trailing year and 29.9% in the September 2026 quarter, and the 18-month backlog rose 46% to $24.5B, about 30% organically, so substantial growth should continue through 2027. However, part of the latest speed-up was acquired, and the growth is spread across grid hardening, wind, solar and battery projects, roads and rail, and gas pipelines, with data center work probably less than half of it. Communications, where data center fiber sits, shrank in the latest quarter, and the company gives no data center share of sales. AI is a meaningful and rising contributor but not yet the main reason for growth, and heavy debt-funded acquisitions and the phase-out of clean energy tax credits add uncertainty about how long the pace lasts.

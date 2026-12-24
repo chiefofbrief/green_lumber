@@ -1,0 +1,4 @@
+# HUBB: Hubbell Incorporated
+
+Decision: no
+Reason: Against trailing sales of $6.59 billion, the read estimates AI could add perhaps a few hundred million to around a billion dollars of annual sales over time, at most about 15%, and lift growth by several points a year. Hubbell sells into AI through both data center electrical products, which are growing more than 80%, and the grid hardware utilities buy to connect new load, so the opportunity is real. But it supplies mostly standard components rather than the scarce long-lead transformers and switchgear, so it captures volume per site more than the most valuable equipment. Grid spending is also driven by replacement and modernization, and much of recent growth was acquired, so AI adds meaningfully but does not drastically change the size of the company.

@@ -1,0 +1,4 @@
+# KC: Kingsoft Cloud Holdings Limited
+
+Decision: yes, multiplying
+Reason: Against sales of about CNY 12B, AI cloud billings are already running near CNY 7B a year after rising 115% in the September 2026 quarter, and the read sees AI adding several billion yuan a year and possibly doubling sales within a few years. AI has already changed the company's trajectory, with total growth accelerating to 40% almost entirely from AI and capital redirected from content delivery into AI servers. Kingsoft Cloud sells a full stack on its GPU fleet, from training and inference management to an agent service, and has its affiliates Xiaomi and Kingsoft as anchor customers in a China market where foreign clouds have limited reach. The ceiling is set by chips under export controls, outside funding and a few large customers rather than demand, but if those hold, AI could take sales past double today's level.

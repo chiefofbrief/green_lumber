@@ -1,0 +1,4 @@
+# SIMO: Silicon Motion Technology Corporation
+
+Decision: no
+Reason: Silicon Motion's sales have more than doubled, up 104.5% over the trailing year and 131.8% in the September 2026 quarter to a record, and management reportedly targets at least 40% growth in 2027. AI's part is important but unmeasured: Ferri embedded drives and enterprise boot drives supplied roughly half of the latest increase, yet Ferri also serves cars and industrial equipment, and the other half came from controllers for PCs and phones that are not directly AI. Its main AI growth route, MonTitan enterprise controllers, still has to win large cloud customers and adoption has been slower than hoped. Growth is being paid for with cash reserves and debt, likely to buy flash for complete drives, so rising flash prices may be inflating sales, and with no contracts, concentrated customers and a 32.4% fall as recently as 2023, AI is not clearly the main reason and the growth may not last.

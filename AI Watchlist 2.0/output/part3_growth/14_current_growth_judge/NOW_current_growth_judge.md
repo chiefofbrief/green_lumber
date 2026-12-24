@@ -1,0 +1,4 @@
+# NOW: ServiceNow, Inc.
+
+Decision: yes
+Reason: ServiceNow's sales grew about 22% over the last twelve months and 20.5% in the latest quarter, a very steady rate for its size, though acquisitions such as Armis add a few points and organic growth is probably in the high teens. Contracted obligations up 22%, with the part due within a year up 20%, support continued growth near today's rate. AI is a meaningful and rising part of that growth: a reported $1.7 billion of AI annual contract value, about 11% of sales and mostly added in the past two years, is a sizeable share of the roughly $2.8 billion added to sales. AI appears to be sustaining growth rather than lifting it, and some of it may replace spending that would have happened anyway, but with a broad, multiyear contract base the growth looks able to last.

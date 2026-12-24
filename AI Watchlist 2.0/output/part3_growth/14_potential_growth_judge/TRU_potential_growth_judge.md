@@ -1,0 +1,4 @@
+# TRU: TransUnion
+
+Decision: no
+Reason: Against trailing sales of $5.04 billion, the read estimates that AI-driven fraud and agent identity checks lifting its fraud, identity and analytics work to low double-digit growth would add perhaps $100 million to $200 million of sales over several years, one to two points of group growth. TransUnion holds regulated credit and identity data that models cannot replicate, and products such as OneTru, TruValidate and its new synthetic identity fraud scores put it in a good position as AI makes fraud cheaper and agents need identity checks. But Emerging Verticals grew only 6%, Consumer Interactive is shrinking, and Equifax and Experian hold similar data and pursue the same opportunities. With lending cycles still setting the pace of its sales and agent identity checks not yet shown as a standard, AI is likely to add meaningfully but not drastically.

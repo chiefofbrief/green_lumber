@@ -1,0 +1,4 @@
+# FIX: Comfort Systems USA, Inc.
+
+Decision: yes
+Reason: Sales grew 53.7% in the September 2026 quarter and 50.7% over the trailing year, holding between 50% and 54% for three quarters, with about 46 points of the latest quarter's growth organic. Backlog reached a record $17.81B, up 90% in a year, and the $11.6B to $13.4B expected within twelve months roughly matches trailing sales before short-cycle and service work, so strong growth into 2027 is largely contracted. Technology customers, chiefly data centers, were 59% of revenue and new construction for them supplied almost all of the growth, with the backlog increase concentrated in Texas technology work, though AI is not separated from cloud or chip plant work. Volume-driven growth, strong cash flow, net cash and heavy capacity investment support it lasting, but it depends increasingly on data center construction and backlog visibility extends only about a year.

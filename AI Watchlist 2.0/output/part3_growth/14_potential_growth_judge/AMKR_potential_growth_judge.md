@@ -1,0 +1,4 @@
+# AMKR: Amkor Technology, Inc.
+
+Decision: yes
+Reason: Amkor's computing segment, which holds its AI work, is about $2 billion of its $7.46 billion in sales, and the read says AI packaging could double or triple it over several years, adding $2 billion to $4 billion and raising total sales by roughly a quarter to a half. As one of the best-placed outside packagers while TSMC's advanced packaging stays tight, it already does the 2.5D integration that joins GPUs and HBM, and it has about $3 billion of long-term agreements and prepayments reported from Nvidia plus a partnership with TSMC. Its Arizona plant could make it a main domestic US option for advanced packaging. The read notes the effect is not drastic in the near term, smartphones remain a large share, and TSMC's own capacity doubling could absorb the overflow. Over several years, though, AI would become its main growth driver and could make its sales much larger than today.

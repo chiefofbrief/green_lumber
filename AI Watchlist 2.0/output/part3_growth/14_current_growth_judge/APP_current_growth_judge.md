@@ -1,0 +1,4 @@
+# APP: AppLovin Corporation
+
+Decision: yes, multiplying
+Reason: AppLovin's comparable sales grew 75% in 2024, 70% in 2025 and 56% in the first nine months of 2026, with 55.5% in the September 2026 quarter and guidance of more than 40% for the December quarter, so sales have multiplied several times over in three years without acquisitions. AI is the core of this growth: substantially all sales run through its Axon AI advertising engine, and the step-change followed the engine's 2023 upgrade, while a mid-2026 lull in model improvement showed up directly as a revenue miss. The growth looks able to continue at a slower but still fast pace, supported by 64% free cash flow margins, falling debt, a 30% long-term growth target and emerging e-commerce advertising demand. The risks are that growth depends on Axon continuing to improve, advertising spend carries no commitments, and expansion beyond mobile games must succeed against Meta and Google.

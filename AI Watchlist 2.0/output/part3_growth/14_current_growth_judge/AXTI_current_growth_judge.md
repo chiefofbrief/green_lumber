@@ -1,0 +1,4 @@
+# AXTI: AXT, Inc.
+
+Decision: yes, multiplying
+Reason: AXT's sales rose 162.6% in September 2026 and 164.8% in June, and the latest quarter alone exceeded four fifths of all 2025 sales, so revenue is running at roughly three times its 2025 level rather than just growing faster. Most of the growth appears to come from AI: substrates supplied over 90% of the nine-month increase, driven mainly by indium phosphide wafers for the optical links in AI data centers, with Coherent and Lumentum prepaying to secure supply. Contracted demand is large, with 293.5M of remaining obligations, 196.4M of it due in 2027, plus industrywide shortages and new capacity being added. The growth faces real risks from Chinese export permits and from prices easing as supply grows, but the contracted 2027 revenue tied to AI optical links makes the multiplied sales level likely to last in the near term.

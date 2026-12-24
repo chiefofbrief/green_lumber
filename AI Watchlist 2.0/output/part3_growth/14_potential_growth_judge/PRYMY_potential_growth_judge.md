@@ -1,0 +1,4 @@
+# PRYMY: Prysmian S.p.A.
+
+Decision: no
+Reason: Against trailing sales of €22.64 billion, the read estimates data center power cable, grid transmission for data center load and data center fiber could together add several billion euros of annual sales over some years, meaningful but not drastic. Prysmian touches every part of the physical build, from building wire and power cable inside sites to high voltage transmission and optical fiber, so it gains wherever the money goes. But it is a cable maker adding volume to products it already sells, and much of its sales goes to construction, renewables, interconnectors and industry that move largely without AI. The read cannot measure its data center sales, and part of recent growth may be metal prices passed through, so AI looks like a solid addition rather than a change in the company's size.

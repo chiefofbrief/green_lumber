@@ -1,0 +1,4 @@
+# ADYEY: Adyen N.V.
+
+Decision: no
+Reason: Against trailing sales of €2.72B, the read expects AI to add a few points of growth over time, and agent commerce, if it becomes a meaningful share of online spending, to add a modest single-digit share of sales over several years. Adyen earns fees on volume, so AI only adds sales by raising conversion and winning share or carrying agent purchases, and most agent purchases would substitute for ones shoppers make today. Its licenses, single in-house stack and network-wide transaction data let it process agent payments without new rails, but card networks and large platforms are building their own agent payment programs and would capture much of the new value. AI is likely to become another channel on Adyen's existing platform rather than drastically increase its sales.

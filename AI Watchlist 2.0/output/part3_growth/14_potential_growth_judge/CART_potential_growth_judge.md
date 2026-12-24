@@ -1,0 +1,4 @@
+# CART: Maplebear Inc.
+
+Decision: no
+Reason: The read puts AI's plausible effect on Instacart's $4.15 billion in sales between a modest net gain of a few hundred million dollars a year and a loss of advertising growth if agents bypass its storefront. Instacart is well placed to serve shopping agents, since its live inventory, retailer network and fast-delivering shoppers are what an agent cannot do for itself, and its deal with Meta's Muse shows outside agents already calling it. But agent orders would partly replace orders placed in its app and could carry lower fees and fewer ads, which make up about 30% of sales and much of recent growth. Making money from agent orders without those ads would mean reinventing its ad business, and its record of building new businesses at scale is limited. AI is more likely to change how its sales arrive than to drastically increase them.

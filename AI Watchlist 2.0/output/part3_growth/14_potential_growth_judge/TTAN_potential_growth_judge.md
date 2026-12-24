@@ -1,0 +1,4 @@
+# TTAN: ServiceTitan, Inc.
+
+Decision: no
+Reason: Against sales of $1.11 billion, the read sees Max and AI add-ons that replace call-center and dispatch labor adding perhaps a few hundred million dollars a year, 20% to 40% of today's sales over several years, but notes that migration to Max may cannibalize existing subscriptions so the net gain could be well below the gross. ServiceTitan holds rich trades data and already sells Virtual Agents, Contact Center Pro and Dispatch Pro, yet Max has reached only about 500 of roughly 10,800 customers and its rollout shows pricing and packaging problems. Growth has slowed from about 25% to 18.8% while AI products rolled out, contractors adopt slowly, and general-purpose agents and simpler built tools compete. A consumer booking platform could add more but is unproven, so on the read's evidence AI adds to sales without drastically changing their size or trajectory.

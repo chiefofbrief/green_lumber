@@ -1,0 +1,4 @@
+# SMCI: Super Micro Computer, Inc.
+
+Decision: yes, multiplying
+Reason: Supermicro's sales rose 156.5% over the trailing year and 297.5% in the September 2026 quarter, and fiscal 2027 guidance of $72-82 billion implies growth of 84% to 110%, with an order pipeline above $60 billion. Nearly all of this comes from AI: the AI systems line supplied about 89% of fiscal 2026 growth, and the 10-Q says the latest increase was primarily driven by demand for AI platforms, with Vera Rubin and AMD Helios racks next. The guidance implies sales holding near the new quarterly level through fiscal 2027, supported by $33.3 billion of purchase commitments and expanding rack capacity. AI is multiplying the company's sales, but the growth is fragile: one customer supplied 44% of the latest quarter, free cash flow is deeply negative, and past quarters have swung sharply when large deployments ended.

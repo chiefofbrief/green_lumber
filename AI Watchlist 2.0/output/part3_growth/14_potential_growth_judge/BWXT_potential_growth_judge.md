@@ -1,0 +1,4 @@
+# BWXT: BWX Technologies, Inc.
+
+Decision: yes
+Reason: BWXT's trailing sales were $3.6 billion, about a third from Commercial Operations, which supplies the fuel, components and engineering that uprates, life extensions and later small modular reactors for data centers would need. The read says data center demand could grow commercial sales substantially from today's base and make advanced reactor fuel such as TRISO a meaningful line, lifting company sales by a large fraction over a decade rather than multiplying them. Its capability supports this: commercial sales grew 63% in 2025, commercial backlog is $2.07 billion, and it has shown it will buy and build capacity. The naval business, about two-thirds of sales, is untouched by AI, and the larger reactor opportunity depends on designs not yet proven at scale, which keeps this short of a multiple.

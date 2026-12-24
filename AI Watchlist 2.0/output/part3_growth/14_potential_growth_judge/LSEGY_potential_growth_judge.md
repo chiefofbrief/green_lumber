@@ -1,0 +1,4 @@
+# LSEGY: London Stock Exchange Group plc
+
+Decision: no
+Reason: Against trailing sales of £9.64 billion, the read estimates that AI demand for datasets, licensing to model providers and agent access could lift data subscription growth by two to four points a year, adding a few hundred million pounds a year and one to three points of group growth. LSEG is among the best placed financial data companies, with decades of proprietary tick, pricing and reference data, FTSE Russell indices, and partnerships with Microsoft and NVIDIA. But its record since Refinitiv shows steady 4% to 9% growth rather than new products that add large revenue lines, and AI could also let clients use less data or replace parts of the Workspace desktop. The read judges AI more likely to lift its growth modestly than to transform its size, with upside only if machine consumption becomes a new pricing tier.

@@ -1,0 +1,4 @@
+# ONTO: Onto Innovation Inc.
+
+Decision: yes
+Reason: AI could plausibly carry Onto from $1.31B in sales over the last four quarters to roughly $2B or more over the next few years, adding something like $500M to $1B, with most of the increase from advanced packaging inspection. The latest quarter already ran above $1.6B a year, sales rose 87.8% with systems and software up 106%, and a reported backlog above $1.3B covers about a year of sales. The read supports this with inspection tools that follow packaging volume across foundries, packagers and substrate makers, Dragonfly G5 volume agreements with orders into 2027, and panel-level tools for larger AI substrates. It is not multiplying because the read gives no AI share, its ceiling is set by packaging spending at a handful of customers, and the 2025 stall showed growth can stop quickly.

@@ -1,0 +1,4 @@
+# KGS: Kodiak Gas Services, Inc.
+
+Decision: no
+Reason: Kodiak's sales grew 14.5% over the last twelve months and about 24% in the latest quarter, but roughly half of that recent pace comes from the DPS acquisition, and organic growth is around 11%, mainly from compression pricing and horsepower for Permian oil and gas producers. AI's direct share of growth is a part of the acquired power segment, which also serves oil and gas, utilities and industrial customers, and only one data center contract of 76 MW is disclosed. AI's share should rise as power units are delivered, but first turbine deliveries are not expected until late 2027. The growth also depends on heavy borrowing and share issuance, with negative free cash flow and net debt near twice sales, so AI is not a main reason for substantial, lasting growth.

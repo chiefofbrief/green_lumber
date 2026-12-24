@@ -1,0 +1,4 @@
+# ATEN: A10 Networks, Inc.
+
+Decision: yes
+Reason: A10's sales are about $327 million, and the read estimates AI-related product sales could add $50 million to $150 million a year if Customer A keeps expanding its data centers and other cloud and service-provider customers follow, which the read calls a large increase in proportion to its size. With AI security possibly adding tens of millions more over several years, the upper end would lift sales by roughly half, a real change for a company whose sales fell in 2023 and grew only modestly after. The support is that its load balancers and DDoS protection already sit in the data path of AI clusters, and AI-driven buying by Customer A has already pushed quarterly growth to 22.6%. The outcome rests heavily on one customer with irregular purchases, and the read expects TrojAI to stay an add-on, so a doubling of sales is not supported.

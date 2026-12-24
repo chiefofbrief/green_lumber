@@ -1,0 +1,4 @@
+# TLN: Talen Energy Corporation
+
+Decision: no
+Reason: Talen's reported sales rose 70.3% over the twelve months to September 2026, but the growth came mainly from about $6.4 billion of gas-plant acquisitions and higher PJM capacity and power prices, and it is distorted by hedge accounting. Little of today's growth comes directly from AI: the AWS contract at Susquehanna delivered only about 240 MW in 2026, much of that power was already sold on the market, and AI's indirect effect on capacity prices cannot be measured. The AWS deal ramps up only gradually toward 1,920 MW by 2032, so AI becomes a large driver mainly beyond the near term. The acquired growth fades by mid-2027, the purchases were funded with debt now over twice sales, and price-driven gains could reverse, so AI is not a main reason for substantial, lasting growth now.

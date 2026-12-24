@@ -1,0 +1,4 @@
+# LSCC: Lattice Semiconductor Corporation
+
+Decision: yes
+Reason: AI servers could plausibly carry Lattice from $809 million in sales over the last four quarters to $1.5–2 billion within a few years, roughly doubling the company. FPGA sales already ran at about $1 billion a year in the October quarter, up 89%, Compute and Communications grew 132% on data center demand, and management targets at least 60% growth in 2027. The read supports this with Lattice's strong position in low-power control and post-quantum security FPGAs, content rising toward three to four FPGAs per server, and AMI firmware already sold to hyperscalers. It falls short of multiplying because part of the range comes from the acquired AMI business, about $200 million a year, and as a cheap supporting component its growth is capped by the number of servers and the content in each.

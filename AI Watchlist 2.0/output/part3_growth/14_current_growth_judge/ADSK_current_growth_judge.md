@@ -1,0 +1,4 @@
+# ADSK: Autodesk, Inc.
+
+Decision: no
+Reason: Autodesk's sales grew 17.6% over the trailing year and 16.6% in the October 2026 quarter, the top of its recent range, but the speed-up has ended and part of it reflects the new transaction model, which books the full price on direct sales, plus a recent $3.53B acquisition. AI appears to be a small part of the growth: the company reports no AI revenue or adoption, and the acceleration in fiscal 2026 lines up with the accounting change rather than any AI product milestone. The subscription business is durable and contracted revenue covers much of next year, but once the transaction model and acquisition effects fade, growth may settle back toward 10% to 14%. AI is therefore not a main reason for the growth, and over time it could even reduce the number of licensed designers and engineers.

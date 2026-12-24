@@ -1,0 +1,4 @@
+# FE: FirstEnergy Corp.
+
+Decision: no
+Reason: FirstEnergy's sales grew 12.2% in the latest four quarters, but quarterly growth has slowed to 9% to 12% in 2026, and the near-term path rests on a regulated capital plan whose revenue depends on rate cases. The inputs disclose no data center revenue, and the drivers of the 2026 increase, such as rate increases, wholesale power and an unexplained "other" line, are not tied to AI, so AI is not a main reason for today's growth. AI's role should grow through planned transmission and generation spending, but much of the $36 billion plan is distribution work with no AI link. Free cash flow is deeply negative, the plan needs debt and equity funding, and affordability and regulatory headwinds could limit recovery, so this is steady utility growth rather than substantial AI-driven growth.

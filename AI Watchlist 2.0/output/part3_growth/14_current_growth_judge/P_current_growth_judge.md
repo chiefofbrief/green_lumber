@@ -1,0 +1,4 @@
+# P: Everpure, Inc.
+
+Decision: no
+Reason: Everpure's sales grew 36.6% over the four quarters to November 2026, accelerating to 51.4% in the latest quarter, and management targets about $7 billion of revenue in fiscal 2028, around 47% above trailing sales. News attributes most of the growth to core enterprise storage such as databases, virtual machines and disk replacement, and the company reports no AI revenue, so AI is not shown to be the main driver. Hyperscale sales are the clearest addition, but they replace disks in bulk storage to save power and space, so AI is only part of the reason for them, and AI-specific products have undisclosed sales. The growth may continue, but AI is a contributor rather than a main reason for it, and the hyperscale part rests on two customers who can delay or cancel purchases.

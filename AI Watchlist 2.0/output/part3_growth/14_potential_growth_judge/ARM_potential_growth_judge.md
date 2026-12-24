@@ -1,0 +1,4 @@
+# ARM: Arm Holdings plc
+
+Decision: yes
+Reason: Against trailing sales of $5.46 billion, Arm's new AGI CPU alone carries up to $2 billion of revenue potential over fiscal 2027 and 2028, about 37% of today's sales, and the read says AI could plausibly double Arm's sales over several years. Its Neoverse cores sit in Nvidia Vera, Google Axion and AWS Graviton, so it earns royalties whichever wins, and CPU demand follows agent adoption, which is still early. Selling its own chips, with Oracle and OpenAI as named customers, lets it capture far more value per chip than a royalty. But chip selling is a new business with no track record at scale, it risks pushing licensees away, and part of the gain would come at lower margins. AI could drastically increase Arm's sales, though the read supports roughly doubling rather than clearly more than double.

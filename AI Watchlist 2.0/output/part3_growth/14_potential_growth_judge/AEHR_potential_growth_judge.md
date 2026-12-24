@@ -1,0 +1,4 @@
+# AEHR: Aehr Test Systems
+
+Decision: yes, multiplying
+Reason: Against trailing sales of $73 million, Aehr's fiscal 2027 guidance of $130 million to $150 million is roughly double and rests mostly on AI processors and silicon photonics. The read says that if burn-in becomes standard for more custom accelerators and photonics makers, sales could plausibly rise to several times fiscal 2026 levels, and HBM wafer-level burn-in could add a market on the scale of its entire current business. Its Sonoma systems already burn in a hyperscaler's custom AI processor, with orders for the second generation, and OpenLight Photonics has placed a first production order for its wafer-level systems. Its customer concentration and its silicon carbide boom-and-bust show how lumpy and fragile this could be, and HBM has no orders yet. Even so, AI could take its sales to more than double what they are today.

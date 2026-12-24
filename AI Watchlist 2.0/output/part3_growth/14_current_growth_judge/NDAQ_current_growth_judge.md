@@ -1,0 +1,4 @@
+# NDAQ: Nasdaq, Inc.
+
+Decision: no
+Reason: Sales grew 11.9% over the trailing year and about 21% to 22% in the last two quarters, but that jump rests partly on pass-through trading revenue and an easy comparison, and gross profit rose only about 13% in the September 2026 quarter. The software, data, index and listings businesses grew about 18%, while contracted software obligations have been flat since December 2025, so they support continuation rather than acceleration. AI contributes indirectly through listings, index fees and possibly trading in AI stocks, and directly through AI features in financial technology products, but the main AI add-ons launched only in late 2026 and the company reports no AI revenue. The fastest growth is unlikely to last, and AI is a supporting factor rather than a main reason for it.

@@ -1,0 +1,4 @@
+# GNRC: Generac Holdings Inc.
+
+Decision: yes
+Reason: The read estimates that if Generac fills its planned $4 billion of annual large-generator output by late 2027, data center sales could approach $3 billion to $4 billion a year, roughly 65% to 85% of its $4.62 billion of trailing sales. That would nearly double the company and change how fast it grows, and it is supported by a data center backlog that rose from $1.6 billion to $4.5 billion, an Amazon agreement for about $2.4 billion of deliveries in 2027 and 2028, a second hyperscale customer, and Amazon warrants tied to up to $8 billion of payments through 2033. It is not multiplying, because even the upper end stays below double today's sales and depends on tripling capacity on time. The track record in large data center generators is short, Amazon is over half the data center backlog, and orders must continue beyond the current backlog.

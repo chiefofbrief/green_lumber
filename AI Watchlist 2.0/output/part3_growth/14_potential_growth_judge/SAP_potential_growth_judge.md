@@ -1,0 +1,4 @@
+# SAP: SAP SE
+
+Decision: no
+Reason: Against sales of €39.3 billion, the read sees AI adding several billion euros a year, perhaps 10% to 20% of today's sales, by lifting cloud revenue per customer and speeding the move of the €10.5 billion support base to cloud. SAP is well placed as the system where enterprise finance, supply chain and HR work runs, with Joule agents, Business Data Cloud and Business AI already included in most cloud orders. But the read expects AI to raise the price and volume of what SAP already sells rather than create a separate business, with competition from Salesforce, ServiceNow, Microsoft and customers building their own AI. It calls this a meaningful acceleration but not a drastic change in scale, with anything larger depending on unproven agent pricing that captures replaced labor.

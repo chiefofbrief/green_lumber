@@ -1,0 +1,4 @@
+# AEP: American Electric Power Company, Inc.
+
+Decision: yes
+Reason: AEP is among the best placed utilities for AI power demand, with Letters of Agreement for about 49 GW of new load in Texas by 2031, 765 kV lines for a proposed 10.4 GW campus in Ohio and a 702 MW fuel cell project under a 20-year agreement with Google. Its $100 billion five-year plan grows rate base above 13% a year, and the read estimates sales could reach roughly $33 billion to $38 billion by 2031, an increase of about 40% to 60% on today's $23.34 billion, with data center load the main driver. That would make the company much larger and lift its growth well above a typical utility's, and commercial sales growing 18% in the latest quarter show it has started. It stops short of a likely doubling because revenue grows slower than rate base, not all pending load will convert, and the plan depends on capital markets and regulators with free cash flow already deeply negative.

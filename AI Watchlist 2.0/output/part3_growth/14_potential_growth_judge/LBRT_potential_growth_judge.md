@@ -1,0 +1,4 @@
+# LBRT: Liberty Energy Inc.
+
+Decision: yes
+Reason: Liberty is building on-site gas power for data centers through Liberty Power Innovations, with a gigawatt-scale pipeline that includes at least 1 GW with Vantage, a firm 400 MW reservation for 2027, a 330 MW Texas reservation and a reported 1.2 GW agreement. The read estimates that delivering 1.5 to 2.5 GW could add about $1 billion to $2.5 billion a year, roughly 25% to 55% of today's $4.44 billion in sales, which are almost all from oilfield services. That would make the company much larger, change its growth from a cyclical frac business to one driven by long-term power contracts, and the read itself calls it a drastic change. It falls short of doubling sales, and the sizing is uncertain, with no dollar values disclosed, final end-user contracts still unsigned and negative free cash flow that will likely need outside funding.

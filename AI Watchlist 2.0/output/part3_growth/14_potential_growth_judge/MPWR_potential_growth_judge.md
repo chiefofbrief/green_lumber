@@ -1,0 +1,4 @@
+# MPWR: Monolithic Power Systems, Inc.
+
+Decision: yes
+Reason: Against sales of $3.74 billion over the last four quarters, AI-related power sales could plausibly grow from about $1.6–2 billion a year to $3–4 billion within a few years, which the read says would roughly double the company. Enterprise Data more than doubled in 2026, grew 164.6% in the September quarter and supplied about two thirds of the company's growth. The read supports this with power chips and modules built for dense, high-current delivery beside accelerators, rising content per AI server, a shift to higher-value modules and a possible role in 800 V DC rack power. It falls short of multiplying because sales depend on winning each new accelerator platform against larger rivals, run on cancellable orders tied to a few customer programs, and stalled once already in 2025.

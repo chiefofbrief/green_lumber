@@ -1,0 +1,4 @@
+# DDOG: Datadog, Inc.
+
+Decision: no
+Reason: Datadog's sales grew 33.2% over the trailing year and 35.2% in the September 2026 quarter, a step up from 26% to 28% a year in 2023 to 2025, but guidance for the December quarter implies growth slowing to about 26%. The AI-native customer cohort added high single-digit points to recent growth, roughly a quarter of it, which accounts for most of the step-up, while the rest of the business grows in the high 20s; wider AI-driven cloud and monitoring demand is plausible but unmeasured. The AI contribution looks fragile: the largest customer, reported to be OpenAI, cut its usage in the third quarter, others may optimize usage or renew at lower prices, and usage-based pricing passes such cuts through quickly. The broader business is durable and well funded, but AI is a minority of the growth and its boost appears to be fading.

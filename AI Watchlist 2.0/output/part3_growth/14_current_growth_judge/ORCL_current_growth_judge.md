@@ -1,0 +1,4 @@
+# ORCL: Oracle Corporation
+
+Decision: yes, multiplying
+Reason: Oracle's sales growth has accelerated from 14.2% to 37.6% in a year, a sharp break from its usual 5–8%, and cloud infrastructure rose 146% to supply about 99% of the latest quarter's added revenue. That infrastructure growth follows large contracts to rent GPU capacity for AI training and inference, so AI drives nearly all of the growth, though Oracle does not split it out. Remaining performance obligations of $638B, about eight times trailing sales, put roughly $96B in the next 12 months and about $124B a year in the two years after, against $77.8B of trailing sales, so AI is changing the company's trajectory with sales set to multiply. The growth is contracted for years but depends on heavy borrowing and new shares, with free cash flow at −$43B, and on a few customers led by OpenAI, and the backlog has stopped growing.

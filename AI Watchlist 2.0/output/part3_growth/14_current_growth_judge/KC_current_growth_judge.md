@@ -1,0 +1,4 @@
+# KC: Kingsoft Cloud Holdings Limited
+
+Decision: yes
+Reason: Kingsoft Cloud's sales grew 33% over the last twelve months and 40% in the latest quarter, accelerating against a strong comparison. AI is clearly the main driver: AI cloud gross billings rose 115% to CNY 1.68B in the quarter, an increase roughly equal to the whole rise in revenue, and the 20-F attributes the 2025 growth mainly to AI. Heavy server investment points to more AI capacity coming online in the near term, so AI should drive nearly all growth ahead. The growth is likely to last given demand tied to affiliates Xiaomi and Kingsoft, but it is costly and fragile, funded by debt and new shares on thin margins, concentrated in two customers and dependent on access to AI chips, and total sales are growing fast rather than multiplying.

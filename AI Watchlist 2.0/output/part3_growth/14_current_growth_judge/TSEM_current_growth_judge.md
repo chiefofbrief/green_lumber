@@ -1,0 +1,4 @@
+# TSEM: Tower Semiconductor Ltd.
+
+Decision: yes
+Reason: Tower's sales grew 21.6% over the four quarters to September 2026 and have accelerated for five straight quarters to 33.0%, a record quarter, after years of little or no growth. AI drives most of it: the company credits the record to silicon photonics for AI infrastructure, silicon photonics accounted for nearly all of 2025's increase, and its capex goes mainly to photonics and silicon-germanium capacity for AI optical links. Near-term growth looks well supported, with prepaid capacity reservations through 2028, 300mm capacity that could triple by late 2027, and a raised 2028 target of $3.6B implying roughly 30% a year. Risks include heavy spending, dependence on AI optical demand from a few module makers, equipment delays tied to Israel, and TSMC entering the market, but the planned pace is a sharp step up in growth rather than sales multiplying.

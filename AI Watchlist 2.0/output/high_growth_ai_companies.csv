@@ -1,0 +1,166 @@
+symbol,company_name,industry,subsectors,current_growth,potential_growth
+BWXT,"BWX Technologies, Inc.",Aerospace & Defense,power,no,yes
+PL,Planet Labs PBC,Aerospace & Defense,data,no,"yes, multiplying"
+CAT,Caterpillar Inc.,Agricultural - Machinery,"power, electrical",yes,no
+AAOI,"Applied Optoelectronics, Inc.",Communication Equipment,networking,"yes, multiplying","yes, multiplying"
+CIEN,Ciena Corporation,Communication Equipment,networking,yes,"yes, multiplying"
+CSCO,"Cisco Systems, Inc.",Communication Equipment,"networking, trust",yes,no
+LITE,Lumentum Holdings Inc.,Communication Equipment,networking,"yes, multiplying","yes, multiplying"
+VIAV,Viavi Solutions Inc.,Communication Equipment,networking,yes,yes
+ANET,"Arista Networks, Inc.",Computer Hardware,networking,yes,"yes, multiplying"
+DELL,Dell Technologies Inc.,Computer Hardware,racks,"yes, multiplying",yes
+P,"Everpure, Inc.",Computer Hardware,"memory, data",no,yes
+SNDK,Sandisk Corporation,Computer Hardware,memory,"yes, multiplying",no
+STX,Seagate Technology Holdings plc,Computer Hardware,memory,yes,no
+SMCI,"Super Micro Computer, Inc.",Computer Hardware,"racks, cooling","yes, multiplying",yes
+WDC,Western Digital Corporation,Computer Hardware,memory,yes,no
+JCI,Johnson Controls International plc,Construction Materials,cooling,yes,no
+SPXC,"SPX Technologies, Inc.",Construction Materials,cooling,yes,yes
+BE,Bloom Energy Corporation,Electrical Equipment & Parts,power,"yes, multiplying","yes, multiplying"
+ETN,Eaton Corporation plc,Electrical Equipment & Parts,"electrical, cooling",yes,no
+FPS,"Forgent Power Solutions, Inc.",Electrical Equipment & Parts,electrical,"yes, multiplying","yes, multiplying"
+POWL,"Powell Industries, Inc.",Electrical Equipment & Parts,electrical,yes,yes
+VRT,Vertiv Holdings Co,Electrical Equipment & Parts,"electrical, cooling, racks",yes,"yes, multiplying"
+NVT,nVent Electric plc,Electrical Equipment & Parts,"cooling, racks, electrical",yes,yes
+FIX,"Comfort Systems USA, Inc.",Engineering & Construction,"cooling, electrical",yes,"yes, multiplying"
+EME,"EMCOR Group, Inc.",Engineering & Construction,"electrical, cooling",yes,no
+ECG,"Everus Construction Group, Inc.",Engineering & Construction,"electrical, cooling",yes,yes
+IESC,"IES Holdings, Inc.",Engineering & Construction,"electrical, networking",yes,yes
+MYRG,MYR Group Inc.,Engineering & Construction,electrical,yes,yes
+PWR,"Quanta Services, Inc.",Engineering & Construction,"electrical, power",yes,yes
+STRL,"Sterling Infrastructure, Inc.",Engineering & Construction,electrical,"yes, multiplying",yes
+AEIS,"Advanced Energy Industries, Inc.","Hardware, Equipment & Parts","racks, electrical, wafers, memory",yes,yes
+APH,Amphenol Corporation,"Hardware, Equipment & Parts","networking, racks, electrical",yes,yes
+BELFB,Bel Fuse Inc.,"Hardware, Equipment & Parts","racks, electrical",no,yes
+CLS,Celestica Inc.,"Hardware, Equipment & Parts","racks, networking","yes, multiplying","yes, multiplying"
+COHR,"Coherent, Inc.","Hardware, Equipment & Parts",networking,"yes, multiplying","yes, multiplying"
+GLW,Corning Inc,"Hardware, Equipment & Parts",networking,yes,yes
+FN,Fabrinet,"Hardware, Equipment & Parts",networking,yes,"yes, multiplying"
+JBL,Jabil Inc.,"Hardware, Equipment & Parts","racks, networking",yes,yes
+KEYS,"Keysight Technologies, Inc.","Hardware, Equipment & Parts","networking, wafers",yes,yes
+MKSI,MKS Inc.,"Hardware, Equipment & Parts","wafers, memory",yes,yes
+SANM,Sanmina Corporation,"Hardware, Equipment & Parts","racks, networking, cooling",yes,yes
+TTMI,"TTM Technologies, Inc.","Hardware, Equipment & Parts","racks, networking",yes,yes
+VICR,Vicor Corporation,"Hardware, Equipment & Parts",electrical,yes,"yes, multiplying"
+WCC,"WESCO International, Inc.",Industrial - Distribution,"electrical, networking",yes,no
+XMTR,"Xometry, Inc.",Industrial - Distribution,"data, tools",yes,"yes, multiplying"
+AAON,"AAON, Inc.",Industrial - Machinery,cooling,yes,yes
+GEV,GE Vernova Inc.,Industrial - Machinery,"power, electrical",yes,no
+GNRC,Generac Holdings Inc.,Industrial - Machinery,electrical,yes,yes
+MOD,"Modexus Solutions, Inc.",Industrial - Machinery,cooling,"yes, multiplying","yes, multiplying"
+TT,Trane Technologies plc,Industrial - Machinery,cooling,yes,no
+XE,"X-Energy, Inc. Class A Common Stock",Industrial - Machinery,power,no,"yes, multiplying"
+APLD,Applied Digital Corp.,Information Technology Services,,"yes, multiplying","yes, multiplying"
+EXLS,"ExlService Holdings, Inc.",Information Technology Services,data,yes,yes
+GDS,GDS Holdings Limited,Information Technology Services,,no,yes
+GOOGL,Alphabet Inc.,Internet Content & Information,"processors, runtime, data, trust",yes,no
+GENI,Genius Sports Limited,Internet Content & Information,data,no,yes
+META,"Meta Platforms, Inc.",Internet Content & Information,data,yes,yes
+RUM,Rumble Inc.,Internet Content & Information,runtime,no,"yes, multiplying"
+WGS,GeneDx Holdings Corp.,Medical - Diagnostics & Research,data,no,yes
+HTFL,"Heartflow, Inc. Common Stock",Medical - Healthcare Information Services,data,yes,"yes, multiplying"
+TEM,"Tempus AI, Inc.",Medical - Healthcare Information Services,data,no,yes
+WAY,Waystar Holding Corp.,Medical - Healthcare Information Services,"data, tools",no,yes
+LBRT,Liberty Energy Inc.,Oil & Gas Equipment & Services,power,no,yes
+SEI,"Solaris Energy Infrastructure, Inc.",Oil & Gas Equipment & Services,power,"yes, multiplying","yes, multiplying"
+BKV,BKV Corporation,Oil & Gas Exploration & Production,power,no,yes
+CRK,"Comstock Resources, Inc.",Oil & Gas Exploration & Production,power,no,yes
+LB,LandBridge Company LLC,Oil & Gas Exploration & Production,power,no,yes
+AEP,"American Electric Power Company, Inc.",Regulated Electric,power,yes,yes
+D,"Dominion Energy, Inc.",Regulated Electric,power,yes,yes
+ETR,Entergy Corporation,Regulated Electric,power,yes,yes
+IDA,"IDACORP, Inc.",Regulated Electric,power,no,yes
+PPL,PPL Corporation,Regulated Electric,power,no,yes
+SO,The Southern Company,Regulated Electric,power,no,yes
+ORA,"Ormat Technologies, Inc.",Renewable Utilities,power,no,yes
+MWH,"SOLV Energy, Inc. Class A Common Stock",Renewable Utilities,power,no,yes
+ACMR,"ACM Research, Inc.",Semiconductors,"wafers, memory",no,yes
+ASX,"ASE Technology Holding Co., Ltd.",Semiconductors,wafers,yes,yes
+ASMIY,ASM International N.V.,Semiconductors,"wafers, memory",yes,yes
+ASML,ASML Holding N.V.,Semiconductors,"wafers, memory",yes,yes
+AXTI,"AXT, Inc.",Semiconductors,networking,"yes, multiplying","yes, multiplying"
+AMD,"Advanced Micro Devices, Inc.",Semiconductors,"processors, racks, networking","yes, multiplying","yes, multiplying"
+ATEYY,Advantest Corporation,Semiconductors,"wafers, memory",yes,yes
+AEHR,Aehr Test Systems,Semiconductors,"wafers, networking","yes, multiplying","yes, multiplying"
+AMKR,"Amkor Technology, Inc.",Semiconductors,wafers,no,yes
+AMAT,"Applied Materials, Inc.",Semiconductors,"wafers, memory",yes,yes
+ARM,Arm Holdings plc American Depositary Shares,Semiconductors,processors,yes,yes
+ALAB,"Astera Labs, Inc. Common Stock",Semiconductors,"networking, memory","yes, multiplying","yes, multiplying"
+AVGO,Broadcom Inc.,Semiconductors,"processors, networking, racks","yes, multiplying","yes, multiplying"
+CAMT,Camtek Ltd.,Semiconductors,"wafers, memory",no,"yes, multiplying"
+CBRS,Cerebras Systems Inc.,Semiconductors,"processors, runtime","yes, multiplying","yes, multiplying"
+COHU,"Cohu, Inc.",Semiconductors,"wafers, memory",yes,yes
+CRDO,Credo Technology Group Holding Ltd,Semiconductors,networking,"yes, multiplying","yes, multiplying"
+FORM,"FormFactor, Inc.",Semiconductors,"wafers, memory",yes,yes
+IFNNY,Infineon Technologies AG,Semiconductors,electrical,yes,no
+KLAC,KLA Corporation,Semiconductors,"wafers, memory",yes,yes
+KLIC,"Kulicke and Soffa Industries, Inc.",Semiconductors,wafers,no,yes
+LRCX,Lam Research Corporation,Semiconductors,"wafers, memory",yes,yes
+LSCC,Lattice Semiconductor Corporation,Semiconductors,racks,yes,yes
+MTSI,"MACOM Technology Solutions Holdings, Inc.",Semiconductors,networking,yes,yes
+MRVL,"Marvell Technology, Inc.",Semiconductors,"processors, networking","yes, multiplying","yes, multiplying"
+MXL,"MaxLinear, Inc.",Semiconductors,networking,yes,yes
+MU,"Micron Technology, Inc.",Semiconductors,memory,"yes, multiplying",no
+MPWR,"Monolithic Power Systems, Inc.",Semiconductors,electrical,yes,yes
+NVDA,NVIDIA Corporation,Semiconductors,"processors, networking, racks, runtime","yes, multiplying",yes
+NVTS,Navitas Semiconductor Corp,Semiconductors,electrical,no,"yes, multiplying"
+NVMI,Nova Ltd.,Semiconductors,"wafers, memory",yes,yes
+ONTO,Onto Innovation Inc.,Semiconductors,"wafers, memory",yes,yes
+PENG,"Penguin Solutions, Inc.",Semiconductors,"racks, memory",no,yes
+Q,"Qnity Electronics, Inc.",Semiconductors,"wafers, memory",yes,no
+RMBS,Rambus Inc.,Semiconductors,memory,no,yes
+SKHY,SK hynix Inc.,Semiconductors,memory,"yes, multiplying",yes
+SMTC,Semtech Corporation,Semiconductors,networking,yes,"yes, multiplying"
+SITM,SiTime Corporation,Semiconductors,networking,"yes, multiplying","yes, multiplying"
+TEL,TE Connectivity plc,Semiconductors,"networking, racks",yes,no
+TSM,Taiwan Semiconductor Manufacturing Company Limited,Semiconductors,wafers,yes,"yes, multiplying"
+TER,"Teradyne, Inc.",Semiconductors,"wafers, memory",yes,yes
+TSEM,Tower Semiconductor Ltd.,Semiconductors,networking,yes,"yes, multiplying"
+UCTT,"Ultra Clean Holdings, Inc.",Semiconductors,"wafers, memory",no,yes
+VECO,Veeco Instruments Inc.,Semiconductors,"wafers, memory",yes,yes
+AMPL,"Amplitude, Inc.",Software - Application,"data, tools, trust",no,yes
+APP,AppLovin Corporation,Software - Application,data,"yes, multiplying","yes, multiplying"
+CDNS,"Cadence Design Systems, Inc.",Software - Application,"processors, networking, memory",yes,no
+DDOG,"Datadog, Inc.",Software - Application,trust,no,yes
+DT,"Dynatrace, Inc.",Software - Application,trust,no,yes
+FSLY,"Fastly, Inc.",Software - Application,"trust, tools, runtime",no,yes
+FIG,"Figma, Inc.",Software - Application,"tools, data",no,"yes, multiplying"
+GTLB,GitLab Inc.,Software - Application,"trust, tools, runtime, data",no,yes
+INTA,"Intapp, Inc.",Software - Application,"data, trust, tools",no,yes
+FROG,JFrog Ltd.,Software - Application,"trust, tools, runtime",yes,yes
+KC,Kingsoft Cloud Holdings Limited,Software - Application,runtime,yes,"yes, multiplying"
+NAVN,"Navan, Inc.",Software - Application,data,no,yes
+NBIS,Nebius Group N.V.,Software - Application,runtime,"yes, multiplying","yes, multiplying"
+PDFS,"PDF Solutions, Inc.",Software - Application,"wafers, data",no,yes
+PUBM,"PubMatic, Inc.",Software - Application,"data, tools",no,yes
+RDVT,"Red Violet, Inc.",Software - Application,data,no,yes
+SDGR,"Schrödinger, Inc.",Software - Application,data,no,yes
+NOW,"ServiceNow, Inc.",Software - Application,"tools, trust, data",yes,yes
+SNOW,Snowflake Inc.,Software - Application,"data, tools",yes,"yes, multiplying"
+SOUN,"SoundHound AI, Inc.",Software - Application,data,no,"yes, multiplying"
+U,Unity Software Inc.,Software - Application,data,yes,yes
+WIX,Wix.com Ltd.,Software - Application,"tools, data",no,yes
+ZETA,Zeta Global Holdings Corp.,Software - Application,data,yes,yes
+ATEN,"A10 Networks, Inc.",Software - Infrastructure,"trust, networking",no,yes
+APPN,Appian Corporation,Software - Infrastructure,"trust, data",no,yes
+AVPT,"AvePoint, Inc.",Software - Infrastructure,"trust, data",no,yes
+NET,"Cloudflare, Inc.",Software - Infrastructure,"runtime, trust, tools",yes,"yes, multiplying"
+CORZ,"Core Scientific, Inc.",Software - Infrastructure,power,"yes, multiplying","yes, multiplying"
+CRWV,"CoreWeave, Inc. Class A Common Stock",Software - Infrastructure,runtime,"yes, multiplying","yes, multiplying"
+DOCN,"DigitalOcean Holdings, Inc.",Software - Infrastructure,runtime,yes,"yes, multiplying"
+MSFT,Microsoft Corporation,Software - Infrastructure,"runtime, data, tools, trust",yes,yes
+MDB,"MongoDB, Inc.",Software - Infrastructure,"data, runtime",no,yes
+NTSK,"Netskope, Inc. Class A Common Stock",Software - Infrastructure,trust,no,yes
+OKTA,"Okta, Inc.",Software - Infrastructure,"trust, tools",no,yes
+ORCL,Oracle Corporation,Software - Infrastructure,"runtime, data, tools","yes, multiplying","yes, multiplying"
+PLTR,Palantir Technologies Inc.,Software - Infrastructure,"data, tools, trust","yes, multiplying","yes, multiplying"
+RBRK,"Rubrik, Inc.",Software - Infrastructure,"trust, data",no,yes
+SAIL,"SailPoint, Inc.",Software - Infrastructure,trust,no,yes
+IOT,Samsara Inc.,Software - Infrastructure,"data, tools",no,yes
+TWLO,Twilio Inc.,Software - Infrastructure,"tools, trust",no,yes
+PATH,UiPath Inc.,Software - Infrastructure,"runtime, trust, tools",no,yes
+VRNS,"Varonis Systems, Inc.",Software - Infrastructure,trust,no,yes
+ZS,"Zscaler, Inc.",Software - Infrastructure,trust,no,"yes, multiplying"
+SHLS,"Shoals Technologies Group, Inc.",Solar,"power, electrical",no,yes
+SEDG,"SolarEdge Technologies, Inc.",Solar,electrical,no,yes
+AMZN,"Amazon.com, Inc.",Specialty Retail,"runtime, processors, data, tools",yes,yes

@@ -1,0 +1,4 @@
+# GENI: Genius Sports Limited
+
+Decision: no
+Reason: Sales grew 62.3% in the latest quarter, but about half of that appears to come from the Legend acquisition, leaving organic growth of around 30%, in line with the 20% to 38% of recent quarters. AI supports the products, through AI-powered video augmentation for broadcasters and computer vision behind BetVision, but the company reports no AI revenue and is not a supplier to the AI industry. Most growth comes from betting technology, driven by official data rights, higher betting volumes and shares of sportsbook revenue, while the AI-linked media line supplied only about a quarter of 2025's increase. The acquired boost fades from mid-2027, it was funded with debt and new shares, and the 20-F warns that AI scraping could weaken the exclusive data rights on which sales rest. The growth is strong, but AI is a supporting factor rather than a main reason for it.

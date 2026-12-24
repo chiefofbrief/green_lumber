@@ -1,0 +1,4 @@
+# BDC: Belden Inc.
+
+Decision: no
+Reason: Belden's sales grew 17.7% over the trailing year and 38.3% in the September 2026 quarter, but most of that jump came from the RUCKUS acquisition, and organic growth was a moderate 11%, led by industrial automation. AI accounts for a small part of today's growth, since the inputs give no current data center revenue and the faster growth in Smart Buildings is only inferred to include data center cabling. A $100 million fiber agreement for 2027 and management's raised expectations for its AI data center business would add a few points of growth, making AI one contributor among several. Once RUCKUS is in both years, growth should settle around 10% in a cyclical business now carrying heavy acquisition debt, so AI is not a main reason the company is growing.

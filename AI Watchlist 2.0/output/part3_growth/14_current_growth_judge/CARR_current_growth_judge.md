@@ -1,0 +1,4 @@
+# CARR: Carrier Global Corporation
+
+Decision: no
+Reason: Carrier's sales grew only 3.3% over the twelve months to September 2026, and the latest quarter's 12.3% was flattered by an easy comparison, leaving sales only about 5% above two years earlier. Data center cooling, most likely driven by AI building by hyperscalers, accounts for most of the net growth, with orders up about 300% and data center sales expected to reach about $2 billion in 2026 and $3 billion in 2027. However, data centers are only about 9% of sales, and the expected extra $1 billion in 2027 would add about 4% to total sales, while the remaining 90% of the business in residential, European heating and transport refrigeration has been weak or flat. AI is the main source of what growth there is, but it is not driving substantial company-wide sales growth now or in the near term.

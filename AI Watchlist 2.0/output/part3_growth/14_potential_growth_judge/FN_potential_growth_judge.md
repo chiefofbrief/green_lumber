@@ -1,0 +1,4 @@
+# FN: Fabrinet
+
+Decision: yes, multiplying
+Reason: Fabrinet's sales are about $5.1 billion, and the read estimates that filling the capacity it is building, near $9.8 billion a year by early 2027, would add roughly $4 to $5 billion, mostly from AI data center optics, nearly doubling sales within about two years. With growth continuing beyond that and optics inside the rack as further upside, AI could plausibly take sales past double today's level. The read supports this with data center products growing 78% in the latest quarter, seven straight quarters of accelerating organic growth, wins at Amazon that more than offset a decline at NVIDIA, and new buildings in Thailand and California sized at about twice current sales. The risks are concentration, with four customers at 57% of sales, and negative free cash flow, so a lost customer could leave the gain much smaller, which makes this a close call between multiplying and a plain yes.

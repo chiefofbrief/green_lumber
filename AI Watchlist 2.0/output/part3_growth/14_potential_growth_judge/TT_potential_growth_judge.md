@@ -1,0 +1,4 @@
+# TT: Trane Technologies plc
+
+Decision: no
+Reason: Trailing sales are $23.23 billion, and the read estimates data center cooling could add perhaps $3 billion to $6 billion of annual sales over three to four years, roughly 15% to 25% on today's base. Trane is well placed to sell a full thermal system, combining its large chiller and air handling franchise with liquid cooling bought through Stellar and LiquidStack, and its backlog has risen more than 70% to $12.5 billion. But data center sales remain a minority of the business, and commercial and residential HVAC, transport refrigeration and building services stay the larger part. The read expects this to lift growth into the low to mid teens for several years, which is a solid acceleration rather than a drastic increase in the company's size.

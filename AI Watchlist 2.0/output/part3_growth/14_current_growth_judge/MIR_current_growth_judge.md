@@ -1,0 +1,4 @@
+# MIR: Mirion Technologies, Inc.
+
+Decision: no
+Reason: Mirion's reported sales grew 19.6% over the twelve months to September 2026 and 24.5% in the latest quarter, but about two thirds of the latest increase came from buying Paragon, leaving organic growth around 8%, close to its earlier pace. Little of the growth can be tied to AI: nuclear power supplied about 80% of the increase, mostly through the acquisition, and the rest reflects plant life extensions, upgrades and new reactors abroad, with AI data center demand only a possible influence on plant restarts and no data center-linked sales disclosed. A backlog of about 116% of trailing sales gives a steady base, but the acquired growth drops out in early 2027, leaving high-single-digit growth. AI is therefore not a main reason for substantial sales growth now or in the near term.

@@ -1,0 +1,4 @@
+# SNAP: Snap Inc.
+
+Decision: no
+Reason: Trailing sales are $6.57 billion, and the read expects AI to add a moderate share: several hundred million dollars a year if AI ad tools lift advertising growth to the low teens, and a few percent of sales per AI distribution partner like Perplexity. Snap has real AR and computer vision depth, its own SPECS glasses and operating system, and a large young audience AI companies have paid to reach. But its ad growth has stayed in single digits despite years of machine learning work, and its one large AI distribution deal is reported to have ended early with no replacement in view. SPECS are the only path to a drastic increase, and they would need to sell in the millions of units, which is unproven and unlikely to matter before 2028 or later. That leaves AI more likely to add moderately than to transform Snap's sales.

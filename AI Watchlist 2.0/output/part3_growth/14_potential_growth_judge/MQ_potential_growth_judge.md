@@ -1,0 +1,4 @@
+# MQ: Marqeta, Inc.
+
+Decision: no
+Reason: Marqeta's programmable virtual cards, which approve each transaction against rules in real time, fit agent payments well in principle, and the read estimates that if agents become a common way to buy things and Marqeta wins a meaningful share, it could add something in the range of 10% to 30% to sales of $690 million over several years. Against that, card networks, processors and other issuer processors are pursuing the same flows, new protocols may route some agent payments away from cards, and Marqeta earns less on each dollar processed as large customers gain better rates. Its record since 2022 suggests agent payments would be a new customer segment for the same product rather than a substantial new business. A drastic increase would need agent commerce to scale quickly with Marqeta as a default issuer, which the read treats as possible but not the plausible case.
