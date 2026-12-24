@@ -1,0 +1,4 @@
+# GOOGL: Alphabet Inc.
+
+Decision: yes
+Reason: Alphabet's sales growth has risen for seven quarters to about 25%, very fast for a company with 471.10B of sales, and 567.7B of remaining performance obligations, mostly Google Cloud, point to strong growth in the near term. AI is the main reason, since Cloud supplied about 62% of the latest quarter's increase with revenue up 103% on AI infrastructure, platform services and TPU sales, and AI in Search adds a smaller, less certain contribution. The growth can likely last given the signed backlog, net cash of 123.18B and rising capacity investment, though it is no longer fully self-funded and much of the backlog rests on AI companies such as Anthropic that need outside funding. Cloud is multiplying, but total sales are growing faster rather than multiplying because advertising still provides 75% of revenue, so this is a `yes` rather than `yes, extreme`.

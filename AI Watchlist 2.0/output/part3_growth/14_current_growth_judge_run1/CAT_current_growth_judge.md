@@ -1,0 +1,4 @@
+# CAT: Caterpillar Inc.
+
+Decision: no
+Reason: Caterpillar's sales grew 20.3% over the trailing year and 17.3% in the September 2026 quarter, but much of that is a cyclical rebound in construction and mining equipment after two years of decline, and management expects only moderate growth in the fourth quarter. AI is a clear but partial driver, since power generation for data centers grew 30% and added at most about a quarter of the latest quarter's increase, with the rest coming from construction and resource equipment that AI barely affects. The $78.1 billion backlog, increased mainly in Power & Energy, should raise AI's share of growth ahead, but power generation is still a small part of total sales, and reports of cooling data center demand and a paused customer campus add uncertainty. AI supports growth without yet being a main reason for substantial growth in the company's sales.

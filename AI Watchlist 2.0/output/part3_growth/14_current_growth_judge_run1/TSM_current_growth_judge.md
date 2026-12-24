@@ -1,0 +1,4 @@
+# TSM: Taiwan Semiconductor Manufacturing Company Limited
+
+Decision: yes
+Reason: TSMC's sales grew 36.2% over the four quarters to September 2026 and accelerated to between 41% and 51% in the latest quarter, depending on currency, with management reportedly guiding to more than 40% growth for 2026. AI is the main reason, since high performance computing, which includes the GPUs, custom AI chips and networking chips it makes and packages, supplied about 78% of the 2025 sales increase, and Nvidia alone supplied about 41%. The growth looks able to last in the near term, with capacity sold out, a customer waiting list, price increases reported for 2027 and capex rising steeply on leading-edge nodes and advanced packaging, all funded from its own cash. The risks are heavy customer concentration and no contracted backlog if AI spending is cut, and sales are growing very fast rather than multiplying, so this is a `yes` rather than `yes, extreme`.

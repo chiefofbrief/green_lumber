@@ -1,0 +1,4 @@
+# NVDA: NVIDIA Corporation
+
+Decision: yes, extreme
+Reason: NVIDIA's sales are roughly doubling, up 93.3% over the four quarters to October 2026 and holding above 100% in the last two quarters, an addition of about $175 billion in a year at a company of this size. Nearly all of that growth is AI, with Data Center supplying 96% of the October quarter's increase from processors, networking and racks for AI training and inference. Near-term growth looks set to continue, as demand still outpaces supply, Rubin has begun shipping, customer advances have more than tripled and $390 billion of supply commitments show the company expects much higher sales. The growth depends on a few large buyers and on AI clouds that NVIDIA partly helps finance, but free cash flow of $148.7 billion and net cash fund it easily, and sales are multiplying rather than just growing faster.

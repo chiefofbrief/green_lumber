@@ -1,0 +1,4 @@
+# SOUN: SoundHound AI, Inc.
+
+Decision: no
+Reason: SoundHound's reported sales grew 50.7% over the trailing year and 48.5% in the September 2026 quarter, but most of that came from a run of acquisitions, and without LivePerson the latest quarter's organic growth looks low, around 15% or less. The 2027 guidance of $350 million to $400 million mostly reflects a full year of LivePerson, whose revenue was shrinking, so it implies little organic growth. All of the company's sales are AI, but bought conversational software shows what SoundHound paid for rather than AI demand driving new sales, and new products such as OASYS have not yet shown up. The growth is hard to sustain, with free cash flow of −$119 million, heavy share dilution and gross margin falling to 35%, so AI is not driving substantial lasting growth.

@@ -1,0 +1,4 @@
+# CRWV: CoreWeave, Inc. Class A Common Stock
+
+Decision: yes, extreme
+Reason: CoreWeave's sales rose 168.3% in the September 2026 quarter to $3.66B, re-accelerating from about 112%, and 2026 guidance implies December-quarter sales roughly triple a year earlier. Virtually all of this is AI, since the company rents NVIDIA-based computing capacity to AI labs and large technology companies such as Microsoft, Meta and OpenAI. Near-term growth is unusually well covered, with $132.3B of remaining performance obligations, about $24B a year due over the next two years against $9.9B of trailing sales, and management saying demand is 10 times capacity through 2027. The growth rests on heavy borrowing, with free cash flow of −$20.4B and net debt of $60.6B, and on a few customers who themselves need funding, but signed take-or-pay contracts make it likely to last over the next two years, and sales are multiplying rather than just growing faster.

@@ -1,0 +1,4 @@
+# PWR: Quanta Services, Inc.
+
+Decision: yes
+Reason: Quanta's sales growth has accelerated for four quarters, from 17.5% in September 2025 to 57.4% in September 2026, with trailing-year growth of 37.1%, mostly organic and well above its normal range. AI is an important driver, through the electrical systems, substations and grid connections it builds for data centers and through utility transmission spending raised by data center power demand, and the acceleration coincides with the data center build-out, though grid replacement, electrification and gas work also contribute. Backlog of $63.73 billion, up 45% in nine months, and firm orders up 76% point to strong near-term growth. The growth looks durable, with no customer above 10%, self-funded expansion and little price effect, though it leans more on large project awards, and sales are growing faster rather than multiplying, so this is a `yes` rather than `yes, extreme`.

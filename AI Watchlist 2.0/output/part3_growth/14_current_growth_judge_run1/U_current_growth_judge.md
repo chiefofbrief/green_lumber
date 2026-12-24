@@ -1,0 +1,4 @@
+# U: Unity Software Inc.
+
+Decision: yes
+Reason: Unity's sales growth has accelerated for seven straight quarters, from −25.0% in December 2024 to +32.2% in September 2026, with trailing-year growth of 20.9%, and the acceleration came on top of a quarter that was already growing, so it is not just a weak base. AI appears to be the main reason, as the Grow advertising business supplied about 92% of the increase and its turn followed the rollout of Vector, the machine-learning ad-targeting platform whose revenue reportedly rose 126%. The growth looks able to continue in the near term, backed by rising free cash flow, net cash and higher AI R&D. It rests on one ad platform in a competitive market with no contracted revenue behind it, faces harder comparisons and an arbitration challenge from AppLovin, and sales have only just regained their 2023 level, so this is a `yes` rather than `yes, extreme`.

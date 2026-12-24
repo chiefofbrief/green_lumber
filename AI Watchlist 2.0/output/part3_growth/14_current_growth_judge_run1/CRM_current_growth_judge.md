@@ -1,0 +1,4 @@
+# CRM: Salesforce, Inc.
+
+Decision: no
+Reason: Salesforce's reported sales growth of about 12% to 13% is only moderate, and roughly 4 points of it comes from the Informatica purchase, leaving growth of about 9% without acquisitions, little changed from a year ago. Contracted revenue, with the next 12 months' obligations up 14% including acquired contracts, points to growth at about today's rate or a little lower once Informatica enters the year-earlier base. AI is visible in bookings but unquantified, and the core Apps line, where agents should lift spending, grew only 9%, so AI is not yet a main reason for growth. The base is broad, but the acquired growth depends on deal spending against rising net debt, and agents may reduce the number of paid users, so AI is not driving substantial lasting growth now.
