@@ -1,0 +1,4 @@
+# GLW: Corning Inc
+
+Decision: yes
+Reason: Corning's sales rose 18.8% in the twelve months to September 2026 and 18.4% in the latest quarter, holding between 16% and 21% for eight quarters, all organic and now well above the 2022 peak. AI is the main driver: Optical Communications rose 44% and provided about 96% of the company's increase, and the company attributes that mainly to fiber, cable and connectors for generative AI data centers. Long-term supply agreements with non-refundable deposits, including a $1.0 billion upfront payment, an AI infrastructure partnership and higher optical capex support continued growth in the near term. The growth rests narrowly on one segment with concentrated customers and data center spending, but it is self-funded and customers are sharing the investment risk. That makes AI a main reason for substantial, likely lasting growth, though the company-wide pace is steady rather than multiplying, so the answer is yes.

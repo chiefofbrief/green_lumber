@@ -1,0 +1,4 @@
+# NRG: NRG Energy, Inc.
+
+Decision: no
+Reason: NRG's sales rose 17.5% over the last twelve months and 24.0% in the September 2026 quarter, but about half of the latest growth came from the LS Power plants bought in January 2026, and the rest, around 12%, came mainly from retail energy sales that move with power prices and weather. Little of the growth can be tied to AI: no data center power contracts are disclosed, and any effect through higher capacity prices cannot be separated from the acquisition. The data center plans, including a large Texas plant, lie mostly beyond the near term and depend on contracts and regulators. The acquired growth ends in early 2027, may be reduced by a planned plant sale, and was funded with debt and new shares. AI is not a main reason for the growth and the growth may not last, so the answer is no.

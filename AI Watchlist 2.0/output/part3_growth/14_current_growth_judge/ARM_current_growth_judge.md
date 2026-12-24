@@ -1,0 +1,4 @@
+# ARM: Arm Holdings plc American Depositary Shares
+
+Decision: no
+Reason: Arm's sales are growing at a brisk, steady pace of about 24% a year, with 27.1% in the September 2026 quarter, but growth is neither speeding up nor slowing over the longer run. AI contributes meaningfully through data center CPU designs, yet its share is not reported, and much of fiscal 2026's increase came from Japan, probably SoftBank licensing, and from higher royalty rates on phone chips, which remain the largest royalty source. AI should take a larger share in the near term through the AGI CPU, but its up to $2B potential over two years is management's estimate rather than a commitment. Growth is self-funded, but heavy dependence on SoftBank and a few other customers, lumpy licenses and the risk of competing with its own customers leave the AI-driven part less proven than the headline rate.

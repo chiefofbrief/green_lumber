@@ -1,0 +1,4 @@
+# NLST: Netlist, Inc.
+
+Decision: no
+Reason: Netlist's sales rose 168.7% over the last four quarters, but they have been flat from quarter to quarter in 2026, and in the September quarter product sales fell about 45% while new patent license revenue from Samsung filled the gap. Product growth came mostly from reselling other makers' server memory during a shortage, which the company ties to AI and data center demand, but it is AI working indirectly through memory supply and prices rather than through a product of its own. Licensing should add to growth until mid-2027 and royalties may rise with AI memory sales, but that income rests on patents and on one company. With orders placed weeks ahead, margins pointing to price-led product growth and the company itself warning that the shortage could ease, the growth may not last.

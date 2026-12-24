@@ -1,0 +1,4 @@
+# CAMT: Camtek Ltd.
+
+Decision: no
+Reason: Camtek's sales grew only 12.2% over the latest four quarters after slowing to 2.5% in March 2026, and only one quarter, September 2026 at 28.0%, shows fast growth so far. AI is probably the main source of that recent pickup, since about half of revenue comes from tools for AI chip packaging and high-bandwidth memory and news credits AI packaging for the record quarter. Near-term support is less clear: reported order visibility of over $600M through 2027 works out to about three-quarters of the September pace, the filings note limited visibility and few long-term commitments, and the long-term $1.2B target has no date. The equipment cycle has faded quickly before, even during the AI build-out, so substantial AI-led growth is not yet established as lasting.

@@ -1,0 +1,4 @@
+# SFTBY: SoftBank Group Corp.
+
+Decision: no
+Reason: SoftBank Group's sales grew 11.3% in the year to September 2026 and 13.5% in the latest quarter, a solid rather than fast pace that rests mainly on its Japanese telecom, internet and payments business. Only a small to moderate part of that growth appears to come from AI, chiefly through Arm, which is under about a tenth of sales, while its large OpenAI investment affects the value of its holdings rather than its sales. A surge in capital spending suggests a large AI infrastructure buildout that could add sales in the next two years, but there is no contracted demand to show it, and some related plans have already gone wrong. That expansion is funded by debt that doubled in a year amid rising credit risk, so AI-driven sales growth is neither visible now nor secure.

@@ -1,0 +1,4 @@
+# ALAB: Astera Labs, Inc. Common Stock
+
+Decision: yes, multiplying
+Reason: Astera's sales rose 153.7% in the September 2026 quarter and 49% from the quarter before, and the company has gone from $116M in 2023 to $1.56B over the last four quarters, with December 2026 guidance of $730M to $750M implying growth near 175%. Practically all of the growth comes from AI, since its chips, modules and switches connect accelerators, CPUs and memory inside AI servers and racks, and the new Scorpio X-Series switches serve only AI systems. Contracted visibility beyond the next quarter is thin, but design wins take up to two years to reach volume, so designs already won should support 2027. The main risk is that one or two customers supply most of the revenue, so a design change or supplier switch would show quickly, though strong free cash flow and net cash leave funding no constraint.

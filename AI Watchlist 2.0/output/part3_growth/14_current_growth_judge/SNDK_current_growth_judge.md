@@ -1,0 +1,4 @@
+# SNDK: Sandisk Corporation
+
+Decision: yes, multiplying
+Reason: Sandisk's sales nearly quadrupled over the four quarters to October 2026, to $28.97 billion, with quarterly growth near 378%, though sequential growth is slowing and year-over-year growth must fall sharply once 2026's high prices enter the comparison. AI is the main cause: Datacenter drives tied to AI infrastructure supplied about half of the latest increase and rose to 44% of sales, and the rest came from higher flash prices across the market as AI demand tightened supply. Nearly all of the growth is price rather than volume, and flash prices have collapsed before, which is the main risk. Unusually, $88.9 billion of contracted data center demand, about three times trailing sales, with floor prices, customer collateral and coverage of about half of 2027 and two-thirds of 2028 volume, supports sales staying at a multiplied level rather than falling back.

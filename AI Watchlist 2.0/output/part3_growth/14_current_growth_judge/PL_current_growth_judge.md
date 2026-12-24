@@ -1,0 +1,4 @@
+# PL: Planet Labs PBC
+
+Decision: no
+Reason: Planet's sales grew 43% over the trailing year and peaked at 58% in July 2026 before slowing to 32% in October, with $715 million of performance obligations and a new €450.8 million European contract supporting further growth. The main driver appears to be defense and intelligence demand for surveillance, which grew more than 90% in one quarter. AI contributes through analytics and AI-ready imagery that help win larger contracts, and through satellite work for Google's experimental Project Suncatcher, but no AI revenue is reported and the share cannot be measured. Growth also depends on winning large, uneven government contracts from a concentrated customer base while free cash flow is negative, so AI is not shown to be a main reason for growth that can be relied on to last.

@@ -1,0 +1,4 @@
+# SKHY: SK hynix Inc.
+
+Decision: yes, multiplying
+Reason: SK hynix's sales rose 327.9% in the September 2026 quarter to more than four times the year-earlier level, against a quarter that had already grown 39.1%, and trailing-year sales rose 220.3%. Even holding the latest quarter's level would put annual sales about 55% above the trailing year, and news reports point to rising DRAM shipments, an HBM4 ramp, long-term supply agreements and an upturn management expects to last through 2030. AI is very probably the main cause, directly through high-bandwidth memory for AI accelerators where it leads, and indirectly through AI absorbing capacity and pushing up conventional memory prices. Most of the rise came from price rather than volume and memory prices have collapsed before, so the growth rate should peak soon, but tight supply, heavy self-funded investment and long-term agreements suggest the much higher level of sales can hold for some time.

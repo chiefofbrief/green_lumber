@@ -1,0 +1,4 @@
+# MKSI: MKS Inc.
+
+Decision: yes
+Reason: MKS's sales rose 43.0% in the September 2026 quarter, all organic, and guidance implies about 44% growth in the December quarter and 33% for 2026, after years of nearly flat sales. The company attributes both its semiconductor ramp and its electronics and packaging growth to AI investment, and those markets supplied about 82% of the latest increase, though some of that serves non-AI chips and boards. A 2031 target of $9.5 billion implies roughly 13% a year beyond the current surge, resting on continued AI-driven spending on chipmaking and packaging. The main risk is the semiconductor equipment cycle, with short, cancellable orders and little backlog, but growth is self-funded and customers are spread out. AI is a main reason for substantial growth that management expects to continue, so the answer is yes.

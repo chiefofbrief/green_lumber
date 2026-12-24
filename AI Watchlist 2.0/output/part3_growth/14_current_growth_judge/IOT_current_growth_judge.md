@@ -1,0 +1,4 @@
+# IOT: Samsara Inc.
+
+Decision: no
+Reason: Samsara's sales grew 29.7% in the year to October 2026 and 30.1% in the latest quarter, holding steady after years of decline, and $1.94 billion of contracted revenue due in the next 12 months strongly supports similar growth ahead. AI is likely a meaningful part of that growth through its AI Video-Based Safety subscription, but the company does not disclose its revenue, and the rest of sales comes from telematics, tracking and maintenance subscriptions that mainly sell connectivity and operating data. Video safety also predates the recent AI wave, and the newer AI agent products show no revenue yet, so AI explains part of the high growth rather than clearly being its main driver. The growth itself looks durable, with long non-cancelable contracts, a broad customer base and rising free cash flow, but the evidence does not show AI as a main reason for it.

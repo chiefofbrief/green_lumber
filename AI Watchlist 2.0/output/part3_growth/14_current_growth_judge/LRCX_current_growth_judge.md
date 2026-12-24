@@ -1,0 +1,4 @@
+# LRCX: Lam Research Corporation
+
+Decision: yes
+Reason: Lam's sales rose 33.4% over the last four quarters and 54.4% in the September 2026 quarter, against a year-earlier quarter that had itself grown 27.7%, and trailing sales are 50% above the fiscal 2023 peak. Near-term support comes from management's outlook for more than $200 billion of industry equipment spending in 2027 and over 70% growth in advanced packaging, along with rising capex and purchase obligations, though there is no committed backlog figure. AI appears to drive much of the growth, as the 10-K credits the AI market for higher spending across memory and logic and its main customers are all major AI chip suppliers, while China mature-node spending adds a non-AI part. The spending cycle and China export rules are real risks, but volume-led growth, self-funding and a build-out now well beyond the previous peak suggest the growth can last.

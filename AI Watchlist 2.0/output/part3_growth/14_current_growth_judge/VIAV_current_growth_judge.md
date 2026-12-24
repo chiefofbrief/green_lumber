@@ -1,0 +1,4 @@
+# VIAV: Viavi Solutions Inc.
+
+Decision: yes
+Reason: Viavi's sales grew 47.4% over the four quarters to October 2026, and even without the Spirent acquisition and the extra week, organic growth was roughly 27-29%, taking sales to a new high well above the fiscal 2022 peak. AI appears to be the largest driver of that organic growth: the filing names the data center ecosystem first among the reasons for growth, as chip, transceiver and network equipment makers and hyperscalers buy Viavi's test gear for faster AI links such as 1.6T. The AI share is not measured, and defense and the acquired business also contribute, but management expects sales to rise each quarter through fiscal 2027 with rising performance obligations behind it. Test demand can fall sharply when customers pause, as it did in fiscal 2023 and 2024, so the growth is less secure beyond the next year, but AI is a main reason for substantial growth now and in the near term.

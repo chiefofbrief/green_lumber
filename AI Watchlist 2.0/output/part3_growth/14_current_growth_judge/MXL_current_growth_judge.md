@@ -1,0 +1,4 @@
+# MXL: MaxLinear, Inc.
+
+Decision: yes
+Reason: MaxLinear's sales rose 56.0% over the last four quarters and 72.4% in the September 2026 quarter, and although trailing sales are still about 40% below the 2022 peak, the latest growth comes against a quarter that had already grown 55.9%. Near-term support comes from a raised outlook of $250 million to $270 million for optical data center sales in 2026, customer orders reported to stretch into 2028, a 1.6T product ramping in 2027 and purchase obligations for 2027 more than tripling. Most of today's growth comes from AI, since optical chips for data center links drove Infrastructure's 210% rise and about 92% of the latest increase, while broadband is shrinking. Growth rests on one product line, cash flow is slightly negative and co-packaged optics is a longer-term threat, but demand ahead of supply suggests the growth can last into the near term.

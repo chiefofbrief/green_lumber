@@ -1,0 +1,4 @@
+# FLEX: Flex Ltd.
+
+Decision: no
+Reason: Flex's sales rose 24.8% in the September 2026 quarter and 17.5% over the last twelve months, helped by an easy comparison, passed-through memory costs and some acquired sales. AI probably accounts for around half of the growth, mainly through Cloud and Power Infrastructure, which supplies racks, cooling and power to AI data centers and rose 54% to provide about 52% of the quarter's increase. The near term looks strong, with a raised outlook and the EPC Power acquisition adding data center sales from the December quarter. However, Flex plans to spin off Cloud and Power Infrastructure as Axiom in early 2027, which would take most of the AI-driven growth out of the company and leave the slower manufacturing segments. Because AI's contribution to Flex's own sales is not likely to last beyond the spin-off, the answer is no.

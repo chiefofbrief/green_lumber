@@ -1,0 +1,4 @@
+# KEYS: Keysight Technologies, Inc.
+
+Decision: yes
+Reason: Keysight's sales rose 40.5% in the October 2026 quarter and 33.2% in fiscal 2026, mostly organic, and management targets about 20% growth in fiscal 2027 with a backlog up 32% to about half of annual sales. AI appears to be the largest driver, through test and measurement tools for AI networking and optical transceiver production, with the communications group supplying about 82% of recent growth and AI orders reported up 2.5-fold. Aerospace, defense, wireless and acquisitions also contribute, so AI is the main reason but not the only one. Demand exceeds supply, capex is doubling, cash flow is very strong and no customer reaches 10% of sales. The growth is cyclical in nature, since test equipment purchases can pause as in fiscal 2024, but with orders well ahead of sales it should last into the near term, so the answer is yes.

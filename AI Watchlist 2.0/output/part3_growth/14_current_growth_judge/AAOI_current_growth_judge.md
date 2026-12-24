@@ -1,0 +1,4 @@
+# AAOI: Applied Optoelectronics, Inc.
+
+Decision: yes, multiplying
+Reason: Applied Optoelectronics' sales grew 77% over the trailing year and 127.5% in the September 2026 quarter, after four flat years at $212-249 million, so trailing sales of $747 million are about three times their 2024 level. Data center transceivers, which hyperscalers use to connect AI computing, supplied about three quarters of the latest increase, and the move to 800G and 1.6T products points to a high and rising AI share. Two multi-year hyperscaler agreements worth an estimated $2.2 billion or more in minimum purchases, demand exceeding supply into mid-2027, and capex larger than sales point to sales multiplying again. The growth carries heavy risks, including negative free cash flow funded by share sales, three customers at 92% of sales and capacity delays, but the contracted demand makes it likely to last for the next few years.

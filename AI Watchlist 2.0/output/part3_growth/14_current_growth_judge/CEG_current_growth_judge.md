@@ -1,0 +1,4 @@
+# CEG: Constellation Energy Corporation
+
+Decision: no
+Reason: Constellation's sales rose 37.9% over the last twelve months, but almost all of that came from buying Calpine, and the rest of the company grew only about 4% over nine months and shrank in the latest quarter. Very little of today's growth comes from AI, because the large data center contracts with Meta, Google, Amazon and Microsoft mostly begin from mid-2027 and add new capacity mainly from 2028 on. Contracted revenue has risen to $12.12 billion, but only about 5% of annual sales falls in 2027, and some of the first contract replaces power already sold. Reported growth should drop sharply once Calpine passes its first anniversary in early 2027. AI is a longer-term driver rather than a main reason for substantial growth now or in the near term, so the answer is no.

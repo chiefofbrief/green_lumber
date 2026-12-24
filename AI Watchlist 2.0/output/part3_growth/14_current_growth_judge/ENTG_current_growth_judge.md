@@ -1,0 +1,4 @@
+# ENTG: Entegris, Inc.
+
+Decision: no
+Reason: Entegris's growth has picked up quickly, to 24.6% in the September 2026 quarter, but the last four quarters are up only 9.4% and trailing sales only match 2023 after two years of decline, so much of the pace is an easy comparison. Little of the coming growth is contracted, though holding the latest quarter's level would give about 14% growth over the next four quarters. AI probably contributes meaningfully through advanced logic, high-bandwidth memory and TSMC, but the company gives no AI figure and its consumables serve nearly all chipmaking, so a general wafer recovery is also a large part. The fastest-growing sales, to equipment customers, depend on fab construction and fell in both 2024 and 2025, so AI is not clearly a main reason and the pace may not last.

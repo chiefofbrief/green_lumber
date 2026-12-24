@@ -1,0 +1,4 @@
+# TT: Trane Technologies plc
+
+Decision: yes
+Reason: Quarterly growth has accelerated each quarter, from 5.5% in late 2025 to 17.7% in September 2026, with trailing-year growth at 10.3%, and Americas equipment supplied about 80% of the latest increase. Trane does not break out data center sales, but the concentration in large equipment, a backlog up more than 70% to $12.5 billion, two data center cooling acquisitions and AI-specific products all point to AI data center cooling as the main source of the extra growth, even though it is likely still a minority of total sales. The backlog of about half a year of sales and rising customer deposits give good near-term visibility, and strong free cash flow and low customer concentration support the business. Some of the acceleration is acquired and the data center surge depends on a building cycle that could slow, so the growth is AI-driven and likely to last for now but is growing faster rather than multiplying.

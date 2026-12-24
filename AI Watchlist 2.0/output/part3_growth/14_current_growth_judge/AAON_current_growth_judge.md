@@ -1,0 +1,4 @@
+# AAON: AAON, Inc.
+
+Decision: no
+Reason: AAON's sales rose 71.5% over the last twelve months and 84.1% in the September 2026 quarter, and guidance of 72% to 75% growth for 2026 implies a still-strong December quarter. AI drives most of it: BASX data center cooling, including liquid cooling for dense AI servers, supplied about 84% of the latest increase and is now 56% of sales. Whether the growth can last is doubtful, because the backlog has barely grown since December 2025, BASX orders over nine months ran only slightly ahead of its shipments, and one large order lifted the latest quarter. The company depends on a few data center customers, margins have fallen, and growth has been funded partly with debt. AI is clearly the main reason for today's surge, but with new orders not keeping pace, the growth may not last, so the answer is no.

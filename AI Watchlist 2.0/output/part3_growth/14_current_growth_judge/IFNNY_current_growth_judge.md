@@ -1,0 +1,4 @@
+# IFNNY: Infineon Technologies AG
+
+Decision: yes
+Reason: Infineon's sales rose 11.5% in fiscal 2026 and growth has sped up for seven straight quarters to 19.3% in September 2026, and management guides to about €20 billion in fiscal 2027, 22% above fiscal 2026, with orders exceeding expected shipments. AI looks like the largest single driver of that near-term growth: data centers are expected to bring nearly €4 billion, which would account for roughly two thirds of the guided increase, though that estimate relies on an earlier target not in the filings. Fiscal 2026 growth was more mixed, with recovery in other markets and some acquired sales alongside AI power chips. Rising capex aimed at data center power, a modest role for pricing and self-funded investment suggest the growth can last, with dependence on data center spending as the main risk.

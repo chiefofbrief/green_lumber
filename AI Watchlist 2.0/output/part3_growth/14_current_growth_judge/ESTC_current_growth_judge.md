@@ -1,0 +1,4 @@
+# ESTC: Elastic N.V.
+
+Decision: no
+Reason: Elastic's sales grew 16.5% over the twelve months to October 2026 and 17.1% in the latest quarter, a stable mid-to-high-teens pace, with contracted revenue up 24% and raised fiscal 2027 guidance supporting growth at or a little above that rate. AI is probably a real but limited part of the growth: Elastic reports no AI revenue, and the fastest-growing annual cloud contracts also reflect ordinary search, logging and security workloads moving to the cloud. Total growth has stayed in the 15% to 20% range since early 2025, which suggests AI has added to a steady business rather than lifted it, and the 10-K warns that significant AI revenue may take years. The growth is durable and self-funded, but AI is not a main reason for it, and AI retrieval faces strong competition.

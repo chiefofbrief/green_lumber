@@ -1,0 +1,4 @@
+# MPWR: Monolithic Power Systems, Inc.
+
+Decision: yes
+Reason: Monolithic Power's sales rose 40.5% over the last four quarters and 63.1% in the September 2026 quarter, above every annual rate of the last five years, though the year-earlier quarter was a soft one. Management reportedly raised its minimum for 2026 Enterprise Data growth to 130%, and rising purchase commitments, capex and power content per AI server point to more growth ahead. AI accounts for around two thirds of the latest growth, through power chips and modules for AI and server applications, while the other markets grew about 27% and show the company can grow without AI. AI sales have swung with a few server programs, as in 2025, and run through few channels, but stable margins, volume-led growth and a broad base of other markets suggest the growth can last.

@@ -1,0 +1,4 @@
+# AXTI: AXT, Inc.
+
+Decision: yes, multiplying
+Reason: AXT's sales rose about 163% in each of the last two quarters, and the September 2026 quarter alone exceeded four fifths of all 2025 sales, so the business is multiplying rather than recovering from the 2025 export-permit disruption. Most of the growth comes from AI: substrates supplied over 90% of the nine-month increase, driven mainly by indium phosphide for the optical links in AI data centers, with Coherent and Lumentum prepaying to secure supply. Remaining obligations of 293.5M are about 1.7 times trailing sales, 196.4M of it due in 2027, and industrywide shortages and the move to 800G and 1.6T links point to further growth. The main risks are Chinese export permits, since all production is in China, and prices easing as industry capacity grows, but contracted demand and prepayments support the growth lasting.

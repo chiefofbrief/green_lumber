@@ -1,0 +1,4 @@
+# NBIS: Nebius Group N.V.
+
+Decision: yes, multiplying
+Reason: Nebius's sales grew 536% over the last twelve months and 571% in the latest quarter, with quarterly sales rising from $228 million to $981 million in three quarters, and management targets $12 billion to $13 billion in 2027, about four times 2026. Essentially all of the growth comes from supplying AI, by renting GPU clusters and AI software to companies that train and run models. Committed demand is very large, with remaining obligations near ten times trailing sales before multibillion-dollar Meta and Microsoft capacity agreements, and GPUs remain short against demand. The growth depends heavily on outside funding, with free cash flow of minus $12.4 billion and rising debt, and on a few large customers, but long contracts with those customers make the near-term multiplication of sales likely to last.

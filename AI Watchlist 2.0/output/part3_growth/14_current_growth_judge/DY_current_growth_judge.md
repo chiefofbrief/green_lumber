@@ -1,0 +1,4 @@
+# DY: Dycom Industries, Inc.
+
+Decision: no
+Reason: Dycom's sales grew 41.6% in the October 2026 quarter and 44.7% over the trailing year, but about three quarters of the latest increase came from the acquired Power Solutions data center business, while the original Communications business grew only 11% and is slowing. AI drives the acquired growth, but that boost ends early in 2027, after which reported growth should fall toward the organic rate, and backlog due within twelve months is below trailing sales. Contracted long-haul fiber and data center connection work could lift Communications from fiscal 2028, but it would be offset partly by declining fiber-to-the-home work and telecom spending cuts. With the AI growth mostly bought with debt and organic growth only moderate, substantial AI-driven growth that can last is not established.

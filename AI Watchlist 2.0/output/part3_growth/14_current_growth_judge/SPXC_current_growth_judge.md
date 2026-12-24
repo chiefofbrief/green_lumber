@@ -1,0 +1,4 @@
+# SPXC: SPX Technologies, Inc.
+
+Decision: yes
+Reason: SPX's sales grew 20.2% over the trailing year and 20.5% in the September 2026 quarter, with the cooling and air movement line up 43% and supplying most of the added sales, though part of that growth was acquired. AI-related data center demand is probably the main source of organic cooling growth: cooling growth jumped from 6% in 2025 to 43%, HVAC backlog rose about 69% even excluding acquisitions, large data center projects brought down payments for 2026 and 2027, and new plants are being built for these products. The company gives no data center sales figure, and heating, ventilation and Detection and Measurement have little to do with AI, so AI supplies a substantial part of growth rather than all of it. Acquired growth funded by debt will fade, but the organically rising data center backlog makes AI a main reason for growth that should continue over the next year or two.

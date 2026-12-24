@@ -1,0 +1,4 @@
+# LSCC: Lattice Semiconductor Corporation
+
+Decision: yes
+Reason: Lattice's sales rose 63.4% over the last four quarters, and in the October 2026 quarter the original FPGA business grew 89% organically before the AMI acquisition added more, putting trailing sales about 10% above the 2023 peak. Management targets at least 60% growth in 2027, and demand is pressing on supply, though little is contracted. AI appears to be a main reason: the fastest growth, 132% in Compute and Communications, comes from data center servers including AI-specific ones, where its chips handle control and security and their count per server is rising, while the industrial recovery is mostly destocking ending. The company has a record of sharp swings and now leans more on server spending and debt after AMI, but rising content per AI server and stable margins suggest the growth can last for some time.

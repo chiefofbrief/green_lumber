@@ -1,0 +1,4 @@
+# SMTC: Semtech Corporation
+
+Decision: yes
+Reason: Semtech's sales rose 29.6% over the trailing year and 58.4% in the October 2026 quarter, with each quarterly step larger than the last and the latest rate far above anything in the last five years. Management reportedly targets more than $1B of data center revenue in fiscal 2028, more than double, with record bookings, hyperscaler design wins and an expanded capacity agreement with Tower, though firm commitments are thin. AI supplies most of the growth, with data center revenue for AI networks up 158% and accounting for about 57% of the latest increase, while protection, sensing and IoT also grew about 30%. Rising customer concentration and China exposure are risks, but mix-led margin gains, self-funded growth and a broad base outside AI suggest the growth can last.

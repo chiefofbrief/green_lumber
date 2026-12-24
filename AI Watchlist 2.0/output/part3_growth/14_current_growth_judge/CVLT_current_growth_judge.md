@@ -1,0 +1,4 @@
+# CVLT: Commvault Systems, Inc.
+
+Decision: no
+Reason: Commvault's sales grew 14.3% over the trailing year and 13.1% in the September 2026 quarter, slowing from about 19% and with quarterly sales flat for four quarters, while contracted revenue offers cover but no pickup. AI contributes little that can be seen: Commvault reports no AI revenue, and growth comes mainly from moving backup and recovery to cloud services and spending on cyber recovery, trends that lifted growth well before its AI products. Its AI-protection products such as AgentRecover were launched mostly after the latest quarter began, so they have had almost no effect on sales. With SaaS growth fading from 74% to 33% and the shift from perpetual licences nearly complete, the growth is slowing and AI is not a main reason for it.

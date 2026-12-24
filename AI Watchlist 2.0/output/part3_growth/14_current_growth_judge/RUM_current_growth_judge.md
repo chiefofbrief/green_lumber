@@ -1,0 +1,4 @@
+# RUM: Rumble Inc.
+
+Decision: no
+Reason: Rumble's sales jumped 290% in the September 2026 quarter, but about 95% of the increase came from Quake AI, the GPU cloud business acquired from Northern Data in June 2026, while the original video business grew 15%, helped by Tether's advertising commitment. The acquired growth is AI, and new GPU contracts with Together AI and a US cloud customer could add organic AI growth, but their values are not disclosed and the existing GPU fleet was only about 85% used. The acquisition lift fades from mid-2027. Whether new growth can be delivered is doubtful: free cash flow is deeply negative, the Maysville build needs substantial new debt or equity as financing gets harder, five customers made up 68% of sales, and management has limited experience running this business.

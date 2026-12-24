@@ -1,0 +1,4 @@
+# PRYMY: Prysmian S.p.A.
+
+Decision: no
+Reason: Prysmian's sales grew 27.1% in the September 2026 quarter and 17.1% over the trailing year, after slowing to 5.5% at the end of 2025, and much of the recent rise appears organic. The share of that growth coming from AI cannot be measured, since the inputs give no data center sales or business breakdown, and it is probably a minority next to grid, transmission, construction and possibly higher metal prices passed through to customers. The inputs give no backlog or guidance figures, so how much near-term growth is committed is not established, although a multiyear transmission backlog supports the Projects business. Because AI does not appear to be a main reason for the growth and part of it may be metal prices that could fade, the growth does not meet the bar.

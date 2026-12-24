@@ -1,0 +1,4 @@
+# GOOGL: Alphabet Inc.
+
+Decision: yes
+Reason: Alphabet's sales growth has accelerated for seven quarters to 24.7% in September 2026, a substantial rate for a company with $471 billion of sales, and Google Cloud, growing 103%, supplied about 62% of the latest increase. Alphabet does not split out AI revenue, but Cloud's jump from 36% to 103% growth, driven by AI infrastructure, platform services, TPU sales and contracts such as Anthropic's, makes AI the main source of the growth, with a smaller and less certain contribution from AI in Search. Remaining performance obligations of $567.7 billion, mostly Cloud and over half due within two years, point to the growth continuing in the near term. It is growing faster rather than multiplying at the company level, and it carries risks from slowing advertising, negative recent free cash flow and a backlog concentrated in AI companies Alphabet itself supports, but large net cash and signed contracts make it likely to last.

@@ -1,0 +1,4 @@
+# BIP: Brookfield Infrastructure Partners L.P.
+
+Decision: no
+Reason: Brookfield Infrastructure's sales grew 15.3% over the trailing year, but growth slowed to 9.7% in the September 2026 quarter, and much of the past year's gain appears to have been bought through large acquisitions. AI supplies a small but fast-growing part of the growth through data centers, about 200 MW of critical load inside a $25.6 billion business of utilities, railways, toll roads, ports, pipelines and towers, and data center sales are not disclosed. Data center investment and power demand should add more in the near term, but their size cannot be judged from the inputs. With growth tracking acquisition timing, negative free cash flow and asset sales that reduce revenue, AI is not a main reason the company's sales are growing.

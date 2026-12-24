@@ -1,0 +1,4 @@
+# FIX: Comfort Systems USA, Inc.
+
+Decision: yes
+Reason: Comfort Systems' sales grew 53.7% in the September 2026 quarter and 50.7% over the trailing year, mostly organically, and growth has held above 50% for three quarters against stronger comparisons. Nearly all of the increase came from new construction, and technology customers, chiefly data centers, were 59% of revenue and a still larger share of growth, so AI data center building is a main reason even though the filings do not separate AI from other technology work. A record backlog of $17.81B, up 90%, with 65% to 75% due within a year, points to strong growth through 2027, and the company is adding capacity and has $1.78B of net cash. The growth looks able to last over that horizon, though visibility beyond a year is limited, labor is the main constraint, and the company is increasingly dependent on continued data center construction.

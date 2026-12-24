@@ -1,0 +1,4 @@
+# ECG: Everus Construction Group, Inc.
+
+Decision: yes
+Reason: Everus's sales grew 40.3% in the September 2026 quarter and 33.5% over the trailing year, with 25% to 33% organic growth before recent acquisitions added to the latest two quarters. The Electrical and Mechanical segment, which installs systems in data centers that the 10-Q ties to hyperscalers' AI investments, supplied about 93% of the increase, so AI appears to drive most of the growth, though the data center share is not disclosed. Backlog rose 86% to $5.48B, about 61% excluding acquisitions, with $4.43B due within a year, and guidance was raised, so substantial growth is contracted for the next year. The growth looks able to last over that horizon, but it rests on a narrow base, with one customer at 17.9% of sales and mostly short contracts that must be constantly refilled, so a pause in hyperscaler building would show quickly.

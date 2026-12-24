@@ -1,0 +1,4 @@
+# PANW: Palo Alto Networks, Inc.
+
+Decision: no
+Reason: Palo Alto Networks' sales grew 30.3% in the year to October 2026 and 39.2% in the latest quarter, but most of the jump came from buying CyberArk and Chronosphere, and growth without them was roughly 20% at best. That acquired lift will fall out of the comparison from about February 2027, so the near-term rate should drop back toward the organic pace even with a large contracted backlog. AI is a real but unmeasured part of the growth: AI security products such as Prisma AIRS sit inside a segment made up mainly of firewalls and conventional security, and the acquired identity revenue is largely conventional too. AI may help indirectly and could become a bigger share over the next year or two, but it is not yet shown to be a main reason sales are growing substantially.

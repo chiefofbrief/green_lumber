@@ -1,0 +1,4 @@
+# STX: Seagate Technology Holdings plc
+
+Decision: yes
+Reason: Seagate's sales grew 44.4% over the trailing year and 61% in the October 2026 quarter, all organically and against a solid comparison, with trailing sales now about 18% above the previous fiscal 2022 peak. The growth is led by nearline drives for cloud customers storing the data AI uses and generates; AI is an estimated 18% of hard-drive exabyte demand in 2026 rising to 43% by 2028, so it is probably a larger share of growth than of volume, and its added demand helps cause the shortage lifting drive prices. News reports that 2027 capacity is sold out and that management expects 2027 growth to outpace 2026, though the longer reservations are less binding than firm orders. Much of the growth is price, and the slumps of fiscal 2023 and 2024 show how sharply that can reverse, but with AI's share of demand rising, AI is a main reason for growth that looks likely to last through 2027.

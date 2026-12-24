@@ -1,0 +1,4 @@
+# HPE: Hewlett Packard Enterprise Company
+
+Decision: no
+Reason: HPE's sales grew 36% in fiscal 2026 and 50% in the October 2026 quarter, but much of the full-year growth came from acquiring Juniper, and the latest organic acceleration came almost entirely from servers, where the filing attributes growth primarily to higher prices from passed-on memory and drive costs. HPE does not break out AI system revenue, most of its servers appear to be general-purpose, and AI's role in the price rises is indirect through the component shortage rather than demand for HPE's AI products. AI-linked networking grew only about 12% once Juniper was in both periods, though a $6.8 billion AI backlog and the Vultr order point to AI counting for more in fiscal 2027. With price-driven growth that could reverse if component costs fall and harder comparisons ahead, AI is not shown to be a main reason for growth that can last.

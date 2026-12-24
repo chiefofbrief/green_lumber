@@ -1,0 +1,4 @@
+# TSEM: Tower Semiconductor Ltd.
+
+Decision: yes
+Reason: Tower's sales grew 21.6% over the four quarters to September 2026 and have accelerated for five straight quarters to 33.0%, with prepaid silicon photonics capacity reservations through 2028 and a raised 2028 target of $3.6B, implying about 32% a year. AI appears to drive most of the growth, since the company credits its record quarter to silicon photonics for AI infrastructure and that business roughly doubled in 2025, accounting for nearly all of that year's increase. The growth looks durable for a foundry, backed by committed reservations, fully used capacity, $1.32B of net cash and capex aimed at the AI processes. It is a strong acceleration rather than a multiplying of sales, and the risks are dependence on AI data center spending through a few optical suppliers, heavy new fixed costs, equipment installation delays in Israel and larger foundries entering silicon photonics.

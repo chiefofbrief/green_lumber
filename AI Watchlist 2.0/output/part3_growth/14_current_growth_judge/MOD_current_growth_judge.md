@@ -1,0 +1,4 @@
+# MOD: Modexus Solutions, Inc.
+
+Decision: yes
+Reason: Trailing-year sales rose 35.1%, up from 8.1% a year earlier, and the company guides to about 52.5% growth in fiscal 2027 and 40% to 55% a year over three years. Data center cooling, which the 10-K attributes to AI and high-performance computing, produced about 84% of the latest quarter's increase and 78% of fiscal 2026's, so AI infrastructure is clearly the main driver. A long-term capacity agreement worth more than $4 billion over 2027 to 2029, a $165 million deposit and doubled capex give the growth unusual visibility, and demand is running ahead of supply. The growth is real but not yet multiplying at the company level, and it is getting harder to fund: margins are falling, free cash flow is negative, net debt has nearly doubled and customer concentration is rising. Those strains, and the pending sale to Samsung, temper but do not overturn a lasting AI-driven growth case.

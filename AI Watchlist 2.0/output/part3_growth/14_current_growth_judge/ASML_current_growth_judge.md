@@ -1,0 +1,4 @@
+# ASML: ASML Holding N.V.
+
+Decision: yes
+Reason: ASML's quarterly sales growth has risen for four quarters running to 55.2% in September 2026, partly on an easy comparison, with 22.5% growth over the latest four quarters and a raised 2026 outlook. The company says the stronger outlook is mainly due to advanced logic and DRAM customers expanding capacity to meet AI demand, and EUV, the product line most tied to AI chips, supplied about three quarters of 2025 growth, so AI accounts for most of the current increase. Visibility is unusually strong, with 46.5B EUR of remaining obligations, customer deposits for production slots, demand expected to exceed supply through 2028 and about 30% more EUV capacity planned for 2027. The growth is self-funded and protected by ASML's sole-supplier position in EUV, though it depends on a few chipmakers whose spending has paused before.

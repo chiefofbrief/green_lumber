@@ -1,0 +1,4 @@
+# SBGSY: Schneider Electric S.E.
+
+Decision: no
+Reason: Trailing-year sales grew 8.0%, almost the same as a year earlier, and only the first half of 2026 reached 12.0% after three years of 5% to 6% annual growth. Data center demand, including AI, appears to be behind the recent pickup and the raised 2026 targets, but its share cannot be measured, and an illustrative estimate puts it at roughly 5 to 7 points of growth that includes ordinary cloud and enterprise data centers. Most of the company serves buildings, grids, homes and factories, where growth has little link to AI. The business is well funded and management expects strong AI infrastructure demand through 2028, but on the evidence this is moderate growth with one faster half-year, not substantial AI-driven growth, and without data centers it would likely fall back toward 5% to 6%.

@@ -1,0 +1,4 @@
+# ZETA: Zeta Global Holdings Corp.
+
+Decision: yes
+Reason: Zeta's sales rose 46.1% in the September 2026 quarter and 41.0% over the trailing year, though about a third of that was acquired, leaving organic growth of roughly 30%, and management targets 23% a year through 2028. AI is built into everything Zeta sells, using machine learning on its consumer data to target marketing, and client AI usage up 371% alongside net revenue retention rising to 128% suggests AI is helping customers spend more. The AI share cannot be measured, and some of the boost from acquisitions and political advertising will fade in 2027. With organic growth of about 30%, strong free cash flow and a 23% target, the growth can plausibly last, despite heavy share dilution and customer concentration, but it is not multiplying.

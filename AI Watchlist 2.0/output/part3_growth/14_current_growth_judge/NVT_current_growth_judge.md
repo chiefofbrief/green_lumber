@@ -1,0 +1,4 @@
+# NVT: nVent Electric plc
+
+Decision: yes
+Reason: nVent's sales grew 43.7% in the September 2026 quarter, about 44% organically, and 48.0% over the trailing year, after acquired growth from the Electrical Products Group ended. The Enclosures segment, which sells liquid cooling, racks and power distribution and which the 10-K ties to AI-driven data center demand, supplied about 83% of the increase, so AI appears to be the main driver even though the data center share is not reported. Near-term growth is supported by the Maverick Power purchase, new liquid cooling and electrical room plants opening in 2027, and a raised outlook, all of which lean further toward data centers. The growth looks able to last, though backlog covers only about half a year of sales, sequential growth was only about 3%, customer concentration is rising, and the Maverick deal adds debt and a boost that ends after a year.

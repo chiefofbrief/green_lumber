@@ -1,0 +1,4 @@
+# SMERY: Siemens Energy AG
+
+Decision: no
+Reason: Sales are growing at a solid double-digit pace, 13.2% in fiscal 2026 and 23.0% in the latest quarter, with an underlying rate of about 15% and a backlog of roughly three years of sales that makes the growth likely to last. AI contributes through data center demand for gas turbines and grid equipment, which the company itself named, but the inputs give no figure for data center orders or sales. Because turbines and transformers ship a year or more after ordering, today's sales mostly reflect earlier orders driven by grid expansion, renewable connections, plant replacement and general electricity demand. AI's share should rise as newer data center orders are delivered, but on the evidence it is one contributor among several rather than a main reason for the growth, and part of the gain also comes from higher prices on scarce equipment.

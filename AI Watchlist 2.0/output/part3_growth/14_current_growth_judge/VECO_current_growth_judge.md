@@ -1,0 +1,4 @@
+# VECO: Veeco Instruments Inc.
+
+Decision: no
+Reason: Veeco's sales grew only 6.6% over the four quarters to September 2026, and TTM sales are just 1% above 2024, although growth picked up to 26.2% in the latest quarter against easy year-earlier comparisons. AI-linked lines supplied most of that quarter's increase, with Compound Semiconductor tools for optical lasers and Data Storage tools for AI data centers adding about $39M of the $43M, but both are small and Data Storage is partly rebounding from a 60% fall. Long-dated orders have surged, from $39M to $426M of multi-year obligations, and management expects growth to accelerate in 2027, yet the inputs do not show how much of those orders is AI. With orders that can be cancelled, a concentrated customer base, small and uneven growth lines, a falling gross margin and a pending merger, substantial AI-driven growth that lasts is not yet established.

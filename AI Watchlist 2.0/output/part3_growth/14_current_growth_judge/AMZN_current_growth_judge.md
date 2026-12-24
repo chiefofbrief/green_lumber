@@ -1,0 +1,4 @@
+# AMZN: Amazon.com, Inc.
+
+Decision: yes
+Reason: Amazon's sales grew 15.4% in the year to September 2026, a clear step up from 9% to 12% a year from 2022 to 2025, on a base of nearly $800 billion. AI is probably the largest single driver of that speed-up: AWS growth nearly doubled from 20% in 2025 to 39% in the latest quarter as large AI compute contracts were signed, and AWS supplied about 60% of the quarter's increase. Contracted commitments, mostly for AWS, jumped from about $244 billion to $578 billion, including large expansions by OpenAI and Anthropic, and capex has more than doubled to serve them. The growth looks durable over the next two years, though it is now funded largely by debt, with negative free cash flow, and leans on a few AI developers whose ability to pay depends on their own fundraising.

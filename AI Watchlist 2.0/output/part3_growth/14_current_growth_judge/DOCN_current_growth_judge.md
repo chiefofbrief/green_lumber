@@ -1,0 +1,4 @@
+# DOCN: DigitalOcean Holdings, Inc.
+
+Decision: yes
+Reason: DigitalOcean's sales growth has accelerated for five straight quarters to 39.9% in September 2026, contracted obligations jumped from $134 million to $800 million in nine months, and management guides to at least 60% growth in 2027. AI is the main source of the growth and the reason it is accelerating, with run-rate revenue from AI customers nearly quadrupling to $376 million and supplying about three-quarters of the increase, though that measure includes some core cloud spending by those customers. The growth looks likely to continue into 2027 given the new commitments and capacity being added. It is less secure than it looks, as gross margin fell from 60% to 50%, the top 25 customers rose to 27% of sales, many of them young AI companies, and debt and new shares are funding the build, so it is growing much faster rather than clearly multiplying.

@@ -1,0 +1,4 @@
+# FORM: FormFactor, Inc.
+
+Decision: yes
+Reason: FormFactor's sales rose 29.1% over the last four quarters and 38.4% in the September 2026 quarter to a record $280.55M, the fastest growth in its recent history and off a record 2025 base rather than a depressed one. Near-term growth is supported by a new Texas site ramping through 2027 toward about $400 million of annual probe card capacity, since current plants are near full, though backlog is thin. AI appears to be the main driver, through probe cards for high-bandwidth memory, AI and server processors and networking chips, with SK hynix and TSMC as large customers, while DDR5 and general server demand contribute a part. Strong free cash flow, rising net cash and a capacity build aimed at AI testing suggest the growth can last, with customer concentration and dependence on design ramps as the main risks.

@@ -1,0 +1,4 @@
+# BHE: Benchmark Electronics, Inc.
+
+Decision: no
+Reason: Benchmark's sales rose 19.1% in the September 2026 quarter and 12.9% over the last twelve months, but much of this is recovery from declines in 2023 and 2024, and twelve-month sales are only about 2% above 2022. AI's share is not disclosed: it reaches the company indirectly through semiconductor capital equipment, which also serves non-AI chips, and through private AI computing systems that management names without giving revenue. About 59% of sales come from industrial, medical and defense markets not mainly driven by AI. Rising capex and inventory point to further growth, but there is no backlog, the ten largest customers make up half of sales, and chip equipment spending is cyclical. The growth is moderate, AI is not shown to be its main reason, and its durability is uncertain, so the answer is no.

@@ -1,0 +1,4 @@
+# MDU: MDU Resources Group, Inc.
+
+Decision: no
+Reason: MDU's sales fell 0.7% in the latest four quarters, and although the June and September quarters grew 6.9% and 10.4%, those are the smaller seasonal quarters of a slow-growing utility group. AI explains a large part of what growth there is, since electric commercial sales tied to Applied Digital's Ellendale data center supplied roughly half of the company's third-quarter increase, but that is about $17 million in a $1.86 billion business. Near-term growth ahead is modest, with 1% to 2% customer growth, a rate base compounding near 8.7% and pipeline project revenue probably arriving after the next two years. The AI gain rests on one customer whose contribution stops once its site reaches full capacity, so the growth is neither substantial nor clearly lasting.

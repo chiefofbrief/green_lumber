@@ -1,0 +1,4 @@
+# MYRG: MYR Group Inc.
+
+Decision: yes
+Reason: MYR Group's sales grew 22.8% over the trailing year and 32.5% in the September 2026 quarter, with about 20% organic growth through June before the Valley acquisition added to the latest quarter. The Commercial & Industrial segment, where data centers are the leading contract type and where news attributes growth to surging data center construction, supplied about three quarters of the increase, so AI data centers are the likeliest main driver, though the sources do not measure the share. Backlog rose 38% to $3.68B, mostly in Commercial & Industrial, and utility backlog also grew, pointing to continued growth over the next year. The growth looks able to last on a broad customer base and self-funded organic growth, though it depends on data center construction and the company's sales have been uneven in the past.

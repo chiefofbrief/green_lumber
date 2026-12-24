@@ -1,0 +1,4 @@
+# CLS: Celestica Inc.
+
+Decision: yes, multiplying
+Reason: Celestica's sales rose 82.5% in the September 2026 quarter and 61.6% over the last twelve months, accelerating for seven straight quarters, all of it organic. AI accounts for the large majority of the increase, through AI servers, racks and switches for hyperscalers, with the data center segment up 102% and Compute and Storage up 242% on AI volumes. Management guides to about $21 billion in 2026 and $40 billion in 2027 on awarded programs, roughly tripling 2025 sales in two years, and capex has quadrupled to build the capacity. The main risks are heavy dependence on three customers that make up 66% of sales, programs that are awarded but not take-or-pay, and thinner margins and cash flow now supported by a share sale. Even so, AI is transforming the company's scale rather than just speeding its growth, so the answer is yes, multiplying.

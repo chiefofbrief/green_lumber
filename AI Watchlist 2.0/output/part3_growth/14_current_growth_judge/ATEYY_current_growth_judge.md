@@ -1,0 +1,4 @@
+# ATEYY: Advantest Corporation
+
+Decision: yes
+Reason: Advantest's sales are growing very fast, up 49.0% over the latest four quarters and 78.4% in September 2026 against a strong prior-year quarter, and trailing sales are about three times the level of the year to March 2024. AI is probably the main driver, through testers for AI processors and the high-bandwidth memory paired with them, and the timing fits, though the inputs do not measure AI sales and part of the latest jump may come from about 185B JPY of recent acquisitions. Near-term evidence is thin, with no orders, backlog or guidance in the inputs, only news of rising estimates driven by AI chip testing and memory expansion. Strong free cash flow and net cash fund the growth, but tester demand is cyclical and likely concentrated in a few AI chip and memory makers, so it could drop once enough capacity is in place.

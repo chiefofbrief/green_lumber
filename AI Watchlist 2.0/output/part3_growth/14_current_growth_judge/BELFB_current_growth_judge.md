@@ -1,0 +1,4 @@
+# BELFB: Bel Fuse Inc.
+
+Decision: no
+Reason: Bel Fuse's sales rose 21.0% in the twelve months to September 2026 and 23.2% in the latest quarter, now mostly organic, and a backlog up 54.9% to about 87% of annual sales points to faster growth into 2027. How much of this is AI is not reported: no filing names an AI product, customer or revenue figure, and the link rests on the inference that data center power supplies sit behind part of the Data Solutions growth and orders. About half of sales come from aerospace and defense, which is growing on non-AI demand. The company's history is cyclical, with sales falling in 2023 and 2024, and the filings warn that orders can be cancelled and that customers double order when lead times are long. The growth is real but AI is not shown to be a main reason for it, so the answer is no.

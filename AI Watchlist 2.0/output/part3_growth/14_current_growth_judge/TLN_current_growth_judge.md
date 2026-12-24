@@ -1,0 +1,4 @@
+# TLN: Talen Energy Corporation
+
+Decision: no
+Reason: Talen's sales rose 70.3% over the last twelve months, but most of that came from buying gas-fired plants and from higher capacity and power prices, with hedge accounting making the quarterly figures volatile. Little of today's growth is directly from AI: the AWS nuclear contract delivered only about 240 MW in 2026, and much of that power was already being sold on the market. AI may lift sales indirectly through higher PJM capacity prices, but that share cannot be measured, and the AWS contract becomes a large driver only toward 2032. The acquired growth fades by mid-2027 and was funded with debt that is now more than twice annual sales, limiting further purchases. AI is not a main reason for the current growth, which may not last at this pace, so the answer is no.

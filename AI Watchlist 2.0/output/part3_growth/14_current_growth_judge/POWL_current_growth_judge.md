@@ -1,0 +1,4 @@
+# POWL: Powell Industries, Inc.
+
+Decision: yes
+Reason: Powell's sales grew 13.8% in fiscal 2026, but growth sped up to 33.1% in the September quarter, and a backlog of $2.7B, up 96% and about twice annual sales, after bookings rose 124%, points to substantial growth ahead. The commercial and industrial market, which the 10-K says is driven mainly by data centers, supplied about three quarters of the year's increase and about 80% of the latest quarter's, and data center projects were the largest share of new orders, so AI is a main reason for the growth. Management says the backlog supports revenue through fiscal 2028, net cash is $858M and capacity is being expanded, so the growth looks able to last. The risks are that only one quarter of fast growth has shown up so far, oil, gas and utility projects make up much of the backlog, and pricing could weaken as equipment becomes easier to obtain.

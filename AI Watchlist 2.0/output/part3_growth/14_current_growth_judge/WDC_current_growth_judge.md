@@ -1,0 +1,4 @@
+# WDC: Western Digital Corporation
+
+Decision: yes
+Reason: Western Digital's sales grew 43% over the trailing year and 55.5% in the October 2026 quarter, all organically and against a solid comparison, with Cloud supplying about 87% of the added revenue. The 10-Q ties the rise in exabytes shipped to cloud expansion and AI storage demand, so AI supplies a substantial part of the growth, though not clearly most of it, and its added demand keeps supply tight and supports prices across the business. Long-term agreements reported to run into 2029, lengthening lead times, unchanged customer spending plans and growing neocloud and sovereign AI demand point to growth continuing in the near term. Price supplies slightly more than half of the growth and the business is cyclical, so growth would slow if prices stopped rising, but AI is a main reason for growth that looks likely to last over the next year or two.

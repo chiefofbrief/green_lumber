@@ -1,0 +1,4 @@
+# SITM: SiTime Corporation
+
+Decision: yes, multiplying
+Reason: SiTime's sales rose 257.4% in the September 2026 quarter including the acquired Renesas timing business, and about 154% organically, after 61.2% growth in 2025, leaving trailing sales about 2.4 times the 2022 peak. The acquisition will add roughly $86M a quarter to comparisons for three more quarters, management reportedly raised its outlook, and demand appears to exceed supply, with wafer shortages expected through 2027. AI is probably the main source of organic growth, through timing parts for AI switches, network cards, accelerators and optical modules, as the 10-K credited 2025 growth primarily to AI and data center demand. Growth leans on richer mix in AI hardware, organic comparisons get much harder in 2027 and the deal added debt, but the step-change in its sales from AI data center demand looks able to hold.

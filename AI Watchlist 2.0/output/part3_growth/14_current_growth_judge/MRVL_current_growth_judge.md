@@ -1,0 +1,4 @@
+# MRVL: Marvell Technology, Inc.
+
+Decision: yes
+Reason: Marvell's sales rose 35.1% over the last four quarters and 52.1% in the October 2026 quarter, against a quarter that had already grown 36.8%, and the company is supply constrained. Purchase commitments jumped from $2.7 billion to $12.1 billion in nine months, and management reportedly targets about $20 billion of sales in fiscal 2028, roughly double the trailing level, though it is unclear whether that includes the pending Lumentum deal. AI drives nearly all of the growth, as data center sales from custom chips, electro-optics, switching and storage for AI added more than the whole latest increase while communications fell. Dependence on a few cloud customers is high and rising, and the large commitments would weigh if a design were lost, but the depth of AI demand and stable margins suggest the growth can last.

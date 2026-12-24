@@ -1,0 +1,4 @@
+# NET: Cloudflare, Inc.
+
+Decision: yes
+Reason: Cloudflare's sales growth has accelerated to 39.2% in the September 2026 quarter, its fastest in nearly four years and at four times the 2021 sales base, with contracted obligations covering about a year of sales. AI looks like a leading cause of that acceleration, through AI companies building on its platform, GPU inference and security for AI use and crawlers, though no AI revenue is disclosed. The new $8.6 billion, seven-year agreement with a major AI company, worth about 45% of trailing sales a year if spread evenly, should raise the AI share sharply in the near term. The growth is self-funded and broad today, though falling gross margins, component shortages and future dependence on one AI customer are risks, and with the contract's ramp unknown, sales are growing faster rather than clearly multiplying.

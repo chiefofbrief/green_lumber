@@ -1,0 +1,4 @@
+# EME: EMCOR Group, Inc.
+
+Decision: yes
+Reason: EMCOR's sales grew 28.8% in the September 2026 quarter and 22.2% over the trailing year, its fastest pace in at least five years, and most of the 2026 growth appears to be organic. Data center construction, driven by cloud and AI, is the largest source of growth, with data center work about 47% of contracted work and probably more than half of the sales increase, though the filings do not separate AI from other data center demand. Remaining performance obligations rose 47% to a record $18.57B, with $14.36B due within a year, up 33%, and the raised outlook and recent acquisitions point to continued strong growth. The growth looks able to last over the next year or two because it is self-funded and contracted, though it depends increasingly on data center construction and partly on further acquisitions.

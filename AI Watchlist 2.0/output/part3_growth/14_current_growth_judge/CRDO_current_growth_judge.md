@@ -1,0 +1,4 @@
+# CRDO: Credo Technology Group Holding Ltd
+
+Decision: yes, multiplying
+Reason: Credo's sales tripled to $1.34B in fiscal 2026 and rose 134.0% over the last four quarters, with dollar gains steady at about $270M a year per quarter and sequential growth picking up. Management expects about 85% growth in fiscal 2027, part of it acquired through DustPhotonics, backed by inventory built for unfulfilled backlog and capacity reserved with suppliers. Nearly all of the growth is AI, from active electrical cables and optical products connecting servers in AI data centers for hyperscalers and AI cloud companies. Heavy dependence on one AI customer, about half of revenue, and a slipping gross margin are real risks, but the breadth of AI connectivity demand and strong free cash flow suggest the growth can last.

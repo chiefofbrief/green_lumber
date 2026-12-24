@@ -1,0 +1,4 @@
+# CMI: Cummins Inc.
+
+Decision: no
+Reason: Cummins' sales rose 6.7% over the last twelve months and 13.5% in the September 2026 quarter, helped by an easy comparison after falling sales in 2025. Most of the latest growth came from a cyclical recovery in heavy and medium-duty trucks, which may also include buying ahead of 2027 emissions rules. AI contributes through generators for data centers, but power generation is about 24% of sales and supplied only about 20% of the latest quarter's growth and under half of this year's, and some of it serves non-data-center customers. Data center demand looks strong and supply-constrained, but that alone is not enough to make overall sales grow substantially. AI is a contributor rather than a main reason for growth that is mostly cyclical, so the answer is no.

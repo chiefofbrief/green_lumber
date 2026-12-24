@@ -1,0 +1,4 @@
+# Q: Qnity Electronics, Inc.
+
+Decision: yes
+Reason: Qnity's sales rose 17.7% over the trailing year and 21.9% in the September 2026 quarter, more than twice the pace of 2024 and 2025, against a year-earlier quarter that had itself grown 11.1% and with trailing sales about 16% above 2022. Contracted demand is thin, but management reportedly raised its 2026 outlook, capex is rising and its materials are qualified into customers' leading-edge, memory and packaging processes. AI is the main reason growth sped up, since the company credits AI technology ramps for Interconnect Solutions' 30% growth and AI applications for Semiconductor Technologies' 15%, which together suggest AI supplies more than half of current growth. As a consumables supplier with broad, long-standing customers and self-funded investment, its growth looks able to last, though it still follows chip production through the cycle.

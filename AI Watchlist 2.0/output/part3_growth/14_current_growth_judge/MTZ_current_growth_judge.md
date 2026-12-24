@@ -1,0 +1,4 @@
+# MTZ: MasTec, Inc.
+
+Decision: no
+Reason: MasTec's sales grew 25.7% over the trailing year and 29.9% in the September 2026 quarter, with part of the latest speed-up acquired, and an 18-month backlog up 46%, about 30% organically, points to strong growth through 2027. AI data centers contribute a meaningful and rising share through electrical, grid, fiber and site work, but the growth is probably still less than half AI, since much of it comes from utility grid hardening, wind, solar and battery projects, civil infrastructure and gas pipelines. The company gives no data center share of sales, and its data center fiber business in Communications shrank in the latest quarter. Because AI is not yet a main reason for the growth, and acquisitions on this scale are funded largely by debt and shares, the answer is no.

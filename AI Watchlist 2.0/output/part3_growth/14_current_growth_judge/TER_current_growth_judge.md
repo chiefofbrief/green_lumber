@@ -1,0 +1,4 @@
+# TER: Teradyne, Inc.
+
+Decision: yes
+Reason: Teradyne's sales grew 74.9% over the four quarters to September 2026, peaking at 103.9% in the June quarter, and a reported record backlog, unchanged customer plans for 2027 and much higher purchase commitments point to more growth ahead. AI accounts for most of it: management put AI at more than 60% of September 2026 revenue, and Semiconductor Test, driven by testers for AI accelerators, custom chips and high-bandwidth memory, supplied about 92% of the year's increase. The growth can probably continue near term, backed by strong free cash flow, net cash and new AI-focused testers. It falls short of multiplying because quarterly sales have levelled off at about $1.3B for three quarters, so year-on-year growth will slow, and as capital equipment its sales depend on customers continuing to add chip capacity, with a record of sharp cyclical declines and rising customer concentration.

@@ -1,0 +1,4 @@
+# MAAS: Maase Inc.
+
+Decision: no
+Reason: Maase's sales jumped from almost nothing to 180.61M in the half-year to June 2026 because it bought Times Good, so there is no meaningful organic growth rate, and fiscal 2027's rise will mostly reflect counting that acquisition for a full year. The acquired business is AI-related, at 83.8% of sales, but its largest part is resale of servers and GPUs made by others, and the inputs do not show whether it is growing. Firm commitments beyond the acquisition are thin, with short-term contracts, a computing center still in planning and a free consumer model with no sales lined up. The growth may not last: gross margin is near zero, free cash flow is negative, the share count more than doubled, and a few customers and non-recurring hardware orders account for much of the revenue.

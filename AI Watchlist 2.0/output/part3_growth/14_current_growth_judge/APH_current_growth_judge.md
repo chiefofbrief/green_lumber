@@ -1,0 +1,4 @@
+# APH: Amphenol Corporation
+
+Decision: yes
+Reason: Amphenol's sales rose 57.6% in the twelve months to September 2026 and 65.1% in the latest quarter, though about 28 points of that came from acquisitions, mainly CommScope, leaving organic growth near 37%. AI is the largest single driver: next-generation AI applications drove IT datacom sales up about $4.6 billion in 2025, close to 60% of the company's increase, and IT datacom reached 48% of sales. A backlog of $8.9 billion, raised mainly by AI products, and capex stepped up to support AI datacom growth point to continued strength in the near term. The growth looks durable on fundamentals, with rising margins, strong free cash flow and no customer above 10% of sales, but acquired growth fades from early 2027 and the AI part depends on customers' data center spending. That makes this a strong, AI-led yes, but the organic pace is fast growth rather than sales multiplying.

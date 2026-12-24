@@ -1,0 +1,4 @@
+# ONTO: Onto Innovation Inc.
+
+Decision: yes
+Reason: Onto's sales rose 30.9% over the trailing year and 87.8% in the September 2026 quarter, flattered by a weak year-earlier quarter and helped by perhaps 15 points of acquired sales, but still well over 60% organically and 55% above the best quarter of the 2024 cycle. News reports cite a backlog above $1.3B, about a year of sales, with volume purchase agreements and packaging orders into 2027, though the filings do not confirm the amount. AI probably drives most of the organic growth, through inspection tools for AI chip packaging and high-bandwidth memory, concentrated in Taiwan and South Korea. The 2025 stall shows how quickly growth can pause when a few customers' packaging programs slow, but the large backlog and self-funding operations suggest the growth can last into the near term.

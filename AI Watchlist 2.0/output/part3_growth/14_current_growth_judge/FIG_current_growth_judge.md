@@ -1,0 +1,4 @@
+# FIG: Figma, Inc.
+
+Decision: no
+Reason: Figma's sales grew 44.4% over the twelve months to September 2026 and 42.8% in the latest quarter, with retention above 130% supporting fast growth, though contracted revenue has risen only 5% since December 2025. AI appears to be a growing contributor through paid AI credits and products such as Figma Make, and it probably explains much of the rise from 38% to 48% growth, but its size is not disclosed. Figma was already growing 40% to 50% before its AI products earned revenue, so AI accounts for part of the change in the growth rate rather than the base, and most growth still comes from seats and upgrades. AI is also a competitive threat, with prompt-to-product tools and coding agents able to replace design work, and it is raising costs, so AI is not shown to be a main and lasting reason for growth.

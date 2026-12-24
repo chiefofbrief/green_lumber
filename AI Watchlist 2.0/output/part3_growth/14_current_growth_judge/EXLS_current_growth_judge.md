@@ -1,0 +1,4 @@
+# EXLS: ExlService Holdings, Inc.
+
+Decision: yes
+Reason: Sales are growing at a solid and accelerating mid-teens rate, 15.6% over the trailing year and 19.7% in the latest quarter, with 2026 guidance raised to about 17% growth. Data and AI-led services grew 36% and supplied all of the increase while traditional outsourcing shrank, and EXL both supplies AI (data preparation for AI agents, its insurance model and iMerit's model training work) and embeds AI in its own services. The category overstates pure AI because it includes older data and analytics work, but the acceleration and the AI-focused acquisitions make AI a main reason for the growth. The growth looks durable, with steady margins, self-funded investment and no client above 10% of revenue, though AI could also replace some of the outsourcing work, which is already declining.

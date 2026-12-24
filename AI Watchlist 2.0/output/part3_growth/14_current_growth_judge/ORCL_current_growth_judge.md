@@ -1,0 +1,4 @@
+# ORCL: Oracle Corporation
+
+Decision: yes, multiplying
+Reason: Oracle's growth has accelerated sharply to 37.6% in the November 2026 quarter, against a history of 5% to 8% a year, and contracted obligations of $638 billion imply about $96 billion of sales in the next 12 months and some $124 billion a year after that, against $78 billion over the last year. AI drives nearly all of this, as cloud infrastructure rented out for AI training and inference grew 146% and supplied about 99% of the added revenue. That contracted path would roughly double sales within two to three years, so AI is changing the company's trajectory rather than just lifting growth. It depends heavily on outside funding, with free cash flow of −$43 billion and net debt of $138 billion, and on a few customers led by OpenAI, and the backlog stopped growing in the latest half-year.

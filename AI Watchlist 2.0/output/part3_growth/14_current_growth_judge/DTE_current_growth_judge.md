@@ -1,0 +1,4 @@
+# DTE: DTE Energy Company
+
+Decision: no
+Reason: DTE's sales grew 12.4% over the last twelve months, but that came mostly from volatile energy trading revenue, and growth over the last two quarters together was only about 2%, with the steadier utility growth likely in the mid single digits from rate increases. AI explains almost none of the growth to date, since the first data center agreement was signed only in October 2025 and no data center revenue is reported. The two agreements for 2.4 GW with customers named as Oracle and Google could add around a fifth more load later, but the plants and storage take years to build, so the effect within the next year or two should be small. With headline growth fading and the AI contribution resting on two customers and still mostly ahead, AI is not a main reason for substantial sales growth now or in the near term.

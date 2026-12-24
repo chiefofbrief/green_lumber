@@ -1,0 +1,4 @@
+# NVMI: Nova Ltd.
+
+Decision: yes
+Reason: Nova's sales rose 17.4% over the trailing year and 28.2% in the September 2026 quarter to a record, speeding up again after a slowdown and against a year-earlier quarter that had itself grown 25.5%, on top of about 30% growth in each of 2024 and 2025. Contracted demand is short-dated and there is no guidance, but the recent acceleration, inventory commitments through 2028 and rising R&D point to further growth. AI probably drives a large part of it, since Nova's measurement tools serve high-bandwidth memory, advanced packaging driven by AI and HPC, and leading-edge logic, though the company reports no AI figure and some of the logic goes into phones and PCs. Sales follow chipmakers' equipment budgets and fell in 2023, but stable margins, strong self-funding and its position in AI chip packaging suggest the growth can last into the near term.

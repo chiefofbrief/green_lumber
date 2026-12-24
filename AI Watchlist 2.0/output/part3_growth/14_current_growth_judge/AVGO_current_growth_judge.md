@@ -1,0 +1,4 @@
+# AVGO: Broadcom Inc.
+
+Decision: yes, multiplying
+Reason: Broadcom's sales rose 96.7% in the November 2026 quarter and 66.7% in fiscal 2026 to $106.5B, with growth accelerating for six quarters in a row, all of it organic. AI supplies most of the growth and nearly all of the acceleration, through custom AI accelerators, networking and full racks, and semiconductors supplied about 89% of the year's increase. Management forecasts $125B of AI revenue in fiscal 2027, more than the whole company sold in fiscal 2026, and about $230B in fiscal 2028, backed by $186B of committed remaining obligations and $130.5B of purchase commitments. Broadcom funds this easily from its own cash, but part of the demand rests on its guarantees, loans and possible note purchases for AI labs such as Anthropic and OpenAI, so the growth depends on those customers continuing to raise money.

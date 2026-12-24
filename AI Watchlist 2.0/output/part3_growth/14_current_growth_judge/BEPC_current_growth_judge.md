@@ -1,0 +1,4 @@
+# BEPC: Brookfield Renewable Corporation
+
+Decision: no
+Reason: Brookfield Renewable Corporation's reported sales rose 27.8% in the latest four quarters and 71.9% in the September quarter, but the jump is unexplained, came with gross margin falling from about 60% to around 20%, and probably reflects newly consolidated businesses, a change in what is counted or a data problem rather than organic growth. Underlying growth is better judged by the 4% to 10% of earlier years, after a 10.0% fall in 2025. No AI-related revenue is disclosed and no data center or hyperscaler customer is named, so AI's share of the growth cannot be shown. The Microsoft and Google framework agreements belong to the wider Brookfield group and their share for this company is not stated, leaving AI-driven growth here a possibility rather than an established driver.

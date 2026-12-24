@@ -1,0 +1,4 @@
+# EVRG: Evergy, Inc.
+
+Decision: no
+Reason: Evergy's sales grew 8.9% over the last twelve months, but more than half of that came from a single summer quarter helped by weather and a weak comparison, and the underlying pace is a little above 5%. AI's share of growth so far is unknown and probably small to moderate, since only some new large-load revenue is visible and the filings give no amount. Contracts with large customers carry $8.9 billion of minimum payments over about 15 years, likely mostly data centers, which could make AI the leading driver, but their start dates are not given and they would add only several percentage points a year. With modest underlying growth, uncertain timing for the data center load and heavy reliance on outside funding, AI is not yet a main reason for substantial sales growth, though this is a close call.

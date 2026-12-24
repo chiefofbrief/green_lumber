@@ -1,0 +1,4 @@
+# DDOG: Datadog, Inc.
+
+Decision: no
+Reason: Datadog's sales grew 33.2% over the twelve months to September 2026 and 35.2% in the latest quarter, but guidance for the December 2026 quarter implies about 26% as its largest customer cuts usage. AI is a meaningful minority of that growth: the AI-native cohort added high single-digit points, roughly a quarter of the 35%, while the rest of the business grew in the high 20s on its own. Some further growth is probably AI-related through cloud migration and monitoring of enterprise AI applications, but it is not measured and LLM Observability revenue is not disclosed. The directly measured AI growth is also the least durable part, concentrated in a few AI customers who are optimizing usage or renewing at lower prices, so AI is not yet shown to be a main and lasting reason for growth.

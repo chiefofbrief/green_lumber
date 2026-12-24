@@ -1,0 +1,4 @@
+# CCC: CCC Intelligent Solutions Holdings Inc.
+
+Decision: no
+Reason: CCC's sales grew 11.1% over the trailing year and 10.1% in the September 2026 quarter, a moderate pace within its 9% to 14% range since 2021, and its large contracted revenue supports steady rather than faster growth. AI is built into much of what CCC sells, but it has not materially sped growth up: the clearest AI addition, EvolutionIQ, was bought and its lift ended in January 2026, and organic growth since then is close to the long-run rate reached before most AI products. AI upgrades probably account for part of what existing customers add, but the contribution looks modest. The growth is durable in a mature US market, yet it is not substantial or mainly driven by AI, and the company faces a take-private deal and the risk that insurers build similar AI tools themselves.

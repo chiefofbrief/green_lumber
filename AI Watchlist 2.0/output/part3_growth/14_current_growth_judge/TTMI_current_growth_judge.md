@@ -1,0 +1,4 @@
+# TTMI: TTM Technologies, Inc.
+
+Decision: yes
+Reason: TTM's sales rose 59.9% in the September 2026 quarter and 37.6% over the last twelve months, accelerating each quarter, and even excluding the line helped by an acquisition the rest of the company grew about 54%. AI is the largest driver: data center and networking sales more than doubled and supplied about 59% to 62% of the recent increase, tied to circuit boards for AI servers and switches, with higher-value boards a growing share. A new $400 million capacity program aimed at AI infrastructure and 2027 guidance above expectations point to continued strong growth, while a record defense backlog gives a steadier base. The risks are that data center orders are short-term, one customer is about 20% of sales, and the expansion is funded partly with debt because free cash flow is near zero. AI is a main reason for substantial growth that should continue in the near term, so the answer is yes.

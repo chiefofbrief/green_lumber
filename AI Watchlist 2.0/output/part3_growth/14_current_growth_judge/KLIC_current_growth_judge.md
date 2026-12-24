@@ -1,0 +1,4 @@
+# KLIC: Kulicke and Soffa Industries, Inc.
+
+Decision: no
+Reason: Kulicke and Soffa's sales rose 80.9% in fiscal 2026 and 131.1% in the latest quarter, and a near tripling of backlog to $720.3M points to more growth in fiscal 2027, though fiscal 2026 sales are still about 21% below fiscal 2022 after three years of decline. The company credits AI adoption and data center buildouts, but the link is mostly indirect: ball bonding serves memory, power and other ordinary chips, and part of the rise is a normal recovery the inputs do not separate. The tools used directly for AI processors and high-bandwidth memory supplied only about 8% of the increase. Ball bonding demand comes in short, sharp waves, as the 50.6% fall in fiscal 2023 shows, and dependence on a few China-based buyers has grown, so the growth may not last.

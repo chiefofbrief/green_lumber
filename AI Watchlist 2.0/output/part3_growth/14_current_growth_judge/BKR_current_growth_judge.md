@@ -1,0 +1,4 @@
+# BKR: Baker Hughes Company
+
+Decision: no
+Reason: Baker Hughes' sales grew only 3.7% over the last twelve months, and the 14.5% jump in the September 2026 quarter came mostly from the Chart acquisition, leaving underlying growth near 2%. AI shows up in orders rather than sales: data center power orders of $4.9 billion account for about a quarter of IET orders, which rose 65%, and a large backlog should lift IET sales over the next two years. For the company as a whole that effect is diluted, because oilfield services is still 46% of sales and has been shrinking, and gas turbine sales were down 7% in the latest quarter. AI is therefore a growing driver in one segment but not yet a main reason for substantial company-wide sales growth, and the data center orders are lumpy and depend on a few technology buyers.

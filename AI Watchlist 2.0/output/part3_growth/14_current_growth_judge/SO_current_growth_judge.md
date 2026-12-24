@@ -1,0 +1,4 @@
+# SO: The Southern Company
+
+Decision: no
+Reason: Southern's sales grew 7.9% in the latest four quarters, but growth has been uneven, with a flat June quarter before a 13.0% September quarter, and part of the rise reflects fuel and purchased power costs passed through to customers. Data center electricity use rose 59% in the third quarter, yet data centers explain only a meaningful minority of today's increase, with residential, industrial and price effects supplying most of it. AI is the main driver of projected demand, backed by about 21 GW of large-load contracts with minimum bills, but most of the certified capacity starts between 2028 and 2030 and Alabama base rates are frozen until 2029, so the AI revenue arrives mostly beyond the near term. The contracts make that later growth fairly durable, though it is funded by rising debt and new shares and depends on a few technology customers continuing to build.

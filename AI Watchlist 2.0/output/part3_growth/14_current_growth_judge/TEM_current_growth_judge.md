@@ -1,0 +1,4 @@
+# TEM: Tempus AI, Inc.
+
+Decision: no
+Reason: Tempus's organic growth has settled at about 22% to 23% in the last two quarters, after the Ambry acquisition inflated 2025, a solid rate but slightly below any full year of the past five. About 65% of the latest increase came from Diagnostics, mainly genetic sequencing, where AI's contribution is plausible but not reported. Data and Applications supplied the other 35% or so, but its largest line mixes data licensing for AI model building with ordinary drug research data, and the plainly AI products added only about 9% of the increase. Rising contracted data revenue should keep AI-related sales important, but AI is a substantial minority of the growth rather than a main reason, and the company still relies on outside money for acquisitions such as Personalis.

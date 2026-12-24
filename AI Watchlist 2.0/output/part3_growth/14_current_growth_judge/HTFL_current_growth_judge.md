@@ -1,0 +1,4 @@
+# HTFL: Heartflow, Inc. Common Stock
+
+Decision: yes
+Reason: Heartflow's sales are growing very fast and speeding up, 47.4% over the trailing year and 57.4% in the latest quarter, against year-earlier quarters that had themselves grown about 40%, and guidance implies about 50% growth for 2026. Essentially all of the growth is AI, because the company's only business is deep-learning analysis of heart CT scans, with the newer plaque test a likely driver of this year's acceleration. A national Medicare payment rate and coverage reaching about 75% of insured Americans support further growth in usage, and cash burn has nearly stopped against a net cash cushion. The growth follows heart testing and insurance coverage rather than AI spending and continues a steady 40%-plus pace rather than a sudden multiplying, and it carries risks from payment decisions, fading per-patient lift and competition.

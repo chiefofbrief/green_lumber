@@ -1,0 +1,4 @@
+# ORA: Ormat Technologies, Inc.
+
+Decision: no
+Reason: Ormat's sales rose 28.6% over the latest four quarters, but a one-off plant sale in New Zealand inflated that figure, and growth has settled at about 10% in the last two quarters, close to the company's usual pace. Very little of today's growth comes directly from AI: the Google and Switch data center contracts start between 2028 and 2030, mostly beyond the next two years, and the largest recent gains came from storage and the plant sale. AI is an indirect support, through higher geothermal contract prices and storage demand, but its share is not measured and electricity revenue is flat so far. The plant sale will not repeat, the Product backlog is shrinking and storage sells mainly at market prices, so the growth is neither clearly AI-driven nor clearly lasting.

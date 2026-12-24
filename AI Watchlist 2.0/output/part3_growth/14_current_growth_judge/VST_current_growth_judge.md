@@ -1,0 +1,4 @@
+# VST: Vistra Corp.
+
+Decision: no
+Reason: Vistra's sales rose 19.8% over the last twelve months, but quarterly growth swings widely with hedges and power prices, and the latest quarter's 27.7% came against a quarter that had fallen 20.9%. Little of the growth so far is directly tied to AI: it came from retail customers, wholesale and capacity prices and acquired plants, with AI demand only an indirect and unmeasured influence on prices. The Meta and AWS nuclear contracts start delivering from late 2026 and 2027, but they mostly replace power already sold, so the gain in sales is only the undisclosed premium over market prices. Power and capacity prices can fall, and net debt is high at about 89% of sales. AI is not a main reason for substantial growth now or in the near term, so the answer is no.

@@ -1,0 +1,4 @@
+# SNX: TD Synnex Corp
+
+Decision: no
+Reason: TD Synnex's sales grew 24.1% in the year to August 2026 and 37.7% in the latest quarter, an unusual speed-up for a distributor whose sales were flat or falling in fiscal 2023 and 2024. AI drives a meaningful but minority share of this: Hyve, which builds servers and racks for data center operators, supplied about a fifth of the increase, and AI probably directly accounts for roughly a fifth to a third of current growth. Most of the growth comes from the much larger distribution business, where the link to AI is weaker and part of the gain likely reflects memory and component prices raised by AI demand, which would fade or reverse when prices settle. With no backlog, Hyve contracts carrying few volume guarantees, and growth funded by rising debt and negative free cash flow, AI is not clearly a main reason for durable growth.

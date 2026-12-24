@@ -1,0 +1,4 @@
+# MTRN: Materion Corporation
+
+Decision: no
+Reason: Reported trailing-year sales rose 28.1% after years of flat sales, but much of that reflects precious metal costs passed through to customers, since in 2025 Electronic Materials sales rose 19% while value-added sales rose only about 4%. Semiconductor sales supplied most of the increase, and AI chip and memory demand is a plausible but unmeasured reason, with the same materials also going into phones, cars and industrial chips and no AI customers named. AI is therefore a real but modest contributor rather than a main reason for the growth. The growth may not last at its reported pace: falling gross margin fits low-profit metal pass-through, sales already dropped quarter on quarter in October 2026, visibility is short and comparisons get harder from April 2027.

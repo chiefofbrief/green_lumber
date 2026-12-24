@@ -1,0 +1,4 @@
+# ASX: ASE Technology Holding Co., Ltd.
+
+Decision: yes
+Reason: ASE's sales growth has accelerated for five quarters in a row, reaching 44.8% in the September 2026 quarter and 26.4% over the latest four quarters, a clear break from the low growth of 2023 to 2025. AI is the largest single driver: the 20-F ties a significant portion of recent growth to AI packaging and testing, and leading-edge revenue guided to 4B USD in 2026 explains a large minority and possibly close to half of today's increase. That revenue is expected to double in 2027, packaging and testing are running near full use, and capex has risen sharply to add capacity, so growth should continue in the near term. The main risks are heavy debt-funded spending and the chance that TSMC keeps more work in-house, but long-term agreements with advance payments and rising margins support the growth lasting.

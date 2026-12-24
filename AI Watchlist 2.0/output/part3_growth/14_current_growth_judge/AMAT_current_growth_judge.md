@@ -1,0 +1,4 @@
+# AMAT: Applied Materials, Inc.
+
+Decision: yes
+Reason: Applied's sales growth has gone from −2.1% to +53.1% within a year, with fiscal 2026 sales up 21.4% and sales rising 13% to 15% from quarter to quarter, a sharp break from the slow growth of fiscal 2023 to 2025. AI is probably behind most of the growth: management attributes it to leading-edge logic and DRAM transitions, calls AI a significant demand driver, and DRAM tools for high-bandwidth and server memory supplied nearly half of the systems increase, though part of that demand serves phones and PCs. A $25.8B backlog, rising customer advances and management's expectation of more than 30% equipment market growth in 2027 point to strong near-term growth. Applied funds itself comfortably, though equipment demand follows chipmakers' building plans and is concentrated in three customers, so it can pause even if chip demand stays high.

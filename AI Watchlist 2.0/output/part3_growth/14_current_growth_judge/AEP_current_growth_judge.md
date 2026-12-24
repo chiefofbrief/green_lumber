@@ -1,0 +1,4 @@
+# AEP: American Electric Power Company, Inc.
+
+Decision: yes
+Reason: AEP's sales grew 8.9% over the last twelve months and 13.7% in the September 2026 quarter, well above its pace of 2023 and 2024, with commercial customers growing fastest. AI is an important part of that growth: its 10-K says much of its demand growth comes from data centers and other AI loads, and commercial sales supplied roughly 30% of the nine-month revenue increase. Contracted large-load commitments of about 49 GW in Texas, rising customer deposits, a 20-year fuel cell agreement with Google and a construction budget raised to $15.6 billion for 2026 make AI the main driver of the growth ahead. The demand looks lasting, though the growth relies on heavy borrowing, new shares and regulators approving the costs, so it is a steady rise rather than a multiplying one.

@@ -1,0 +1,4 @@
+# NPO: EnPro Industries, Inc.
+
+Decision: no
+Reason: EnPro's sales rose 16.4% over the last twelve months and 22.4% in the September 2026 quarter, with organic growth probably at least 14% and a backlog up 76% pointing to further growth over the next few quarters. AI's role is indirect and unmeasured: semiconductor sales, which brought almost half of the latest increase, likely benefit from AI-driven chip equipment spending, but the sources do not tie them to AI and part of that growth is a recovery from the 2024 downturn. The rest of the growth, in industrial, aerospace, food and pharmaceutical markets and from acquisitions, has no visible AI link. The semiconductor business is cyclical and heavily dependent on one customer that was about 24% of sales, and the acquired growth fades from late 2026. AI is at most a partial and unconfirmed driver of growth whose durability is uncertain, so the answer is no.

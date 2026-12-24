@@ -1,0 +1,4 @@
+# APLD: Applied Digital Corp.
+
+Decision: yes, multiplying
+Reason: Sales are growing at triple-digit rates, with fiscal 2026 up 167% and the August 2026 quarter up about 225% by the company's own figures, and the AI data center leasing business supplied about 87% of the latest increase. Nearly all the growth is AI, since the leases go to AI cloud and hyperscale tenants and the only non-AI business, crypto hosting, is flat. More than $41 billion of contracted lease revenue over about 15 years averages roughly $2.7 billion a year, more than three times trailing sales, so AI has changed the company's trajectory and sales should multiply as buildings open in 2027 and 2028. The growth is backed by long contracts but carries serious risks: much of today's revenue is one-time fit-out work, free cash flow is deeply negative, debt and share count are rising fast, and three customers supplied 88% of the latest quarter's sales.

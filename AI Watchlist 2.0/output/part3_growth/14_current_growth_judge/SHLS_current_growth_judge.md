@@ -1,0 +1,4 @@
+# SHLS: Shoals Technologies Group, Inc.
+
+Decision: no
+Reason: Shoals's sales grew 49.2% in the year to September 2026 and 43.8% in the latest quarter, but much of that is a rebound from the 2024 slump, and growth from the 2023 peak averages only about 11% a year. Its order book rose just 9.8% from a year earlier, with new orders now slightly below sales, so growth is likely to slow considerably in 2027. AI plays an indirect and probably small part, through rising electricity demand for solar and storage projects, while the company names no data center customers and says that demand may take years to materialize. With negative free cash flow over the year, high customer concentration and tax-credit-driven demand that may have been pulled forward, the growth is neither AI-driven nor clearly lasting.

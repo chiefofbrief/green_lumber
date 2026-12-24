@@ -1,0 +1,4 @@
+# CORZ: Core Scientific, Inc.
+
+Decision: yes, multiplying
+Reason: Core Scientific's sales rose 187.1% in the September 2026 quarter and about 42% in each of the last two quarters from the quarter before, bringing the annualized run rate to a record $931 million, though the percentages are inflated by a shrinking mining base a year earlier. Essentially all of the growth comes from AI, as colocation leases of powered data center space to AI customers, almost entirely CoreWeave, now make up 93% of sales while mining is wound down. More is lined up: CoreWeave capacity still being delivered and about 1,120 MW contracted with AMD, more than the company's entire leasable capacity at the end of 2025. Leases of 10 years or more with fixed capacity fees support lasting sales, and AI is changing the company's trajectory, but the build depends on heavy borrowing, with free cash flow of −$1.32 billion, and on the health of one indebted tenant until AMD capacity opens.

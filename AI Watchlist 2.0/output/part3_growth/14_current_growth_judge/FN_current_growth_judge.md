@@ -1,0 +1,4 @@
+# FN: Fabrinet
+
+Decision: yes
+Reason: Fabrinet's sales rose 50.7% in the September 2026 quarter and 43.0% over the last twelve months, accelerating for seven quarters, and guidance implies about 43% growth in the December quarter. AI appears to be the main driver: data center products, chiefly optical transceivers for AI clusters and data center links, rose 78% and supplied about 68% of the increase, with NVIDIA and Amazon among the largest customers. Rapid capacity expansion in Thailand and California and purchase obligations of about 62% of annual sales point to continued strong growth. The risks are high customer concentration, short-term orders with no binding backlog, and free cash flow that has turned negative as capex rises, though net cash remains ample. AI is a main reason for fast growth that looks likely to continue, but the pace is fast growth rather than sales multiplying, so the answer is yes.

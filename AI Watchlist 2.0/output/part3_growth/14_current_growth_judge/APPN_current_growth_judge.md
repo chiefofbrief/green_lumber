@@ -1,0 +1,4 @@
+# APPN: Appian Corporation
+
+Decision: no
+Reason: Appian's sales growth has recovered to 22.0% over the trailing year and 25.5% in the September 2026 quarter, but the CFO's roughly 20% outlook for 2026 implies a slowdown in the December quarter and contracted obligations have slipped this year. AI probably contributes a meaningful but unmeasured part, since its premium tier charges for AI and management links AI demand to faster growth. Other explanations carry much of the weight: about half the latest quarter's added sales came from the federal government, the biggest swing came from license timing, and cloud subscriptions have shown no clear step up. AI looks like it is helping win automation projects that would partly have happened anyway, and with federal budget risk and AI code generation threatening low-code demand, it is not clearly a main reason for lasting growth.

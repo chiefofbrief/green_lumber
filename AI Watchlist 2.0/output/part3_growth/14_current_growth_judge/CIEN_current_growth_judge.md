@@ -1,0 +1,4 @@
+# CIEN: Ciena Corporation
+
+Decision: yes
+Reason: Ciena's sales grew 35.6% in fiscal 2026 to $6.47 billion, all but organically, and management guides about 30-36% growth for fiscal 2027 and about 30% a year through fiscal 2029, backed by a $10.9 billion backlog that more than doubled. AI appears to drive most of the growth through optical links for cloud providers' AI infrastructure: two cloud customers alone supplied at least two-thirds of the year's increase, and the filing ties supply pressure to AI-related demand. Supply rather than demand is the limit, and the company is committing heavily to suppliers to meet it. Concentration is a real risk, with one cloud provider at 26% of revenue and supplier commitments exceeding firm customer orders, but strong, sustained growth of about 30% is a faster trajectory rather than sales multiplying, and it looks likely to last for the next few years.

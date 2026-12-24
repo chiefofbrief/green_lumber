@@ -1,0 +1,4 @@
+# WMB: The Williams Companies, Inc.
+
+Decision: no
+Reason: Williams' sales are growing at close to 10%, with steadier service revenue up 7% to 8% and much of the rest coming from commodity-driven marketing and, recently, the Momentum acquisition. AI accounts for little of the growth so far, since its first data center power plant, Socrates South, contributed for only about two months and the whole segment it sits in added far less than marketing. About 4.4 GW of contracted data center power under 10- to 12.5-year fixed-price agreements should make AI a substantial and durable part of growth, but most of it enters service in the second half of 2027 and 2028 or later, and its revenue is not disclosed. With AI's contribution still mostly ahead, competing non-AI drivers such as LNG and pipeline expansions, and growth funded by debt with negative free cash flow, AI is not yet a main reason for substantial sales growth, though this is a close call.

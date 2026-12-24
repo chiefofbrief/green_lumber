@@ -1,0 +1,4 @@
+# ASMIY: ASM International N.V.
+
+Decision: yes
+Reason: ASM's sales have swung from a 14.5% decline in December 2025 to 44.4% growth in the September 2026 quarter, partly on an easy comparison but with sales 37% above any quarter of early 2025. The company says it will reach its 2030 sales target in 2027, implying revenue roughly 43% to 49% above the latest four quarters, so substantial growth is lined up for the near term. AI appears to be the main driver of that acceleration: the company tied its raised target to AI-related capacity investment, and high-bandwidth memory and advanced logic are named sources of growth, though no figure confirms the share and older-node tools have little AI link. The growth is self-funded with strong free cash flow, and each new chip generation needs more deposition steps, though chipmaker spending is cyclical and concentrated in a few leading customers.

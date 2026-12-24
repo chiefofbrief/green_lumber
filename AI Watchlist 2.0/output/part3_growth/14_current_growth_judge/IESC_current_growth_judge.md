@@ -1,0 +1,4 @@
+# IESC: IES Holdings, Inc.
+
+Decision: yes
+Reason: IES's sales grew 32.8% in fiscal 2026 and 54.8% in the September quarter, accelerating sharply from about 16% to 18% for six quarters, and most of the growth looks organic. The three segments serving data centers produced all of the net growth while Residential shrank, and the 10-K credits data center demand as the main driver of that growth and of the backlog, so AI appears to be a main reason, though the AI share of data center work is not measured. Backlog more than doubled to $4.96B, with $3.43B due in fiscal 2027, and capacity is expanding, which supports strong organic growth through the next year before counting the DBM Global acquisition. The growth looks able to last over that horizon given strong funding and volume-led gains, but it now rests heavily on continued data center construction and skilled labor.

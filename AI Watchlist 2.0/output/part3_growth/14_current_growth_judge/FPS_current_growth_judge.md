@@ -1,0 +1,4 @@
+# FPS: Forgent Power Solutions, Inc.
+
+Decision: yes, multiplying
+Reason: Forgent's sales rose 88.5% in fiscal 2026 and 83.1% over the trailing year, almost all of it organic, with quarterly growth between 69% and 103% for five quarters. Data center products are about 59% of revenue and the 10-K names data center demand, which it links to AI and cloud, as the main driver, so AI is a main reason even though the filings do not split AI out. A backlog of about $3.0B, up 256% and about twice annual sales, plus large customer deposits, puts much more growth under contract, so sales are close to doubling rather than just growing faster. The growth looks able to last for the next year or two because capacity is largely built and the backlog is firm, although the latest quarter slowed to +69% with only 4% sequential growth, the company's history is short, and pricing power could fade as rivals add supply.
