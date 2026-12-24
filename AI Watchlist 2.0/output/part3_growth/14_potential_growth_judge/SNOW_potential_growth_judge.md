@@ -1,0 +1,4 @@
+# SNOW: Snowflake Inc.
+
+Decision: yes, extreme
+Reason: Against trailing sales of 5.96 billion dollars, the read estimates that if agents become a routine way of querying enterprise data and AI keeps adding 10 or more points a year to growth, AI-related usage could add several billion dollars a year within a few years, comparable to or larger than today's sales. Because Snowflake bills on consumption, AI raises use of its core product directly, and growth has already accelerated for four quarters to 43%, with AI about a third of the latest quarter's added revenue. Its position holding data for 841 of the Forbes Global 2000, Cortex products that run models next to that data and model-neutral stance support that. The risks are usage falling quickly if AI projects stall, margin pressure and model providers or clouds absorbing the data layer.

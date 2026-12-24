@@ -1,0 +1,4 @@
+# BE: Bloom Energy Corporation
+
+Decision: yes, extreme
+Reason: Against sales of 3.83 billion dollars over the last twelve months, the read concludes AI could plausibly lift annual sales to several times today's level over the next few years if factory capacity of 2 GW, and later up to 5 GW, is filled. Backlog is reported above 20 billion, more than five times trailing sales, with deals including NTT for 900 MW, a 4 billion Google project, Oracle, AEP's framework for up to 1 GW and a nonbinding SpaceX plan for about 4.3 GW. Its gas fuel cells install quickly and follow AI loads where the grid and turbine supply are slow, and growth already jumped above 100% in 2026. The range is wide, since firm obligations are only 661 million, some commitments are nonbinding or depend on customer financing, and its advantage could narrow as turbine supply recovers.

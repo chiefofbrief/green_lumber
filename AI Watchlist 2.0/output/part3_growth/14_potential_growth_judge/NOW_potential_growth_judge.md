@@ -1,0 +1,4 @@
+# NOW: ServiceNow, Inc.
+
+Decision: no
+Reason: Against trailing sales of 15.4 billion dollars, the read estimates AI could grow to a quarter to a third of sales over several years, adding perhaps 4 to 6 billion a year gross. ServiceNow is among the best positioned software companies, as a system where IT, HR and service work runs, with Now Assist expected to reach 1.7 billion of annual contract value and governance products such as the AI Control Tower. But some AI spending replaces spending that would have happened anyway, and every agent that replaces a seat can cut seat revenue, so the net gain is smaller than the gross. So far AI has sustained growth near 20% to 24% rather than raised it, so the read supports a meaningful addition rather than a drastic change to how fast ServiceNow grows.
