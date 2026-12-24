@@ -1,0 +1,4 @@
+# AAOI: Applied Optoelectronics, Inc.
+
+Decision: yes, extreme
+Reason: Against trailing sales of $747 million, the read says AI optics could lift total sales to well over $1.5 billion a year if new capacity ramps, roughly doubling or tripling today's level, so what AI alone could add matches or exceeds the whole business today. The hyperscaler agreements alone, put at $2.2 billion of minimum purchases over several years, are about three times trailing sales, and data center sales were already running above $600 million a year in the September quarter. The company makes its own lasers in Texas and builds 800G and 1.6T transceivers, and management says demand exceeds supply into mid-2027. The risks are a capacity build funded with outside capital and delayed in Texas, three customers making 92% of sales, and falling unit prices.

@@ -1,0 +1,4 @@
+# VRT: Vertiv Holdings Co
+
+Decision: yes, extreme
+Reason: Against trailing sales of $13.12 billion, the read says AI-linked demand could plausibly take sales to around twice today's level over several years, so what AI alone could add matches the whole business today. The support is strong: a backlog that more than doubled to $15.0 billion at end-2025, organic orders that more than doubled again in the latest quarter, and sales up 61% in the September 2026 quarter with Americas products up 77%. Vertiv sells across power, liquid and air cooling, racks and modular systems, partners with Nvidia and is building an 800 V DC portfolio, which lets it supply whole power and thermal systems for AI racks. The limits are the pace of data center spending, price pressure from large customers and how well its DC products replace conventional UPS sales.

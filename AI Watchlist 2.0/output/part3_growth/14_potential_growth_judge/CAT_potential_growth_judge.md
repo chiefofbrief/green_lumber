@@ -1,0 +1,4 @@
+# CAT: Caterpillar Inc.
+
+Decision: no
+Reason: Against trailing sales of $77.8 billion, the read estimates data center demand could add several billion dollars a year through power generation, perhaps ten billion or more by the end of the decade, which it puts at 10-15% of Caterpillar's sales over several years. The support is strong in that segment: power generation sales rose 30% to $3.4 billion in Q3 2026, backlog nearly doubled to a record $78 billion mainly from power generation, and prime power orders keep rising as developers work around the grid. But construction and mining equipment, most of the company, are driven by other cycles, so the read concludes AI adds a fraction rather than drastically increasing sales. That is large in dollars but an addition at the margin for a company this size.

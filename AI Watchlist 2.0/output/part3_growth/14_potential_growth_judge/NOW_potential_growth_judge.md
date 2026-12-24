@@ -1,0 +1,4 @@
+# NOW: ServiceNow, Inc.
+
+Decision: yes
+Reason: Against trailing sales of $15.4 billion, the read estimates AI could plausibly reach a quarter to a third of sales over the next several years, adding perhaps $4 billion to $6 billion a year, with an upside case where agents priced on consumption or outcomes take on work now done by IT and HR staff. AI is already substantial, with Now Assist expected to reach $1.7 billion of annual contract value in 2026, about 11% of sales, and ServiceNow is among the best positioned software companies as the system where work runs and the layer that governs agents. Seat losses would make the net gain smaller than the gross, and so far AI has sustained rather than raised growth, but the read expects it could lift the reported rate in 2027 and 2028. That would make the company much larger and change how fast it grows, while staying well short of matching today's whole business, so it is a yes rather than a yes, extreme.

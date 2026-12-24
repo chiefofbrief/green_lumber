@@ -1,0 +1,4 @@
+# U: Unity Software Inc.
+
+Decision: yes
+Reason: Against sales of about $2.18 billion a year, the read estimates that if Vector keeps improving and winning share in mobile in-app advertising it could add several hundred million to over a billion dollars of annual sales, which it calls a large increase against today's base. The support is already in the numbers: Vector turned Grow from shrinking to growing 44%, lifted company growth from negative to 32%, and Grow supplied about 92% of the latest increase. AI creation tools, Spark and simulation would add less, likely tens to low hundreds of millions. That would make Unity much larger and change how fast it grows, but the combined addition stays below today's whole business and depends on keeping pace with AppLovin, so it is a yes rather than a yes, extreme.

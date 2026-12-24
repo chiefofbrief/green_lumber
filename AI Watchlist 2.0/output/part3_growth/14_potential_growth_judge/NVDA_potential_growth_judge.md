@@ -1,0 +1,4 @@
+# NVDA: NVIDIA Corporation
+
+Decision: yes
+Reason: Against TTM sales of $361.8 billion, the read says sales could plausibly reach $500 billion to $700 billion a year within two to three years, with AI accounting for nearly all of the increase, which means adding roughly $140 billion to $340 billion. It is the best positioned AI hardware company, with CUDA, a full system of GPUs, CPUs, networking and racks, $390 billion of supply commitments and demand still exceeding supply as Rubin ships. That would keep growth fast and make NVIDIA much larger than today, so it is a yes. It falls short of yes, extreme because even the top of that range does not quite match today's whole business, and the read notes that at this size a further drastic increase in percentage terms is harder and depends on industry spending, financing and power.
