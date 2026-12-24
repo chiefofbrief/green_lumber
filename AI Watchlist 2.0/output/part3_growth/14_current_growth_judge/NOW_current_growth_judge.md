@@ -1,0 +1,4 @@
+# NOW: ServiceNow, Inc.
+
+Decision: yes
+Reason: ServiceNow's sales are growing at just over 20%, very steadily for its size, though acquisitions such as Armis add two to three points and organic growth is probably in the high teens. Remaining performance obligations of $29.7 billion, with the 12-month portion up 20%, support growth near today's rate in the near term. AI is a meaningful and rising part of that growth: the reported target of $1.7 billion of annual contract value from AI in 2026, mostly added in the past two years, would be a sizeable share of the roughly $2.8 billion added to trailing sales, though the total growth rate has not risen, so AI is sustaining growth more than accelerating it. The growth looks durable given the contract base, broad enterprise demand and strong free cash flow, though it has leaned on debt-funded acquisitions, gross margin is falling, and seat-based pricing faces pressure from AI-native competitors.

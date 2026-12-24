@@ -1,0 +1,4 @@
+# ANET: Arista Networks, Inc.
+
+Decision: yes
+Reason: Arista's sales grew 40.7% over the four quarters to September 2026 and 58.5% in the latest quarter, led by product sales up 67%, though part of that jump may reflect earlier shipments now accepted by customers. AI is probably the largest single source, supplying roughly half of 2026 growth through switches and routers that connect AI accelerators, and management's expectation that AI revenue doubles to about $7 billion in 2027 makes AI a larger share of the growth ahead. Contracted revenue of $8.6 billion and purchase commitments of $11.4 billion, tied to rapid AI network deployment, support strong near-term growth. The growth can last given strong cash flow and no funding needs, though heavy reliance on two large customers whose orders are unpredictable, supply constraints and bundled competition from Nvidia are the main risks.

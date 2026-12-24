@@ -1,0 +1,4 @@
+# AMD: Advanced Micro Devices, Inc.
+
+Decision: yes, extreme
+Reason: AMD's sales grew 41.9% over the trailing year and 44.7% in the September 2026 quarter, and it guides to about 65% growth in the December quarter and more than 80% in 2027, which would take sales to roughly twice the trailing level. AI accounts for most of the growth, with data center products supplying about 91% of the nine-month increase through Instinct AI accelerators and server processors increasingly used for AI, and the deals behind 2027, such as OpenAI's 6 gigawatts and reported Anthropic agreements, are for AI accelerators and racks. Demand exceeds supply and 48.76B of purchase commitments show AMD reserving capacity for much higher sales. The growth looks able to continue into 2027, though it is supported partly by warrants, guarantees and capacity commitments to customers, will concentrate sales on a few buyers, and is exposed to component shortages and export limits.

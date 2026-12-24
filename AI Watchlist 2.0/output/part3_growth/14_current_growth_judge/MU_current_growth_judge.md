@@ -1,0 +1,4 @@
+# MU: Micron Technology, Inc.
+
+Decision: yes, extreme
+Reason: Micron's sales are multiplying, up 332.9% over the last four quarters and 366.3% in the December 2026 quarter, with TTM sales about six times the fiscal 2022 level. AI is the main cause, directly through HBM, server DRAM and data center storage, which supplied about 63% of the added sales, and indirectly because AI demand absorbed industry supply and lifted memory prices across phones, PCs and cars. Near-term demand is ahead of supply, with $172 billion of take-or-pay commitments, about 75% of 2027 output reportedly sold and new capacity arriving from 2027. The growth is mostly price-led in a historically cyclical industry, so the rate will slow sharply on harder comparisons, but the multiyear agreements at high minimum prices and a large net cash position make the higher sales level more durable than in past cycles.

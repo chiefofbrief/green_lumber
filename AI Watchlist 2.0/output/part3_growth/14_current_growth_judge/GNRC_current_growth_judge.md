@@ -1,0 +1,4 @@
+# GNRC: Generac Holdings Inc.
+
+Decision: yes
+Reason: Generac's sales have turned from a decline in late 2025 to double-digit growth, reaching 16.2% in the September 2026 quarter, led by Commercial & Industrial at 28%. A reported data center backlog of $4.5 billion, nearly a full year of total sales and including about $2.4 billion from Amazon for 2027 and 2028, points to a substantial further step up, with capacity for large generators planned to triple by late 2027. AI, through backup generators for data centers, is the driver of most of that backlog and likely much of the current Commercial & Industrial growth, though some is acquired and the data center share is not reported. The growth looks durable for the next two years given the backlog and manageable funding, but it relies heavily on Amazon and one other hyperscaler, on executing a capacity tripling in a new product line, and on backlog figures that rest on news reports rather than filings.

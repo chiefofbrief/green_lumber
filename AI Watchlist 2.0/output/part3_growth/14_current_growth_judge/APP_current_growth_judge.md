@@ -1,0 +1,4 @@
+# APP: AppLovin Corporation
+
+Decision: yes, extreme
+Reason: AppLovin's comparable sales grew 75% in 2024, 70% in 2025 and 56% in the first nine months of 2026, with the September 2026 quarter up 55.5% and guidance of more than 40% for the December quarter, so its advertising sales have multiplied in a few years without acquisitions. Almost all of this comes from AI in its own business: the Axon engine that places substantially all of its ads, whose upgrade in 2023 set off the surge, and whose slower improvement in mid-2026 showed up directly in a weak quarter. Expansion into e-commerce advertising and AI-generated ad creative are the next AI-driven sources. The growth looks sustainable at a moderating rate, funded by free cash flow of 64% of sales, though it depends on Axon continuing to improve, on advertisers with no long commitments, and on winning share against Meta and Google outside games.

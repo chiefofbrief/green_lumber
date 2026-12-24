@@ -1,0 +1,4 @@
+# TSM: Taiwan Semiconductor Manufacturing Company Limited
+
+Decision: yes
+Reason: TSMC's sales grew 36.2% over the last four quarters and accelerated to 50.9% in the September 2026 quarter in Taiwan dollars, about 41% in US dollars, against a demanding comparison, with the 2026 outlook raised to above 40%. Supplying AI accounts for most of this growth, as HPC, which includes AI GPUs, custom accelerators and advanced packaging, supplied about 78% of the 2025 increase and the 2026 acceleration centres on leading-edge nodes and packaging. Capacity is sold out with a waiting list, prices are rising for 2027 and capex is climbing steeply, pointing to strong near-term growth. The growth can last given self-funding, net cash and TSMC's position as the maker for nearly all competing AI chip designers, though it depends on a concentrated set of customers and on AI spending staying high, with little contracted backlog as a cushion.
