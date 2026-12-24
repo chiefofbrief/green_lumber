@@ -616,41 +616,44 @@ In `output/part3_growth/13_growth_judge_batches/`:
 
 It prints the number of companies checked and the number of batches.
 
-### Step 15: Potential growth judge
+### Step 14: Current and potential growth judges
 
 #### What it's for
-For each confirmed AI company, the model decides from its potential growth read whether it has high potential for sales growth from AI. The companies it keeps form the next tier. It doesn't judge valuation or financial status; later steps do.
+For each confirmed AI company, two judges each answer one lens's question from that lens's read, with `yes`, `yes, multiplying` or `no`. The current growth judge works from the current growth read, and the potential growth judge from the potential growth read. Neither judges valuation or financial status; later steps do.
 
 #### How to run
-Give `Potential Growth Judge Prompt.md` to the model. It does the first batch in `potential_growth_judge_batches.md` not marked done, then marks it done.
-- Repeat, one session per batch, until every batch is marked done.
+Give `Current Growth Judge Prompt.md` or `Potential Growth Judge Prompt.md` to the model. It does the first batch in its judge batches file not marked done, then marks it done.
+- Repeat, one session per batch, until every batch in both files is marked done.
 - To run batches in parallel, give each session its own batch number, for example "Do batch 3." Sessions left to choose would all pick the same first unmarked batch.
-- Run it after step 14.
+- The two judges are independent and can run at the same time.
+- Run it after step 13.
 
 #### What it does
-1. Reads `potential_growth_judge_batches.md` to find its batch.
-2. For each company in the batch, in order: reads its `{SYMBOL}_potential_growth_read.md` in full, then decides and saves its judgment before moving on. Each judgment answers this question: *"Does the company have high potential for sales growth from AI?"* High means the AI growth still ahead of the company is large enough to drastically increase its total sales.
+1. Reads its judge batches file to find its batch.
+2. For each company in the batch, in order: reads its read for that lens in full, then decides and saves its judgment before moving on. Each judge answers its lens's question:
+   - **Current growth:** *"Is AI driving substantial sales growth at the company now or in the near term, and can that growth last?"*
+   - **Potential growth:** *"Could AI drastically increase the company's sales?"*
 
-   In deciding, it:
-   - judges the growth the company could add to its sales, not the company's size;
-   - treats fast growth today as evidence the company can capture its opportunity, but decides on the growth still ahead;
-   - counts only the part of today's growth that can last.
+   Its answer is one of three:
+   - `yes`: the answer to the question is yes.
+   - `yes, multiplying`: a yes where AI is changing the company's trajectory. For current growth, sales are multiplying rather than just growing faster. For potential growth, AI could take sales to more than double what they are today.
+   - `no`: the answer is no. For potential growth, that includes AI adding to sales, but not drastically.
 3. Marks the batch done.
 
-It judges from the read alone. Points the read marks "(background knowledge)" keep the label.
+It judges from the read alone.
 
 #### Known limitations
-- It judges from the read only, so it inherits any gaps in the read. A company whose read is too thin to show high potential is dropped.
-- "Drastically" is left to the model, with no number. How strict the judge is will be checked against its results.
-- Each batch holds up to 30 companies from the same industries, so the judge could compare them with each other, or judge the later ones less carefully.
+- It judges from the read only, so it inherits any gaps in the read.
+- Where AI is a real but partial driver of growth, whether it is a main reason is a close call, and the answer can differ between runs.
+- Each batch holds up to 30 companies from the same industries, so a judge could compare them with each other, or judge the later ones less carefully. The prompts warn against both.
 
 #### Output
-In `output/part3_growth/15_potential_growth_judge/`:
-- `{SYMBOL}_potential_growth_judge.md`: one per company, starting `# SYMBOL: Company Name`, then two lines:
-  - `Decision:` keep or drop;
-  - `Reason:` three to five sentences.
+In `output/part3_growth/14_current_growth_judge/` and `output/part3_growth/14_potential_growth_judge/`:
+- `{SYMBOL}_current_growth_judge.md` and `{SYMBOL}_potential_growth_judge.md`: one per company for each judge, starting `# SYMBOL: Company Name`, then two lines:
+  - `Decision:` `yes`, `yes, multiplying` or `no`;
+  - `Reason:` three to five sentences explaining the decision.
 
-The model's reply gives the batch number out of the total, the number judged, kept and dropped, and the next batch.
+The model's reply gives the batch number out of the total, the number judged, how many got each answer, and the next batch.
 
 ### Step 16: High growth potential AI companies
 
