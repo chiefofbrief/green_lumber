@@ -1,0 +1,4 @@
+# U: Unity Software Inc.
+
+Decision: yes
+Reason: Against sales of about $2.18 billion a year, the read sees AI advertising adding several hundred million to over a billion dollars of annual sales if Vector keeps improving results and winning share, which it calls a large increase against today's base. The support is that Vector, Unity's machine-learning ad platform trained on its network's data, has already turned Grow from shrinking to growing 44%, lifted quarterly company growth from negative to 32%, and helped Unity reach its first GAAP profit since its IPO. Because Unity earns a share of advertiser spend, better targeting translates fairly directly into revenue, so AI is changing how fast its sales grow. The creation side, Spark and simulation would add only tens to low hundreds of millions, and competition from AppLovin is a real risk, so the read does not support sales more than doubling.

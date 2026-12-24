@@ -1,0 +1,4 @@
+# GOOGL: Alphabet Inc.
+
+Decision: yes
+Reason: Against trailing sales of 471.1 billion dollars, the read concludes AI could raise Alphabet's sales by something like a quarter to a third over several years, a large amount though not a multiplication. Cloud is the main driver: its 567.7 billion dollar backlog implies about 156 billion a year from signed contracts against roughly 123 billion annualized today, and Cloud could plausibly reach 200 billion or more, adding 80 to 100 billion. TPU system sales into customers' own data centers, with single customers negotiating tens of billions, could add tens of billions more, and AI has already lifted company growth for seven quarters to +24.7%. Search, still 75% of sales, is the swing factor because AI answers may monetize less than classic Search, which keeps the outcome well short of doubling but still a drastic change in growth and scale.

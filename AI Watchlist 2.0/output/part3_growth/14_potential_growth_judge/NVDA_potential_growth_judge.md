@@ -1,0 +1,4 @@
+# NVDA: NVIDIA Corporation
+
+Decision: yes
+Reason: Against TTM sales of $361.8 billion, the read sees sales plausibly reaching $500 billion to $700 billion a year within two to three years, an increase of roughly 40% to 90% with AI accounting for nearly all of it. The support is strong: the October 2026 quarter already ran at about $463 billion a year, sales roughly doubled in that quarter on data center demand, Rubin began shipping, demand still exceeds supply, and $390 billion of supply commitments signal management expects further growth. CUDA, the full-system offering across GPUs, CPUs, NVLink and networking, and a customer base widening to AI clouds, enterprises and governments keep NVIDIA the best positioned supplier. The read stops short of more than doubling from today's base, noting that at this size growth depends on total industry spending, financing, power and construction rather than on NVIDIA's position.

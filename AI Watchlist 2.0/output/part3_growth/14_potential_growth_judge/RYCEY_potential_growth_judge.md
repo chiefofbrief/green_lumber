@@ -1,0 +1,4 @@
+# RYCEY: Rolls-Royce Holdings plc
+
+Decision: no
+Reason: Against trailing sales of £23.1 billion, the read finds that data center backup and on-site gas generators from Power Systems, a division of about a quarter of group revenue, would add a meaningful but minority share of growth, with Civil Aerospace the larger driver. Rolls-Royce is positioned across backup generators, primary on-site gas power and SMRs, and its improved margins, £4.42 billion of free cash flow and net cash give it room to fund capacity. A successful SMR program could add a substantial new business in the 2030s, but the read says that against a group of this size it would lift sales by a fraction rather than drastically. The inputs contain no figures for its data center business, which limits confidence, but nothing in the read supports AI making the company's sales much larger than today.

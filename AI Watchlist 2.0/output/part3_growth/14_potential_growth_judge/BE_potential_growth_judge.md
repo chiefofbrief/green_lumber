@@ -1,0 +1,4 @@
+# BE: Bloom Energy Corporation
+
+Decision: yes, multiplying
+Reason: Against trailing sales of $3.83B, the read says a backlog above $20B, more than five times trailing sales, and announced gigawatt-scale deals mean AI could plausibly lift annual sales to several times today's level over the next few years if 2 GW and later up to 5 GW of factory capacity is filled. Its gas-fired solid oxide fuel cells can be installed in about 90 days, follow spiky AI loads and produce DC power, which makes Bloom one of the most direct beneficiaries of on-site generation where grid connections are slow and turbines are supply constrained. Deals with Oracle, NTT for 900 MW, a $4B Google project, AEP for up to 1 GW and SpaceX's planned 4.3 GW, plus growth that jumped above 100% in 2026, support this. The range is wide, since firm performance obligations are only $661M and some commitments are nonbinding or depend on customer financing, but the read clearly describes more than doubling.

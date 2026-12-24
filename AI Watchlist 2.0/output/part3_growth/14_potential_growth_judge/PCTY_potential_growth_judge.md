@@ -1,0 +1,4 @@
+# PCTY: Paylocity Holding Corporation
+
+Decision: no
+Reason: Against sales of about $1.81 billion growing about 11%, the read estimates AI could add perhaps $150 million to $350 million of annual sales by the end of the decade, roughly 10% to 20% of today's base, if agent products, more modules per client and better win rates lifted growth by a few points a year. Paylocity has real AI capability, with Ignite AI agents across pay, time and recruiting, acquired AI companies and Recruiting Optimizer, and it sells into 44,400 existing clients. But payroll and HR software is crowded, its data covers routine transactions that are easier to replicate, and automation that reduces client headcount could partly offset the gain. The read concludes AI is likely to support sales meaningfully but not to increase them drastically.

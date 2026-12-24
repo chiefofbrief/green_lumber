@@ -1,0 +1,4 @@
+# SOUN: SoundHound AI, Inc.
+
+Decision: yes, multiplying
+Reason: Against trailing sales of $224 million, the read says that if OASYS agents won broad adoption in contact centers and voice ordering spread across restaurants and cars, AI could plausibly double or triple sales from today's small base over several years. AI is SoundHound's entire business, and it is positioned in all three markets through nearly two decades of speech technology, more than 719 patents, automaker and restaurant relationships, and a contact-center base bought through Amelia, Interactions and LivePerson. The question is what AI could do rather than what has shown, and the read supports a trajectory that takes sales to more than double. The risks are serious: most recent and 2027 growth is acquired, organic demand evidence is thin, LivePerson was shrinking, margins and cash flow are weak, and much larger competitors offer voice agents too.

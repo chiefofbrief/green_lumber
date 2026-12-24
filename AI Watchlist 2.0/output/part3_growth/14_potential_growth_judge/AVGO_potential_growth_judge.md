@@ -1,0 +1,4 @@
+# AVGO: Broadcom Inc.
+
+Decision: yes, multiplying
+Reason: Against fiscal 2026 sales of $106.5 billion, management forecasts $125 billion of AI revenue in fiscal 2027, more than the whole company sold in fiscal 2026, and about $230 billion in fiscal 2028, so total sales could roughly double in fiscal 2027 and nearly triple by fiscal 2028. Broadcom is the best-positioned company in custom accelerators, designing XPUs for Alphabet, Meta, Anthropic and other leading labs, and sells the Ethernet, optics and full racks around them. Remaining performance obligations of $186 billion, about $65 billion due within 12 months, and quarterly growth of 96.7% in November 2026 show much of the path is already under way. The upper end depends on frontier labs' funding and data center construction, and Broadcom is partly financing customers, but the read supports sales more than doubling.

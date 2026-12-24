@@ -1,0 +1,4 @@
+# TSM: Taiwan Semiconductor Manufacturing Company Limited
+
+Decision: yes
+Reason: Against trailing sales of NT$4.94T, the read estimates AI could add NT$3T to NT$5T a year within three to four years if AI demand keeps compounding at 30% or more, roughly doubling the company. TSMC is the single supplier of leading-edge wafers and CoWoS packaging that almost every AI accelerator needs, so it benefits whichever GPU or ASIC wins, and HPC supplied about 78% of the 2025 increase in sales. Growth reached 50.9% in the September 2026 quarter, capacity is sold out with a waiting list, and 2027 price rises are reported. The read places the outcome at roughly double rather than clearly more than double, with the pace set by capacity and exposed to a spending cut by a few large customers, so this is a drastic increase but not a multiplying one.

@@ -1,0 +1,4 @@
+# PWR: Quanta Services, Inc.
+
+Decision: yes
+Reason: Against trailing sales of $37.29 billion, the read estimates AI-related demand could plausibly add $10 billion to $20 billion of annual sales over several years, roughly 25% to 55% above today's level, which it calls a drastic increase for a company of Quanta's size. Quanta sells data center developers and hyperscalers an end-to-end package of generation, substations, transformers, interconnection and inside-the-building electrical work, worth $7 million to $10 million per megawatt, and its core utility business benefits from data center load as well. AI is already changing how fast it grows: quarterly growth rose from 17.5% to 57.4% over four quarters, mostly organic, and backlog reached $63.7 billion with firm orders up 76% in nine months. Labor constraints and reliance on large project awards limit the pace, and the read's range stops well short of doubling.
