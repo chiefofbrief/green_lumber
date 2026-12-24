@@ -1,0 +1,4 @@
+# CORZ: Core Scientific, Inc.
+
+Decision: yes, multiplying
+Reason: Core Scientific's trailing sales are $592 million, but the September quarter alone ran at $931 million a year, nearly all from AI colocation, and the read says sales could rise to several times today's level as contracted CoreWeave capacity is delivered and AMD's 1,120 MW comes online. Leases are priced on electrical capacity, so sales scale with megawatts delivered, and the AMD capacity under contract alone exceeds the company's entire 920 MW of leasable capacity at the end of 2025. The support is its powered sites with secured grid connections across seven states and a record of multiplying colocation sales more than tenfold in a year. The risks are financial, not demand: negative free cash flow of $1.32 billion, rising debt, about $4.4 billion more to fund, and near-total dependence on a heavily indebted tenant.

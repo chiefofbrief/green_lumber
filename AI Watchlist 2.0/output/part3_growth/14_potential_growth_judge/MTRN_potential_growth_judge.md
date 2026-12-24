@@ -1,0 +1,4 @@
+# MTRN: Materion Corporation
+
+Decision: no
+Reason: The read estimates AI-driven wafer and memory production could add perhaps a few hundred million dollars of annual sales over several years, roughly 10% to 20% on trailing sales of $2.22 billion. Materion supplies sputtering targets, packaging materials and precious metal products to chipmakers, and semiconductor sales are about half of revenue, but the same materials go into chips for phones, cars and industrial products. The read sees it benefiting in proportion to the wafer industry's growth rather than disproportionately, and names no AI customers. Much of recent reported growth is also pass-through of precious metal prices, and capex shows no sign of positioning for a step change in volume. AI would make a meaningful contribution, but not a drastic one.

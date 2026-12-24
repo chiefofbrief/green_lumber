@@ -1,0 +1,4 @@
+# RDVT: Red Violet, Inc.
+
+Decision: yes
+Reason: Against sales of about $104 million, the read sees AI adding perhaps $30 million to $80 million of annual sales over four years, roughly 30% to 75% of today's base, as part of a path on which sales could roughly double. The support is that AI-enabled fraud raises the need for identity checks, automated underwriting and investigation agents would query identity data far more often than human analysts, and verifying who stands behind agent-initiated transactions is a new use, all served by its CORE identity graph under fixed-fee licensing. Little of this shows yet, since growth near 20% predates generative AI, and its raw data is largely licensed public records against much larger competitors. The read frames the gain as steady share gains rather than a drastic change, but the amount AI could add is large enough against the company's size to make it much larger, though not more than double on AI alone.

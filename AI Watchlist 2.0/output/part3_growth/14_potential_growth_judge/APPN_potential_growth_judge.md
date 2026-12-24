@@ -1,0 +1,4 @@
+# APPN: Appian Corporation
+
+Decision: yes
+Reason: Appian's sales are $843 million, and the read's plausible case is that AI keeps growth near 20% instead of fading to the low teens, compounding to several hundred million dollars of added annual sales over five years, a large addition against a base this size. That would change how fast the company grows, and the read sees signs of it already, with growth rising from 13% to 22% as AI features were sold and management tying the acceleration to AI demand. Its process engine and data fabric, trusted by governments and regulated industries, make it a natural place to run governed agents, which would raise spending per customer and push more customers into the premium tier. Doubling well ahead of trend would require the new agent control plane to spread beyond Appian's own processes against much larger competitors, and AI coding could erode low-code demand, so the read does not support multiplying.

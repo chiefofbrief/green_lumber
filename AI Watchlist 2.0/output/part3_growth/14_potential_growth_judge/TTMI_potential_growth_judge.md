@@ -1,0 +1,4 @@
+# TTMI: TTM Technologies, Inc.
+
+Decision: yes
+Reason: The read estimates AI boards could double again over a few years, adding $2 billion or more a year and taking total sales to $6 billion or more against trailing sales of $3.83 billion, well above half again today's level. AI is already driving the company, with data center and networking more than doubling to $498 million in the September 2026 quarter and sales up 59.9%. TTM is winning the most complex, highest-value AI server boards, and is investing more than $1.3 billion in AI board capacity in Wisconsin and Malaysia, where customers seeking non-China supply want it. It is not a multiplying case because the estimate stops short of doubling total sales and relies on new capacity coming online on time, with thin free cash flow, rising debt and one customer at about 20% of sales.

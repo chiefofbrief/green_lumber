@@ -1,0 +1,4 @@
+# WDC: Western Digital Corporation
+
+Decision: no
+Reason: Against trailing sales of $14.48 billion, the read sees AI becoming the larger part of Cloud demand within a few years and adding several billion dollars of annual sales, perhaps a third or more on today's base but not a multiple of it. As a pure hard-drive maker with about 89% of sales from cloud customers and long-term agreements into 2029, Western Digital is well placed to hold the data agents and inference generate. But supply from three makers grows only steadily, through more capacity per drive, and a large part of current growth is pricing, about 25% per exabyte in Cloud, that could reverse. It has no product in faster memory or compute and has been slower than Seagate on HAMR, so AI adds meaningfully to sales without drastically enlarging them.

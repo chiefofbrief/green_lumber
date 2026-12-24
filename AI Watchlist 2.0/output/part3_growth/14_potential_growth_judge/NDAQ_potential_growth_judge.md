@@ -1,0 +1,4 @@
+# NDAQ: Nasdaq, Inc.
+
+Decision: no
+Reason: The read estimates that agents for financial crime, regulatory reporting and treasury could add several hundred million dollars of sales to Financial Technology, a roughly $2 billion segment, and that AI could plausibly add a few points to underlying growth against trailing sales of $9.14 billion. Nasdaq is well positioned, with Verafin used by more than 2,800 institutions, new agentic layers in Calypso and AxiomSL, and a listings and index franchise that gains as AI companies grow and go public. But the agent launches are only months old, the contracted backlog has not grown since December 2025, and banks adopt new tools in regulated workflows slowly. It is also not yet shown that agents will become a large new revenue line rather than a reason to renew and reprice existing contracts, so AI adds meaningfully without drastically increasing total sales.

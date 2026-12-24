@@ -1,0 +1,4 @@
+# MOD: Modexus Solutions, Inc.
+
+Decision: yes, multiplying
+Reason: The read sees AI-driven cooling adding on the order of $4 billion to $5 billion of annual sales within about three years, against trailing sales of $3.63 billion. The company targets up to $6.5 billion of data center revenue by fiscal 2029, roughly four times today's segment and close to double the whole company's current sales, with a hyperscale customer already committed to more than $4 billion of purchases over 2027 to 2029. Its portfolio spans both facility heat rejection and liquid cooling near the chip, and data center sales are already 44% of revenue and growing 95%. The limits the read names are capacity, component shortages and margins rather than demand, so even a shortfall would likely leave data center cooling as the clear majority of a much larger business, more than doubling sales.

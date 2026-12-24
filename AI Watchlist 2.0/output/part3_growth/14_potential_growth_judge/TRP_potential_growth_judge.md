@@ -1,0 +1,4 @@
+# TRP: TC Energy Corporation
+
+Decision: no
+Reason: TC Energy owns a continent-scale gas pipeline and storage network that serves power plants, and approved U.S. expansions tied to gas demand from AI show the opportunity reaching its project list, with Bruce Power adding a nuclear angle. The read estimates that the $2 billion of U.S. expansions might add a few hundred million dollars of annual revenue, around 2% of its C$16.34 billion in sales. Even if data center demand keeps producing expansions of that size every year or two, the AI contribution would build only to a mid- to high-single-digit percentage of sales over the decade. Pipeline revenue earns a return on capital rather than a share of the power sold, and high net debt limits how fast it could scale. AI could add meaningfully to TC Energy's sales, but not drastically.

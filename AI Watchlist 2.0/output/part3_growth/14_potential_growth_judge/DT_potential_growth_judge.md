@@ -1,0 +1,4 @@
+# DT: Dynatrace, Inc.
+
+Decision: no
+Reason: The read's plausible outcome is that AI lifts Dynatrace's growth from 16% to 20% back into the 20s and adds perhaps a third to a half of today's $2.18B of sales over the rest of the decade, which it calls substantial but not drastic. Dynatrace is well positioned, with LLM and agent observability, Arize for evaluation, its Grail data store and causal AI, and large enterprise customers whose AI workloads consume its platform at about twice the rate of others under usage-based licensing. But AI is not yet visible in its total growth, its largest customers move cautiously, and clouds, model providers, in-house tools and peers such as Datadog compete for the same need. Spread over several years on a steadily growing base, that gain adds meaningfully to sales without drastically changing how fast they grow.

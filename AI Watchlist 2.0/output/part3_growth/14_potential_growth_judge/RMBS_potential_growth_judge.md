@@ -1,0 +1,4 @@
+# RMBS: Rambus Inc.
+
+Decision: yes
+Reason: The read judges that chip sales could plausibly double from about $450M to around $900M over three to four years, lifting Rambus's total sales from $796.11M toward $1.2B to $1.4B, an addition of roughly half to three-quarters of today's level. Rambus leads in DDR5 registering clock drivers and sells the buffers, power chips and hubs on each module, so its content per module rises as AI servers move to MRDIMM, SOCAMM2 and LPDDR6, while its HBM4, PCIe and CXL controller IP gains from more custom accelerators. Chip sales already rose 22% in the latest quarter on AI demand, and its record shows it can build interface chips into its largest line. The gain would make the company much larger, though less than double, because royalties of about 39% of revenue grow more slowly and its module chips serve all servers, not only AI ones.

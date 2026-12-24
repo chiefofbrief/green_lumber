@@ -1,0 +1,4 @@
+# NTNX: Nutanix, Inc.
+
+Decision: no
+Reason: Nutanix's sales are $2.96 billion, and the read estimates that if private and sovereign inference becomes a meaningful share of enterprise AI and Nutanix becomes a default software layer for it, AI could add $300 million to $700 million of annual sales over several years, roughly 10% to 25% of today's base. Its software already runs many enterprises' private infrastructure, and it has added Enterprise AI, Private Inferencing and an Agent Gateway with budget enforcement. But most inference runs in the public clouds, much AI spend goes to hardware rather than infrastructure software, and the clouds, Red Hat, VMware and hardware vendors offer competing platforms. The read calls this a useful lift but not a drastic one, with VMware replacement likely to remain the larger source of growth.

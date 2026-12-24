@@ -1,0 +1,4 @@
+# NET: Cloudflare, Inc.
+
+Decision: yes, multiplying
+Reason: Cloudflare's sales are $2.73 billion, and the read says AI could add drastically: the $8.6 billion seven-year AI contract alone averages about $1.2 billion a year, or about 45% of trailing sales, on top of an AI-driven acceleration in core growth from about 27% to 39%. If the contract ramps fully and AI keeps core growth above 30%, the read sees sales roughly doubling within three years with AI behind a large part of the increase, a change of trajectory that would carry sales past double as growth continues. The support is Cloudflare's position in front of about 29.9% of the web, where it can identify, meter and charge agents, plus its developer platform, Workers AI, AI Gateway and its record of turning its network into new businesses. The main risks are the undisclosed ramp of the contract, the customer's finances, falling gross margin and a compute footprint far smaller than the hyperscalers'.

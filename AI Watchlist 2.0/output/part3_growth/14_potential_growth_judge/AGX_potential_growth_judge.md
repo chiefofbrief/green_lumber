@@ -1,0 +1,4 @@
+# AGX: Argan, Inc.
+
+Decision: no
+Reason: The read estimates that additional gas plants for AI-driven load or for data center developers could lift Argan's annual sales by several hundred million dollars to around half again over a few years, against trailing sales of $1.35 billion. Argan is well placed as one of a limited number of experienced gas-plant EPC contractors, and AI-linked power demand is already in its sales, which rose 64% in the October 2026 quarter. But it can build only a few large plants at a time, limited by craft labor and turbine supply, so its size is capped by project capacity rather than demand. Its backlog has fallen from $2.9 billion to $2.2 billion, with only about $1.2 billion due in the next year, so AI looks more likely to keep sales elevated than to make the company drastically larger.

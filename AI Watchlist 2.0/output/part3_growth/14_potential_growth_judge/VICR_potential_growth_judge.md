@@ -1,0 +1,4 @@
+# VICR: Vicor Corporation
+
+Decision: yes, multiplying
+Reason: The read estimates AI could add well over $1 billion a year to Vicor's sales over several years, against trailing sales of $560.7 million, which would take sales to more than double today's level. Its two new fabs are planned to give about five times today's capacity from mid-2027, and product sales could plausibly reach several times their current level if demand holds, with royalties from its power patents adding more. Vicor's vertical and power-on-package delivery is designed for AI accelerators, the 10-K claims leadership in powering AI processors, and backlog of $406 million, up 166% and mostly AI, is about 72% of trailing sales. The range is wide, since it depends on fab execution, design wins that have been lost before and patent outcomes.

@@ -1,0 +1,4 @@
+# MTSI: MACOM Technology Solutions Holdings, Inc.
+
+Decision: yes
+Reason: The read judges that AI-driven optical sales could plausibly grow from $510 million to $1.5–2 billion over two or three years of 1.6T and 3.2T upgrades, which against TTM sales of $1.33 billion would roughly double the company and make data centers its largest market by far. MACOM's amplifiers, drivers, lasers and photodetectors sit inside each transceiver, its own InP and GaAs fabs give it the laser content every design needs, and data center sales already grew 74% in fiscal 2026 with faster growth expected in fiscal 2027. That would clearly change how fast MACOM grows and make it much larger. It stops short of `yes, multiplying` because the read frames the outcome as roughly doubling, and its content per link could shrink if co-packaged optics or in-house hyperscaler parts take hold.

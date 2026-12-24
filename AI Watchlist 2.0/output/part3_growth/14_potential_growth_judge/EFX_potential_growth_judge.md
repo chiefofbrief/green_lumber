@@ -1,0 +1,4 @@
+# EFX: Equifax Inc.
+
+Decision: no
+Reason: Against trailing sales of $6.59 billion, the read sees AI adding a few points of annual growth, which over several years might amount to several hundred million to perhaps a billion dollars of added annual sales. Equifax holds proprietary credit, payment, income and employment data that rivals cannot easily copy, and its finished cloud platform lets it build better scores, fraud tools and verification products for agents on that data. But AI so far is embedded in existing products rather than opening a distinct new market, and regulation of AI in credit decisions is a limit. Most sales will still follow lending, hiring and benefits volumes, with AI raising the value of each transaction more than creating new ones, so the gain is meaningful but not drastic.

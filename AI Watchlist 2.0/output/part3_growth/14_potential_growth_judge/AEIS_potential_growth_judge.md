@@ -1,0 +1,4 @@
+# AEIS: Advanced Energy Industries, Inc.
+
+Decision: yes
+Reason: The read judges that AI could plausibly take Advanced Energy's sales from $2.27 billion toward $3.5 billion to $4 billion within a few years, an increase of half or more that it calls drastic relative to the company's size. Data Center Computing, now running at about $1 billion a year on hyperscaler rack power design wins, could double again, and AI-driven chip and memory capacity could add several hundred million dollars to plasma power sales for semiconductor tools. Sales grew 50% in the September 2026 quarter, with these two businesses supplying about 90% of the added revenue, and new high-wattage supplies, a 33 kW rack power shelf and a Thailand factory support further growth. It falls short of more than doubling because three customers made up 54% of revenue, competitors chase the same designs, and sales fell sharply in 2023 and 2024 when conditions weakened.

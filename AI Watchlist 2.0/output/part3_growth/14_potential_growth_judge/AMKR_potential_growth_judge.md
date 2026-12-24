@@ -1,0 +1,4 @@
+# AMKR: Amkor Technology, Inc.
+
+Decision: no
+Reason: The read estimates that if AI packaging doubled or tripled Amkor's computing segment, about $2 billion a year, over several years, AI could add $2 billion to $4 billion, raising total sales of $7.46 billion by roughly a quarter to a half. Its 2.5D packaging, Nvidia prepayments and agreements with TSMC show it is one of the best-placed outside packagers to take overflow from TSMC. But computing is only about a quarter of sales, smartphones and Apple remain a large share whose weakness already offset AI gains in a flat September 2026 quarter, and TSMC's own doubling of packaging capacity could absorb the overflow. The read calls the effect meaningful but probably not drastic, with management guiding only to mid-teens growth, so AI makes sales larger without drastically changing them.

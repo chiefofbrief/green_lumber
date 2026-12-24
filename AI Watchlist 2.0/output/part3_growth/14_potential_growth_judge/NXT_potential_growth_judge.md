@@ -1,0 +1,4 @@
+# NXT: Nextpower Inc.
+
+Decision: no
+Reason: AI helps Nextpower mostly indirectly, as data center load keeps utility-scale solar construction growing and raises demand for its trackers, and the CEO has linked record bookings to data centers. The read estimates this could help sustain high-teens growth and add perhaps $1 billion to $2 billion to annual sales over five years against $3.83 billion today, but that gain would be shared with policy and other load growth and cannot be separated from them. Storage and power conversion sold directly to data center sites could add more, but those businesses were acquired in the last year, start from almost nothing and show no data center orders yet. The read concludes AI is a meaningful support for Nextpower's sales rather than a source of drastic growth.

@@ -1,0 +1,4 @@
+# HPE: Hewlett Packard Enterprise Company
+
+Decision: no
+Reason: Against trailing sales of about $46.7 billion, the read sees AI plausibly adding $10 billion to $20 billion of annual sales over several years, lifting HPE by perhaps a fifth to two-fifths. Its AI system backlog of about $6.8 billion, the Vultr order, AMD Helios racks and Juniper's networking give it real routes into sovereign, neocloud and enterprise AI. But HPE is not a major supplier to the largest hyperscalers' clusters, Juniper networking grew only about 12% in the latest quarter, and much of the recent server growth came from memory-driven prices that could reverse. The read judges the gain substantial but probably not drastic unless HPE wins a much larger share of neocloud or hyperscale builds, which nothing in it yet shows.

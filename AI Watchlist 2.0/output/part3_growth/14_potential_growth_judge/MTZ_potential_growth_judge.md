@@ -1,0 +1,4 @@
+# MTZ: MasTec, Inc.
+
+Decision: no
+Reason: The read estimates that AI-related demand could plausibly add $4 billion to $6 billion of annual sales over several years, roughly 25% to 35% above today's $17.29 billion, and judges that AI is unlikely to drastically increase total sales. MasTec is unusually well placed to sell data center developers a broad package, spanning grid connections, gas pipelines, gas generation, inside-the-site electrical and mechanical work through Superior and Murphy, and fiber. But it is already large and diversified across renewables, roads, utilities and telecom, so AI becomes its largest growth driver rather than a change in its size. Much of the recent AI lift was acquired, integration and debt are real risks, and Communications shrank 12% in the latest quarter.

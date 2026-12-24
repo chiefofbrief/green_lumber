@@ -1,0 +1,4 @@
+# EVRG: Evergy, Inc.
+
+Decision: no
+Reason: Evergy serves the Kansas City area, which has drawn hyperscale campuses, and it has signed electric service agreements carrying $8.9 billion of remaining minimum payments over about 15 years. The read puts those at roughly $0.6 billion a year, and with full energy charges perhaps $0.8 billion to $1.0 billion a year, around 12% to 16% of today's $6.37 billion in sales. Only if the uncontracted multi-gigawatt pipeline converts could the addition reach a quarter of today's sales or more by the early 2030s. Its reach stops at its two states, the sources name no gigawatt figure or customers for signed load, and negative free cash flow means continued borrowing and share issues. AI could add substantially to Evergy's sales and become its leading growth driver, but on the read's figures it would not drastically increase them.

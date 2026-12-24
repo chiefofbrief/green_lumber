@@ -1,0 +1,4 @@
+# DDOG: Datadog, Inc.
+
+Decision: yes
+Reason: The read estimates AI could add several billion dollars of sales over time against $4.28B today, keeping growth in the 20s to 30s for longer than Datadog's size would otherwise allow and adding a large fraction of today's sales. AI is already visible, with the AI-native cohort adding high single-digit points to 35% growth in the September 2026 quarter, and usage-based pricing turns more AI workloads directly into more billed data. Beyond that cohort, enterprise AI workloads add infrastructure, logs and traces to monitor, while LLM Observability, AI cost management and the Bits AI SRE agent open new product lines on a platform customers already consolidate onto. Native tools from clouds and model providers and hard price negotiation by AI-native customers limit the upside, so the read sees a large increase rather than a multiplication.

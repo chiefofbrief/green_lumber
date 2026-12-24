@@ -1,0 +1,4 @@
+# FSLY: Fastly, Inc.
+
+Decision: yes
+Reason: Management's 2029 target of $1.1B to $1.3B, which cites AI traffic, implies adding roughly $400M to $600M, or 55% to 80% of today's $719M of sales, and the read expects a substantial part of that to come from AI traffic and security. Fastly sits on the traffic path, handling around 5 trillion requests a day under usage-based pricing, so more machine-generated traffic lifts delivery revenue directly, and AI Bot Management, the Tollbit paywall and its AI firewall extend a security suite that is already growing 21%. Because the base is small, AI agents becoming a large share of web traffic would be a large relative increase in its sales. The case is fragile, with the ten largest customers supplying 39% of revenue, a larger rival in Cloudflare and no AI product revenue reported yet.

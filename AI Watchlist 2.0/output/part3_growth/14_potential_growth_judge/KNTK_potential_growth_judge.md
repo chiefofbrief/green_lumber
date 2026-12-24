@@ -1,0 +1,4 @@
+# KNTK: Kinetik Holdings Inc.
+
+Decision: no
+Reason: Kinetik gathers and processes gas in the Texas Delaware Basin, upstream of the gas-fired power that West Texas data center campuses plan to generate on site, but the sources show no data center customers, supply agreements or AI plans. The read estimates that even large West Texas power demand would add perhaps 5% to 15% to its 1.99B in sales over several years, through more gas processed and firmer local prices. NGLs and condensate, a large part of its product sales, have little connection to data center power, and the effect would be hard to separate from commodity prices and producer activity. High net debt and concentrated customers limit how fast it can build, and a possible sale to Targa could end it as a separate company. AI could add to Kinetik's sales, but not drastically.

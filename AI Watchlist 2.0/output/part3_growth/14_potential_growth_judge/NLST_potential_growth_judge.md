@@ -1,0 +1,4 @@
+# NLST: Netlist, Inc.
+
+Decision: no
+Reason: The read sees a plausible path to total sales of $500 million to $700 million a year within a couple of years, against TTM sales of $396 million, but most of that gain comes from patent licenses won through litigation rather than from AI demand itself. The expected $292 million a year of Samsung and Micron license revenue is set by settlements, and royalties would only drift up as AI servers use more DDR5 and HBM. Resale of other makers' memory into the AI-driven shortage has lifted sales, but it carries little technology of its own, already fell 45% in a single quarter and is likely to fade as new memory capacity arrives. Netlist's own AI products, low-latency DDR5 modules and CXL memory, are at proof-of-concept or launch stage with tiny R&D behind them, so AI adds to its sales but not drastically or durably.

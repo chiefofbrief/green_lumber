@@ -1,0 +1,4 @@
+# RDWR: Radware Ltd.
+
+Decision: no
+Reason: Radware has relevant products in the traffic path, LLM Firewall, Agent Trust Management and MCP Server Protection, plus bot-management expertise suited to telling legitimate agents from malicious traffic in agentic commerce. The read estimates that selling these widely into its existing cloud application protection customers could add tens of millions of dollars a year to $326.7 million of sales, lifting growth from about 11% into the high teens. That is a meaningful addition but not a drastic one, and a bigger effect would require winning customers well beyond its base against larger vendors and cloud providers that bundle AI security, which the read says the inputs give little basis to expect. No AI revenue is disclosed, its scale track record is weak, with sales only passing their 2022 level in 2025, and the agent products launched only in late 2026.

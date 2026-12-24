@@ -1,0 +1,4 @@
+# TSEM: Tower Semiconductor Ltd.
+
+Decision: yes, multiplying
+Reason: Management's 2028 target of $3.6B of revenue is almost twice the $1.84B of the last four quarters and more than double 2025's $1.57B, with nearly all of the increase coming from silicon photonics and SiGe for AI optical links. Silicon photonics was only about $0.23B in 2025, so reaching the target means AI optics grows to well over half of Tower's sales, changing what kind of company it is. The capacity plan supports it, with 300mm output tripling by late 2027 and still rising to 40,000 wafers a month by 2029, beyond the 2028 target, and customers prepaying to reserve capacity through 2028. Tower leads the merchant silicon photonics market and is already showing the shift, with growth accelerating for five straight quarters, though larger foundries entering the market and delays in Israel or Japan could slow it.

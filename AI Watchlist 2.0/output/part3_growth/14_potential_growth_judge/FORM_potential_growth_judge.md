@@ -1,0 +1,4 @@
+# FORM: FormFactor, Inc.
+
+Decision: yes
+Reason: The read judges that AI could plausibly lift FormFactor's sales toward $1.3–1.5 billion over a few years, against $980.10 million over the last four quarters and roughly double its 2021–2025 range of $663–785 million, making AI the main source of its growth. Its probe cards test HBM stacks, GPUs, custom accelerators, server CPUs and networking chips, every new design needs its own custom card, and SK hynix and TSMC are its largest customers. Record quarterly sales, gross margin rising from 40% to 55%, and a new Texas site aimed at $400 million of annual probe card capacity by 2027 support a much larger business. This is a borderline yes, since the gain above today's annualized $1.12 billion is bounded by capacity and design cycles and falls well short of doubling.

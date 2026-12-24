@@ -1,0 +1,4 @@
+# ENB: Enbridge Inc.
+
+Decision: no
+Reason: Enbridge is well placed to serve data centers through gas transmission and storage, gas utility hookups for large loads and contracted solar such as Clear Fork for Meta, and its 10-K plans integrated solutions for data centers. The read estimates that AI-linked projects might add something like 1B to 2B a year of contract revenue over several years, a few percent of its roughly 29.6B contract revenue base, with higher throughput adding somewhat more. Funding is tight, with free cash flow down to 0.33B and net debt at 109.4B, and even a large program of data center projects would be one growth stream among several for a company of its size. AI could lift growth noticeably in its Gas Transmission and Renewable Power segments, but not the company's sales as a whole. AI is unlikely to drastically increase Enbridge's sales.

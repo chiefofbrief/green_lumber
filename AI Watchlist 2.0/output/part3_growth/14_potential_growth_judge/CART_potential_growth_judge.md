@@ -1,0 +1,4 @@
+# CART: Maplebear Inc.
+
+Decision: no
+Reason: Instacart is well placed to be called by shopping agents, since it aggregates live grocery inventory and pricing across many retailers and runs the shopper network that delivers, and its agreement with Meta's Muse agent shows outside agents already using it. But the read finds that agent orders would partly replace orders placed in its app and could carry lower fees and fewer ads, which make up about 30% of its $4.15 billion of sales and a large share of recent growth. It puts the plausible range from a modest net gain of a few hundred million dollars a year to a loss of advertising growth if agents bypass its storefront. On balance the read concludes AI is more likely to change how Instacart's sales arrive than to drastically increase them, with any meaningful effect unlikely before 2028.

@@ -1,0 +1,4 @@
+# MDB: MongoDB, Inc.
+
+Decision: yes
+Reason: MongoDB's sales are $2.94 billion, and the read estimates that if AI applications and agents become a large share of new enterprise software and MongoDB holds its share of new workloads, AI could add $1 billion to $2 billion to annual sales over several years, roughly 30% to 70% of today's base, mainly through Atlas consumption. That would make sales much larger and change how fast they grow, since usage-based pricing means agents that store and retrieve far more data translate directly into revenue. The support is a document database that already holds operational data, Atlas Vector Search, Voyage AI's embedding models, MCP and agent memory work, and very wide developer reach, plus a record of growing Atlas 27% to 29% a year. Little shows yet and PostgreSQL, cloud databases and AI coding tools could steer workloads elsewhere, so the range is wide and stops short of doubling.

@@ -1,0 +1,4 @@
+# NVDA: NVIDIA Corporation
+
+Decision: yes
+Reason: The read judges that NVIDIA's sales could plausibly reach $500 billion to $700 billion a year within two to three years, against $361.8 billion over the last four quarters, with AI accounting for nearly all of the increase. That would be roughly 40–90% more, supported by a run rate near $463 billion in the latest quarter, $390 billion of supply commitments, demand still exceeding supply and the start of Rubin shipments. NVIDIA is the best positioned company in AI hardware, with CUDA, GPUs, CPUs, NVLink and networking sold as whole rack-scale systems. It stops short of `yes, multiplying` because, at this size, growth now depends on total industry spending, and the read notes a further drastic percentage increase is harder, with financing, power and a leadership change as risks.

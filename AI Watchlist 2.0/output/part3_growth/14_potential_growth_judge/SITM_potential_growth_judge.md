@@ -1,0 +1,4 @@
+# SITM: SiTime Corporation
+
+Decision: yes, multiplying
+Reason: The read judges that organic sales, mostly AI-driven, could plausibly reach $1.2B to $1.5B within a few years, taking total sales toward $1.5B to $2B, two to three times trailing sales of $682.95M. Even setting aside the roughly $345M a year from the acquired Renesas timing business, the organic figure alone is about double today's trailing sales. SiTime's MEMS timing parts go into every switch, network card, optical module and active cable, with a reported 80% share of AI data center and optical module timing, and faster Ethernet and PCIe lanes raise timing content and price per part. Organic sales already rose about 154% in the latest quarter, and the main limits the read names are wafer supply through 2027, integration of Renesas and the risk of an inventory correction like 2023's.

@@ -1,0 +1,4 @@
+# BOX: Box, Inc.
+
+Decision: no
+Reason: Box's sales are $1.27 billion, and the read expects AI to add steadily rather than drastically: if it keeps growth near 10% to 12% instead of falling back to 5%, the cumulative effect is several hundred million dollars of annual sales by the end of the decade, perhaps a fifth to a quarter of sales. Box is well positioned, holding permissioned enterprise content for more than 100,000 organizations, offering permission-aware retrieval and an MCP server, and already seeing growth roughly double from 5% to 10% since its AI plans arrived. But the read treats its AI as a platform upgrade that lifts spending per customer rather than a new line, and Microsoft and Google can bundle retrieval, agents and governance into suites customers already pay for. A drastic increase would need usage-based AI and outside agents to bring material new revenue on their own, for which the read finds no evidence.

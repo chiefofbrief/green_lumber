@@ -1,0 +1,4 @@
+# CMI: Cummins Inc.
+
+Decision: no
+Reason: The read estimates that data center power reaching about $9 billion by 2030 would add roughly $4 billion, about 11% of Cummins' trailing sales of about $35.8 billion, and faster growth in prime power could push that to $5 to $6 billion, about 14% to 17%. Cummins is well placed, with established leadership in diesel backup generators, gas generator sets and engines for on-site prime power, and a global service network, and power generation already supplied about 45% of its growth in the first nine months of 2026. But output is supply constrained, capex is rising only moderately, and its position in gas prime power is less proven. Engines, components and distribution for trucks and industrial equipment make up most of its sales, so AI adds substantial dollars without drastically increasing the company's sales.

@@ -1,0 +1,4 @@
+# AFRM: Affirm Holdings, Inc.
+
+Decision: no
+Reason: The read estimates that better AI underwriting could add a few points a year to growth, amounting to several hundred million dollars to $1 billion of annual sales over several years, against trailing sales of $4.51 billion, which it calls meaningful but not drastic. Affirm's repayment data from more than 553 million loans is proprietary, and its new transformer-based underwriting model is reported to expand approvals and completed purchases. Agent commerce is the larger upside, but the read shows only a draft framework with Consumer Reports and no agent volume, while card networks and larger payment companies are building their own agent products. Growth also depends on outside capital and credit performance, so AI improves Affirm's existing lending rather than drastically increasing its sales.

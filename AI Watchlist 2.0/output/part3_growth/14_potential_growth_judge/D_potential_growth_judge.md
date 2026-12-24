@@ -1,0 +1,4 @@
+# D: Dominion Energy, Inc.
+
+Decision: yes
+Reason: Dominion is the regulated utility for most of Virginia, including Loudoun County, the largest concentration of data centers in the world, and coverage puts its contracted data center capacity at about 54 GW against a peak demand in the low 20s of GW. The read estimates that if even 10 GW of that connects at a high load factor, it would bring roughly $5 billion to $7 billion of annual revenue, 25% to 35% of today's $19.21 billion in sales, with a larger share connecting raising this further. AI growth is already showing, with Virginia revenue up 29% in nine months and its largest customer adding about $570 million. Much of the 54 GW is early agreements, and a possible rate freeze, the NextEra merger and negative free cash flow could slow the build. AI could drastically increase Dominion's sales, though the read does not show them more than doubling.

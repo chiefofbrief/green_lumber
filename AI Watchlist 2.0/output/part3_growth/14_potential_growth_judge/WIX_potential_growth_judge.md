@@ -1,0 +1,4 @@
+# WIX: Wix.com Ltd.
+
+Decision: yes
+Reason: Wix's sales are about $2.2 billion, and the read estimates AI could add several hundred million dollars a year within a few years and more than $1 billion in a strong outcome where Base44 becomes a leading AI app builder, a large increase against today's base. The support is already visible: Base44 reportedly reached $100 million of recurring revenue within a year and likely supplied more than a third of the latest quarter's sales increase, while AI credits are lifting spending per subscriber. Wix also has a 304 million user funnel, hosting, domains and payments that AI-built sites and apps still need, and R&D at about a third of sales. The main offset is that general AI coding tools could erode the core website business, so the net gain could be smaller and doubling is not what the read supports.

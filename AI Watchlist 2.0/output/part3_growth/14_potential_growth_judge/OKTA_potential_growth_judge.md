@@ -1,0 +1,4 @@
+# OKTA: Okta, Inc.
+
+Decision: no
+Reason: Okta's sales are $3.17 billion, and the read estimates that if agents become common and each needs a managed identity, agent identity could add $500 million to $1.5 billion of annual sales over several years, roughly 15% to 45% of today's base. Okta is well placed, with its neutral identity platform across more than 20,000 customers, a full set of agent identity products and a role in standards such as Cross App Access for MCP. But Microsoft, CrowdStrike, the cloud providers and model providers are all moving into agent identity, and growth has slowed to about 12% with R&D barely growing. The read's more cautious expectation is a modest lift of a few points of annual growth, and reaching the top of the range would need Okta to win a share like today's against bundled rivals, so the likely addition falls short of drastic.

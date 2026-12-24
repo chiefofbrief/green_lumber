@@ -1,0 +1,4 @@
+# SNPS: Synopsys, Inc.
+
+Decision: no
+Reason: Synopsys is very well positioned, since every new accelerator, custom chip and multi-die package needs its design software, verification and interface IP, and hyperscalers and labs such as OpenAI and AWS are now buying its tools directly. The read's realistic path, though, is AI holding organic growth in the mid to high teens for several years, close to its historical pace of about 15%, rather than doubling sales, which could add several billion dollars to $9.77 billion of annual sales over five years. Design tools are a small share of chip program costs, so sales rise with the number and complexity of designs rather than with accelerator volume, and Design IP has been flat despite AI products. A faster outcome depends on design agents being paid for through license expansion, which is early, unproven in pricing and contested by Cadence, so AI looks more likely to sustain Synopsys's growth than to drastically change it.

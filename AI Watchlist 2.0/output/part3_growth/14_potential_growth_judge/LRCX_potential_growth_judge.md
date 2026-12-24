@@ -1,0 +1,4 @@
+# LRCX: Lam Research Corporation
+
+Decision: yes
+Reason: The read judges that Lam could plausibly reach the mid-$30 billions in annual sales within a few years, against $26.13 billion over the last four quarters, with AI-driven logic, memory and packaging accounting for most of the rise above its pre-AI peak of $17.43 billion. That means AI adding something like $10 billion to $20 billion, which the read calls a large share of the company. Lam's etch, deposition and clean tools gain from both more wafers and more steps per wafer as gate-all-around, backside power, higher-layer NAND and HBM stacking add intensity, and its packaging tools see growth above 70%. Sales already rose 54% in the September 2026 quarter, but the ceiling is set by chipmakers' budgets and a spending pause would cut sales quickly, so the gain falls short of doubling today's sales.

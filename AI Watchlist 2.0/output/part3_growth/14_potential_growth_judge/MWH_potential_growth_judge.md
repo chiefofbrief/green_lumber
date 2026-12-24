@@ -1,0 +1,4 @@
+# MWH: SOLV Energy, Inc.
+
+Decision: no
+Reason: The read sees SOLV's sales of about $3.7 billion possibly reaching $5 billion to $6 billion a year if data center load keeps driving demand for fast-to-build solar and storage, with data center demand behind only a meaningful share of that increase. Manufacturing, electrification and developers racing to beat expiring solar tax credits also feed its $9.18 billion backlog, so AI is a substantial support rather than a separately measurable addition. Much of the recent jump has already happened, and its AI exposure runs indirectly through developers and utilities, with no named data center customer. Tax credit expiry and component rules could weaken demand after 2027, so AI's own addition looks like a fraction of today's sales rather than a drastic increase.

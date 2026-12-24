@@ -1,0 +1,4 @@
+# ASX: ASE Technology Holding Co., Ltd.
+
+Decision: yes
+Reason: The read estimates AI could lift ASE's roughly $25 billion in sales by 30% to 50% over two to three years, a large increase for a company of its size, with further upside if co-packaged optics or panel-level packaging scale. Leading-edge packaging, much of it AI, is guided to about $4 billion in 2026 from about $1.6 billion in 2025 and to double again in 2027, which would be about a third of today's sales. As the largest outside packager and tester, with 2.5D and 3D, CoWoS-type and HBM integration capabilities, it is the natural alternative to TSMC's tight packaging capacity. Quarterly sales growth has already climbed to 45%, showing AI is changing how fast the company grows, though not enough to double sales given its large base and dependence on how much work TSMC shares.

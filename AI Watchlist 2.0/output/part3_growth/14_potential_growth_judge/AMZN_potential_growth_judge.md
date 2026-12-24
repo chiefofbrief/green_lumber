@@ -1,0 +1,4 @@
+# AMZN: Amazon.com, Inc.
+
+Decision: yes
+Reason: AI is already changing Amazon's growth: AWS growth nearly doubled from 20% to 39%, and AWS holds about $578 billion of commitments, 3.6 times its trailing sales, including expansions of more than $100 billion each by OpenAI and Anthropic tied to its Trainium chips. The read infers that if AWS kept growing at about 35% for two years, mostly from AI, it would add about $130 billion a year, around 16% of Amazon's $797.5 billion of sales, lifting overall growth from the low-to-mid teens toward the high teens. Agent commerce and advertising on its proprietary shopping data could add more, though the read gives no measure of them. Amazon's size means AI would not double its sales within a few years; that would take the CEO's view of AWS passing $1 trillion over 10 to 20 years, and the build is constrained by negative free cash flow, rising debt and customers whose ability to pay depends on their own fundraising.

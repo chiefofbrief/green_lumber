@@ -1,0 +1,4 @@
+# SKHY: SK hynix Inc.
+
+Decision: yes
+Reason: The read judges that more HBM4, server DRAM and new capacity, plus higher HBM contract prices, could lift SK hynix's annual sales above 400T won and possibly toward 500T won, adding as much again as its trailing sales of 269.34T won if the upcycle holds. It is the best placed memory maker for AI, the leading HBM supplier to Nvidia with HBM4 yields above expectations, and it makes all three memory tiers that inference and agents are straining. Sales rose 327.9% in the latest quarter, whose 104.62T won already implies about 418T won a year, and capex has more than doubled to add volume. It stops short of `yes, multiplying` because the read's range reaches only about double, and much of the gain is price, which a turn in the memory cycle could remove.

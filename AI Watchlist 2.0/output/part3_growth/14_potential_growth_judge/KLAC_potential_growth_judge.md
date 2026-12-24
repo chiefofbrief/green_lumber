@@ -1,0 +1,4 @@
+# KLAC: KLA Corporation
+
+Decision: yes
+Reason: The read estimates that AI could plausibly lift KLA's sales toward $20–25 billion within a few years, roughly 40–70% above trailing sales of $14.51 billion, which it calls a large gain for a company of this size, with AI-driven leading-edge, HBM and packaging demand accounting for most of it. KLA is the leading supplier of inspection and metrology, and AI raises the process control needed per wafer through EUV in DRAM and HBM, 2-nanometer nodes and larger packages, so its sales grow faster than wafer volume. Backlog jumped from $7.86 billion to $12.57 billion on AI infrastructure demand, and guidance implies an annualized rate near $19 billion already. The gain would change how fast KLA grows and make it much larger, though not more than double, and its size depends on how long chipmakers sustain current spending.

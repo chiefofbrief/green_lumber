@@ -1,0 +1,4 @@
+# MPWR: Monolithic Power Systems, Inc.
+
+Decision: yes
+Reason: The read says AI could add a great deal to Monolithic Power's TTM sales of $3.74 billion, with AI-related power sales plausibly reaching $3 billion to $4 billion a year within a few years, against Enterprise Data of at least $1.6 billion in 2026, which it says would roughly double the company. Its process and packaging technology suits the dense, high-current power delivery beside accelerators, content per AI server is rising, and Enterprise Data grew 164.6% in the latest quarter to become its largest market. That would change how fast the company grows and make it much larger. It stops short of `yes, multiplying` because the read frames the result as roughly doubling and the gain depends on winning each new accelerator platform, as the 2025 dip showed.

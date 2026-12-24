@@ -1,0 +1,4 @@
+# SBGSY: Schneider Electric S.E.
+
+Decision: no
+Reason: The read estimates AI data center demand could add on the order of €8 billion to €12 billion of annual sales over about three years, against trailing sales of €42.46 billion, raising company sales by roughly a fifth to a quarter. Schneider is well placed, supplying power, cooling and racks as one package and tied to Nvidia's next rack generation, but data centers are only about a quarter of a business that mostly serves buildings, grids, homes and factories. That dilution means even strong data center growth lifts company growth from 5% to 6% toward low double digits rather than changing its trajectory. The industrial data opportunity through PTC is newer, less proven and largely adds existing software sales rather than new AI sales. AI would add meaningfully to Schneider's sales, but not drastically.

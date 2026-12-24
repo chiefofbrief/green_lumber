@@ -1,0 +1,4 @@
+# MRVL: Marvell Technology, Inc.
+
+Decision: yes, multiplying
+Reason: The read judges that AI could plausibly double or triple Marvell's sales over several years, against $10.53 billion of TTM sales, with management targeting about $20 billion in fiscal 2028 and $70 billion to $90 billion by fiscal 2031. Its custom XPU platform for hyperscalers, now at 3nm and building 2nm, and its near-complete optical and electrical link portfolio put it in the two AI sub-sectors with the most upside. Data center sales, already 84% of the company, grew 75% in the latest quarter, and $12.1 billion of foundry and packaging commitments show it is securing supply for a much larger business. The outcome depends on winning and keeping a few large custom programs, but the read's range takes sales past double today's.

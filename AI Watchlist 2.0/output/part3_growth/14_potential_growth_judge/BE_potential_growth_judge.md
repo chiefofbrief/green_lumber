@@ -1,0 +1,4 @@
+# BE: Bloom Energy Corporation
+
+Decision: yes, multiplying
+Reason: Against trailing sales of $3.83 billion, the read sees AI plausibly lifting Bloom's annual sales to several times today's level over the next few years if its 2 GW, and later up to 5 GW, of factory capacity is filled. A backlog reported above $20 billion, more than five times trailing sales, and gigawatt-scale deals with NTT, Google, Oracle, AEP and Brookfield show data centers buying its gas fuel cells for fast on-site power where grid connections are slow. It is selling the same Energy Server it has long made, sales have more than doubled in a year, and product revenue rose 179% in the latest quarter. The range is wide, since firm performance obligations are only $661 million and some of the largest commitments are nonbinding or rely on customer financing, but the potential is a multiple of today's sales.

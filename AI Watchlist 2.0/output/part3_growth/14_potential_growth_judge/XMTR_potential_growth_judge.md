@@ -1,0 +1,4 @@
+# XMTR: Xometry, Inc.
+
+Decision: yes, multiplying
+Reason: The read estimates that if marketplace growth of 30% to 40% a year holds for three more years, sales could reach roughly $2 billion to $2.4 billion, more than doubling trailing sales of about $879 million. AI drives nearly all of that growth, since Xometry's quoting engine and matching algorithm price and route every marketplace order, built on proprietary manufacturing data that foundation models lack. Marketplace revenue grew 43% in the September 2026 quarter while gross margin rose, and enterprise procurement integrations such as Siemens and later agent-driven ordering could add more in a large, mostly offline market. The main risk is that agents let buyers reach suppliers directly and bypass the platform, and Xometry has shown no agent integration yet.

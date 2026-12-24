@@ -1,0 +1,4 @@
+# WCC: WESCO International, Inc.
+
+Decision: no
+Reason: The read estimates that if data center sales keep growing 30% to 50% a year for two to three more years, they could reach $10 to $15 billion, adding $4 to $9 billion, or about 15% to 35% of Wesco's trailing sales of about $26.0 billion. Wesco has already built a $6 billion data center line, up more than 300% since early 2024, and a record backlog up about 80% supports further growth through 2027. But it captures this as a distributor competing on service and scope rather than owning a scarce product, with margins around 21% to 22% and working capital tied up by growth. Most of its sales would still come from general electrical, industrial and utility customers, so AI adds a substantial lift without drastically increasing the company's sales.

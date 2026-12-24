@@ -1,0 +1,4 @@
+# BIP: Brookfield Infrastructure Partners L.P.
+
+Decision: no
+Reason: Against sales of $25.64 billion, the read sees AI adding perhaps a few billion dollars of annual sales over several years, lifting growth by a few points rather than transforming the company. Brookfield Infrastructure holds pieces of the AI power chain, including about 50 data centers with 200 MW of critical load, about 15,000 km of gas transmission pipelines with processing and storage, and transmission networks that could connect new load. But these AI-linked assets are a small part of a broad portfolio of railways, toll roads, ports, towers and regulated utilities. Negative free cash flow, high debt and its practice of selling mature assets also mean AI growth would show gradually and be partly offset, so AI adds to sales but not drastically.

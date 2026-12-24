@@ -1,0 +1,4 @@
+# PROSF: Prosus N.V.
+
+Decision: no
+Reason: The read estimates AI could lift growth by a few points a year across the group, adding perhaps 5% to 15% to trailing sales of 11.77 billion dollars over several years. Its consumer platforms such as iFood, Just Eat Takeaway, OLX and PayU hold large volumes of transaction and listing data, and it has a central AI team and its own assistant, but the read relies on background knowledge because the sources show no AI activity. Any gain depends on many separately run companies adopting AI, which tends to produce improvements spread across the group rather than one large new product, and lower support and logistics costs help margins more than sales. The read states that a drastic increase in sales from AI is not supported, and acquisitions are the larger lever on reported sales.

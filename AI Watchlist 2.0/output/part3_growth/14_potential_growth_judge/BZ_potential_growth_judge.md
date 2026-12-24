@@ -1,0 +1,4 @@
+# BZ: Kanzhun Limited
+
+Decision: no
+Reason: The read estimates that if AI screening and interviewing let BOSS Zhipin charge for completed hires, AI could lift sales by something like 20% to 40% beyond the current trend over several years, against trailing sales of 8.95 billion CNY. Kanzhun has rich proprietary behavioral hiring data, its own hiring-trained model and 6.8 million paying employers, so it is well placed to build such products. But that upper path depends on a successful shift to outcome-based pricing that is still being explored, and without it the gain is more likely a few points of growth a year from upselling. So far AI has strengthened the product rather than created a new revenue line, growth has tracked paying employers, and AI could also reduce hiring demand or let rival agents bypass the platform. Even the favourable case is a meaningful gain rather than a drastic one.

@@ -1,0 +1,4 @@
+# ONTO: Onto Innovation Inc.
+
+Decision: yes
+Reason: The read judges that AI could carry Onto to roughly $2B of annual sales or more over the next few years, against trailing sales of $1.31B, adding something like $500M to $1B with most of it from advanced packaging inspection, and making AI the larger part of its business. Onto's inspection tools check stacked and side-by-side die at each assembly step across foundries, outsourced packagers and substrate makers, so its sales follow the roughly doubling of packaging capacity planned by 2028. Systems and software revenue grew 106% in the latest quarter, the run rate is above $1.6B, and a backlog above $1.3B covers about a year of sales. The gain would change how fast Onto grows and make it much larger, though not clearly more than double, and its ceiling is set by packaging budgets at a few customers, as the 2025 stall showed.

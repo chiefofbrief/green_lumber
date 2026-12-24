@@ -1,0 +1,4 @@
+# STX: Seagate Technology Holdings plc
+
+Decision: no
+Reason: Against trailing sales of $13.80 billion, the read sees AI-related storage rising to roughly $5-8 billion of annual sales within a few years from perhaps $2-3 billion today, an addition of a few billion dollars, which it calls meaningful but not a multiple of today's business. Seagate is well placed as one of three hard-drive makers, with HAMR raising capacity per drive and an analyst estimate taking AI from 18% to 43% of exabyte demand by 2028. But it grows by selling more terabytes per drive and higher prices rather than many more drives, supply is capped by three makers' capacity, and it has no role in the faster memory tiers. Much of the recent gain is pricing, with prices up about 40%, which is the part most exposed to reversal, so AI adds to sales without drastically enlarging them.

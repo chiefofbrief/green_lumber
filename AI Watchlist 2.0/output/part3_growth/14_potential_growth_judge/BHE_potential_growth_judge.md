@@ -1,0 +1,4 @@
+# BHE: Benchmark Electronics, Inc.
+
+Decision: no
+Reason: The read estimates AI could lift Benchmark's sales by 15% to 30% over several years on a base of about $2.95 billion, mostly through $300 to $600 million of added semiconductor equipment subsystem work plus a few hundred million from enterprise AI systems. That is meaningful growth, but it adds to the business rather than changing its trajectory. The equipment link is indirect, since chip tools also serve non-AI chips and follow a cyclical build pattern. On the server side, Benchmark has no disclosed AI revenue, bookings or named AI customer and competes with much larger contract manufacturers that dominate hyperscale volumes, and the read itself says a drastic change would need a large AI server program for which there is no evidence.

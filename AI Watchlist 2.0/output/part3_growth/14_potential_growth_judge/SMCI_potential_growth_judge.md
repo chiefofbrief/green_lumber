@@ -1,0 +1,4 @@
+# SMCI: Super Micro Computer, Inc.
+
+Decision: yes
+Reason: AI has already changed Supermicro's size, lifting trailing sales 156.5% to $53.99 billion, and fiscal 2027 guidance of $72-82 billion implies a further $20-30 billion a year above that, almost entirely from AI systems. Selling more of each data center, including DLC-2 liquid cooling, power and deployment, and winning share in each accelerator generation could add meaningfully again on top. Supermicro ships rack-scale systems for each new Nvidia generation early and also builds AMD Helios and Arm systems, and AI systems are already about 86% of the company. Against today's already enlarged base the gain is large but not clearly a doubling, and negative free cash flow, one customer at 44% of the latest quarter and governance doubts make the range of outcomes wide in both directions.

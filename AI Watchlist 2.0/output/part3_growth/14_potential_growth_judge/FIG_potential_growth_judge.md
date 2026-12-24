@@ -1,0 +1,4 @@
+# FIG: Figma, Inc.
+
+Decision: yes
+Reason: Against trailing sales of $1.40B, the read sees AI plausibly adding a sum comparable to today's sales over several years, if AI credits and add-ons become a standard second revenue stream on top of seats and Figma Make extends its users beyond designers. Figma holds the design context coding agents need, already exposes it through its Dev Mode MCP server, and dominates product design with net revenue retention above 130%. AI already appears in its numbers, with growth rising from 38% to 48% as AI products spread and AI and hosting costs rising by about a quarter of the sales increase. The offset is that agents and model providers' prompt-to-product tools could shrink paid seats, so the net gain could be much smaller, which makes this a drastic increase of about the size of today's sales rather than clearly more than double.

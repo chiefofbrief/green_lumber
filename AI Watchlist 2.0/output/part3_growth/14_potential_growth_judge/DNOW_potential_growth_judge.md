@@ -1,0 +1,4 @@
+# DNOW: Dnow Inc.
+
+Decision: no
+Reason: The read estimates AI-related gas infrastructure and data center construction work could add a few hundred million dollars a year, perhaps 5% to 10% of DNOW's trailing sales of about $4.79 billion. The demand is real, since every gas plant and pipeline serving data centers needs the pipe, valves, fittings and measurement equipment it distributes, and management has described a surge in data center demand. But DNOW benefits secondhand as a distributor of commodity-like products, competing with other distributors, and the sectors AI could touch, Midstream and Downstream and Industrial, mostly serve ordinary energy and industrial customers. Upstream oil and gas and Gas Utilities would still set the overall pace, so AI would add to sales without drastically increasing them.

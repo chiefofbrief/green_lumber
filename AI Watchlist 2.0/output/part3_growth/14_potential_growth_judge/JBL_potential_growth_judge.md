@@ -1,0 +1,4 @@
+# JBL: Jabil Inc.
+
+Decision: yes
+Reason: Jabil's raised fiscal 2027 outlook of $27.6 billion in AI-related sales would add about $13 billion in a single year, lifting total sales from about $40.2 billion toward $50 billion, a rise of about 39% that is almost entirely AI. That changes how fast a company of this size grows, and the read expects accelerator volume and networking to add further beyond fiscal 2027. The support is strong: Intelligent Infrastructure nearly doubled from fiscal 2024 to fiscal 2026, sales rose 51.1% in the November 2026 quarter, and customers such as Amazon, Arista and Nvidia are signaling demand. It is not a multiplying case because the large existing base, price competition in assembly and reliance on one customer at 20% of sales make doubling total sales unlikely.

@@ -1,0 +1,4 @@
+# RDDT: Reddit, Inc.
+
+Decision: no
+Reason: Against sales of $3.09 billion, the read sees AI-driven ad targeting, bidding, conversational search and reviews potentially adding a billion dollars or more over several years, and licensing adding a few hundred million dollars even if it tripled, a high-single-digit share of today's sales. Reddit's constantly refreshed archive of human conversation is hard to replicate and among the most cited sources for AI models, and its communities carry purchase intent that its own models can turn into higher ad prices. But contracted licensing revenue fell from $143.7 million to $62.4 million over 2026, with few buyers who also compete with Reddit for attention. The advertising gain depends on traffic holding up, which AI search is eroding in the US, so the read judges the net addition meaningful rather than drastic.

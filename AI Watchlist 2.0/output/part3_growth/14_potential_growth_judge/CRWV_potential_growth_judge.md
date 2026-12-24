@@ -1,0 +1,4 @@
+# CRWV: CoreWeave, Inc.
+
+Decision: yes, multiplying
+Reason: CoreWeave's trailing sales are $9.89 billion, all of them from AI, and the read says its contracted backlog implies they could more than double within two years if capacity opens on schedule. About $48 billion of obligations fall due within 24 months, averaging about $24 billion a year, and the $132.3 billion backlog supports sales well above today's for about five years, with management saying demand is 10 times capacity through 2027. Its early access to new NVIDIA systems, highly rated cluster software and multi-year take-or-pay contracts with Microsoft, OpenAI, Meta and Jane Street show it has already won the demand. The limit is delivering capacity and getting paid, given capex of $37 billion to $39 billion, net debt of $60.6 billion and heavy customer concentration.

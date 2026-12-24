@@ -1,0 +1,4 @@
+# IESC: IES Holdings, Inc.
+
+Decision: yes
+Reason: The read estimates that AI-driven data center work could add $2 billion to $4 billion of annual sales against trailing sales of $4.48 billion, which would make IES a much larger company. Its Communications, Commercial & Industrial and Infrastructure Solutions segments, about $3.26 billion of fiscal 2026 sales, grew 48% to 75% almost all organically, and backlog more than doubled to $4.96 billion on data center demand. It combines a national electrical and low-voltage workforce with its own bus duct and generator enclosure products, and a new Abilene plant adds capacity. The read's range of roughly 1.5 to 1.9 times today's sales falls short of more than doubling, and growth is limited by skilled labor, plant capacity and about $1.47 billion of backlog that is not yet enforceable.

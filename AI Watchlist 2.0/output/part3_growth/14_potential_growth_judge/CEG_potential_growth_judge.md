@@ -1,0 +1,4 @@
+# CEG: Constellation Energy Corporation
+
+Decision: no
+Reason: The read estimates the new capacity tied to AI, including Google's added nuclear output, the Calvert Cliffs expansion, the Crane restart and gas sales to data centers, could add a few billion dollars a year at contract prices, perhaps 5% to 10% of trailing sales of $34.25 billion. Constellation is exceptionally well placed, with the largest U.S. nuclear fleet and four 20-year hyperscaler contracts, but much of that contracted revenue, such as Meta's Clinton purchase, replaces power its plants already sell. AI's larger effect may come through higher power prices across the fleet, which the read says is hard to size. Against a base this large, and with most new capacity arriving from 2028 to 2032, AI would add to sales without drastically increasing them.

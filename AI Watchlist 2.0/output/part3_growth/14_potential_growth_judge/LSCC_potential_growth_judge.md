@@ -1,0 +1,4 @@
+# LSCC: Lattice Semiconductor Corporation
+
+Decision: yes
+Reason: The read judges that data center sales could plausibly carry Lattice from $809 million of TTM sales to $1.5–2 billion within a few years, roughly doubling the company, with AI servers the main driver. Its low-power control and security FPGAs are gaining content toward three to four per server, FPGA sales rose 89% in the latest quarter to a run rate near $1 billion, and management targets at least 60% growth in 2027. That clearly changes how fast Lattice grows and makes it much larger. It stops short of `yes, multiplying` because the read calls the gain roughly doubling rather than more, about $200 million a year of it comes from the acquired AMI firmware business, and Lattice's growth is capped by server counts and the small dollar value of each control FPGA.

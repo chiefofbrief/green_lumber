@@ -1,0 +1,4 @@
+# SIMO: Silicon Motion Technology Corporation
+
+Decision: no
+Reason: The read estimates that AI-related storage could plausibly add $500M to $1B of annual sales within a few years, against trailing sales of $1.63B, a significant addition of up to around half of today's level. Boot drives in NVIDIA MGX designs are already ramping, and MonTitan controllers target QLC and TLC drives for AI data centers. But the larger part of that range depends on winning hyperscaler and module-maker designs in an enterprise controller market where large NAND makers mostly use their own controllers, Silicon Motion is still early, and Gen5 adoption has lagged. Much of the boot drive revenue is flash memory passed through at higher prices, so this is a borderline no: AI adds meaningfully, but the likelier outcome is nearer the lower end and not a drastic change in the company's size.

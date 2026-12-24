@@ -1,0 +1,4 @@
+# ATEYY: Advantest Corporation
+
+Decision: yes
+Reason: The read estimates AI could lift Advantest's roughly 1.46 trillion JPY in sales by a further 30% to 60% over two to three years, on top of sales that have already about tripled in two years, most likely because of AI. Every accelerator and HBM stack has to be tested, AI chips need more test time, and advanced packaging adds test steps, while its V93000 platform leads in testing high-performance SoCs. Sales rose 78% in the September 2026 quarter, and the read places the remaining upside as large though exposed to a cyclical pause once tester capacity catches up. A further gain of up to 60% from today's level would make sales much larger again, though the read stops short of a further doubling and the inputs give no backlog or guidance to confirm it.

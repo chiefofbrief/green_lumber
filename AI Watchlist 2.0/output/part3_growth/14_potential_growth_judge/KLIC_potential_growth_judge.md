@@ -1,0 +1,4 @@
+# KLIC: Kulicke and Soffa Industries, Inc.
+
+Decision: yes
+Reason: The read judges that AI could plausibly help sustain Kulicke and Soffa's sales around $1.5–2 billion, against $1.18 billion in fiscal 2026 and two to three times the fiscal 2025 trough. AI-driven ball bonding demand already lifted that line 162% to $768 million, the latest quarter annualizes to $1.64 billion, and a tripled backlog points to fiscal 2027 sales at least 39% higher. The more durable part is thermo-compression bonding for AI processors, HBM and co-packaged optics, where it has shipped the first fluxless panel-level systems and Advanced Solutions rose 55%. This is a borderline yes, because much of today's gain is a ball bonding wave that could reverse, so a lasting AI step-up depends on TCB growing into a business of several hundred million dollars.

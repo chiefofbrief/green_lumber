@@ -1,0 +1,4 @@
+# BKR: Baker Hughes Company
+
+Decision: no
+Reason: Baker Hughes is well placed in behind-the-meter gas power for data centers, with $4.9 billion of data center power orders so far in 2026, a 1.1 GW order from a major technology company and Chart's heat rejection equipment to bundle with its turbines. The read estimates that data center power could reach $4 billion to $7 billion of annual sales by 2028 or 2029, about 15% to 25% of today's $28.74 billion, before service revenue and Chart's cooling sales. That would make AI the main source of growth in IET, but oilfield services is still about half of sales and declining, which offsets part of the gain. A tight turbine supply chain and $12.86 billion of net debt also cap how fast the orders can turn into sales. AI adds substantially to the company, but not enough to drastically increase its total sales.

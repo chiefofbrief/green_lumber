@@ -1,0 +1,4 @@
+# STRL: Sterling Infrastructure, Inc.
+
+Decision: yes
+Reason: The read judges that AI-driven site and electrical work could lift Sterling's sales by $2 billion to $3 billion more over the next few years, from $4.31 billion toward $6 billion to $7 billion, roughly half again or more, after AI has already roughly doubled them. Its E-Infrastructure segment, now 83% of sales, prepares data center and fab sites, and the CEC purchase lets it add electrical scope on the same projects, raising revenue per site. Signed and unsigned backlog of $6.14 billion, about 142% of trailing sales, and management's nearly $8 billion scope of work support that path. It falls short of another doubling because the read's range stops at $7 billion, concentration in one segment is high, and contracts can be ended at the customer's convenience.

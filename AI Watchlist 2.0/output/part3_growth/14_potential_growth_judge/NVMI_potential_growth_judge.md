@@ -1,0 +1,4 @@
+# NVMI: Nova Ltd.
+
+Decision: yes
+Reason: The read judges that AI could help Nova reach well above its trailing sales of $1.00B over several years, adding several hundred million dollars a year, and sustain growth in the 20% to 30% range for longer than a normal equipment cycle allows. That rests on AI steps being measurement-heavy: HBM die stacking, through-silicon vias, hybrid bonding and 3D logic all add metrology per wafer, and advanced packaging capacity is set to roughly double by 2028, with Nova already a tool of record in AI chip packaging. Quarterly growth rising from 10.3% to 28.2% this year shows the effect has started. AI would not change what kind of company Nova is or more than double it, and the ceiling is set by chipmakers' budgets, but a gain of this size against a $1.00B base would make it much larger.

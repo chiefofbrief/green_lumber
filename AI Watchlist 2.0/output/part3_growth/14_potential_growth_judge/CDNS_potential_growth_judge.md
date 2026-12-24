@@ -1,0 +1,4 @@
+# CDNS: Cadence Design Systems, Inc.
+
+Decision: no
+Reason: The read estimates that AI chip design spending and design agents could keep Cadence's growth at 15% to 20% rather than its older low-to-mid-teens range, adding roughly $1.5B to $3B of annual sales over several years against about $6.1B today. Cadence gains whichever accelerators win, through its design software, emulation hardware and HBM, SerDes and UALink interface IP, and its record $8.2B backlog shows demand is already strong. But chip design budgets grow with the industry and Cadence already holds a large share, so the read sees a drastic percentage increase as less likely. The distinctive upside is pricing design agents against engineering labor, which is not yet shown in revenue, so AI adds meaningfully to sales but does not drastically increase them.

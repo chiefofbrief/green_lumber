@@ -1,0 +1,4 @@
+# DASH: DoorDash, Inc.
+
+Decision: no
+Reason: Against trailing sales of 17.06 billion dollars, the read expects AI to add modestly: better recommendations, dispatch and customer tools could lift order frequency and conversion by a few percent. Even in its best scenario, where agents become a meaningful share of local commerce and DoorDash captures a disproportionate part by staying open to them, the gain reaches only a high single-digit to low double-digit share of sales over several years. Its proprietary order data and openness to third-party agents are real advantages, but rivals can open to agents too, and agent ordering is likely to route existing demand as much as create new demand. Autonomous and drone delivery mainly lower costs, and agents could also shift consumers toward competitors or reduce fees, offsetting part of the lift.

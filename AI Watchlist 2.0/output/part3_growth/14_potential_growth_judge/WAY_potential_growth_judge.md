@@ -1,0 +1,4 @@
+# WAY: Waystar Holding Corp.
+
+Decision: yes
+Reason: Against trailing sales of $1.26 billion, the read sees agentic AI taking on appeals, coding and documentation work and lifting organic growth from about 10% to the mid-teens, adding several hundred million dollars over several years. Beyond that, if autonomous revenue cycle products replaced provider labor and outsourcing spending, a pool much larger than software spending, even a small share could add a sum comparable to a large part of today's sales. Waystar is well placed to pursue this, with a claims network covering about 60% of US patients, a two-decade library of payer rules, AI already in about half its products and analytics callable by assistants over MCP. Competition from EHR vendors and large technology firms makes the larger step uncertain, and organic growth has not yet sped up, but together the two routes could make the company much larger than it is today, though not more than double.

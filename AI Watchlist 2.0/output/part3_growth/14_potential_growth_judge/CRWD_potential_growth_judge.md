@@ -1,0 +1,4 @@
+# CRWD: CrowdStrike Holdings, Inc.
+
+Decision: no
+Reason: CrowdStrike's sales are $5.75 billion, and the read estimates that if agent protection, identity and governance become modules most customers buy, AI security could add something like 10% to 20% to organic sales over several years. That is material, but the read says it is unlikely by itself to transform sales; it would mainly help keep growth in the mid-twenties rather than let it fade. CrowdStrike is among the best positioned in Trust, with its sensor on the endpoints and workloads where agents run, Falcon Guardian, the OpenAI and NVIDIA ties and acquisitions covering agent identity and governance. The large rise from Zscaler would be acquired growth, not new demand from AI, so it does not count toward a drastic AI-driven increase.

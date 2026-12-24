@@ -1,0 +1,4 @@
+# EXPE: Expedia Group, Inc.
+
+Decision: no
+Reason: Expedia is well placed to be the booking tool agents call, since its B2B business already supplies inventory and booking to about 75,000 partners, it has 3.9 million directly connected lodging properties, and its partnership with Meta's Muse keeps it in that agent's transactions. The read estimates that agent bookings might add a few points of growth a year within several years, worth several hundred million dollars a year against $16.2 billion of sales. Part of that would be offset in its consumer brands, 62% of revenue, which could lose direct bookings and pay more for traffic if agents take over trip planning or book directly with hotels. The read concludes the net effect is likely a shift toward B2B rather than a drastic rise in total sales.

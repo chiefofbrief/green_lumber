@@ -1,0 +1,4 @@
+# ECG: Everus Construction Group, Inc.
+
+Decision: yes
+Reason: The read judges that if data center building and rack density keep rising, Electrical and Mechanical could plausibly double again over several years, taking Everus's total sales from $4.66 billion toward $7 billion to $9 billion, which it calls a drastic increase for a company of this size. AI is already the main driver of growth: E&M supplied about 93% of the 2026 sales increase, quarterly growth accelerated from 25% to 40%, and backlog rose 86% to $5.48 billion. Its transmission and distribution crews could add utility connection work for new data center load on top of its inside-the-fence electrical and mechanical work. It stops short of more than doubling total sales because the ceiling is set by its regional footprint, its ability to staff projects and heavy customer concentration, with one customer at 17.9% of sales.

@@ -1,0 +1,4 @@
+# SO: The Southern Company
+
+Decision: no
+Reason: The read estimates that Southern's roughly 21 GW of signed large-load contracts, if fully connected and highly utilised, could add about $5 billion to $10 billion of annual revenue, or 15% to 30% of its $31.20 billion in sales, plausibly a quarter or more by the early 2030s. Its position is strong, with signed contracts including OpenAI and Alphabet, minimum bills, an integrated fleet including nuclear, and data center use already up 59% in the third quarter of 2026. But contracted load ramps over years and may not all be used, so the lower end is more likely near term, and regulators are steering large-load revenue toward bill relief for other customers. Growth of a quarter on a $31 billion base is a large gain for a utility but does not make sales drastically larger than they are today.

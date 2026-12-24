@@ -1,0 +1,4 @@
+# CNP: CenterPoint Energy, Inc.
+
+Decision: no
+Reason: CenterPoint's Houston Electric is in the path of the Texas data center buildout, with about 12 GW of potential large load pending in ERCOT's Batch Zero and peak load forecast to rise nearly 50% by 2029. As a wires-only utility in Houston, it earns delivery charges on the rate base it builds, not the value of the power data centers consume, and the sources do not split data centers from other drivers such as refining and manufacturing. The read estimates that serving the pending load could lift electric revenue by perhaps $1 billion to $2 billion a year by the early 2030s, about 10% to 20% of its $9.82 billion in sales. Sales of gas utilities would partly offset that, leaving steady high single-digit growth. AI could add meaningfully to CenterPoint's sales, but not drastically.

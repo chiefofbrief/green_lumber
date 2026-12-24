@@ -1,0 +1,4 @@
+# FN: Fabrinet
+
+Decision: yes, multiplying
+Reason: The read estimates that filling the capacity Fabrinet is building, put at about $9.8 billion of production capability by early 2027, would add roughly $4 to $5 billion and nearly double trailing sales of about $5.1 billion within two years or so, mostly from AI data center optics. Beyond that, optics inside the rack and co-packaged optics could add more over a longer horizon, which would carry sales past double today's level. The support is concrete: data center products grew 78% in the September 2026 quarter, growth has quickened for seven straight quarters, and Fabrinet replaced falling NVIDIA volume with new Amazon programs. The main risks are customer concentration and negative free cash flow, which could leave new capacity underused if a major customer moves volume.

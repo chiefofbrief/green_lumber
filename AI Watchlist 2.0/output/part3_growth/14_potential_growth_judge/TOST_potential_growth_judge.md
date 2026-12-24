@@ -1,0 +1,4 @@
+# TOST: Toast, Inc.
+
+Decision: no
+Reason: About 82% of Toast's $7.15 billion of sales is technology services, mostly payment processing that follows restaurant spending, so AI acts mainly on the license line of about $1.1 billion. The read estimates that AI features such as Toast IQ, built on hard-to-replicate data from roughly 20% of US restaurants, could add a few hundred million dollars a year over several years through higher pricing per location and more modules, a small share of total sales. Agent ordering could add transaction volume, but it would mostly redirect orders restaurants would receive anyway, and the read finds no agent-ordering or protocol product. With no AI revenue or uplift visible yet and growth still driven mainly by adding locations, the read concludes AI is unlikely to drastically increase Toast's sales.

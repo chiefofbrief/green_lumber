@@ -1,0 +1,4 @@
+# ETR: Entergy Corporation
+
+Decision: yes
+Reason: Entergy has won some of the largest data center projects anywhere, including Meta's Hyperion campus backed by 5,278 MW of dedicated gas plants approved in December 2026, Google's West Memphis campus and an Amazon Web Services agreement for two campuses in Mississippi. The read estimates that Hyperion alone could bring roughly $3 billion to $4 billion of annual revenue, and that data centers together could add $4 billion to $6 billion a year by the early 2030s, about 30% to 40% of today's $14.04 billion in sales. Minimum bills and customer advances shift much of the risk to the hyperscalers, and AI growth is already starting to show in industrial usage and a 15% rise in utility revenue. Heavy capital needs, equity still to raise and concentration in a few customers are the main risks. AI could drastically increase Entergy's sales, though the read's range stops short of doubling them.

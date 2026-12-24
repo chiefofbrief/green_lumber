@@ -1,0 +1,4 @@
+# JCI: Johnson Controls International plc
+
+Decision: no
+Reason: Against sales of $25.67 billion, the read sees AI lifting Johnson Controls' growth into the low to mid teens for several years and adding perhaps several billion dollars of annual sales, which it calls meaningful but not a transformation. The company is well placed on facility cooling, with data centers leading a 35% rise in orders and 43% rise in backlog in fiscal 2026 and capex nearly doubling to add chiller capacity. Its position at the chip is weaker, resting on the small Alloy Enterprises purchase against earlier rivals and the risk that hyperscalers build their own thermal capabilities. Building controls, fire, security, refrigeration and services are large and grow with ordinary construction, so even a much larger data center business would remain one part of a broad company.

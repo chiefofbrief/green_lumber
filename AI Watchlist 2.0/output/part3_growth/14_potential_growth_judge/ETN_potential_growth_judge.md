@@ -1,0 +1,4 @@
+# ETN: Eaton Corporation plc
+
+Decision: no
+Reason: Against trailing sales of $31.98 billion, the read sees AI adding something like $8-12 billion of annual sales over several years, perhaps a quarter to a third on today's base. Eaton is among the best placed electrical suppliers, selling most of the data center power chain from medium-voltage switchgear to UPS and modular power rooms, with data center orders more than doubling and a backlog of $26.2 billion. Boyd Thermal adds liquid cooling and Resilient gives it a route into solid-state transformers and 800 V DC, though those newer designs are probably beyond 2027. Aerospace, buildings, utilities and industrial markets make up most of the company and grow more slowly, so the gain is large in dollars but not a drastic change to Eaton's total sales.

@@ -1,0 +1,4 @@
+# AVPT: AvePoint, Inc.
+
+Decision: yes
+Reason: AvePoint's sales are $488 million, and the read estimates that if AI governance sustains growth in the mid-twenties instead of fading toward the mid-teens, sales could reach around $1 billion within four to five years, with AI-related products and AI-driven expansion a large part of the gain. That is a large increase for a company this size and a change in how fast it would grow compared with the fade it would otherwise face. The support is concrete: AvePoint already governs the data Copilot and other agents read, AgentPulse is credited with record net new recurring revenue, recurring revenue is growing 27%, and Gartner includes it in its agent management category. The read calls this an extension of current growth rather than a step change, with a sharper rise dependent on Microsoft not absorbing agent governance, so the doubling is not mainly AI's doing and does not count as multiplying.

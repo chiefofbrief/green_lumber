@@ -1,0 +1,4 @@
+# XE: X-Energy, Inc.
+
+Decision: yes, multiplying
+Reason: Trailing sales are $198 million, almost all development revenue, while the read sees reactor, fuel and service sales running into billions of dollars a year in the 2030s if the AI-linked projects are built, many times today's revenue. Amazon owns about 23% of the company, holds first priority on Xe-100 manufacturing slots from 2031 to 2039 and is working toward at least 5 GW of capacity, with the AEP, Tract and Energy Northwest projects adding further data center demand. Its proprietary TRISO-X fuel could add recurring revenue for every reactor deployed. The range of outcomes is very wide, since customer commitments are contingent and first-of-a-kind nuclear projects tend to overrun, and little will show as product sales before the early 2030s. But the question is what AI could do, and the potential is a multiple of today's sales.

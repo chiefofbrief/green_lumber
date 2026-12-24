@@ -1,0 +1,4 @@
+# KEX: Kirby Corporation
+
+Decision: no
+Reason: The read estimates that if data center demand kept Kirby's power generation line growing 20% to 25% a year, it could add a few hundred million dollars of sales over several years, roughly 10% of trailing sales of $3.60 billion, with only part of it from data centers. Kirby engineers, packages and rents generator systems and counts data centers among its customers, but its range sits mostly below the scale of large campuses, so it benefits as a packager, distributor and rental provider rather than a primary supplier. Supplier lead times limit how fast orders become sales, and nothing shows a plan to make data center power a central business. Marine transportation, 58% of sales, sets overall growth and has no AI link, so the effect is meaningful for the segment but not drastic for the company.

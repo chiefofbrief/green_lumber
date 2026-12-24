@@ -1,0 +1,4 @@
+# VIA: Via Transportation, Inc.
+
+Decision: no
+Reason: Via's sales are about $526 million, and the read sees AI mainly helping it sustain its existing 25% to 30% growth for longer, with the added sales coming mostly from winning more transit networks and AI serving as a reason customers choose Via. Its proprietary trip data and planning tools are a real advantage, but the read notes that AI improves margins and win rates more than it opens a new product line, since much of the revenue is services sold to budget-bound government buyers. A drastic increase would most likely require autonomous transit at scale with Via's software running the fleets, which the read calls speculative and gives no basis for sizing. On what the read supports, AI adds to Via's sales without changing how fast they grow or how large they could become.

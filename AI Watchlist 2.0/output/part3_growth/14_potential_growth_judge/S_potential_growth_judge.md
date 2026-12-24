@@ -1,0 +1,4 @@
+# S: SentinelOne, Inc.
+
+Decision: no
+Reason: SentinelOne is well positioned to protect AI agents from the endpoints and cloud workloads where its software already runs, with Prompt Security guardrails, AI Security Posture Management and Agentic Detection and Response sold as additions to its platform. The read estimates that AI security could add a few hundred million dollars a year over several years to $1.15 billion of sales, a meaningful share, but concludes it would lift growth rather than transform the company. AI security revenue is undisclosed and, despite reportedly tripling, has not raised total growth, which has held near 21% for seven quarters. Its weak finances, with a $450.7 million net loss and thin free cash flow, and competition from broader security platforms and AI providers further limit how much it can capture.

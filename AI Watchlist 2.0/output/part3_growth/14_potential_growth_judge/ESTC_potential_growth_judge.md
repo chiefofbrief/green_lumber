@@ -1,0 +1,4 @@
+# ESTC: Elastic N.V.
+
+Decision: no
+Reason: The read's plausible outcome is that AI adds several hundred million dollars to a billion dollars of annual sales over several years against $1.87B today, pushing growth into the 20s without multiplying sales. Elastic is well positioned for agent retrieval as the most downloaded open source vector database, with hybrid search, Jina AI models, an Agent Builder and usage-based cloud pricing that scales with data indexed and queries run. But growth has held at 15% to 20% despite years of AI positioning, and its own 10-K warns that significant AI revenue may take years. A drastic increase would need Elastic to win retrieval decisively against native vector databases, MongoDB and the clouds, which is not yet clear, so AI adds to sales but not drastically.

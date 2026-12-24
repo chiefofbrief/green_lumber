@@ -1,0 +1,4 @@
+# SAIL: SailPoint, Inc.
+
+Decision: yes
+Reason: SailPoint already governs human, machine and agent identities in one data model with connectors across large enterprises, and every agent is a new identity that needs an owner and certified access, a need its own survey shows is almost entirely unmet. AI-driven ARR has passed $120 million, roughly a tenth of $1.21 billion of sales, and the reported 2029 plan of $800 million of AI ARR would add an amount equal to about two-thirds of today's sales within a few years. The read notes that not all of it would be additional, since some AI revenue may replace other growth and total growth has slowed to 16.5%, partly because of the SaaS migration. Even so, AI could raise sales substantially and make the company much larger, though competition from Microsoft, Okta and Palo Alto Networks keeps it short of more than doubling them on the evidence given.

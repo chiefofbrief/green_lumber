@@ -1,0 +1,4 @@
+# PGY: Pagaya Technologies Ltd.
+
+Decision: no
+Reason: Pagaya's $1.35 billion of sales already come almost entirely from its AI credit models, so AI cannot add a new revenue line on top of them; what it can do is extend the same business through better models, more lending partners and new asset classes. The read allows that this could lift sales by a large fraction over several years if volume keeps growing near 29% and fees stop compressing, but that growth is gated by investor appetite for the loans Pagaya must fund, not by AI. The one genuinely new channel, serving credit decisions to AI agents, has no product or evidence of demand in the read, and its static, governance-gated models and regulatory scrutiny make it unlikely to show for years. On balance the read concludes AI is more likely to sustain Pagaya's existing growth than to drastically increase sales beyond what loan volume and funding markets allow.

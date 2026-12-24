@@ -1,0 +1,4 @@
+# ZG: Zillow Group, Inc.
+
+Decision: no
+Reason: The read estimates AI could plausibly add a few hundred million dollars a year over several years, roughly 10% to 15% of trailing sales of $2.86 billion, through higher fees from agents and landlords, transactions routed from AI assistants and paid AI software. Zillow has proprietary housing data, the Zestimate models, and integrations with Claude and ChatGPT that put its listings and tools inside assistants. But much of its listing data is licensed from MLSs whose rules can restrict AI use, its AI work so far looks like additions to the existing business, and R&D is flat. A drastic increase would require Zillow to become the default real estate tool inside assistants and monetize that better than its own sites, which is unproven, while losing traffic to assistants could offset the gains.

@@ -1,0 +1,4 @@
+# DTM: DT Midstream, Inc.
+
+Decision: no
+Reason: DT Midstream owns interstate pipelines, storage and laterals in markets where gas plants for data centers are being planned, the layer the Power sub-sector names as short of capacity. The read estimates that a program of several hundred million dollars of power-related pipeline expansions would add something like 50M to 150M a year, roughly 4% to 11% of its 1.33B in sales, with higher throughput on existing pipes adding a little on top. Gathering, which follows producers' drilling rather than data centers, will remain a large part of sales, and the sources show no data center contracts or named projects. Its record points to incremental growth from contracted, fee-based capacity rather than a step change. AI could give DT Midstream a meaningful lift, but not a drastic increase in sales.

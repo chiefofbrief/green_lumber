@@ -1,0 +1,4 @@
+# PWR: Quanta Services, Inc.
+
+Decision: no
+Reason: The read estimates that AI-related demand could plausibly add $10 billion to $20 billion of annual sales over several years, roughly 25% to 55% above today's $37.29 billion, and calls that drastic only in absolute terms. Quanta is one of the best placed companies for AI power, selling turnkey packages from generation and high-voltage interconnection to inside-the-building electrical work, and making some of the scarce transformers itself. Its quarterly growth accelerated to 57% in September 2026 and backlog reached $63.7 billion, so AI is clearly lifting growth. But against its size, the read's central range is a large rather than drastic increase, because much of its utility work is driven by needs beyond data centers and skilled labor limits how fast the backlog can be worked.

@@ -1,0 +1,4 @@
+# AMSC: American Superconductor Corporation
+
+Decision: no
+Reason: Against trailing sales of $349 million, the read sees a handful of data-center-driven power quality orders worth tens of millions of dollars each adding perhaps 10-20% to sales. AMSC's D-VAR and related voltage control systems help utilities keep weak grids stable as they connect large AI loads, so its main route is indirect, through utility grid spending. A larger change would need sustained direct sales to data centers or an 800 V DC conversion product, and the read finds neither started, with no data center customer, order or product aimed at DC designs. Direct data center sales would also pit it against much larger electrical equipment makers, so AI looks more likely to add a steady, modest increment than to drastically increase its sales.

@@ -1,0 +1,4 @@
+# DELL: Dell Technologies Inc.
+
+Decision: yes
+Reason: AI has already driven Dell's sales up 72% in a year to about $179 billion, and its AI backlog of about $132 billion and quarterly AI orders near $60 billion suggest annual AI server sales could exceed $100 billion within a year or two, against about $25 billion in fiscal 2026. That would make AI the majority of sales and roughly double the company from its fiscal 2026 size, a drastic change in how fast it grows. Measured against today's trailing sales, which already include much of the AI ramp, the further gain is large but short of doubling again, so this is a yes rather than a multiplying case. Dell's enterprise reach, services and financing support the volume, while thin AI server margins, a few large buyers and memory-driven traditional server prices that could reverse are the limits.

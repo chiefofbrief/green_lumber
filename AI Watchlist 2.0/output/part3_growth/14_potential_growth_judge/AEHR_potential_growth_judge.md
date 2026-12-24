@@ -1,0 +1,4 @@
+# AEHR: Aehr Test Systems
+
+Decision: yes, multiplying
+Reason: Aehr's fiscal 2027 guidance of $130 million to $150 million is roughly double its $73 million in trailing sales and rests mostly on AI processors and silicon photonics. The read sees sales plausibly rising to several times fiscal 2026 levels if burn-in becomes standard for more custom accelerators and photonics makers, with HBM wafer-level burn-in a further swing on the scale of its whole current business. Its Sonoma systems already burn in a hyperscaler's custom AI processor, that customer has ordered for a second generation, and the September 2026 quarter tripled to $33 million. Heavy customer concentration and lumpy orders, shown by the reversal of its silicon carbide boom, make the gain fragile, but AI could take its sales to more than double.

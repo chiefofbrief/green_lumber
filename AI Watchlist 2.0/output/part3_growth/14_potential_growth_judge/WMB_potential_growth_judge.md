@@ -1,0 +1,4 @@
+# WMB: The Williams Companies, Inc.
+
+Decision: no
+Reason: Williams has gone beyond carrying gas to building and running behind-the-meter power plants for hyperscalers, with about 4.4 GW announced under fixed-price contracts of 10 to 12.5 years and Socrates South already in service. The read estimates that once all these projects run they could produce roughly $2 billion to $3 billion of annual revenue, about 15% to 25% of today's $12.50 billion in sales. Added gas throughput on Transco and further hyperscaler projects could raise that, but the sources do not measure them, and negative free cash flow and turbine lead times limit how fast it can grow the program. That is a substantial, contracted addition that makes power one of the company's main growth programs, but on the read's figures it does not make Williams' sales much larger than they are today. AI could add substantially to Williams' sales, but not drastically.

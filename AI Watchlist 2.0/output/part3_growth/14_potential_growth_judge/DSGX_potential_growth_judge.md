@@ -1,0 +1,4 @@
+# DSGX: The Descartes Systems Group Inc.
+
+Decision: no
+Reason: Against sales of $808 million, the read sees agents for documents, exceptions and customs work adding a few points a year to organic growth, perhaps 10% to 20% to today's sales over several years. Descartes is reasonably placed, with structured shipment and trade data, the Global Logistics Network linking trading partners, the Datamyne AI Agent and the Agent Control Plane. But its expansion has mostly been bought rather than built, R&D is modest, and the gains would come from raising revenue per customer within its existing base. A larger gain would need its network to become the standard layer logistics agents call across companies, which the read finds no evidence for, so AI looks like a modest addition rather than a drastic one.

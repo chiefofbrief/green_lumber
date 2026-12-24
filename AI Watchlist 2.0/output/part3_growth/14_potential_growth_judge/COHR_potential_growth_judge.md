@@ -1,0 +1,4 @@
+# COHR: Coherent, Inc.
+
+Decision: yes, multiplying
+Reason: Management's target of a first $4 billion quarter by fiscal 2028 implies annual sales of about $16 billion, roughly double the trailing $7.9 billion, with nearly all of the increase from AI optics. The read points to growth continuing beyond that, through a reported $20 billion customer agreement starting in 2028 and the larger upside if optics moves inside the rack. Coherent's position supports this, as a leading AI transceiver supplier that makes its own indium phosphide lasers, backed by an NVIDIA purchase commitment and $2 billion investment and capex sized for much larger sales. The risks are mainly financial, with negative free cash flow, rising debt and high customer concentration, but the potential takes sales to more than double today's level.

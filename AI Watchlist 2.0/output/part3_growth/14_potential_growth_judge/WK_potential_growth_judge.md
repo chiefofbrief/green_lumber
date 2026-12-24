@@ -1,0 +1,4 @@
+# WK: Workiva Inc.
+
+Decision: no
+Reason: Workiva's sales are about $1 billion, and the read estimates that charging for agents that prepare filings and regulatory work could add $100 million to $300 million of annual sales over several years, a meaningful but not drastic addition. Its governed reporting data, audit trails and reach into over 85% of the Fortune 1,000 make it a natural home for such agents, and the EY alliance adds a channel. But it gives its AI features away today, has not shown it can build a substantial AI product, and faces general-purpose models and larger finance platforms that could absorb generative drafting. If AI stays bundled, the read expects it mainly to help sustain high-teens growth rather than lift it sharply, so it would add to sales without changing their scale.

@@ -1,0 +1,4 @@
+# MXL: MaxLinear, Inc.
+
+Decision: yes
+Reason: The read says AI could add a great deal in relative terms to MaxLinear's TTM sales of $661 million, with optical data center sales plausibly rising from $250–270 million in 2026 to $400–600 million a year as its Rushmore 1.6T DSP ramps, helping carry total sales back toward or past the previous peak of $1.12 billion. That would make AI its largest business by far, and Infrastructure growing 210% in the latest quarter on the Keystone 800G ramp shows the change in its growth has begun. This is a borderline yes: the AI addition alone is roughly a quarter to a half of today's sales, part of the return to the peak relies on broadband stabilizing, and MaxLinear is a small challenger to Marvell and Broadcom. Its window is also limited, since co-packaged optics would remove much of the DSP content its growth relies on.

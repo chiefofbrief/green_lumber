@@ -1,0 +1,4 @@
+# TEAM: Atlassian Corporation
+
+Decision: no
+Reason: The read estimates that AI, by keeping cloud growth several points higher through upgrades, larger enterprise deals and eventually priced agent usage, could add roughly $1B to $2B of annual sales over several years against about $6.9B today. Atlassian is well positioned, with Jira and Confluence as the system where software work is recorded, Rovo at more than 5 million monthly users and an MCP server and protocol that could make it a control point for agent work. A drastic increase would need it to charge for agent work the way it charges for human seats, which is not yet shown. That upside is partly offset by the risk that agents reduce human seats and customers build their own tools, so AI adds to sales meaningfully but not drastically.

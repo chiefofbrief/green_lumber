@@ -1,0 +1,4 @@
+# KGS: Kodiak Gas Services, Inc.
+
+Decision: no
+Reason: Kodiak reaches AI by renting behind-the-meter gas generation, bought with Distributed Power Solutions, and through compression for the gas that data centers burn, and it has won a 76 MW data center contract tied to a hyperscaler. The read estimates that a larger power fleet could add $200 million to $400 million a year, about 15% to 30% of today's $1.47 billion in sales. Not all of that would be AI, since the sources do not split how much of the power fleet goes to data centers rather than oil and gas, utilities and industry. Negative free cash flow and net debt of nearly twice annual sales also limit how fast it can grow the fleet. AI could add meaningfully to Kodiak's sales, but the read supports a solid addition rather than a drastic increase.

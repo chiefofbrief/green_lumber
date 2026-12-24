@@ -1,0 +1,4 @@
+# PUBM: PubMatic, Inc.
+
+Decision: yes
+Reason: Against sales of about $301 million, the read sees AI plausibly adding $100 million to $200 million of annual sales, a third to two thirds of today's base, while sustaining growth in the mid-teens for several years. That would come from priced AI products such as Intelligent Yield and AI Insights, better auction matching that raises revenue per impression, and new spending routed through agentic buying platforms, with PubMatic positioned as a neutral exchange that buying agents call. The downside is real, since AI assistants could shrink open-web ad traffic and buyers' agents could push down prices, so the range runs from a drastic increase to a net decline. The question is what AI could do, and at the upper end of that range AI makes PubMatic much larger, though not clearly more than double.

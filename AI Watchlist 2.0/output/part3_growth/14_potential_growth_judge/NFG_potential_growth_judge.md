@@ -1,0 +1,4 @@
+# NFG: National Fuel Gas Company
+
+Decision: no
+Reason: National Fuel's pipelines in Pennsylvania and New York are placed where gas-fired plants for data centers need last-mile connections, and it has already built the Shippingport lateral to a plant supporting a co-located data center, with the Line N upgrade and further expansions planned. The read estimates that the 57M Shippingport lateral would bring in about 10M a year, and that even several data center-linked projects would add tens of millions of dollars a year, a few percent of its 2.52B in sales. Indirect gains through Seneca's gas prices would leave with the planned upstream spin-off, and permitting opposition in its region adds risk. These projects would lift the Pipeline and Storage segment by a larger share, but they are small against the whole company. AI could add to National Fuel's sales, but not drastically.

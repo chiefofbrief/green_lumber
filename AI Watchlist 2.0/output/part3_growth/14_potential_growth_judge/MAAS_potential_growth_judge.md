@@ -1,0 +1,4 @@
+# MAAS: Maase Inc.
+
+Decision: no
+Reason: Against trailing sales of 183.69M CNY, the read expects reported sales to jump as the acquired Times Good AI business is counted for a full year, but that is acquired growth already in place, mostly resale of others' servers and brokered compute at thin margins, not new AI demand. Beyond that step, it sees AI adding modestly and unevenly, since server sales are lumpy and may not recur, customers are few and industry application contracts are small at around 4.5M to 10M CNY each. The company has few hard-to-replicate assets, its LingYanMiaoYu model sits in a fragmented, undifferentiated market, and its consumer portal earns nothing. The planned computing center could add compute revenue, but it is still in planning and depends on a loss-making company continuing to raise money through new shares. On the read's evidence, AI is unlikely to increase sales drastically beyond the acquisition's effect.

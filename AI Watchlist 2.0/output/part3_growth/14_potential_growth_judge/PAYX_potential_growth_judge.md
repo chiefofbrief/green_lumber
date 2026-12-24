@@ -1,0 +1,4 @@
+# PAYX: Paychex, Inc.
+
+Decision: no
+Reason: Paychex holds payroll and workforce data across many small and mid-sized employers and has shipped real AI products, about 600 WISE features and agents, sellable agentic products such as WISE Hire and an HR compliance specialist, and a connector that lets outside agents call it. The read estimates these might add a point or two to annual growth over several years, roughly $70 million to $130 million a year against $6.67 billion of sales growing about 4% to 6%. Payroll and HR for small and mid-sized employers is a mature, per-employee market, so AI is more likely to raise what each client buys and improve retention than to open a large new market. A drastic increase would require Paychex to take over far more of its clients' back-office work, which the read says is possible but not shown.

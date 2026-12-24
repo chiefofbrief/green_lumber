@@ -1,0 +1,4 @@
+# EXE: Expand Energy Corporation
+
+Decision: no
+Reason: Expand, a very large natural gas producer in the Marcellus and Haynesville, would gain from AI through more gas burned for data centers, and its Twin Eagle marketing platform could let it sign supply contracts with power buyers. The read estimates that its share of new data center gas demand would be a mid-single-digit percentage of its output, and that firmer prices might lift sales by 5% to 15% in a strong year against $13.69 billion today. The sources show no signed data center contracts or power ventures, and its plan mainly holds output steady. Its size means even large data center deals would be small against its sales, and the effect would be hard to separate from the gas price cycle. AI could add to Expand's sales, but not drastically.

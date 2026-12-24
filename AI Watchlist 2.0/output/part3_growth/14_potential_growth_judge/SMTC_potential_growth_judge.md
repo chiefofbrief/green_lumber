@@ -1,0 +1,4 @@
+# SMTC: Semtech Corporation
+
+Decision: yes, multiplying
+Reason: The read judges that if management's path holds, AI data center networking would add roughly $1.5B to $2B to Semtech's trailing sales of $1.33B, make up well over half the company and more than double total sales toward about $3.2B in fiscal 2030. Its Signal Integrity chips run at up to 1.6T with a 3.2T roadmap, its HieFo lasers give it the part every optical design needs, and its copper connectivity chips serve scale-up links while copper lasts. Data center revenue rose 158% in the latest quarter and Signal Integrity rose 124%, backed by record bookings, new hyperscaler design wins and $408.1M of purchase commitments. The outcome depends on a few hyperscalers continuing to build and on Semtech proving laser production at scale, but the read's path takes sales past double today's.

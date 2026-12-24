@@ -1,0 +1,4 @@
+# SPXC: SPX Technologies, Inc.
+
+Decision: yes
+Reason: Against trailing sales of $2.60 billion, the read sees AI-driven data center cooling plausibly adding several hundred million to around a billion dollars of annual sales over a few years, enough to make it the biggest driver of the business. A news-cited target of $1.1 billion of data center revenue capacity would alone equal about 40% of today's sales. SPX's Marley cooling towers, fluid coolers and custom air handlers serve heat rejection, which every data center needs whether its racks are cooled by air or liquid, and its cooling line grew 43% in the latest quarter with HVAC backlog up 69% without acquisitions. It has no chip-level liquid cooling and faces margin strain from new plants, so the increase is large for its size but not a multiple of today's sales.

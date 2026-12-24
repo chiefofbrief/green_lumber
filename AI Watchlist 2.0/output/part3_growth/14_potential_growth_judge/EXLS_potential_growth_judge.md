@@ -1,0 +1,4 @@
+# EXLS: ExlService Holdings, Inc.
+
+Decision: yes
+Reason: The read estimates AI could add roughly $1 billion to $1.5 billion of annual sales over three to four years, lifting trailing sales of $2.34 billion by 40% to 60%, with iMerit and Aimpoint adding to that. EXL is well placed across making enterprise data AI-ready, building domain models on proprietary insurance and healthcare data, and supplying training and evaluation data to foundation model builders, and data and AI-led revenue already grew 36% to 64% of sales. Its position inside clients' claims, underwriting and payment integrity workflows gives it a direct route to sell agentic automation. Agents displacing its labour-based digital operations work, about a third of sales, reduces the net gain and keeps it short of a multiple of today's sales. Even so, an increase of roughly half on today's base would make the company much larger than it is today.

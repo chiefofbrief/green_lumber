@@ -1,0 +1,4 @@
+# PAY: Paymentus Holdings, Inc.
+
+Decision: no
+Reason: Paymentus is well placed as a bill-pay endpoint that agents can call, already powering bill payment through a leading retailer's AI voice assistant and PayPal's app, but AI would add to its $1.42 billion of sales only through more payment volume on the same fee-based business. The read expects agent-initiated bill payment to speed the digitization that already drives its growth, adding growth points rather than multiplying sales. Its 10-K calls AI not material, R&D has fallen to 4.1% of sales, there is no distinct AI product, and the company does not disclose voice-channel volume, so no sizeable effect can be measured. A noticeable contribution depends on consumers trusting agents to pay bills, likely several years away, and assistants or networks could build direct connections that bypass it.

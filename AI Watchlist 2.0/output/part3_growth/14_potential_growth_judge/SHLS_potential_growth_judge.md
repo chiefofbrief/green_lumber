@@ -1,0 +1,4 @@
+# SHLS: Shoals Technologies Group, Inc.
+
+Decision: yes
+Reason: The read's larger prize for Shoals is DC power equipment for data centers, where its DC distribution expertise and BESS Recombiner are relevant to on-site storage and possibly to 800 V DC distribution inside the halls. Because the company is small, at $648 million of sales, even a modest position there of a few hundred million dollars a year would be large against today's sales and would change how fast it grows. AI-driven electricity demand also supports its core equipment for solar and storage projects, including co-located plants built to serve data centers, though that effect is shared with policy and cannot be measured. The outcome is possible but unproven: no products ship to data centers yet, it has no record of building a new product line outside solar, free cash flow is negative, and the company itself warns this demand may take years, likely past 2028.

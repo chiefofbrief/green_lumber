@@ -1,0 +1,4 @@
+# BKV: BKV Corporation
+
+Decision: yes
+Reason: BKV combines gas production, midstream and an operating power site at Temple in ERCOT, and it is building toward firm power for AI data centers. It has agreed to buy up to about 1,230 MW of gas-fired generation equipment with a hyperscaler reimbursing part of the cost, and it is in exclusive negotiations with a frontier AI lab that is paying for a Phase 1 modular development. The read estimates that if this equipment is built and contracted, it could add about $0.6 billion to $1.1 billion a year, or roughly 40% to 75% of today's sales of about $1.45 billion to $1.56 billion. No power purchase agreement is signed yet and funding is stretched, but customers paying development costs shows real demand. AI could drastically increase BKV's sales, though the read's range falls short of doubling them.

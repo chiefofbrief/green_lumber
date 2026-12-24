@@ -1,0 +1,4 @@
+# SDGR: Schrödinger, Inc.
+
+Decision: yes
+Reason: Against sales of $269 million, the read sees AI adding 25% to 50% or more to sales over several years in a favorable case, which would make the company much larger than today. Its support is physics-based simulation that generates accurate training data where experimental data is scarce, machine-learning tools already embedded in its software, and Bunsen, an agentic co-scientist developed with BMS and priced on throughput. A larger effect could come from its own pipeline and collaborations, where a single milestone or royalty from an AI-designed drug could be worth more than its annual software sales. The outcome is far from assured, with open structure models and better-funded AI-native rivals competing and drug discovery revenue lumpy, so the read does not clearly support more than a doubling.

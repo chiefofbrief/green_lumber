@@ -1,0 +1,4 @@
+# ASMIY: ASM International N.V.
+
+Decision: yes
+Reason: The read estimates AI could lift ASM's sales by half or more over two to three years, a large increase for an equipment maker. Its 2027 outlook of about 5.3 billion to 5.5 billion EUR would be 43% to 49% above today's roughly 3.7 billion EUR, with most of the increase coming from AI-related capacity spending, and it expects to hit its 2030 target three years early. As the leading supplier of atomic layer deposition and a strong epitaxy supplier, it gains from both more leading-edge and HBM capacity and more deposition steps at each new node. Quarterly growth swinging from minus 14.5% to plus 44.4% within a year shows AI changing its trajectory, though its dependence on a few leading chipmakers and the equipment cycle keeps the read's case short of doubling.

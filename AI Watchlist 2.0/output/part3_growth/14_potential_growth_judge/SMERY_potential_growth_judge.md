@@ -1,0 +1,4 @@
+# SMERY: Siemens Energy AG
+
+Decision: no
+Reason: The read estimates AI-related demand could add plausibly €8 billion to €15 billion of annual sales over three to four years, roughly 20% to 35% on trailing sales of €44.24 billion. Siemens Energy is among the best placed suppliers, as one of the few makers of heavy-duty gas turbines and a major supplier of transformers, substations and HVDC transmission, with scarcity supporting pricing and margins. But its backlog also reflects grid expansion, plant replacement and general electricity demand, and wind turbines, electrolyzers and compressors dilute the AI exposure. Manufacturing capacity for turbines and large transformers takes years to add, which caps how fast demand turns into sales. AI should sustain double-digit growth for longer than an ordinary cycle, but it is unlikely to make sales drastically larger than they are today.

@@ -1,0 +1,4 @@
+# MSFT: Microsoft Corporation
+
+Decision: yes
+Reason: Microsoft's sales are $346 billion, and the read estimates AI could add $150 billion to $250 billion of annual sales over the next several years, an increase of roughly 40% to 70% on today's base that it calls drastic in dollars. The support is already visible: Azure is growing 48%, AI plausibly drives more than half of total growth, and a $677 billion backlog implies roughly $203 billion of revenue due within 12 months. Microsoft spans runtime, enterprise data, tools and identity, with ties to both OpenAI and Anthropic and a vast installed base for Copilot and agents. The increase would make sales much larger without doubling them, and it depends on capacity being built on time, model providers continuing to pay, and agents adding to Office revenue rather than replacing seats.

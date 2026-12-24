@@ -1,0 +1,4 @@
+# EME: EMCOR Group, Inc.
+
+Decision: no
+Reason: The read judges that data center work could grow by several billion dollars a year over the next few years, lifting EMCOR's total sales perhaps by a third to a half from trailing sales of $19.84 billion, and it calls the gain meaningful while its diversified base limits how drastic it is. EMCOR is one of the largest U.S. electrical and mechanical contractors, with a record $8.74 billion of data center remaining performance obligations, about 47% of the total, and mechanical data center sales up nearly 130%. But it owns no products in AI and gains through installation volume that is limited by skilled labor. Healthcare, water, institutional, industrial and a large services business grow more slowly and dilute the AI effect, so AI adds substantially without making the company drastically larger.

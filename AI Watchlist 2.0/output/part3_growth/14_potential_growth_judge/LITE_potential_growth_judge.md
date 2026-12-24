@@ -1,0 +1,4 @@
+# LITE: Lumentum Holdings Inc.
+
+Decision: yes, multiplying
+Reason: Against trailing sales of about $3.7 billion, the guided $1.6 billion December quarter already implies an annual run rate above $6 billion, and the read sees sales plausibly reaching two to three times today's level within a few years. Almost all of that would come from AI data center lasers, transceivers and optical circuit switches, with cloud transceiver lines up more than 173% in fiscal 2026 and switches already bringing in more than $108 million in a quarter. Demand exceeds supply, and a reported multi-billion-dollar Nvidia purchase commitment shows how much its lasers are valued. Co-packaged optics would add a further market for external lasers, while the limits are capacity, a largest customer supplying 37% of sales, and a history of customer over-ordering.

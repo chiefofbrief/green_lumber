@@ -1,0 +1,4 @@
+# QLYS: Qualys, Inc.
+
+Decision: no
+Reason: The read estimates that AI could lift Qualys's growth by a few percentage points a year, adding perhaps tens of millions of dollars annually to $722.2 million of sales, through AI-discovered vulnerabilities raising demand for detection and patching and through automated remediation such as TruRisk Eliminate 2.0. A larger effect would need a product that secures AI models, agents or agent identities, and the read finds none. Its R&D is falling as a share of sales, it has made no meaningful acquisition since 2022, and growth has held near 10% while it added AI features, so AI looks like an enhancement that helps renewals and upsell rather than a new business. Larger security platforms selling competing vulnerability tools could also absorb part of the opportunity.

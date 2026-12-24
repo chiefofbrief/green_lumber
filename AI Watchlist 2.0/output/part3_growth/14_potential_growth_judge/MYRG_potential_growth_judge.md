@@ -1,0 +1,4 @@
+# MYRG: MYR Group Inc.
+
+Decision: no
+Reason: The read estimates that AI-related demand could plausibly add $1.5 billion to $2.5 billion of annual sales over several years, roughly 35% to 60% above today's $4.31 billion, and calls that a large increase but not a transformation. MYR is well placed on both sides of the data center power path, with Commercial and Industrial data center work up 58% in the September 2026 quarter and a century of high-voltage transmission and substation experience. But part of the demand in both segments comes from other buildings and other grid needs, and the company does not show what share of its work is tied to data centers. The grid side depends on permits and utility approvals and may take two to five years to reach sales, so AI adds substantially without drastically changing the company's size.

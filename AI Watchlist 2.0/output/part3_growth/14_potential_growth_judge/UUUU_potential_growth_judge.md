@@ -1,0 +1,4 @@
+# UUUU: Energy Fuels Inc.
+
+Decision: no
+Reason: Energy Fuels would benefit from AI only indirectly, if data center interest in nuclear power raises demand for uranium and its price, and the read shows no sales to data center operators or hyperscalers. On trailing sales of $117 million, a sustained price rise driven partly by data centers could lift sales meaningfully in percentage terms, but the read cannot estimate how much of uranium demand comes from AI, and that demand is shared with existing reactors and the shift away from Russian supply. Actual AI-driven uranium use depends on new reactor capacity that takes many years to build, so a real lift in volumes is more likely toward the end of the decade or later. The read judges that rare earths and its acquisitions could change the company's size more than AI-related uranium demand, so AI looks like a modest, uncertain addition rather than a drastic increase.

@@ -1,0 +1,4 @@
+# NTSK: Netskope, Inc. Class A Common Stock
+
+Decision: yes
+Reason: Netskope's sales are $852 million, and the read estimates that if agents become common in enterprises and each needs inline data and access controls priced per agent or transaction, AI security could add $300 million to $800 million of annual sales over several years, roughly 35% to 90% of today's base. That would make the company much larger and help keep its roughly 30% growth from slowing. The support is its inline position between employees and cloud and AI applications, a full AI security suite including an MCP broker and guardrails, pricing that rises with agents and transactions rather than users, and AI security purchases already coming faster than expected. Even the upper end of the AI addition stays below doubling, and the range depends on how much agent security clouds, model providers, Zscaler and Palo Alto Networks bundle rather than leave to Netskope.

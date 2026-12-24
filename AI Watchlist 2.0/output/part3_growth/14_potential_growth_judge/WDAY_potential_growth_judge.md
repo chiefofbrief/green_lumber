@@ -1,0 +1,4 @@
+# WDAY: Workday, Inc.
+
+Decision: no
+Reason: Workday's sales are about $10.4 billion, and the read estimates AI could reach $2 billion to $3 billion of annual sales by the end of the decade, a meaningful share but well short of a drastic change against the base. The net effect is smaller than that gross figure, because some AI revenue replaces older products and AI-driven headcount cuts at customers erode the seat-based subscriptions that make up about 94% of sales. The read supports Workday's ability to execute, with AI recurring revenue tripling to about $600 million, deep enterprise embedding and $3 billion of free cash flow, yet total growth slowed to 11% even as AI sales tripled. Its realistic outcome is AI keeping growth near or somewhat above today's rate, with a drastic increase only if usage-based agent revenue clearly outgrows seat erosion, which it does not judge likely.

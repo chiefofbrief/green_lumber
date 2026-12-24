@@ -1,0 +1,4 @@
+# ABNB: Airbnb, Inc.
+
+Decision: no
+Reason: Airbnb is better placed than most travel companies because its supply of individually owned homes is exclusive, so outside agents that want those stays must go through it, and it is building AI search, host pricing tools and its own travel agent. The read concludes that against $13.9 billion of sales, AI is more likely to add a few points of growth than to drastically increase sales. The clearest new revenue is sponsored listings, which it estimates could add several hundred million dollars to over a billion a year, under a tenth of today's sales. A travel agent that books off Airbnb could add more but would compete with established online travel agencies where Airbnb's record is unproven, and outside agents diverting guests could subtract from bookings, leaving the net effect uncertain.

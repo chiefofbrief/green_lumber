@@ -1,0 +1,4 @@
+# KEYS: Keysight Technologies, Inc.
+
+Decision: yes
+Reason: The read estimates AI could add $2 to $3 billion to Keysight's sales over several years, or 30% to 40% of its $7.16 billion fiscal 2026 base, on top of the 33.2% growth it has already delivered. Each new interconnect generation, from 1.6T Ethernet to PCIe 7.0 and a possible shift to optical inside the rack, needs new test tools, and Keysight gains whether copper or optical wins. AI bookings grew 2.5-fold in fiscal 2026, sales rose 40.5% in the October 2026 quarter, and demand is outrunning its ability to ship, with capex being doubled. It is not a multiplying case because test spending scales with customers' development and production budgets rather than every unit deployed and tends to come in waves, as the 8.9% fall in fiscal 2024 showed.

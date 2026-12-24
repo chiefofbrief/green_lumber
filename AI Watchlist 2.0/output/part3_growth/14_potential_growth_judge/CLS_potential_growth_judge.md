@@ -1,0 +1,4 @@
+# CLS: Celestica Inc.
+
+Decision: yes, multiplying
+Reason: Celestica's trailing sales are about $18.2 billion, and management's outlook of about $40 billion for 2027, based on awarded programs and nearly all from AI compute and networking, would take sales to more than double today's level. The read supports this with ten 1.6T switch programs, work on AMD's Helios rack-scale platform and an OpenAI rack program ramping in the second half of 2027, along with capex that more than quadrupled to build the capacity. AI has already transformed the business, with Compute and Storage up 242% and sales growth accelerating for seven straight quarters organically. The risks are real, including customer concentration, programs that are not take-or-pay and ODM price competition, but even a cut of several billion dollars would leave AI multiplying the company's sales.

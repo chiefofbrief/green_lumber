@@ -1,0 +1,4 @@
+# UCTT: Ultra Clean Holdings, Inc.
+
+Decision: yes
+Reason: The read sees AI-led equipment spending lifting Ultra Clean's sales from $2.44B trailing to $3.5B to $4B within a year or two, a 45% to 65% increase, supported by its plan for $4B of annual production capacity by early 2027. Most of that increase is tied to capacity for AI chips, HBM and advanced packaging, where its gas and chemical delivery systems and subsystems go into the tools that Lam Research and Applied Materials are building in higher volume. Sales already swung from a 10% decline to 48.8% growth in a year, so AI is changing how fast the company grows. Its exposure is indirect and cyclical, with thin margins, no backlog and heavy dependence on two customers, so the gain could reverse in an equipment downturn, but the potential increase against today's size is large.

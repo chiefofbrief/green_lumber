@@ -1,0 +1,4 @@
+# CRDO: Credo Technology Group Holding Ltd
+
+Decision: yes, multiplying
+Reason: AI is already nearly all of Credo's $1.86 billion in sales over the last four quarters, and the read judges that sales could plausibly reach several times their fiscal 2026 level of $1.34 billion within a few years, which would be more than double today's. Guidance alone implies about $2.47 billion in fiscal 2027, with AEC revenue up 50–60% and over $600 million of optical revenue. The read supports this with Credo's position as a standard supplier of active electrical cables, its expansion into optical DSPs, silicon photonics, retimers and microLED cables, and a record of turning the AEC from a niche into a business that more than quadrupled sales. The main uncertainty is breadth, since one customer drove most of the latest increase, but that bears on how smoothly the gain arrives more than on its potential size.

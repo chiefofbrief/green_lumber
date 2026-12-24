@@ -1,0 +1,4 @@
+# BWXT: BWX Technologies, Inc.
+
+Decision: yes
+Reason: If data center power demand drives a wave of uprates, life extensions and later small modular reactors, the read sees BWXT's commercial sales growing substantially and lifting company sales of $3.6 billion by a large fraction over a decade, though not multiplying them. BWXT has the capabilities that wave would need, including reactor components, steam generators, TRISO fuel and licensed high-enriched uranium handling, and it already sells to the utilities that would do the work. Commercial Operations, about a third of sales, grew 63% in 2025 and has a backlog of $2.07 billion, about 1.7 times its trailing sales. The two-thirds of sales from naval reactors would not be affected, and the larger advanced-reactor opportunity is unlikely to show before about 2029 to 2030, which is why this is a yes rather than a multiplying case.

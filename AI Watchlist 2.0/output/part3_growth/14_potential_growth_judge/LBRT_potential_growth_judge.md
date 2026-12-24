@@ -1,0 +1,4 @@
+# LBRT: Liberty Energy Inc.
+
+Decision: yes
+Reason: Liberty is building a behind-the-meter gas power business for data centers on top of its frac operations, with an agreement with Vantage for at least 1 GW over five years, a firm 400 MW reservation for 2027, a 330 MW Texas reservation and a reported 1.2 GW agreement. The read estimates that delivering 1.5 to 2.5 GW could add about $1 billion to $2.5 billion a year, roughly 25% to 55% of today's $4.44 billion in sales, which are almost all oilfield services. It is backing this with about $2.1 billion of power equipment contracts, nearly half a year's sales, and its skills in running gas-fired equipment and moving gas in the field carry over. Funding, permits and final end-user contracts could delay the ramp, but none of that shown yet does not limit what AI could do. AI could change both the size and the growth rate of Liberty's sales, though the read's range stops short of doubling them.

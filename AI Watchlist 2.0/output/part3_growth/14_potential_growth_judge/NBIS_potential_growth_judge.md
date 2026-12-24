@@ -1,0 +1,4 @@
+# NBIS: Nebius Group N.V.
+
+Decision: yes, multiplying
+Reason: Against sales of about $2.19 billion, essentially all from AI, management targets $12 billion to $13 billion in 2027, about four times its 2026 guidance, and the read sees annual sales in the tens of billions as plausible within a few years. That is supported by more than 2 GW of contracted power against about 170 MW active, contracts with Microsoft and Meta worth tens of billions of dollars, and $21.3 billion of remaining obligations before a further Meta agreement of about $12 billion. Sales already rose about 570% in the September 2026 quarter, and the next step-up is scheduled as the Meta capacity starts in early 2027. The risks are funding, power and GPU supply, with free cash flow of about -$12.4 billion and two customers at 40% of revenue, but AI could multiply sales several times over.

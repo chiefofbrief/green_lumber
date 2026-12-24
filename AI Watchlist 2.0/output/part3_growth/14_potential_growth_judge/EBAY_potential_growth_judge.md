@@ -1,0 +1,4 @@
+# EBAY: eBay Inc.
+
+Decision: no
+Reason: eBay holds 30 years of hard-to-replicate data on collectibles, trading cards, auto parts and refurbished goods, which powers AI listing, recommendations and ad matching, but the read estimates these might add only a point or two to annual growth on $12.4 billion of sales, with advertising the line most likely to benefit. It sells no AI to others, reports no AI revenue or investment, and shows no APIs or protocols for opening its marketplace to outside agents. The larger effect of agent shopping could run either way: it could bring buyers for unique items, or agents could route shoppers elsewhere and cut the referrals and ad revenue its 10-K warns about. The read concludes AI is more likely to add a modest amount than to drastically increase eBay's sales.

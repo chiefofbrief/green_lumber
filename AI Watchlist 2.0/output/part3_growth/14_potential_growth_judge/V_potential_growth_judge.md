@@ -1,0 +1,4 @@
+# V: Visa Inc.
+
+Decision: no
+Reason: The read judges that agentic commerce could plausibly add a few percentage points a year to growth over several years, and AI in value-added services could add billions of dollars, but against fiscal 2026 sales of $45.9 billion it is more likely to extend low-to-mid-teens growth than to drastically increase sales. Visa is about as well placed as any company, with Intelligent Commerce, the Trusted Agent Protocol, more than 140 Agentic Ready participants and a business invoice pilot with BILL and Billtrust. But much of agent commerce would substitute for purchases already made on Visa cards at the same fees, and Mastercard is building the same things, so the gain is shared. Agent payments are still at pilot stage with no revenue, and the companies that own AI interfaces may capture much of the value.

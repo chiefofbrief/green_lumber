@@ -1,0 +1,4 @@
+# AEP: American Electric Power Company, Inc.
+
+Decision: yes
+Reason: AEP is among the best-placed utilities for AI load, with Letters of Agreement for about 49 GW of new load in Texas by 2031, 765 kV lines for a 10.4 GW campus in Ohio and a 702 MW fuel cell project for Google in Wyoming. Its $100 billion five-year plan grows rate base above 13% a year, and the read estimates that sales could reach roughly $33 billion to $38 billion by 2031, an increase of about 40% to 60% on today's $23.34 billion, with data center load the main driver. AI growth is already showing, with commercial sales up 18% in the September 2026 quarter. Conversion of pending load, regulatory approval and heavy funding needs are the risks, but the scale of contracted load supports the estimate. AI could drastically increase AEP's sales, though the read's range stops short of doubling them.

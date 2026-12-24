@@ -1,0 +1,4 @@
+# MKSI: MKS Inc.
+
+Decision: yes
+Reason: MKS's 2031 target of $9.5 billion, premised on AI raising chipmaking and packaging spending, would add roughly $4 to $5 billion of annual sales against trailing sales of $4.77 billion, with AI accounting for most of the increase. That would make the company much larger, and AI is already driving it, with sales up 43% in the September 2026 quarter and electronics and packaging up 44%. Its subsystems, lasers and recurring chemistry are qualified into the tools and production lines the AI build-out needs, from etch and deposition to denser server boards and package substrates. It falls short of multiplying because the target only about doubles today's sales over five years, part of that gain comes from non-AI uses of the same tools, and the target implies growth slowing to about 13% a year.

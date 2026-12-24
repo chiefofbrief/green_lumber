@@ -1,0 +1,4 @@
+# AAON: AAON, Inc.
+
+Decision: yes
+Reason: The read estimates that if data center cooling keeps growing 25% to 40% a year for two to three years, it could add $1 billion to $2 billion, or about 45% to 90% of AAON's trailing sales of about $2.26 billion. That would make the company much larger, after BASX data center cooling already rose 218% in the September 2026 quarter and became 56% of sales. AAON's CDUs, heat rejection and air handling for dense AI racks are sold to named hyperscale and colocation customers such as Microsoft, AWS and Google Cloud, and new Memphis capacity is ramping. It is not a multiplying case because even the top of the range stops short of doubling sales, and it rests on new orders picking up, since BASX backlog grew only 4% in nine months and a few customers make up a large share.

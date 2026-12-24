@@ -1,0 +1,4 @@
+# SNOW: Snowflake Inc.
+
+Decision: yes, multiplying
+Reason: Against sales of $5.96 billion, the read sees AI-related usage adding several billion dollars a year within a few years, comparable to or larger than today's sales, which would take them to more than double. It calls this one of the clearer cases where AI could drastically increase sales, because agents querying enterprise data and models running next to it raise consumption of the core product rather than requiring a new one. Growth has already risen for four straight quarters to 43%, attributed to AI workloads, with AI about a third of the latest quarter's added revenue, and consumption billing makes adoption show in sales almost at once. Usage could fall quickly if AI projects stall, and margins are under pressure from the cost of serving AI, but the read supports AI changing Snowflake's trajectory.

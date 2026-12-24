@@ -1,0 +1,4 @@
+# FFIV: F5, Inc.
+
+Decision: no
+Reason: F5's sales are $3.42 billion, and the read estimates that AI security, AI gateway and GPU cluster traffic management could reach several hundred million dollars a year, perhaps 10% to 20% of today's sales, if agent and model traffic becomes a standard part of enterprise application delivery. F5 is well placed inline, with its installed base in mission-critical traffic, AI Guardrails, AI Gateway and footholds in GPU clusters and sovereign inference. But it sells a control layer rather than compute, so its revenue per AI dollar is small, and clouds, model providers, Cloudflare, Akamai and Palo Alto Networks pursue the same traffic. The read calls the outcome meaningful but not drastic, with a few points of added annual growth over several years the more plausible result.

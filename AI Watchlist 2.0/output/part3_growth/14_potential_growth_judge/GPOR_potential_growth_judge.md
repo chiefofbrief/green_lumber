@@ -1,0 +1,4 @@
+# GPOR: Gulfport Energy Corp
+
+Decision: no
+Reason: Gulfport is positioned only as a mid-sized supplier of natural gas, with no AI activity, data center customers, supply agreements or plans in the sources. AI could add to its $1.51 billion in sales only by raising the gas price it receives or the volume it sells, and the read notes that each sustained dollar per Mcf would be worth roughly $300 million to $350 million a year, though hedges delay part of it. Its drilling plan does not point to a large step-up in output, and weakening free cash flow and rising net debt limit how fast it could add wells. The read concludes that AI could lift sales by a moderate share over several years, mainly through prices, hard to separate from a commodity cycle that has moved its sales by more than half in a year. AI could add to Gulfport's sales, but not drastically.

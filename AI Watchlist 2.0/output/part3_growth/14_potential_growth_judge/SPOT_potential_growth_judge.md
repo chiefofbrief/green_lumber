@@ -1,0 +1,4 @@
+# SPOT: Spotify Technology S.A.
+
+Decision: no
+Reason: The read estimates AI would raise Spotify's sales by perhaps a tenth over several years, against trailing sales of €18.81 billion. A few points of extra subscription growth from better retention, conversion and pricing power would add around a billion euros, and a paid AI tier such as remixes could add another billion euros or more if a meaningful share of subscribers paid extra. Spotify's listening data, personalization expertise and agent integrations such as ChatGPT give it a solid position. But rights holders control what can be done with the music, device makers with their own assistants could steer requests elsewhere, and management itself expects no significant near-term revenue from new AI monetization. That is a modest addition, not a drastic one.

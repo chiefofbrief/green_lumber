@@ -1,0 +1,4 @@
+# MELI: MercadoLibre, Inc.
+
+Decision: no
+Reason: MercadoLibre holds hard-to-replicate shopping, payments and credit data across Latin America and runs the marketplace, payment rails, wallet and fulfillment network an outside shopping agent would need, so AI can strengthen lending, advertising and an agent-ready wallet. The read infers that AI might add a few points to annual growth, worth a few billion dollars a year within several years, against $38.5 billion of trailing sales, rather than multiply them. It sells no AI to others and is unlikely to gain a new revenue line, and the larger effect may be defensive, keeping growth that agent shopping tools could otherwise divert from its marketplace. The read concludes that AI will add to an already strong trajectory rather than mark a sharp change in it, with AI-driven lending growth also carrying credit risk as lending margins have fallen.

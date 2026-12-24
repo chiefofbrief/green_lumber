@@ -1,0 +1,4 @@
+# PBA: Pembina Pipeline Corporation
+
+Decision: no
+Reason: Pembina could gain from AI directly through the Greenlight gas-fired power project in Alberta, developed with Kineticor for a data center customer, and indirectly through more gas moving through its Western Canadian pipelines and processing plants. The read estimates that a plant of the size Greenlight is reported to be could bring in several hundred million dollars a year at full output, shared with its partner, a mid-single-digit percentage of its C$8.32 billion in sales. Added throughput would raise fees at the margin rather than transform the top line, and about half of sales are commodity marketing that moves with prices. Alberta's data center demand is still small and the sources show no further projects like Greenlight. AI could add to Pembina's sales, but not drastically.

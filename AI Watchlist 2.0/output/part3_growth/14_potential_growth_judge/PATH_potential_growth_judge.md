@@ -1,0 +1,4 @@
+# PATH: UiPath Inc.
+
+Decision: yes
+Reason: In the read's strong outcome, where UiPath becomes a standard layer for coordinating enterprise agents through Maestro, the AI Trust Layer and its packaged agents, AI could lift growth to the high teens or above and add around $1 billion to annual sales over five years, more than half of today's $1.77 billion. That rests on real uptake, with AI ARR above $250 million growing more than 50%, and on automations already wired into core processes at large banks, insurers and governments that agents cannot reach by API. The case is not secure: UiPath has to reinvent itself from rule-based robots, R&D has fallen, large AI deals are slow to close, and part of AI revenue will replace older automation spending. In the weak outcome AI mainly offsets erosion of the robot business, but the read shows a credible path to a much larger company, short of doubling sales.

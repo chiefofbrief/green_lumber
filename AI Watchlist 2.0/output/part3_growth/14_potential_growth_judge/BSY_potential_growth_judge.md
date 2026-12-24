@@ -1,0 +1,4 @@
+# BSY: Bentley Systems, Incorporated
+
+Decision: no
+Reason: The read estimates AI could add a few points of growth a year, perhaps $200M to $400M of annual sales within several years, against about $1.65B today. Bentley holds valuable infrastructure engineering data and tools, already sells Copilot, AI-native design apps and per-asset Asset Analytics, and reportedly plans to charge for AI usage, including by outside agents, from 2027. Asset Analytics is the largest potential, since it scales with the number of assets owners monitor rather than engineering headcount, but it is too small to be disclosed today. With slow-moving infrastructure customers and AI that could cut engineering hours, the read sees a drastic increase as unlikely, so AI adds to sales but does not drastically increase them.

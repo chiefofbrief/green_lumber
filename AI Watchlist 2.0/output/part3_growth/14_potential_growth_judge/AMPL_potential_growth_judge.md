@@ -1,0 +1,4 @@
+# AMPL: Amplitude, Inc.
+
+Decision: no
+Reason: The read sees AI lifting Amplitude's growth by several points a year above the core, adding perhaps $100M to $200M of annual sales within a few years against about $396M today, which is a meaningful gain but an extrapolation with no AI revenue reported. Its Behavioral Graph, MCP server, run of agents and Agent Analytics give it a real chance to sell automated analysis rather than seats. A drastic increase would need Agent Analytics to become a standard tool for companies building agents, where larger observability vendors and clouds compete strongly, and gross margin has already fallen from 74% to 67% as inference costs rose. The read's more likely outcome is that AI keeps the core growing faster and defends it, which adds to sales without drastically changing their scale.

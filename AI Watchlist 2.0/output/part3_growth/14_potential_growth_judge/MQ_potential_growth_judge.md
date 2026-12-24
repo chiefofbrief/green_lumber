@@ -1,0 +1,4 @@
+# MQ: Marqeta, Inc.
+
+Decision: no
+Reason: Marqeta's sales are $690 million, and the read estimates that if agents commonly pay with virtual cards and Marqeta wins a meaningful share, agent programs could add something in the range of 10% to 30% to sales over several years. Its programmable cards with real-time authorization controls fit agent spend governance well in principle, but the read finds no agent payment products, customers or revenue. Card networks, processors and other issuer processors are chasing the same flows, revenue per dollar processed is falling, and new protocols may route some agent payments away from cards. The read sees agent payments more as a new customer segment for the same product than a substantial new business, with a drastic increase possible only if agent commerce scales quickly and Marqeta becomes a default issuer, which it does not judge likely.

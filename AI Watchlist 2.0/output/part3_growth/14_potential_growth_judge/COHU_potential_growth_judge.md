@@ -1,0 +1,4 @@
+# COHU: Cohu, Inc.
+
+Decision: yes
+Reason: The read estimates that AI-related test and inspection could add several hundred million dollars a year to sales of $569.31M over the last four quarters, taking them past the 2021 peak of $887.21M and possibly well above it, and making AI the company's main driver. That rests on a high-performance computing pipeline of about $1 billion, up from $750 million, against a business whose handlers, thermal control, contactors and HBM inspection fit the hottest AI processors. Systems revenue up 61% and bookings up 126% in the latest quarter show the shift has begun, and recurring interface sales would follow the installed equipment. The gain would change how fast Cohu grows and make it much larger, but pipeline conversion is uncertain and part of the growth is cyclical recovery, so the read stops short of more than doubling today's sales.

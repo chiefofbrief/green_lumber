@@ -1,0 +1,4 @@
+# ZETA: Zeta Global Holdings Corp.
+
+Decision: yes
+Reason: Zeta's sales are about $1.73 billion, and because nearly all of them come from AI-driven marketing, the read sees AI sustaining organic growth near 25% to 30% for several more years, adding $1.5 billion or more by the end of the decade, a large increase against today's base. The support is in what already shows: client AI usage up 371% in a year, more than half of the largest customers using Athena monthly, net revenue retention of 128% and organic growth around 30%. Its identity graph and intent data, its own model stack and the possible Tealium deal give agents the audience data and tools they need to take marketing spend now going to agencies and labor. The read puts that path at roughly doubling, not clearly more, and it depends on agents winning spend beyond software amid privacy limits and competition from Google and Meta, so it stops short of multiplying.

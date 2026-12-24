@@ -1,0 +1,4 @@
+# SNDK: Sandisk Corporation
+
+Decision: no
+Reason: AI has already transformed Sandisk's sales, from $7.4 billion in fiscal 2025 to about $29 billion over the last four quarters and a latest-quarter run rate of about $44 billion, so the AI gain is largely in today's sales already. The read judges further drastic growth from here less likely, because most of the increase came from flash prices that are now near their peak, with cost of revenue roughly flat while sales rose nearly fivefold. Remaining obligations of $88.9 billion and contracts covering much of 2027 and 2028 volumes should hold sales far above their pre-AI level, and the AI share of output should keep rising. But capacity is tied to the Kioxia joint venture and volume growth looks limited, and if new NAND capacity arrives and prices fall, total sales could decline even as AI demand for flash grows.

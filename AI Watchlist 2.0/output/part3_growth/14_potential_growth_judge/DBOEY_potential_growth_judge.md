@@ -1,0 +1,4 @@
+# DBOEY: Deutsche Börse AG
+
+Decision: no
+Reason: The read estimates that AI-driven demand for Deutsche Börse's data, Qontigo and SimCorp lines could add a fraction of a percentage point to perhaps a point or two of annual growth, against trailing sales of €8.04 billion. It owns proprietary market, index and risk data and investment management software where agents would need access, which gives it a plausible basis to sell to AI-driven investment workflows. But the read finds no AI products, customers, investments or plans at all, so this positioning rests on assets rather than on anything the company is doing, and larger data and software rivals are likely building similar offerings. Its main sales drivers are trading volumes, custody assets, interest income and acquisitions, none of which AI changes much.

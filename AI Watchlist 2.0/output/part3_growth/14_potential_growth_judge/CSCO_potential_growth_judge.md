@@ -1,0 +1,4 @@
+# CSCO: Cisco Systems, Inc.
+
+Decision: no
+Reason: Hyperscaler AI infrastructure rising from $3.8 billion in fiscal 2026 to the guided $9 billion would add about $5 billion, close to 8 points of growth on trailing sales of about $67 billion. If AI networking kept growing it could reach the mid-teens of billions within a few years, perhaps a fifth of sales, which the read calls strong rather than drastic growth for a company this size. Agent security and observability through AI Defense, Hypershield and Splunk give Cisco products for Trust, but Security and Observability grew only 7% and 2% in the latest quarter and are unlikely to move total sales by more than a few percent. Hyperscalers can also build their own equipment or buy from Arista and Nvidia, so AI adds substantially but does not drastically enlarge Cisco's sales.
