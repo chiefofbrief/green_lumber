@@ -9,12 +9,6 @@ A repeatable process that builds the watchlist from the screener, and finds new 
 - We design and settle each piece in order, before moving to the next.
 - Current holdings are out of scope.
 
-## Status
-- Parts 1 and 2 (steps 1 to 9) are built and tested. `AI Watchlist README.md` describes every step.
-- Steps 1 to 9 have been run: `ai_market_screen.csv`, 985 companies; 639 matched in step 2; `potential_ai_companies.csv`, 360 companies; `confirmed_ai_companies.csv`, 330 companies, then 329 after TCPA was removed by hand (see To address).
-- Steps 10 and 11 (current growth) are built and tested on 7 companies, and step 12 (potential growth sources) on 10. None has been run in full. `AI Watchlist README.md` describes them.
-- Next: write the potential growth read prompt (step 13), then run steps 10 to 13.
-
 ## Design decisions (Parts 1 and 2)
 - Each step gets source material, not the previous step's conclusions. Conclusions are saved for review and training.
 - The AI search runs for every company. Physical filing searches stay tied to each company's sub-sectors; any digital sub-sector runs all digital searches.
@@ -54,27 +48,6 @@ There are 329 confirmed AI companies, so growth has to do most of the narrowing.
 3. **Watchlist:** the companies that pass growth. Price and financials do not decide entry. Some companies have pending acquisitions; check for these before adding a company.
 4. **Prioritization:** does the growth justify the financials and the price right now? Sets the deep-dive order.
 5. **Deep dive:** the full analysis.
-
-## Potential growth judge, step 15 (in design)
-Agreed so far:
-- **Structure:** like Part 2. Step 14 (script, built and tested) checks every potential growth read and writes judge batches of 30. Step 15 is the judge (prompt). Step 16 (script) writes the kept list; its name and output file still need a name that fits the tier frame.
-- **Tiers:** the screen; a meaningful AI role; high growth potential. Step 15 decides the third. Whether it is called a watchlist, and how valuation and financial status come in after it, is not decided.
-- **Objective:** decide which confirmed AI companies have high potential for sales growth from AI. Keep those and drop the rest. The kept companies form the next tier.
-- **Question (verbatim):** does the company have high potential for sales growth from AI?
-- **Input:** the potential growth read only.
-- **Not judged:** valuation and financial status.
-- **Strictness:** not eliminating companies for the sake of it, and not keeping everything. How strict it is gets decided after seeing its results.
-- **High (verbatim):** High means the AI growth still ahead of the company is large enough to drastically increase its total sales.
-  - No numbers, and no wording about the company's size: total sales brings size in already, and naming it could tilt the judge toward small companies.
-  - Edge cases, such as AI leading modest growth or a fast AI segment inside a large group, go in the criteria or Common mistakes, and only if a test shows they're needed.
-- **`AI Sub-Sectors.md`:** not read by the judge. The read already turns it into company-specific analysis, and the full file invites judging the sub-sector instead of the company, and favouring companies it names. A rule tells the judge to take the read's account of the landscape as given. The step 15 test runs the same batch of 30 with and without the file and compares decisions and reasons.
-- **Batch size:** 30. Drift risk is low (a batch of reads is about 32K tokens). The larger risk is judging each company against the others in its batch, since batches are sorted by industry; it goes in Common mistakes. The step 15 test checks a full batch of 30, first ten against last ten.
-- **Test (30 hand-picked companies, run with and without `AI Sub-Sectors.md`):** the two runs agreed on 29 of 30; with the file, the judge framed reasons by sub-sector and kept one close call (U) the other dropped. The prompt runs as written, without the file. The calls followed the bar: AMZN and SO dropped as AI growth large in dollars but small against total sales; SKHY dropped as growth resting on shortage pricing.
-  - To watch in the full run: comparing companies within an industry batch (the test list was mixed), and how strict it is (18 of 30 kept, on a list weighted toward well-known AI names).
-- **Potential:** not defined in the prompt. The reads already keep to the evidence (checked in the step 13 test), and a definition of how certain the growth must be would push the judge toward keeping more.
-- **Guidance to place as the prompt is written:** size (judge the growth a company would add, not its size); growth already showing against growth still ahead; growth that may not last; thin reads; the line with financial status.
-
-The prompt is being written in `Potential Growth Judge Prompt.md`, one approved piece at a time.
 
 ## Part 3 redesign: two growth lenses (in design)
 The step 15 run kept companies whose AI growth is already visible and quantified, through backlog, contracts or targets, and dropped those whose growth has not shown yet. Part 3 asked one growth question, potential, and fed it the current growth evidence, so the evidence crowded out the extrapolation. The step 15 output is kept for comparison.
