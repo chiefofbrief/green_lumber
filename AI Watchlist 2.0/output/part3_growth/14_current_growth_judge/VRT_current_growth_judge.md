@@ -1,0 +1,4 @@
+# VRT: Vertiv Holdings Co
+
+Decision: yes
+Reason: Vertiv's sales grew 61.2% in the September 2026 quarter and 35.3% over the trailing year, after running at 23% to 35% for seven quarters, mostly organic and led by Americas products. AI appears to be the main driver, as the company ties demand for its data center power, cooling and rack systems to AI and high-performance computing, though it does not separate AI from other data center demand. Near-term growth is supported by a $15.0B backlog at the end of 2025, about 1.5 times 2025 sales, organic orders reportedly more than doubling, raised guidance and rising capex. The growth looks able to last given steady margins and strong free cash flow, though one quarter does not set 61% as the new pace and sales would fall quickly if large data center customers cut spending.

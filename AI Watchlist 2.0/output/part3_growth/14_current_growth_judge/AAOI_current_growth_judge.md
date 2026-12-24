@@ -1,0 +1,4 @@
+# AAOI: Applied Optoelectronics, Inc.
+
+Decision: yes, more than double
+Reason: After years of flat sales near $212-249 million, Applied Optoelectronics' quarterly growth has accelerated each quarter to 127.5% in September 2026, with trailing-year growth of 77.2%. AI drives most of it: data center transceivers, increasingly 800G and 1.6T products for AI clusters, rose 254% and supplied about 74% of the latest increase, while cable television upgrades supplied the rest. Near-term demand looks firm, with two multi-year hyperscaler agreements reportedly worth at least $2.2 billion, about three times trailing sales, and demand said to exceed supply into mid-2027. The growth can last for the next year or two on those contracts, but it depends heavily on outside funding, with free cash flow of −$875 million and a 38.7% rise in shares, on three customers making up 92% of sales, and on building capacity on time.

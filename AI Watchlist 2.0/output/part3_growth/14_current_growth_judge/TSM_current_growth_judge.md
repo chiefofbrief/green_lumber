@@ -1,0 +1,4 @@
+# TSM: Taiwan Semiconductor Manufacturing Company Limited
+
+Decision: yes
+Reason: TSMC's sales grew 36.2% over the four quarters to September 2026, and quarterly growth has accelerated through 2026 to 50.9% in Taiwan dollars (about 41% in US dollars), against a demanding comparison, with management reportedly raising its 2026 outlook to above 40%. Supplying AI accounts for most of the growth: high performance computing supplied about 78% of the 2025 increase, its largest customer, reportedly Nvidia, doubled, and the sold-out capacity and rising capex centre on the leading-edge nodes and packaging AI chips need. Near-term growth is supported by sold-out capacity, a customer waiting list and reported price increases for 2027. It can likely last, as TSMC funds its own expansion and makes most competing AI chips, though high customer concentration, little contracted backlog and pricing that depends on tight supply leave it exposed to any cut in AI spending.

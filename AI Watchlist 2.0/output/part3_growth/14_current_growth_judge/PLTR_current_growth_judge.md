@@ -1,0 +1,4 @@
+# PLTR: Palantir Technologies Inc.
+
+Decision: yes
+Reason: Palantir's sales grew 87.1% over the trailing year and 95.9% in the September 2026 quarter, accelerating for eight straight quarters, entirely organically, with both commercial (+113%) and government (+81%) revenue growing fast. AI appears to drive most of it, as growth rose from 16.7% in the year its Artificial Intelligence Platform launched to nearly doubling now, with no acquisition or other product explaining the change. Near-term growth is supported by rising contracted obligations, deposits and 165% net dollar retention, though the speed-up is easing and bookings rose only 6%, so sales are close to but not clearly more than doubling. The growth looks able to last given strong free cash flow, net cash and moderate customer concentration, but cancel-for-convenience contracts, government funding and weak bookings are risks to today's rate.

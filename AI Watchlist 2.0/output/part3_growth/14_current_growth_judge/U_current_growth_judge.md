@@ -1,0 +1,4 @@
+# U: Unity Software Inc.
+
+Decision: yes
+Reason: Unity's quarterly sales growth has risen for seven straight quarters, from −25.0% to +32.2% in September 2026, with trailing-year growth of 20.9%, though part of this reflects recovery to the 2023 sales level. About 92% of the latest quarter's increase came from Grow Solutions, which rose 44% on the strength of Vector, its machine-learning ad-targeting platform, whose revenue reportedly rose 126%; AI used in its own business is therefore the main driver. The growth is substantial and accelerating, and strong free cash flow and net cash support it. It can likely last in the near term, but it rests on one ad platform in a competitive market with no contracted revenue behind it, an arbitration challenge from AppLovin, and harder comparisons ahead.
