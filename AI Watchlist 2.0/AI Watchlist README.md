@@ -645,6 +645,7 @@ It judges from the read alone.
 #### Known limitations
 - It judges from the read only, so it inherits any gaps in the read.
 - Where AI is a real but partial driver of growth, whether it is a main reason is a close call, and the answer can differ between runs.
+- For potential growth, the line between `yes` and `no` has no fixed size. Where AI could add roughly 20% to 50% to sales, the answer can differ between runs.
 - Each batch holds up to 30 companies from the same industries, so a judge could compare them with each other, or judge the later ones less carefully. The prompts warn against both.
 
 #### Output
