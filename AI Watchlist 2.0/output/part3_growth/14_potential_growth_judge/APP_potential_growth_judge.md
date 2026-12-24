@@ -1,0 +1,4 @@
+# APP: AppLovin Corporation
+
+Decision: yes, extreme
+Reason: Against trailing sales of about $7.6B, the read sets out a path where management's 30% long-term growth target roughly doubles sales in under three years and nearly quadruples them in five, to around $25–30B, with AI as the reason. Its Axon engine already drove 75% and 70% growth in 2024 and 2025, and carrying it into web e-commerce, connected TV and social opens markets many times larger than mobile games, with early e-commerce traction already at an 8.1% share of advertisers' budgets. The company has about $4.9B of free cash flow a year to fund the expansion. The risks are real, including competition from Meta and Google, a mid-2026 slowdown in model gains and slowing current growth, but even the cautious case adds several billion dollars, and the plausible upside takes sales to multiples of today's level.

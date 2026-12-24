@@ -1,0 +1,4 @@
+# VRT: Vertiv Holdings Co
+
+Decision: yes
+Reason: Against trailing sales of $13.12 billion, the read expects AI-linked demand could plausibly take Vertiv's sales to around twice today's level over several years if data center building continues and it keeps its share across power, liquid cooling and racks. The evidence is strong: sales rose 61% in the September 2026 quarter, backlog more than doubled to $15.0 billion at end-2025, organic orders doubled again, and most of the backlog ships within 12 to 18 months. Its breadth across UPS, switchgear, liquid cooling, racks and an 800 V DC portfolio lets it sell whole power and thermal systems for AI racks. That is a drastic increase that makes the company much larger, but at around double over several years, limited by data center spending and customer price pressure, it falls short of multiples of today's sales.

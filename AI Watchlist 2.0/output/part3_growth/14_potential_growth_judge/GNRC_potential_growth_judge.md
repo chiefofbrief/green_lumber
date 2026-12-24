@@ -1,0 +1,4 @@
+# GNRC: Generac Holdings Inc.
+
+Decision: yes
+Reason: Against TTM sales of about $4.62 billion, Generac's new data center generator business could add $3 billion to $4 billion a year if it reaches its planned $4 billion of large-generator output by late 2027, roughly 65% to 85% of today's sales. The read supports this with a data center backlog that rose from $1.6 billion to $4.5 billion in one quarter, an Amazon agreement worth about $1.2 billion a year in 2027 and 2028, and a second hyperscale customer won within about a year of launch. The read calls this a drastic increase that would nearly double the company, changing how fast it grows. It stops short of multiples of today's sales and depends on tripling capacity on time and on hyperscalers ordering beyond the current backlog, with Amazon over half of it.

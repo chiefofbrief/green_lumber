@@ -1,0 +1,4 @@
+# PLTR: Palantir Technologies Inc.
+
+Decision: yes, extreme
+Reason: Against sales of $7.29 billion, the read concludes AI could plausibly add several times today's sales over the longer term, as agent adoption in enterprises and governments is still early and Palantir already sells the layer that connects agents to data, actions and controls. AI has already changed its trajectory: since AIP launched in 2023, annual growth has risen every year from 16.7% to 87.1%, with commercial revenue up 113% in the latest quarter and net dollar retention of 165%, all organically. Its Ontology, model-agnostic platform and reach into classified and sovereign settings give it an unusually strong position across data, tools and trust. Near-term growth is likely to moderate, with bookings up only 6% and competition from clouds and model providers, but the plausible outcome takes sales to multiples of today's level.

@@ -1,0 +1,4 @@
+# U: Unity Software Inc.
+
+Decision: yes
+Reason: Against sales of about $2.18 billion, the read estimates that if Vector keeps improving and winning share in mobile in-app advertising, AI could add several hundred million to over a billion dollars of annual sales, which it calls a large increase against today's base. AI has already changed how fast Unity grows: since Vector launched in early 2025, quarterly growth has gone from negative to 32%, Grow has gone from shrinking to growing 44%, and Grow supplied about 92% of the latest increase. Because Unity earns a share of advertiser spend, better targeting translates fairly directly into revenue. The creation side adds less, likely tens to low hundreds of millions, and AppLovin is a strong rival, so the plausible outcome is a much larger company rather than one with sales at multiples of today's.

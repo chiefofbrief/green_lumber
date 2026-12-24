@@ -1,0 +1,4 @@
+# GOOGL: Alphabet Inc.
+
+Decision: yes
+Reason: Against trailing sales of 471.1 billion dollars, the read estimates AI could raise sales by something like a quarter to a third over several years, mainly through Cloud and TPUs. Cloud grew 103% to 30.7 billion dollars in Q3 2026, its backlog of about 567.7 billion implies roughly 156 billion a year from signed contracts against about 123 billion annualized today, and it could plausibly reach 200 billion or more a year, adding 80 to 100 billion. TPU system sales to outside customers could add tens of billions more, and AI has already lifted group growth for seven quarters to +24.7%. Search, still 75% of sales, could lose some value if AI answers monetize less, so the read says AI could add a large amount without multiplying the company, which makes it a yes rather than an extreme one.

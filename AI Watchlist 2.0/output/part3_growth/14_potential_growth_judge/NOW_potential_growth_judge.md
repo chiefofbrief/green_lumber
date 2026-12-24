@@ -1,0 +1,4 @@
+# NOW: ServiceNow, Inc.
+
+Decision: yes
+Reason: Against trailing sales of $15.4 billion, the read estimates AI could plausibly grow to a quarter to a third of sales over several years, adding perhaps $4 billion to $6 billion a year, with a larger upside if agents take on work now done by IT and HR staff and are priced on consumption or outcomes. AI annual contract value is already about $1.7 billion, around 11% of sales, which shows ServiceNow has built a substantial AI business rather than an add-on. Its position as the system where enterprise work runs, plus governance and agent identity products, makes it among the best placed software companies for agents. Seat erosion means the net gain is smaller than the gross, and AI has so far sustained rather than raised growth, but the plausible addition would lift the growth rate and make the company much larger, short of multiples of today's sales.

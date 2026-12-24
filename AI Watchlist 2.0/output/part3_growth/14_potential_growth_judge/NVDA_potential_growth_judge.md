@@ -1,0 +1,4 @@
+# NVDA: NVIDIA Corporation
+
+Decision: yes
+Reason: Against TTM sales of $361.8 billion, the read sees sales plausibly reaching $500 billion to $700 billion a year within two to three years, with AI accounting for nearly all of the increase, which would add roughly 40% to 90% to today's sales. That is supported by sales roughly doubling in the October 2026 quarter, demand still exceeding supply, Rubin ramping, and $390 billion of supply commitments, $203 billion of them in fiscal 2028. NVIDIA's full-stack position in accelerators, networking, racks and software makes it the best placed company to capture that spending. The read notes that at this size a further drastic increase in percentage terms is harder and depends on total industry funding, so the increase is large but falls short of taking sales to multiples of today's level.

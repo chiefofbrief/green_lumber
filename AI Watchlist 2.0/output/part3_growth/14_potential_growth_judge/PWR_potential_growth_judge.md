@@ -1,0 +1,4 @@
+# PWR: Quanta Services, Inc.
+
+Decision: yes
+Reason: Against trailing sales of $37.29 billion, the read estimates AI-related demand from direct data center work and utility spending driven by data center load could plausibly add $10 billion to $20 billion of annual sales over several years, roughly 25% to 55% above today's level, which it calls a drastic increase for a company of this size. Quanta is one of the best positioned companies, selling end-to-end packages from generation and high-voltage interconnection to inside-the-site electrical work, with its own transformer manufacturing and the largest specialized electrical workforce. AI has already changed how fast it grows, with quarterly growth rising from 17.5% to 57.4% over four quarters and backlog reaching $63.7 billion. Skilled labor and project awards set the pace, so the plausible outcome is a much larger company rather than sales at multiples of today's.

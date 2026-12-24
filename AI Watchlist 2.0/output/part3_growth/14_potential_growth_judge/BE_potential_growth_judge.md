@@ -1,0 +1,4 @@
+# BE: Bloom Energy Corporation
+
+Decision: yes, extreme
+Reason: Against trailing sales of $3.83B, the read finds that a backlog above $20B, more than five times trailing sales, and gigawatt-scale deals with Oracle, NTT, Google, AEP and others mean AI could plausibly lift annual sales to several times today's level over the next few years if its factory capacity is filled. Its gas-fired fuel cells install quickly and follow AI loads while turbine makers are supply constrained, making it one of the most direct beneficiaries of on-site power for data centers. AI has already changed its trajectory, with growth jumping from 36% to above 100% in 2026 for a company that grew 10-23% a year before. Firm obligations are only $661M, some of the largest commitments are nonbinding, and customer concentration is high, but the plausible outcome takes sales to multiples of today's.
