@@ -12,7 +12,7 @@ A judge file is complete if it starts with "# SYMBOL:", has a Decision line of y
 and a Reason line with text. If any check fails, it lists every problem and writes nothing.
 Otherwise it writes, in industry order:
     high_growth_ai_companies.csv   at the top of the output folder: every company either judge said yes to,
-                                   with the columns of confirmed_ai_companies.csv plus current_growth and
+                                   with symbol, company_name, industry and subsectors from confirmed_ai_companies.csv, plus current_growth and
                                    potential_growth, each judge's Decision
     current_growth_judged_all.md   in part3_growth/15_high_growth_ai_companies/: every current growth
                                    judgment, for reference
@@ -73,7 +73,7 @@ def main():
         sys.exit(1)
     with open(confirmed_path, encoding="utf-8", newline="") as fh:
         reader = csv.DictReader(fh)
-        columns = reader.fieldnames + [f"{lens}_growth" for lens in LENSES]
+        columns = [c for c in reader.fieldnames if c != "description"] + [f"{lens}_growth" for lens in LENSES]
         rows = sorted(reader, key=lambda r: (r["industry"], r["company_name"]))
     failed, judged = [], {lens: [] for lens in LENSES}
     for row in rows:
@@ -92,7 +92,7 @@ def main():
         sys.exit(1)
     kept = [row for row in rows if any(row[f"{lens}_growth"] != "no" for lens in LENSES)]
     with open(os.path.join(out_dir, "high_growth_ai_companies.csv"), "w", encoding="utf-8", newline="") as fh:
-        writer = csv.DictWriter(fh, fieldnames=columns)
+        writer = csv.DictWriter(fh, fieldnames=columns, extrasaction="ignore")
         writer.writeheader()
         writer.writerows(kept)
     os.makedirs(step_dir, exist_ok=True)
