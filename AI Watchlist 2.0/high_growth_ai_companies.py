@@ -8,7 +8,7 @@ Usage (from the repository root):
 Checks that every company in confirmed_ai_companies.csv has a complete judge file from both growth judges,
 in part3_growth/14_current_growth_judge/{SYMBOL}_current_growth_judge.md and
 part3_growth/14_potential_growth_judge/{SYMBOL}_potential_growth_judge.md.
-A judge file is complete if it starts with "# SYMBOL:", has a Decision line of yes, "yes, extreme" or no,
+A judge file is complete if it starts with "# SYMBOL:", has a Decision line of yes, "yes, 2x+", "yes, extreme" or no,
 and a Reason line with text. If any check fails, it lists every problem and writes nothing.
 Otherwise it writes, in industry order:
     high_growth_ai_companies.csv   at the top of the output folder: every company either judge said yes to,
@@ -31,7 +31,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
 LENSES = ["current", "potential"]
 FIELDS = ["Decision", "Reason"]
-DECISIONS = ["yes", "yes, extreme", "no"]
+DECISIONS = ["yes", "yes, 2x+", "yes, extreme", "no"]
 
 
 def judgment(symbol, path):
