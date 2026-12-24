@@ -1,4 +1,0 @@
-# BRZE: Braze, Inc.
-
-Decision: drop
-Reason: Braze is building AI decisioning and agents on the first-party data brands send it and has an MCP server and usage-based pricing for agent invocations, but it processes customers' data rather than owning it, so its edge is integration more than proprietary data. AI appears to be adding modestly so far: subscriptions grew 18% and slowing once the OfferFit acquisition was lapped, OfferFit itself was only 1.8% of fiscal 2026 revenue, and much of the 26.9% total growth came from a professional services surge unlikely to continue. RPO up 29% shows bookings holding, but the read gives no sign that AI will raise its growth rate rather than sustain it, and R&D shows no step-up in AI spending. With Salesforce agreeing to buy it, any growth ahead would likely be captured inside Salesforce, and the AI growth still ahead of Braze is not shown to be large enough to drastically increase its total sales.

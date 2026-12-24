@@ -1,4 +1,0 @@
-# APLD: Applied Digital Corp.
-
-Decision: keep
-Reason: Applied Digital builds and leases AI data centers, the layer whose pace the read says drives the physical sub-sectors, and its HPC Hosting segment went from nothing to $184M in the August 2026 quarter, 70% of sales. The growth still ahead is very large: about 1.4 GW of leases with contracted revenue above $41B per news, roughly 48 times TTM sales of $854M, which the read infers means on the order of $2.5B to $3B a year once buildings are in service, several times current sales. AI is effectively its whole future business, and it is building hard, with $4.69B of TTM capex and a pipeline of more than 3 GW. Delivery depends on funding, on construction from 2027 and on a few customers led by CoreWeave, but the contracted growth ahead would drastically increase its total sales.

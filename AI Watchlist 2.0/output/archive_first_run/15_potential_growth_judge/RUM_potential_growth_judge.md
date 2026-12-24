@@ -1,4 +1,0 @@
-# RUM: Rumble Inc.
-
-Decision: keep
-Reason: Through the acquired Quake AI GPU cloud, Rumble now sits where Runtime demand from AI labs and inference providers lands first, and that business is already about 71% of sales, at roughly $273M a year against $189.5M of TTM sales. Its fleet is about 85% utilized, so growth depends on adding capacity, and it is doing so: the B300 build for Together AI under a multi-year agreement, a commercial agreement for the new Maysville, Georgia site, and $138.5M of advance payments and construction in progress. Against so small a base each new contract is large, so the AI growth still ahead, beyond the acquisition already captured, can drastically increase its total sales, though the news target of more than $3B is unsized in the filings. Delivery depends on five customers making up 68% of revenue and on debt or equity funding that the 10-Q says has become harder to get.

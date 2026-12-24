@@ -1,4 +1,0 @@
-# MOD: Modexus Solutions, Inc.
-
-Decision: keep
-Reason: Modexus sells chillers, CDUs, rear-door heat exchangers and immersion cooling squarely where the read says cooling demand is growing, and its data center segment is already growing 73% to 95% (to $1,112M in FY Mar 2026). The growth still ahead is large against $3.63B of TTM sales: the role read reports a capacity agreement worth more than $4B of cooling purchases over 2027 to 2029, about $1.3B a year or roughly 37% of TTM sales, and the company targets a 40% to 55% three-year revenue CAGR, though that is its own goal. The spin-off of the roughly $1.13B vehicle business would make AI cooling a much larger share of what remains. Supply limits, customer concentration and borrowing to fund the ramp affect the pace, but not the size of what remains, which is enough to drastically increase total sales.

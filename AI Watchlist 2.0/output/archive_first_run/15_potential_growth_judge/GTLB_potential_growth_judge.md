@@ -1,4 +1,0 @@
-# GTLB: GitLab Inc.
-
-Decision: keep
-Reason: GitLab's opportunity sits where the read says demand is growing: agent-written code must pass through its pipelines, security scans and audit trail, and agents are already raising commits, pipelines and API calls. The paid consumption run rate nearly quadrupled sequentially to over $160 million in the October 2026 quarter, about 15% of the 1.10B TTM sales, with net ARR up 56%, while reported growth (21.9%) does not yet show it, so most of the opportunity is still ahead. An AI line of that size growing that fast is large enough to drastically increase total sales if it lasts, and $215.4M of Flex advances customers can direct to AI usage plus a $327.6M hosting commitment support it. The risks are a one-quarter record and direct competition from GitHub and AI-native coding tools, but the growth still ahead is large relative to the company.

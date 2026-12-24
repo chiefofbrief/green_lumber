@@ -1,4 +1,0 @@
-# ALKT: Alkami Technology, Inc.
-
-Decision: drop
-Reason: Alkami's digital banking platform is where community banks' account actions run and, through Segmint, it uses account holder data for targeted offers, but that data is mostly transaction and behavioral records the Upside treats as less protected, it belongs to the institutions, and the sources show no APIs or protocols aimed at agents. The sources show no AI revenue, customers or adoption, and its organic growth of roughly 16–20% reflects demand for digital banking in general, with no AI lift visible since the MANTL acquisition was lapped. Its agentic AI push dates only from a December 15, 2026 reorganization, the read gives no figure for what institutions might pay, and its own 10-K warns AI could let banks build solutions internally. Although it is small, the AI growth still ahead is too early and unquantified to show it could drastically increase total sales.

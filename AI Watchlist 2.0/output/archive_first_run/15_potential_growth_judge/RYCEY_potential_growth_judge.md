@@ -1,4 +1,0 @@
-# RYCEY: Rolls-Royce Holdings plc
-
-Decision: drop
-Reason: Rolls-Royce's AI exposure is concentrated in data center backup and on-site generators within Power Systems, one of four divisions, while Civil Aerospace, its largest part, has no AI link. None of its +18.2% growth can be tied to AI from the sources; the read attributes it mainly to aerospace aftermarket and repricing, with data center generator demand likely contributing within Power Systems (background knowledge) but unmeasured. Against TTM sales of £23.09 billion, even strong growth in data center generators would move group growth only modestly, and its SMR program is longer term on the sub-sectors timeline with execution named as a risk. The AI growth still ahead is therefore not large enough to drastically increase its total sales.

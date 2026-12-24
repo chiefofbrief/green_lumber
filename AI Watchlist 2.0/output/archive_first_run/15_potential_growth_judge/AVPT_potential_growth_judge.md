@@ -1,4 +1,0 @@
-# AVPT: AvePoint, Inc.
-
-Decision: keep
-Reason: AvePoint's products sit where both the Trust and Data Upsides point: it governs agent access to the unstructured data Copilot and other agents read, cleans data to make it AI-ready, and its Trust Platform covers agent governance, observability and cost across vendors. It is already growing fast, 23.7% TTM with ARR of 495M up 27%, and news credits its agent governance product AgentPulse with record net new ARR, while remaining performance obligations of 577.5M exceed a year of sales. The read says AI demand is supporting rather than yet transforming the business, but at 487.53M of sales, agents moving from pilots to wider deployment across its existing Microsoft 365 customer base could have a large effect relative to its sales. That makes the growth still ahead large enough to drastically increase total sales, with absorption by Microsoft and other platform owners the main risk.

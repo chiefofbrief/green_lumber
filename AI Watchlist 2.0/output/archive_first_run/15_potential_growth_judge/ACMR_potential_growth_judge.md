@@ -1,4 +1,0 @@
-# ACMR: ACM Research, Inc.
-
-Decision: drop
-Reason: ACM sells substantially all of its tools to mainland China, and with ACM Shanghai and ACM Korea on the Entity List it is largely shut out of TSMC and the leading-edge, HBM and advanced-packaging capacity outside China where the Upside places most of the AI demand. Its opportunity is China's domestic capacity buildout, of which AI is only one driver among others (inference), and the read finds no AI revenue figure and no management statement linking its business to AI demand. Its 29.1% TTM growth comes from newer plating, furnace and packaging lines and partly from easy comparisons, and fits China's broader chip and memory buildout rather than demand shown to be AI. With no backlog figure, falling customer advances, heavy dependence on a few Chinese chipmakers and restricted access to U.S. components, the AI growth still ahead of it is too uncertain to be shown large enough to drastically increase its total sales.

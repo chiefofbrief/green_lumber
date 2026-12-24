@@ -1,4 +1,0 @@
-# NTAP: NetApp, Inc.
-
-Decision: drop
-Reason: NetApp reaches AI demand at the enterprise and neocloud end of the flash tier and through its AI Data Engine, with no hyperscaler wins in the sources, and the read says AI adds to growth rather than defining it for its large core storage and support business. Its sharp acceleration to 34.9% in the October 2026 quarter cannot be split into AI, and part of it looks like component cost pass-through, with gross margin falling from 70–72% to 66%, which would likely fade as NAND supply eases. Management's raised fiscal 2027 guidance adds about $950 million, roughly 12% of $7.99 billion trailing sales, and its newest AI products, Novus and the AI Data Engine, are too new to show in revenue. The lasting AI growth still ahead is not large enough to drastically increase its total sales.

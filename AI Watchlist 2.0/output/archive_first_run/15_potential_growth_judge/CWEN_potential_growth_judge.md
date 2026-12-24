@@ -1,4 +1,0 @@
-# CWEN: Clearway Energy, Inc.
-
-Decision: drop
-Reason: Clearway's growth is mainly contracted wind, solar and storage capacity, which the read places among the sources the Upside puts further out, sold into the grid rather than on site, and its gas plants sell resource adequacy into California rather than serving data centers. Its 21.2% TTM sales growth comes mainly from acquisitions and new projects, and the read finds no AI revenue yet: the one documented AI buyer, Microsoft, has a 20-year PPA on a single repowered wind facility that was not producing revenue in the filings. The contracted additions ahead, such as repowerings and storage PPAs, are with utilities like SCE and PG&E rather than data centers, and its growth depends on buying projects from its sponsor with debt. The AI growth still ahead, one hyperscaler PPA so far, is not large enough to drastically increase its total sales.

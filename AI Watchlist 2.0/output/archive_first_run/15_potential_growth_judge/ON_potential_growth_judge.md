@@ -1,4 +1,0 @@
-# ON: ON Semiconductor Corporation
-
-Decision: drop
-Reason: onsemi's SiC switches, multi-phase controllers and DC-DC converters cover the rack power path, so its content scales with power per rack, and its AI data center revenue grew about 175% to $180.2M in the Oct 2026 quarter. But that line runs at only about $720M a year, around 11% of $6.37B of trailing sales, while automotive and industrial make up most of the company and set its growth, with total sales up just 2.9% TTM. Management's target (per news) of $2.5B of AI data center revenue would be a sizeable addition, but the read says the inputs do not support putting a figure on it, and it would still leave AI a minority of a company whose results the read expects auto and industrial to weigh on. The AI growth still ahead is meaningful but not large enough to drastically increase total sales.

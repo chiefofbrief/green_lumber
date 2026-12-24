@@ -1,4 +1,0 @@
-# PDFS: PDF Solutions, Inc.
-
-Decision: drop
-Reason: PDF Solutions' AI role is indirect: its yield analytics, test chips and inspection gain from new leading-edge fabs and node ramps, but the 10-Q notes the dominant foundry's share limits its business at leading nodes, so much of the AI buildout concentrated at TSMC reaches it less. Its growth of about 20% includes acquired revenue, organic growth is likely nearer the high teens, and the sources tie none of it to AI directly. Remaining performance obligations of about 247.2M have not grown over nine months, so backlog supports current sales rather than acceleration, and three customers made up 53% of 2025 revenue. The read says modest wins "would add meaningfully" on a 252.40M base, but its data opportunity is bounded by the chip industry, and the evidence does not show AI growth still ahead large enough to drastically increase total sales.

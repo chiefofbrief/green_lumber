@@ -1,4 +1,0 @@
-# POWL: Powell Industries, Inc.
-
-Decision: keep
-Reason: Powell's medium voltage switchgear and integrated power control rooms sit where the sub-sector says data center demand is growing, and it wins hyperscale-sized packages, including a data center order above $400 million. Most of that growth is still ahead of its sales: fiscal 2026 bookings rose 124% to $2.6 billion with over $900 million of data center projects, against total sales of only $1.26 billion. Backlog doubled to $2.7 billion, about 2.1 times TTM sales, and about $1.3 billion is expected to be recognised in fiscal 2027 alone. The commercial market holding its data center business grew 65% and fourth-quarter sales rose 33%, so the growth is starting to show. Capacity limits and margins that may ease if pricing loosens temper the pace, but the data center orders are large enough to drastically increase its total sales.

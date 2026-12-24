@@ -1,4 +1,0 @@
-# JCI: Johnson Controls International plc
-
-Decision: drop
-Reason: Johnson Controls sits mainly on the facility side of Cooling, with chillers and air cooling that grow with each new data center rather than with density, and its route into chip-level liquid cooling through Alloy is new and unproven. Data center demand is clearly rising in its orders, up 35% to $29.7 billion, and backlog of $23.0 billion, but data center revenue is not broken out and is a slice of a $25.67 billion building-systems business that also serves services, healthcare, education and government buildings. Sales grew only 8.8% in FY2026, against a weak prior year, and the read says the same opportunity lifts its total growth less than it would a pure-play cooling company. The AI growth still ahead will add to growth as backlog converts, but it is not large enough to drastically increase its total sales.

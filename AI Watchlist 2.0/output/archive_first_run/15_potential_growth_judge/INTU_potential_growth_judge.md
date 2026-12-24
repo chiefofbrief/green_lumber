@@ -1,4 +1,0 @@
-# INTU: Intuit Inc.
-
-Decision: drop
-Reason: Intuit's AI opportunity is real in business accounting and assisted tax, where QuickBooks agents run and outside assistants already call QuickBooks, but in consumer finance AI is cutting into sales: chatbots are drawing traffic from Credit Karma, whose growth fell to 9% in the latest quarter, and DIY tax faces new AI tools. On the evidence there is no clear net gain from AI in total sales today, with trailing growth slowing to 12.8% and FY2027 guidance lowered. Against TTM sales of 21.92B, the read judges that even a successful AI agent business would move total growth by only a few points, and outside-platform usage has not been shown to convert into paying customers. The AI growth still ahead is not large enough to drastically increase Intuit's total sales.

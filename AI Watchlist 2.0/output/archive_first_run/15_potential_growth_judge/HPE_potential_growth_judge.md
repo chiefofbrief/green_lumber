@@ -1,4 +1,0 @@
-# HPE: Hewlett Packard Enterprise Company
-
-Decision: drop
-Reason: HPE reaches AI demand through servers for sovereign, government, lab and enterprise buyers and through Juniper's data center networking, a real but narrower slice of the sub-sectors than the hyperscaler buildout. Most of its 36.3% fiscal 2026 growth is not AI unit growth: Networking growth was mostly the Juniper acquisition, and Cloud & AI rose primarily on higher average selling prices that the read ties to memory and SSD costs passed through, which is likely to fade when supply eases. Its AI backlog of about $6.8 billion (per news) is roughly 15% of $46.7 billion in trailing sales, so AI systems and networking can add meaningfully but remain a minority of the business, with lumpy and cancellable orders. Counting only the lasting AI growth, it is not large enough to drastically increase its total sales.

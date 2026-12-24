@@ -1,4 +1,0 @@
-# KEX: Kirby Corporation
-
-Decision: drop
-Reason: Kirby packages and rents generators where the read says backup and on-site power demand is growing, but its power generation line is only about a sixth of sales ($610M in FY 2025), and the data center part of it is an unknown fraction, with outside commentary calling that exposure "not yet core." Even if all of power generation kept its FY 2025 pace of +26%, it would add only about 4 to 5 points to Kirby's growth, and it slowed to +8% in the Sep 2026 quarter, possibly because of OEM engine supply delays. Most of Kirby's growth depends on its barge business, no backlog locks in power generation demand, and its investment shows no build-out aimed at data center power. The AI growth still ahead is not large enough to drastically increase its total sales.

@@ -1,4 +1,0 @@
-# FIG: Figma, Inc.
-
-Decision: drop
-Reason: Figma sits where the Tools Upside sees demand growing, with an MCP server that feeds design context to coding agents and agent write access to its files, and it is building AI applications such as Make and Weave on its design data. Its fast 44.4% growth to $1.40B, however, is carried mostly by the core seat-based design business, since the rate held in the 40s before and after its AI launches; AI credits add something, but no AI revenue is visible and AI costs have cut gross margin from 91–92% to 79–84%. The Tools sub-sector's adaptation risk applies with force: model providers' prompt-to-product tools compete directly and outside agents could reduce paid seats, and the read says the inputs do not show whether the AI upside or that risk is larger. With RPO up only modestly, the AI growth still ahead is not shown to be large enough to drastically increase its total sales.

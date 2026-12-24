@@ -1,4 +1,0 @@
-# HOCPY: HOYA Corporation
-
-Decision: drop
-Reason: HOYA's AI link is EUV mask blanks for leading-edge wafers and glass substrates for data center hard drives, both of them (background knowledge) products that sit inside a company with ¥1.02T of TTM sales where the larger Life Care segment of lenses and endoscopes grows slowly. The read finds the AI-linked products are a minority of revenue, so the AI opportunity can only move total growth by a limited amount. Sales grew a steady low-teens rate, partly helped by easy comparisons and a weaker yen (background knowledge), and the latest quarter slowed to 9.0%. Its gain in wafers comes from volume rather than concentrated capacity, and the hard-drive substrates sit at the edge of where Memory demand is growing, so the growth still ahead is not large enough to drastically increase total sales.

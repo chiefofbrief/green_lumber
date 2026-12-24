@@ -1,4 +1,0 @@
-# CAT: Caterpillar Inc.
-
-Decision: drop
-Reason: Caterpillar sits squarely in the near-term on-site gas and backup-generator demand, and it is clearly capturing it: power generation sales rose 30% to $3.4 billion in Q3 2026, with retail sales to users up 75% on data center demand, and firm backlog jumped to $78.1 billion. But power generation annualises to roughly $14 billion, under a fifth of $77.77 billion in sales, so the read concludes even rapid growth there lifts group growth by a few points rather than transforming it. Much of the 2026 growth also reflects a cyclical recovery in construction and mining and easy comparisons, and signs of cooling data center demand (Nscale's paused campus, Barron's report) add risk. The AI growth still ahead is real but not large enough to drastically increase its total sales.

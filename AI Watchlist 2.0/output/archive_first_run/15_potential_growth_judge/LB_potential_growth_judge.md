@@ -1,4 +1,0 @@
-# LB: LandBridge Company LLC
-
-Decision: keep
-Reason: LandBridge hosts the Alpha Digital Campus, a giga-scale data center campus with up to 2 GW of initial co-located gas power, where construction of the 300 MW-plus Phase I began in September 2026 with first power expected in Q4 2027, and its gas-rich acreage addresses the last-mile constraint the Power Upside names. Against TTM sales of only $245.51 million, land leases, easements and water and resource sales from a 2 GW campus and further projects across its acreage could add a great deal, and it keeps buying land that enlarges what it can lease. Today's fast growth comes from acquired acreage and Permian oil and gas activity, no lease terms are disclosed, and the data center counterparties so far are affiliates of its sponsor, so the size is not established. But on a revenue base this small, the AI growth still ahead is large enough to drastically increase total sales.

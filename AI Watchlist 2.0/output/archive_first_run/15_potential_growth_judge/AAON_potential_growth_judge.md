@@ -1,4 +1,0 @@
-# AAON: AAON, Inc.
-
-Decision: keep
-Reason: AAON's BASX brand sits where the read says cooling demand grows fastest, selling coolant distribution units for racks above 100 kW and the air cooling every site needs to operators such as Microsoft, AWS, Google Cloud, QTS and Applied Digital. It is capturing that demand strongly and organically: BASX sales rose 218% in Q3 2026 to 56% of sales and supplied about 84% of the company's increase. On a $2.26 billion base it is small next to the buildout it serves, with single liquid cooling orders worth more than 5% of TTM sales, a $1.36 billion BASX backlog up 51% that is mostly firm, and new production space added to ship more. Flat total backlog this year, dependence on a few hyperscale buyers and debt-funded growth add risk, but the AI growth still ahead is large enough to drastically increase total sales.

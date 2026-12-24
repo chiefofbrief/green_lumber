@@ -1,4 +1,0 @@
-# BSY: Bentley Systems, Incorporated
-
-Decision: drop
-Reason: Bentley holds hard-to-replicate infrastructure engineering data and is building AI applications and MCP access on it, but in a specialized niche where agent adoption is likely to come more slowly than in general office software. No AI revenue exists and AI usage will only be monetized from 2027, so its steady 12.9% growth to $1.65B comes from customers moving to enterprise subscriptions rather than from AI, and R&D shows no step-up for AI. The read gives no figure for what usage-based AI pricing could add across its installed base, and the only sign of preparation is a rise in cloud purchase commitments whose purpose is not stated. The AI growth still ahead is real but unproven and not shown to be large enough to drastically increase its total sales.

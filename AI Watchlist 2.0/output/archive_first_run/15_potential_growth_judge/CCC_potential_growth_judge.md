@@ -1,4 +1,0 @@
-# CCC: CCC Intelligent Solutions Holdings Inc.
-
-Decision: drop
-Reason: CCC is one of the clearest Data holders, with hard-to-replicate claims and repair records and more than 400 AI models in production across over 125 insurers and 15,000 repairers, but its opportunity is bounded by the size of US auto claims spending on software. Growth has stayed at 9–13% for five years and was 11.1% to $1.14B over the trailing year, without accelerating as AI usage spread, which suggests AI helps it sell steadily to its existing network rather than adding a new layer of growth. The Tools part is undeveloped, with no agent interfaces, R&D shows no step-up for AI, and the 10-K names off-the-shelf models and insurers building internally as threats. The AI growth still ahead is not shown to be large enough to drastically increase its total sales.

@@ -1,4 +1,0 @@
-# DASH: DoorDash, Inc.
-
-Decision: drop
-Reason: DoorDash's fast growth of 35.0% TTM comes from local commerce and the Deliveroo acquisition, not its AI opportunity: third-party agents had placed only "several hundred" orders against roughly 993 million in the Sep 2026 quarter. Its Tools position is real, since it is open to agents and runs its own ordering agent, but the read says AI reaches it mainly as orders through a new channel, and whether agents become a large ordering channel and send those orders to DoorDash is open. That makes AI more a shift in how it gets existing orders than a source of new sales, and its Data position is weaker because transaction records are easier to reproduce and it does not sell its data. The AI growth still ahead is uncertain in size and not shown to be large enough to drastically increase its total sales.

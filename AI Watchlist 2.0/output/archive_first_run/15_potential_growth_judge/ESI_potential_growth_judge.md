@@ -1,4 +1,0 @@
-# ESI: Element Solutions Inc
-
-Decision: drop
-Reason: Element Solutions' AI exposure is through consumable materials for advanced packaging and AI server circuit boards, a volume gain without scarcity pricing, and the sources do not separate AI from other electronics demand. Its headline +39.6% growth overstates the AI capture: much comes from the Micromax and EFC acquisitions, which lap in 2027, and Assembly Solutions' +55% appears inflated by metal-cost pass-through that could reverse (inference). The lines most tied to AI, Semiconductor and Electronics Solutions, were about $880 million, a third of 2025 sales, growing 12–24%, which would keep adding to sales but at a pace that lifts the whole company only moderately. The AI growth still ahead is therefore not large enough to drastically increase its total sales.

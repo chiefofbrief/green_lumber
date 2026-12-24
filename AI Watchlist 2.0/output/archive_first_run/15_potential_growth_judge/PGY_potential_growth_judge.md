@@ -1,4 +1,0 @@
-# PGY: Pagaya Technologies Ltd.
-
-Decision: drop
-Reason: Pagaya's AI is classical machine-learning credit underwriting inside its own lending network, and the read finds no generative or agentic product, no API or data licensing, and nothing serving agent-driven credit decisions, which is where the Data sub-sector's growth is expected. Its AI-labeled fees are about 90% of sales, but their growth has slowed to +6% in the nine months to September 2026 and +2% in the September quarter, lagging volume growth of 29%. The growth ahead depends mainly on adding lenders and asset classes and on investors continuing to buy its securitizations, not on AI adoption, and no growth is locked in by backlog or commitments. With R&D cut to 5.2% of sales and no new investment aimed at AI demand, the AI growth still ahead is not large enough to drastically increase its sales.

@@ -1,4 +1,0 @@
-# HUBB: Hubbell Incorporated
-
-Decision: drop
-Reason: Hubbell's data center products are growing fast (organic data center sales in Electrical Solutions up more than 80% in the September quarter), but they are probably a modest part of its $6.59 billion TTM sales, and it does not make the large transformers and switchgear where the sub-sector's scarcity is. Its larger Utility Solutions segment (63% of 2025 revenue) gains from data center load only alongside load growth from other sources, and Grid Automation is shrinking. Much of the recent acceleration to +24.6% came from debt-funded acquisitions (NSI and DMC Power), which will fall out of the growth rate once they are in the base. Backlog is only about 37% of annual sales and mostly short-cycle, and there is no large data center capacity build, so the AI growth still ahead is too small against its total sales to increase them drastically.

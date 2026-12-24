@@ -1,4 +1,0 @@
-# SBGSY: Schneider Electric S.E.
-
-Decision: drop
-Reason: Schneider sells electrical distribution, UPS and increasingly liquid cooling where the read says demand is growing, but data centers and networks are only about a quarter of its €42.46B of sales (background knowledge), and the rest of the group grows more slowly. Company-wide growth of 8.0% TTM and 12.0% in the latest half shows the blend, and the read's own illustration is that every 10 points of data center growth adds only about 2.5 points to group growth. Its capacity additions in CDUs and chillers are real but small against the group, capex is just 2.6% of sales, and the read gives no backlog or multiyear agreements showing a step change ahead. The AI growth still ahead would lift Schneider's sales steadily rather than drastically increase them.

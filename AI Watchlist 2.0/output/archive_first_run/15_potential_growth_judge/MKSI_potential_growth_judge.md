@@ -1,4 +1,0 @@
-# MKSI: MKS Inc.
-
-Decision: keep
-Reason: MKS supplies critical subsystems into tools covering over 85% of the WFE market and plating, laser drilling and chemistry for package substrates and AI server boards, so it gains from wafer, memory and advanced packaging volume whichever fab adds capacity. About three-quarters of its sales sit in these AI-linked markets, and they are accelerating: semiconductor grew 54% and electronics and packaging 44% in the Sep 2026 quarter, all organic, lifting company growth from about 10% to 43%. Management's target of $9.5 billion of revenue by 2031, about twice TTM sales of 4.77B, is premised on AI raising chipmaking and packaging spend. Little is locked in, part of the upturn may be a general WFE or memory cycle, and Specialty Industrial sits outside AI, but with most of the business exposed to sustained AI-driven fab and packaging expansion, the AI growth still ahead is large enough to drastically increase total sales.

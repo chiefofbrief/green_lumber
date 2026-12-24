@@ -1,4 +1,0 @@
-# AMZN: Amazon.com, Inc.
-
-Decision: drop
-Reason: Amazon is capturing a large AI opportunity through AWS, which grew +39% in the September 2026 quarter on AI compute, Bedrock and Trainium, and is backed by expanded OpenAI and Anthropic commitments and capex rising to 27.0% of sales. But AWS at about a $184 billion run rate is under a quarter of $797.5 billion of sales, so even at its current pace it adds only about 8 to 9 points a year to company growth, and the two lab commitment expansions come to roughly $22 billion a year, about 3% of total sales. The rest of Amazon's growth depends on retail and advertising, which the read does not treat as AI-driven, while its Data and Tools positions depend on agent commerce and its own models, which the inputs leave open. The AI growth still ahead is large in dollars but not large enough relative to Amazon's total sales to drastically increase them.

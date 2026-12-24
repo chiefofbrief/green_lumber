@@ -1,4 +1,0 @@
-# HUBS: HubSpot, Inc.
-
-Decision: drop
-Reason: HubSpot sits where the read says demand is growing, as a CRM that agents call through APIs and an MCP server, but on the evidence AI's net effect on its sales today is negative: growth slowed to 17.1% in Sep 2026 with 12% guided for the fourth quarter, and the 10-Q blames AI-driven demand headwinds, longer buying cycles and price sensitivity. Its agent credits have no adoption or revenue figures, and it is moving from seats that agents may erode toward a usage model it has not shown at scale, while outside assistants reaching its data through MCP make access harder to charge for. Its CRM data is closer to the easily replicated records the read calls less valuable. Against 3.59B of TTM sales, the AI growth still ahead is too uncertain to reach HubSpot to drastically increase its total sales.

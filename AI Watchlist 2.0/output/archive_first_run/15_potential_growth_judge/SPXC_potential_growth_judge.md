@@ -1,4 +1,0 @@
-# SPXC: SPX Technologies, Inc.
-
-Decision: keep
-Reason: SPX sits on the facility side of Cooling, with Marley cooling towers, fluid coolers and Ingénia air handlers (background knowledge) for heat rejection that every data center needs whether it cools racks with air or liquid, so it grows with each new data center. Its cooling and air movement line grew 43% in the Sep 2026 quarter after 6% in 2025, and the 10-K cites down payments on large data center projects to execute in 2026 and 2027. Against only $2.60 billion of TTM sales, the reported $1.1 billion data center revenue capacity target (per news, without a period) would be a large share of the company, organic HVAC backlog rose about 69%, and capex is rising to expand cooling capacity. The AI share is not measured and much of headline growth is acquired, but the data center growth still ahead is large enough to drastically increase its total sales.

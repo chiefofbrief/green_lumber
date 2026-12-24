@@ -1,4 +1,0 @@
-# BWXT: BWX Technologies, Inc.
-
-Decision: drop
-Reason: BWXT reaches AI-driven power demand only second-hand, as a fuel and component supplier to nuclear, which the read places furthest out in Power and not a five-year solution. None of its +17.7% growth can be tied to AI: the filings mention AI only as a risk, the cited data center nuclear deals do not show BWXT as a party, and growth comes from naval programs, the Kinectrics acquisition and commercial nuclear demand generally. The AI-linked part of the business is unmeasured and likely small against $3.60 billion of sales, about two-thirds of which comes from the U.S. Government, and nothing ties its $8.56 billion backlog to data centers. The AI growth still ahead is therefore too small and too far off to drastically increase its total sales.

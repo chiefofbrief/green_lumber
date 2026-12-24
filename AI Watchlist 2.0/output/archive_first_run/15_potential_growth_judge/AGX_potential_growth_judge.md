@@ -1,4 +1,0 @@
-# AGX: Argan, Inc.
-
-Decision: drop
-Reason: Argan reaches the Power sub-sector's gas demand only indirectly, as an EPC contractor for utilities and power producers whose demand rises with data center load among other drivers, and the sources tie no power plant contract to a data center customer. Its recent growth of +64.4% came against an easy comparison, and the locked-in growth is shrinking: backlog fell from $2.9 billion to $2.2 billion as awards lagged execution, and the roughly 56% expected within 12 months implies next-year revenue from existing work below TTM sales of $1.35 billion. Four customers made up 53% of the latest quarter's revenue, so further growth depends on a few new gas plant awards whose AI share cannot be measured. The AI growth still ahead is therefore not shown to be large enough to drastically increase its total sales.

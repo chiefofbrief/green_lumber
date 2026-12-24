@@ -1,4 +1,0 @@
-# TT: Trane Technologies plc
-
-Decision: drop
-Reason: Trane's chillers, air handling and newly acquired LiquidStack CDUs and Stellar modular systems sit where the read says cooling demand is growing, and an Americas equipment jump of about $811M lifted Sep 2026 quarter growth to +17.7%. But data centers are a minority of a $23.23B company whose residential, transport refrigeration and other commercial HVAC markets were mixed or only recovering, and data center revenue is not broken out. The firm backlog of $7.77B was about 36% of 2025 revenue and mostly shipping in 2026, and the news figure of a $12.5B backlog does not give the data center share, while capex stays near 2% of sales with no large data center capacity build. The AI growth still ahead should keep lifting Trane's sales, but not enough against the whole company to drastically increase them.

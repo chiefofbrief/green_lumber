@@ -1,4 +1,0 @@
-# IESC: IES Holdings, Inc.
-
-Decision: keep
-Reason: IES both makes bus duct and generator enclosures and installs electrical and communications systems in data centers, where the Electrical equipment and Networking sub-sectors say demand is growing. Its three data center-linked segments, now about 73% of sales, grew roughly 50–75% in fiscal 2026 while Residential fell, and quarterly growth accelerated to +54.8%. The growth still ahead is large against $4.48 billion of sales: backlog more than doubled to $4.96 billion, mainly from data centers, Communications backlog nearly tripled, and capex is rising to add capacity. Part of the backlog is unenforceable letters of intent and some margin gain may be pricing that eases, but the AI growth still ahead is large enough to drastically increase its total sales.

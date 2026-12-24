@@ -1,4 +1,0 @@
-# NVMI: Nova Ltd.
-
-Decision: keep
-Reason: Nova's metrology measures the steps AI adds, with its 20-F saying HBM die stacking and hybrid bonding "dramatically increase process steps" and that advanced packaging growth is propelled by AI, and news reports describing it as a tool of record in AI chip packaging as TSMC roughly doubles packaging capacity by 2028. Advanced packaging moving to front-end-like process control widens its market, so its content grows as well as its customers' capacity. Growth of about 30% a year in FY2024–25 and re-acceleration to +28.2% in the Sep 2026 quarter came from volume, with margins in line with history, and the company's named drivers are AI-related. Against a small base of $1.00B of trailing sales, and despite little locked in and dependence on a few chipmakers' capital plans, the AI growth still ahead is large enough to drastically increase total sales.

@@ -1,4 +1,0 @@
-# PENG: Penguin Solutions, Inc.
-
-Decision: drop
-Reason: All of Penguin's 26.5% FY2026 growth came from Integrated Memory, a module business that buys memory chips and gained from AI-driven DRAM and flash pricing as well as volume; the read says part of that growth is cyclical and rests on tight supply that new capacity would ease, so it should count only partly toward the growth still ahead. Its rack and cluster business, the other AI route, fell 14% as hyperscale orders did not recur, and growth among neocloud and enterprise customers (per news) has not yet offset that, in a sub-sector where buyers can switch vendors easily. News reports of a record backlog and roughly 40% growth in fiscal 2027 point to a strong near term, but little is locked in and growth is consuming cash. Counting only the growth that can last, the AI growth still ahead does not look large enough to drastically increase total sales.

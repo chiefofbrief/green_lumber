@@ -1,4 +1,0 @@
-# ABNB: Airbnb, Inc.
-
-Decision: drop
-Reason: Airbnb's exclusive supply of individually owned homes is the hard-to-replicate asset the Data Upside values, but it uses AI only on its own marketplace, and its Tools position cuts both ways, with no agent protocols or partnerships and filings that name outside agents such as Meta's Muse as a threat that could bypass it. Its pickup to +16.7% growth began before its AI search and agent launched and is credited to bookings and product initiatives, while AI so far shows mainly as lower support costs rather than added sales. On $13.93 billion of sales, any AI gain would come through bookings, take rate or a possible sponsored-listings line that the inputs do not size. The AI growth still ahead is therefore not shown to be large enough to drastically increase its total sales.

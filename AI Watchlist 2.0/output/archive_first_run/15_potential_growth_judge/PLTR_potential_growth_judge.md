@@ -1,4 +1,0 @@
-# PLTR: Palantir Technologies Inc.
-
-Decision: keep
-Reason: Almost the whole of Palantir's business is its AI platform, which spans the Data, Tools and Trust sub-sectors exactly where the read says agent-driven demand is growing, and the read says agent adoption is still early. Sales grew +87.1% over the trailing year and +95.9% in the September 2026 quarter, with commercial revenue up +113% and US commercial up 148%, accelerating since AIP's launch, which shows it is capturing the opportunity. The growth looks lasting: it is organic, funded by $4.05 billion of free cash flow, and backed by $4.9 billion of remaining performance obligations (about 67% of trailing sales) and long-term cloud commitments that secure capacity for future usage. Although acceleration is narrowing and bookings rose only 6%, the agent adoption still ahead across enterprises and governments is large enough relative to $7.29 billion of sales to drastically increase them again.

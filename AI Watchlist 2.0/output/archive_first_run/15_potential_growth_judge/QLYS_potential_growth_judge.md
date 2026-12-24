@@ -1,4 +1,0 @@
-# QLYS: Qualys, Inc.
-
-Decision: drop
-Reason: Qualys sits beside the Trust sub-sector's demand rather than in it: it uses AI inside its vulnerability-management software, and the read finds no product that guards AI models or agents, describing its claim to the opportunity as resting on adjacency, not evidence. Its sales show no sign of AI-driven growth, with quarterly growth steady between +9.7% and +11.0% for eight quarters and no AI revenue reported. The growth still ahead depends on products it has only begun to launch, such as TruRisk Eliminate 2.0 in October 2026, and on an agent-security position it has not taken, while the effect of AI-discovered vulnerabilities on its demand is not sized. With R&D drifting down as a share of sales and no visible build-out for agent security, the AI growth still ahead is a modest, indirect share that is not large enough to drastically increase its sales.

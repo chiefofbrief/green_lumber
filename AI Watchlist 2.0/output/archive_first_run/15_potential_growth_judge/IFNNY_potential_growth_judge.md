@@ -1,4 +1,0 @@
-# IFNNY: Infineon Technologies AG
-
-Decision: drop
-Reason: Infineon's MOSFETs, GaN and SiC switches and voltage regulators grow with power per AI rack, and it is adding 800 V DC and solid-state transformer products, but most of its business serves automotive and industrial markets that AI does not drive. Management guidance (per news) of nearly EUR 4B of fiscal 2027 data-center revenue would be about a quarter of FY2026 sales of EUR 16.35B, enough to move growth noticeably but not to transform a company that size, and "data center" may include some non-AI demand. Much of today's 11.5% growth is a cyclical recovery from two years of decline on an easy comparison, and the 800 V DC part of the opportunity depends on timing the read calls unclear. The AI growth still ahead lifts its growth rate partly but does not look large enough to drastically increase total sales.

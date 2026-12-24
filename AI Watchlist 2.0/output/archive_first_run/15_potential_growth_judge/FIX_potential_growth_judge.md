@@ -1,4 +1,0 @@
-# FIX: Comfort Systems USA, Inc.
-
-Decision: keep
-Reason: Comfort Systems installs the mechanical and electrical systems every data center needs, which the Cooling and Electrical equipment sub-sectors name, and technology customers, chiefly data centers, were about 59% of nine-month 2026 revenue. Same-store growth of 46.3% shows it is capturing that demand, and the growth still ahead is large: backlog reached $17.81 billion, up 90% in a year and 26.7% in the latest quarter alone, about 1.4 times TTM sales of $12.54 billion. Same-store backlog rose $8.01 billion in a year, mainly from data center work in Texas and Virginia, and capex has tripled to expand modular capacity to convert it. Margins above history may partly reverse and one customer is about 13% of revenue, but the backlog still building shows the AI growth ahead is large enough to drastically increase its total sales.

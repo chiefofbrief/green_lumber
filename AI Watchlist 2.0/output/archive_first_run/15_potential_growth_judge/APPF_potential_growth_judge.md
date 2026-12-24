@@ -1,4 +1,0 @@
-# APPF: AppFolio Inc.
-
-Decision: drop
-Reason: AppFolio holds property managers' records and is building agents on them, but the opportunity is narrow: agents doing property management work inside its own platform, in one vertical, with no agent protocols for the Tools part. No AI revenue, adoption or pricing figures exist, and its growth has stayed in a steady 16–22% band since before the Performers agents launched, coming mainly from payments and tenant screening rather than AI products. The way AI could add to growth is by routing more transactions through services that are already three-quarters of its $1.09B of revenue, which would extend an existing line rather than create a new one, and the 10-K warns that agentic AI could also reduce customer demand. The AI growth still ahead is not shown to be large enough to drastically increase its total sales.

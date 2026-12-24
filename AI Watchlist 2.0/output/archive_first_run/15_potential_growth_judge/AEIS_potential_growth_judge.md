@@ -1,4 +1,0 @@
-# AEIS: Advanced Energy Industries, Inc.
-
-Decision: keep
-Reason: Advanced Energy supplies power conversion that scales with power per rack, designed into hyperscalers' AI racks and power shelves, and power subsystems inside etch, deposition and packaging tools, so it reaches the buildout from both the racks and the fabs. Its two AI-linked markets are over 80% of sales: Data Center Computing more than doubled in 2025 and grew another 57% over nine months of 2026, and Semiconductor Equipment accelerated to +64% on AI-driven logic and memory, lifting company growth to a record +50.3%. At only $2.27 billion of sales, with new denser-rack power shelves launched and factory capacity being added in the Philippines, Mexico and Thailand, the AI growth still ahead can drastically increase its total sales. Little is locked in, a few customers dominate, and semiconductor equipment is cyclical, but those are risks to the pace rather than limits on the size of the opportunity.

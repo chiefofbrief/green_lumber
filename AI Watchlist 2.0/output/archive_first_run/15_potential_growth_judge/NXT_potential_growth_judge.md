@@ -1,4 +1,0 @@
-# NXT: Nextpower Inc.
-
-Decision: drop
-Reason: Nextpower supplies utility-scale solar equipment, a part of Power the Upside places behind natural gas, and data center demand reaches it only indirectly through utilities and developers adding generation, in an amount the sources do not measure. Its growth has slowed to 13.7%, the slowest in five years, from 30%-plus in FY2023–FY2024 even as the data center buildout accelerated, which the read takes as a sign AI demand has not lifted its overall growth. Data center load is one driver among several for its business, alongside incentives and utility procurement, so its growth depends on AI only in part, and its new storage and power conversion businesses show no data center customers or orders yet. The AI growth still ahead is therefore not large enough to drastically increase its $3.83 billion of sales.

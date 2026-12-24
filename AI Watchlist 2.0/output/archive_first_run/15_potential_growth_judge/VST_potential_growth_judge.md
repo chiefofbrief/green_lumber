@@ -1,4 +1,0 @@
-# VST: Vistra Corp.
-
-Decision: drop
-Reason: Vistra has contracted about 3,800 MW of nuclear output to Meta and AWS on 20-year terms, delivering from late 2026 to 2034, but that is roughly 10% of a ~38,700 MW fleet and mostly existing output, so the read finds the addition to sales is mainly a premium, fixed price rather than new volume, with only the 433 MW of uprates and new gas projects adding capacity. With retail at 74% of 2025 revenue and 20.59B of total sales, the read concludes these contracts steady and lift the generation business more than they change total sales growth. Today's 19.8% growth comes largely from market tightness, higher capacity prices and the Lotus acquisition, and the on-site gas and bridge-to-grid projects are just starting and exposed to Texas's review of data center hookups. The AI growth still ahead is real but not large enough to drastically increase total sales.

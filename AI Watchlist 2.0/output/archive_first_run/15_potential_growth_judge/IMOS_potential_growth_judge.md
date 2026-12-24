@@ -1,4 +1,0 @@
-# IMOS: ChipMOS TECHNOLOGIES Inc.
-
-Decision: drop
-Reason: ChipMOS reaches AI only indirectly, testing and packaging commodity and legacy DRAM and flash, with no HBM work and no advanced packaging for accelerators, so the pricing power of the memory upturn goes to the makers rather than to it. Sales growth of 28.8% TTM and +36.7% in the Sep 2026 quarter is real, but part of it comes from an easy comparison and the DDR4 end of life rather than AI demand. What lasts depends on how long tight DRAM and flash supply persists, and the read notes that capacity additions eventually end the shortage, with back-end volume following makers' output down as well as up. Nothing is locked in by backlog or binding agreements, and its other AI links (AI ASIC and DDR5 PMIC support) have no customers or revenue shown, so the growth still ahead looks cyclical rather than large enough to drastically increase total sales.

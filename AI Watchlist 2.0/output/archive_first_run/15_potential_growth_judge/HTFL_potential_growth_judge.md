@@ -1,4 +1,0 @@
-# HTFL: Heartflow, Inc. Common Stock
-
-Decision: keep
-Reason: Heartflow's whole business is a domain-specific AI application built on more than 160 million annotated coronary images, the kind of hard-to-replicate data the Data Upside describes, so all of its growth is AI growth, and sales accelerated to +57.4% in the Sep 2026 quarter against strong comparisons. At $238.7M of sales, the room still ahead is large relative to the company: plaque analysis has a new national payment rate and is guided at only $36–37M, clinic and office accounts are a growing share of cases, international is only about 8% of revenue, and trials for people without symptoms target a market management puts at $6 billion a year, though that market is not yet open. Growth is not yet self-funded and rivals such as Cleerly contest the position, but the AI growth still ahead is large enough to drastically increase its total sales.

@@ -1,4 +1,0 @@
-# VEEV: Veeva Systems Inc.
-
-Decision: drop
-Reason: Veeva sits where the Data and Tools Upsides say value ends up, with pharma work running inside Vault and CRM and AI agents built on its data, but the opportunity is bounded to life sciences and depends on pharma agent adoption in regulated settings, which the read calls early. None of it shows in sales yet: growth has held in a 14–18% band for eight quarters, driven by long-running Vault and Commercial Cloud subscriptions, and there is no AI revenue figure, only a pipeline of seven-figure Falcon deals. The read says AI add-ons sold into the installed base could add meaningfully to growth but gives no basis for sizing them, against 3.60B of TTM sales. On this evidence the growth still ahead looks like an increment on a steady core business rather than enough to drastically increase total sales.

@@ -1,4 +1,0 @@
-# APH: Amphenol Corporation
-
-Decision: keep
-Reason: AI datacom is now roughly half of Amphenol's 33.05B in sales (IT datacom at 48% of sales in Q3 2026), so continued growth in its sub-sectors flows through to a large part of the business rather than a small corner of it. The growth still ahead is broad: more connections and more power content per rack as density rises, optical links beyond the rack as clusters grow and spread across sites, and later optical inside the rack, all tied to the volume of AI systems built rather than to one accelerator maker. Organic growth of 37–63% in recent quarters, a backlog up to $8.9 billion driven mainly by AI demand, and capex rising to 1.36B TTM to support AI growth show it is capturing that demand. Its large size, the acquired CommScope revenue and margins that may partly reflect a tight market temper the pace, but with AI this large a share of sales, the AI growth still ahead is enough to drastically increase total sales.

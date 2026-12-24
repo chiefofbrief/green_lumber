@@ -1,4 +1,0 @@
-# ENTG: Entegris, Inc.
-
-Decision: drop
-Reason: Entegris's per-wafer chemicals, slurries, filters and handling products follow leading-edge logic, HBM and NAND wafer starts, but it serves the whole semiconductor industry, including mature-node, automotive and industrial fabs, so AI reaches it as a share of total wafer volume rather than as its whole business. Trailing growth is a modest 9.4%, and the jump to +24.6% in the Sep 2026 quarter rests partly on an easy comparison, with sales only just back to the FY2023 level. The 67% surge in equipment and engineering sales hints at more consumables as new fabs ramp, but that is an inference, and nothing is locked in by long-term purchase commitments or backlog. With AI lifting its growth rate only partly on a $3.52B base, the growth still ahead does not look large enough to drastically increase total sales.

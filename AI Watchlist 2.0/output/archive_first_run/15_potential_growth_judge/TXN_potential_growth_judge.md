@@ -1,4 +1,0 @@
-# TXN: Texas Instruments Incorporated
-
-Decision: drop
-Reason: TI's AI opportunity is power management and signal chain chips whose content per rack rises with power density, and its data center revenue grew 95% in Q3 2026, but that business is a minority of $20.77B of sales whose size the sources do not give. Most of today's growth, with trailing sales up 20.3% and only slightly above the 2022 peak, is a cyclical recovery in industrial and automotive markets after two years of decline, with margins lifted by higher factory loadings. The larger AI upside depends on 800 V DC designs reaching scale, whose timing the Upside calls unclear, and the $5.06B 2028 data center figure is an outside analyst estimate rather than company guidance. TI's growth will continue to depend mostly on industrial and automotive demand, so the AI growth still ahead is not large enough to drastically increase its total sales.

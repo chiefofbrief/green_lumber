@@ -1,4 +1,0 @@
-# PWR: Quanta Services, Inc.
-
-Decision: keep
-Reason: Quanta spans the whole power path to a data center, from generation and grid interconnection to inside-the-building electrical work, and it makes liquid-filled transformers, the scarce long-lead equipment the Electrical equipment sub-sector highlights, with news citing $7–10 million of addressable scope per MW. Growth accelerated every quarter of 2026 to +57.4%, mostly organic, with its Electric segment (about 82% of sales) up 59%. Despite $37.29 billion of TTM sales, the growth still ahead is large: backlog rose 45% in nine months to $63.7 billion, about 1.7 times TTM sales, and firm remaining performance obligations rose 76% to $41.75 billion. The AI share of revenue is not disclosed and some margin gain may ease with capacity, but the backlog still building shows growth large enough to drastically increase its total sales.

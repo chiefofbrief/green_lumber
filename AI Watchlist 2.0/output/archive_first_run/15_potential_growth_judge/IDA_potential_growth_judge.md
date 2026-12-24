@@ -1,4 +1,0 @@
-# IDA: IDACORP, Inc.
-
-Decision: drop
-Reason: IDACORP's AI link is one hyperscale customer, Meta's Brisbie project (background knowledge), served through a 320 MW solar PPA whose costs pass through to Brisbie and which is not online until as early as December 2027, and the read gives no load or revenue figure for it. Nothing ties today's 4.4% TTM sales growth to data centers; it rests mostly on one quarter and higher retail rates. Its 6.3B to 7.2B capital plan for 2026 to 2030 is large against 1.89B of TTM sales, but it serves its whole territory's load growth, and as a regulated utility it would add to sales gradually through rate base and retail volumes over several years (background knowledge) rather than through AI demand large enough to drastically increase total sales. Little of the data center demand is locked in, and the buildout relies on debt, new shares and regulatory recovery.

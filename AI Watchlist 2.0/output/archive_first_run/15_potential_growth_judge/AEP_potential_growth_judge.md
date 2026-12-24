@@ -1,4 +1,0 @@
-# AEP: American Electric Power Company, Inc.
-
-Decision: keep
-Reason: AEP is the grid connection data centers in its territories wait for, and the demand reaching it is very large: Letters of Agreement for about 49 GW of incremental load in Texas by 2031, 765 kV lines to a proposed 10.4 GW campus in Ohio, and a 702 MW, 20-year fuel cell deal with Google. Against $23.34B of TTM sales, management plans $100.4B of capex over 2027–2031, about 86% of sales each year, with 13%+ annual rate base growth, and because regulated revenue tracks rate base, the read infers years of sales growth from that investment. Commercial revenue is already up 18% and total growth has risen to 13.7%, but most of the contracted load is not yet in sales. The plan depends on rate approvals and outside funding, but the AI-driven growth still ahead is large enough to drastically increase total sales.

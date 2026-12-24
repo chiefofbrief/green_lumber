@@ -1,4 +1,0 @@
-# DIDIY: DiDi Global Inc.
-
-Decision: drop
-Reason: DiDi holds hard-to-replicate trip, traffic and driver data, but it uses it to run its own marketplace more efficiently rather than selling models, applications or data access, so the Data sub-sector's growth reaches it as efficiency, not as a new revenue line. Its 10.4% growth to CN¥244.1B (about US$34B at roughly 7 yuan to the dollar, background knowledge) is a mobility platform's growth with no AI revenue identified, and any AI business would have to be very large to change the growth of a company this size. Autonomous fleets are the only route in the read that could change its scale, and the sources give no scale, dates or spending sized for them. The AI growth still ahead is not shown to be large enough to drastically increase its total sales.

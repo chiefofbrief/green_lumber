@@ -1,4 +1,0 @@
-# SKHY: SK hynix Inc.
-
-Decision: drop
-Reason: SK hynix sits at the centre of memory demand as the leading HBM maker, and it has already captured that opportunity on an extraordinary scale, with trailing sales of KRW 269.34T nearly three times the FY2025 record. A large part of that growth is price rather than volume, with gross margin at 86% against −2% to 57% over FY2023–25, and the read notes that new capacity from Samsung, Micron and Chinese makers eventually ends the shortage that supports those prices. Management's expectation that the upcycle lasts through 2030 and analyst forecasts of higher HBM prices are forecasts the inputs cannot test, and long-term supply agreements are reported without amounts. Counting only the volume growth that can last, the AI growth still ahead beyond today's very large base does not look large enough to drastically increase total sales.

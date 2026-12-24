@@ -1,4 +1,0 @@
-# CMI: Cummins Inc.
-
-Decision: drop
-Reason: Cummins sits firmly in data center backup power through its standby gensets and less certainly in on-site prime power, and its power generation businesses have grown through the truck downturn, with Power Systems power generation sales up 29% in the first nine months of 2026. But data center power is a partial driver of a $35.83 billion business: an analyst figure puts it at about $5 billion, roughly 14% of sales, and the same article's path to $9 billion by 2030 would add only about 3% of today's sales a year. The read concludes that even fast data center growth lifts total growth by a few points while trucks, off-highway equipment and distribution set most of it, and part of the recent margin gain may reflect tight supply. The AI growth still ahead is not large enough to drastically increase total sales.

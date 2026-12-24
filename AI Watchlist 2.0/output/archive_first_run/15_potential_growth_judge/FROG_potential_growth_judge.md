@@ -1,4 +1,0 @@
-# FROG: JFrog Ltd.
-
-Decision: keep
-Reason: JFrog's AI opportunity is direct: the 10-Q says customers' AI coding agents have accelerated the volume of binaries its platform must manage and secure, and its consumption-based SaaS ties revenue to that volume, placing it where the read says Trust and Tools demand is growing. That is already showing, with growth accelerating from 19.3% to 30.9% and SaaS up 60% in the Sep 2026 quarter, which Barron's called driven mainly by AI coding. Because AI drives the whole platform on a base of only 642.23M of TTM sales, the read judges a large part of the opportunity is still ahead if coding agents keep multiplying binaries, with AI-SEC and model governance adding to it. RPO rising 44% in nine months to $812.4 million supports that, so the AI growth still ahead is large enough to drastically increase total sales, though it would fall if agent activity slows.

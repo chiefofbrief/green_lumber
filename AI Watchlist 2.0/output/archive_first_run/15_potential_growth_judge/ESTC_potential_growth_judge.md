@@ -1,4 +1,0 @@
-# ESTC: Elastic N.V.
-
-Decision: drop
-Reason: Elastic sits close to the retrieval layer the Data Upside describes, as a widely used vector database with its own embedding models and an Agent Builder, and it adds LLM observability and security in Trust, but it is capturing only a modest share of that so far. Quarterly growth has stayed between 15.1% and 19.5% for eight quarters, ending at 17.1%, with no AI revenue reported, and its own 10-K warns that significant AI revenue may take years. Retrieval faces direct competition from native vector databases, MongoDB and cloud search services, and could be absorbed into clouds, agent frameworks or model providers. The doubling of its cloud hosting commitments to $1.278B signals expected usage growth, but the read does not show the AI growth still ahead to be large enough to drastically increase its $1.87B of sales.

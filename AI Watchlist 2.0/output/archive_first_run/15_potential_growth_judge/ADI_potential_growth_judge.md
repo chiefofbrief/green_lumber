@@ -1,4 +1,0 @@
-# ADI: Analog Devices, Inc.
-
-Decision: drop
-Reason: Analog Devices supplies power, connectivity and monitoring chips into AI racks and boards as a component supplier, not the transformers, switches, DSPs or lasers at the center of its sub-sectors' Upsides. An October 2026 analysis cited in the AI role read puts AI and data center revenue at under 20% of $15.18 billion in sales, so even doubling it would add under 20 percentage points to total growth over that period, and the company's growth depends more on the industrial, automotive and consumer cycle. Its 37.7% fiscal 2026 growth is largely a cyclical recovery from a 23.4% fall in fiscal 2024 across all its markets, with gross margin above its fiscal 2022 level suggesting part may be cyclical pricing that does not last. The capacity build and Empower acquisition show it investing, but the AI growth still ahead is too diluted to drastically increase its total sales.

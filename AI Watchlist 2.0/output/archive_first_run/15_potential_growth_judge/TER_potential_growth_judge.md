@@ -1,4 +1,0 @@
-# TER: Teradyne, Inc.
-
-Decision: keep
-Reason: Teradyne tests the accelerators, custom ASICs, HBM stacks and advanced packages whose volume the Upside expects to keep growing, and more complex chips need more test time, so its share of the value can rise faster than volume. AI was more than 60% of revenue in Q3 2026 and trailing sales rose 74.9% to $5.00B, organically and at steady margins, so continued AI test demand moves the whole company. Signs of more to come include backlog reportedly headed for a record with 2027 customer plans unchanged, purchase commitments up to $2.25B from $1.47B, and new products for next-generation memory, optical interconnects and AI data center links. Sequential sales have levelled at $1.28–1.33B, customers are concentrated (top five 44% of 2025 revenue) and test demand has historically been cyclical, but the AI test growth still ahead of a $5B company is large enough to drastically increase its total sales.

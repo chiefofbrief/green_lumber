@@ -1,4 +1,0 @@
-# TEAM: Atlassian Corporation
-
-Decision: drop
-Reason: Atlassian is well positioned in Tools and Data, with Jira and Confluence as systems where work runs, MCP servers and its own protocol, and a Teamwork Graph of hard-to-replicate organizational knowledge, but its AI is bundled into editions and reaches sales only indirectly through upgrades and retention. Much of its 26.6% growth to $6.91B is explained by cloud migration, Data Center price rises and acquisitions, several of which are fading, and quarterly growth has eased from +31.7% to +23.7%; AI looks like a contributor rather than the main driver, with Rovo adopters' faster ARR growth the main sign of it. Its seat-based pricing faces the adaptation risk the Tools section names, and the 10-K warns that customers building their own tools with AI could cut demand. At its size, the indirect AI growth still ahead is not shown to be large enough to drastically increase its total sales.

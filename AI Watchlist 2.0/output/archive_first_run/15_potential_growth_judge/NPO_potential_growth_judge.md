@@ -1,4 +1,0 @@
-# NPO: EnPro Industries, Inc.
-
-Decision: drop
-Reason: EnPro sits one step behind the equipment makers, cleaning, coating and refurbishing semiconductor tool components, but the read cannot show that this work serves AI chips rather than semiconductor manufacturing broadly, including mature-node and memory production. Semiconductors are about a third of its $1.29 billion of sales and grew 32% in the latest quarter, but part of that is recovery from the 2024 downturn, and the AI-driven share of it is unknown. The rest of the company is sealing for industrial, vehicle, aerospace and other markets that move with industrial cycles, and the semiconductor business rests largely on one customer at about 24% of sales. Capacity additions are modest, so the read gives no basis for AI growth still ahead large enough to drastically increase total sales.

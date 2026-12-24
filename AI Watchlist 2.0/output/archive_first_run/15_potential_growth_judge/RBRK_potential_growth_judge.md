@@ -1,4 +1,0 @@
-# RBRK: Rubrik, Inc.
-
-Decision: drop
-Reason: Rubrik Agent Cloud sits where the Trust Upside says demand grows, with a distinctive ability to audit and roll back agent actions, but it has been available only since February 2026, has no reported revenue, and the read says the inputs do not support sizing it. Rubrik's fast growth (+38.2% trailing) comes from Rubrik Security Cloud, its backup and cyber-recovery suite, and much of it is a rebound from the subscription shift that is now fading, with quarterly growth easing for six quarters to +31.8%. Management itself expects Rubrik Security Cloud to remain the main driver of ARR growth in fiscal 2027, and its Data position only protects the data agents use rather than making it usable for them. Against $1.65 billion of trailing sales, the AI growth still ahead rests on a new, unsized product category and is not shown to be large enough to drastically increase total sales.

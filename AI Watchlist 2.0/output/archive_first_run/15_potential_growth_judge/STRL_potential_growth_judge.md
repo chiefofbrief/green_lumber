@@ -1,4 +1,0 @@
-# STRL: Sterling Infrastructure, Inc.
-
-Decision: keep
-Reason: Sterling's E-Infrastructure segment, now 83% of sales, does site development and, through CEC, electrical work for data centers, so its growth depends almost entirely on data center construction, and news cites a nearly $8 billion scope of work. It is capturing that demand fast, with pro forma revenue up 94% in the September 2026 quarter, and much of the growth is still ahead of its $4.31 billion of TTM sales. E-Infrastructure RPOs rose from $1.84 billion to $3.05 billion in nine months, unsigned awards jumped from $301 million to $2.00 billion, and combined backlog of $6.14 billion is about 1.4 times TTM sales with a 1.9x book-to-burn ratio. Termination-for-convenience clauses and moratorium risk are limits, but the AI growth still ahead is large enough to drastically increase its total sales.

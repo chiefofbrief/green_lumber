@@ -1,4 +1,0 @@
-# ORCL: Oracle Corporation
-
-Decision: keep
-Reason: Oracle Cloud Infrastructure rents GPU capacity to AI labs at the centre of Runtime demand, and it already drives nearly all of Oracle's growth: OCI grew 146% to 10.0B in the November 2026 quarter, 45% of sales, lifting total growth to 37.6%. The growth still ahead is contracted at a scale far beyond today's sales: remaining performance obligations were 638B, about 8.2 times TTM sales, with roughly 96B (1.2 times TTM sales) due within 12 months and most of the rest within five years. Conversion depends heavily on OpenAI (background knowledge) raising the capital to pay, on outside financing for capex of 121% of sales, and on power and permitting, and some contracts have already been cancelled. Even allowing for those risks, the backlog still ahead is large enough to drastically increase total sales.

@@ -1,4 +1,0 @@
-# CRWD: CrowdStrike Holdings, Inc.
-
-Decision: drop
-Reason: CrowdStrike's agent-security work, Falcon Guardian plus the SGNL, Fiddler, Dreadnode and Pangea acquisitions, sits where the Trust Upside says demand grows, but the read says AI security is today a small part of a 5.75B base and gives no figure for how large it could become. The acceleration to 28.3% quarterly growth is partly explained by recovery from the July 2024 outage (background knowledge), an easier comparison and acquisitions, with AI security adding to that recovery by an amount that cannot be measured. Its agent-security products are sold as modules to its existing base and face absorption by model providers and competition from Microsoft and Palo Alto, and the pending Zscaler deal is acquired revenue rather than AI growth. On this evidence the AI growth still ahead is not shown to be large enough to drastically increase total sales.

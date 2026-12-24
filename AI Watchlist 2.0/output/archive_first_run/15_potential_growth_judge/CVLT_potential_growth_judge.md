@@ -1,4 +1,0 @@
-# CVLT: Commvault Systems, Inc.
-
-Decision: drop
-Reason: Commvault's agent recovery and AI governance products fit the Trust Upside's demand for controls as agents gain autonomy, and they extend an existing recovery purchase, but they launched only from September 2026 and are a small, new part of a backup business. No AI revenue exists; its 14.3% growth to $1.25B comes from cyber recovery, SaaS backup and a subscription transition that will add less as it matures, and quarterly sales have been flat at $312–314M for four quarters. R&D is flat and falling as a share of sales, so the agent products have no investment step-up behind them, and the Trust section notes clouds could build such controls into their own platforms. The AI growth still ahead depends on agents moving into higher-stakes work and is not shown to be large enough to drastically increase its total sales.

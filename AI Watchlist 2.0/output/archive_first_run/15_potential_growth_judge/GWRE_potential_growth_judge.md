@@ -1,4 +1,0 @@
-# GWRE: Guidewire Software, Inc.
-
-Decision: drop
-Reason: Guidewire's AI products (UnderwritingCenter, ProNavigator, Concierge, the agentic insurance platform) sit where the read says demand is growing, but the opportunity is confined to property and casualty insurance, which bounds its size, and insurers may build their own AI tools. Its growth today is the cloud migration, with subscriptions up 33% but total growth slowing to about 15%, and no AI revenue figure exists; AI is already trimming its professional services line. The read says AI agents sold into the installed base "could add meaningfully" to growth, but gives no pricing or adoption figures, and the hyperexponential acquisition's revenue cannot be sized. Against 1.52B of TTM sales, the evidence supports some added growth, not AI growth still ahead large enough to drastically increase total sales.

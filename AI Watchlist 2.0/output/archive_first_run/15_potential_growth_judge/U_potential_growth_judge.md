@@ -1,4 +1,0 @@
-# U: Unity Software Inc.
-
-Decision: keep
-Reason: Unity's AI product, the Vector ad-targeting and bidding platform, sits inside Grow Solutions, which is 73% of sales and grew 44% in the Sep 2026 quarter, with Vector revenue reported up 126%. Total quarterly growth has accelerated for seven straight quarters to +32.2%, and the ad network was only partly migrated onto Vector in 2025, so the read sees room for more. Part of the acceleration reflects an easy comparison and growth will meet harder comps from late 2026, but with the AI-driven segment already most of the business and still compounding fast, the growth still ahead can drastically increase total sales. Spark and the Unity AI creation tools add unproven upside, offset by the risk of AI generation replacing engine-based creation and the AppLovin data dispute.

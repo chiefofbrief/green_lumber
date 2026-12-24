@@ -1,4 +1,0 @@
-# AAOI: Applied Optoelectronics, Inc.
-
-Decision: keep
-Reason: AAOI sells 800G and 1.6T transceivers built on its own lasers, placing it in optics beyond the rack, where the read says demand grows as clusters scale out and lasers are needed in every design. Its data center revenue rose +254% in the Sep 2026 quarter to 58% of sales, and management says demand exceeds supply into mid-2027 (per news), so capacity rather than demand is the current limit. The new hyperscaler agreements, put at about $2.2 billion of minimum purchases over three to four years, are roughly three times its $747 million TTM sales, and it is building capacity heavily to deliver them. Customer concentration, cancellable purchase orders and dependence on outside funding make execution risky, but the AI growth still ahead is large enough to drastically increase its total sales.

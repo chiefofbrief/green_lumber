@@ -1,4 +1,0 @@
-# QTWO: Q2 Holdings, Inc.
-
-Decision: drop
-Reason: Q2 runs the digital banking front door for US regional and community banks, so it sits where personal AI agents would reach those institutions, but its agentic banking case is described in management briefings rather than in products or figures, with no agent protocol work yet. Its 13.1% growth comes from core digital banking subscriptions, and AI shows in the 10-Q as a cost line and as efficiency behind a record gross margin, with no AI revenue figure. The read says agent add-ons across its installed base could add noticeably to growth on an 870.26M base but gives no basis for sizing them, and the 10-K warns AI could shift value away from banks, its customer base. The AI growth still ahead is not shown to be large enough to drastically increase total sales.

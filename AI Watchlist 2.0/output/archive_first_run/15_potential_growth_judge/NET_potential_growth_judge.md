@@ -1,4 +1,0 @@
-# NET: Cloudflare, Inc.
-
-Decision: keep
-Reason: Cloudflare's whole platform sits where the Runtime, Trust and Tools Upsides point, from Workers AI inference and AI Gateway to identifying and charging AI crawlers and agents, and growth has accelerated almost every quarter for two years to 39.2%, organically and against a rising base, with news crediting AI security demand and agentic traffic. The growth still ahead is unusually concrete: RPO is about 105% of TTM sales, and the 8.6B, seven-year compute agreement signed in December 2026 alone works out to about 1.23B a year, roughly 45% of 2.73B of TTM sales. The read notes the contract's ramp and cancellability are unknown, that it would concentrate revenue in one customer, and that component shortages could limit capacity. Even so, the AI growth still ahead is large enough to drastically increase total sales.

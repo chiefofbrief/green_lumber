@@ -1,4 +1,0 @@
-# MTRN: Materion Corporation
-
-Decision: drop
-Reason: Materion supplies sputtering targets and packaging materials into chipmaking broadly, as a volume consumables supplier rather than at the leading-edge or HBM bottleneck, and its filings link none of its semiconductor sales to AI. Semiconductor sales rose +54% in the first nine months of 2026, but reported sales include pass-through precious metal: in 2025, Electronic Materials value-added sales rose only about 4% to $327.6M against a 19% rise in net sales, so the real exposure is much smaller than the sales mix implies. Part of today's growth rests on metal prices and an easy comparison, and capex has fallen to 3.5% of sales with no visible semiconductor capacity build. The AI growth still ahead is a fraction of a broad chip-materials business and not large enough to drastically increase its total sales.

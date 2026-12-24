@@ -1,4 +1,0 @@
-# VIAV: Viavi Solutions Inc.
-
-Decision: keep
-Reason: Viavi sells the lab, production and field test equipment that optics and network equipment makers need to bring each faster generation, such as 1.6T transceivers, into production, so it catches the fastest-moving part of the Networking Upside one step removed. Its organic growth is accelerating, to about 39% in the October 2026 quarter, alongside data center demand while wireless declines, which the read takes to show AI network testing as the main organic driver (inference). NSE is 78% of its $1.69 billion trailing sales, so continued generations of AI optics and Ethernet, extended by the Spirent protocol testing business, would show directly in its sales, and management guides to sequential gains through fiscal 2027. Test demand follows design ramps and could pause, and only part of NSE serves data centers, but the AI growth still ahead is large enough to drastically increase its total sales.

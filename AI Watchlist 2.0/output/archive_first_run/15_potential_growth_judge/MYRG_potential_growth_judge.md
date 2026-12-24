@@ -1,4 +1,0 @@
-# MYRG: MYR Group Inc.
-
-Decision: drop
-Reason: MYR's Commercial & Industrial segment installs electrical systems in data centers and grew 42% over nine months, but it is just over half of sales, only part of it is data center work, and some of the latest quarter's +58% came with the debt-funded Valley acquisition. Its Transmission & Distribution segment follows broader utility spending, of which data center load is one driver among several, and grew a steadier 10%. The locked-in growth is limited: backlog of $3.68 billion is about 0.85 times TTM sales of $4.31 billion, with about 66% of TTM sales expected within twelve months, and part of the recovery reflects an easy comparison with the 2024 decline. The AI growth still ahead is therefore not large enough to drastically increase its total sales.

@@ -1,4 +1,0 @@
-# MSFT: Microsoft Corporation
-
-Decision: keep
-Reason: Microsoft spans Runtime, Data, Tools and Trust, and its AI-linked business is already large enough to set the company's pace: Azure is about 36% of sales and grew 48% in the September 2026 quarter, adding roughly 43B a year, with Copilot and agent products on top of a 102B Microsoft 365 commercial base. Much of the growth ahead is contracted, with commercial remaining performance obligation of 677B, up 73% and about twice TTM sales, of which roughly 205B is expected within 12 months. The read notes that at 346.44B of sales AI gains move the growth rate by single digits, and that part of the backlog depends on OpenAI (background knowledge) and other labs funding their compute and on Microsoft adding capacity. Even so, an AI cloud business of this size growing near 50% on contracted demand several times a year's Azure revenue is large enough to drastically increase total sales over the coming years.

@@ -1,4 +1,0 @@
-# JBL: Jabil Inc.
-
-Decision: keep
-Reason: Jabil's Intelligent Infrastructure segment builds server, rack-level and networking systems for cloud and data center customers, with the Hanley purchase adding rack-level power, and AI-related revenue is already about 40% of its 40.20B of sales and carrying the company's growth (quarterly growth reached 51.1% in Nov 2026). The growth still ahead is large: management raised its fiscal 2027 AI revenue outlook to $27.6 billion, nearly double the implied $14.4 billion of fiscal 2026, an increase of about a third of total sales in one year. That growth is volume at steady 9% margins rather than a temporary price lift. Heavy reliance on one customer, no disclosed backlog and modest capex add risk, but the AI growth still ahead is large enough to drastically increase total sales.

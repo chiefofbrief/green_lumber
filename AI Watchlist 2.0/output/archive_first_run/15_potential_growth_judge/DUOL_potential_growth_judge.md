@@ -1,4 +1,0 @@
-# DUOL: Duolingo, Inc.
-
-Decision: drop
-Reason: Duolingo holds hard-to-replicate learning data and builds AI features on it, but the opportunity reaches it only through more paid subscribers and tier upgrades in its own consumer app, and the read finds no evidence it is being captured. Quarterly growth fell for four straight quarters, from about 40% to 13.7% in September 2026, just as AI features spread, and paid subscribers grew only 14% while daily active users grew 29%. Subscription bookings grew 12% in constant currency over nine months, pointing to revenue growth easing further, and a pending class action alleges that AI-made lessons eroded user growth, so AI may be weighing on growth as well as supporting it. Although it is small and cheaper inference could widen its AI features, the AI growth still ahead is not shown to be large enough to drastically increase its total sales.

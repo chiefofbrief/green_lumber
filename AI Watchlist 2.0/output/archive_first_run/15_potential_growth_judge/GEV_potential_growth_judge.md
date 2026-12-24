@@ -1,4 +1,0 @@
-# GEV: GE Vernova Inc.
-
-Decision: keep
-Reason: GE Vernova makes the gas turbines that capture near-term data center power demand and the transformers and grid equipment where supply is tightest, though its exposure is partly indirect through utilities serving data center load. Power and Electrification product sales grew 72% and 66% in the latest quarter, and gas turbine orders of 36.7 GW in nine months are running about three times shipments. The growth still ahead is large even against $44.04 billion of sales: remaining performance obligations are $196.7 billion, about 4.5 times TTM sales and up 45% in a year, with Power equipment RPO nearly tripling to $54.4 billion and the CEO saying it is mostly sold out through 2030. Part of the gain is shortage pricing that may ease, and some demand is broader electrification rather than data centers, but counting only volume, the AI-linked growth still ahead is large enough to drastically increase total sales.

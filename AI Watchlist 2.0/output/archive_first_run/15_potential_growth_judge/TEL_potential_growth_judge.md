@@ -1,4 +1,0 @@
-# TEL: TE Connectivity plc
-
-Decision: drop
-Reason: TE's AI sales sit in digital data networks, about $3.2B or roughly 16% of its $19.89B of sales, so even the 43.5% organic growth of fiscal 2026 adds only about 7 points to company growth, and less as that rate eases (34% in the June 2026 quarter). Its AI products are mainly copper connectors inside the rack, which the Upside treats as the base case rather than the fastest-growing part of networking, and its move into optical fiber array units is new and small. Management's guidance of about 12% organic growth in fiscal 2027, with AI only one of three contributors, and most growth still depending on transportation and other industrial markets, confirms that the AI growth still ahead is meaningful but not large enough to drastically increase total sales.

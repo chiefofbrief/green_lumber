@@ -1,4 +1,0 @@
-# FFIV: F5, Inc.
-
-Decision: drop
-Reason: F5 is assembling an agent-security and AI gateway offering that sits where the Trust Upside says demand grows, but its AI business is about $100 million of bookings (news), roughly 3% of 3.42B of sales, and the read says it would have to reach several hundred million dollars just to move growth by a few points. Most of the step-up to 10.6% growth came from systems revenue up 31%, which the read infers is largely a BIG-IP hardware refresh that is likely temporary, while the software where its Trust products sit grew only 8.4%. Management's 8–9% guidance for fiscal 2027 implies AI is not expected to lift total growth, and hyperscalers' native routing and security compete for the same work. The AI growth still ahead is not large enough to drastically increase total sales.

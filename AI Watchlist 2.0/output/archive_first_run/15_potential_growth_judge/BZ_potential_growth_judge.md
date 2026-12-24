@@ -1,4 +1,0 @@
-# BZ: Kanzhun Limited
-
-Decision: drop
-Reason: Kanzhun holds behavioral hiring data close to the hard-to-replicate end of the Data Upside and builds its own hiring model and AI features on it, but AI shows up as one factor keeping growth steady at about 11.7% rather than lifting it. The growth still ahead rests mainly on new ways to charge for hiring, such as outcome-based closed-loop pricing, which the read says is unpriced in the sources, and the 20-F says Nanbeige may not generate revenue directly. The opportunity is limited to recruitment largely in China, the 20-F warns AI could reduce some hiring demand and bring rival AI job-search agents, and nothing is contracted beyond a year. On RMB 8.95B of sales, the read gives no evidence that the AI growth ahead is large enough to drastically increase its total sales.

@@ -1,4 +1,0 @@
-# PAYX: Paychex, Inc.
-
-Decision: drop
-Reason: Paychex holds payroll, HR and compliance data and is building agentic products on it (WISE Hire, tax and compliance agents, a WISE connector for Claude), which places it near where the Data and Tools Upsides say demand grows, but its customers are small businesses that may adopt agents later. Almost none of this shows in sales: once the Paycor acquisition was lapped, growth fell back to +5.9%, and management solutions, where the AI products sit, grew only +4%, with an analyst calling AI monetization "still early." The read gives no figures for what the new agentic products bring in or are expected to bring in, and R&D is not reported, while capex shows only steady, modest investment. On $6.60 billion of sales, the AI growth still ahead is not shown to be large enough to drastically increase its total sales.

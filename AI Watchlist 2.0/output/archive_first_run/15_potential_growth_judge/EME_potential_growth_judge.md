@@ -1,4 +1,0 @@
-# EME: EMCOR Group, Inc.
-
-Decision: drop
-Reason: EMCOR installs the electrical and cooling systems data centers need, and data center construction has become its largest growth driver, with data center RPO at a record $8.74 billion. But at $19.84 billion of TTM sales it is a broad contractor whose construction segments also serve healthcare, manufacturing, water and institutional customers, and whose $4.5 billion of building and industrial services sit largely outside the AI opportunity. Its acceleration to 22–29% growth is partly acquired (Miller Electric and later deals), with organic growth around 20%, and total RPO of $18.57 billion is only about 0.94 times TTM sales, with the twelve-month portion about 72% of sales. The data center work still ahead adds solid growth but is not large enough against its total sales to increase them drastically.

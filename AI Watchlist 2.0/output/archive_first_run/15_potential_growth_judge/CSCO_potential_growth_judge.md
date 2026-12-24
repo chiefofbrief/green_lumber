@@ -1,4 +1,0 @@
-# CSCO: Cisco Systems, Inc.
-
-Decision: drop
-Reason: Cisco is capturing AI networking demand, with hyperscaler AI infrastructure rising to about $3.8 billion, roughly 6% of fiscal 2026 revenue, and growing at triple-digit rates. But the read shows size limits how far this moves the company: management's raised fiscal 2027 guidance of $9 billion would add about $5.2 billion, equal to about 8% of $67.0 billion in trailing sales, so AI networking adds several points of growth a year while the rest of the business grows in low single digits. Its Trust opportunity in agent security and observability is not yet showing, with Security up 2% and Observability 4%, and depends on agent adoption that is still early. Combined with reliance on a few hyperscalers that can design their own equipment, the AI growth still ahead is not large enough to drastically increase its total sales.

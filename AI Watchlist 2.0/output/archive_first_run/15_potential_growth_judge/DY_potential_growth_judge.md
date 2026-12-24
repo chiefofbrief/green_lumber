@@ -1,4 +1,0 @@
-# DY: Dycom Industries, Inc.
-
-Decision: drop
-Reason: Dycom's reported growth of 44.7% mostly reflects the debt-funded Power Solutions purchase: its organic Communications core grew 11–17%, in line with prior years, as data center fiber grows inside a broader telecom base where fiber-to-the-home is expected to fall and AT&T has cut capex. The AI work still ahead is real but modest against $7.48 billion of TTM sales: Building Systems backlog of $1.72 billion is about one year of its run rate, and the more than $2 billion of long-haul and interconnect fiber is spread over several years. Backlog of $12.91 billion is largely telecom master service agreement work that is estimated rather than committed, and the twelve-month portion is about 90% of TTM sales. The AI growth still ahead is therefore not large enough to drastically increase its total sales.

@@ -1,4 +1,0 @@
-# LBRT: Liberty Energy Inc.
-
-Decision: keep
-Reason: Liberty Power Innovations sits where the Power Upside places demand, supplying on-site gas generation to data centers, and its pipeline is gigawatt-scale: at least 1 GW with Vantage including a firm 400 MW reservation for 2027, a 330 MW reservation in Texas and a reported 1.2 GW agreement. Against $4.44B of TTM sales, almost all frac services, power on that scale could change the company's sales base, and Liberty has backed it with about $2.1 billion of equipment contracts, roughly half of TTM sales, and capex doubled to $1.21B. Today's 13.6% growth is a frac-cycle recovery rather than AI, and little of the pipeline is locked in under firm end-user terms, but the bar is the growth still ahead, and that is large enough to drastically increase total sales if delivered.

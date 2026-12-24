@@ -1,4 +1,0 @@
-# KGS: Kodiak Gas Services, Inc.
-
-Decision: drop
-Reason: Kodiak entered on-site gas power by buying DPS, and its Power Infrastructure segment runs at about $168M a year, about 11% of $1.47B TTM sales, but that segment also serves oil and gas, utilities, microgrids and manufacturing, and its share from data centers is not stated. Its only disclosed data center deal is one 76 MW, six-year contract, with deliveries reported to begin in Q4 2027. Compression, 79% of sales, grows about 7% on Permian gas pricing and horsepower rather than AI demand, so it dilutes whatever the power business adds. The $2.8B of purchase commitments shows a build-out, but the split between power and compression is not given, so the read does not show AI growth still ahead large enough to drastically increase total sales.

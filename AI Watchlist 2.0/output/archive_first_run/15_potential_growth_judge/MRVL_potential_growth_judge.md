@@ -1,4 +1,0 @@
-# MRVL: Marvell Technology, Inc.
-
-Decision: keep
-Reason: Marvell sits in two places where demand is growing: custom ASICs and XPUs, which the read says spread accelerator demand beyond GPUs, and a broad networking portfolio from PAM4 DSPs and switches to Celestial AI's Photonic Fabric and scale-up switches. Data center revenue is 84% of sales and rose 75% in the Oct 2026 quarter on AI demand, so the company's growth now depends almost entirely on AI. Purchase commitments to foundries and assembly partners rose from $2.67B to $12.09B in nine months, including $5.64B for fiscal 2028, which is large against $10.53B of trailing sales and consistent with management targets (per news) of about $20B in fiscal 2028. Customer concentration and dependence on a few hyperscaler programmes are real risks, but the AI growth still ahead is large enough to drastically increase total sales.

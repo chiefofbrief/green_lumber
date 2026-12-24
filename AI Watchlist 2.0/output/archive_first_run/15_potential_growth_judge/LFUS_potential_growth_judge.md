@@ -1,4 +1,0 @@
-# LFUS: Littelfuse, Inc.
-
-Decision: drop
-Reason: Littelfuse reaches AI demand only indirectly, as a supplier of circuit protection, power semiconductors and passives into data center power systems, not of the scarce transformers and switchgear, and the sources give no data center revenue, AI products or AI guidance. Data centers are one driver among many end markets, and the read says their effect on total growth is diluted by flat Transportation (28% of sales) and the broader industrial and electronics markets. Its 18.7% growth mixes data center demand with industrial and commercial vehicle recovery, the Basler acquisition and a rebound from a weak 2024 base, and investment points to no capacity build for AI (capex 2.4% of sales, about 0.5x D&A). Its route into 800 V DC conversion is plausible but unevidenced, so the AI growth still ahead is not large enough to drastically increase total sales.

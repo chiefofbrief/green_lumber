@@ -1,4 +1,0 @@
-# DSGX: The Descartes Systems Group Inc.
-
-Decision: drop
-Reason: Descartes' Global Logistics Network and Datamyne trade data sit where the read says Data and Tools demand grows within logistics, and it has launched agents and an Agent Control Plane on them, but the evidence rests on four news releases, and the products launched only in September and October 2026. Its 15.1% growth reflects its long-running pattern of mid-teens growth from logistics software and steady acquisitions, with no measurable AI contribution. The read says AI products "could add meaningfully" on an $807.71M base but gives no figure, its shipment records are closer to the easily replicated kind, and flat R&D as a share of sales shows no step-up. The AI growth still ahead is not shown to be large enough to drastically increase total sales.

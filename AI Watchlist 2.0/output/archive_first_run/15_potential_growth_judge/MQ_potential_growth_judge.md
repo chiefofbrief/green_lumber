@@ -1,4 +1,0 @@
-# MQ: Marqeta, Inc.
-
-Decision: drop
-Reason: Marqeta's card-issuing platform could in principle supply spend-controlled virtual cards for agent purchases, but the read finds no specific AI products, customers, spending or revenue, and card networks such as Visa pursue the same opportunity (background knowledge). Nothing in its growth is AI: quarterly growth has slowed to 7.9% with sales flat, driven by card programs for fintechs, with Block alone at about 41% of revenue. The read says a new agent-payments line of tens of millions of dollars would add several points to growth, but gives no basis for sizing it and shows no traction or investment aimed at it. With the opportunity resting on what the platform could do rather than what it sells, the AI growth still ahead is not shown to be large enough to drastically increase total sales.

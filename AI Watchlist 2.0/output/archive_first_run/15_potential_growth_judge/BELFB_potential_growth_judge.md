@@ -1,4 +1,0 @@
-# BELFB: Bel Fuse Inc.
-
-Decision: drop
-Reason: Bel's place in AI demand is plausible but unconfirmed: its power supplies and converters go into data center and networking equipment, including AI servers (background knowledge), but no filing names an AI product, customer or revenue, so how much of its business reaches AI is unknown. Its 21% growth is solid but mixes acquired Enercon sales, defense demand and networking orders that the filings never call AI, and the read places its data center capture well below companies at the center of AI racks. The rising backlog, with data solutions orders running into 2027, is the strongest sign of growth ahead, but it is only partly firm, not tied to AI, and not backed by an investment ramp (capex 1.8% of sales, below D&A). Being small makes the bar easier to clear, but the read gives no evidence that the AI growth still ahead is large enough to drastically increase total sales.

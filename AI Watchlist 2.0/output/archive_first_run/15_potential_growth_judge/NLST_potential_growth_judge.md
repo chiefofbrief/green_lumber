@@ -1,4 +1,0 @@
-# NLST: Netlist, Inc.
-
-Decision: keep
-Reason: Netlist's lasting route into AI is licensing: its patents on DDR5 modules and HBM are licensed to Samsung since July 2026, with royalties based on Samsung's revenue, so royalty income grows with the HBM and server DRAM volumes the read says AI is driving. Management's expectation (per news) of $292M of annual licensing revenue from Samsung and Micron would rival today's $395.6M of total sales, though only the Samsung agreement and its $227.5M deferred fee are confirmed in the filings. The resale business behind most of the 168.7% growth should not count toward the growth still ahead, since it depends on shortage pricing the 10-Q expects to last only until new fab capacity arrives, potentially in 2028. Even counting only the royalties that can last, the AI growth still ahead is large enough to drastically increase total sales for a company this small, though it rests on a few counterparties and litigation outcomes.

@@ -1,4 +1,0 @@
-# EXLS: ExlService Holdings, Inc.
-
-Decision: drop
-Reason: EXL sits where the read says Data demand is growing, making enterprise data usable and building on proprietary insurance and clinical data, and its data and AI-led revenue grew +31% in the first nine months of 2026 to 64% of revenue in the latest quarter. But that label is EXL's own broad one, including integrated operations such as payment integrity, part of the recent step-up came from the iMerit acquisition, and AI is also substituting for its digital operations revenue, which fell 2%. Total growth was +15.6% TTM, management's guidance of $2.43–2.44B is only modestly above TTM sales of $2.34B, and the filings give no backlog or remaining performance obligations showing a larger step ahead. The read also notes Data downsides that bear on it directly, so the AI growth still ahead looks like steady double-digit growth rather than enough to drastically increase its total sales.

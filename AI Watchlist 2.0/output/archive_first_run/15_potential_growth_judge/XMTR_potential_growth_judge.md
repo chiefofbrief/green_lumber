@@ -1,4 +1,0 @@
-# XMTR: Xometry, Inc.
-
-Decision: keep
-Reason: Xometry's business is an AI-priced manufacturing marketplace built on hard-to-replicate data on quotes, orders, supplier performance and manufacturability, which the read places close to where the Data Upside says value ends up. Its marketplace, 94% of sales, grew 43% in Q3 2026 with growth rising steadily for six quarters, organically and broadly across regions and buyers. The growth still ahead is large relative to its $879 million of sales: custom manufacturing sourcing is a very large and still mostly offline market (background knowledge), and embedded procurement products, the Siemens integration expected to add from FY2027 and possible agent access are only starting. Agentic AI could also make its platform less relevant, and growth relies partly on outside funding with nothing locked in, but the AI growth still ahead is large enough to drastically increase total sales.

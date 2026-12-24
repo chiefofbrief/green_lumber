@@ -1,4 +1,0 @@
-# SITM: SiTime Corporation
-
-Decision: keep
-Reason: SiTime's precision timing sits inside switches, NICs, accelerator cards, optical modules, retimers and active electrical cables, so its content rises with every networking device the read says is being added, whatever link design wins, and each move to faster lanes adds value per device. Organic revenue grew about 154% in the Sep 2026 quarter, with growth speeding up each quarter before the Renesas deal, and the filings name AI and data center as the main driver. On a small base of $683.0M of trailing sales, it sizes its new clock families as a $2B opportunity, and design wins rarely change until the next generation. The Renesas business dilutes the AI share, growth relies on new shares and debt, and wafer supply may cap shipments through 2027, but the AI growth still ahead is large enough to drastically increase total sales.

@@ -1,4 +1,0 @@
-# ADBE: Adobe Inc.
-
-Decision: drop
-Reason: Adobe has real positions as a data holder with licensed content and customer data and as a tool for agents through its MCP server and agent integrations, but the AI products measured separately are small: AI-first ARR of about $650M is roughly 2.4% of $27.5B of total ARR. Even at 150% growth that adds only a few points to $26.64B of sales, and total growth has stayed at 10–12% for five years, easing to +10.8% in November 2026 with net new ARR down about 36% in Q3 and FY2027 guidance below expectations. Remaining performance obligations grew only 8% against 13% revenue growth, and most of its growth still depends on core seat-based subscriptions holding up as AI-native generators lower the cost of what Creative Cloud sells. AI so far is helping Adobe hold its growth rate rather than raise it, so the AI growth still ahead is not large enough to drastically increase its total sales.

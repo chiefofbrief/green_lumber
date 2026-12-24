@@ -1,4 +1,0 @@
-# ADSK: Autodesk, Inc.
-
-Decision: drop
-Reason: Autodesk holds the hard-to-replicate design and engineering data the Data Upside values most and is building agentic tools and MCP access on it, but no AI revenue or adoption figures exist and the read finds little of the opportunity showing in sales. Its 17.6% growth to $8.10B is explained by broad subscription growth and a transaction-model change that books revenue gross of reseller margins, a lift that fades once the rollout ends, while growth has levelled at about 16–17%. Because AI is spread across its products, the growth still ahead depends on wide adoption of agentic design tools across a large installed base, with no pricing given and the risk that AI reduces the engineers customers employ and so weakens per-seat licensing. The AI growth still ahead is not shown to be large enough to drastically increase its total sales.

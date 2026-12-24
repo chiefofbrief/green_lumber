@@ -1,4 +1,0 @@
-# AGYS: Agilysys, Inc.
-
-Decision: drop
-Reason: Agilysys holds hospitality operating and guest data inside its property management, point-of-sale and payment systems, but much of it is transaction records, which the Upside treats as easy to replicate, and the sources show no APIs, MCP or other protocols aimed at agents, so it has not positioned itself where the Tools gain goes. The sources show no AI revenue, adoption or guidance; its 14.9% growth to $344M comes from hospitality subscriptions in general, and AI has not visibly changed a growth rate that has drifted down from 21.8% in FY2023. Although it is small, the read gives no figure for what AI features could add, and its own 10-K treats AI mostly as a risk from cheaper AI-built competitors and tools that bypass its workflows. The AI growth still ahead is too uncertain and unproven to show it could drastically increase total sales.

@@ -1,4 +1,0 @@
-# TSEM: Tower Semiconductor Ltd.
-
-Decision: keep
-Reason: Tower makes the silicon photonics wafers at the centre of the optical links beyond the rack that the Upside expects to keep adding links, and because SiPho is needed in both pluggables and co-packaged designs, its position holds whichever design wins. It is small against that opportunity, with $1.84B of trailing sales, and growth has accelerated for five quarters to +33.0% in a record quarter the company attributes to AI silicon photonics demand. Management's reported 2028 target of $3.6B of revenue, about double trailing sales, with customer backlogs into 2029, is supported by SiPho capacity reservations through 2028 backed by prepayments and by capex of $649M (35% of sales) that could triple 300mm capacity by Q3 2027. Competition from larger foundries such as TSMC and equipment-installation delays in Israel are risks, but the AI growth still ahead is large enough to drastically increase Tower's total sales.

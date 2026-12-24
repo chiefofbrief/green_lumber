@@ -1,4 +1,0 @@
-# ENLT: Enlight Renewable Energy Ltd
-
-Decision: drop
-Reason: Enlight's pipeline is large against 769.7M of TTM sales, with Mature Projects that would roughly double generation and multiply storage about fivefold, but that is renewable capacity sold under long-term PPAs to utilities such as Idaho Power, PNM and SMUD, and the read names no data center or hyperscaler offtaker. It sits in solar, wind and storage, which the Upside places further out, and AI reaches it only indirectly, through rising electricity demand that supports higher U.S. PPA prices, which the read cannot size. The read judges that its fast growth comes from converting a pipeline built over years and would likely be similar without AI. Its direct data center exposure, the Ashalim tender and a Haifa data center of up to 150 MW, is early, has produced no revenue, and has no scale or timing in the sources, so the AI growth still ahead is not large enough to drastically increase its total sales.

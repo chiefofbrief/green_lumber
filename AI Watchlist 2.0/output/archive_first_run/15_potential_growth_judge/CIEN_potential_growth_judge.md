@@ -1,4 +1,0 @@
-# CIEN: Ciena Corporation
-
-Decision: keep
-Reason: Ciena sits squarely in the scale-across part of Networking, selling coherent optics and line systems to cloud providers for links between data centers, where the read says demand keeps growing as single sites run out of power. AI demand already drives most of its growth: fiscal 2026 revenue rose 35.6% to $6.47 billion, optical networking rose 42%, and two cloud providers added about two-thirds of the increase. The growth ahead is still large: backlog doubled to $10.9 billion, about 1.7 times sales, management guides fiscal 2027 revenue 30–36% higher and targets about 30% annual growth through fiscal 2029, and Nubis and PhotonPath add a smaller, less certain route into optics inside the data center. Heavy customer concentration and soft backlog terms are risks, but the AI growth still ahead is large enough to drastically increase its total sales.

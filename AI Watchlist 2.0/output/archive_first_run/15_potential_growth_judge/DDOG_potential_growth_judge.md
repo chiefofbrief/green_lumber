@@ -1,4 +1,0 @@
-# DDOG: Datadog, Inc.
-
-Decision: drop
-Reason: Datadog's LLM Observability and AI cost tools sit almost exactly where the Trust Upside places demand, but they are a small share of a broad platform, so even strong adoption would lift growth gradually rather than transform it. Its direct, measurable AI contribution is the AI-native cohort, which added high single-digit points of the 35.2% September 2026 growth, mostly for infrastructure monitoring, while the rest of the business grew in the high 20s. That AI contribution looks fragile: the largest customer (OpenAI, per background knowledge) cut its usage in the quarter, the company warned of deceleration, fourth-quarter guidance is about 26%, and AI customer renewals have come at lower prices. With the durable AI growth ahead adding points rather than multiples to $4.28B of sales, it is not large enough to drastically increase its total sales.

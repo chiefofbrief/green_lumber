@@ -1,4 +1,0 @@
-# OGE: OGE Energy Corp.
-
-Decision: drop
-Reason: OGE's AI opportunity rests on one named data center customer, Google, whose special contract was only settled in September 2026, and the read gives no load or revenue figure for it or any other pipeline. Nothing ties today's sales to data centers: TTM sales of 3.37B are up just 2.4%, with the swings traced to fuel cost pass-through, and FY2025 sales are still below FY2021's. Its investment has not stepped up, with capex flat at about 1.05B to 1.18B a year and a 2026 to 2030 plan of about 1.4B to 1.5B a year, roughly a third above today's level, which as a regulated utility would add to sales gradually through rate base (background knowledge). The 10-K's note that data mining customers could become a significant portion of revenue is a possibility, not demand the read can size, so the growth still ahead is not shown to be large enough to drastically increase total sales.

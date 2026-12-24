@@ -1,4 +1,0 @@
-# TTMI: TTM Technologies, Inc.
-
-Decision: keep
-Reason: TTM makes the complex circuit boards that AI servers and data center switches are built on, gaining from the volume of both across many rack-scale designs, with higher-priced N+M AI server boards expected to reach about half of its data center and networking business by 2027. It is capturing that demand fast: Data Center and Networking grew 115% organically in the Sep 2026 quarter to 41% of sales, about $2B annualized against 3.83B of total sales. The growth still ahead looks large for a company this size: management guided 2027 above consensus, and it is building capacity well ahead of today's sales, raising 2026 capex guidance to $410–430M and investing more than $1.3B in AI PCB capacity in total. Debt-funded expansion, concentrated customers and little locked-in AI demand make this depend on data center spending continuing, but the AI growth still ahead is large enough to drastically increase total sales.

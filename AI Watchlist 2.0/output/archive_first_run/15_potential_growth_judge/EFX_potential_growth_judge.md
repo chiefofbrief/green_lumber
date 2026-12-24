@@ -1,4 +1,0 @@
-# EFX: Equifax Inc.
-
-Decision: drop
-Reason: Equifax holds hard-to-replicate credit, employment and income data and builds AI into its own products, which fits the Data Upside, but how widely such products are adopted is unclear. Its +10.9% growth shows little traceable to AI: the speed-up comes mainly from mortgage activity and higher prices for credit reports and scores (background knowledge), which are cyclical and commercial, and no AI revenue figure exists, with AI showing more in margins than in sales. Because AI is embedded across a $6.59 billion business rather than a separate line, it would show as faster growth in existing products, and the sources give no basis for sizing it, while regulation of AI in credit decisioning could limit it. The AI growth still ahead is therefore not large enough to drastically increase its total sales.

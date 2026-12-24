@@ -1,4 +1,0 @@
-# MDU: MDU Resources Group, Inc.
-
-Decision: drop
-Reason: MDU's documented AI link is one 180 MW data center customer, Applied Digital's site near Ellendale (background knowledge, as marked in the AI role read), served by its electric segment, which is only about a quarter of sales (444M in FY2025). AI is showing there, with electric commercial sales up 33% in the Sep 2026 quarter, but total TTM sales of 1.86B are flat, and the read names no other data center customers or pipeline, while the 10-K expects customer growth of only 1% to 2% a year. Its capex is planned to ease back to about 560M to 670M a year, and its gas pipeline contracts and the Bakken East project are not tied to data centers in the sources. The AI growth still ahead, as far as the read can show it, is too small to drastically increase total sales.

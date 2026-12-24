@@ -1,4 +1,0 @@
-# BIP: Brookfield Infrastructure Partners L.P.
-
-Decision: drop
-Reason: Brookfield Infrastructure's gas midstream sits where the Power Upside says near-term demand is felt, but its assets are general gas infrastructure, and the sources do not show data center gas demand reaching its particular pipelines and plants. The clearest AI demand is in its own data center segment (data center FFO up 36% per news), but about 200 MW of critical load is a small part of a $25.64 billion business that also includes rail, motorways, ports and telecom towers. Its growth comes largely from acquisitions and has slowed to +9.7% in the latest quarter, and the CEO targets only 10% FFO growth, with AI investments unsized. The AI growth still ahead would have to be very large to move its total, and the read gives no evidence that it is, so it is not large enough to drastically increase its total sales.

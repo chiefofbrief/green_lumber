@@ -1,4 +1,0 @@
-# V: Visa Inc.
-
-Decision: drop
-Reason: Visa is building for agent commerce and agent trust (Intelligent Commerce, the Trusted Agent Protocol, its MCP server, Intelligent Authorization), but the work is at pilot and program stage, no agentic commerce revenue appears in the sources, and Mastercard competes for the same role. Its value-added services grew 30%, but that includes non-AI issuing, acceptance and advisory services and acquired Featurespace revenue, and total growth of 14.8% has eased to around 13% in recent quarters. Agent-made purchases would mostly run through the same per-transaction fees, shifting existing spending rather than adding a new revenue line, and management gives no figures for the opportunity. Against $45.90 billion of sales, the AI growth still ahead is not large enough to drastically increase its total sales.

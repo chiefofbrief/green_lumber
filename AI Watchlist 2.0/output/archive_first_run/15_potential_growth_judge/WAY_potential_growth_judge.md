@@ -1,4 +1,0 @@
-# WAY: Waystar Holding Corp.
-
-Decision: drop
-Reason: Waystar's payer-rules library and claims network place it where the Data and Tools Upsides say demand grows, and AI runs through about half its solutions, but much of its +21.4% TTM growth comes from the acquired Iodine business, with underlying growth inferred in the mid-teens, as before the deal. The read gives no separate AI revenue figure and expects reported growth to fall back toward that underlying rate once Iodine is lapped unless AI products lift it. Locked-in demand is modest, with remaining performance obligations of $123.8M, about 10% of sales, and its 10-K names EHR vendors, large technology firms and AI agents as able to build similar functions. The AI growth still ahead is not shown to be large enough to drastically increase its $1.26B of sales.
