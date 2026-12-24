@@ -579,27 +579,27 @@ In `output/part3_growth/12_potential_growth_read/`:
 
 The model's reply gives the batch number out of the total, the companies read, the files written, and the next batch.
 
-### Step 14: Potential growth judge batches
+### Step 13: Growth judge batches
 
 #### What it's for
-Checks that every confirmed AI company has a complete potential growth read, then splits the companies into batches for the potential growth judge.
+Checks that every confirmed AI company has a complete current growth read and potential growth read, then splits the companies into batches for the two growth judges.
 
 #### How to run
 ```bash
-python3 "AI Watchlist 2.0/potential_growth_judge_batches.py"
+python3 "AI Watchlist 2.0/growth_judge_batches.py"
 ```
-- Run it once every batch in `potential_growth_read_batches.md` is marked done. It reads `confirmed_ai_companies.csv` and the reads.
+- Run it once every batch in `current_growth_read_batches.md` and `potential_growth_read_batches.md` is marked done. It reads `confirmed_ai_companies.csv` and both sets of reads.
 
 #### What it does
-1. Checks every company's read (see Checks).
-2. Writes the judge batches: every confirmed AI company, in industry order, in batches of 30 (`BATCH_SIZE` in the script). Each batch is one potential growth judge session.
-3. Writes every read into one file, for reference.
+1. Checks every company's two reads (see Checks).
+2. Writes the judge batches: every confirmed AI company, in industry order, in batches of 30 (`BATCH_SIZE` in the script). It writes the same batches into one file for each judge. Each batch is one judge session.
+3. Writes every read of each kind into one file, for reference.
 
 #### Checks
-It stops, listing every problem, and writes nothing if any company's read:
+It stops, listing every problem, and writes nothing if either of a company's reads:
 - is missing;
 - doesn't start with `# SYMBOL:`;
-- doesn't have the three sections in order;
+- doesn't have its four sections in order;
 - has a section with no text.
 
 #### API calls
@@ -610,11 +610,11 @@ None.
 - It can't tell a read from an earlier run from a new one, so a full rerun must start with an empty `output/` folder.
 
 #### Output
-In `output/part3_growth/14_potential_growth_judge_batches/`:
-- `potential_growth_judge_batches.md`: the judge batches (see What it does).
-- `potential_growth_reads_all.md`: every read, in industry order. For reference only; no later step uses it.
+In `output/part3_growth/13_growth_judge_batches/`:
+- `current_growth_judge_batches.md` and `potential_growth_judge_batches.md`: the judge batches (see What it does).
+- `current_growth_reads_all.md` and `potential_growth_reads_all.md`: every read of each kind, in industry order. For reference only; no later step uses them.
 
-It prints the number of reads checked and the number of batches.
+It prints the number of companies checked and the number of batches.
 
 ### Step 15: Potential growth judge
 
