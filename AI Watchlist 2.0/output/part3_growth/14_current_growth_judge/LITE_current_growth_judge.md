@@ -1,0 +1,4 @@
+# LITE: Lumentum Holdings Inc.
+
+Decision: yes, multiplying
+Reason: Lumentum's sales more than doubled over the four quarters to September 2026, with growth speeding up for eight straight quarters to 136.5%, and guidance of about $1.6 billion for the December quarter would be about 140% above a year earlier. AI drives the great majority of the growth through lasers, cloud transceivers and optical circuit switches for AI data centers, with demand outpacing supply and product on allocation. Management sees AI infrastructure demand through 2028, capacity is being built quickly, and a multi-billion-dollar Nvidia purchase commitment has appeared, so the growth has support beyond the next quarter. AI has changed the company's trajectory, though one customer supplies 37% of sales, most customers have no volume commitments, and past over-ordering was followed by sharp declines.

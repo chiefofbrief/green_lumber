@@ -1,0 +1,4 @@
+# MTSI: MACOM Technology Solutions Holdings, Inc.
+
+Decision: yes
+Reason: MACOM's sales rose 37.3% in fiscal 2026 after 32.6% in fiscal 2025, and growth jumped to 62.7% in the October 2026 quarter against a year-earlier quarter that had itself grown 30.1%. AI appears to drive more than half of the growth: data center sales of optical link components rose 74% and supplied roughly 60% of the year's increase, with the 10-K tying that market to the AI build-out and upgrades to 1.6T and 3.2T links, while defense and telecom make up the rest. Management reports record backlog and expects data center growth to be even faster in fiscal 2027, and rising purchase commitments and new 3.2T products support that. Dependence on a few hyperscalers, resellers and China is a risk, and orders are not under long contracts, but self-funded growth on volume and a strong order book suggest it can last through the near term.

@@ -1,0 +1,4 @@
+# VST: Vistra Corp.
+
+Decision: no
+Reason: Vistra's sales rose 19.8% over the twelve months to September 2026, but quarterly growth swings widely with hedges and power prices, and the latest quarter's 27.7% came against a quarter that had fallen 20.9%. Little of the growth is directly tied to AI: it came from retail customers, wholesale and capacity prices and the Lotus plant purchase, and AI's indirect role in lifting power prices cannot be separated from gas prices, weather or plant retirements. The 20-year Meta and AWS nuclear contracts start delivering from late 2026 and late 2027, but they draw on plants that already sell their power, so the added sales are only the undisclosed premium over market prices. With price-driven gains that can reverse and the AI contracts adding modestly in the near term, AI is not a main reason for substantial, lasting sales growth.

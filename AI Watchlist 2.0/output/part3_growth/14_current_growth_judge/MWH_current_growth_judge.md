@@ -1,0 +1,4 @@
+# MWH: SOLV Energy, Inc. Class A Common Stock
+
+Decision: no
+Reason: SOLV Energy's sales are growing very fast, up 71.4% in the latest four quarters with every quarter between 65% and 80%, almost all from building solar and solar-plus-storage plants, and a 9.18B backlog supports more growth, though at a slower pace as guidance implies. AI's contribution is indirect and unmeasured: the company builds plants for developers and utilities, names no data center customer, and gives no share of work tied to AI. Data center power demand probably supports a meaningful part of the work, but manufacturing, electrification, coal retirements and a rush to qualify for expiring solar tax credits also drive it, so AI cannot be called a main reason with confidence. Heavy customer concentration, cancellable awards and the risk that today's work was pulled forward to beat policy deadlines also make the current pace uncertain to last.

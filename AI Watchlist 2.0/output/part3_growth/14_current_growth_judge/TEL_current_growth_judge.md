@@ -1,0 +1,4 @@
+# TEL: TE Connectivity plc
+
+Decision: yes
+Reason: TE's sales grew 15.2% in fiscal 2026, its fastest in five years, and have eased to about 12% in recent quarters, with management guiding to about 12% organic growth in fiscal 2027 and backlog up 36%. AI is the largest identifiable source of that growth: digital data networks grew 43.5% organically on AI connectors and cable assemblies and supplied a little under 40% of the sales increase, though most of the company is still non-AI. The growth looks durable, backed by a sharply higher backlog, rising capex in Industrial Solutions and strong free cash flow. The main risks are reliance on a few hyperscalers and copper's place in AI racks, but AI is a main reason growth is running well above the company's norm, not one that multiplies its sales.

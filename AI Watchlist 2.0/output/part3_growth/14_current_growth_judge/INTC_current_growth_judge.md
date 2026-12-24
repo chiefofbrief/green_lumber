@@ -1,0 +1,4 @@
+# INTC: Intel Corp.
+
+Decision: no
+Reason: Intel's sales rose 12.1% over the last four quarters and 20.9% in the September 2026 quarter, a clear break from four years of decline, though trailing sales are still about 24% below 2021 and the sharpest acceleration is already behind it. The growth comes almost entirely from data center processors, whose demand has risen with hyperscalers' AI build-out, but this is indirect: the share strictly due to AI cannot be measured, some of it may be ordinary server replacement, and Intel's own AI accelerators contribute nothing. Much of the gain is price rather than volume, with server chip prices up 54% against about 10% more units in a supply-constrained market, so part of it could fade as supply catches up and AMD gains share. Client chips, about half of sales, are falling and expected to weaken further into 2027, and the company relied on a large share sale for funding, so the growth may not last at a substantial rate.

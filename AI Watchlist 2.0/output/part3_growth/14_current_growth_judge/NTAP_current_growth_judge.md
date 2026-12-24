@@ -1,0 +1,4 @@
+# NTAP: NetApp, Inc.
+
+Decision: no
+Reason: NetApp's sales grew 20.3% over the four quarters to October 2026 and 34.9% in the latest quarter, a sharp break from years of growth below 10%, and management raised its fiscal 2027 guidance by about $950 million. The growth is attributed to customers modernizing data centers for AI and to higher prices covering component costs, without a split, and NetApp reports no AI revenue while its direct AI products are at an early stage. Some of the all-flash spending would have happened anyway as older systems were replaced, and the price-driven part could reverse if component costs fall, with falling gross margin and only three quarters of double-digit growth adding doubt. AI contributes, but it is not shown to be a main reason for the growth, and whether the growth can last is uncertain.

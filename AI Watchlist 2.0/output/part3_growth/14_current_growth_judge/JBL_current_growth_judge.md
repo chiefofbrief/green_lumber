@@ -1,0 +1,4 @@
+# JBL: Jabil Inc.
+
+Decision: yes
+Reason: Jabil's sales grew 29.2% over the twelve months to November 2026 and 51.1% in the latest quarter, and guidance for fiscal 2027 points to roughly 24% to 39% growth after AI targets were raised. AI drives most of it: Intelligent Infrastructure, which builds servers, racks and networking gear for AI data centers, supplied about 90% of the fiscal 2026 increase, and company guidance puts AI-related sales at about 40% of revenue and rising to $27.6 billion, up about 92%. The rest of the company is growing slowly or shrinking, so total sales are growing strongly rather than multiplying. The growth looks likely to last in the near term, backed by guidance, named hyperscaler and networking customers and self-funded expansion, though it relies on guidance rather than contracts and on Customer A, which was 20% of sales and about 39% of the fiscal 2026 increase.

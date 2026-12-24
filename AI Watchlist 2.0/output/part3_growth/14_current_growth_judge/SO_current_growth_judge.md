@@ -1,0 +1,4 @@
+# SO: The Southern Company
+
+Decision: no
+Reason: Southern's sales grew 7.9% in the latest four quarters, with uneven quarters from 0.1% to 13.0% and part of the growth coming from fuel and purchased power costs passed through to customers. Data centers explain a meaningful minority of today's growth, mainly through commercial sales at Georgia Power, while residential and industrial growth and price effects account for most of it. AI is the main driver of projected demand, backed by about 21 GW of large-load contracts with minimum bills, but most of the newly certified capacity starts between 2028 and 2030, so the revenue builds slowly and lies largely beyond the near term. Alabama rates are frozen until 2029, Georgia is steering large-load revenue toward lower bills for others, and the build-out relies on debt and new shares, so sales growth is not yet substantial enough, or AI-driven enough, to qualify.

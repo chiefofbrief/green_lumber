@@ -1,0 +1,4 @@
+# RMBS: Rambus Inc.
+
+Decision: no
+Reason: Rambus's sales rose 17.3% over the trailing year and 22.3% in the September 2026 quarter to a record, a steady pace close to its 2024 rate and below 2025's, extending a record of solid growth that predates the AI build-out. AI is an important but partial driver: memory interface chips, whose growth the filings tie to AI demand, supplied only about half of the latest increase, and part of that reflects general server demand and the move to DDR5, while royalties, about 30% of the increase, depend mainly on memory makers' license terms and volumes. Little of the growth ahead is contracted, interface chips are sold on cancellable purchase orders, and the customer base is concentrated in the three memory makers. Rambus is financially strong and a hyperscaler design win and new module chips may add sales, but AI is not clearly the main reason for its growth, which is running at its usual pace rather than being lifted by AI.

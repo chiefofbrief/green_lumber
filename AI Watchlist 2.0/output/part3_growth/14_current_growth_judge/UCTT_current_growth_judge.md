@@ -1,0 +1,4 @@
+# UCTT: Ultra Clean Holdings, Inc.
+
+Decision: no
+Reason: Ultra Clean's sales grew 15.8% over the four quarters to September 2026, but quarterly growth swung from a 10% decline to 48.8% in the latest quarter, and strong guidance against a weak year-earlier quarter points to more fast growth in the near term. AI is probably the main force behind it, but only indirectly through chip equipment makers adding capacity for AI chips and memory, and the inputs cannot separate that from a normal rebound after a weak 2025, with TTM sales only just above the 2022 peak. Whether it lasts is the weak point: there is no material backlog, Lam Research and Applied Materials make up 61% of sales without order commitments, and sales fell 27% in the last downturn. Free cash flow is negative and worsening, so the company is funding growth with debt and new shares on thin 15% to 17% margins, leaving it exposed if AI-led fab spending pauses.

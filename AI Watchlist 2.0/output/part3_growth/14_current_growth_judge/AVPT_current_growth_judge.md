@@ -1,0 +1,4 @@
+# AVPT: AvePoint, Inc.
+
+Decision: no
+Reason: AvePoint's sales are growing at a healthy 23.7% over the trailing year, but quarterly growth has stepped down from 28.6% to 19.5% through 2026, while recurring revenue up 27% and large contracted revenue suggest growth could steady in the low twenties. AI is adding to new bookings, with its AgentPulse agent governance product credited for record net new recurring revenue, but the company reports no AI revenue and reported growth slowed as these products arrived. Most sales still come from governing, backing up and migrating Microsoft 365 data, which customers would need without AI, so AI looks like a modest part of today's sales growth. The growth is well funded, but AI is not yet a main reason for it, and dependence on Microsoft, which could build similar controls itself, adds risk.

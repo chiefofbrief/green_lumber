@@ -1,0 +1,4 @@
+# ETN: Eaton Corporation plc
+
+Decision: yes
+Reason: Eaton's sales grew 20.1% over the trailing year and 28.0% in the September 2026 quarter, with organic growth of nearly 20% after acquisitions such as Boyd Thermal added about 8 points. The 10-Q names data centers first among the markets behind organic growth in both Electrical segments, which supplied about 90% of the increase, and Boyd's liquid cooling also serves mainly data centers, so AI-related demand likely supplies at least half the growth. A backlog of $26.2 billion, organic orders up 39-51% in the Electrical segments and data center orders reported to have more than doubled point to continued growth at or above the current organic pace. The growth looks durable, with capacity being added and other end markets giving support, though it is exposed to any slowdown in data center construction and the acquired boost was paid for with debt.

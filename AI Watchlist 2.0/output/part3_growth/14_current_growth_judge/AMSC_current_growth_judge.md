@@ -1,0 +1,4 @@
+# AMSC: American Superconductor Corporation
+
+Decision: no
+Reason: AMSC's sales grew 31.1% over the trailing year and 42.8% in the September 2026 quarter, but sales were flat on the June quarter and much of the growth came from acquiring NWL and Comtrafo, so organic growth is well below the headline rate. Remaining performance obligations of $423 million cover most of the coming year, supporting continued but slower growth. The growth the filings describe comes from grid power systems, naval ship protection, wind electronics for Inox Wind and acquisitions, and no data center customers, orders or revenue appear in the inputs. AI may help a small part of Grid growth indirectly through grid strain and semiconductor plants, but that is an inference without a figure, so AI is not a main reason the company is growing.

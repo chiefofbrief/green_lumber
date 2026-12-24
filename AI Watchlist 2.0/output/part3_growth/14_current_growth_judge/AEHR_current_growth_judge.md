@@ -1,0 +1,4 @@
+# AEHR: Aehr Test Systems
+
+Decision: yes, multiplying
+Reason: Aehr's sales tripled in the September 2026 quarter to $33.0M after four quarters of decline, and fiscal 2027 guidance of $130M to $150M is roughly two and a half to three times fiscal 2026 sales, so revenue is multiplying rather than just growing faster. The company attributes the jump primarily to strong AI demand, through Sonoma systems that burn in AI processors and FOX-XP systems and contactors for data center silicon photonics, while its old electric vehicle market remains weak. An $80.6M backlog due within 12 months, rising deposits, and follow-on orders from the lead hyperscaler and OpenLight support the near term. Durability is the main doubt, since two customers made up about 73% of the latest quarter and Aehr's previous boom reversed within about two years, but on current backlog and guidance the AI-driven step up should hold through fiscal 2027.

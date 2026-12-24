@@ -1,0 +1,4 @@
+# AMKR: Amkor Technology, Inc.
+
+Decision: no
+Reason: Amkor's sales grew 15.7% over the latest four quarters, but the September 2026 quarter was flat against a strong comparison, trailing sales are only about 5% above the 2022 peak, and management guides to mid-teens growth. AI is a meaningful part of growth, since computing, which holds AI packaging, rose about 37% and kept the latest quarter from declining, but computing is only 26% of sales and also includes PCs and networking, while most of the business follows smartphones, cars and consumer devices. Customer advances, reported Nvidia and TSMC agreements and steeply rising capex point to more AI-driven growth ahead, though much of the new capacity, such as the Arizona plant, arrives around 2028. With moderate overall growth, a flat latest quarter, negative free cash flow and heavy smartphone exposure, AI is not yet driving substantial sales growth for the company as a whole.

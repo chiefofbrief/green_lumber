@@ -1,0 +1,4 @@
+# STRL: Sterling Infrastructure, Inc.
+
+Decision: yes, multiplying
+Reason: Sales roughly doubled over the trailing year, up 93.1%, and grew 127% in the September 2026 quarter, with pro forma growth of 94% in the quarter and 71% over nine months showing the business as it now stands growing faster rather than slower. Signed backlog rose 61%, awarded but unsigned work jumped to $2.00B, new awards ran at 1.9 times sales, and management sees nearly $8B of potential work, so strong growth should continue. E-Infrastructure, which prepares sites and installs electrical systems mainly for data centers that management links to AI, supplied more than all of the increase and nearly all of the growth in orders, though semiconductor, manufacturing and cloud work are not separated out. Sales have stepped to a new level on AI data center demand, but 83% of sales now rest on that one market, contracts can be ended at the customer's convenience, and working capital needs are rising.

@@ -1,0 +1,4 @@
+# ZG: Zillow Group, Inc. Class A
+
+Decision: no
+Reason: Zillow's growth slowed sharply to 7.1% in the latest quarter from 16% to 18% in the four before, with its largest business, Residential, shrinking 4% and Rentals and Mortgages both slowing, so near-term growth looks closer to high single digits than mid-teens. None of the growth can be shown to come from AI: Zillow does not sell AI, and its listings inside assistants such as Claude and ChatGPT carry no reported revenue. AI tools are used throughout the business, but the agent business they mostly target is the part that shrank, while Rentals and Mortgages have other explanations such as more listings and partnerships. The 10-K also warns that AI search and assistants could reduce traffic to its platforms. AI is not a main reason for Zillow's growth, which is itself losing momentum.

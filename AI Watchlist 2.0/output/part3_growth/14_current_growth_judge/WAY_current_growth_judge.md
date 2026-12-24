@@ -1,0 +1,4 @@
+# WAY: Waystar Holding Corp.
+
+Decision: no
+Reason: Waystar's reported sales grew about 21%, but roughly half of that came from buying Iodine, an AI documentation company, leaving organic growth of around 10%, and reported growth should fall toward that level from the December 2026 quarter. A large part of the reported growth is therefore AI-linked, but it was acquired and will stop lifting growth once Iodine is in both years' figures. AI in Waystar's own claims and denial products probably helps it win and keep clients, but it has been in the products for over a decade and organic growth is no faster than before. The underlying business is durable and well funded, though large technology companies and AI agents could build similar functions. AI supports steady growth rather than being a main reason for substantial organic growth.

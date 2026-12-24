@@ -1,0 +1,4 @@
+# ETR: Entergy Corporation
+
+Decision: yes
+Reason: Entergy's sales grew 10.3% over the last twelve months and 14.5% in the latest quarter, the fastest of the last eight, with regulated electricity supplying all of the growth. AI is a clear and growing part: the filing names data centers first among the large customers raising industrial usage, and customer advances, likely largely from data center customers such as Meta, Google and Amazon Web Services, rose to about $4.2 billion. The 10-K says its major investments are mainly for a few data center customers, with capex already near $10 billion a year and a $54.8 billion plan for 2027 to 2030, so AI should become the main driver in the near term. Long contracts with minimum bills and advance payments make the growth durable, though it depends on a few customers and on heavy outside funding.

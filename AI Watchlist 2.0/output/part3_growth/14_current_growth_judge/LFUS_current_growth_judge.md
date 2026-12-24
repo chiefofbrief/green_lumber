@@ -1,0 +1,4 @@
+# LFUS: Littelfuse, Inc.
+
+Decision: no
+Reason: Littelfuse's sales grew 18.7% over the twelve months to September 2026 and 22.7% in the latest quarter, with organic growth near 22%, but this follows two years of decline and twelve-month sales are only about 10% above the 2022 peak. AI contributes through data center demand for fuses, protection parts and power controls, but the company gives no figure for it, and much of the growth is explained by a general electronics recovery, a rebound in commercial vehicles, the Basler acquisition and higher prices. AI therefore cannot be shown to be a main reason for the growth. A backlog up 61% at the end of 2025 supports near-term sales, but the business is cyclical, capacity is not being expanded for a surge, and the acquired and price-driven parts of the growth may fade, so lasting AI-driven growth is not established.

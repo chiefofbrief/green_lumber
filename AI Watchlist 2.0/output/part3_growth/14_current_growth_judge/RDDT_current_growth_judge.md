@@ -1,0 +1,4 @@
+# RDDT: Reddit, Inc.
+
+Decision: no
+Reason: Reddit is growing very fast, with trailing sales up 62.2%, though quarterly growth has slowed from about 69% to 53% against demanding comparisons. Nearly all of the increase comes from advertising, while data licensing to AI companies supplied only about 4% of the latest quarter's growth and its contracted revenue is running down. Reddit's own AI in recommendations, search and ad bidding plausibly helps advertising, but its share cannot be measured and more advertisers or a larger ad load could explain the same gains. AI also works against the growth, since AI search and agents reduced referral traffic and US daily users fell in the latest quarter, which makes lasting ad growth harder. The growth is substantial, but AI is not shown to be a main reason for it, and AI poses a real risk to it.

@@ -1,0 +1,4 @@
+# ALKT: Alkami Technology, Inc.
+
+Decision: no
+Reason: Alkami's sales grew 24.0% over the four quarters to September 2026, but much of that was the MANTL acquisition, and organic growth in the last two quarters was about 16% to 19%, continuing a multi-year slide from the mid-30s. Contracted revenue of about $1.7B secures existing sales but was flat over the year, so the near term points to high-teens growth or a gradual slowdown rather than a step up. There is no evidence that AI drives a meaningful part of the growth, which comes from new banks going live and more users on the platform, and the December 2026 agentic AI strategy is a plan that is unlikely to add much revenue through 2027. The core revenue is durable, but AI is not a main reason for the growth and is even named as a threat in the 10-K.

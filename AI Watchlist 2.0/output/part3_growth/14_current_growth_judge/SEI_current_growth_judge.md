@@ -1,0 +1,4 @@
+# SEI: Solaris Energy Infrastructure, Inc.
+
+Decision: yes, multiplying
+Reason: Solaris's sales rose 73.8% over the last twelve months and 104.4% in the latest quarter, with Power Solutions growing from $39 million in all of 2024 to $284 million in a single quarter. Nearly all of that growth comes from powering AI data centers, with one data center customer supplying most of the increase, while the old oilfield logistics business shrinks. About 2.2 GW of signed AI data center contracts running seven to 18 years, mostly not yet delivering, point to further large growth from 2027. The growth is concentrated in very few customers and funded heavily with debt and new shares, with free cash flow of −$1.06 billion, but the long contract terms make it likely to last, and AI has transformed the company's sales trajectory.

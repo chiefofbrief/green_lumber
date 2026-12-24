@@ -1,0 +1,4 @@
+# CTRI: Centuri Holdings, Inc.
+
+Decision: no
+Reason: Centuri's sales are growing fast, up 26.2% in the latest four quarters and 40.2% in the September 2026 quarter, mostly organically and largely through volume rather than price. AI is not shown to be a main reason: the company reports no data center revenue, and the biggest contributor to growth was US gas services, mainly gas mains and utility maintenance with only a loose link to AI. Union electric and bid work, where grid and data center work would most likely show, grew quickly, but the sources do not confirm the link, so AI probably explains a minority of growth. Backlog rose only about 5% while sales rose 35%, and most of it is cancellable agreement work, so the current pace is not clearly durable and the growth does not rest mainly on AI.

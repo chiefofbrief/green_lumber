@@ -1,0 +1,4 @@
+# FLEX: Flex Ltd.
+
+Decision: no
+Reason: Flex's sales grew 17.5% over the twelve months to September 2026 and 24.8% in the latest quarter, helped by an easy comparison after two years of decline and by memory costs passed through to customers. AI is an important driver, probably about half or more of the growth, through Cloud and Power Infrastructure's racks, cooling and power equipment for AI data centers, which rose 54%, with some further AI exposure in networking. However, Flex plans to spin that segment off as Axiom in early 2027, which would take most of the AI-driven growth out of Flex's own sales and leave it dependent on slower consumer, automotive, industrial and medical manufacturing. With the AI growth leaving the company, part of the rise coming from component prices, and acquisitions adding to growth only temporarily, the AI-driven growth at Flex itself may not last.

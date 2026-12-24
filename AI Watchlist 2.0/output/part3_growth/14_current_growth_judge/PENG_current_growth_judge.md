@@ -1,0 +1,4 @@
+# PENG: Penguin Solutions, Inc.
+
+Decision: no
+Reason: Penguin's sales rose 26.5% in fiscal 2026 and 67.7% in the August 2026 quarter, and management reportedly expects about 40% growth in fiscal 2027 with a record backlog. Nearly all of the growth came from Integrated Memory, which doubled on what the company calls AI-driven demand, but this is largely an indirect, market-wide rise in DRAM and flash prices that Penguin passes through, with modules also going into non-AI equipment. Its direct AI business, building and managing AI clusters, shrank 14% for the year, and only new customer wins might make it a bigger contributor in fiscal 2027. Because sales would likely shrink if memory prices fall, free cash flow turned sharply negative as working capital grew, and large customers change from year to year, the growth may not last and is not driven mainly by Penguin selling AI.

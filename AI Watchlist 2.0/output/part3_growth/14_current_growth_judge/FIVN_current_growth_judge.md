@@ -1,0 +1,4 @@
+# FIVN: Five9, Inc.
+
+Decision: no
+Reason: Five9's sales grew 10.1% over the trailing year and 13.1% in the September 2026 quarter, a partial recovery helped by an easy comparison after years of slowing from 40% in 2021, with contracted revenue up 35% and the Level AI purchase pointing to somewhat faster growth ahead. AI is the main source of what growth there is: AI subscription revenue rose 91% to $45 million and supplied about 57% of the quarter's increase, leaving the rest of the business growing only about 6%. Even so, total growth is only low double digits, and AI guidance of at least 60% for the year implies its pace is already slowing. The bigger doubt is durability, since Five9 is paid mostly per human agent and its AI agents may replace that seat revenue rather than add to it, so the growth is not yet substantial or secure enough for a yes.

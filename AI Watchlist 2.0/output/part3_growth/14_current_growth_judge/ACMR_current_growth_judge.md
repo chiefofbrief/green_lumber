@@ -1,0 +1,4 @@
+# ACMR: ACM Research, Inc.
+
+Decision: no
+Reason: ACM Research's sales are growing quickly, up 34% to 37% in each quarter of 2026 and 29.1% over the latest four quarters, driven by plating, furnace and advanced packaging tools while core cleaning tools were flat. The AI share is unknown and probably indirect: plating and packaging tools serve the kinds of memory and packaging that AI chips need, but the company gives no AI figure and the more certain driver is China's broad effort to build a domestic chip industry. There is little firm evidence of future sales, with no backlog and falling customer advances, though capex and R&D are rising. Growth burns cash, depends almost entirely on Chinese chipmakers and faces Entity List restrictions, so AI is not shown to be a main reason for the growth.

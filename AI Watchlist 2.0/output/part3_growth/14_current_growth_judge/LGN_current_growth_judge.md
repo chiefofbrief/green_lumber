@@ -1,0 +1,4 @@
+# LGN: Legence Corp. Class A Common stock
+
+Decision: no
+Reason: Reported sales grew 85% to 111% in each quarter of 2026, but about half of that came from the Bowers acquisition, and organic growth eased to 39.5% in the September quarter. Data center and technology clients, which include AI facilities as well as ordinary server facilities and chip plants, were the primary driver of organic growth in Installation & Fabrication, so AI is a significant force behind current growth. However, management's 2027 guidance implies only about 11.5% sales growth, the book-to-bill ratio has fallen to 1.2, Bowers stops adding to growth in January 2027, and jobs typically finish within nine months. With growth set to slow sharply on the company's own outlook and one customer rising to 17.5% of sales, the current pace of AI-driven growth does not appear durable.

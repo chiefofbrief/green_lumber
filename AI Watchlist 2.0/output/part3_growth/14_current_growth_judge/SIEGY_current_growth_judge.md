@@ -1,0 +1,4 @@
+# SIEGY: Siemens AG
+
+Decision: no
+Reason: Trailing-year sales grew 6.5%, and quarterly growth picked up to 9.1% and 10.5% in the last two quarters, but that rests on two quarters against easy comparisons after years of 1% to 6% growth. Management cited data center equipment among the reasons for raising its targets, yet the inputs give no breakdown, and data center sales are likely only a mid-single-digit share of the group, which limits how much they can add. A recovery in factory automation may explain part of the acceleration, and AI features in its industrial software have no disclosed sales contribution. The company is financially strong and its large backlog supports steady sales, but much of it is rail and unrelated to AI. AI is a contributor to modest growth rather than a main reason for substantial growth.

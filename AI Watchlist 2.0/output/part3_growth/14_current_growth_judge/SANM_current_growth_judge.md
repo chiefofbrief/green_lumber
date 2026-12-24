@@ -1,0 +1,4 @@
+# SANM: Sanmina Corporation
+
+Decision: yes
+Reason: Sanmina's sales grew 78.7% in the year to October 2026, but about 78% of the increase came from buying ZT Systems, leaving organic growth of about 17%, and management guides fiscal 2027 to 20% to 34% growth that must be almost entirely organic. AI is the main driver: the cloud and AI infrastructure market supplied about 96% of the increase, organic communications programs grew about 30% on AI-related ramps, and the components segment grew 33% on AI-related boards, memory and storage. Because the jump in reported sales was mostly acquired, AI is driving strong growth rather than multiplying the company's sales. The growth looks likely to continue into fiscal 2027, supported by rising customer deposits, doubled capex and AMD's rack-scale AI systems, though supply agreements carry no minimum quantities, the top ten customers are 63% of sales and demand depends on a few hyperscalers' spending.

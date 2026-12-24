@@ -1,0 +1,4 @@
+# MYRG: MYR Group Inc.
+
+Decision: yes
+Reason: Sales grew 22.8% over the trailing year and 32.5% in the September 2026 quarter, after about 20% organic growth in the first half and two years of almost none before that, though part of the latest quarter came from the Valley acquisition. Backlog rose 38% to $3.68B, with growth already under way before the deal and understated by short counting of service agreements, so further growth over the next year looks likely. The Commercial & Industrial segment supplied about three quarters of the 2026 increase, and the 10-K and news tie its growth mainly to surging data center construction, while utility work for rising power demand adds a smaller AI link, although the data center share is not measured and not all of it is for AI. Diverse customers and self-funded organic growth support it lasting, but it depends on data center construction as a market and the company's sales have been uneven in the past.

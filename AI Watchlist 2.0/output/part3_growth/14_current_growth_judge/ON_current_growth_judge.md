@@ -1,0 +1,4 @@
+# ON: ON Semiconductor Corporation
+
+Decision: no
+Reason: onsemi's sales rose 11.1% in the October 2026 quarter but only 2.9% over the trailing year, against an easy comparison after two years of double-digit declines that left trailing sales about 24% below the 2022 peak. AI data center power chips supplied about two thirds of the latest quarter's increase, with that revenue up about 175% to $180.2M, but at roughly 10% of sales it is too small to make total growth substantial, and without it sales would have grown about 4%. Even if AI data center revenue doubles again in 2027 as management reportedly expects, it would add only several points to company growth, while automotive, about half of sales, is still declining. Much of the current growth is cyclical recovery that will face harder comparisons, so AI is not yet driving substantial, lasting growth across the company.

@@ -1,0 +1,4 @@
+# PLTR: Palantir Technologies Inc.
+
+Decision: yes, multiplying
+Reason: Palantir's sales grew 87.1% in the year to September 2026 and 95.9% in the latest quarter, the fastest in its recent history, with both commercial (up 113%) and government (up 81%) growing quickly and no acquisitions involved. Remaining performance obligations of $4.9 billion, rising deferred revenue and 165% net dollar retention point to continued fast growth in the near term. AI revenue is not reported, but the acceleration from the teens to near doubling began with the 2023 launch of its AI Platform, and no other product or deal explains it, so AI is changing the company's trajectory. The growth is well funded by $4 billion of free cash flow and over $10 billion of net cash, though bookings growth of just 6% and cancel-for-convenience contracts suggest the pace may ease from here.

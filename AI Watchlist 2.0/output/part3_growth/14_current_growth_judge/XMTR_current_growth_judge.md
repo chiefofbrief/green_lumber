@@ -1,0 +1,4 @@
+# XMTR: Xometry, Inc.
+
+Decision: yes
+Reason: Xometry's sales grew 36.8% over the twelve months to September 2026 and 39.7% in the latest quarter, up from about 21% two years ago, all organic, with raised guidance and a run rate above $1 billion. The growth comes from using AI rather than supplying it: every marketplace order, 94% of sales, is priced and routed by its AI quoting and supplier-matching engine, and marketplace margins have risen while growth sped up, which the company credits to the platform. The exact share AI causes is an inference, since more buyers, larger enterprise accounts and the shift of custom manufacturing online also contribute, but AI is central to how the growth is won. The growth looks likely to last given the broadening buyer base, enterprise integrations and a Siemens tie-up for 2027, though orders are short-term, free cash flow is still slightly negative and funded by outside money, and agentic AI could erode the platform's role.

@@ -1,0 +1,4 @@
+# APH: Amphenol Corporation
+
+Decision: yes
+Reason: Amphenol's sales rose 57.6% in the twelve months to September 2026 and 65.1% in the latest quarter, with organic growth around 37% and a backlog that jumped to $8.9 billion, attributed mainly to AI products. AI is the largest single driver: IT datacom, led by connectors, cables and fiber for AI data centers, supplied close to 60% of the 2025 sales increase and rose to 48% of sales. Roughly 28 points of the latest quarter's growth came from acquisitions, mainly CommScope, which will stop adding to reported growth from early 2027, so the doubling of sales is not a purely AI-driven multiplication. The organic AI growth looks durable given rising margins, continued capacity spending, no customer above 10% of sales and short-cycle but strong demand, though it depends on AI capital spending holding up.

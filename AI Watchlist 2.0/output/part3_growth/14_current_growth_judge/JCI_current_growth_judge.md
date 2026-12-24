@@ -1,0 +1,4 @@
+# JCI: Johnson Controls International plc
+
+Decision: yes
+Reason: Johnson Controls' sales grew 8.8% in fiscal 2026, speeding up for six straight quarters to 10.4%, and orders rose 35% and backlog 43% to $23.0 billion, about 90% of a year's sales, so faster growth is lined up. The 10-K attributes the rise in orders first to data center demand and says an increasing share of HVAC demand growth comes from data center customers whose spending depends on AI adoption, making AI cooling the main force behind the speed-up, though some of it is ordinary cloud. Capex nearly doubling to about $900 million to expand thermal-management capacity supports conversion of the backlog, while services and building systems give a steadier base. The growth looks likely to last over the next two years, though it is more moderate than the order surge and depends increasingly on a few hyperscalers that could cut spending or build their own cooling.

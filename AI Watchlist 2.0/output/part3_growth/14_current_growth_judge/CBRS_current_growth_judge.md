@@ -1,0 +1,4 @@
+# CBRS: Cerebras Systems Inc.
+
+Decision: yes, multiplying
+Reason: Cerebras's sales rose 79.9% over the latest four quarters to $756M, though quarterly growth has slowed through 2026 to 55.3% in September, and management expects 2027 revenue to more than triple. All of the growth is AI, as the company sells only AI chips, systems and inference services, and the latest increase came almost entirely from inference capacity sold to OpenAI. Remaining obligations of $26.1B, about 35 times trailing sales, with roughly $8.6B due within 24 months, plus new Oracle and Microsoft customers, point to sales multiplying rather than just growing faster. The growth carries serious risks, including extreme dependence on OpenAI and Abu Dhabi customers, heavy cash burn funded from outside, and data center delays that have already slowed part of the OpenAI contract, but the contracted backlog makes a multiplied level of sales likely in the near term.

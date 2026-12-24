@@ -1,0 +1,4 @@
+# CAT: Caterpillar Inc.
+
+Decision: yes
+Reason: Caterpillar's sales grew 20.3% over the trailing year and 17.3% in the September 2026 quarter, with management expecting mid-to-high teens growth for 2026. AI-driven data center power is a clear driver: power generation sales rose 30% and supplied up to about a quarter of the quarter's increase, and most of the rise in firm backlog to $78.1 billion, about a year of sales, is attributed to power generation extending into 2030. The rest of today's growth is a cyclical rebound in construction and mining that is likely to fade, so AI is a main reason for the near-term growth rather than the whole of it. The backlog, customer advances and capacity expansion give the power business unusual visibility, though signs of cooling data center demand and a paused customer campus are real risks to how long it lasts.

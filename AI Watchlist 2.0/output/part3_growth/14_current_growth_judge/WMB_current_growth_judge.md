@@ -1,0 +1,4 @@
+# WMB: The Williams Companies, Inc.
+
+Decision: no
+Reason: Williams' sales are growing at close to 10%, with much of the recent increase from commodity-driven gas and NGL marketing and steadier service revenue up 7% to 8%. AI has contributed little so far, since the first data center power plant, Socrates South, began service only in late July 2026. About 4.4 GW of contracted data center power projects should make AI a substantial part of growth from late 2026 through 2028, on durable 10- to 12.5-year fixed-price terms, but their revenue is undisclosed and LNG, Haynesville gathering, pipeline expansions and the Momentum acquisition are sizable non-AI drivers over the same period. With overall growth moderate, AI not yet shown to be the main reason, and the build funded by rising debt and negative free cash flow, the case does not yet meet the bar.

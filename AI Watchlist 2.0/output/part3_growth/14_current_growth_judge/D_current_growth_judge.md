@@ -1,0 +1,4 @@
+# D: Dominion Energy, Inc.
+
+Decision: yes
+Reason: Dominion's sales grew 21.5% over the last twelve months, with quarterly growth holding between about 18% and 24%, almost all from Dominion Energy Virginia. About half of the Virginia increase is pass-through of higher fuel, energy and capacity costs, but AI is a substantial driver of the rest: the 10-K ties demand growth to data centers and AI, and the growth of Virginia Power's largest customer alone supplied about 22% of the increase. Contracted data center capacity of about 54 GW and a $64.7 billion investment plan should keep data centers the main source of new load in the near term. The current 20%-plus pace will likely slow as pass-through costs level off, and the growth depends on debt, new shares and a few large customers, but the data center demand behind it should last.

@@ -1,0 +1,4 @@
+# BEPC: Brookfield Renewable Corporation
+
+Decision: no
+Reason: Reported sales rose 27.8% in the latest four quarters and 71.9% in the September 2026 quarter, but the jump is unexplained, came with a collapse in gross margin and rising depreciation, and more likely reflects consolidation, a counting change or a data problem than organic growth; underlying growth is better judged by the 4% to 10% of earlier years. No AI-related revenue is disclosed and nothing links the 2026 jump to AI, since the company sells hydro, wind and solar power under contract and names no data center customer. The near-term AI case rests on rising US demand and group-level framework agreements with Microsoft and Google, but how much of that falls to BEPC is not stated and the new capacity cannot be sized. The headline growth is unlikely to last and AI is not shown to drive it, so the answer is no.

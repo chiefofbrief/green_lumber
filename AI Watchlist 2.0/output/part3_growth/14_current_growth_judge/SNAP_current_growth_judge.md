@@ -1,0 +1,4 @@
+# SNAP: Snap Inc.
+
+Decision: no
+Reason: Snap's sales are growing at a moderate pace, 13.8% over the trailing year and 14.3% in the latest quarter, a recovery to about its 2024 level rather than a step change. About three quarters of the increase comes from Other Revenue, which most likely reflects Snapchat+ subscriptions, while advertising grew only 4%. Little of the growth can be tied to AI: the one clear AI deal, Perplexity's fee to reach Snapchat users, is reported to have ended early in 2026, and despite the CEO calling AI an advantage for advertising, ad growth remains weak. New AI-linked products such as the SPECS glasses and assistant are unproven, and growth rests on a narrow base that will be harder to sustain as Other Revenue gets larger. AI is not a main reason for substantial growth here.

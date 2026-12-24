@@ -1,0 +1,4 @@
+# WCC: WESCO International, Inc.
+
+Decision: yes
+Reason: Wesco's sales grew 13.5% over the twelve months to September 2026 and 16.6% in the latest quarter, nearly all organic and against a comparison that had already grown 12.9%, and a record backlog up about 80% plus a raised outlook point to continued growth. Data centers, which Wesco links first to AI, are the main driver: their sales rose about 55% to $1.8 billion in the quarter and supplied about 60% of the increase, while the rest of the business grew about 7%. The data center figure covers all types of data centers, so AI's exact share is somewhat lower, but AI-driven builds are the leading reason the company's growth has roughly doubled from its underlying rate. The growth looks likely to last into the next year given the backlog and customer advances, though it depends on data center construction staying strong, some of it reflects passed-on price increases, and large projects can make sales uneven.

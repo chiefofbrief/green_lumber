@@ -1,0 +1,4 @@
+# FSLY: Fastly, Inc.
+
+Decision: no
+Reason: Fastly's sales grew 21.5% over the trailing year and 20.2% in the September 2026 quarter, a recovery from 2% growth in late 2024 that has now levelled off, and its 2029 target implies about 14% to 20% a year ahead. AI traffic from crawlers and agents probably contributes, and management cites it, but no figure is given and the rebound is equally explained by a few large customers moving more traffic to Fastly, with the ten largest supplying nearly three-quarters of the year's increase. Its AI-specific security products are new and too small to add more than a few points in the next year. Heavy dependence on a handful of customers with low minimum commitments, which already caused a sharp slowdown in 2024, makes the growth fragile, so AI cannot be shown to be a main and lasting reason for it.

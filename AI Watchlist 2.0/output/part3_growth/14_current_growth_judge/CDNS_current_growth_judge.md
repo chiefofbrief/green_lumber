@@ -1,0 +1,4 @@
+# CDNS: Cadence Design Systems, Inc.
+
+Decision: no
+Reason: Cadence's sales grew 17.6% over the trailing year and 22.0% in the September 2026 quarter, but about 5 points of that came from the acquired Hexagon design business and the comparison was easy, so two-year average growth of about 16% sits within its normal 11% to 19% range. AI chip design work probably drives a substantial share of organic growth through its design software, emulation hardware and AI chip interface IP, but the company reports no AI revenue, so that share is an inference rather than a measured figure. Record backlog and AI agent adoption support continued growth, though it is expected to ease back toward the mid-to-high teens once acquired sales and easy comparisons pass. The business is durable, but the evidence shows AI sustaining growth near its historical pace rather than clearly being a main reason for substantially faster growth.
