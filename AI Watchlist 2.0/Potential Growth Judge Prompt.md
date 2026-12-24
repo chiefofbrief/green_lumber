@@ -44,7 +44,7 @@ After the last company's file is saved, use the Edit tool to make the batch's li
   ```
 - **Decision:** your answer to the question, one of:
   - `yes`: AI could drastically increase the company's sales, changing how fast they grow and making them much larger than they are today.
-  - `yes, extreme`: a `yes` where AI could change the company's trajectory, taking its sales to multiples of what they are today.
+  - `yes, extreme`: a `yes` where AI could change the company's trajectory, taking its sales to more than double what they are today.
   - `no`: AI could add to the company's sales, but not drastically, or not at all.
 - **Reason:** three to five sentences explaining the decision: how much AI could add to the company's sales against their size today, and what in the read supports that.
 - **In your reply:** the batch number out of the total, the number of companies judged and how many got each answer, and the next batch.
