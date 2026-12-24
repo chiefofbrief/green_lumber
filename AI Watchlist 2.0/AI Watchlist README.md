@@ -688,7 +688,7 @@ None.
 
 #### Output
 - `high_growth_ai_companies.csv`, at the top of `output/`: one row per kept company, in industry order, with these columns:
-  - `symbol`, `company_name`, `industry`, `description`, `subsectors`: from `confirmed_ai_companies.csv`;
+  - `symbol`, `company_name`, `industry`, `subsectors`: from `confirmed_ai_companies.csv`;
   - `current_growth` and `potential_growth`: each judge's answer.
 - `current_growth_judged_all.md` and `potential_growth_judged_all.md`, in `output/part3_growth/15_high_growth_ai_companies/`: every company's judge file for each judge (heading, Decision, Reason), in industry order. For reference only.
 
