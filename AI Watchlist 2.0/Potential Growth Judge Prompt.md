@@ -2,7 +2,7 @@
 
 **Potential growth judge** asks one question about each company: could AI drastically increase the company's sales?
 
-You answer it from the company's potential growth read, with `yes`, `yes, more than double` or `no`.
+You answer it from the company's potential growth read, with `yes`, `yes, multiplying` or `no`.
 
 ## Inputs
 - **`potential_growth_judge_batches.md`:** the companies to judge, one line per batch of up to 30, e.g. `Batch 3: ANET, CSCO, ...`. A finished batch ends with ` — done`. Do the first batch not marked done. If you were given a batch number, do that batch instead, even if it is marked done.
@@ -44,7 +44,7 @@ After the last company's file is saved, use the Edit tool to make the batch's li
   ```
 - **Decision:** your answer to the question, one of:
   - `yes`: AI could drastically increase the company's sales, changing how fast they grow and making them much larger than they are today.
-  - `yes, more than double`: a `yes` where AI could change the company's trajectory, taking its sales to more than double what they are today.
+  - `yes, multiplying`: a `yes` where AI could change the company's trajectory, taking its sales to more than double what they are today.
   - `no`: AI could add to the company's sales, but not drastically, or not at all.
 - **Reason:** three to five sentences explaining the decision: how much AI could add to the company's sales against their size today, and what in the read supports that.
 - **In your reply:** the batch number out of the total, the number of companies judged and how many got each answer, and the next batch.

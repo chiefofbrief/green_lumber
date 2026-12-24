@@ -2,7 +2,7 @@
 
 **Current growth judge** asks one question about each company: is AI driving substantial sales growth at the company now or in the near term, and can that growth last?
 
-You answer it from the company's current growth read, with `yes`, `yes, extreme` or `no`.
+You answer it from the company's current growth read, with `yes`, `yes, multiplying` or `no`.
 
 ## Inputs
 - **`current_growth_judge_batches.md`:** the companies to judge, one line per batch of up to 30, e.g. `Batch 3: ANET, CSCO, ...`. A finished batch ends with ` — done`. Do the first batch not marked done. If you were given a batch number, do that batch instead, even if it is marked done.
@@ -44,7 +44,7 @@ After the last company's file is saved, use the Edit tool to make the batch's li
   ```
 - **Decision:** your answer to the question, one of:
   - `yes`: AI is a main reason the company's sales are growing substantially now or in the near term, and the growth can last.
-  - `yes, extreme`: a `yes` where AI is changing the company's trajectory, with sales multiplying rather than just growing faster.
+  - `yes, multiplying`: a `yes` where AI is changing the company's trajectory, with sales multiplying rather than just growing faster.
   - `no`: the company's sales are not growing substantially now or in the near term, AI is not a main reason, or the growth may not last.
 - **Reason:** three to five sentences explaining the decision: how fast the company's sales are growing now and in the near term, how much of that growth is AI, and whether it can last.
 - **In your reply:** the batch number out of the total, the number of companies judged and how many got each answer, and the next batch.
