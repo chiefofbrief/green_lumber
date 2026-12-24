@@ -1,0 +1,4 @@
+# NVDA: NVIDIA Corporation
+
+Decision: yes
+Reason: AI could plausibly lift NVIDIA's sales from $361.8 billion over the last four quarters to $500–700 billion a year within two to three years, with AI accounting for nearly all of the increase. The October 2026 quarter already ran at about $463 billion a year, sales roughly doubled from a year earlier, and $390 billion of supply commitments, $203 billion of them in fiscal 2028, show management expects more. The read supports this with the most mature software ecosystem, an annual architecture cadence, full systems spanning GPUs, CPUs, networking and racks, and customers spreading beyond the largest clouds. It is not multiplying because at this size growth depends on total industry spending, and customer financing, power limits and custom ASICs could slow it.

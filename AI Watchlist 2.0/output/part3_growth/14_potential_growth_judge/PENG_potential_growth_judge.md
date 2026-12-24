@@ -1,0 +1,4 @@
+# PENG: Penguin Solutions, Inc.
+
+Decision: yes
+Reason: AI could plausibly lift Penguin's sales, about $1.48B over the last four quarters without the LED business it is selling, toward $2.5B or more within a few years. Sales already rose 67.7% in the August 2026 quarter on AI-driven memory, and management reportedly expects about 40% growth in fiscal 2027. The read supports this with Penguin's cluster integration for neoclouds, enterprises and sovereign projects, six new AI customer wins, a liquid-cooled Vera Rubin rack system, and memory modules and CXL products that add capacity beside HBM. It stops short of multiplying because much of the gain is memory pass-through that would shrink if DRAM and flash prices fall, and the cluster business has struggled to turn large deployments into repeat sales.

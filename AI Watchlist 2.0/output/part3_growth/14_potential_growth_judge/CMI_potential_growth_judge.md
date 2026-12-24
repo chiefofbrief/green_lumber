@@ -1,0 +1,4 @@
+# CMI: Cummins Inc.
+
+Decision: no
+Reason: The read estimates AI could add roughly $4 billion, or about 11% of Cummins' $35.8 billion of sales, if data center power rises from about $5 billion to $9 billion by 2030, and perhaps $5 to $6 billion, about 14% to 17%, with faster growth in prime power. Cummins is well positioned, as an established leader in diesel backup with generators, alternators, controls and a global service network, and power generation already supplied about 45% of its growth in the first nine months of 2026. But output is capacity-constrained with only moderate capex growth, and its position in gas prime power is less proven against turbines and rival engines. Engines, components and distribution for trucks and industrial equipment make up most of sales, so AI is a substantial addition in dollars but not a drastic increase for the company.

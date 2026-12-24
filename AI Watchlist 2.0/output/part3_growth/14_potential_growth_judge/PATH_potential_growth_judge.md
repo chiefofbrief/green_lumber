@@ -1,0 +1,4 @@
+# PATH: UiPath Inc.
+
+Decision: no
+Reason: UiPath's AI ARR of over $250 million is about 13% of its total and growing more than 50%, and in the read's strong outcome, where it becomes a standard layer for coordinating enterprise agents, AI could add around $1 billion to its $1.77 billion in annual sales over five years and lift growth to the high teens. But part of that AI revenue would replace spending on its rule-based robots, which reasoning agents threaten directly, so the net gain is smaller than the AI figure, and in the weak outcome AI mainly offsets the erosion of its core. Its position as an orchestration layer is contested by model providers, enterprise platforms and clouds, R&D spending has fallen, larger AI deals are taking longer to close and AI has not yet lifted total growth. Weighing new AI revenue against what it displaces, AI looks more likely to hold or modestly raise UiPath's growth than to drastically increase its sales.

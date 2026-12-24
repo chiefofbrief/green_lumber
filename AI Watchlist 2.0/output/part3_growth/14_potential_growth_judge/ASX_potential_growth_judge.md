@@ -1,0 +1,4 @@
+# ASX: ASE Technology Holding Co., Ltd.
+
+Decision: yes
+Reason: The read estimates AI could lift ASE's total sales of about $25 billion by 30% to 50% over two to three years, which it calls a large increase for a company of its size. Leading-edge packaging revenue is guided to $4 billion in 2026 and expected to double to about $8 billion in 2027, a third of today's sales and much of it AI, with testing, AI switches, power modules and server boards adding more. As the largest outside packager and tester, ASE is the natural alternative while TSMC's advanced packaging capacity stays tight, and quarterly sales growth has already risen to 45%. It depends on TSMC sharing advanced packaging work, on substrate supply and on heavy debt-funded capex. Even so, AI is already changing how fast its sales grow and could make them much larger than today, though the read's estimate stops short of doubling.

@@ -1,0 +1,4 @@
+# ADI: Analog Devices, Inc.
+
+Decision: no
+Reason: AI and data center revenue is under 20% of ADI's $15.18 billion in sales, and the read estimates it could plausibly double over several years, adding $2 billion to $3 billion, or roughly 15% to 20% to total sales. ADI has real content in AI racks through power management and the Empower acquisition, data center connectivity chips and components in the test equipment used for AI chips, and these were its fastest-growing sub-markets in fiscal 2026. But each is a slice of a larger system, contested by specialist power and analog chip makers, and Physical Intelligence in robots, factories and vehicles is early, with no sizeable revenue shown. Most of its sales follow industrial, automotive and consumer cycles. AI adds meaningfully but not drastically for a company of ADI's size and breadth.

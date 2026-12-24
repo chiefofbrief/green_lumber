@@ -1,0 +1,4 @@
+# WCC: WESCO International, Inc.
+
+Decision: no
+Reason: The read estimates that data center sales could grow from about $6 billion to $10 to $15 billion over two to three years, adding $4 to $9 billion, or about 15% to 35% of Wesco's roughly $26 billion of sales. The support is strong: data center sales are up more than 300% since early 2024, grew about 55% in the latest quarter, and sit behind a record backlog up about 80%, with Wesco widening from connectivity into power infrastructure, services and grid connection work. But Wesco is a distributor competing on breadth and service rather than a scarce product, and most of its sales would still come from general electrical, industrial and utility customers growing at about 7%. The result would be a substantial lift that makes data centers its largest market, but not a drastic increase in the size of the company.

@@ -1,0 +1,4 @@
+# RMBS: Rambus Inc.
+
+Decision: yes
+Reason: AI could plausibly double Rambus's chip sales from about $450M to around $900M a year over three to four years, lifting total sales from $796.11M over the last four quarters toward $1.2B to $1.4B, an addition of roughly half to three-quarters of today's level. The read supports this with its leadership in DDR5 registering clock drivers, content per module rising as AI servers move to MRDIMM, SOCAMM2 and LPDDR6, a new SOCAMM2 power chip, HBM4 and CXL controller IP for custom accelerators, and a reported hyperscaler design win. Chip sales already rose 22% in the September 2026 quarter on AI demand. It is not multiplying because royalties, about 39% of revenue, depend on licence terms rather than AI, its module chips serve all servers, and the figures are an extrapolation without a reported AI share.

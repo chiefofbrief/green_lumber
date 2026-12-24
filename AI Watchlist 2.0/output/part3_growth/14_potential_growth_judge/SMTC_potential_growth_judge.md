@@ -1,0 +1,4 @@
+# SMTC: Semtech Corporation
+
+Decision: yes, multiplying
+Reason: Management's path to about $3.2B of total revenue in fiscal 2030, against $1.33B over the last four quarters, would have AI data center networking add roughly $1.5B to $2B and more than double Semtech's sales. Data center revenue, about $580M a year at the latest quarter's pace, is guided above $1B in fiscal 2028, and it already rose 158% in the October 2026 quarter while Signal Integrity sales rose 124%. The read supports this with 1.6T optical and copper link chips and a 3.2T roadmap, lasers and amplifiers from HieFo that every optical design needs, record bookings and new hyperscaler design wins. The path depends on a few hyperscalers continuing to build, on its new laser fabs working at scale, and on keeping content as designs move toward co-packaged optics.

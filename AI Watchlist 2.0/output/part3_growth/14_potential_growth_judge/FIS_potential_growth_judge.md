@@ -1,0 +1,4 @@
+# FIS: Fidelity National Information Services, Inc.
+
+Decision: no
+Reason: Trailing sales are $12.94 billion, and the read estimates AI agents and AI-enhanced fraud and risk products could add several hundred million dollars to perhaps $1 billion of annual sales over several years, a few points of growth on today's base. FIS is well positioned in banking, since agents acting on bank work must pass through its core, card and payment systems, and products such as the AML Investigations Agent turn its proprietary risk data into agent products. But its sales are dominated by recurring processing work that AI does not obviously expand, and much of the AI benefit may come as pricing and client retention rather than new lines. Its record of organic growth is weak, at 1.0% to 5.4% a year, and heavy net debt limits room for large new investment. That makes AI a modest addition rather than a drastic increase.

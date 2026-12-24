@@ -1,0 +1,4 @@
+# VECO: Veeco Instruments Inc.
+
+Decision: yes
+Reason: Against a small base of $726M, AI could plausibly lift Veeco's sales by 30% to 60% over two to three years, toward $1B or more, a clear change from its 3% to 11% yearly growth before. The read supports that with several AI positions at once: laser annealing as tool of record at a Tier 1 HBM maker, ion beam deposition for EUV mask blanks, packaging tools with orders into 2027, and MOCVD tools for indium phosphide lasers in optical links. Long-dated contract obligations rising from $39.0M to $425.6M in nine months and a $555M backlog are large against its sales. Each position is a niche and some are still in evaluation, so the gain depends on converting them together, but in that case AI makes Veeco much larger, though not double its size.

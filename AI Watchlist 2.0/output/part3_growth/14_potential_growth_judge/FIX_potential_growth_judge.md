@@ -1,0 +1,4 @@
+# FIX: Comfort Systems USA, Inc.
+
+Decision: yes, multiplying
+Reason: The read judges that if AI data center building continues, Comfort Systems' sales of $12.54 billion could plausibly reach around twice that level within a few years. Technology customers, chiefly data centers, were already 59% of revenue, and a backlog that nearly doubled to $17.81 billion, with 65% to 75% due within twelve months, covers about all of trailing sales before service work. It installs the mechanical, liquid cooling and electrical systems of data centers, much of it prefabricated, and its fast-growing electrical segment and expanding modular capacity raise its share of each site. Sales rose 54% in the latest quarter, with the main limits being skilled labor and its heavy dependence on continued data center construction.

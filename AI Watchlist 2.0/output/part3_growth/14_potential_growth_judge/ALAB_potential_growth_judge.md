@@ -1,0 +1,4 @@
+# ALAB: Astera Labs, Inc.
+
+Decision: yes, multiplying
+Reason: Against trailing sales of $1.56 billion, Astera's December 2026 quarter guidance of $730 million to $750 million implies an annual pace near $3 billion, roughly double, and the read says sales could plausibly reach several times today's level over the next few years. Practically all its sales come from AI connectivity, and its Scorpio X-Series scale-up switches are now its main growth driver, sold alongside Aries retimers and cable modules, with open-standard support suited to custom accelerator fleets. Optical connectivity and Leo CXL memory controllers add further upside as optics move into the rack and context grows. Its record of going from $116 million in 2023 to $1.56 billion and launching new product lines supports its ability to execute. Heavy dependence on one customer makes the range of outcomes wide, but AI could take its sales to more than double what they are today.

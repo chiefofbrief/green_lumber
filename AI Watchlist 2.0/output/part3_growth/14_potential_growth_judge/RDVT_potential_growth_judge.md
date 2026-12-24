@@ -1,0 +1,4 @@
+# RDVT: Red Violet, Inc.
+
+Decision: no
+Reason: Against sales of about $104 million growing about 20%, the read sees AI responsible for perhaps $30 million to $80 million of added annual sales over four years, as part of a roughly 20% growth path that would double sales. That would come from more identity checks driven by AI-enabled fraud and more queries from automated workflows and agents, with fixed-fee licensing turning extra queries into revenue. But growth was already about 20% before generative AI spread, there is no product built for agents yet, much of its data is licensed public records, and much larger providers hold similar data. The read sees the addition coming mainly from steady share gains rather than a drastic change, so AI sustains the existing trajectory rather than changing how fast sales grow.

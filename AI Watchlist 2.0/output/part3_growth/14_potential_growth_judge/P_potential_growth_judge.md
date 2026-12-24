@@ -1,0 +1,4 @@
+# P: Everpure, Inc.
+
+Decision: yes
+Reason: Everpure sells dense flash systems that hyperscalers and GPU clouds are adopting, and its PureKVA product aims at the shift of inference context into flash, against trailing sales of about $4.8 billion. Management's target of about $7 billion in fiscal 2028, underpinned by two hyperscale customers, implies roughly 47% more sales in about a year. The read says that if hyperscalers keep replacing disk with flash and flash becomes a standard tier for inference context, AI-related sales could lift Everpure to around twice today's size over several years, a drastic increase. How much of the hyperscale demand is AI rather than broader power and space savings is uncertain, and the data governance tools would add only modestly, so the case reaches about double rather than clearly beyond it.

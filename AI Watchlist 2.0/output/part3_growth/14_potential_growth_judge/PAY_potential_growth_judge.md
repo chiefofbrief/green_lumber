@@ -1,0 +1,4 @@
+# PAY: Paymentus Holdings, Inc.
+
+Decision: no
+Reason: Paymentus's $1.42 billion in sales come almost entirely from bill payment fees, and AI would add to them only by moving more payment volume onto its platform through agents and assistants. The read describes it as well placed, already powering bill payment through a leading retailer's voice assistant and PayPal's app, so agent-initiated bill pay would be one more channel into the same network. But it concludes that even if agent bill payment became common, the effect would most likely add growth points to an existing business rather than multiply it, by speeding a digitization of bill payment that is already under way. The company calls AI not material, has no distinct AI product and modest R&D, and payment networks or assistants could build direct connections that bypass it. AI could add to sales, but not drastically.

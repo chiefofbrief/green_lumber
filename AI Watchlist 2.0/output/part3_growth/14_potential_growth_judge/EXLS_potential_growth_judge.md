@@ -1,0 +1,4 @@
+# EXLS: ExlService Holdings, Inc.
+
+Decision: no
+Reason: Trailing sales are $2.34 billion, and the read estimates data and AI-led services could add roughly $1 billion to $1.5 billion of annual sales over three to four years, lifting sales by 40% to 60%. EXL is well placed, with EXLData.AI, an Insurance LLM built on proprietary data, iMerit's work for foundation model builders, and a direct route into clients' claims, underwriting and payment integrity workflows. But the same shift threatens its labour-based operations work, and digital operations, about a third of sales, is already shrinking, which reduces the net gain. That pace of growth is similar to the 12.7% to 25.8% a year the company has already delivered for five years, so AI looks set to sustain its trajectory rather than change it. The read expects a larger, faster-growing services firm and a substantial gain, but not a drastic increase relative to today's sales.

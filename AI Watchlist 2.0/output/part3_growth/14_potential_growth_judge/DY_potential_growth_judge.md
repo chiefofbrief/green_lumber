@@ -1,0 +1,4 @@
+# DY: Dycom Industries, Inc.
+
+Decision: no
+Reason: Against trailing sales of $7.48 billion, the read estimates that more than $2 billion of contracted long-haul and data center interconnect fiber work, plus a growing data center electrical business, could add one to two billion dollars of annual sales over a few years, a meaningful but not drastic increase. Dycom is well placed for outside-plant fiber between data centers and has bought its way inside the fence with Power Solutions, which already makes Building Systems about a fifth of revenue. Much of the AI lift already showing is acquired, and growing that segment organically is unproven. The gain is also partly offset by declining fiber-to-the-home work and telecom customers' spending cuts, so AI adds substantially without changing the size of the company drastically.

@@ -1,0 +1,4 @@
+# SKHY: SK hynix Inc.
+
+Decision: yes
+Reason: AI has already more than tripled SK hynix's sales to 269.34T won over the last four quarters, and the read sees further HBM4, server DRAM and capacity growth, plus higher HBM contract prices, lifting annual sales above 400T won and possibly toward 500T won if the upcycle holds. The September 2026 quarter alone implies about 418T won a year, so a large further increase over today's trailing sales is already partly visible. The read supports this with its position as the leading HBM maker and a primary supplier to Nvidia, HBM4 yields above expectations, all three memory tiers including Solidigm's data center flash, and capex more than doubled to add volume. It is not multiplying because much of the gain is price, with gross margin up from 57% to 86%, and added supply from Samsung, Micron and Chinese makers could end the upcycle and remove a large part of it.

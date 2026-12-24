@@ -1,0 +1,4 @@
+# PPL: PPL Corporation
+
+Decision: yes
+Reason: The read estimates PPL's regulated build, much of it driven by data centers in Pennsylvania and Kentucky, could lift revenue by $1 billion to $2 billion by the end of the decade, about 10% to 20% of today's $9.66 billion in sales. On top of that, Invitium, its joint venture with Blackstone to build gas generation for hyperscalers, could add well over $1 billion of annual sales if it signs contracts and builds several gigawatts. Combined, the read says AI could raise PPL's sales by a quarter or more, which it calls large for a utility of its size. Management has already raised its capital plan and earnings growth target on the data center pipeline, and Invitium holds land and scarce turbine deposits. The main risks are that Invitium has no signed hyperscaler contract yet and that heavy borrowing and rate cases set the pace, but the potential is large enough to change how fast its sales grow.

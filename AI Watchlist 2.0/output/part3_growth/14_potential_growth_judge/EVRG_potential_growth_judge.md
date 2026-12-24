@@ -1,0 +1,4 @@
+# EVRG: Evergy, Inc.
+
+Decision: no
+Reason: Evergy's territory around Kansas City has drawn hyperscale campuses, and it has signed electric service agreements carrying $8.9 billion of minimum payments over about 15 years, with a further multi-gigawatt pipeline and $9.3 billion of new generation planned through 2030. The read estimates the contracted load at roughly $0.6 billion a year in minimum payments and perhaps $0.8 billion to $1.0 billion with full energy charges, about 12% to 16% of today's $6.37 billion in sales. If the pipeline converts, the addition could reach about a quarter of sales or more by the early 2030s, but the sources give no gigawatt figure, customers or start dates for it. That is a substantial addition that could make AI the leading driver of its growth, but on the evidence in the read it falls short of a drastic increase in the company's sales.

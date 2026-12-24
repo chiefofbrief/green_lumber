@@ -1,0 +1,4 @@
+# AMAT: Applied Materials, Inc.
+
+Decision: yes
+Reason: Against fiscal 2026 sales of $34.45 billion, the read estimates AI-driven logic, memory and packaging demand could add something like $20 billion to $35 billion of annual sales, and the CEO expects revenue to double over the next few years. Applied sells the tools for leading-edge logic, DRAM, NAND and advanced packaging, so it gains wherever AI capacity is built, and its BESI stake and hybrid bonding partnership strengthen its route into packaging, the tightest constraint. Quarterly growth has already swung from negative to 53%, with a $25.8 billion backlog supporting growth through 2027. Only the top of that range reaches doubling, part of the gain would come from phones and PCs, and equipment orders depend on chipmakers continuing to add capacity. So AI could drastically increase its sales, but the read does not clearly support a multiple of more than double from AI.

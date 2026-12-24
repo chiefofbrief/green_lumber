@@ -1,0 +1,4 @@
+# Q: Qnity Electronics, Inc.
+
+Decision: no
+Reason: AI could add perhaps $1.5B to $2.5B of annual sales over three to four years, lifting Qnity from $5.49B over the last four quarters to roughly $7B to $8B, around a third or more of today's sales spread over those years. The read supports a real gain: its pads, slurries, EUV resists and plating chemistries go into leading-edge logic, HBM stacking and packaging, consumption rises with every added layer, and Interconnect Solutions grew 30% on share gains in packaging, AI circuit boards and thermal materials. But as a consumables supplier with broad end markets in phones, cars and displays, its AI exposure is diluted by businesses AI does not drive, and its materials are qualified slowly, customer by customer. The read calls this a meaningful increase but not a transformation, and the figures are an extrapolation because Qnity gives no AI share.

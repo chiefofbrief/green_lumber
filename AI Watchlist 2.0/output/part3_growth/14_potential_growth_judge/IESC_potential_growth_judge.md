@@ -1,0 +1,4 @@
+# IESC: IES Holdings, Inc.
+
+Decision: yes
+Reason: The read estimates that if IES's three data center segments, about $3.26 billion of fiscal 2026 sales, keep growing at even half their recent pace for a few years, AI-related demand could add $2 billion to $4 billion of annual sales against trailing sales of $4.48 billion, roughly doubling the company organically. Its mix of data center cabling, electrical installation and its own bus duct and generator enclosures is already growing fast, with segments up 48% to 75% in fiscal 2026 and backlog more than doubled to $4.96 billion, driven mainly by data centers. Quarterly growth reached 55%, and $3.43 billion of backlog is expected to become sales in fiscal 2027 alone. Even the top of the range leaves sales a little under double from AI alone, and growth rests on data center construction, skilled labor and plant capacity, so it is a drastic increase rather than a clear multiplying case.

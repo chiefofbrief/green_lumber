@@ -1,0 +1,4 @@
+# KMI: Kinder Morgan, Inc.
+
+Decision: no
+Reason: Kinder Morgan owns one of the largest US gas pipeline and storage networks, and its project backlog rose from $10.1 billion to $14.4 billion in 2026, including a hyperscaler-anchored pipeline and projects described as meeting AI power demand. The read estimates that backlog would add roughly $2 billion to $3 billion a year once in service, and if about half serves power plants and data centers, AI-related revenue could reach roughly $1 billion to $1.5 billion a year by the end of the decade, about 5% to 8% of $18.34 billion in sales. That could raise its growth rate, especially in the steady transport business, but it is incremental to a network of its size. AI would add to Kinder Morgan's sales mainly from 2028 to 2030, not drastically increase them.

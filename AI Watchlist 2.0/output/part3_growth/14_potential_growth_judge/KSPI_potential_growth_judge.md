@@ -1,0 +1,4 @@
+# KSPI: Joint Stock Company Kaspi.kz
+
+Decision: no
+Reason: Against sales of about KZT 4.33 trillion, flat for five quarters, the read expects better credit models, merchant tools and an assistant that drives purchases to add perhaps a few percent to sales a year by raising transaction volume, merchant activity and lending. Kaspi applies AI well on proprietary shopping, payments and lending data from most of Kazakhstan's consumers, but AI has been part of its operations for years, so most of the gain is already in the base. It earns on transactions and loans rather than on AI, and its sales are capped mainly by the size of its markets and by credit conditions, which AI does not change. A larger step would depend on new agent-driven services or on scaling in Turkey, for which the read finds no AI-led products of that scale yet, so AI adds to Kaspi's sales without drastically increasing them.

@@ -1,0 +1,4 @@
+# GPN: Global Payments Inc.
+
+Decision: no
+Reason: Against trailing sales of $11.49 billion, the read estimates AI might add a percent or two from better approval rates and, if Global Payments wins share of agent payments or charges for authentication on them, a few hundred million dollars a year over several years, a small fraction of today's sales. It is a large merchant acquirer with scale, embedded software partners and AI-powered authentication with Visa, so it can make itself available to shopping agents. But most agent purchases would replace payments it already processes rather than add new ones, and card networks and others are building their own agent payment products. Its underlying business was flat in 2025, and the Worldpay integration, higher debt and negative free cash flow leave less room to invest, so a drastic increase from AI is unlikely.

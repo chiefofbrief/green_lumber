@@ -1,0 +1,4 @@
+# PWR: Quanta Services, Inc.
+
+Decision: yes
+Reason: Against trailing sales of $37.29 billion, the read estimates that direct data center work and utility spending driven by data center load could plausibly add $10 billion to $20 billion of annual sales over several years, roughly 25% to 55% above today's level, which it calls a drastic increase for a company of this size. Quanta sells a turnkey data center power package, from generation and high-voltage interconnection to transformers it makes and the electrical systems inside the building, worth $7 million to $10 million per megawatt, so each gigawatt it serves end to end is worth $7 billion to $10 billion. AI has already changed how fast it grows, with quarterly growth rising from 17.5% to 57.4% over four quarters and backlog reaching $63.7 billion. It stops short of multiplying because its large utility base dilutes the effect and skilled labor limits how fast the work can be done.

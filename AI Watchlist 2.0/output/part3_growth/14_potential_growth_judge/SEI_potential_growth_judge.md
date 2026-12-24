@@ -1,0 +1,4 @@
+# SEI: Solaris Energy Infrastructure, Inc.
+
+Decision: yes, multiplying
+Reason: Solaris has already turned itself into an AI power company, with Power Solutions at 83% of revenue and about 2.2 GW of long-term AI power contracts signed with investment-grade AI companies. The read estimates that delivering the 660 MW turnkey plant, the 640 MW contract and about 500 MW of new equipment could take AI power sales to $2 billion to $3 billion a year by 2028, two to three times today's $936 million in trailing sales. The September quarter already ran at about $1.36 billion a year, and management's expectation that adjusted EBITDA will more than double in 2027 points the same way. The main risks are heavy negative free cash flow, rising debt and dilution, and one customer making up 58% of sales, but the contracts and turbine supply already secured support more than doubling sales.

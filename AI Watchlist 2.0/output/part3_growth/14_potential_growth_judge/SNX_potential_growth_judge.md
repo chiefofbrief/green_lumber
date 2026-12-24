@@ -1,0 +1,4 @@
+# SNX: TD Synnex Corp
+
+Decision: no
+Reason: TD Synnex's AI exposure runs mainly through Hyve Solutions, which builds servers and racks for hyperscalers and runs at roughly $12 billion to $15 billion a year against company sales of $75.7 billion. The read estimates that if Hyve kept growing 40% to 50% for two years, it would add roughly $10 billion to $15 billion a year, about 13% to 20% of today's total, with distribution of AI servers and software adding an unmeasured amount. That is a real but moderate increase for a company of this size, and part of the distribution effect comes from AI-driven memory prices that inflate sales and could reverse. Hyve also depends on a few hyperscale customers with limited volume guarantees, competes with other contract manufacturers and needs more borrowing to grow, as free cash flow has turned sharply negative. AI could make the company bigger, but not drastically so against its large base.

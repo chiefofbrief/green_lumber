@@ -1,0 +1,4 @@
+# ACMR: ACM Research, Inc.
+
+Decision: yes
+Reason: The read says that if China's AI chip, HBM and advanced packaging buildout keeps accelerating, ACM's plating and packaging lines could double again over a few years, lifting total sales from about $1.14 billion toward $1.5 billion to $2 billion. Those are the tools AI accelerators and HBM rely on, and the lines are already growing fast, with plating and furnace sales up 138% and packaging up 87% in the first nine months of 2026, while memory and packaging customers have risen as a share of revenue. ACM's share of China's domestic equipment market is still small against the buildout, so there is room to grow. Part of the addition would come from China's broader self-sufficiency push rather than AI alone, and export controls, the Entity List and customer concentration are real risks. Even so, AI-related demand could make its sales much larger than today.

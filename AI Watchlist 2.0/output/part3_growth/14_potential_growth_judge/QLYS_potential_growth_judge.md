@@ -1,0 +1,4 @@
+# QLYS: Qualys, Inc.
+
+Decision: no
+Reason: The read estimates that AI could lift Qualys's growth by a few percentage points a year, adding perhaps tens of millions of dollars annually over several years against sales of $722.2 million. That lift would come from AI-discovered vulnerabilities raising demand for detection and patching and from AI-powered remediation sold into existing customers, which enhances renewals and upsell rather than creating a new business. A larger effect would require a product for securing AI workloads or agent identities, which the read finds no sign of, and larger security platforms compete for the same opportunity. With flat-to-modest R&D, no recent meaningful acquisitions and growth steady near 10% while it added AI features, the company looks more likely to add to sales incrementally than drastically.

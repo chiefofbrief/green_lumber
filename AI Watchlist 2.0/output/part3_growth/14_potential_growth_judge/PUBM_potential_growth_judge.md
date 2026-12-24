@@ -1,0 +1,4 @@
+# PUBM: PubMatic, Inc.
+
+Decision: yes
+Reason: Against sales of about $301 million, the read sees AI products, better auction matching and spending routed through agentic buying platforms plausibly adding $100 million to $200 million of annual sales, a third to two-thirds of today's base. PubMatic already sells AI products such as Intelligent Yield and agentic buyer and publisher platforms, holds bid and audience data from over a hundred billion daily auctions, and contributes to the standards that could make its exchange the place buying agents transact. The read is clear that the range is wide, because AI assistants could shrink the open-web traffic it sells and buyers' agents could push down prices, and its scale limits how far it can shape agentic advertising. But the upside it describes reaches a drastic increase, and the question is what AI could do for sales, so the decision is yes.

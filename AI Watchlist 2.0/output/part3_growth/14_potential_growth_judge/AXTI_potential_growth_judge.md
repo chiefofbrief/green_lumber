@@ -1,0 +1,4 @@
+# AXTI: AXT, Inc.
+
+Decision: yes, multiplying
+Reason: AXT's trailing sales are about $171 million, yet it already has $196.4 million contracted for 2027 and an indium phosphide backlog reported above $500 million. The read says that if that backlog converts and optical demand keeps growing, sales could plausibly reach two to three times today's level. InP is the base material for every data center laser and photodetector, the industry faces shortages, and AXT is one of few qualified makers, with customers such as Coherent and Lumentum prepaying to secure supply. Sales already rose about 163% in each of the last two quarters, driven mainly by InP for data centers. The main risks are building capacity far beyond its record and Chinese export permits it cannot control, but AI could take its sales to more than double what they are today.

@@ -1,0 +1,4 @@
+# CBRS: Cerebras Systems Inc.
+
+Decision: yes, multiplying
+Reason: Against trailing sales of $756 million, Cerebras has remaining performance obligations of $26.1 billion, about 35 times its sales, with about $8.6 billion expected within 24 months, and management expects 2027 revenue to more than triple. The read says that if the OpenAI capacity is delivered and the option exercised, annual sales could reach several billion dollars, many times today's level. Its wafer-scale processor is built for fast inference decode, which matters as agents run many sequential steps, and it sells that speed through systems and its own inference cloud. The risks are large: data center delays, thin margins, heavy cash burn, dependence on OpenAI, which is building its own chip, and pass-through costs that inflate sales. Even so, AI could take its sales to more than double what they are today.

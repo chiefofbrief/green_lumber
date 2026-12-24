@@ -1,0 +1,4 @@
+# NVMI: Nova Ltd.
+
+Decision: yes
+Reason: Against sales of $1.00B over the last four quarters, the read sees AI plausibly adding several hundred million dollars of annual sales over several years and sustaining growth of 20–30% for longer than a normal equipment cycle allows. HBM stacking, hybrid bonding and advanced packaging add measurement-heavy steps, so Nova's AI-linked sales could grow faster than equipment spending overall as both tool counts and steps per wafer rise. The read supports this with its broad metrology range across logic, memory and now packaging through Sentronics, reports of it being a tool of record in AI chip packaging, and quarterly growth rising to 28.2% on TSMC's packaging expansion. It is not multiplying because the read gives no AI share or guidance, and the ceiling is set by chipmakers' capital budgets and Nova's share of each step.

@@ -1,0 +1,4 @@
+# ATEN: A10 Networks, Inc.
+
+Decision: no
+Reason: The read estimates that AI-related load balancing and DDoS protection for cloud and service-provider data centers could add $50 million to $150 million a year against sales of about $327 million, with TrojAI and AI security adding perhaps tens of millions over several years in a good outcome. That is a sizable addition for a company this small, but it rests almost entirely on one very large customer whose purchases are irregular, while sales to everyone else fell about 2% over nine months. A10 sells a small part of the networking around AI, large clouds can supply their own load balancing, and its R&D of about $80 million a year leaves its AI security product likely to stay an add-on. On the read's evidence, AI adds meaningfully but fragilely to A10's sales rather than drastically changing how fast they grow.

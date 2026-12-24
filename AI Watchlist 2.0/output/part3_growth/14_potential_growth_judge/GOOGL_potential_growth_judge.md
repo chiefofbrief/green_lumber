@@ -1,0 +1,4 @@
+# GOOGL: Alphabet Inc.
+
+Decision: no
+Reason: Trailing sales are $471.1 billion, and the read estimates AI could raise them by something like a quarter to a third over several years, a large amount in dollars but not a drastic change in the company's size. Cloud's $567.7 billion backlog could take it to $200 billion or more a year, adding roughly $80 billion to $100 billion, and TPU system sales to outside customers could add tens of billions more. Alphabet is exceptionally well placed, with seventh-generation TPUs, frontier Gemini models, Anthropic and other large commitments, and unmatched consumer distribution. But Search and YouTube are still about 75% of sales, and if AI answers monetize less than classic Search, losses there would offset part of the gain. On a base this large, that leaves AI adding a substantial fraction rather than making the company much larger than it is today.

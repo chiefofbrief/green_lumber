@@ -1,0 +1,4 @@
+# PGY: Pagaya Technologies Ltd.
+
+Decision: no
+Reason: Nearly all of Pagaya's $1.35 billion in sales is already AI-driven underwriting fees, so AI cannot add a new revenue line on top of today's base. What AI can do is extend the existing business through better models, more lending partners and new asset classes, which the read says could raise sales by a large fraction over several years if volume growth continues and fee compression eases. That growth is bounded by investor appetite for consumer credit and funding markets rather than by AI, and fees per dollar of loans are currently shrinking. The one genuinely new channel, serving credit decisions to AI agents, has no product or evidence of demand in the read and would take years to reach sales. AI is therefore more likely to sustain Pagaya's current growth than to drastically increase its sales.

@@ -1,0 +1,4 @@
+# GLW: Corning Inc
+
+Decision: yes
+Reason: The read estimates that AI could take Optical Communications from roughly $9.5 billion a year to $15 to $20 billion, adding $6 to $10 billion, or 35% to 55%, to Corning's total sales of about $17.7 billion. That would change Corning's growth rate and make it much larger than today, but it stops short of doubling total sales, and weak consumer electronics glass would partly offset the gain. The support is strong: Optical Communications grew 44% in the latest quarter on generative AI products for hyperscalers, Corning has a long-term AI partnership with customer warrants, a $1.0 billion upfront deposit and a $3 billion-plus AT&T deal, and fiber is needed whichever optical design wins. Optics inside the rack could multiply fiber per accelerator, but the read dates any meaningful lift to 2028 at the earliest and calls it uncertain, so it does not make the case multiplying.

@@ -1,0 +1,4 @@
+# MIR: Mirion Technologies, Inc.
+
+Decision: no
+Reason: The read estimates that AI-driven nuclear restarts, uprates and early SMR projects could add roughly $150 million to $300 million by around 2030, about 15% to 28% of Mirion's $1.08 billion of sales. Mirion's instruments and services are installed at the vast majority of active reactors, so it gains from whatever nuclear expansion AI drives, but it is one step removed and depends on hyperscaler demand being met with nuclear rather than gas. Each reactor needs only a limited amount of its equipment, and the larger potential from new builds and SMRs rests on projects years away and unproven at scale. With little AI growth showing so far and organic growth historically moderate, AI would be a meaningful addition but not a drastic increase in sales.

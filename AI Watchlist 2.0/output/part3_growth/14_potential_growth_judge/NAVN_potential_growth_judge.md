@@ -1,0 +1,4 @@
+# NAVN: Navan, Inc.
+
+Decision: yes
+Reason: Against sales of about $904 million growing about 38%, the read sees AI as part of what could roughly double or triple sales by sustaining growth in the 30s for several more years. Navan's agents already handle about half of user interactions and gross margin has risen from 53% to 74%, so AI changes the economics of serving corporate travel and lets it take share from older agencies and the roughly 65% of spending outside any travel management system. Most of that growth would come from share gains AI supports rather than AI products sold separately, and supplier bans on agents or general assistants reaching travellers directly could slow it. Because AI is central to how Navan wins that share, it could drastically increase sales, though the read does not attribute a doubling to AI alone.

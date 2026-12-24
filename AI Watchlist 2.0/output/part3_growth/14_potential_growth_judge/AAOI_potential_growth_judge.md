@@ -1,0 +1,4 @@
+# AAOI: Applied Optoelectronics, Inc.
+
+Decision: yes, multiplying
+Reason: Applied Optoelectronics makes its own lasers and 800G and 1.6T transceivers for hyperscaler AI clusters, and its trailing sales were $747 million after years flat at $212-249 million. Its hyperscaler agreements total about $2.2 billion of minimum purchases over several years, about three times trailing sales, and data center sales were already running above $600 million a year in the September quarter. The read says that if new capacity ramps, AI optics could lift total sales to well over $1.5 billion a year, roughly doubling or tripling today's level. The risks are execution and funding of the build-out, concentration in two or three customers, and falling unit prices, but none of them changes the size of what AI could do for its sales.

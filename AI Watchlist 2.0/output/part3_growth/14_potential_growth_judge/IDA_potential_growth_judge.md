@@ -1,0 +1,4 @@
+# IDA: IDACORP, Inc.
+
+Decision: yes
+Reason: Against sales of $1.89 billion, a single hyperscale data center is large, and the read estimates the Brisbie facility and related solar contracts could add $100 million to $300 million a year, about 5% to 15% of today's sales. A second campus of similar size or the Micron memory expansion could push AI-related sales toward a quarter or more of revenue, which the read calls a substantial change for a small utility. Idaho Power already serves Meta's Brisbie data center under a customer-funded contract, giving it a template to repeat, and it is already building generation at a pace far above its sales. The main limits are its stretched balance sheet, its existing capacity deficit and the absence of a named pipeline beyond Brisbie. Even so, the potential is large enough relative to its size to change how fast its sales grow.

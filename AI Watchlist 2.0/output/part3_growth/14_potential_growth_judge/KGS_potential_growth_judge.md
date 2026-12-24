@@ -1,0 +1,4 @@
+# KGS: Kodiak Gas Services, Inc.
+
+Decision: no
+Reason: Kodiak reaches AI by renting behind-the-meter gas generation to data centers, a business it gained with Distributed Power Solutions and proved with a 76 MW contract for a hyperscaler-backed operator. The read estimates the power segment could add $200 million to $400 million a year, about 15% to 30% of today's $1.47 billion in sales, plus some indirect gain in compression from higher gas volumes. Only part of that addition is AI, since the power fleet also serves oil and gas, utilities and industry and the read cannot split it out. That is a solid addition to a small company, but not a drastic increase in its sales, and funding limits from net debt of nearly twice sales and turbine deliveries starting only in late 2027 constrain how far it can go.

@@ -1,0 +1,4 @@
+# MA: Mastercard Incorporated
+
+Decision: no
+Reason: Against trailing sales of $36.29 billion, the read estimates agentic commerce could add a few percentage points to annual growth over several years, with AI in fraud, identity and analytics services adding billions of dollars over time, more likely sustaining mid-teens growth than drastically increasing sales. Mastercard is well placed, with Agent Pay and Agentic Tokens on its network, an OpenAI partnership and new trust services for AI-initiated transactions. But an agent purchase mostly replaces a person's purchase on the same network for the same fee, so added sales come only from extra purchases, spending pulled onto cards and new agent services. Visa is building nearly the same thing and newer protocols could route some payments around card rails, so AI is more likely to protect and modestly extend Mastercard's position than to change its size.

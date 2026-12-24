@@ -1,0 +1,4 @@
+# SO: The Southern Company
+
+Decision: yes
+Reason: Southern has signed about 21 GW of large-load contracts across 33 projects, including with OpenAI and Alphabet, and the read estimates that load could add $5 billion to $10 billion of annual revenue, about 15% to 30% of today's $31.20 billion in sales. The read concludes AI could plausibly raise Southern's sales by a quarter or more by the early 2030s, with data centers already the majority of its projected demand growth. As an integrated utility it earns on generation, transmission and distribution, and the contracts carry minimum bills and collateral that protect the revenue. It is already scaling, with capex up sharply, an $81 billion plan that may rise toward $100 billion and about 13 GW of resources certified in Georgia. Funding needs and political pressure over bills are real constraints, but the contracted load is large enough to change how fast its sales grow.

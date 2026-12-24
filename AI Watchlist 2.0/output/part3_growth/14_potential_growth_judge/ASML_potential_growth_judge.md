@@ -1,0 +1,4 @@
+# ASML: ASML Holding N.V.
+
+Decision: yes
+Reason: The read estimates AI-related demand could lift ASML's sales of about 39.5 billion EUR by 30% to 50% over two to three years, toward 50 to 60 billion EUR, an addition of more than 10 billion EUR. As the sole supplier of EUV lithography, every addition of AI-related leading-edge logic and advanced DRAM capacity passes through it, and AI is now fuelling capacity build-up across its broad customer base. Demand appears to exceed supply through 2028, customers are paying deposits for tool slots, and quarterly growth has already risen to 55%, with 46.5 billion EUR of remaining obligations. The read notes this is not a transformation for a company already this size, its limit is how fast it can make machines, and declining China DUV sales would offset part of the gain. Even so, AI is changing how fast its sales grow and could make them much larger than today, though short of doubling.

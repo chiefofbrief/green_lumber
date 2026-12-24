@@ -1,0 +1,4 @@
+# QTWO: Q2 Holdings, Inc.
+
+Decision: no
+Reason: Against sales of about $870 million growing about 13%, the read sees AI adding perhaps $100 million to $250 million of annual sales over several years, roughly 10% to 30% of today's base, mainly by keeping subscription growth in the mid-teens. That would come from fraud and risk products as AI-driven fraud rises, priced agent access and identity controls, and AI assistant modules, supported by Q2 Assistant's agent-security certification and cross-institution fraud data. But its AI sits in select products, relies on third-party vendors, and sells to community banks and credit unions that adopt slowly, while AI could shift value away from those banks altogether. The read calls the effect meaningful but not drastic, and remaining obligations growing about 3% give no sign of a step-up.

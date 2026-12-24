@@ -1,0 +1,4 @@
+# ATEYY: Advantest Corporation
+
+Decision: yes
+Reason: Advantest's sales of about 1.46 trillion JPY are already about three times their level two years earlier, most likely because of AI, and the read estimates AI could lift them a further 30% to 60% over two to three years. Every accelerator and HBM stack must be tested, AI chips need more test time each, and advanced packaging adds test steps, so demand grows with the whole accelerator supply chain. Its V93000 platform leads in testing GPUs and AI accelerators, its memory testers serve HBM and DRAM, and its installed base makes switching costly, so it gains whichever accelerator wins. Much of this position rests on background knowledge, the inputs carry no backlog or guidance, and tester demand is cyclical and could pause. Even so, a further 30% to 60% on top of a tripled base would make its sales much larger than today, though short of doubling from here.

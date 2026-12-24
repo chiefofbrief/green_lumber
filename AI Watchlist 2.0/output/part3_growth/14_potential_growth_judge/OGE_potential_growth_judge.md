@@ -1,0 +1,4 @@
+# OGE: OGE Energy Corp.
+
+Decision: no
+Reason: The read estimates the Google special contract might add roughly 5% to 10% to OGE's $3.37 billion of sales once ramped, much of it pass-through fuel cost. Even if data center and AI customers became the significant portion of revenue the 10-K contemplates, the read puts the addition at 15% to 25% over several years as new generation enters the rate base. OG&E is well placed, with gas-heavy generation, land and transmission in Oklahoma and a customer-funded contract structure, but beyond Google it shows no named customers, load figures or pipeline. Its record is that of a steady regulated builder, and a much larger build would be new territory for it. That is meaningful growth for a regulated utility, but it would not make its sales drastically larger than they are today.

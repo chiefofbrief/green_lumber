@@ -1,0 +1,4 @@
+# SANM: Sanmina Corporation
+
+Decision: yes
+Reason: Sanmina's fiscal 2027 guidance of $17.5 to $19.5 billion would add roughly $3 to $5 billion, almost all organic AI programs, to its $14.53 billion of fiscal 2026 sales, and the read sees total sales potentially rising well above $20 billion over several years if AMD's rack-scale systems gain share. That would make the company much larger than today and change how fast it grows, on top of the doubling the ZT purchase already brought. The support is the ZT rack-scale business, its role as AMD's preferred partner for rack- and cluster-scale systems, and its ability to supply much of a rack's content, from boards and backplanes to liquid cooling and 1.6T optics. It is not multiplying from today's base, because further growth depends on AMD winning share and a few hyperscalers' spending, orders are firm only 30 to 90 days ahead, and buyers can switch assemblers.

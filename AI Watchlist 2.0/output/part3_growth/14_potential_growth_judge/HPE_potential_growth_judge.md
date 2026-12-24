@@ -1,0 +1,4 @@
+# HPE: Hewlett Packard Enterprise Company
+
+Decision: no
+Reason: HPE sells liquid-cooled rack-scale AI systems and, through Juniper, AI data center networking, mainly to sovereign, lab, neocloud and enterprise buyers rather than the largest hyperscalers, against trailing sales of about $46.7 billion. Its reported AI system backlog of about $6.8 billion is about 15% of annual sales, and the read says AI could plausibly add $10-20 billion of annual sales over several years, lifting the company by perhaps a fifth to two-fifths. The read calls that substantial but probably not drastic for a company of this size, unless HPE wins a much larger share of neocloud or hyperscale builds. Recent server growth has come mostly from memory-driven prices that could reverse, and AI networking has not yet shown fast growth.

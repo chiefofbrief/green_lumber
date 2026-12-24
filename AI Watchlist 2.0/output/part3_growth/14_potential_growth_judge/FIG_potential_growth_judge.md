@@ -1,0 +1,4 @@
+# FIG: Figma, Inc.
+
+Decision: yes, multiplying
+Reason: The read estimates AI could plausibly add a sum comparable to Figma's $1.40 billion of sales over several years, which together with its core growth would take sales to more than double today's. That would come from AI credits, add-on packs and pay-as-you-go plans becoming a second revenue stream on top of seats, and from Figma Make, the Figma agent and Weave extending Figma beyond designers to anyone turning ideas into software. Its dominant design platform, design data that coding agents already read through its MCP server, net revenue retention above 130% and growth that rose from 38% to 48% as AI products spread support that. The offsetting risk is that agents and model providers' own prompt-to-product tools reduce paid seats, so the net gain could be much smaller.

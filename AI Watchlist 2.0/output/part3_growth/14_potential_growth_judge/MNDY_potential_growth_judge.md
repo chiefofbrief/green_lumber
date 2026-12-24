@@ -1,0 +1,4 @@
+# MNDY: monday.com Ltd.
+
+Decision: no
+Reason: Against sales of about $1.43 billion, the read sees AI revenue growing from $36 million to several hundred million dollars within a few years if agents sold through credits are adopted widely, which it calls a meaningful addition rather than a drastic one. A drastic increase would require agents to capture spending on the work itself, not just on software, at a scale monday.com has not approached. The net effect is also uncertain, since agents that cut headcount weigh on seat pricing and AI search is cutting the traffic that feeds its self-serve funnel, while ServiceNow, Microsoft, Salesforce and general-purpose agents compete for the same work. On the read's evidence, AI more plausibly offsets part of monday.com's slowdown than drastically increases its sales.

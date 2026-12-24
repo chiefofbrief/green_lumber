@@ -1,0 +1,4 @@
+# GENI: Genius Sports Limited
+
+Decision: no
+Reason: Trailing sales are $893.82 million, and the read infers that AI could add something like a quarter to a half of today's sales over several years, beyond growth from data rights alone. Genius holds the kind of data models cannot get elsewhere, combining exclusive official league rights with in-venue optical tracking, and it already sells AI products such as BetVision and AI-augmented broadcast video. But the gains come mostly as faster growth in its existing betting and media lines, the company reports no AI revenue, and selling to AI labs is unproven. AI scraping of broadcasts could also weaken the exclusivity on which nearly all its sales rest. That makes AI a meaningful addition for a company already growing around 30% a year, but not a drastic change in its size.

@@ -1,0 +1,4 @@
+# ASMIY: ASM International N.V.
+
+Decision: yes
+Reason: ASM's 2027 outlook of about 5.3 to 5.5 billion EUR would be 43% to 49% above today's sales of about 3.7 billion EUR, and the read says most of that increase appears to come from AI-related capacity spending. Beyond 2027, more deposition steps at each new node and continued HBM investment could keep sales growing, so the read estimates AI could lift sales by half or more over two to three years. ASM is the leading supplier of atomic layer deposition and strong in epitaxy, exactly the tools that gate-all-around nodes and advanced memory use more of, and it expects to hit its 2030 sales target three years early. Its exposure is cyclical and concentrated in a few leading-edge chipmakers, and it has no shown role in advanced packaging. Even so, quarterly growth has already swung from negative to over 40%, and AI could make its sales much larger than today, though the read's estimate stops short of doubling.

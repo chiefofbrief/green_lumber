@@ -1,0 +1,4 @@
+# BELFB: Bel Fuse Inc.
+
+Decision: yes
+Reason: The read estimates that sustained positions in AI server and rack power supplies could add $200 to $400 million to Bel's roughly $786 million of trailing sales, a 25% to 50% increase on its total. Against a company this small, that would change how fast it grows and make it much larger, and the read itself says AI could matter a lot relative to the base. The support is a 38% rise in the Industrial Technology and Data Solutions segment, a backlog up 92.8% in nine months that the company ties to Data Solutions customers wanting 2027 delivery, and existing power, protection and magnetics products sold into data center and networking equipment. The case is not multiplying, because no AI product or customer is named, Bel competes with larger power supply makers, and part of the backlog may be double ordering.

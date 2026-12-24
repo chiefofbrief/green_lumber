@@ -1,0 +1,4 @@
+# APP: AppLovin Corporation
+
+Decision: yes, multiplying
+Reason: AppLovin's AI is its business: substantially all of its $7.6B of sales runs through its Axon ad engine, which drove 75% and 70% growth in 2024 and 2025 without acquisitions. The read finds that meeting management's 30% long-term growth target would roughly double sales in under three years and nearly quadruple them in five, to around $25B to $30B, mostly from carrying Axon into web e-commerce, connected TV and AI-generated ads. Its 8.1% share of e-commerce advertisers' budgets, third behind Meta and Google, and about $4.9B of yearly free cash flow support that expansion. Execution against Meta and Google and the mid-2026 slowdown in model gains are real risks, but even a more cautious path would add several billion dollars, so AI could take its sales to more than double today's.

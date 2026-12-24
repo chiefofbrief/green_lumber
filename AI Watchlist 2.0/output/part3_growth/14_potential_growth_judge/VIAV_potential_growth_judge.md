@@ -1,0 +1,4 @@
+# VIAV: Viavi Solutions Inc.
+
+Decision: yes
+Reason: Viavi sells the lab, production and field test equipment that every new generation of AI networking hardware and every new data center fiber link needs, and AI is already the largest driver of its organic growth on trailing sales of about $1.7 billion. Its Network and Service Enablement segment rose 52% in fiscal 2026 and 74% in the latest quarter, with data center demand named first. The read says AI-related test could plausibly add several hundred million dollars over the next few years, lifting sales perhaps 30% to 60% above today, a substantial increase for a company that only recently passed its fiscal 2022 level. As a supplier to the hardware makers its gain is a fraction of theirs and test demand is cyclical, so the upside stops short of doubling.

@@ -1,0 +1,4 @@
+# NVTS: Navitas Semiconductor Corp
+
+Decision: yes, multiplying
+Reason: Against sales of only $40 million over the last four quarters, AI could plausibly lift Navitas to a few hundred million dollars a year if 800 V DC rack designs reach scale, many times today's level. The read supports this with Navitas being one of few companies with both GaN and SiC in house, a patent portfolio validated by its Infineon cross-license, an 800 V-to-12 V power board developed with NVIDIA for MGX, and a plan to cover the power path from solid-state transformers to voltage regulators beside the processor. Management expects AI infrastructure sales to triple in 2027, though from an undisclosed base. The outcome needs both 800 V adoption and share won against far larger rivals, and without them AI may add only tens of millions, but the small base means even modest success would multiply sales.

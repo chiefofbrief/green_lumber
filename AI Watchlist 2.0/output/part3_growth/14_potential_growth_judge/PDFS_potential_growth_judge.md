@@ -1,0 +1,4 @@
+# PDFS: PDF Solutions, Inc.
+
+Decision: yes
+Reason: Against sales of about $252 million, the read sees AI plausibly adding $100 million to $250 million of annual sales over several years, which it calls a large increase relative to today's base. That comes through two channels: more fabs and process ramps buying its yield analytics and inspection as AI chip capacity expands, and AI and agentic analysis sold on Exensio and Sapience, where its semantic data model and equipment connectivity give it hard-to-replicate access to manufacturing data. An addition of 40% to nearly 100% of today's sales would make the company much larger, even though the read frames it as sustaining growth near 20% rather than accelerating it. Its exposure to AI chips is diluted, three customers were 53% of 2025 revenue and the AI-ready platform is still being rebuilt, so the read treats anything beyond that, such as becoming the standard data layer for the industry, as unproven.

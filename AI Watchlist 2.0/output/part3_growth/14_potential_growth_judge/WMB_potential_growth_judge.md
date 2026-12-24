@@ -1,0 +1,4 @@
+# WMB: The Williams Companies, Inc.
+
+Decision: no
+Reason: Williams has gone beyond carrying gas to building behind-the-meter power plants for hyperscalers, with about 4.4 GW announced under fixed-price contracts of 10 to 12.5 years, including a Meta data center in Ohio and the 2.5 GW Project Argo, and Socrates South already in service. The read estimates that once all these projects run they could produce roughly $2 billion to $3 billion of annual revenue, about 15% to 25% of today's $12.50 billion in sales, with more from added gas throughput on Transco that cannot be measured. That is a substantial, contracted addition and one of the company's main growth programs, but not a drastic increase in its total sales. Further hyperscaler projects could raise the total because the model is repeatable, though negative free cash flow, rising net debt and turbine lead times limit how fast it can scale.

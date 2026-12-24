@@ -1,0 +1,4 @@
+# VEEV: Veeva Systems Inc.
+
+Decision: no
+Reason: The read estimates that agents adopted widely across Veeva's installed base could add several hundred million dollars a year by the end of the decade, about 10% to 15% of sales of roughly $3.6 billion, with data products possibly adding somewhat more. Veeva is well placed to capture this, since its agents act on regulated life-sciences work and data that already run inside Vault and Vault CRM, and seven-figure Falcon AI deals are in its pipeline. But the gain would come on top of a steady high-teens grower in a single, cautious industry, and relies on third-party models and on agents becoming a separately priced line rather than features protecting subscriptions. That is a meaningful lift, not a change in how fast Veeva's sales grow or one that makes them much larger than they are today.

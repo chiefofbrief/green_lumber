@@ -1,0 +1,4 @@
+# CORZ: Core Scientific, Inc.
+
+Decision: yes, multiplying
+Reason: AI is already transforming Core Scientific's sales: colocation for AI rose from $15M to $215M of quarterly sales in a year, and the September quarter ran at $931M a year against trailing sales of $592M. The read estimates that as contracted CoreWeave capacity is delivered and AMD's 1,120 MW comes online, sales could rise to several times today's level, since leases are priced on electrical capacity and the AMD contract alone exceeds the company's entire 920 MW of leasable capacity at the end of 2025. That rests on scarce powered sites with secured grid connections left over from bitcoin mining, which let it deliver capacity faster than greenfield developers. How much is realized depends on financing about $4.4B of building, on a heavily indebted main tenant and on local permitting, but the contracted capacity supports sales well beyond double today's.

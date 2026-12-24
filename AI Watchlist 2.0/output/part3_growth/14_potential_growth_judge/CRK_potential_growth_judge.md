@@ -1,0 +1,4 @@
+# CRK: Comstock Resources, Inc.
+
+Decision: yes
+Reason: Comstock is partnering with NextEra to supply gas for new power generation in its Western Haynesville area to support hyperscaler data centers, starting at 2 GW and possibly expanding to 8 GW. The read estimates the first 2 GW would bring in roughly $330 million to $440 million a year, about 18% to 24% of today's $1.82 billion in sales, and the full 8 GW roughly four times that, close to Comstock's entire sales today. Its large, largely undeveloped acreage next to the planned plants avoids the last-mile constraint, and its long Haynesville drilling record fits the work, so the expansion is a credible route to making the company much larger. It falls short of a likely doubling because nothing is contracted yet, the first phase is unlikely before about 2029 and the expansion would come in the 2030s, and negative free cash flow and net debt above a year's sales make funding years of drilling the main risk.

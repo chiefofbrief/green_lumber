@@ -1,0 +1,4 @@
+# KVYO: Klaviyo, Inc.
+
+Decision: no
+Reason: Against sales of about $1.5B, the read sees AI adding a few points a year to growth, perhaps a few hundred million dollars over several years, mainly helping sustain growth in the 20s as the pool of new small retailers matures. Klaviyo holds first-party consumer data for over 211,000 brands and already sells Marketing Agent, Customer Agent and Composer, so agents could raise the volume of campaigns and conversations through its platform. But pricing still rests on profile counts, it has not shown agents can become a separately billed business rather than retention features, and e-commerce platforms and larger CRM vendors embed competing AI. The read judges a drastic increase less likely, so AI adds to sales without changing their size or trajectory drastically.

@@ -1,0 +1,4 @@
+# RRC: Range Resources Corporation
+
+Decision: no
+Reason: Range is a large, low-cost Marcellus producer with no data center customers, supply agreements or AI plans in the read, so it would gain from AI only through gas prices and volumes in its existing sales. Against $3.50 billion in sales, the read estimates each sustained dollar per Mcf on its gas would add about $500 million a year, roughly a seventh of sales, and a narrower Appalachian discount or longer supply contracts would add modestly more. The read concludes AI could lift sales by a moderate share over several years without transforming the business, and the effect would be hard to separate from a commodity cycle that halved its sales in 2023. The pending EQT acquisition means any larger AI-linked supply business would likely show in EQT's results rather than Range's.

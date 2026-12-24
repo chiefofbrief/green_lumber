@@ -1,0 +1,4 @@
+# AMD: Advanced Micro Devices, Inc.
+
+Decision: yes, multiplying
+Reason: AMD's sales are about $45 billion, and management expects more than 80% growth in 2027, which implies more than $94 billion, roughly double today, with almost all of the increase from AI accelerators and server CPUs. The read says AI could take sales well above $100 billion within a few years if AMD holds or grows its accelerator share and agents keep lifting CPU demand. It is the second GPU supplier, with OpenAI committed to deploy 6 gigawatts of its GPUs and large deals reported with Meta and Anthropic, and a leading server CPU maker gaining share. Data center revenue already rose 97% in the September 2026 quarter. The risks are ROCm's software gap, wafer and HBM supply and its financial support of customers, but AI could take its sales to more than double what they are today.

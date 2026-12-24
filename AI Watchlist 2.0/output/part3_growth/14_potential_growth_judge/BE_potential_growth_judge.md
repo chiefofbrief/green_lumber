@@ -1,0 +1,4 @@
+# BE: Bloom Energy Corporation
+
+Decision: yes, multiplying
+Reason: Bloom's gas-fired fuel cells can be installed in about 90 days and follow spiky AI loads, making it one of the most direct beneficiaries of data centers generating their own power while grid connections and turbines lag, and its trailing sales were $3.83 billion. Its backlog is reported above $20 billion, more than five times trailing sales, with gigawatt-scale deals from Oracle, NTT, Google, AEP and SpaceX. The read says AI could plausibly lift annual sales to several times today's level over the next few years if factory capacity of 2 GW, and later up to 5 GW, is filled. Firm obligations in the filings are only $661 million and some of the largest commitments are nonbinding or depend on financing, so the range is wide, but the upside is a multiple of today's sales.
