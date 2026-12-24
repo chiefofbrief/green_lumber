@@ -655,28 +655,28 @@ In `output/part3_growth/14_current_growth_judge/` and `output/part3_growth/14_po
 
 The model's reply gives the batch number out of the total, the number judged, how many got each answer, and the next batch.
 
-### Step 16: High growth potential AI companies
+### Step 15: High growth AI companies
 
 #### What it's for
-Checks every potential growth judgment and writes the high growth potential AI companies: the kept list, which is the next tier.
+Checks every judgment from both growth judges and writes the high growth AI companies: every confirmed AI company that either judge said yes to, with both judges' answers.
 
 #### How to run
 ```bash
-python3 "AI Watchlist 2.0/high_growth_potential_ai_companies.py"
+python3 "AI Watchlist 2.0/high_growth_ai_companies.py"
 ```
-- Run it once every batch in `potential_growth_judge_batches.md` is marked done. It reads `confirmed_ai_companies.csv` and the judge files.
+- Run it once every batch in `current_growth_judge_batches.md` and `potential_growth_judge_batches.md` is marked done. It reads `confirmed_ai_companies.csv` and both sets of judge files.
 
 #### What it does
-1. Checks every company's judge file (see Checks).
-2. Writes the kept companies, with the columns of `confirmed_ai_companies.csv`.
-3. Writes every judgment into one file, for reference.
+1. Checks every company's two judge files (see Checks).
+2. Writes the kept companies: those with an answer other than `no` from either judge, with both answers.
+3. Writes every judgment of each kind into one file, for reference.
 
 #### Checks
-It stops, listing every problem, and writes nothing if any company's judge file:
+It stops, listing every problem, and writes nothing if either of a company's judge files:
 - is missing;
 - doesn't start with `# SYMBOL:`;
 - has a Decision or Reason line missing or empty;
-- has a Decision other than keep or drop.
+- has a Decision other than `yes`, `yes, multiplying` or `no`.
 
 #### API calls
 None.
@@ -687,7 +687,9 @@ None.
 - A reason written on the line below `Reason:` rather than on the same line is reported as empty, and the run stops.
 
 #### Output
-- `high_growth_potential_ai_companies.csv`, at the top of `output/`: one row per kept company, with the columns of `confirmed_ai_companies.csv`: `symbol`, `company_name`, `industry`, `description`, `subsectors`.
-- `potential_growth_judged_all.md`, in `output/part3_growth/16_high_growth_potential_ai_companies/`: every company's judge file (heading, Decision, Reason), in industry order. For reference only.
+- `high_growth_ai_companies.csv`, at the top of `output/`: one row per kept company, in industry order, with these columns:
+  - `symbol`, `company_name`, `industry`, `description`, `subsectors`: from `confirmed_ai_companies.csv`;
+  - `current_growth` and `potential_growth`: each judge's answer.
+- `current_growth_judged_all.md` and `potential_growth_judged_all.md`, in `output/part3_growth/15_high_growth_ai_companies/`: every company's judge file for each judge (heading, Decision, Reason), in industry order. For reference only.
 
-It prints the number judged, kept and dropped.
+It prints the number judged, the number kept and how many of those were kept on both lenses, and for each judge, how many got each answer.
