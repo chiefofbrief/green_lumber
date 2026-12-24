@@ -1,0 +1,4 @@
+# PWR: Quanta Services, Inc.
+
+Decision: yes
+Reason: Against trailing sales of 37.29 billion dollars, the read estimates AI-related demand, through direct data center work and utility spending driven by data center load, could plausibly add 10 to 20 billion dollars of annual sales over several years, roughly 25% to 55% above today's level. Quanta sells developers a turnkey package from generation and high-voltage interconnection to inside-the-building electrical systems, makes scarce transformers, and has the largest specialized electrical workforce, with addressable work of 7 to 10 million dollars per megawatt. Quarterly growth already rose from 17.5% to 57.4% over four quarters, and backlog reached 63.7 billion. That is a drastic change in Quanta's growth and size, but the read's range stops well short of doubling, and skilled labor limits how fast it can grow.

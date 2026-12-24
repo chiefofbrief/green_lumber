@@ -1,0 +1,4 @@
+# NOW: ServiceNow, Inc.
+
+Decision: no
+Reason: Against trailing sales of 15.4 billion dollars, the read estimates AI could plausibly reach a quarter to a third of sales over several years, adding perhaps 4 to 6 billion dollars a year, with AI annual contract value already at about 1.7 billion. That is a gross figure: some AI spending replaces spending that would have happened anyway, and every agent that replaces a seat can reduce seat revenue, so the read says the net gain is smaller. ServiceNow is among the best placed software companies, as a system where work runs and a seller of agent governance, but AI has so far sustained rather than raised its growth rate near 20% to 24%. Net of these offsets, AI adds meaningfully to its sales without drastically changing how fast they grow, unless the read's upside case of consumption-priced agents doing staff work comes through.

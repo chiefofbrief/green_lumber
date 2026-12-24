@@ -1,0 +1,4 @@
+# U: Unity Software Inc.
+
+Decision: yes
+Reason: Against sales of about 2.18 billion dollars a year, the read estimates that Vector-driven advertising could add several hundred million to over a billion dollars of annual sales, which it calls a large increase against today's base. The support is already in the numbers: Vector, trained on Unity's ad-network data, turned Grow from shrinking to growing 44%, lifted company growth from negative to 32%, and Grow is now about 73% of sales, with gains in targeting flowing fairly directly into revenue. The creation side would add less, likely tens to low hundreds of millions, with Spark and AI engine tools still unproven. That is a drastic change in Unity's growth and size, but the read's range stops short of doubling sales, and it depends on keeping pace with AppLovin.

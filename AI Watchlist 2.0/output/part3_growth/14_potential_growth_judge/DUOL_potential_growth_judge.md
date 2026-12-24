@@ -1,0 +1,4 @@
+# DUOL: Duolingo, Inc.
+
+Decision: no
+Reason: Against sales of 1.18 billion dollars, the read estimates AI tutoring that converted more of its 65 million daily users or moved subscribers up to Max could plausibly add a few hundred million dollars a year over several years, which it calls meaningful but not drastic. Duolingo has a large learning dataset, strong engagement and cheaper open-weight models that make features like Video Call affordable at scale, and new subjects add a smaller increment. Against that, general AI assistants could hold down willingness to pay for language learning, so the read sees the net effect possibly close to zero. A drastic increase would require AI to turn Duolingo into a widely paid tutor, which the read finds no evidence for in what AI could do for its sales.

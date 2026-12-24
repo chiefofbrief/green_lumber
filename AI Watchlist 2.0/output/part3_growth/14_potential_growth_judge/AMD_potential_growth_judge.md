@@ -1,0 +1,4 @@
+# AMD: Advanced Micro Devices, Inc.
+
+Decision: yes, extreme
+Reason: Against trailing sales of about 45 billion dollars, management expects more than 80% growth in 2027, implying over 94 billion, roughly double today's level, and the read sees sales potentially reaching well above 100 billion within a few years, with almost all of the increase from AI accelerators and server CPUs. The support is substantial: OpenAI's commitment to deploy 6 gigawatts of AMD GPUs with 22 billion dollars of purchase commitments for 2027, reported deals with Meta and Anthropic, data center revenue up 97% in the September 2026 quarter, and its position as a leading server CPU maker as agents lift CPU demand. The risks are ROCm's maturity, supply of wafers and HBM, and the financing it extends to customers, but the read's path takes sales to more than double today's.

@@ -1,0 +1,4 @@
+# APP: AppLovin Corporation
+
+Decision: yes, extreme
+Reason: Against trailing sales of about 7.6 billion dollars, the read notes that management's 30% long-term growth target would roughly double sales in under three years and take them to around 25 to 30 billion in five, with AI as the reason since Axon's predictions are what win advertiser budgets. The support is strong: Axon already drives substantially all revenue and grew sales 75% in 2024 and 70% in 2025 without acquisitions, and early e-commerce traction puts AppLovin third behind Meta and Google in advertisers' budgets. Expanding into e-commerce, connected TV, social and AI-generated ads opens markets many times its current one. Execution is not guaranteed, given the mid-2026 slowdown in model improvement and the strength of Meta and Google, but even the read's cautious case of growth in the 20s would add several billion dollars, and the trajectory points well past double today's sales.

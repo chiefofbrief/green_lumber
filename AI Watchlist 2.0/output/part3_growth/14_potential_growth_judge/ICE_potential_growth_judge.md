@@ -1,0 +1,4 @@
+# ICE: Intercontinental Exchange, Inc.
+
+Decision: no
+Reason: Against sales of about 13 to 14 billion dollars, the read estimates that lifting data services and mortgage technology, about 36% of revenue together, from mid-single-digit growth to around 10% would add a few hundred million dollars a year, or one to two points of group growth. ICE holds proprietary fixed income, exchange and mortgage data and owns software that runs much of the US mortgage workflow, so it could gain from AI-driven data demand and mortgage automation. But exchanges, about two thirds of revenue, depend on trading volume that AI barely touches, and the 10-K warns AI could commoditize some data pricing products. A larger result would need AI to transform mortgage processing enough that lenders pay much more per loan, which the read finds possible but not shown, so AI adds moderately rather than drastically.

@@ -1,0 +1,4 @@
+# CAT: Caterpillar Inc.
+
+Decision: no
+Reason: Against trailing sales of 77.8 billion dollars, the read estimates AI could plausibly add 10% to 15% to Caterpillar's sales over several years, with data center demand keeping power generation, about 13 billion dollars a year, growing 20% to 30% annually and adding perhaps ten billion or more by the end of the decade. Caterpillar is among the best placed suppliers of on-site gas engines, turbines and backup generators, with power generation sales up 30% and a record 78 billion dollar backlog extending into 2030. But construction and mining equipment, most of the company, are driven by other cycles, so the gain is large in absolute terms yet a fraction of the whole. AI adds meaningfully to Caterpillar's sales but does not drastically increase them.
