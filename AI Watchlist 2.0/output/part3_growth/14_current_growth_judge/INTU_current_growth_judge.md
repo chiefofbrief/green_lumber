@@ -1,0 +1,4 @@
+# INTU: Intuit Inc.
+
+Decision: no
+Reason: Intuit's sales are growing about 12% to 13%, close to its usual pace and down from 15% to 20% a year ago, and management lowered its FY Jul 2027 revenue guidance, so the near term points to slower rather than faster growth. AI probably supports part of the growth through QuickBooks agents and higher-priced plans, but online accounting growth was nearly unchanged after agents were scaled, so AI has not lifted growth to a new level and its share is unquantified. AI is also taking growth away, with Credit Karma slowing from 20% to 9% partly because of AI chatbots, and do-it-yourself tax faces new AI tools. The QuickBooks business is durable and funding is strong, but AI is not a main reason for substantial growth here, and its net effect is not yet accelerating sales.

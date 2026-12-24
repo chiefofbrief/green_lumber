@@ -1,0 +1,4 @@
+# NOW: ServiceNow, Inc.
+
+Decision: no
+Reason: ServiceNow's sales are growing a steady 20% to 22%, but acquisitions such as Armis, Moveworks and Veza now supply a few points of that, leaving organic growth probably in the high teens and slower than a year earlier, and current obligations growing 20% point to slightly slower growth ahead. AI is a meaningful and rising part of the business, with a reported 1.7B AI annual contract value target, but it is contract value rather than revenue, partly replaces spending that would have happened anyway, and total growth has not risen as AI products spread, so AI appears to be sustaining growth more than driving it. The contract base makes near-term growth dependable, but recent growth has leaned on debt-funded deals, margins are falling and seat-based pricing faces pressure from AI-native vendors. AI is therefore not yet clearly a main reason for substantial growth.

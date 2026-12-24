@@ -1,0 +1,4 @@
+# META: Meta Platforms, Inc.
+
+Decision: yes
+Reason: Meta's sales are growing about 26% to 28% a year on 241.61B, easing from a +33.1% peak in March 2026 but still above any full year since 2021, and the latest quarters point to growth in the 20s in the near term. Almost all of the increase comes from advertising, where AI in content ranking, discovery and ad tools has lifted engagement and monetization, with most growth coming from higher revenue per user; AI explains a substantial part of the growth, though not all of it. The growth looks able to last given low customer concentration and heavy AI investment behind the ad engine, but free cash flow has collapsed, net cash has turned to net debt, commitments of 454.52B are almost twice sales, and advertising remains cyclical. These risks temper but do not undo a durable, AI-driven growth story, while sales are growing faster rather than multiplying.

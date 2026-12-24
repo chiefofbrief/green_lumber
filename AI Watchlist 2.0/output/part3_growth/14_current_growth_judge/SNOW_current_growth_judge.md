@@ -1,0 +1,4 @@
+# SNOW: Snowflake Inc.
+
+Decision: yes
+Reason: Snowflake's sales growth has risen for four straight quarters to 43.1% in October 2026, reversing a long slowdown, with net revenue retention up to 129% and customers using up commitments faster, which points to continued strong growth in the near term. AI appears to be the main reason for the acceleration, through direct use of Cortex AI, Snowflake Intelligence and agents and through the extra data storage and querying AI needs, with AI infrastructure costs rising sharply; a rough estimate puts AI at about a third of the latest quarter's added sales. The growth can probably last given broad customer spread, self-funding operations and raised supply commitments, though revenue follows usage that customers can cut quickly, contracted obligations are growing only half as fast as sales, and AI work carries lower margins. Sales are growing faster rather than multiplying.

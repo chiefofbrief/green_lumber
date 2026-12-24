@@ -1,0 +1,4 @@
+# BE: Bloom Energy Corporation
+
+Decision: yes, multiplying
+Reason: Bloom's sales more than doubled over the trailing year, up 110.6%, with 138.1% growth in the September 2026 quarter, against 10% to 23% a year before the AI projects arrived, and raised 2026 guidance, a reported backlog above 20B and a doubling of factory capacity point to continued rapid growth. AI appears to drive most of it, as Bloom supplies on-site fuel cell power to AI data centers that cannot wait for grid connections, and the named deals with Oracle, NTT, Google and AEP are nearly all for data centers. The growth can probably last near term given the backlog, rising customer deposits and turbine shortages that favor quick delivery. Risks are high, though: two customers supplied 69% of the latest quarter, some demand is supported by Bloom's own co-investments and warrants, hyperscaler financing and permits could delay projects, and funding relies partly on debt and dilution.
