@@ -1,0 +1,13 @@
+# Q: Qnity Electronics, Inc.
+
+## How much it reinvests, and whether its own cash pays for it
+
+Qnity's operations generate solid cash: TTM OCF was 1.14B on sales of 5.49B, an OCF margin of 20.7%, though down from 26.8% in FY2025. Capex of 361.00M, 6.6% of sales, leaves FCF of 777.00M (14.2%). Capex has risen from 200.00M in FY2024, and capex/D&A has climbed from 0.5x to 0.9x, so the company is moving from below replacement toward maintenance-level spending on its plants. D&A likely includes amortization of intangibles carried over from past acquisitions (an inference), which would hold the ratio down, and capex at 4% to 7% of sales fits a materials manufacturer that is investing steadily from its own cash. SBC is very small, 20.00M or 0.4% of sales in FY2025, leaving FCF minus SBC of 968.00M that year, so stock pay does not affect the picture; the TTM figure is n/a.
+
+## How dependable that cash is
+
+Only four fiscal years are available, consistent with the company's recent separation from DuPont (background knowledge). Over those years FCF was positive every time, at margins of 20.0%, 16.1%, 19.9% and 20.8%, including FY2023 when sales fell 15.1%, so the business has been self-funding through a downturn. The TTM margin of 14.2% is the lowest in the series, and quarters are uneven, from 35.3% in Dec 2025 to 1.0% in Mar 2026. Today's cash flow does not appear to rest on unusual margins: TTM gross margin of 45% is 3.2pp above the low of the four years covered, and annual margins have stayed between 42% and 46%, though the last two quarters, at 47% and 48%, are at the top of that range. Deferred revenue is small, 46.00M at most, and n/a recently, so prepayments are not a factor.
+
+## What fills the gap, and whether it could hold up in a downturn
+
+There is no ongoing gap: FCF has covered capital spending every year, and the share count is essentially flat, up 0.3%. No acquisitions appear. Debt, however, is new and large. Total debt rose from 191.00M at FY2024 to 4.98B at FY2025, around the separation, with no matching acquisition, which suggests borrowing tied to the spin-off (background knowledge). The quarterly debt figures are unreliable: 4.03B in Mar 2025, then 187.00M in Jun 2025, is not plausible, and the fall from 4.98B to 4.02B in the Mar 2026 quarter, when cash fell only 58.00M and FCF was 13.00M, is not explained by the figures. On the latest figures, Debt/OCF is 3.5 years, at the strong end of moderate, and net debt is 2.90B after cash of 1.12B. With positive FCF of 777.00M a year, the debt is serviceable, but in a downturn it would take several years of cash flow to repay.

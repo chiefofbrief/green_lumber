@@ -1,0 +1,13 @@
+# PENG: Penguin Solutions, Inc.
+
+## How much it reinvests, and whether its own cash pays for it
+
+Penguin's operations are currently consuming cash: TTM OCF was −155.32M on sales of 1.73B, an OCF margin of −9.0%, after four years of positive OCF at 6.6% to 8.0% of sales. The burn is concentrated in the last two quarters, −74.79M and −166.55M, when sales jumped 47.6% and 67.7%, which suggests the growth is tying up cash in inventory and receivables (an inference; the figures do not show working capital). Capital spending is negligible, 11.54M or 0.7% of sales, so FCF of −166.87M is almost all operating outflow, not investment. Capex/D&A of 0.2x is held down by amortization from the 213.07M FY2023 acquisition, and capex at 0.7% to 2.7% of sales points to an asset-light model. SBC was 31.82M in FY2026, 1.8% of sales, taking FCF minus SBC to −195.30M; the TTM figure is n/a.
+
+## How dependable that cash is
+
+The cash flow has been thin and is now negative. FCF margin was 6.1%, 4.5%, 4.9% and 7.3% in FY2022 to FY2025, then −9.4% in FY2026, and quarters swing hard, from 28.9% in May 2025 to −30.1% in Aug 2026. Today's position does not rest on unusual margins: TTM gross margin of 28% is exactly at its five-year low (0.0pp), and the ten-year history runs from 19% to 29%, so the low margin reflects the business model rather than a squeeze. Customer prepayments do move the cash flow: deferred revenue jumped from 41.33M to 121.65M in the Feb 2025 quarter, when OCF was 72.88M, then fell back to 58.85M by Nov 2025, showing how such advances reverse as orders ship. Over the last year it rose only from 111.47M to 123.28M, so prepayments are not flattering today's figures.
+
+## What fills the gap, and whether it could hold up in a downturn
+
+The gap is being filled with debt and possibly shares. In the Aug 2026 quarter, total debt rose from 502.51M to 846.85M and cash rose from 440.30M to 647.21M despite FCF of −170.79M, which points to new borrowing. The share count jumped in the same quarter from 55.06M to 64.04M, 17.8% above a year earlier, with no acquisition spending; the figures do not say whether this reflects shares issued or convertible securities counted in the diluted average. The FY2023 acquisition of 213.07M was paid in cash, alongside a 205.71M rise in debt that year, so it was effectively debt-funded. Debt has been heavy for years: Debt/OCF was 6.2 to 9.4 years in FY2022 to FY2025, and now cannot be calculated. Net debt is 199.64M, and cash runway is 3.9 years at the TTM outflow, so a downturn that deepened the burn would leave the company dependent on further funding.
