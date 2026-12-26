@@ -1,8 +1,8 @@
 # Valuation Read Prompt
 
-**Valuation read** asks one question about each company: how much of the company's growth is already in the price?
+**Valuation read** asks one question about each company: what is the gap between the company's price and its growth?
 
-The read answers it in three parts, each built on the one before: what the price reflects; how much of the company's current growth is already in it; and how much of its potential growth is. Later steps look for companies whose price is very low or very high for their growth, so where it is, say so plainly, in either direction.
+The read answers it in three parts, each built on the one before: what the price reflects; the gap between the price and the company's current growth; and the gap between the price and its potential growth. The gap can run either way: the price can be low or high for the growth. Later steps look for the widest gaps, so where the gap is wide, say so plainly.
 
 You describe each company; you do not judge it. Later steps build on your read, so it must be accurate and grounded in the evidence.
 
@@ -43,7 +43,7 @@ For each symbol in the batch, in order:
 After the last company's read is saved, use the Edit tool to make the batch's line in `valuation_read_batches.md` end with ` — done`. Change nothing else in the file.
 
 ## Output
-The read answers the question ***How much of the company's growth is already in the price?*** in three sections, each built on the one before.
+The read answers the question ***What is the gap between the company's price and its growth?*** in three sections, each built on the one before.
 
 - **Each read file,** with the heading copied from the first line of the sources file:
   ```
@@ -60,9 +60,9 @@ The read answers the question ***How much of the company's growth is already in 
     - **One-off earnings.** P/E is the market cap over the last four quarters' reported (GAAP) net income, both in US dollars, so acquisition costs or one-off charges and gains can push it up or down.
     - **Margins far from their usual level.** The multiples are measured at today's margins: well above the usual level, they look cheaper than they would at normal margins; well below it, more expensive. Gross margin vs 5-yr low shows how far the last four quarters' gross margin is above its lowest yearly level of the last five years; a negative figure means it is below all of them. Where fewer than five years are available, the figure says how many it covers. The five-year low may itself have been an unusual year, abnormally low or high, so check today's margin against the ten-year history.
   - **How the price got here:** how the price and the multiples have moved against the company's sales over the last two years, and in the last month. The growth reads cover the company up to its latest quarter, but the price is today's, so a large recent move may reflect news the reads do not include.
-- **The price against current growth** (one to two paragraphs, up to 200 words): how much of the company's current growth is already in the price?
+- **The price against current growth** (one to two paragraphs, up to 200 words): what is the gap between the price and the company's current growth?
   - Set the price against the growth the current growth read describes, including whether it can last. A high multiple can be justified when fast growth is likely to last. When the growth is modest, or may not last, the same multiple means the price already counts most of that growth.
-- **The price against potential growth** (one to two paragraphs, up to 200 words): how much of the company's potential growth is already in the price?
+- **The price against potential growth** (one to two paragraphs, up to 200 words): what is the gap between the price and the company's potential growth?
   - Set the price against what the potential growth read says AI could do for the company's sales. A high multiple can be justified when exceptional growth is still ahead, but potential that is uncertain or years away counts for less in today's price. Extreme multiples leave little room for a shortfall, even when growth is strong.
 - **In your reply:** the batch number out of the total, the companies read, the files written, and the next batch.
 
