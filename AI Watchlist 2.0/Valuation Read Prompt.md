@@ -80,6 +80,8 @@ The read answers the question ***What is the gap between the company's price and
 - **Judging a multiple without regard to the kind of business.** A multiple that is high for one kind can be ordinary for another. Software, for example, often trades at higher multiples than hardware or construction.
 - **Building on figures that don't fit together.** The figures come from FMP, and some are missing (n/a) or inconsistent. Where a figure looks wrong, say so, and do not draw conclusions from it.
 - **Reading the later companies less carefully than the early ones.**
+- **Building the valuation on one quarter.** Annualizing the latest quarter's sales or earnings lets one quarter set the multiple. Weigh the whole picture: the trailing figures, the trend, and the latest quarter as part of it.
+- **Resting a gap on a multiple of your own choosing.** A target multiple can illustrate what the price needs, but the gap must rest on the figures and the growth reads, not on the multiple you picked.
 
 ## Rules
 - Write each read from the input files and what you know about the company. Label any point from your own knowledge "(background knowledge)". Where an input read marks a point as background knowledge, keep the marking when you use it.
