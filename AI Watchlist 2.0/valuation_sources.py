@@ -12,7 +12,7 @@ Usage (from the repository root):
 Writes to part4_financial_status_valuation/18_valuation_sources/ in the output folder: {SYMBOL}_valuation_sources.md,
 with a header (currency, latest period, price date, notes), a legend, then Quick reference, Price and the business,
 and Gross margin, last ten fiscal years.
-Figures come from FMP's income statements and balance sheets, its daily closing prices and its daily market caps.
+Figures come from FMP's income statements and balance sheets, its daily closing prices and its current quote.
 Prices and market caps are in US dollars. Sales, net income, debt and cash in another currency are converted at
 today's exchange rate for the multiples.
 A company whose latest two periods are more than 120 days apart reports half-yearly: its periods are half-years.
@@ -59,7 +59,7 @@ LEGEND = """## Legend
 - **Sales growth, 1 yr:** (the quarter's sales ÷ the same quarter's sales a year earlier − 1) × 100.
 - **Gross margin:** gross profit ÷ sales × 100
 - **Net income:** reported (GAAP) net income for the quarter. It includes one-off gains and charges.
-- **Market cap:** share price × shares, from FMP, at the period's end.
+- **Market cap:** share price × shares. For a period, its share price × its diluted weighted-average shares; for Today, today's price × FMP's current share count. A weighted average lags a large share issue during the period, so that period's market cap can be too low.
 - **Enterprise value (EV):** market cap + total debt − cash and short-term investments. Total debt includes lease liabilities. The debt and cash are from the period's balance sheet.
 - **EV/sales (TTM):** EV ÷ TTM sales.
 - **P/E (TTM):** market cap ÷ TTM net income. Shown as n/a (loss) where TTM net income is zero or negative.
@@ -211,8 +211,8 @@ class Daily:
 class Company:
     """A company's statements, prices and market caps, with its periods worked out."""
 
-    def __init__(self, inc_q, inc_a, bal_q, prices, caps, fx, n):
-        self.inc_q, self.inc_a, self.prices, self.caps, self.fx, self.n = inc_q, inc_a, prices, caps, fx, n
+    def __init__(self, inc_q, inc_a, bal_q, prices, shares_now, fx, n):
+        self.inc_q, self.inc_a, self.prices, self.shares_now, self.fx, self.n = inc_q, inc_a, prices, shares_now, fx, n
         self.bal = {r["date"][:10]: r for r in bal_q}
         self.shown = list(range(min(QUARTERS_SHOWN, len(inc_q))))[::-1]   # indexes of the quarters shown, oldest first
 
@@ -246,6 +246,15 @@ class Company:
         pe = cap / (income * self.fx) if income is not None and income > 0 else "loss" if income is not None else None
         return ev_sales, pe
 
+    def cap(self, i, price):
+        """Market cap in US dollars: price × inc_q[i]'s diluted weighted-average shares."""
+        shares = reported(num(self.inc_q[i].get("weightedAverageShsOutDil")))
+        return None if price is None or shares is None else price * shares
+
+    def today_cap(self):
+        """Today's closing price × FMP's current share count (quote market cap ÷ quote price)."""
+        return None if self.shares_now is None else self.prices.latest()[1] * self.shares_now
+
     def margin(self, row):
         return share(num(row.get("grossProfit")), num(row.get("revenue")))
 
@@ -273,7 +282,7 @@ def quick_section(c):
     month_ago = c.prices.on(today - timedelta(days=30))
     year_ago = c.prices.on(today - timedelta(days=365))
     high = c.prices.high(today - timedelta(days=365), today)
-    ev_sales, pe = c.multiples(c.caps.latest()[1], 0)
+    ev_sales, pe = c.multiples(c.today_cap(), 0)
     shares_now = reported(num(c.inc_q[0].get("weightedAverageShsOutDil")))
     shares_then = reported(num(c.inc_q[c.n].get("weightedAverageShsOutDil"))) if c.shift(0, c.n) else None
     vs_high = growth(today_price, high)
@@ -292,7 +301,7 @@ def business_section(c):
         r = c.inc_q[i]
         end = date.fromisoformat(r["date"][:10])
         price, before = c.prices.on(end), c.prices.on(end - timedelta(days=365))
-        ev_sales, pe = c.multiples(c.caps.on(end), i)
+        ev_sales, pe = c.multiples(c.cap(i, price), i)
         rev = num(r.get("revenue"))
         prior = num(c.inc_q[i + c.n].get("revenue")) if c.shift(i, c.n) else None
         cells = [price_fmt(price), pct(growth(price, before)), amount(rev), pct(growth(rev, prior)),
@@ -301,7 +310,7 @@ def business_section(c):
             row.append(cell)
     today_day, today_price = c.prices.latest()
     today = date.fromisoformat(today_day)
-    ev_sales, pe = c.multiples(c.caps.latest()[1], 0)
+    ev_sales, pe = c.multiples(c.today_cap(), 0)
     today_cells = [price_fmt(today_price), pct(growth(today_price, c.prices.on(today - timedelta(days=365)))),
                    "", "", "", "", times(ev_sales), pe_fmt(pe)]
     for row, cell in zip(rows, today_cells):
@@ -331,9 +340,12 @@ def build(symbol, name):
     bal_q = rows_of(get("balance-sheet-statement", symbol, period="quarter", limit=QUARTERS_SHOWN))
     start = (date.today() - timedelta(days=PRICE_DAYS)).isoformat()
     prices = Daily(get("historical-price-eod/light", symbol, **{"from": start}) or [], "price")
-    caps = Daily(get("historical-market-capitalization", symbol, **{"from": start}, limit=5000) or [], "marketCap")
-    if not prices.points or not caps.points:
-        return None, "no price or market cap history"
+    if not prices.points:
+        return None, "no price history"
+    quote = get("quote", symbol)
+    q = quote[0] if isinstance(quote, list) and quote else {}
+    cap, quote_price = num(q.get("marketCap")), num(q.get("price"))
+    shares_now = cap / quote_price if cap and quote_price else None
     currency = inc_q[0].get("reportedCurrency") or ""
     fx = fx_rate(currency)
     gap = days(inc_q[0], inc_q[1])
@@ -348,7 +360,7 @@ def build(symbol, name):
     if currency and currency != "USD":
         notes.append(f"Sales and net income are in {currency}; prices, market cap and the multiples are in US dollars."
                      if fx else f"No exchange rate for {currency}: the multiples show n/a.")
-    c = Company(inc_q, inc_a, bal_q, prices, caps, fx, n)
+    c = Company(inc_q, inc_a, bal_q, prices, shares_now, fx, n)
     head = [f"# {symbol}" + (f": {name}" if name else ""), "",
             f"Currency: {currency or 'n/a'} · Latest {unit}: {month(inc_q[0]['date'])} · "
             f"Price as of {date.fromisoformat(prices.latest()[0]).strftime('%b %d, %Y')}"]
