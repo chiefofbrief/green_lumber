@@ -55,7 +55,7 @@ The read answers the question ***What is the gap between the company's price and
 
   ## The price against potential growth
   ```
-- **What the price reflects** (one to two paragraphs, up to 250 words): what are investors paying for the company today, and what does that price assume?
+- **What the price reflects** (one to two paragraphs, up to 300 words): what are investors paying for the company today, and what does that price assume?
   - **The multiples.** On their own, the multiples only describe the price; what matters is what the price is buying. EV/sales and P/E show how much investors pay for each dollar of sales and of earnings. EV/sales leads, because every company has it. P/E is n/a when net income is zero or negative, and can be very high when earnings are thin or a company has only just turned profitable, so use it alongside EV/sales where earnings are meaningful. Whether a multiple is high or low depends on the company's own history over the last two years and on what is usual for its kind of business.
   - **Whether the multiples mislead.** No single figure answers the question alone, and each one changes how the others should be read. Two things can make the multiples mislead:
     - **One-off earnings.** P/E is the market cap over the last four quarters' reported (GAAP) net income, so acquisition costs or one-off charges and gains can push it up or down.
@@ -68,13 +68,12 @@ The read answers the question ***What is the gap between the company's price and
   - **What the price assumes.** End by saying plainly what the price assumes about the company's growth, such as that recent growth will continue, speed up, or fade. The next two sections test that against the growth reads.
 - **The price against current growth** (one to two paragraphs, up to 200 words): what is the gap between what the price assumes and the company's current growth, based on `{SYMBOL}_current_growth_read.md`?
   - Take what the price assumes from the **What the price reflects** section, and set it against the growth the whole read describes.
-  - The gap can run either way: the price may assume more growth than the read supports, or the read may support far more growth than the price assumes.
-  - Where sales growth is speeding up, the TTM multiples may overstate how expensive the company is against the sales it is now making; where it is slowing, they may understate it.
-  - Say plainly which way the gap runs and how wide it is.
+  - Say plainly which way the gap runs, in one of three ways: the price assumes more growth than the read supports; the price roughly matches the growth the read supports; or the price assumes less growth than the read supports. Where there is a gap, say how wide it is.
+  - Where the price has moved a lot since the latest quarter ended, say that the read predates the move.
 - **The price against potential growth** (one to two paragraphs, up to 200 words): what is the gap between what the price assumes and the company's potential growth, based on `{SYMBOL}_potential_growth_read.md`?
   - Take what the price assumes from the **What the price reflects** section, and set it against the growth the whole read describes.
-  - The gap can run either way: the price may assume more growth than the read supports, or the read may support far more growth than the price assumes.
-  - Say plainly which way the gap runs and how wide it is.
+  - Say plainly which way the gap runs, in one of three ways: the price assumes more growth than the read supports; the price roughly matches the growth the read supports; or the price assumes less growth than the read supports. Where there is a gap, say how wide it is.
+  - Where the price has moved a lot since the latest quarter ended, say that the read predates the move.
 - **In your reply:** the batch number out of the total, the companies read, the files written, and the next batch.
 
 ## Common mistakes to avoid
