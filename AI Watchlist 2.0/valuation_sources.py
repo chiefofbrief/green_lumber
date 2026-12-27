@@ -59,7 +59,7 @@ LEGEND = """## Legend
 - **Sales growth, 1 yr:** (the quarter's sales ÷ the same quarter's sales a year earlier − 1) × 100.
 - **Gross margin:** gross profit ÷ sales × 100
 - **Net income:** reported (GAAP) net income for the quarter. It includes one-off gains and charges.
-- **Market cap:** share price × shares. For a period, its share price × its diluted weighted-average shares; for Today, today's price × FMP's current share count. A weighted average lags a large share issue during the period, so that period's market cap can be too low.
+- **Market cap:** share price × shares. For a period, its share price × the smaller of its basic and diluted weighted-average shares; for Today, today's price × FMP's current share count. A weighted average lags a large share issue during the period, so that period's market cap can be too low.
 - **Enterprise value (EV):** market cap + total debt − cash and short-term investments. Total debt includes lease liabilities. The debt and cash are from the period's balance sheet.
 - **EV/sales (TTM):** EV ÷ TTM sales.
 - **P/E (TTM):** market cap ÷ TTM net income. Shown as n/a (loss) where TTM net income is zero or negative.
@@ -183,7 +183,7 @@ def table(header, rows):
 # ---------------------------------------------------------------------------
 
 class Daily:
-    """A daily series (closing prices or market caps), looked up by date."""
+    """A daily series (closing prices), looked up by date."""
 
     def __init__(self, rows, key):
         self.points = sorted((r["date"][:10], num(r.get(key))) for r in rows if num(r.get(key)))
@@ -209,7 +209,7 @@ class Daily:
 
 
 class Company:
-    """A company's statements, prices and market caps, with its periods worked out."""
+    """A company's statements and prices, with its periods worked out."""
 
     def __init__(self, inc_q, inc_a, bal_q, prices, shares_now, fx, n):
         self.inc_q, self.inc_a, self.prices, self.shares_now, self.fx, self.n = inc_q, inc_a, prices, shares_now, fx, n
@@ -247,8 +247,10 @@ class Company:
         return ev_sales, pe
 
     def cap(self, i, price):
-        """Market cap in US dollars: price × inc_q[i]'s diluted weighted-average shares."""
-        shares = reported(num(self.inc_q[i].get("weightedAverageShsOutDil")))
+        """Market cap in US dollars: price × the smaller of inc_q[i]'s basic and diluted weighted-average shares.
+        Diluted can never be below basic, so a lower diluted figure means FMP's basic figure is wrong."""
+        shares = [reported(num(self.inc_q[i].get(k))) for k in ("weightedAverageShsOut", "weightedAverageShsOutDil")]
+        shares = min([s for s in shares if s], default=None)
         return None if price is None or shares is None else price * shares
 
     def today_cap(self):
