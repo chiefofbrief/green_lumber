@@ -1,4 +1,4 @@
-# ABNB
+# META: Meta Platforms, Inc.
 
 Currency: USD · Latest quarter: Sep 2026 · Price as of Dec 24, 2026
 
@@ -28,7 +28,7 @@ Currency: USD · Latest quarter: Sep 2026 · Price as of Dec 24, 2026
 
 | Price | 1-month change | 1-year change | vs 52-week high | EV/sales (TTM) | P/E (TTM) | Gross margin vs 5-yr low | Share change (1 yr) |
 |---|---|---|---|---|---|---|---|
-| 184.62 | +6.5% | +35.0% | −3.1% | 7.1x | 33.9x | +6.3pp | −3.9% |
+| 736.89 | +24.9% | +10.4% | −5.2% | 9.1x | 28.8x | +2.7pp | 0.0% |
 
 ## Price and the business
 
@@ -36,17 +36,17 @@ Quarterly figures. Sales, gross margin and net income are for each period; EV/sa
 
 |  | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 | Jun 2026 | Sep 2026 | Today |
 |---|---|---|---|---|---|---|---|---|---|
-| Share price | 131.41 | 119.46 | 132.34 | 121.42 | 135.72 | 126.28 | 143.10 | 160.65 | 184.62 |
-| Price change, 1 yr | −3.5% | −27.6% | −12.7% | −4.3% | +3.3% | +5.7% | +8.1% | +32.3% | +35.0% |
-| Sales | 2.48B | 2.27B | 3.10B | 4.09B | 2.78B | 2.68B | 3.61B | 4.87B |  |
-| Sales growth, 1 yr | +11.8% | +6.1% | +12.7% | +9.7% | +12.0% | +17.9% | +16.5% | +18.9% |  |
-| Gross margin | 83% | 78% | 82% | 87% | 71% | 66% | 82% | 87% |  |
-| Net income | 461.00M | 154.00M | 642.00M | 1.37B | 341.00M | 160.00M | 816.00M | 1.89B |  |
-| EV/sales (TTM) | 6.6x | 5.7x | 6.3x | 5.4x | 5.9x | 5.2x | 5.8x | 6.1x | 7.1x |
-| P/E (TTM) | 30.8x | 28.9x | 31.3x | 28.3x | 32.3x | 30.0x | 31.8x | 29.7x | 33.9x |
+| Share price | 585.51 | 576.36 | 738.09 | 734.38 | 660.09 | 572.13 | 563.29 | 725.18 | 736.89 |
+| Price change, 1 yr | +65.4% | +18.7% | +46.4% | +28.3% | +12.7% | −0.7% | −23.7% | −1.3% | +10.4% |
+| Sales | 48.38B | 42.31B | 47.52B | 51.24B | 59.89B | 56.31B | 60.80B | 64.60B |  |
+| Sales growth, 1 yr | +20.6% | +16.1% | +21.6% | +26.2% | +23.8% | +33.1% | +28.0% | +26.1% |  |
+| Gross margin | 82% | 82% | 82% | 82% | 82% | 82% | 81% | 79% |  |
+| Net income | 20.84B | 16.64B | 18.34B | 2.71B | 22.77B | 26.77B | 15.85B | 9.86B |  |
+| EV/sales (TTM) | 8.8x | 8.4x | 10.4x | 9.8x | 8.3x | 6.8x | 6.4x | 7.8x | 9.1x |
+| P/E (TTM) | 23.7x | 21.8x | 26.0x | 31.6x | 27.7x | 20.5x | 21.0x | 24.5x | 28.8x |
 
 ## Gross margin, last ten fiscal years
 
-|  | FY Dec 2017 | FY Dec 2018 | FY Dec 2019 | FY Dec 2020 | FY Dec 2021 | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Gross margin | 75% | 76% | 75% | 74% | 81% | 82% | 83% | 83% | 72% | 78% |
+|  | FY Dec 2016 | FY Dec 2017 | FY Dec 2018 | FY Dec 2019 | FY Dec 2020 | FY Dec 2021 | FY Dec 2022 | FY Dec 2023 | FY Dec 2024 | FY Dec 2025 | TTM |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Gross margin | 86% | 87% | 83% | 82% | 81% | 81% | 78% | 81% | 82% | 82% | 81% |
