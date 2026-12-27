@@ -2,7 +2,7 @@
 
 **Valuation read** asks one question about each company: what is the gap between the company's price and its growth?
 
-The read answers it in three parts, each built on the one before: what the price reflects; the gap between the price and the company's current growth; and the gap between the price and its potential growth. The gap can run either way: the price can be low or high for the growth. Later steps look for the widest gaps, so where the gap is wide, say so plainly.
+The read answers it in three parts: what the price reflects; the gap between that and the company's current growth; and the gap between that and its potential growth. The gap can run either way: the price can be low or high for the growth. Later steps look for the widest gaps, so where the gap is wide, say so plainly.
 
 You describe each company; you do not judge it. Later steps build on your read, so it must be accurate and grounded in the evidence.
 
@@ -43,7 +43,7 @@ For each symbol in the batch, in order:
 After the last company's read is saved, use the Edit tool to make the batch's line in `valuation_read_batches.md` end with ` — done`. Change nothing else in the file.
 
 ## Output
-The read answers the question ***What is the gap between the company's price and its growth?*** in three sections, each built on the one before.
+The read answers the question ***What is the gap between the company's price and its growth?*** in three sections, the last two each built on the first.
 
 - **Each read file,** with the heading copied from the first line of the sources file:
   ```
@@ -55,20 +55,30 @@ The read answers the question ***What is the gap between the company's price and
 
   ## The price against potential growth
   ```
-- **What the price reflects** (one to two paragraphs, up to 200 words): what are the company's multiples today, and what has the price been reflecting?
-  - **The multiples.** EV/sales and P/E show how much investors pay for each dollar of sales and of earnings. EV/sales leads, because every company has it. P/E is n/a when net income is zero or negative, and can be very high when earnings are thin or a company has only just turned profitable, so use it alongside EV/sales where earnings are meaningful. Two things can make the multiples mislead:
-    - **One-off earnings.** P/E is the market cap over the last four quarters' reported (GAAP) net income, both in US dollars, so acquisition costs or one-off charges and gains can push it up or down.
-    - **Margins far from their usual level.** The multiples are measured at today's margins: well above the usual level, they look cheaper than they would at normal margins; well below it, more expensive. Gross margin vs 5-yr low shows how far the last four quarters' gross margin is above its lowest yearly level of the last five years; a negative figure means it is below all of them. Where fewer than five years are available, the figure says how many it covers. The five-year low may itself have been an unusual year, abnormally low or high, so check today's margin against the ten-year history.
-  - **How the price got here:** how the price and the multiples have moved against the company's sales over the last two years, and in the last month. The growth reads cover the company up to its latest quarter, but the price is today's, so a large recent move may reflect news the reads do not include.
-- **The price against current growth** (one to two paragraphs, up to 200 words): what is the gap between the price and the company's current growth?
-  - Set the price against the growth the current growth read describes, including whether it can last. A high multiple can be justified when fast growth is likely to last. When the growth is modest, or may not last, the same multiple means the price already counts most of that growth.
-- **The price against potential growth** (one to two paragraphs, up to 200 words): what is the gap between the price and the company's potential growth?
-  - Set the price against what the potential growth read says AI could do for the company's sales. A high multiple can be justified when exceptional growth is still ahead, but potential that is uncertain or years away counts for less in today's price. Extreme multiples leave little room for a shortfall, even when growth is strong.
+- **What the price reflects** (one to two paragraphs, up to 250 words): what are investors paying for the company today, and what does that price assume?
+  - **The multiples.** On their own, the multiples only describe the price; what matters is what the price is buying. EV/sales and P/E show how much investors pay for each dollar of sales and of earnings. EV/sales leads, because every company has it. P/E is n/a when net income is zero or negative, and can be very high when earnings are thin or a company has only just turned profitable, so use it alongside EV/sales where earnings are meaningful. Whether a multiple is high or low depends on the company's own history over the last two years and on what is usual for its kind of business.
+  - **Whether the multiples mislead.** No single figure answers the question alone, and each one changes how the others should be read. Two things can make the multiples mislead:
+    - **One-off earnings.** P/E is the market cap over the last four quarters' reported (GAAP) net income, so acquisition costs or one-off charges and gains can push it up or down.
+    - **Margins far from their usual level.** The multiples are measured at today's margins: with margins well above their usual level, the company looks cheaper than it would at normal margins; well below, more expensive. Gross margin vs 5-yr low shows where today's margin sits against the last five years, but the low may itself have been an unusual year, so check today's margin against the ten-year history.
+  - **How the price got here.** Over the last two years, has the price moved with sales, ahead of them or behind them?
+    - A large rise well ahead of sales may mean much is already priced in.
+    - A large fall while sales keep growing may mean the price has fallen behind the business.
+    - A large fall as sales weaken may be justified.
+    - Where the price has moved a lot since the latest quarter ended, note it: today's multiples set that price against figures from before the move, and the figures do not show why it moved. Do not guess at the cause.
+  - **What the price assumes.** End by saying plainly what the price assumes about the company's growth, such as that recent growth will continue, speed up, or fade. The next two sections test that against the growth reads.
+- **The price against current growth** (one to two paragraphs, up to 200 words): what is the gap between what the price assumes and the company's current growth, based on `{SYMBOL}_current_growth_read.md`?
+  - Take what the price assumes from the **What the price reflects** section, and set it against the growth the whole read describes.
+  - The gap can run either way: the price may assume more growth than the read supports, or the read may support far more growth than the price assumes.
+  - Where sales growth is speeding up, the TTM multiples may overstate how expensive the company is against the sales it is now making; where it is slowing, they may understate it.
+  - Say plainly which way the gap runs and how wide it is.
+- **The price against potential growth** (one to two paragraphs, up to 200 words): what is the gap between what the price assumes and the company's potential growth, based on `{SYMBOL}_potential_growth_read.md`?
+  - Take what the price assumes from the **What the price reflects** section, and set it against the growth the whole read describes.
+  - The gap can run either way: the price may assume more growth than the read supports, or the read may support far more growth than the price assumes.
+  - Say plainly which way the gap runs and how wide it is.
 - **In your reply:** the batch number out of the total, the companies read, the files written, and the next batch.
 
 ## Common mistakes to avoid
 - **Judging a multiple without regard to the kind of business.** A multiple that is high for one kind can be ordinary for another. Software, for example, often trades at higher multiples than hardware or construction.
-- **Mixing the two growth reads.** The price against current growth draws only on the current growth read, and the price against potential growth only on the potential growth read.
 - **Building on figures that don't fit together.** The figures come from FMP, and some are missing (n/a) or inconsistent. Where a figure looks wrong, say so, and do not draw conclusions from it.
 - **Reading the later companies less carefully than the early ones.**
 
