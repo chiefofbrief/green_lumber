@@ -1,0 +1,19 @@
+# MXL: MaxLinear, Inc.
+
+## How much it reinvests, and whether its own cash pays for it
+
+MaxLinear's operations are not currently generating cash. Over the last four quarters OCF was −$7.25M on $660.53M of sales, a −1.1% margin, and FCF was −$20.62M (−3.1%), even though sales rose 56.0% over the period. The quarterly figures swing around zero: OCF was positive in Jun 2026 ($4.81M) and negative in Mar 2026 (−$8.87M) and Sep 2026 (−$13.59M), the last coming in the quarter sales reached $218.06M. Rising sales are not yet turning into cash, which suggests working capital is absorbing the growth (an inference; the figures do not show inventory or receivables).
+
+Reinvestment in physical assets is small. Capex was $13.37M over the last four quarters, 2.0% of sales, against $37.77M of D&A, a 0.4x ratio; the ratio has stayed between 0.2x and 0.6x for five years. This is consistent with a fabless chip designer whose main investment is research and development, which is already taken out of OCF (the fabless model is background knowledge). The bigger cost OCF does not show is stock pay: SBC was $86.92M over the last four quarters, 13.2% of sales, so FCF minus SBC was −$107.54M. Annual SBC figures are missing, so the trend cannot be checked.
+
+## How dependable that cash is
+
+The cash has not been dependable. FCF margin went from 14.5% in FY2021 and 31.0% in FY2022 to 1.7% in FY2023, −17.5% in FY2024 and 1.5% in FY2025, following sales that fell 38.1% and then 48.0% before recovering. The two strong years came at the peak of a sales cycle, and the company has not generated meaningful free cash since, so the pattern is one of cash that follows the cycle closely.
+
+Gross margin does not look stretched. The TTM margin of 58% is 5.1pp above the five-year low of 53%, and the ten-year history runs from 40% (FY2020) to 59% (FY2016), so today's level is near the top of that range but has been reached before; with OCF near zero, the cash flow is not resting on a margin peak anyway. Deferred revenue is negligible ($0.28M at Sep 2026, against a one-off $4.22M at Dec 2025), so prepayments play no part in the cash flow. One figure looks wrong: cash is shown as $188.34M at both FY2022 and FY2023 year ends, which may be a repeated value in the data.
+
+## What fills the gap, and whether it could hold up in a downturn
+
+The gap is being filled by running down cash and adding debt. Cash fell from $188.34M at FY2023 to $118.58M at FY2024 and $81.08M at Sep 2026, while total debt rose from $149.36M at FY2024 to $186.00M at Sep 2026, a $46.61M increase in the Sep 2026 quarter alone; net debt widened from $30.79M to $104.92M. Shares outstanding grew about 3.5% a year through 2025, in line with heavy stock pay, then jumped 12.1% year over year to 97.71M in the Sep 2026 quarter (from 88.83M a quarter earlier). The figures do not explain the jump. Because the share count is a diluted weighted average, it may partly reflect options and awards being counted once the company reported a profit, or the conversion feature of new debt; it does not appear to be an acquisition, since no acquisition spending has been recorded since $13.32M in FY2023. These are inferences.
+
+Debt/OCF cannot be calculated because TTM OCF is negative, and in FY2025, the last year with positive OCF, it was 8.0 years, a weak level. Cash runway is 3.9 years at the TTM rate of free cash outflow, using $81.08M of cash with no short-term investments; FY2024's outflow (−$62.98M) would have used up the current cash in about 1.3 years (worked out from the figures). The company therefore depends on the current sales recovery turning into operating cash. In a downturn like FY2023 to FY2024, when sales halved and OCF went negative, it would have a thinner cash cushion and more debt than it had going into the last one, and would likely need to borrow more or issue shares.

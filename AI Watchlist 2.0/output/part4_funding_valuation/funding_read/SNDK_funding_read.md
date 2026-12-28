@@ -1,0 +1,19 @@
+# SNDK: Sandisk Corporation
+
+## How much it reinvests, and whether its own cash pays for it
+
+Operations currently produce a large amount of cash. TTM OCF is 17.55B on 28.97B of sales, a 60.6% margin. The latest two quarters alone brought in 7.13B and 6.36B. This is recent, though. OCF was negative in FY Jun 2023 (−713M) and FY Jun 2024 (−309M), and only 84M in FY Jun 2025. In those years the business consumed cash. Almost all of today's OCF reaches FCF (17.36B TTM, 59.9%), because reported capex is small: 181M TTM, or 0.6% of sales. Capex/D&A is 1.2x TTM and 0.5x to 1.3x over five years, which is roughly maintenance level. It is likely that most fab investment happens inside the flash joint ventures with Kioxia rather than as Sandisk's own capex (background knowledge). If so, the reported capex understates what the company puts into manufacturing capacity, and the OCF−FCF gap is not the full reinvestment picture.
+
+Stock compensation is modest: 270M TTM, 0.9% of sales, and 1.1% to 2.7% in earlier years. FCF minus SBC is still 17.09B TTM, so almost all of the cash flow is real. In the loss years, though, FCF minus SBC was −1.10B (FY Jun 2023) and −624M (FY Jun 2024).
+
+## How dependable that cash is
+
+The cash has not been consistent. FCF margin over the five fiscal years was 7.6%, −15.3%, −7.1%, −1.6% and 56.8%, and it is 59.9% TTM. Today's cash flow rests on unusual margins. TTM gross margin is 80%, 72.9pp above the five-year low of 7% (FY Jun 2023). The latest two quarters were 85%, against 23% to 32% as recently as early 2025. The data cover only five years, so there is no longer history to judge what is normal. That history shows the margin swinging from 33% to 7% to 71%. The surge lines up with quarterly sales rising almost fivefold in a year (1.70B in Mar 2025 to 11.03B in Oct 2026). That points to a memory price cycle, a shortage, rather than a lasting change in the business. It is an inference supported by the speed of the swing. When margins fall back, the business has shown it can burn cash. Even so, the current capex level of about 50M a quarter is small enough to afford in almost any conditions.
+
+Deferred revenue appears only in two recent quarters: 511M in Apr 2026 and 752M in Oct 2026. Earlier periods are blank, so the change over the year cannot be measured. The rise suggests some customers are prepaying for supply, which would reverse as orders are delivered.
+
+## What fills the gap, and whether it could hold up in a downturn
+
+At present there is no gap. Cash rose from 1.44B in Oct 2025 to 5.14B, and total debt was cut from 2.14B in Mar 2025 to 201M, so the company has used its cash surge to repay borrowing. It now holds net cash of 4.93B, with no short-term investments; the cushion is all cash. Debt/OCF is effectively zero. The debt taken on around Mar 2025 (2.14B, up from 732M) likely relates to the separation from Western Digital (background knowledge). Before then, the company carried net debt of 615M to 728M and ran negative OCF in FY Jun 2023 and FY Jun 2024. In FY Jun 2023 the cash runway was only 0.3 years. That shows how quickly a downturn turns this business into a cash user.
+
+Diluted share count rose 6.9% in FY Jul 2026 and 3.4% TTM while cash flow was very strong. That more likely reflects stock awards counted in diluted shares as the share price rose, not funding from share sales. The reported absolute share count of about 1.2B looks high against the company's actual share count (background knowledge), so the level may be wrong in the data, and only the direction should be read. Acquisitions show net cash inflows: −402M in FY Jun 2025, meaning cash came in, and 25M paid TTM. They do not explain the changes in debt or shares. In a downturn like FY Jun 2023, the current 4.93B net cash would cover several years of the cash burn seen then (−932M FCF). The risk is how far margins can fall from today's peak, not the debt.

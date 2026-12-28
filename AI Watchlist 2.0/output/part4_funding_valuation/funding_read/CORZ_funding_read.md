@@ -1,0 +1,19 @@
+# CORZ: Core Scientific, Inc.
+
+## How much it reinvests, and whether its own cash pays for it
+
+Operations generate cash, but the figure overstates what the business itself earns. OCF was 449M TTM, a 75.9% margin, and 87.2% in FY2025, with several quarters above 100% of sales (191.9% in December 2025, 216.8% in March 2026). OCF larger than sales cannot come from the business's margins; it fits customers paying in advance for data center capacity being built for them, which the deferred revenue figures support (an inference; see below). Investment dwarfs that cash. Capex was 1.77B TTM, about three times sales, up from 95M in FY2024 and 729M in FY2025, and quarterly capex reached 565M and 541M in the June and September 2026 quarters. The result is FCF of −1.32B TTM (−223% of sales). The company is converting its sites from bitcoin mining to hosting AI computing for customers (background knowledge), and capex at 232% to 345% of quarterly sales reflects that build-out. Capex/D&A of 29.9x TTM is not meaningful here, as D&A has shrunk with the old mining fleet; D&A of 5.9M in December 2025 against about 20M in the quarters around it looks wrong.
+
+SBC was 89M TTM, 15.1% of sales, and 30.8% in FY2025; FCF minus SBC was −1.41B TTM.
+
+## How dependable that cash is
+
+FCF margin over five fiscal years was −21.3%, −61.9%, 9.7%, −10.2% and −141.3%, with −223.0% TTM: positive only in FY2023, when capex was cut to 16M. The history covers a different business, mining, and the company went through bankruptcy in 2022–2024 (background knowledge), so it says little about the new one. Sales fell 37.5% in FY2025 as mining wound down and then rose 187.1% in the September 2026 quarter as hosting revenue began.
+
+Gross margin of 41% TTM is 39.9pp above the five-year low of 1% (FY2022), and quarterly margin rose from 5% to 10% in 2025 to 53% in September 2026. Against a ten-year history of 1% to 44%, this is a change in business model rather than a temporary peak, though it is only a few quarters old. Deferred revenue is the key to OCF: it rose from 18M at FY2024 to 128M at FY2025 and 574M in September 2026, so much of the operating cash comes from customer prepayments. These will be worked off as capacity is delivered, so today's OCF very likely overstates what the business will generate normally. The quarterly path, 654M in March 2026, 287M in June and 574M in September, is erratic and may be partly wrong.
+
+## What fills the gap, and whether it could hold up in a downturn
+
+The gap is filled mainly by borrowing, plus a large share issue in 2026. Total debt rose from 1.15B at FY2025 to 2.06B in March 2026 and 4.30B in June 2026, and was 4.41B in September 2026; net debt widened from 839M to 3.60B over three quarters. Diluted shares jumped from 325.3M to 469.0M in the September 2026 quarter, up 47.2% from a year earlier, while cash flow was deeply negative, which points to equity issued either for funding or as payment for an acquisition. Acquisitions cost 233M in cash in June 2026 and 444M in September 2026 (674M TTM); the share jump in the same quarter suggests part of a deal was also paid in stock (an inference). Earlier share swings, −38.6% in FY2021 and −32.7% in FY2024, reflect the listing, bankruptcy and the counting of warrants in diluted shares rather than buybacks (an inference).
+
+Debt/OCF is 9.8 years TTM, weak, and that OCF is itself inflated by prepayments. Cash of 804M, with no short-term investments, would last about 0.6 years at the TTM rate of free cash outflow, so the company will need to keep raising money or slow its build-out. This is a dependence, not a choice: the business depends on customer prepayments, new debt and new shares to fund construction. In a downturn, or if a major hosting customer pulled back, the company would carry 4.41B of debt with little cash flow of its own, and its past bankruptcy shows the risk is not theoretical (background knowledge).
