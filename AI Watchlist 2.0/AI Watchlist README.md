@@ -56,10 +56,10 @@ Valuation asks what the gap is between the company's price and its growth. A gre
 20. Funding and valuation summary (script) → `funding_valuation_summary.csv`
 
 ## Running it
-- Run the steps in order. Each step's How to run says when it can start.
-- Run scripts from the repository root, as `python3 "AI Watchlist 2.0/{script}"`. Steps 1, 5 and 10 need the `FMP_API_KEY` environment variable.
+- Run the steps in order. Each step's How to run says when it can start. Where a step has more than one piece, the pieces can run at the same time.
+- Run scripts from the repository root, as `python3 "AI Watchlist 2.0/{script}"`. The scripts that fetch data need the `FMP_API_KEY` environment variable: those in the **AI market screen**, **AI role sources**, **Growth sources**, and **Funding and valuation sources** steps.
 - For prompt steps, give the prompt file to the model. It also runs its commands from the repository root.
-- `AI Sub-Sectors.md`, at the repository root, is read by steps 3, 6, 8 and 12.
+- `AI Sub-Sectors.md`, at the repository root, is read by the **AI description pass**, **AI role read**, **AI role judge** and **Potential growth read** steps.
 - Everything is written to `AI Watchlist 2.0/output/`. Every script takes `--out DIR` to write somewhere else.
 - **Before a full rerun, move or delete the old `output/` folder.** Some steps can't tell an old run's files from new ones.
 
