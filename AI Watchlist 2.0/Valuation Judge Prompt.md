@@ -51,6 +51,8 @@ After the last company's file is saved, use the Edit tool to make the batch's li
   - `in line`: the price roughly matches the growth the read supports.
   - `above`: the price assumes somewhat more growth than the read supports.
   - `well above`: the price assumes far more growth than the read supports.
+
+  The read states which way each gap runs and how wide it is. Decide from the whole section, not only that statement: where the read's own evidence clearly points to a different answer, give that answer and say why in the Reason.
 - **Current growth reason** and **Potential growth reason:** three to five sentences each, explaining the answer. Say what the price assumes, what growth that read supports, and how wide the gap between them is.
 - **In your reply:** the batch number out of the total, the number of companies judged, how many got each answer for current growth and for potential growth, and the next batch.
 
