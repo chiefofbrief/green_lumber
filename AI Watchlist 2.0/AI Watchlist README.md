@@ -995,3 +995,45 @@ In `output/part4_funding_valuation/valuation_judge/`:
   - `Potential growth reason:` three to five sentences explaining it.
 
 The model's reply gives the batch number out of the total, the number judged, how many got each answer for current growth and for potential growth, and the next batch.
+
+### Step 20: Funding and valuation summary
+
+#### What it's for
+Checks every judgment from the funding and valuation judges, and writes one table of every judge's answer for the high growth AI companies. It records the answers; it drops and ranks nothing.
+
+#### How to run
+```bash
+python3 "AI Watchlist 2.0/funding_valuation_summary.py"
+```
+- Run it once every batch in `funding_judge_batches.md` and `valuation_judge_batches.md` is marked done. It reads `high_growth_ai_companies.csv`, both sets of judge files, and the **Valuation sources** files.
+
+#### What it does
+1. Checks every company's two judge files and its valuation sources file (see Checks).
+2. Writes every company with the growth answers from `high_growth_ai_companies.csv`, the funding answer, both valuation answers, and the date of the price the valuation used.
+3. Writes every judgment of each kind into one file, for reference.
+
+#### Checks
+It stops, listing every problem, and writes nothing if:
+- either of a company's judge files is missing or doesn't start with `# SYMBOL:`;
+- the funding judge file has a Decision or Reason line missing or empty, or a Decision other than the four answers;
+- the valuation judge file has any of its four lines missing or empty, or a Current growth or Potential growth answer other than the five answers;
+- the company's valuation sources file is missing or has no "Price as of" date.
+
+#### API calls
+None.
+
+#### Known limitations
+- It checks each judgment's form, not its quality.
+- It can't tell a judgment from an earlier run from a new one, so a full rerun must start with an empty `output/` folder.
+- A reason written on the line below its label rather than on the same line is reported as empty, and the run stops.
+- The price date comes from the **Valuation sources** file, not the read. If the sources are refetched without rerunning the **Valuation read** and **Valuation judge**, the date is newer than the price the answers used.
+
+#### Output
+- `funding_valuation_summary.csv`, at the top of `output/`: one row per high growth AI company, in industry order, with these columns:
+  - `symbol`, `company_name`, `industry`, `subsectors`, `current_growth`, `potential_growth`: from `high_growth_ai_companies.csv`;
+  - `funding`: the funding judge's answer;
+  - `valuation_current` and `valuation_potential`: the valuation judge's two answers;
+  - `price_date`: the date of the price the valuation used, as `YYYY-MM-DD`.
+- `funding_judged_all.md` and `valuation_judged_all.md`, in `output/part4_funding_valuation/funding_valuation_summary/`: every company's judge file for each judge, in industry order. For reference only.
+
+It prints the number of companies, and for each of the three new columns, how many got each answer.
