@@ -64,11 +64,12 @@ Valuation asks what the gap is between the company's price and its growth. A gre
 - **Before a full rerun, move or delete the old `output/` folder.** Some steps can't tell an old run's files from new ones.
 
 ## Output layout
-- **At the top of `output/`:** the four lists.
+- **At the top of `output/`:** the four lists, and the funding and valuation summary.
   - `ai_market_screen.csv`
   - `potential_ai_companies.csv`
   - `confirmed_ai_companies.csv`
   - `high_growth_ai_companies.csv`
+  - `funding_valuation_summary.csv`
 - **`part1_potential_ai_companies/`**
   - `keyword_match/`
   - `description_pass/`
@@ -86,6 +87,15 @@ Valuation asks what the gap is between the company's price and its growth. A gre
   - `current_growth_judge/`
   - `potential_growth_judge/`
   - `high_growth_ai_companies/`
+- **`part4_funding_valuation/`**
+  - `funding_sources/`
+  - `valuation_sources/`
+  - `funding_read/`
+  - `valuation_read/`
+  - `funding_valuation_judge_batches/`
+  - `funding_judge/`
+  - `valuation_judge/`
+  - `funding_valuation_summary/`
 
 Each step's Output section lists its files.
 
