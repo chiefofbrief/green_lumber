@@ -20,7 +20,9 @@ The screen starts from every stock on US exchanges and keeps companies of real s
 3. AI description pass (prompt, one session per sub-sector)
 4. Potential AI companies (script) → `potential_ai_companies.csv`
 
-**Part 2: Confirmed AI companies.** Gathers each potential AI company's SEC filings, revenue figures and recent AI news. The model writes an account of its AI role from those sources, then judges from that account whether the role is substantial enough to keep. The kept companies are the confirmed AI companies.
+**Part 2: Confirmed AI companies.** A short company description can't show how much of a business AI really is. This part tests each potential AI company against the evidence, and a judge keeps the companies whose role in AI is real and meaningful: large enough to matter to the company as a whole, or on a credible path to it. The kept companies are the confirmed AI companies, each placed in the sub-sectors where its role sits.
+
+The evidence comes from three sources: the company's latest SEC filings, its revenue broken down by segment, product and market, and its last three months of news. From the filings and the news, only the passages and articles relevant to AI are kept. From these, the model writes an account of the company's AI role: what it does in AI today and what it is well positioned to do. The account also covers its other businesses, so the judge can see how large AI is, or could become, against the company as a whole.
 
 5. AI role sources (script)
 6. AI role read (prompt, one session per batch)
@@ -231,7 +233,9 @@ It prints the number of potential AI companies and the number kept in each sub-s
 
 ## Part 2: Confirmed AI companies
 
-Gathers each potential AI company's SEC filings, revenue figures and recent AI news. The model writes an account of its AI role from those sources, then judges from that account whether the role is substantial enough to keep. The kept companies are the confirmed AI companies.
+A short company description can't show how much of a business AI really is. This part tests each potential AI company against the evidence, and a judge keeps the companies whose role in AI is real and meaningful: large enough to matter to the company as a whole, or on a credible path to it. The kept companies are the confirmed AI companies, each placed in the sub-sectors where its role sits.
+
+The evidence comes from three sources: the company's latest SEC filings, its revenue broken down by segment, product and market, and its last three months of news. From the filings and the news, only the passages and articles relevant to AI are kept. From these, the model writes an account of the company's AI role: what it does in AI today and what it is well positioned to do. The account also covers its other businesses, so the judge can see how large AI is, or could become, against the company as a whole.
 
 ### Step 5: AI role sources
 
