@@ -672,9 +672,9 @@ Give `Current Growth Judge Prompt.md` to the model. It does the first batch in `
 ##### What it does
 1. Reads `current_growth_judge_batches.md` to find its batch.
 2. For each company in the batch, in order: reads its `{SYMBOL}_current_growth_read.md` in full, then decides and saves its judgment before moving on. It answers *"Is AI driving substantial sales growth at the company now or in the near term, and can that growth last?"* with one of three answers:
-   - `yes`: the answer to the question is yes.
-   - `yes, multiplying`: a yes where AI is changing the company's trajectory, with sales multiplying rather than just growing faster.
-   - `no`: the answer is no.
+   - `yes`: AI is a main reason the company's sales are growing substantially now or in the near term, and the growth can last.
+   - `yes, multiplying`: a `yes` where AI is changing the company's trajectory, with sales multiplying rather than just growing faster.
+   - `no`: the company's sales are not growing substantially now or in the near term, AI is not a main reason, or the growth may not last.
 3. Marks the batch done.
 
 It judges from the read alone.
@@ -706,9 +706,9 @@ Give `Potential Growth Judge Prompt.md` to the model. It does the first batch in
 ##### What it does
 1. Reads `potential_growth_judge_batches.md` to find its batch.
 2. For each company in the batch, in order: reads its `{SYMBOL}_potential_growth_read.md` in full, then decides and saves its judgment before moving on. It answers *"Could AI drastically increase the company's sales?"* with one of three answers:
-   - `yes`: the answer to the question is yes.
-   - `yes, multiplying`: a yes where AI could change the company's trajectory, taking its sales to more than double what they are today.
-   - `no`: the answer is no, including where AI adds to sales, but not drastically.
+   - `yes`: AI could drastically increase the company's sales, changing how fast they grow and making them much larger than they are today.
+   - `yes, multiplying`: a `yes` where AI could change the company's trajectory, taking its sales to more than double what they are today.
+   - `no`: AI could add to the company's sales, but not drastically, or not at all.
 3. Marks the batch done.
 
 It judges from the read alone.
