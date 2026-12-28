@@ -1,12 +1,12 @@
-# Financial Status Judge Prompt
+# Funding Judge Prompt
 
-**Financial status judge** asks one question about each company: can the company keep funding its own growth from the cash its business generates, in good times and in a downturn?
+**Funding judge** asks one question about each company: can the company keep funding its own growth from the cash its business generates, in good times and in a downturn?
 
-You answer it from the company's financial status read, with `yes, even in a downturn`, `yes, only in good times`, `no, but funded` or `no`.
+You answer it from the company's funding read, with `yes, even in a downturn`, `yes, only in good times`, `no, but funded` or `no`.
 
 ## Inputs
-- **`financial_status_judge_batches.md`:** the companies to judge, one line per batch of up to 30, e.g. `Batch 3: ANET, CSCO, ...`. A finished batch ends with ` — done`. Do the first batch not marked done. If you were given a batch number, do that batch instead, even if it is marked done.
-- **`{SYMBOL}_financial_status_read.md`:** one file per company. It describes whether the company can fund its own growth from the cash its business generates, in three sections: how much it reinvests and whether its own cash pays for it, how dependable that cash is, and what fills the gap and whether it could hold up in a downturn.
+- **`funding_judge_batches.md`:** the companies to judge, one line per batch of up to 30, e.g. `Batch 3: ANET, CSCO, ...`. A finished batch ends with ` — done`. Do the first batch not marked done. If you were given a batch number, do that batch instead, even if it is marked done.
+- **`{SYMBOL}_funding_read.md`:** one file per company. It describes whether the company can fund its own growth from the cash its business generates, in three sections: how much it reinvests and whether its own cash pays for it, how dependable that cash is, and what fills the gap and whether it could hold up in a downturn.
 
 ## Reading files
 - Read every file with the **`Reader Script`** (at the end of this prompt). Do not use the Read tool, and do not run `head`, `cat`, `tail`, `grep` or `ls` on any file you read.
@@ -18,21 +18,21 @@ You answer it from the company's financial status read, with `yes, even in a dow
 ## Steps
 
 ### 1. Find the batch
-Read `financial_status_judge_batches.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-`python3 - "AI Watchlist 2.0/output/part4_funding_valuation/funding_valuation_judge_batches/financial_status_judge_batches.md" <chunk number> <<'PY'`
+Read `funding_judge_batches.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
+`python3 - "AI Watchlist 2.0/output/part4_funding_valuation/funding_valuation_judge_batches/funding_judge_batches.md" <chunk number> <<'PY'`
 
 Do the first batch not marked done. If you were given a batch number, do that batch instead. Note the batch's symbols and the total number of batches. If you were not given a number and every batch is marked done, say so and stop.
 
 ### 2. Judge each company
 For each symbol in the batch, in order:
-1. Read `{SYMBOL}_financial_status_read.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-   `python3 - "AI Watchlist 2.0/output/part4_funding_valuation/financial_status_read/{SYMBOL}_financial_status_read.md" <chunk number> <<'PY'`
+1. Read `{SYMBOL}_funding_read.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
+   `python3 - "AI Watchlist 2.0/output/part4_funding_valuation/funding_read/{SYMBOL}_funding_read.md" <chunk number> <<'PY'`
 2. Decide the **Decision**, and write the **Reason**, as defined in the **Output** section.
-3. Save the file with the Write tool at `AI Watchlist 2.0/output/part4_funding_valuation/financial_status_judge/{SYMBOL}_financial_status_judge.md`, in the format shown in the **Output** section.
+3. Save the file with the Write tool at `AI Watchlist 2.0/output/part4_funding_valuation/funding_judge/{SYMBOL}_funding_judge.md`, in the format shown in the **Output** section.
 4. Move to the next company.
 
 ### 3. Mark the batch done
-After the last company's file is saved, use the Edit tool to make the batch's line in `financial_status_judge_batches.md` end with ` — done`. Change nothing else in the file.
+After the last company's file is saved, use the Edit tool to make the batch's line in `funding_judge_batches.md` end with ` — done`. Change nothing else in the file.
 
 ## Output
 - **Each judge file,** with the heading copied from the first line of the company's read:
@@ -56,8 +56,8 @@ After the last company's file is saved, use the Edit tool to make the batch's li
 
 ## Rules
 - Use only the files this prompt names. Do not look anything up.
-- If your context has been compacted, reread this prompt, `AI Watchlist 2.0/Financial Status Judge Prompt.md`, in full, then every document it tells you to read, before doing anything else.
-- Never alter the read files. Write only the judge files and the done mark in `financial_status_judge_batches.md`.
+- If your context has been compacted, reread this prompt, `AI Watchlist 2.0/Funding Judge Prompt.md`, in full, then every document it tells you to read, before doing anything else.
+- Never alter the read files. Write only the judge files and the done mark in `funding_judge_batches.md`.
 - Run every command from the repository root.
 
 ## Reader Script

@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
 """
-Funding and valuation judge batches: check both reads and batch the companies for the financial status and
+Funding and valuation judge batches: check both reads and batch the companies for the funding and
 valuation judges.
 
 Usage (from the repository root):
     python3 "AI Watchlist 2.0/funding_valuation_judge_batches.py" [--out DIR]
 
-Checks that every company in high_growth_ai_companies.csv has a complete financial status read and valuation
+Checks that every company in high_growth_ai_companies.csv has a complete funding read and valuation
 read: the file exists, starts with "# SYMBOL:", and has the read's three section headings in order, each with
 text under it. If any read fails, it lists every problem and writes nothing. Otherwise it writes, in industry
 order, to part4_funding_valuation/funding_valuation_judge_batches/:
-    financial_status_judge_batches.md  the companies in batches of BATCH_SIZE, for the financial status judge
-    valuation_judge_batches.md         the same batches, for the valuation judge
-    financial_status_reads_all.md      every financial status read, for reference
-    valuation_reads_all.md             every valuation read, for reference
+    funding_judge_batches.md    the companies in batches of BATCH_SIZE, for the funding judge
+    valuation_judge_batches.md  the same batches, for the valuation judge
+    funding_reads_all.md        every funding read, for reference
+    valuation_reads_all.md      every valuation read, for reference
 Makes no API calls.
 
 Default output folder: AI Watchlist 2.0/output.
@@ -27,7 +27,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
 READS = {  # read: (read folder, section headings in order)
-    "financial_status": ("financial_status_read",
+    "funding": ("funding_read",
                          ["How much it reinvests, and whether its own cash pays for it",
                           "How dependable that cash is",
                           "What fills the gap, and whether it could hold up in a downturn"]),

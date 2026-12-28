@@ -1,14 +1,14 @@
-# Financial Status Read Prompt
+# Funding Read Prompt
 
-**Financial status read** asks one question about each company: can the company keep funding its own growth from the cash its business generates, in good times and in a downturn?
+**Funding read** asks one question about each company: can the company keep funding its own growth from the cash its business generates, in good times and in a downturn?
 
 The read answers it in three parts, each built on the one before: how much the company reinvests and whether its own cash pays for it; how dependable that cash is; and when the cash falls short, what fills the gap and whether it could hold up in a downturn. No single figure answers any part alone, and each one changes how the others should be read.
 
 You describe each company; you do not judge it. Later steps build on your read, so it must be accurate and grounded in the evidence.
 
 ## Inputs
-- **`financial_status_read_batches.md`:** the companies to read, one line per batch of up to 10, e.g. `Batch 7: ANET, CSCO, ...`. A finished batch ends with ` — done`. Do the first batch not marked done. If you were given a batch number, do that batch instead, even if it is marked done.
-- **`{SYMBOL}_financial_status_sources.md`:** the company's figures, annual and quarterly: sales and gross margin, cash generation, investment, the balance sheet and funding, and debt and runway. A legend explains every figure.
+- **`funding_read_batches.md`:** the companies to read, one line per batch of up to 10, e.g. `Batch 7: ANET, CSCO, ...`. A finished batch ends with ` — done`. Do the first batch not marked done. If you were given a batch number, do that batch instead, even if it is marked done.
+- **`{SYMBOL}_funding_sources.md`:** the company's figures, annual and quarterly: sales and gross margin, cash generation, investment, the balance sheet and funding, and debt and runway. A legend explains every figure.
 
 ## Reading files
 - Read every file with the **`Reader Script`** (at the end of this prompt). Do not use the Read tool, and do not run `head`, `cat`, `tail`, `grep` or `ls` on any file you read.
@@ -20,21 +20,21 @@ You describe each company; you do not judge it. Later steps build on your read, 
 ## Steps
 
 ### 1. Find the batch
-Read `financial_status_read_batches.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-`python3 - "AI Watchlist 2.0/output/part4_funding_valuation/financial_status_sources/financial_status_read_batches.md" <chunk number> <<'PY'`
+Read `funding_read_batches.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
+`python3 - "AI Watchlist 2.0/output/part4_funding_valuation/funding_sources/funding_read_batches.md" <chunk number> <<'PY'`
 
 Do the first batch not marked done. If you were given a batch number, do that batch instead. Note the batch's symbols and the total number of batches. If you were not given a number and every batch is marked done, say so and stop.
 
 ### 2. Read and write each company
 For each symbol in the batch, in order:
-1. Read `{SYMBOL}_financial_status_sources.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-   `python3 - "AI Watchlist 2.0/output/part4_funding_valuation/financial_status_sources/{SYMBOL}_financial_status_sources.md" <chunk number> <<'PY'`
+1. Read `{SYMBOL}_funding_sources.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
+   `python3 - "AI Watchlist 2.0/output/part4_funding_valuation/funding_sources/{SYMBOL}_funding_sources.md" <chunk number> <<'PY'`
 2. Write **How much it reinvests, and whether its own cash pays for it**, **How dependable that cash is** and **What fills the gap, and whether it could hold up in a downturn**, as defined in the **Output** section.
-3. Save the read with the Write tool at `AI Watchlist 2.0/output/part4_funding_valuation/financial_status_read/{SYMBOL}_financial_status_read.md`, in the format shown in the **Output** section.
+3. Save the read with the Write tool at `AI Watchlist 2.0/output/part4_funding_valuation/funding_read/{SYMBOL}_funding_read.md`, in the format shown in the **Output** section.
 4. Move to the next company.
 
 ### 3. Mark the batch done
-After the last company's read is saved, use the Edit tool to make the batch's line in `financial_status_read_batches.md` end with ` — done`. Change nothing else in the file.
+After the last company's read is saved, use the Edit tool to make the batch's line in `funding_read_batches.md` end with ` — done`. Change nothing else in the file.
 
 ## Output
 The read answers the question ***Can the company keep funding its own growth from the cash its business generates, in good times and in a downturn?*** in three sections, each built on the one before.
@@ -66,7 +66,7 @@ The read answers the question ***Can the company keep funding its own growth fro
 - **In your reply:** the batch number out of the total, the companies read, the files written, and the next batch.
 
 ## Common mistakes to avoid
-- **Judging financial status on the company's size rather than its figures.**
+- **Judging funding on the company's size rather than its figures.**
 - **Treating a low gross margin as weakness.** A low gross margin reflects the business model, so it is not a reason to mark a company down.
 - **Missing acquisitions not paid in cash.** The acquisition figures show only the cash paid at closing, so a deal paid any other way, such as in shares, by taking on debt or with later payments, can be missed. A jump in sales with no matching acquisition spending may be one; a jump in the share count at the same time points to a deal paid in shares.
 - **Building on figures that don't fit together.** The figures come from FMP, and some are missing (n/a) or inconsistent. FMP's annual and quarterly figures, such as capex, D&A and SBC, do not always agree: small gaps are normal, but a sharp gap means one of the figures is wrong. Say so, and do not draw conclusions from them.
@@ -79,8 +79,8 @@ The read answers the question ***Can the company keep funding its own growth fro
 - Write in complete sentences, without a summary rating or label.
 - Do not compare the company with others.
 - Use only the files this prompt names. Do not look anything up.
-- Never alter the input files. Write only the read files and the done mark in `financial_status_read_batches.md`.
-- If your context has been compacted, reread this prompt, `AI Watchlist 2.0/Financial Status Read Prompt.md`, in full, then every document it tells you to read, before doing anything else.
+- Never alter the input files. Write only the read files and the done mark in `funding_read_batches.md`.
+- If your context has been compacted, reread this prompt, `AI Watchlist 2.0/Funding Read Prompt.md`, in full, then every document it tells you to read, before doing anything else.
 - Run every command from the repository root.
 
 ## Reader Script

@@ -619,7 +619,7 @@ It prints the number of companies checked and the number of batches.
 ### Step 14: Current and potential growth judges
 
 #### What it's for
-For each confirmed AI company, two judges each answer one lens's question from that lens's read, with `yes`, `yes, multiplying` or `no`. The current growth judge works from the current growth read, and the potential growth judge from the potential growth read. Neither judges valuation or financial status; later steps do.
+For each confirmed AI company, two judges each answer one lens's question from that lens's read, with `yes`, `yes, multiplying` or `no`. The current growth judge works from the current growth read, and the potential growth judge from the potential growth read. Neither judges valuation or funding; later steps do.
 
 #### How to run
 Give `Current Growth Judge Prompt.md` or `Potential Growth Judge Prompt.md` to the model. It does the first batch in its judge batches file not marked done, then marks it done.
@@ -695,17 +695,17 @@ None.
 
 It prints the number judged, the number kept and how many of those were kept on both lenses, and for each judge, how many got each answer.
 
-### Step 16: Financial status sources
+### Step 16: Funding sources
 
 #### What it's for
-For each high growth AI company, gathers what the financial status read works from: its sales and gross margin, the cash it generates, what it invests, its balance sheet and funding, and its debt and runway, all from FMP's figures. They go into one file per company.
+For each high growth AI company, gathers what the funding read works from: its sales and gross margin, the cash it generates, what it invests, its balance sheet and funding, and its debt and runway, all from FMP's figures. They go into one file per company.
 
 #### How to run
 ```bash
-python3 "AI Watchlist 2.0/financial_status_sources.py"
+python3 "AI Watchlist 2.0/funding_sources.py"
 ```
 - Run it after step 15. It reads `high_growth_ai_companies.csv`. Needs `FMP_API_KEY`.
-- To refetch specific companies, name them: `python3 "AI Watchlist 2.0/financial_status_sources.py" APH NVDA`. Named companies don't rewrite the batches file.
+- To refetch specific companies, name them: `python3 "AI Watchlist 2.0/funding_sources.py" APH NVDA`. Named companies don't rewrite the batches file.
 
 #### What it does
 1. **Fetches each company's statements from FMP.** It takes the last 12 quarters and the last 10 fiscal years of income statements, and the last 8 quarters and the last 5 fiscal years of cash flow statements and balance sheets.
@@ -720,7 +720,7 @@ python3 "AI Watchlist 2.0/financial_status_sources.py"
    - **Investment:** capex and capex as a % of sales, D&A, capex divided by D&A, and acquisitions.
    - **Balance sheet and funding:** cash, short-term investments, total debt, net cash, deferred revenue, shares outstanding and share change, at each period's end.
    - **Debt and runway:** debt divided by operating cash flow, and cash runway. This section is annual only.
-4. **Writes the read batches.** With no companies named, it writes `financial_status_read_batches.md`: every company in `high_growth_ai_companies.csv`, in industry order, in batches of 10 (`BATCH_SIZE` in the script).
+4. **Writes the read batches.** With no companies named, it writes `funding_read_batches.md`: every company in `high_growth_ai_companies.csv`, in industry order, in batches of 10 (`BATCH_SIZE` in the script).
 
 #### API calls
 - **FMP:**
@@ -735,26 +735,26 @@ python3 "AI Watchlist 2.0/financial_status_sources.py"
 - Debt divided by operating cash flow, and cash runway, assume the last four quarters continue, and runway leaves out undrawn credit lines.
 
 #### Output
-In `output/part4_funding_valuation/financial_status_sources/`:
-- `{SYMBOL}_financial_status_sources.md`: one per company, the file the financial status read reads.
-- `financial_status_read_batches.md`: the read batches (see What it does).
+In `output/part4_funding_valuation/funding_sources/`:
+- `{SYMBOL}_funding_sources.md`: one per company, the file the funding read reads.
+- `funding_read_batches.md`: the read batches (see What it does).
 
 It prints each company as written, or FAILED with the reason.
 
-### Step 17: Financial status read
+### Step 17: Funding read
 
 #### What it's for
-For each high growth AI company, the model writes a factual account of whether the company can keep funding its own growth from the cash its business generates. It describes; it doesn't judge. The financial status judge works from this read.
+For each high growth AI company, the model writes a factual account of whether the company can keep funding its own growth from the cash its business generates. It describes; it doesn't judge. The funding judge works from this read.
 
 #### How to run
-Give `Financial Status Read Prompt.md` to the model. It does the first batch in `financial_status_read_batches.md` not marked done, then marks it done.
+Give `Funding Read Prompt.md` to the model. It does the first batch in `funding_read_batches.md` not marked done, then marks it done.
 - Repeat, one session per batch, until every batch is marked done.
 - To run batches in parallel, give each session its own batch number, for example "Do batch 3." Sessions left to choose would all pick the same first unmarked batch.
 - Run it after step 16.
 
 #### What it does
-1. Reads `financial_status_read_batches.md` to find its batch.
-2. For each company in the batch, in order: reads its `{SYMBOL}_financial_status_sources.md` in full, then writes and saves its read before moving on. The read answers this question: *"Can the company keep funding its own growth from the cash its business generates, in good times and in a downturn?"*
+1. Reads `funding_read_batches.md` to find its batch.
+2. For each company in the batch, in order: reads its `{SYMBOL}_funding_sources.md` in full, then writes and saves its read before moving on. The read answers this question: *"Can the company keep funding its own growth from the cash its business generates, in good times and in a downturn?"*
 
    It answers in three parts, each built on the one before:
    - **How much it reinvests, and whether its own cash pays for it:** whether operations generate cash, how much goes back into the business, whether that investment is for growth or maintenance, and how much of the cash depends on paying staff in stock.
@@ -770,8 +770,8 @@ Points from the model's own knowledge are labeled "(background knowledge)".
 - It can miss acquisitions paid in shares or with debt, because the figures show only cash paid.
 
 #### Output
-In `output/part4_funding_valuation/financial_status_read/`:
-- `{SYMBOL}_financial_status_read.md`: one per company, starting `# SYMBOL: Company Name`, then three sections:
+In `output/part4_funding_valuation/funding_read/`:
+- `{SYMBOL}_funding_read.md`: one per company, starting `# SYMBOL: Company Name`, then three sections:
   - How much it reinvests, and whether its own cash pays for it (up to 200 words);
   - How dependable that cash is (up to 200 words);
   - What fills the gap, and whether it could hold up in a downturn (up to 300 words).
@@ -877,13 +877,13 @@ The model's reply gives the batch number out of the total, the companies read, a
 ### Step 20: Funding and valuation judge batches
 
 #### What it's for
-Checks that every high growth AI company has a complete financial status read and valuation read, then splits the companies into batches for the financial status and valuation judges.
+Checks that every high growth AI company has a complete funding read and valuation read, then splits the companies into batches for the funding and valuation judges.
 
 #### How to run
 ```bash
 python3 "AI Watchlist 2.0/funding_valuation_judge_batches.py"
 ```
-- Run it once every batch in `financial_status_read_batches.md` and `valuation_read_batches.md` is marked done. It reads `high_growth_ai_companies.csv` and both sets of reads.
+- Run it once every batch in `funding_read_batches.md` and `valuation_read_batches.md` is marked done. It reads `high_growth_ai_companies.csv` and both sets of reads.
 
 #### What it does
 1. Checks every company's two reads (see Checks).
@@ -903,11 +903,11 @@ None.
 #### Known limitations
 - It checks each read's form, not its quality.
 - It can't tell a read from an earlier run from a new one, so a full rerun must start with an empty `output/` folder.
-- It checks both reads every time, so refreshing valuation alone also rewrites the financial status judge batches. They come out the same, but any done marks in that file are cleared.
+- It checks both reads every time, so refreshing valuation alone also rewrites the funding judge batches. They come out the same, but any done marks in that file are cleared.
 
 #### Output
 In `output/part4_funding_valuation/funding_valuation_judge_batches/`:
-- `financial_status_judge_batches.md` and `valuation_judge_batches.md`: the judge batches (see What it does).
-- `financial_status_reads_all.md` and `valuation_reads_all.md`: every read of each kind, in industry order. For reference only; no later step uses them.
+- `funding_judge_batches.md` and `valuation_judge_batches.md`: the judge batches (see What it does).
+- `funding_reads_all.md` and `valuation_reads_all.md`: every read of each kind, in industry order. For reference only; no later step uses them.
 
 It prints the number of companies checked and the number of batches.

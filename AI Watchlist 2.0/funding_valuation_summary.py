@@ -6,17 +6,17 @@ Usage (from the repository root):
     python3 "AI Watchlist 2.0/funding_valuation_summary.py" [--out DIR]
 
 Checks that every company in high_growth_ai_companies.csv has:
-    a complete financial status judge file   part4_funding_valuation/financial_status_judge/{SYMBOL}_financial_status_judge.md:
-                                             starts with "# SYMBOL:", with a Decision line from FS_DECISIONS and a Reason line with text
-    a complete valuation judge file          part4_funding_valuation/valuation_judge/{SYMBOL}_valuation_judge.md:
+    a complete funding judge file                part4_funding_valuation/funding_judge/{SYMBOL}_funding_judge.md:
+                                             starts with "# SYMBOL:", with a Decision line from FUNDING_DECISIONS and a Reason line with text
+    a complete valuation judge file              part4_funding_valuation/valuation_judge/{SYMBOL}_valuation_judge.md:
                                              starts with "# SYMBOL:", with Current growth and Potential growth lines from
                                              VALUATION_ANSWERS, and a reason line with text for each
     a valuation sources file with a price date   part4_funding_valuation/valuation_sources/{SYMBOL}_valuation_sources.md
 If any check fails, it lists every problem and writes nothing. Otherwise it writes, in industry order:
     funding_valuation_summary.csv   at the top of the output folder: every company, with the columns of
-                                    high_growth_ai_companies.csv plus financial_status, valuation_current,
+                                    high_growth_ai_companies.csv plus funding, valuation_current,
                                     valuation_potential and price_date (the date of the price the valuation read used)
-    financial_status_judged_all.md  in part4_funding_valuation/funding_valuation_summary/: every financial status
+    funding_judged_all.md           in part4_funding_valuation/funding_valuation_summary/: every funding
                                     judgment, for reference
     valuation_judged_all.md         in the same folder: every valuation judgment, for reference
 Makes no API calls.
@@ -32,10 +32,10 @@ from datetime import datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
-FS_DECISIONS = ["yes, even in a downturn", "yes, only in good times", "no, but funded", "no"]
+FUNDING_DECISIONS = ["yes, even in a downturn", "yes, only in good times", "no, but funded", "no"]
 VALUATION_ANSWERS = ["well below", "below", "in line", "above", "well above"]
 JUDGES = {  # judge: (folder, {field: allowed answers, or None for free text})
-    "financial_status": ("financial_status_judge", {"Decision": FS_DECISIONS, "Reason": None}),
+    "funding": ("funding_judge", {"Decision": FUNDING_DECISIONS, "Reason": None}),
     "valuation": ("valuation_judge", {"Current growth": VALUATION_ANSWERS, "Current growth reason": None,
                                          "Potential growth": VALUATION_ANSWERS, "Potential growth reason": None}),
 }
@@ -87,7 +87,7 @@ def main():
         sys.exit(1)
     with open(companies_path, encoding="utf-8", newline="") as fh:
         reader = csv.DictReader(fh)
-        columns = reader.fieldnames + ["financial_status", "valuation_current", "valuation_potential", "price_date"]
+        columns = reader.fieldnames + ["funding", "valuation_current", "valuation_potential", "price_date"]
         rows = sorted(reader, key=lambda r: (r["industry"], r["company_name"]))
     failed, judged = [], {name: [] for name in JUDGES}
     for row in rows:
@@ -99,8 +99,8 @@ def main():
                 failed.append(f"{name.replace('_', ' ')} judge, {symbol}: {'; '.join(problems)}")
                 continue
             judged[name].append(values["text"])
-            if name == "financial_status":
-                row["financial_status"] = values["Decision"]
+            if name == "funding":
+                row["funding"] = values["Decision"]
             else:
                 row["valuation_current"] = values["Current growth"]
                 row["valuation_potential"] = values["Potential growth"]
@@ -120,7 +120,7 @@ def main():
         with open(os.path.join(step_dir, f"{name}_judged_all.md"), "w", encoding="utf-8") as fh:
             fh.write("\n\n".join(judged[name]) + "\n")
     print(f"{len(rows)} companies in funding_valuation_summary.csv.")
-    for column, answers in (("financial_status", FS_DECISIONS), ("valuation_current", VALUATION_ANSWERS),
+    for column, answers in (("funding", FUNDING_DECISIONS), ("valuation_current", VALUATION_ANSWERS),
                             ("valuation_potential", VALUATION_ANSWERS)):
         print(f"{column}: " + ", ".join(f"{a} {sum(r[column] == a for r in rows)}" for a in answers) + ".")
 

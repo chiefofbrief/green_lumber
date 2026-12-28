@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """
-Financial status sources: the figures the financial status read works from, one file per company.
+Funding sources: the figures the funding read works from, one file per company.
 
 Usage (from the repository root):
-    python3 "AI Watchlist 2.0/financial_status_sources.py" [--out DIR]
+    python3 "AI Watchlist 2.0/funding_sources.py" [--out DIR]
         Every company in high_growth_ai_companies.csv at the top of the output folder. Also writes
-        financial_status_read_batches.md: every company, in industry order, in batches of BATCH_SIZE.
-    python3 "AI Watchlist 2.0/financial_status_sources.py" SYMBOL [SYMBOL ...] [--out DIR]
+        funding_read_batches.md: every company, in industry order, in batches of BATCH_SIZE.
+    python3 "AI Watchlist 2.0/funding_sources.py" SYMBOL [SYMBOL ...] [--out DIR]
         Only these companies; the batches file is left as it is.
 
-Writes to part4_funding_valuation/financial_status_sources/ in the output folder: {SYMBOL}_financial_status_sources.md,
+Writes to part4_funding_valuation/funding_sources/ in the output folder: {SYMBOL}_funding_sources.md,
 with a header (currency, latest period, notes), a legend, then Sales and gross margin, Cash generation, Investment,
 Balance sheet and funding, and Debt and runway.
 Figures come from FMP's income statements, cash flow statements and balance sheets.
@@ -29,7 +29,7 @@ import requests
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
-STEP = os.path.join("part4_funding_valuation", "financial_status_sources")
+STEP = os.path.join("part4_funding_valuation", "funding_sources")
 
 BASE = "https://financialmodelingprep.com/stable"
 API_KEY = os.environ.get("FMP_API_KEY")
@@ -39,7 +39,7 @@ PERIODS = 12          # quarters fetched: 8 shown, plus 4 before them for their 
 YEARS = 10            # fiscal years fetched: 10 for the gross margin history; the other tables show 5
 YEARS_SHOWN = 5       # fiscal years in each annual table
 QUARTERS_SHOWN = 8    # quarters in each quarterly table
-BATCH_SIZE = 10       # companies per financial status read session
+BATCH_SIZE = 10       # companies per funding read session
 STALE = 456           # days (15 months); a latest fiscal year ending longer before the latest quarter is out of date
 
 LEGEND = """## Legend
@@ -504,7 +504,7 @@ def write_batches(rows, step_dir):
     rows = sorted(rows, key=lambda r: (r["industry"], r["company_name"]))
     groups = [rows[k:k + BATCH_SIZE] for k in range(0, len(rows), BATCH_SIZE)]
     lines = [f"Batch {i + 1}: " + ", ".join(r["symbol"] for r in g) for i, g in enumerate(groups)]
-    with open(os.path.join(step_dir, "financial_status_read_batches.md"), "w", encoding="utf-8") as fh:
+    with open(os.path.join(step_dir, "funding_read_batches.md"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines) + "\n")
 
 
@@ -540,7 +540,7 @@ def main():
         if problem:
             print(f"{symbol}: FAILED, {problem}")
             continue
-        with open(os.path.join(step_dir, f"{symbol}_financial_status_sources.md"), "w", encoding="utf-8") as fh:
+        with open(os.path.join(step_dir, f"{symbol}_funding_sources.md"), "w", encoding="utf-8") as fh:
             fh.write(text)
         print(f"{symbol}: written")
 
