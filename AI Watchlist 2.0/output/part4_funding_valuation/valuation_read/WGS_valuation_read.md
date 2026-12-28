@@ -1,0 +1,15 @@
+# WGS: GeneDx Holdings Corp.
+
+## What the price reflects
+
+At $52.76, GeneDx trades at 3.5 times trailing sales of $461 million, an enterprise value of about $1.6 billion. P/E is n/a because the company has lost money for four quarters; the P/Es of 1,876x and 1,490x in mid-2025 came from a brief spell of near-zero profit and say nothing useful. The $63 million loss in the March 2026 quarter is far larger than the quarters around it, which suggests a one-off charge, though the sources do not say. For a genetic testing laboratory with a 68% gross margin, 3.5 times sales is moderate (background knowledge: diagnostics labs often trade at around two to five times sales). The "+79pp vs 5-yr low" misleads, since the low is 2022's −11%, before the business was restructured; the margin rose from 44% in 2023 to 70% in 2025 and has held at 65% to 72% for two years, so today's multiples are measured at the company's current, much improved margin rather than a peak that is fading.
+
+The price ran far ahead of sales and has since fallen back. It rose from $76.86 in December 2024 to $130.06 in December 2025, with EV/sales reaching 8.0x while sales grew 40% to 67% a quarter. As growth slowed, it halved to $64.22 by March 2026, recovered to $72.30 by September, and has fallen to $52.76 since, 27% below the September quarter-end price and 62% below its 52-week high. The figures do not show why it fell after September. EV/sales has fallen from 8.0x to 3.5x. The price now assumes modest growth, around the single digits to low teens, with a slow path back to profit, not a return to the 40% to 50% growth of 2024 and 2025.
+
+## The price against current growth
+
+The current growth read describes growth that has slowed in every quarter, from 51.9% to 5.4%, with sales only 1.7% above December 2025 over three quarters, no contracted demand or guidance, shrinking institutional and software revenue, free cash flow of −$101 million and rising debt. Against that, the price roughly matches the growth the read supports, perhaps still assuming slightly more if the slowdown continues, since 3.5 times sales for a loss-making business growing 5% is not a deep discount. The gap is narrow. The price has fallen about 27% since the September quarter ended, so the read predates the move.
+
+## The price against potential growth
+
+The potential growth read sees AI-supported interpretation possibly helping genome sequencing spread into hospitals and newborn screening, which could add a few hundred million dollars of sales over several years, while software and data would add tens of millions at most, and it does not expect AI growth to show clearly before 2028. It describes AI so far as a support to testing and an add-on in software. A price that assumes modest growth roughly matches that read for the next few years and assigns little to the longer-dated upside; if adoption did spread, the price assumes less growth than the read allows, but the gap is moderate and uncertain. The price has fallen about 27% since the September quarter ended, so the read predates the move.

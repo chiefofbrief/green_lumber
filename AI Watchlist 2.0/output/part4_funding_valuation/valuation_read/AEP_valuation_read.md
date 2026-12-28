@@ -1,0 +1,15 @@
+# AEP: American Electric Power Company, Inc.
+
+## What the price reflects
+
+At $127.12, investors pay 5.3 times TTM sales and 20.6 times TTM earnings for AEP. EV/sales has stayed between 4.7x and 5.7x over the last two years, so it sits in the upper middle of its range, and most of EV is debt: net debt of $54.42 billion (current growth read) against a market cap of roughly $69 billion (P/E times TTM net income of about $3.36 billion, the four quarters summed). P/E has risen from 15.2x to 16.7x through most of 2025 to 19.2x to 23.7x in 2026, which is high for a regulated utility, where the high teens are more usual (background knowledge). Quarterly net income has been steady, between $582 million and $1.23 billion, so P/E is not obviously distorted by one-offs. The gross margin figures are unreliable: quarters swing between 9% and 71%, and the TTM 43% is far above every year of the ten-year history (24% to 32%), so the +17.7pp gap to the five-year low reflects FMP's figures rather than a real change in margins, and the multiples should not be adjusted for it.
+
+Over two years the price rose from $92.23 to $127.12, about 38%, while TTM sales grew about 9% in the latest year and about 8% the year before, roughly 17% over two years. The price has moved ahead of sales, and the rise in P/E shows that investors now pay more for each dollar of earnings. The price has risen about 7% since the September quarter ended. The price assumes that AEP's growth runs faster than its history for many years, in line with management's target of 9% to 11% annual earnings growth from 2027, driven by data center load.
+
+## The price against current growth
+
+The current growth read describes TTM sales growth of 8.9%, faster in the September 2026 quarter at 13.7%, with commercial sales, the best proxy for data centers, up 16% over nine months and supplying about 31% of the increase. Customer commitments of about 49 GW in Texas, rising deposits and a $100.4 billion five-year plan point to continued and probably faster growth. That fits what the price assumes, so the price roughly matches the growth the read supports. The read's caution is funding: free cash flow of −$4.07 billion, rising debt and share issuance, and reliance on regulators to allow costs into rates. Part of the growth may also come from higher rates rather than more electricity sold.
+
+## The price against potential growth
+
+The potential growth read sees sales reaching roughly $33 billion to $38 billion by 2031, $10 billion to $15 billion more than today, mostly from AI-related load, with growth building year by year from 2027 into the early 2030s. That works out to about 7% to 10% a year over five years (from $23.34 billion), close to the pace the price assumes. The price roughly matches the growth the read supports, perhaps assuming slightly less than the top of that range. The gap could open either way depending on how much of the letters of agreement and pending load becomes firm, which the read names as the main risk.

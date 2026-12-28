@@ -1,0 +1,15 @@
+# SEI: Solaris Energy Infrastructure, Inc.
+
+## What the price reflects
+
+At $71.00, investors pay 7.7 times TTM sales and 65.9 times TTM earnings for Solaris. Two years ago EV/sales was 3.0x to 3.4x, and it has climbed through 4.8x in December 2025 to a peak of 8.5x in June 2026. For a company that rents and runs gas generation equipment, 7.7x trailing sales is a high multiple, though trailing sales lag a business growing this fast: the September quarter alone was $341 million, against $936 million for the TTM. P/E rests on about $75 million of TTM net income (the four quarters summed), and the diluted share count rose 65.7%, which the current growth read says may partly reflect share classes and convertible debt being counted, so P/E is less reliable than EV/sales. The gross margin figures do not fit together: FY 2025 is shown at 46% while every 2025 quarter was 29% to 35%, and June 2026 jumped to 58%. The TTM 42% is far above 2020 to 2024 (10% to 27%) but below 2016 to 2019 (44% to 65%), so the +31.7pp gap mostly reflects the shift to power rather than a clear margin peak.
+
+Over two years the price rose from $28.78 to $71.00, about 147%, while quarterly sales rose about 254%. The price itself has trailed sales, but EV/sales more than doubled because net debt rose from $439 million to $2.23 billion and shares were issued. The price is little changed since the September quarter ended. The price assumes that very fast growth continues for several more years as the signed AI power contracts come online.
+
+## The price against current growth
+
+The current growth read describes TTM growth of 73.8% and a 104.4% jump in the September quarter, nearly all from AI data center power, with about 2.2 GW of signed contracts of seven to 18 years mostly still to deliver and management expecting adjusted EBITDA to more than double in 2027. That supports continued very fast growth, so the price roughly matches the growth the read supports. The read also gives reasons for caution that the price does not discount much: one customer made up 59% of quarterly sales, part of the latest jump came from equipment sales and construction that may not repeat, and growth is funded with outside money, with free cash flow of −$1.06 billion and another $1.23 billion of notes issued in October 2026.
+
+## The price against potential growth
+
+The potential growth read sees AI power sales plausibly reaching $2 billion to $3 billion a year by 2028, two to three times today's trailing sales, if the signed capacity and the 500 MW of equipment due from mid-2027 are delivered. At today's EV, sales on that scale would leave EV/sales close to where it stood in 2024 and 2025, before the contracts were signed, though more debt would raise EV in the meantime. The price roughly matches the growth the read supports: it already assumes that much of the increase arrives on time. Little room is left for delays in equipment, gas supply or funding, which the read names as risks, or for losing the dominant customer.

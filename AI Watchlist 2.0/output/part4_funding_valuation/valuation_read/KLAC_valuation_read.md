@@ -1,0 +1,15 @@
+# KLAC: KLA Corporation
+
+## What the price reflects
+
+At $139.58, investors pay 12.6 times trailing sales and 34.6 times trailing earnings for KLA. For a chip equipment maker these are high multiples, though KLA's 60%-plus gross margins and steady service revenue make it more profitable than most of its kind, and it has long traded richer. Against its own two years, the multiples sit in the middle: EV/sales ran from 8.0x to 29.2x and P/E from 24.4x to 81.9x. Neither the margin nor the earnings appear to mislead. Gross margin of 61% is within the 58% to 64% band of the last ten years, and net income has risen smoothly from $1.09B to $1.55B a quarter with no sign of large one-offs.
+
+How the price got here matters. Through 2025 it rose roughly in step with earnings, but in the first half of 2026 it ran far ahead: from $147.24 in March to $301.71 in June, when EV/sales hit 29.2x on sales that had grown only 15%. Since then it has fallen 54% from its high, including 28% since the end of the September quarter, from $194.93; the figures do not show why. Today's price is back near its level of March 2026, while sales and earnings are higher. At about $183B of enterprise value (12.6x × $14.51B), the price assumes the current acceleration carries through: about 9.6x the roughly $19B annualized rate implied by December guidance, which a company of KLA's margins could justify only if sales keep growing at a solid rate for several years.
+
+## The price against current growth
+
+The current growth read describes growth that has sped up for three quarters to +28.9% in September 2026, with December guidance implying about 43%, a backlog up 60% to $12.57B, mostly on AI demand, and supplier commitments of $5.97B. Margins are stable and the growth is volume-driven and organic. Against this, the price roughly matches the growth the read supports. Paying about 35x earnings for a business whose earnings are growing near 30% and whose backlog covers most of a year is consistent with the evidence. The read also notes risks the price must carry: a few customers carry more of the growth, the filings warn AI capital spending may not be sustainable, DRAM shortages could limit output, and China exports are restricted. The read predates the 28% fall in the price since the September quarter ended.
+
+## The price against potential growth
+
+The potential growth read judges that AI could lift sales toward $20–25B within a few years, 40–70% above trailing sales, as wafer equipment spending exceeds $200B in 2027 and process control intensity rises, with the gains showing through 2027 and 2028. On today's enterprise value, $20–25B of sales would be about 7x to 9x, still well above where KLA traded in 2024 and early 2025. So the price roughly matches the growth this read supports, with at most a narrow gap toward the price assuming slightly less. The read rests on chipmakers sustaining current spending, and a pause would show quickly in orders, which is the main risk to both the read and the price. The read predates the recent fall in the price.

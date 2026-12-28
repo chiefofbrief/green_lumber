@@ -1,0 +1,15 @@
+# EXLS: ExlService Holdings, Inc.
+
+## What the price reflects
+
+At $45.80, EXL trades at 3.1 times trailing sales and 26.5 times trailing earnings, a market cap of about $6.9 billion (26.5 × trailing net income of about $261 million). For an IT and business services firm growing in the mid-teens, that is a full but not extreme price (background knowledge: such firms more often trade nearer 2x sales and 20x earnings). The multiples look trustworthy. Net income has been steady at $58 to $69 million a quarter, with no sign of large one-off items, and gross margin has held at 38% to 39% for two years, in line with the 37% to 38% of the last five years and only slightly above the 34% to 35% of 2016 to 2020. The multiples are therefore measured at normal margins.
+
+Over two years the price has swung far more than the business. Sales grew steadily, from $481 million to $634 million a quarter, while the price fell from $47.21 in March 2025 to $25.86 in June 2026, taking P/E from 35.5x to 15.8x. It has since recovered to $45.80, just below its 52-week high: up 33% since the September quarter ended and 77% from the June low. Today's multiples sit in the middle of the two-year range (EV/sales 1.9x to 4.1x, P/E 15.8x to 36.4x), so the price is back where it was in 2025 while sales are about a quarter higher. The figures do not show why the price fell or recovered. The price assumes that recent mid-to-high-teens growth continues, with earnings growing alongside it, and that the decline in operations work does not overwhelm the growth in data and AI-led services.
+
+## The price against current growth
+
+The current growth read describes growth that is solid and speeding up: trailing sales up 15.6%, quarterly growth rising four quarters in a row to 19.7% (helped by two months of iMerit), and guidance raised every quarter to about 17% for 2026, with steady margins and free cash flow funding acquisitions and buybacks. Data and AI-led services grew 36% and supplied all the growth, while digital operations fell 2%. The price roughly matches that: about 26.5 times earnings for a company growing sales in the mid-to-high teens with a shrinking share count is consistent with growth continuing at the current pace. The risk the read flags, AI replacing operations work, is the reason the price does not assume more. The price has risen about 33% since the September quarter ended, so the read predates the move.
+
+## The price against potential growth
+
+The potential growth read sees AI adding roughly $1 billion to $1.5 billion of annual sales over three to four years, lifting sales by 40% to 60%, but net of AI displacing operations revenue, so a substantial gain rather than a drastic one, and the result is likely to be a larger, faster-growing services firm rather than a new kind of company. That is close to a continuation of mid-teens growth, which is what the price assumes. The price therefore roughly matches the growth the read supports, perhaps assuming slightly less if data and AI-led services keep growing 25% to 35%. The gap is narrow. The price has risen about 33% since the September quarter ended, so the read predates the move.

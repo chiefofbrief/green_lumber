@@ -1,0 +1,15 @@
+# STX: Seagate Technology Holdings plc
+
+## What the price reflects
+
+At $603.00, investors pay 10.1 times trailing sales of $13.80 billion and 31.5 times trailing net income of about $4.39 billion (the sum of the last four quarters). For a cyclical hard-drive maker this is a very high price: two years ago the shares traded at 2.6x to 3.7x sales and 12x to 20x earnings, and hardware makers of this kind have usually traded at low multiples of sales (background knowledge). The multiples are also measured at margins far above normal. Gross margin was 57% in the October quarter and 50% over four quarters, against 19% to 35% in every fiscal year from 2017 to 2025. At margins nearer the old range, earnings would be well under half of today's, and the P/E would be far higher. The P/E is also falling because earnings are rising fast: the latest quarter's net income of $1.76 billion was three times that of a year earlier.
+
+The price has run far ahead of sales. From $87.39 in December 2024 it rose about sevenfold to $848.99 at the end of the October 2026 quarter, while trailing sales rose about 72%, from roughly $8.0 billion (worked out from the quarterly sales and growth rates) to $13.80 billion, and EV/sales went from 2.9x to 14.1x. Since that quarter ended the price has fallen 29% to $603.00; it is 45% below its 52-week high but up 18% in the last month, so it has swung widely. Today's multiples set that price against figures from before the move. The price assumes that fast growth continues through 2027 and that much of the jump in margins lasts, rather than reverting as it has in past cycles.
+
+## The price against current growth
+
+The current growth read supports strong near-term growth: sales up 61% in the latest quarter and accelerating, 2027 capacity reported sold out, and management expecting 2027 growth to outpace 2026. It is less supportive of the durability of margins the price assumes. The read finds that cost of sales rose only about 13% while sales rose 61%, so much of the growth is pricing; it notes reservations are less binding than firm orders, customer concentration is rising, and the 2023 to 2024 downturn cut gross margin to 19%. The price assumes more growth than the read supports, chiefly in how long elevated prices and margins last, and the gap is moderate to wide. The read predates the large swings in the price since the October quarter ended.
+
+## The price against potential growth
+
+The potential growth read sees AI-related storage reaching roughly $5 billion to $8 billion of annual sales within a few years, against perhaps $2 billion to $3 billion today, a meaningful addition but "not a multiple of today's business," because supply is capped by three makers and growth comes mainly through more terabytes per drive and higher prices. It also says the pricing part of AI's contribution is the most exposed to reversal. A price that has risen about sevenfold in two years on 72% more sales, at 10x sales for a hard-drive maker, assumes more growth and more durable margins than this read supports. The gap is wide. The read predates the move in the price since the quarter ended.

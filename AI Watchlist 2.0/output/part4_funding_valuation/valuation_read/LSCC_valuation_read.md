@@ -1,0 +1,15 @@
+# LSCC: Lattice Semiconductor Corporation
+
+## What the price reflects
+
+At $179.71, investors pay 32.6 times trailing sales for Lattice, an enterprise value of about $26.4B (32.6x × $808.80M). The P/E of 571x says little, because trailing net income is only about $45M (the sum of the last four quarters), with a loss in January 2026 and falling profit in the October quarter as the AMI acquisition was added; that quarter likely carries deal costs and amortization, so GAAP earnings understate underlying profit (inference). EV/sales therefore leads. Even for a chip designer with 67% to 70% gross margins, 32.6x sales is very high, and it is the highest of the last two years, where the range was 13.9x to 28.5x. Margins are not the cause: trailing gross margin of 68% matches the 67% to 70% of the last four years. The trailing figures also understate the business now, since the October quarter was $291M and included only about ten weeks of AMI; with a full quarter of AMI, the run rate is near $1.3B, which still puts the price at about 20x sales.
+
+The price has run well ahead of sales. It tripled from $50.19 in June 2025 to $134.00 at the end of the October quarter while quarterly sales rose 2.3 times, part of that bought. Since then it has risen a further 34%, 73% in the last month alone, and is 5.5% below its 52-week high; the figures do not show why. The price assumes that very fast growth continues for several years, well beyond management's 60% target for 2027, and that earnings grow far faster still.
+
+## The price against current growth
+
+The current growth read describes very fast growth: FPGA sales up 89% organically in the October quarter, Compute and Communications up 132% on data center demand, and a management target of at least 60% growth in 2027, part of it from AMI's first full year. Against this, the price assumes more growth than the read supports, and the gap is wide. Even reaching the 2027 target, roughly $1.3B of sales, would leave the price near 20x those sales. The read adds reasons for caution: a record of sharp swings, little contracted demand with orders cancellable on 60 days' notice, sales through two distributors, net debt of $797M after AMI, and growth that should ease as comparisons get harder. The read predates the 34% rise in the price since the October quarter ended.
+
+## The price against potential growth
+
+The potential growth read judges that rising FPGA content per AI server and the AMI firmware could carry Lattice to $1.5B to $2B of annual sales within a few years, roughly doubling the company, with the combined offer adding mainly in 2027 and 2028. It also stresses that Lattice is a supporting component and cannot grow much faster than server counts and content per server. At today's enterprise value, $1.5B to $2B of sales would still be about 13x to 18x. So the price assumes more growth than this read supports. The gap is narrower than against current growth, but it is still wide: the price needs Lattice to reach the top of the read's range and keep growing beyond it. The read predates the recent rise in the price.

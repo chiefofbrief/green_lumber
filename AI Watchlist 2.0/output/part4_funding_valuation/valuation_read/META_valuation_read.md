@@ -1,0 +1,15 @@
+# META: Meta Platforms, Inc.
+
+## What the price reflects
+
+At $732.00, Meta trades at 7.9 times trailing sales of $242 billion and 24.9 times trailing earnings, a market cap of about $1.9 trillion (24.9 × trailing net income of about $75 billion). The P/E is pushed up by a one-off charge: the September 2026 quarter's $9.86 billion of net income was after a $9.89 billion settlement with state attorneys general (current growth read). Adding it back, before any tax effect, would give trailing earnings of about $85 billion and a P/E of about 22x. Even so, earnings have not kept pace with sales in 2026: net income fell from $26.8 billion in March to $15.9 billion in June while sales rose, consistent with rising infrastructure costs. For a highly profitable advertising platform growing in the mid-20s, both multiples are moderate (background knowledge). Gross margin of 81% is near its ten-year range of 78% to 87% and has slipped from 82% to 79% in the latest quarter, so margins do not flatter the multiples.
+
+Over two years the price has moved roughly with sales, with swings in between. It rose from $576 in March 2025 to $738 in June 2025, fell to $563 by June 2026 while growth peaked at 33%, taking EV/sales from 10.4x to 6.4x and P/E to 21x, then recovered to $732, about 6% below its 52-week high. It is up 16.4% in the last month but only about 1% since the September quarter ended. Over the two years the price rose about 27% while quarterly sales rose about 50%, so the multiples are lower than in 2025. The price assumes that growth in the 20s continues for some years, mainly from advertising, and that the heavy AI spending eventually pays off in earnings.
+
+## The price against current growth
+
+The current growth read describes growth of 26% to 28%, easing from a 33% peak but stronger than the slowdown suggests given tougher comparisons, almost entirely from advertising, with AI a substantial but unmeasured driver through better ranking and targeting. It also flags the costs: capex at 52.5% of sales, free cash flow negative in the latest quarter, net cash turned into net debt, and $454.5 billion of commitments, almost twice sales. Against that, the price roughly matches the growth the read supports, perhaps assuming slightly less on sales; the gap is narrow, and what the price questions is less the growth than how much of it reaches earnings after the spending.
+
+## The price against potential growth
+
+The potential growth read sees AI raising Meta's sales by something like a third or more over several years, mostly through advertising, with agentic commerce, WhatsApp business agents and AI devices unlikely to add material sales before 2028. Sustaining growth in the 20s for several years is roughly what the price assumes, so the price roughly matches the growth the read supports. The gap is narrow; the price does not appear to pay much for the newer businesses, which the read calls unproven, and it leaves the larger risk in whether the capacity being built earns its keep, which the read ties to growth holding up and to outside capital.

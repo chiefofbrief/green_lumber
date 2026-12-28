@@ -1,0 +1,15 @@
+# CRDO: Credo Technology Group Holding Ltd
+
+## What the price reflects
+
+At $91.62, investors pay 8.8 times trailing sales and 28.3 times trailing earnings for Credo. For a fabless chip and connectivity company growing over 100% a year, with gross margins in the mid-60s, these are modest multiples, and they are by far the lowest of the last two years: EV/sales ranged from 14.8x to 40.3x and P/E from 46.4x to 155x (ignoring the 2,300x of February 2025, when earnings were barely positive). Earnings look clean of large one-offs, though the dip in net income to $129.43M in the August 2026 quarter coincides with the DustPhotonics purchase and may include deal costs; the sources do not say. Margins are not inflated: trailing gross margin of 66% is within the 58% to 68% range of the last six years and has slipped from 69% to 64% over the year.
+
+The multiples fell because the price fell while sales doubled. Through 2025 the price ran far ahead of sales, peaking near $207 in August 2026; since then it has dropped 39% from $150.99 at the end of the October quarter, 21% in the last month alone, and is 70% below its 52-week high. Today's multiples set this much lower price against figures from before the fall, and the figures do not show why it fell. At 8.8x sales and 28x earnings, the price assumes that growth fades sharply from here, to rates far below the current 100%, or that some of today's sales are at risk.
+
+## The price against current growth
+
+The current growth read describes sales up 134% over four quarters and 101.5% in October, with dollar gains steady at $256M to $272M a quarter and quarter-to-quarter growth picking up from about 7% to 13%. Management guides to about 85% growth in fiscal 2027, implying about $2.47B, and inventory and supplier commitments back that up. On that guided figure, today's enterprise value of about $16.4B (8.8x × $1.86B) is under 7x sales. Against this, the price assumes much less growth than the read supports, and the gap is wide. The read does give the price a reason for caution: one customer, xAI, drove about 85% of the latest year's increase and another fell from 42% to 12% of revenue, so a swing at one buyer could cut sales quickly, and part of the optical growth is acquired. The read predates the 39% fall in the price since the October quarter ended.
+
+## The price against potential growth
+
+The potential growth read sees Credo as one of the best placed networking suppliers, with AECs as a standard for AI cluster links and a push into optical DSPs, transceivers, silicon photonics and microLED cables. It judges that sales could plausibly reach several times their fiscal 2026 level of $1.34B within a few years, with AI the source of essentially all growth, and places the optical and microLED steps from 2027 onward. A price that implies fading growth assumes far less than this, so the gap is wide. The read itself names what could close it from the other side: concentration in a few customers, execution on new technologies, and the risk that co-packaged optics reduce the value of pluggable DSPs. The read predates the recent fall in the price.

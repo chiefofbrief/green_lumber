@@ -1,0 +1,15 @@
+# IFNNY: Infineon Technologies AG
+
+## What the price reflects
+
+At $52.63, investors pay 4.2 times trailing sales and 42.4 times trailing earnings for Infineon. For a large, capital-intensive power chip maker whose sales are mostly automotive and industrial, these are fairly full multiples, but they sit at the low end of the company's own two-year range: EV/sales ran from 2.9x to 7.7x and P/E from 41.3x to 94.6x. Margins are not distorting the picture: trailing gross margin of 40% is only 1.2 points above the five-year low and within the 37% to 45% band of the last ten years, so earnings are not flattered by unusual margins. Reported net income may understate underlying earnings somewhat, because Infineon's GAAP results carry amortization from past acquisitions such as Cypress (background knowledge), so the P/E likely looks higher than it would on underlying profit.
+
+Over two years the price ran well ahead of sales. It nearly tripled from $32.43 in December 2024 to $93.96 in June 2026, while quarterly sales rose about 38%, and EV/sales almost doubled in a single quarter to 7.7x. It has since fallen 22% from $67.33 at the end of the September quarter, and is 49% below its 52-week high, although it rose 9.8% over the last month; the figures do not show why it moved. At today's level, the price assumes that the accelerating growth reaches roughly the guided €20B for fiscal 2027 (4.2x × €16.38B ÷ €20B gives about 3.4x those sales), and then settles to a more moderate rate rather than continuing to accelerate.
+
+## The price against current growth
+
+The current growth read describes growth that has improved for seven quarters in a row, to +19.3% in September 2026, with management guiding to €20B in fiscal 2027, 22% above fiscal 2026, orders exceeding expected shipments, and data centers at nearly €4B of that. Much of the guided increase is already in the current run rate of €18.8B annualized. Against this, the price roughly matches the growth the read supports. The read also gives reasons not to pay much more: most of the business has just come through a cyclical decline, part of the growth is a recovery and part acquired, and net debt has stayed near €5.2B. The read predates the 22% fall in the price since the September quarter ended.
+
+## The price against potential growth
+
+The potential growth read sees Infineon as very well placed in data center power, with AI data centers plausibly growing to a quarter or more of sales over several years, adding perhaps 15–25% to sales relative to the fiscal 2026 base, with 800 V DC and solid-state transformer products adding from 2027 onward. It calls the gain large in euros but not drastic for a company of this size. Set against a price that already assumes the guided €20B and moderate growth beyond it, the price roughly matches the growth the read supports. Much of that 15–25% overlaps with the fiscal 2027 guidance itself, so the read leaves little extra growth that the price is not already paying for, and the gap is narrow in either direction. The read predates the recent fall in the price.

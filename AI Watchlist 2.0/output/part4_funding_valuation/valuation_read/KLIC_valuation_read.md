@@ -1,0 +1,15 @@
+# KLIC: Kulicke and Soffa Industries, Inc.
+
+## What the price reflects
+
+At $56.23, investors pay 2.1 times trailing sales and 16.3 times trailing earnings for Kulicke and Soffa. For a chip packaging equipment maker these are low multiples, and they are near the bottom of the company's own two-year range, where EV/sales ran from 1.8x to 6.2x. The P/E history is not a useful guide, because earnings were tiny or negative through 2025, giving readings from 55x to nearly 9,900x; the March 2025 quarter carried a loss of $84.52M on a 25% gross margin, which looks like a one-off charge, but it has now dropped out of the trailing figures. Today's earnings look clean. Margins are not inflated: trailing gross margin of 48% is 10.3 points above the five-year low, but that low was the 38% of fiscal 2024, a trough, and 48% matches the 46% to 50% the company earned in most of the last ten years.
+
+The price ran far ahead of sales and then gave most of it back. It rose from $33.06 in March 2025 to $121.33 in July 2026, then fell to $100.77 by the end of the October quarter and to $56.23 today, down 44% since the quarter ended and 58% below its 52-week high; the figures do not show why. Today's enterprise value of about $2.5B (2.1x × $1.18B) is only about 1.5 times the $1.64B annualized rate of the latest quarter. The price assumes that the current boom fades and that sales fall back toward earlier levels, as they did after fiscal 2022.
+
+## The price against current growth
+
+The current growth read describes sales up 80.9% in fiscal 2026 and 131.1% in the latest quarter, with backlog nearly tripled to $720.3M and bookings of $1.66B, so fiscal 2027 sales would be about 39% higher even if quarterly sales only held. Against this, the price assumes less growth than the read supports, and the gap is wide for the coming year. The read itself, though, explains much of the price's caution: ball bonding comes in sharp waves, sales halved in fiscal 2023, the AI link is mostly indirect, two China-based buyers make up nearly 30% of sales, orders can be cancelled, and free cash flow was only $50.10M. A price that assumes a downturn after the backlog ships is a reading of that cycle, not a denial of the current growth. The read predates the 44% fall in the price since the October quarter ended.
+
+## The price against potential growth
+
+The potential growth read judges that AI could plausibly help sustain sales around $1.5–2B, two to three times the fiscal 2025 trough, if packaging capacity keeps expanding and thermo-compression bonding becomes a business of several hundred million dollars, building over 2027 and 2028. On today's enterprise value, sustained sales of $1.5–2B would be only 1.2x to 1.7x. So the price assumes less growth than this read supports, and the gap is moderate to wide. The read is itself uncertain about durability: much of today's gain is a ball bonding wave that could reverse, its TCB share is unproven, and hybrid bonding threatens wire bonding over time. The read predates the recent fall in the price.
