@@ -9,7 +9,7 @@ For each company: fetches FMP stock news for the last 13 weeks, one request per 
 AI-related articles per week (newest first), and writes {SYMBOL}_news.md: the News section.
 Needs the FMP_API_KEY environment variable.
 
-Writes to part2_confirmed_ai_companies/5_ai_role_sources/parts/ in the output folder.
+Writes to part2_confirmed_ai_companies/ai_role_sources/parts/ in the output folder.
 Default output folder: AI Watchlist 2.0/output.
 """
 
@@ -23,7 +23,7 @@ import urllib.request
 from datetime import date, timedelta
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output")
-PARTS = os.path.join("part2_confirmed_ai_companies", "5_ai_role_sources", "parts")
+PARTS = os.path.join("part2_confirmed_ai_companies", "ai_role_sources", "parts")
 
 # ---------------------------------------------------------------------------
 # News

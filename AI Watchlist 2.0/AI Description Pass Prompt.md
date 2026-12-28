@@ -27,11 +27,11 @@ It prints the `{SUBSECTOR}` section of `AI Sub-Sectors.md`. Read all of it close
 
 ### 2. Start the picks file
 Run this command exactly as written, with `{SUBSECTOR}` filled in. It creates the folder if needed and `ai_description_picks_{SUBSECTOR}.md` empty, or empties one left by an earlier session:
-`mkdir -p "AI Watchlist 2.0/output/part1_potential_ai_companies/3_description_pass" && : > "AI Watchlist 2.0/output/part1_potential_ai_companies/3_description_pass/ai_description_picks_{SUBSECTOR}.md"`
+`mkdir -p "AI Watchlist 2.0/output/part1_potential_ai_companies/description_pass" && : > "AI Watchlist 2.0/output/part1_potential_ai_companies/description_pass/ai_description_picks_{SUBSECTOR}.md"`
 
 ### 3. Read the companies and decide, one chunk at a time
 Read `ai_keyword_match_{SUBSECTOR}.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-`python3 - "AI Watchlist 2.0/output/part1_potential_ai_companies/2_keyword_match/ai_keyword_match_{SUBSECTOR}.md" <chunk number> <<'PY'`
+`python3 - "AI Watchlist 2.0/output/part1_potential_ai_companies/keyword_match/ai_keyword_match_{SUBSECTOR}.md" <chunk number> <<'PY'`
 - After chunk 1, say how many chunks there are, and report your progress after every ten chunks.
 
 For each company in the chunk, answer the question: is it positioned to meaningfully benefit from the growth of the `{SUBSECTOR}` sub-sector, based on the products and services it offers or could reasonably offer?
@@ -108,7 +108,7 @@ PY
 
 ## Append Command
 ```bash
-cat >> "AI Watchlist 2.0/output/part1_potential_ai_companies/3_description_pass/ai_description_picks_{SUBSECTOR}.md" <<'EOF'
+cat >> "AI Watchlist 2.0/output/part1_potential_ai_companies/description_pass/ai_description_picks_{SUBSECTOR}.md" <<'EOF'
 SYMBOL:reason
 SYMBOL:reason
 EOF

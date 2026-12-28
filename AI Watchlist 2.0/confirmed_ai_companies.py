@@ -6,14 +6,14 @@ Usage (from the repository root):
     python3 "AI Watchlist 2.0/confirmed_ai_companies.py" [--out DIR]
 
 Checks that every company in potential_ai_companies.csv has a complete judge file in
-part2_confirmed_ai_companies/8_ai_role_judge/{SYMBOL}_ai_role_judge.md.
+part2_confirmed_ai_companies/ai_role_judge/{SYMBOL}_ai_role_judge.md.
 A judge file is complete if it starts with "# SYMBOL:" and
 has a Sub-sectors line (sub-sector names or none), a Decision line (keep or drop) and a Reason line with text.
 If any check fails, it lists every problem and writes nothing. Otherwise it writes, in industry order:
     confirmed_ai_companies.csv   at the top of the output folder: the kept companies, with the columns of
                                  potential_ai_companies.csv and the judge's sub-sectors (empty for a kept
                                  company with none)
-    ai_role_judged_all.md        in part2_confirmed_ai_companies/9_confirmed_ai_companies/: every company's
+    ai_role_judged_all.md        in part2_confirmed_ai_companies/confirmed_ai_companies/: every company's
                                  judgment, for reference
 Makes no API calls.
 
@@ -69,7 +69,7 @@ def main():
         print(__doc__)
         sys.exit(1)
     part_dir = os.path.join(out_dir, "part2_confirmed_ai_companies")
-    step_dir = os.path.join(part_dir, "9_confirmed_ai_companies")
+    step_dir = os.path.join(part_dir, "confirmed_ai_companies")
     candidates_path = os.path.join(out_dir, "potential_ai_companies.csv")
     if not os.path.exists(candidates_path):
         print("No potential_ai_companies.csv in the output folder.")
@@ -81,7 +81,7 @@ def main():
     failed, judged = [], []
     for row in rows:
         symbol = row["symbol"]
-        fields, problems = judgment(symbol, os.path.join(part_dir, "8_ai_role_judge", f"{symbol}_ai_role_judge.md"))
+        fields, problems = judgment(symbol, os.path.join(part_dir, "ai_role_judge", f"{symbol}_ai_role_judge.md"))
         if problems:
             failed.append(f"{symbol}: {'; '.join(problems)}")
         else:

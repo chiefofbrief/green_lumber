@@ -8,7 +8,7 @@ Usage (from the repository root):
 Checks that every company in confirmed_ai_companies.csv has a complete current growth read and potential
 growth read: the file exists, starts with "# SYMBOL:", and has the read's four section headings in order,
 each with text under it. If any read fails, it lists every problem and writes nothing. Otherwise it writes,
-in industry order, to part3_growth/13_growth_judge_batches/:
+in industry order, to part3_growth/growth_judge_batches/:
     current_growth_judge_batches.md    the companies in batches of BATCH_SIZE, for the current growth judge
     potential_growth_judge_batches.md  the same batches, for the potential growth judge
     current_growth_reads_all.md        every current growth read, for reference
@@ -26,10 +26,10 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
 READS = {  # lens: (read folder, section headings in order)
-    "current": ("11_current_growth_read",
+    "current": ("current_growth_read",
                 ["How fast sales are growing", "Growth coming in the near term",
                  "How much of the growth is AI", "Whether the growth can last"]),
-    "potential": ("12_potential_growth_read",
+    "potential": ("potential_growth_read",
                   ["The AI opportunity", "Ability to execute", "Impact on sales", "Timing"]),
 }
 BATCH_SIZE = 30   # companies per judge session
@@ -63,7 +63,7 @@ def main():
         print(__doc__)
         sys.exit(1)
     growth_dir = os.path.join(out_dir, "part3_growth")
-    step_dir = os.path.join(growth_dir, "13_growth_judge_batches")
+    step_dir = os.path.join(growth_dir, "growth_judge_batches")
     companies_path = os.path.join(out_dir, "confirmed_ai_companies.csv")
     if not os.path.exists(companies_path):
         print("No confirmed_ai_companies.csv in the output folder.")

@@ -14,7 +14,7 @@ Usage (from the repository root):
     python3 "AI Watchlist 2.0/ai_role_sources.py" --combine-only SYMBOL [SYMBOL ...] [--out DIR]
         Only rebuilds the sources files from the outputs already in the folder.
 
-Writes to part2_confirmed_ai_companies/5_ai_role_sources/ in the output folder. Sources file per company,
+Writes to part2_confirmed_ai_companies/ai_role_sources/ in the output folder. Sources file per company,
 {SYMBOL}_ai_role_sources.md: header (symbol, name from potential_ai_companies.csv if it is there, No SEC filings
 flag), then Description (from potential_ai_companies.csv), Revenue breakdown, Filing passages and News, from
 parts/{SYMBOL}_revenue.md, parts/{SYMBOL}_filings.md and parts/{SYMBOL}_news.md.
@@ -74,7 +74,7 @@ def main():
         del args[i:i + 2]
     combine_only = "--combine-only" in args
     args = [a for a in args if a != "--combine-only"]
-    step_dir = os.path.join(out_dir, "part2_confirmed_ai_companies", "5_ai_role_sources")
+    step_dir = os.path.join(out_dir, "part2_confirmed_ai_companies", "ai_role_sources")
     candidates_path = os.path.join(out_dir, "potential_ai_companies.csv")
     rows = []
     if os.path.exists(candidates_path):

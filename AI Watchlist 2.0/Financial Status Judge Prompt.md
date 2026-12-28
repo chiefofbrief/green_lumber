@@ -19,16 +19,16 @@ You answer it from the company's financial status read, with `yes, even in a dow
 
 ### 1. Find the batch
 Read `financial_status_judge_batches.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-`python3 - "AI Watchlist 2.0/output/part4_funding_valuation/20_funding_valuation_judge_batches/financial_status_judge_batches.md" <chunk number> <<'PY'`
+`python3 - "AI Watchlist 2.0/output/part4_funding_valuation/funding_valuation_judge_batches/financial_status_judge_batches.md" <chunk number> <<'PY'`
 
 Do the first batch not marked done. If you were given a batch number, do that batch instead. Note the batch's symbols and the total number of batches. If you were not given a number and every batch is marked done, say so and stop.
 
 ### 2. Judge each company
 For each symbol in the batch, in order:
 1. Read `{SYMBOL}_financial_status_read.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-   `python3 - "AI Watchlist 2.0/output/part4_funding_valuation/17_financial_status_read/{SYMBOL}_financial_status_read.md" <chunk number> <<'PY'`
+   `python3 - "AI Watchlist 2.0/output/part4_funding_valuation/financial_status_read/{SYMBOL}_financial_status_read.md" <chunk number> <<'PY'`
 2. Decide the **Decision**, and write the **Reason**, as defined in the **Output** section.
-3. Save the file with the Write tool at `AI Watchlist 2.0/output/part4_funding_valuation/21_financial_status_judge/{SYMBOL}_financial_status_judge.md`, in the format shown in the **Output** section.
+3. Save the file with the Write tool at `AI Watchlist 2.0/output/part4_funding_valuation/financial_status_judge/{SYMBOL}_financial_status_judge.md`, in the format shown in the **Output** section.
 4. Move to the next company.
 
 ### 3. Mark the batch done

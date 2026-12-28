@@ -46,22 +46,22 @@ Potential growth reasons beyond the growth that already shows. From the AI role 
   - `confirmed_ai_companies.csv`
   - `high_growth_ai_companies.csv`
 - **`part1_potential_ai_companies/`**
-  - `2_keyword_match/`
-  - `3_description_pass/`
+  - `keyword_match/`
+  - `description_pass/`
 - **`part2_confirmed_ai_companies/`**
-  - `5_ai_role_sources/` (with `parts/`)
-  - `6_ai_role_read/`
-  - `7_ai_role_judge_batches/`
-  - `8_ai_role_judge/`
-  - `9_confirmed_ai_companies/`
+  - `ai_role_sources/` (with `parts/`)
+  - `ai_role_read/`
+  - `ai_role_judge_batches/`
+  - `ai_role_judge/`
+  - `confirmed_ai_companies/`
 - **`part3_growth/`**
-  - `10_growth_sources/`
-  - `11_current_growth_read/`
-  - `12_potential_growth_read/`
-  - `13_growth_judge_batches/`
-  - `14_current_growth_judge/`
-  - `14_potential_growth_judge/`
-  - `15_high_growth_ai_companies/`
+  - `growth_sources/`
+  - `current_growth_read/`
+  - `potential_growth_read/`
+  - `growth_judge_batches/`
+  - `current_growth_judge/`
+  - `potential_growth_judge/`
+  - `high_growth_ai_companies/`
 
 Each step's Output section lists its files.
 
@@ -133,7 +133,7 @@ None.
 - It relies on FMP's descriptions, which can be out of date or leave out businesses.
 
 #### Output
-In `output/part1_potential_ai_companies/2_keyword_match/`:
+In `output/part1_potential_ai_companies/keyword_match/`:
 - `ai_keyword_match_{subsector}.md`: 12 files, one per sub-sector. These are what the model reads in step 3. Each company is one entry, sorted by industry, then company name: a tag `[SYMBOL | Company Name | Industry | matches]` followed by its description. A company matched by its industry alone is tagged `no match`.
 - `ai_keyword_match_all.csv`: one row per matched company. Step 4 uses it to check the picks. Its columns:
   - `symbol`, `company_name`, `industry`, `description`: from `ai_market_screen.csv`;
@@ -162,7 +162,7 @@ Give `AI Description Pass Prompt.md` to the model with one sub-sector name. Run 
 - A long list, such as networking's 277 companies, is judged in one session, and later companies can get less care.
 
 #### Output
-In `output/part1_potential_ai_companies/3_description_pass/`:
+In `output/part1_potential_ai_companies/description_pass/`:
 - `ai_description_picks_{subsector}.md`: one file per sub-sector, one line per kept company, as `SYMBOL:reason`. A company can be kept in several sub-sectors.
 
 The model's reply gives the number of chunks read and companies kept.
@@ -264,7 +264,7 @@ The source file puts the first three together under a header with the symbol and
 - News can include articles about a different company with a similar name, and FMP's figures can belong to the wrong company or disagree with the filings.
 
 #### Output
-In `output/part2_confirmed_ai_companies/5_ai_role_sources/`:
+In `output/part2_confirmed_ai_companies/ai_role_sources/`:
 - `{SYMBOL}_ai_role_sources.md`: one per company, the file the AI role read reads.
 - `ai_role_read_batches.md`: the read batches (see What it does).
 - `parts/`: `{SYMBOL}_filings.md`, `{SYMBOL}_revenue.md` and `{SYMBOL}_news.md`, the three scripts' outputs that the source files are built from.
@@ -294,7 +294,7 @@ Points from the model's own knowledge are labeled "(background knowledge)".
 - The batch size (10) hasn't been tested on every mix of companies. A batch where many companies have large source files, such as big chip or networking companies, could push the session toward its context limit or leave later reads with less care.
 
 #### Output
-In `output/part2_confirmed_ai_companies/6_ai_role_read/`:
+In `output/part2_confirmed_ai_companies/ai_role_read/`:
 - `{SYMBOL}_ai_role_read.md`: one per company, starting `# SYMBOL: Company Name`, with three sections:
   - What it does in AI today (up to 300 words);
   - Its other businesses (up to 150 words);
@@ -333,7 +333,7 @@ None.
 - It can't tell a read from an earlier run from a new one, so a full rerun must start with an empty `output/` folder.
 
 #### Output
-In `output/part2_confirmed_ai_companies/7_ai_role_judge_batches/`:
+In `output/part2_confirmed_ai_companies/ai_role_judge_batches/`:
 - `ai_role_judge_batches.md`: the judge batches (see What it does).
 - `ai_role_reads_all.md`: every read, in industry order. For reference only; no later step uses it.
 
@@ -371,7 +371,7 @@ Points from the model's own knowledge are labeled "(background knowledge)".
 - Keeping companies whose role is real but unsized makes the list lean inclusive. That's by design: the growth step narrows it further.
 
 #### Output
-In `output/part2_confirmed_ai_companies/8_ai_role_judge/`:
+In `output/part2_confirmed_ai_companies/ai_role_judge/`:
 - `{SYMBOL}_ai_role_judge.md`: one per company, starting `# SYMBOL: Company Name`, then three lines:
   - `Sub-sectors:` the sub-sectors where its role sits, separated by commas, or `none`;
   - `Decision:` keep or drop;
@@ -415,7 +415,7 @@ None.
 - `confirmed_ai_companies.csv`, at the top of `output/`: one row per kept company, with these columns:
   - `symbol`, `company_name`, `industry`, `description`: from `potential_ai_companies.csv`;
   - `subsectors`: the judge's sub-sectors, separated by ", ". Empty for a kept company with none.
-- `ai_role_judged_all.md`, in `output/part2_confirmed_ai_companies/9_confirmed_ai_companies/`: every company's judge file (heading, Sub-sectors, Decision, Reason), in industry order. For reference only.
+- `ai_role_judged_all.md`, in `output/part2_confirmed_ai_companies/confirmed_ai_companies/`: every company's judge file (heading, Sub-sectors, Decision, Reason), in industry order. For reference only.
 
 It prints the number judged, kept and dropped, and how many were kept with no sub-sector.
 
@@ -494,7 +494,7 @@ python3 "AI Watchlist 2.0/growth_sources.py"
 - Companies without SEC filings get the figures only.
 
 #### Output
-In `output/part3_growth/10_growth_sources/`:
+In `output/part3_growth/growth_sources/`:
 - `{SYMBOL}_growth_sources.md`: one per company, the file the current growth read reads.
 - `current_growth_read_batches.md` and `potential_growth_read_batches.md`: the read batches (see What it does).
 
@@ -531,7 +531,7 @@ Points from the model's own knowledge are labeled "(background knowledge)".
 - It can miss acquisitions or misread figures.
 
 #### Output
-In `output/part3_growth/11_current_growth_read/`:
+In `output/part3_growth/current_growth_read/`:
 - `{SYMBOL}_current_growth_read.md`: one per company, starting `# SYMBOL: Company Name`, then a `Sales TTM:` line with the TTM sales, currency and latest period, then four sections:
   - How fast sales are growing (up to 300 words);
   - Growth coming in the near term (up to 200 words);
@@ -570,7 +570,7 @@ Points from the model's own knowledge are labeled "(background knowledge)".
 - The model's own knowledge, which the read draws on more than the earlier reads do, can be out of date.
 
 #### Output
-In `output/part3_growth/12_potential_growth_read/`:
+In `output/part3_growth/potential_growth_read/`:
 - `{SYMBOL}_potential_growth_read.md`: one per company, starting `# SYMBOL: Company Name`, with four sections:
   - The AI opportunity (up to 300 words);
   - Ability to execute (up to 300 words);
@@ -610,7 +610,7 @@ None.
 - It can't tell a read from an earlier run from a new one, so a full rerun must start with an empty `output/` folder.
 
 #### Output
-In `output/part3_growth/13_growth_judge_batches/`:
+In `output/part3_growth/growth_judge_batches/`:
 - `current_growth_judge_batches.md` and `potential_growth_judge_batches.md`: the judge batches (see What it does).
 - `current_growth_reads_all.md` and `potential_growth_reads_all.md`: every read of each kind, in industry order. For reference only; no later step uses them.
 
@@ -649,7 +649,7 @@ It judges from the read alone.
 - Each batch holds up to 30 companies from the same industries, so a judge could compare them with each other, or judge the later ones less carefully. The prompts warn against both.
 
 #### Output
-In `output/part3_growth/14_current_growth_judge/` and `output/part3_growth/14_potential_growth_judge/`:
+In `output/part3_growth/current_growth_judge/` and `output/part3_growth/potential_growth_judge/`:
 - `{SYMBOL}_current_growth_judge.md` and `{SYMBOL}_potential_growth_judge.md`: one per company for each judge, starting `# SYMBOL: Company Name`, then two lines:
   - `Decision:` `yes`, `yes, multiplying` or `no`;
   - `Reason:` three to five sentences explaining the decision.
@@ -691,7 +691,7 @@ None.
 - `high_growth_ai_companies.csv`, at the top of `output/`: one row per kept company, in industry order, with these columns:
   - `symbol`, `company_name`, `industry`, `subsectors`: from `confirmed_ai_companies.csv`;
   - `current_growth` and `potential_growth`: each judge's answer.
-- `current_growth_judged_all.md` and `potential_growth_judged_all.md`, in `output/part3_growth/15_high_growth_ai_companies/`: every company's judge file for each judge (heading, Decision, Reason), in industry order. For reference only.
+- `current_growth_judged_all.md` and `potential_growth_judged_all.md`, in `output/part3_growth/high_growth_ai_companies/`: every company's judge file for each judge (heading, Decision, Reason), in industry order. For reference only.
 
 It prints the number judged, the number kept and how many of those were kept on both lenses, and for each judge, how many got each answer.
 
@@ -735,7 +735,7 @@ python3 "AI Watchlist 2.0/financial_status_sources.py"
 - Debt divided by operating cash flow, and cash runway, assume the last four quarters continue, and runway leaves out undrawn credit lines.
 
 #### Output
-In `output/part4_funding_valuation/16_financial_status_sources/`:
+In `output/part4_funding_valuation/financial_status_sources/`:
 - `{SYMBOL}_financial_status_sources.md`: one per company, the file the financial status read reads.
 - `financial_status_read_batches.md`: the read batches (see What it does).
 
@@ -770,7 +770,7 @@ Points from the model's own knowledge are labeled "(background knowledge)".
 - It can miss acquisitions paid in shares or with debt, because the figures show only cash paid.
 
 #### Output
-In `output/part4_funding_valuation/17_financial_status_read/`:
+In `output/part4_funding_valuation/financial_status_read/`:
 - `{SYMBOL}_financial_status_read.md`: one per company, starting `# SYMBOL: Company Name`, then three sections:
   - How much it reinvests, and whether its own cash pays for it (up to 200 words);
   - How dependable that cash is (up to 200 words);
@@ -828,7 +828,7 @@ python3 "AI Watchlist 2.0/valuation_sources.py"
 - P/E uses reported net income, so one-off gains and charges move it.
 
 #### Output
-In `output/part4_funding_valuation/18_valuation_sources/`:
+In `output/part4_funding_valuation/valuation_sources/`:
 - `{SYMBOL}_valuation_sources.md`: one per company, the file the valuation read reads.
 - `valuation_read_batches.md`: the read batches (see What it does).
 
@@ -866,7 +866,7 @@ Points from the model's own knowledge are labeled "(background knowledge)", and 
 - Where FMP's figures are inconsistent, the read says so and doesn't draw conclusions from them.
 
 #### Output
-In `output/part4_funding_valuation/19_valuation_read/`:
+In `output/part4_funding_valuation/valuation_read/`:
 - `{SYMBOL}_valuation_read.md`: one per company, starting `# SYMBOL: Company Name`, then three sections:
   - What the price reflects (up to 300 words);
   - The price against current growth (up to 200 words);
@@ -906,7 +906,7 @@ None.
 - It checks both reads every time, so refreshing valuation alone also rewrites the financial status judge batches. They come out the same, but any done marks in that file are cleared.
 
 #### Output
-In `output/part4_funding_valuation/20_funding_valuation_judge_batches/`:
+In `output/part4_funding_valuation/funding_valuation_judge_batches/`:
 - `financial_status_judge_batches.md` and `valuation_judge_batches.md`: the judge batches (see What it does).
 - `financial_status_reads_all.md` and `valuation_reads_all.md`: every read of each kind, in industry order. For reference only; no later step uses them.
 

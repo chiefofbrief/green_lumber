@@ -21,16 +21,16 @@ You describe each company; you do not judge it. Later steps build on your read, 
 
 ### 1. Find the batch
 Read `financial_status_read_batches.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-`python3 - "AI Watchlist 2.0/output/part4_funding_valuation/16_financial_status_sources/financial_status_read_batches.md" <chunk number> <<'PY'`
+`python3 - "AI Watchlist 2.0/output/part4_funding_valuation/financial_status_sources/financial_status_read_batches.md" <chunk number> <<'PY'`
 
 Do the first batch not marked done. If you were given a batch number, do that batch instead. Note the batch's symbols and the total number of batches. If you were not given a number and every batch is marked done, say so and stop.
 
 ### 2. Read and write each company
 For each symbol in the batch, in order:
 1. Read `{SYMBOL}_financial_status_sources.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-   `python3 - "AI Watchlist 2.0/output/part4_funding_valuation/16_financial_status_sources/{SYMBOL}_financial_status_sources.md" <chunk number> <<'PY'`
+   `python3 - "AI Watchlist 2.0/output/part4_funding_valuation/financial_status_sources/{SYMBOL}_financial_status_sources.md" <chunk number> <<'PY'`
 2. Write **How much it reinvests, and whether its own cash pays for it**, **How dependable that cash is** and **What fills the gap, and whether it could hold up in a downturn**, as defined in the **Output** section.
-3. Save the read with the Write tool at `AI Watchlist 2.0/output/part4_funding_valuation/17_financial_status_read/{SYMBOL}_financial_status_read.md`, in the format shown in the **Output** section.
+3. Save the read with the Write tool at `AI Watchlist 2.0/output/part4_funding_valuation/financial_status_read/{SYMBOL}_financial_status_read.md`, in the format shown in the **Output** section.
 4. Move to the next company.
 
 ### 3. Mark the batch done

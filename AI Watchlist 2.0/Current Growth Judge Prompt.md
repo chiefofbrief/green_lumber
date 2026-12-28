@@ -19,16 +19,16 @@ You answer it from the company's current growth read, with `yes`, `yes, multiply
 
 ### 1. Find the batch
 Read `current_growth_judge_batches.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-`python3 - "AI Watchlist 2.0/output/part3_growth/13_growth_judge_batches/current_growth_judge_batches.md" <chunk number> <<'PY'`
+`python3 - "AI Watchlist 2.0/output/part3_growth/growth_judge_batches/current_growth_judge_batches.md" <chunk number> <<'PY'`
 
 Do the first batch not marked done. If you were given a batch number, do that batch instead. Note the batch's symbols and the total number of batches. If you were not given a number and every batch is marked done, say so and stop.
 
 ### 2. Judge each company
 For each symbol in the batch, in order:
 1. Read `{SYMBOL}_current_growth_read.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-   `python3 - "AI Watchlist 2.0/output/part3_growth/11_current_growth_read/{SYMBOL}_current_growth_read.md" <chunk number> <<'PY'`
+   `python3 - "AI Watchlist 2.0/output/part3_growth/current_growth_read/{SYMBOL}_current_growth_read.md" <chunk number> <<'PY'`
 2. Decide the **Decision**, and write the **Reason**, as defined in the **Output** section.
-3. Save the file with the Write tool at `AI Watchlist 2.0/output/part3_growth/14_current_growth_judge/{SYMBOL}_current_growth_judge.md`, in the format shown in the **Output** section.
+3. Save the file with the Write tool at `AI Watchlist 2.0/output/part3_growth/current_growth_judge/{SYMBOL}_current_growth_judge.md`, in the format shown in the **Output** section.
 4. Move to the next company.
 
 ### 3. Mark the batch done

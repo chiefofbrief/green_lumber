@@ -24,7 +24,7 @@ You describe each company; you do not judge it. Later steps decide which compani
 
 ### 1. Find the batch
 Read `ai_role_read_batches.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-`python3 - "AI Watchlist 2.0/output/part2_confirmed_ai_companies/5_ai_role_sources/ai_role_read_batches.md" <chunk number> <<'PY'`
+`python3 - "AI Watchlist 2.0/output/part2_confirmed_ai_companies/ai_role_sources/ai_role_read_batches.md" <chunk number> <<'PY'`
 
 Do the first batch not marked done. If you were given a batch number, do that batch instead. Note the batch's symbols and the total number of batches. If you were not given a number and every batch is marked done, say so and stop.
 
@@ -35,10 +35,10 @@ Read `AI Sub-Sectors.md` in full with the **`Reader Script`** (at the end of thi
 ### 3. Read and write each company
 For each symbol in the batch, in order:
 1. Read `{SYMBOL}_ai_role_sources.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-   `python3 - "AI Watchlist 2.0/output/part2_confirmed_ai_companies/5_ai_role_sources/{SYMBOL}_ai_role_sources.md" <chunk number> <<'PY'`
+   `python3 - "AI Watchlist 2.0/output/part2_confirmed_ai_companies/ai_role_sources/{SYMBOL}_ai_role_sources.md" <chunk number> <<'PY'`
 2. Write **What it does in AI today** and **Its other businesses**, as defined in the **Output** section, from what the sources show.
 3. Write **What it is well positioned to do in AI**, as defined in the **Output** section, resting each point on the evidence in the first two sections.
-4. Save the read with the Write tool at `AI Watchlist 2.0/output/part2_confirmed_ai_companies/6_ai_role_read/{SYMBOL}_ai_role_read.md`, in the format shown in the **Output** section.
+4. Save the read with the Write tool at `AI Watchlist 2.0/output/part2_confirmed_ai_companies/ai_role_read/{SYMBOL}_ai_role_read.md`, in the format shown in the **Output** section.
 5. Move to the next company.
 
 ### 4. Mark the batch done

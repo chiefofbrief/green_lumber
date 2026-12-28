@@ -9,7 +9,7 @@ Usage (from the repository root):
 Checks that every company in high_growth_ai_companies.csv has a complete financial status read and valuation
 read: the file exists, starts with "# SYMBOL:", and has the read's three section headings in order, each with
 text under it. If any read fails, it lists every problem and writes nothing. Otherwise it writes, in industry
-order, to part4_funding_valuation/20_funding_valuation_judge_batches/:
+order, to part4_funding_valuation/funding_valuation_judge_batches/:
     financial_status_judge_batches.md  the companies in batches of BATCH_SIZE, for the financial status judge
     valuation_judge_batches.md         the same batches, for the valuation judge
     financial_status_reads_all.md      every financial status read, for reference
@@ -27,11 +27,11 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
 READS = {  # read: (read folder, section headings in order)
-    "financial_status": ("17_financial_status_read",
+    "financial_status": ("financial_status_read",
                          ["How much it reinvests, and whether its own cash pays for it",
                           "How dependable that cash is",
                           "What fills the gap, and whether it could hold up in a downturn"]),
-    "valuation": ("19_valuation_read",
+    "valuation": ("valuation_read",
                   ["What the price reflects", "The price against current growth",
                    "The price against potential growth"]),
 }
@@ -66,7 +66,7 @@ def main():
         print(__doc__)
         sys.exit(1)
     part_dir = os.path.join(out_dir, "part4_funding_valuation")
-    step_dir = os.path.join(part_dir, "20_funding_valuation_judge_batches")
+    step_dir = os.path.join(part_dir, "funding_valuation_judge_batches")
     companies_path = os.path.join(out_dir, "high_growth_ai_companies.csv")
     if not os.path.exists(companies_path):
         print("No high_growth_ai_companies.csv in the output folder.")

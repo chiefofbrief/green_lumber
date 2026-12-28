@@ -11,7 +11,7 @@ For each company: fetches its latest annual report (10-K, 20-F or 40-F) and late
 the Filing passages section (each filing in document order, every passage tagged). A company with none
 of these filings gets one line: the No SEC filings flag.
 
-Writes to part2_confirmed_ai_companies/5_ai_role_sources/parts/ in the output folder.
+Writes to part2_confirmed_ai_companies/ai_role_sources/parts/ in the output folder.
 Default output folder: AI Watchlist 2.0/output.
 """
 
@@ -25,7 +25,7 @@ from datetime import date, timedelta
 from html.parser import HTMLParser
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output")
-PARTS = os.path.join("part2_confirmed_ai_companies", "5_ai_role_sources", "parts")
+PARTS = os.path.join("part2_confirmed_ai_companies", "ai_role_sources", "parts")
 
 # ---------------------------------------------------------------------------
 # SEC download

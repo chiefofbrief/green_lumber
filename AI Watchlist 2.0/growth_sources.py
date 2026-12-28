@@ -10,9 +10,9 @@ Usage (from the repository root):
     python3 "AI Watchlist 2.0/growth_sources.py" SYMBOL [SYMBOL ...] [--out DIR]
         Only these companies; the batches file is left as it is.
 
-Writes to part3_growth/10_growth_sources/ in the output folder: {SYMBOL}_growth_sources.md,
+Writes to part3_growth/growth_sources/ in the output folder: {SYMBOL}_growth_sources.md,
 with a header (currency, latest period, sub-sectors, notes), a legend, then Sales and gross margin, Revenue breakdown
-(from part2_confirmed_ai_companies/5_ai_role_sources/parts/{SYMBOL}_revenue.md), Acquisitions, Investment,
+(from part2_confirmed_ai_companies/ai_role_sources/parts/{SYMBOL}_revenue.md), Acquisitions, Investment,
 How growth is financed and Filing passages.
 Figures come from FMP's income statements, cash flow statements and balance sheets.
 A company whose latest two periods are more than 120 days apart reports half-yearly: its periods are half-years.
@@ -39,8 +39,8 @@ import requests
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
-STEP = os.path.join("part3_growth", "10_growth_sources")
-REVENUE_PARTS = os.path.join("part2_confirmed_ai_companies", "5_ai_role_sources", "parts")
+STEP = os.path.join("part3_growth", "growth_sources")
+REVENUE_PARTS = os.path.join("part2_confirmed_ai_companies", "ai_role_sources", "parts")
 
 # ---------------------------------------------------------------------------
 # SEC download

@@ -6,15 +6,15 @@ Usage (from the repository root):
     python3 "AI Watchlist 2.0/high_growth_ai_companies.py" [--out DIR]
 
 Checks that every company in confirmed_ai_companies.csv has a complete judge file from both growth judges,
-in part3_growth/14_current_growth_judge/{SYMBOL}_current_growth_judge.md and
-part3_growth/14_potential_growth_judge/{SYMBOL}_potential_growth_judge.md.
+in part3_growth/current_growth_judge/{SYMBOL}_current_growth_judge.md and
+part3_growth/potential_growth_judge/{SYMBOL}_potential_growth_judge.md.
 A judge file is complete if it starts with "# SYMBOL:", has a Decision line of yes, "yes, multiplying" or no,
 and a Reason line with text. If any check fails, it lists every problem and writes nothing.
 Otherwise it writes, in industry order:
     high_growth_ai_companies.csv   at the top of the output folder: every company either judge said yes to,
                                    with symbol, company_name, industry and subsectors from confirmed_ai_companies.csv, plus current_growth and
                                    potential_growth, each judge's Decision
-    current_growth_judged_all.md   in part3_growth/15_high_growth_ai_companies/: every current growth
+    current_growth_judged_all.md   in part3_growth/high_growth_ai_companies/: every current growth
                                    judgment, for reference
     potential_growth_judged_all.md in the same folder: every potential growth judgment, for reference
 Makes no API calls.
@@ -66,7 +66,7 @@ def main():
         print(__doc__)
         sys.exit(1)
     growth_dir = os.path.join(out_dir, "part3_growth")
-    step_dir = os.path.join(growth_dir, "15_high_growth_ai_companies")
+    step_dir = os.path.join(growth_dir, "high_growth_ai_companies")
     confirmed_path = os.path.join(out_dir, "confirmed_ai_companies.csv")
     if not os.path.exists(confirmed_path):
         print("No confirmed_ai_companies.csv in the output folder.")
@@ -79,7 +79,7 @@ def main():
     for row in rows:
         symbol = row["symbol"]
         for lens in LENSES:
-            path = os.path.join(growth_dir, f"14_{lens}_growth_judge", f"{symbol}_{lens}_growth_judge.md")
+            path = os.path.join(growth_dir, f"{lens}_growth_judge", f"{symbol}_{lens}_growth_judge.md")
             fields, problems = judgment(symbol, path)
             if problems:
                 failed.append(f"{lens} growth judge, {symbol}: {'; '.join(problems)}")

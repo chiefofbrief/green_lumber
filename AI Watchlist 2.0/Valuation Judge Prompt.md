@@ -19,16 +19,16 @@ You answer it twice from the company's valuation read, once against its current 
 
 ### 1. Find the batch
 Read `valuation_judge_batches.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-`python3 - "AI Watchlist 2.0/output/part4_funding_valuation/20_funding_valuation_judge_batches/valuation_judge_batches.md" <chunk number> <<'PY'`
+`python3 - "AI Watchlist 2.0/output/part4_funding_valuation/funding_valuation_judge_batches/valuation_judge_batches.md" <chunk number> <<'PY'`
 
 Do the first batch not marked done. If you were given a batch number, do that batch instead. Note the batch's symbols and the total number of batches. If you were not given a number and every batch is marked done, say so and stop.
 
 ### 2. Judge each company
 For each symbol in the batch, in order:
 1. Read `{SYMBOL}_valuation_read.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-   `python3 - "AI Watchlist 2.0/output/part4_funding_valuation/19_valuation_read/{SYMBOL}_valuation_read.md" <chunk number> <<'PY'`
+   `python3 - "AI Watchlist 2.0/output/part4_funding_valuation/valuation_read/{SYMBOL}_valuation_read.md" <chunk number> <<'PY'`
 2. Decide the **Current growth** and **Potential growth** answers, and write a **Reason** for each, as defined in the **Output** section.
-3. Save the file with the Write tool at `AI Watchlist 2.0/output/part4_funding_valuation/21_valuation_judge/{SYMBOL}_valuation_judge.md`, in the format shown in the **Output** section.
+3. Save the file with the Write tool at `AI Watchlist 2.0/output/part4_funding_valuation/valuation_judge/{SYMBOL}_valuation_judge.md`, in the format shown in the **Output** section.
 4. Move to the next company.
 
 ### 3. Mark the batch done

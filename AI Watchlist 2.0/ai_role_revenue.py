@@ -11,7 +11,7 @@ annual product breakdown as a check, and writes {SYMBOL}_revenue.md: the Revenue
 A company with none of these filings gets the No SEC filings flag, followed by FMP's figures.
 Needs the FMP_API_KEY environment variable.
 
-Writes to part2_confirmed_ai_companies/5_ai_role_sources/parts/ in the output folder.
+Writes to part2_confirmed_ai_companies/ai_role_sources/parts/ in the output folder.
 Default output folder: AI Watchlist 2.0/output.
 """
 
@@ -25,7 +25,7 @@ import urllib.request
 from datetime import date, timedelta
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output")
-PARTS = os.path.join("part2_confirmed_ai_companies", "5_ai_role_sources", "parts")
+PARTS = os.path.join("part2_confirmed_ai_companies", "ai_role_sources", "parts")
 
 # ---------------------------------------------------------------------------
 # SEC download

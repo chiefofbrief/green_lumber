@@ -9,7 +9,7 @@ Usage (from the repository root):
     python3 "AI Watchlist 2.0/financial_status_sources.py" SYMBOL [SYMBOL ...] [--out DIR]
         Only these companies; the batches file is left as it is.
 
-Writes to part4_funding_valuation/16_financial_status_sources/ in the output folder: {SYMBOL}_financial_status_sources.md,
+Writes to part4_funding_valuation/financial_status_sources/ in the output folder: {SYMBOL}_financial_status_sources.md,
 with a header (currency, latest period, notes), a legend, then Sales and gross margin, Cash generation, Investment,
 Balance sheet and funding, and Debt and runway.
 Figures come from FMP's income statements, cash flow statements and balance sheets.
@@ -29,7 +29,7 @@ import requests
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
-STEP = os.path.join("part4_funding_valuation", "16_financial_status_sources")
+STEP = os.path.join("part4_funding_valuation", "financial_status_sources")
 
 BASE = "https://financialmodelingprep.com/stable"
 API_KEY = os.environ.get("FMP_API_KEY")

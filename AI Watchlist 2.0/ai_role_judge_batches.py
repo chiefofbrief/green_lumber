@@ -6,10 +6,10 @@ Usage (from the repository root):
     python3 "AI Watchlist 2.0/ai_role_judge_batches.py" [--out DIR]
 
 Checks that every company in potential_ai_companies.csv has a complete read in
-part2_confirmed_ai_companies/6_ai_role_read/{SYMBOL}_ai_role_read.md:
+part2_confirmed_ai_companies/ai_role_read/{SYMBOL}_ai_role_read.md:
 the file exists, starts with "# SYMBOL:", and has the three section headings in order, each with text under it.
 If any read fails, it lists every problem and writes nothing. Otherwise it writes, in industry order
-(the order of the AI role read batches), to part2_confirmed_ai_companies/7_ai_role_judge_batches/:
+(the order of the AI role read batches), to part2_confirmed_ai_companies/ai_role_judge_batches/:
     ai_role_judge_batches.md  the companies in batches of JUDGE_BATCH_SIZE, one line per batch
     ai_role_reads_all.md      every read, for reference
 Makes no API calls.
@@ -56,7 +56,7 @@ def main():
         print(__doc__)
         sys.exit(1)
     part_dir = os.path.join(out_dir, "part2_confirmed_ai_companies")
-    step_dir = os.path.join(part_dir, "7_ai_role_judge_batches")
+    step_dir = os.path.join(part_dir, "ai_role_judge_batches")
     candidates_path = os.path.join(out_dir, "potential_ai_companies.csv")
     if not os.path.exists(candidates_path):
         print("No potential_ai_companies.csv in the output folder.")
@@ -65,7 +65,7 @@ def main():
         rows = sorted(csv.DictReader(fh), key=lambda r: (r["industry"], r["company_name"]))
     failed, reads = [], []
     for row in rows:
-        path = os.path.join(part_dir, "6_ai_role_read", f"{row['symbol']}_ai_role_read.md")
+        path = os.path.join(part_dir, "ai_role_read", f"{row['symbol']}_ai_role_read.md")
         found = problems(row["symbol"], path)
         if found:
             failed.append(f"{row['symbol']}: {'; '.join(found)}")

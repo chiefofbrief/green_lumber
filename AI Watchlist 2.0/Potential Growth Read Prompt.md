@@ -23,7 +23,7 @@ This read extrapolates. The current growth read covers the growth that already s
 
 ### 1. Find the batch
 Read `potential_growth_read_batches.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-`python3 - "AI Watchlist 2.0/output/part3_growth/10_growth_sources/potential_growth_read_batches.md" <chunk number> <<'PY'`
+`python3 - "AI Watchlist 2.0/output/part3_growth/growth_sources/potential_growth_read_batches.md" <chunk number> <<'PY'`
 
 Do the first batch not marked done. If you were given a batch number, do that batch instead. Note the batch's symbols, each company's sub-sectors and the total number of batches. If you were not given a number and every batch is marked done, say so and stop.
 
@@ -34,11 +34,11 @@ Read `AI Sub-Sectors.md` in full with the **`Reader Script`** (at the end of thi
 ### 3. Read and write each company
 For each symbol in the batch, in order:
 1. Read `{SYMBOL}_ai_role_read.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-   `python3 - "AI Watchlist 2.0/output/part2_confirmed_ai_companies/6_ai_role_read/{SYMBOL}_ai_role_read.md" <chunk number> <<'PY'`
+   `python3 - "AI Watchlist 2.0/output/part2_confirmed_ai_companies/ai_role_read/{SYMBOL}_ai_role_read.md" <chunk number> <<'PY'`
 2. Read `{SYMBOL}_current_growth_read.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-   `python3 - "AI Watchlist 2.0/output/part3_growth/11_current_growth_read/{SYMBOL}_current_growth_read.md" <chunk number> <<'PY'`
+   `python3 - "AI Watchlist 2.0/output/part3_growth/current_growth_read/{SYMBOL}_current_growth_read.md" <chunk number> <<'PY'`
 3. Write **The AI opportunity**, **Ability to execute**, **Impact on sales** and **Timing**, as defined in the **Output** section.
-4. Save the read with the Write tool at `AI Watchlist 2.0/output/part3_growth/12_potential_growth_read/{SYMBOL}_potential_growth_read.md`, in the format shown in the **Output** section.
+4. Save the read with the Write tool at `AI Watchlist 2.0/output/part3_growth/potential_growth_read/{SYMBOL}_potential_growth_read.md`, in the format shown in the **Output** section.
 5. Move to the next company.
 
 ### 4. Mark the batch done

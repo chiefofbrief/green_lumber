@@ -5,8 +5,8 @@ Potential AI companies: every company kept in any ai_description_picks_{subsecto
 Usage (from the repository root):
     python3 "AI Watchlist 2.0/potential_ai_companies.py" [--out DIR]
 
-Reads, from part1_potential_ai_companies/ in the output folder, 2_keyword_match/ai_keyword_match_all.csv and the
-12 3_description_pass/ai_description_picks_{subsector}.md files. Checks the picks files first and stops if:
+Reads, from part1_potential_ai_companies/ in the output folder, keyword_match/ai_keyword_match_all.csv and the
+12 description_pass/ai_description_picks_{subsector}.md files. Checks the picks files first and stops if:
   - any of the 12 is missing;
   - a line is not SYMBOL:reason;
   - a symbol was not matched for that sub-sector;
@@ -32,8 +32,8 @@ def main():
     args = sys.argv[1:]
     out_dir = args[args.index("--out") + 1] if "--out" in args else OUT_DIR
     part_dir = os.path.join(out_dir, "part1_potential_ai_companies")
-    match_path = os.path.join(part_dir, "2_keyword_match", "ai_keyword_match_all.csv")
-    picks_dir = os.path.join(part_dir, "3_description_pass")
+    match_path = os.path.join(part_dir, "keyword_match", "ai_keyword_match_all.csv")
+    picks_dir = os.path.join(part_dir, "description_pass")
 
     with open(match_path, encoding="utf-8", newline="") as fh:
         staged = {row["symbol"]: row for row in csv.DictReader(fh)}

@@ -10,7 +10,7 @@ Reads ai_market_screen.csv from the top of the output folder and matches it agai
   - a company in another industry is matched if any search matches its description;
   - a paired term counts only if its context word also appears in the same description.
 
-Outputs, in part1_potential_ai_companies/2_keyword_match/:
+Outputs, in part1_potential_ai_companies/keyword_match/:
   ai_keyword_match_{subsector}.md   one per sub-sector: entries sorted by industry, then company name, each a tag
                                     [SYMBOL | Company Name | Industry | matches] followed by the description
   ai_keyword_match_all.csv          one row per matched company: its columns from ai_market_screen.csv, the
@@ -268,7 +268,7 @@ def main():
     src = os.path.join(out_dir, "ai_market_screen.csv")
     if not os.path.exists(src):
         sys.exit(f"Not found: {src}. Run ai_market_screen.py first.")
-    step_dir = os.path.join(out_dir, "part1_potential_ai_companies", "2_keyword_match")
+    step_dir = os.path.join(out_dir, "part1_potential_ai_companies", "keyword_match")
     os.makedirs(step_dir, exist_ok=True)
     with open(src, encoding="utf-8", newline="") as fh:
         rows = list(csv.DictReader(fh))

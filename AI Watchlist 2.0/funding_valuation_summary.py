@@ -6,17 +6,17 @@ Usage (from the repository root):
     python3 "AI Watchlist 2.0/funding_valuation_summary.py" [--out DIR]
 
 Checks that every company in high_growth_ai_companies.csv has:
-    a complete financial status judge file   part4_funding_valuation/21_financial_status_judge/{SYMBOL}_financial_status_judge.md:
+    a complete financial status judge file   part4_funding_valuation/financial_status_judge/{SYMBOL}_financial_status_judge.md:
                                              starts with "# SYMBOL:", with a Decision line from FS_DECISIONS and a Reason line with text
-    a complete valuation judge file          part4_funding_valuation/21_valuation_judge/{SYMBOL}_valuation_judge.md:
+    a complete valuation judge file          part4_funding_valuation/valuation_judge/{SYMBOL}_valuation_judge.md:
                                              starts with "# SYMBOL:", with Current growth and Potential growth lines from
                                              VALUATION_ANSWERS, and a reason line with text for each
-    a valuation sources file with a price date   part4_funding_valuation/18_valuation_sources/{SYMBOL}_valuation_sources.md
+    a valuation sources file with a price date   part4_funding_valuation/valuation_sources/{SYMBOL}_valuation_sources.md
 If any check fails, it lists every problem and writes nothing. Otherwise it writes, in industry order:
     funding_valuation_summary.csv   at the top of the output folder: every company, with the columns of
                                     high_growth_ai_companies.csv plus financial_status, valuation_current,
                                     valuation_potential and price_date (the date of the price the valuation read used)
-    financial_status_judged_all.md  in part4_funding_valuation/22_funding_valuation_summary/: every financial status
+    financial_status_judged_all.md  in part4_funding_valuation/funding_valuation_summary/: every financial status
                                     judgment, for reference
     valuation_judged_all.md         in the same folder: every valuation judgment, for reference
 Makes no API calls.
@@ -35,8 +35,8 @@ OUT = os.path.join(HERE, "output")
 FS_DECISIONS = ["yes, even in a downturn", "yes, only in good times", "no, but funded", "no"]
 VALUATION_ANSWERS = ["well below", "below", "in line", "above", "well above"]
 JUDGES = {  # judge: (folder, {field: allowed answers, or None for free text})
-    "financial_status": ("21_financial_status_judge", {"Decision": FS_DECISIONS, "Reason": None}),
-    "valuation": ("21_valuation_judge", {"Current growth": VALUATION_ANSWERS, "Current growth reason": None,
+    "financial_status": ("financial_status_judge", {"Decision": FS_DECISIONS, "Reason": None}),
+    "valuation": ("valuation_judge", {"Current growth": VALUATION_ANSWERS, "Current growth reason": None,
                                          "Potential growth": VALUATION_ANSWERS, "Potential growth reason": None}),
 }
 
@@ -80,7 +80,7 @@ def main():
         print(__doc__)
         sys.exit(1)
     part_dir = os.path.join(out_dir, "part4_funding_valuation")
-    step_dir = os.path.join(part_dir, "22_funding_valuation_summary")
+    step_dir = os.path.join(part_dir, "funding_valuation_summary")
     companies_path = os.path.join(out_dir, "high_growth_ai_companies.csv")
     if not os.path.exists(companies_path):
         print("No high_growth_ai_companies.csv in the output folder.")
@@ -104,7 +104,7 @@ def main():
             else:
                 row["valuation_current"] = values["Current growth"]
                 row["valuation_potential"] = values["Potential growth"]
-        row["price_date"] = price_date(os.path.join(part_dir, "18_valuation_sources", f"{symbol}_valuation_sources.md"))
+        row["price_date"] = price_date(os.path.join(part_dir, "valuation_sources", f"{symbol}_valuation_sources.md"))
         if not row["price_date"]:
             failed.append(f"valuation sources, {symbol}: no file or no 'Price as of' date")
     if failed:
