@@ -246,16 +246,22 @@ class Company:
         pe = cap / (income * self.fx) if income is not None and income > 0 else "loss" if income is not None else None
         return ev_sales, pe
 
-    def cap(self, i, price):
-        """Market cap in US dollars: price × the smaller of inc_q[i]'s basic and diluted weighted-average shares.
+    def shares(self, i):
+        """The smaller of inc_q[i]'s basic and diluted weighted-average shares.
         Diluted can never be below basic, so a lower diluted figure means FMP's basic figure is wrong."""
-        shares = [reported(num(self.inc_q[i].get(k))) for k in ("weightedAverageShsOut", "weightedAverageShsOutDil")]
-        shares = min([s for s in shares if s], default=None)
+        counts = [reported(num(self.inc_q[i].get(k))) for k in ("weightedAverageShsOut", "weightedAverageShsOutDil")]
+        return min([s for s in counts if s], default=None)
+
+    def cap(self, i, price):
+        """Market cap in US dollars: price × the period's shares."""
+        shares = self.shares(i)
         return None if price is None or shares is None else price * shares
 
     def today_cap(self):
-        """Today's closing price × FMP's current share count (quote market cap ÷ quote price)."""
-        return None if self.shares_now is None else self.prices.latest()[1] * self.shares_now
+        """Today's closing price × the larger of FMP's current share count and the latest quarter's shares.
+        The current count can miss a share class, and the quarter's average lags shares issued since; both undercount."""
+        counts = [s for s in (self.shares_now, self.shares(0)) if s]
+        return self.prices.latest()[1] * max(counts) if counts else None
 
     def margin(self, row):
         return share(num(row.get("grossProfit")), num(row.get("revenue")))
