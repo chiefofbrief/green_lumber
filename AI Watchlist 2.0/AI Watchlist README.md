@@ -695,19 +695,22 @@ None.
 
 It prints the number judged, the number kept and how many of those were kept on both lenses, and for each judge, how many got each answer.
 
-### Step 16: Funding sources
+### Step 16: Funding and valuation sources
 
-#### What it's for
+Two scripts, each gathering the sources for one read: the **Funding read** and the **Valuation read**. Neither needs the other, so they can run at the same time.
+
+#### Funding sources
+##### What it's for
 For each high growth AI company, gathers what the funding read works from: its sales and gross margin, the cash it generates, what it invests, its balance sheet and funding, and its debt and runway, all from FMP's figures. They go into one file per company.
 
-#### How to run
+##### How to run
 ```bash
 python3 "AI Watchlist 2.0/funding_sources.py"
 ```
-- Run it after step 15. It reads `high_growth_ai_companies.csv`. Needs `FMP_API_KEY`.
+- Run it after the **High growth AI companies** step. It reads `high_growth_ai_companies.csv`. Needs `FMP_API_KEY`.
 - To refetch specific companies, name them: `python3 "AI Watchlist 2.0/funding_sources.py" APH NVDA`. Named companies don't rewrite the batches file.
 
-#### What it does
+##### What it does
 1. **Fetches each company's statements from FMP.** It takes the last 12 quarters and the last 10 fiscal years of income statements, and the last 8 quarters and the last 5 fiscal years of cash flow statements and balance sheets.
 2. **Handles the reporting periods and FMP's errors.**
    - **How often the company reports.** If its latest two periods end more than 120 days apart, it reports every six months, and its periods are half-years.
@@ -722,22 +725,77 @@ python3 "AI Watchlist 2.0/funding_sources.py"
    - **Debt and runway:** debt divided by operating cash flow, and cash runway. This section is annual only.
 4. **Writes the read batches.** With no companies named, it writes `funding_read_batches.md`: every company in `high_growth_ai_companies.csv`, in industry order, in batches of 10 (`BATCH_SIZE` in the script).
 
-#### API calls
+##### API calls
 - **FMP:**
   - `income-statement` (quarterly and annual): two calls per company.
   - `cash-flow-statement` (quarterly and annual): two calls per company.
   - `balance-sheet-statement` (quarterly and annual): two calls per company.
 
-#### Known limitations
+##### Known limitations
 - FMP's standardized figures can be wrong or patchy, especially for foreign companies, and its annual and quarterly figures don't always agree. The legend says so, and the read is told to flag figures that don't fit.
 - Capex leaves out equipment taken on finance leases, so it can understate investment.
 - Acquisitions are cash paid at closing, so a deal paid in shares or with debt is missed.
 - Debt divided by operating cash flow, and cash runway, assume the last four quarters continue, and runway leaves out undrawn credit lines.
 
-#### Output
+##### Output
 In `output/part4_funding_valuation/funding_sources/`:
 - `{SYMBOL}_funding_sources.md`: one per company, the file the funding read reads.
 - `funding_read_batches.md`: the read batches (see What it does).
+
+It prints each company as written, or FAILED with the reason.
+
+#### Valuation sources
+##### What it's for
+For each high growth AI company, gathers what the valuation read works from: the share price and how it has moved, the multiples investors pay today and over the last two years, and the sales, margins and earnings behind them, all from FMP. They go into one file per company.
+
+##### How to run
+```bash
+python3 "AI Watchlist 2.0/valuation_sources.py"
+```
+- Run it after the **High growth AI companies** step. It reads `high_growth_ai_companies.csv`. Needs `FMP_API_KEY`.
+- To refetch specific companies, name them: `python3 "AI Watchlist 2.0/valuation_sources.py" APH NVDA`. Named companies don't rewrite the batches file.
+- **Prices move, so the valuation goes stale.** To refresh it, rerun this script, then the **Valuation read**, the **Funding and valuation judge batches**, the **Valuation judge** and the **Funding and valuation summary**.
+
+##### What it does
+1. **Fetches each company's figures from FMP.** It takes:
+   - income statements, the last 12 quarters and the last 10 fiscal years;
+   - balance sheets, the last 8 quarters;
+   - daily closing prices, for the last four years;
+   - the current quote;
+   - an exchange rate, for companies that report in another currency.
+2. **Handles the reporting periods and the currency.**
+   - **How often the company reports.** If its latest two periods end more than 120 days apart, it reports every six months, and its periods are half-years.
+   - **Out-of-date annual figures.** If FMP's latest fiscal year ends more than 15 months before the latest quarter, the gross margin history is left out, with a note in the header.
+   - **Another reporting currency.** Sales, net income, debt and cash are converted to US dollars at today's exchange rate to work out the multiples, past quarters included.
+3. **Works out the market cap.**
+   - **For each quarter:** its closing price × the smaller of its basic and diluted weighted-average shares.
+   - **For today:** today's price × FMP's current share count, from the quote.
+
+   Enterprise value is the market cap plus debt, less cash and short-term investments.
+4. **Writes one file per company.** It has a header with the currency, the latest period, the date of the price and any notes, then a legend defining every figure, then three sections:
+   - **Quick reference:** today's price, its change over a month and a year, how far it is below its 52-week high, EV/sales and P/E, gross margin against its five-year low, and the share change over a year.
+   - **Price and the business:** the last 8 quarters and today, with the share price and its change over a year, sales and their growth, gross margin, net income, EV/sales and P/E.
+   - **Gross margin, last ten fiscal years.**
+5. **Writes the read batches.** With no companies named, it writes `valuation_read_batches.md`: every company in `high_growth_ai_companies.csv`, in industry order, in batches of 10 (`BATCH_SIZE` in the script).
+
+##### API calls
+- **FMP:**
+  - `income-statement` (quarterly and annual): two calls per company.
+  - `balance-sheet-statement` (quarterly): one call per company.
+  - `historical-price-eod/light`: one call per company.
+  - `quote`: one call per company.
+  - `quote-short`: up to two calls, for a company that reports in another currency.
+
+##### Known limitations
+- A quarter's share count is an average over the quarter, so it lags a large share issue. A quarter around a listing or a share-paid deal can show a market cap that's too low.
+- FMP's share counts can be wrong for a quarter, which makes that quarter's multiples wrong.
+- Past quarters' multiples use today's exchange rate, not the rate at the time.
+- P/E uses reported net income, so one-off gains and charges move it.
+
+##### Output
+In `output/part4_funding_valuation/valuation_sources/`:
+- `{SYMBOL}_valuation_sources.md`: one per company, the file the valuation read reads.
+- `valuation_read_batches.md`: the read batches (see What it does).
 
 It prints each company as written, or FAILED with the reason.
 
@@ -777,62 +835,6 @@ In `output/part4_funding_valuation/funding_read/`:
   - What fills the gap, and whether it could hold up in a downturn (up to 300 words).
 
 The model's reply gives the batch number out of the total, the companies read, and the next batch.
-
-### Step 18: Valuation sources
-
-#### What it's for
-For each high growth AI company, gathers what the valuation read works from: the share price and how it has moved, the multiples investors pay today and over the last two years, and the sales, margins and earnings behind them, all from FMP. They go into one file per company.
-
-#### How to run
-```bash
-python3 "AI Watchlist 2.0/valuation_sources.py"
-```
-- Run it after step 15. It reads `high_growth_ai_companies.csv`. Needs `FMP_API_KEY`.
-- To refetch specific companies, name them: `python3 "AI Watchlist 2.0/valuation_sources.py" APH NVDA`. Named companies don't rewrite the batches file.
-- **Prices move, so the valuation goes stale.** To refresh it, rerun this step, then steps 19, 20 and 21 for valuation, and step 22.
-
-#### What it does
-1. **Fetches each company's figures from FMP.** It takes:
-   - income statements, the last 12 quarters and the last 10 fiscal years;
-   - balance sheets, the last 8 quarters;
-   - daily closing prices, for the last four years;
-   - the current quote;
-   - an exchange rate, for companies that report in another currency.
-2. **Handles the reporting periods and the currency.**
-   - **How often the company reports.** If its latest two periods end more than 120 days apart, it reports every six months, and its periods are half-years.
-   - **Out-of-date annual figures.** If FMP's latest fiscal year ends more than 15 months before the latest quarter, the gross margin history is left out, with a note in the header.
-   - **Another reporting currency.** Sales, net income, debt and cash are converted to US dollars at today's exchange rate to work out the multiples, past quarters included.
-3. **Works out the market cap.**
-   - **For each quarter:** its closing price × the smaller of its basic and diluted weighted-average shares.
-   - **For today:** today's price × FMP's current share count, from the quote.
-
-   Enterprise value is the market cap plus debt, less cash and short-term investments.
-4. **Writes one file per company.** It has a header with the currency, the latest period, the date of the price and any notes, then a legend defining every figure, then three sections:
-   - **Quick reference:** today's price, its change over a month and a year, how far it is below its 52-week high, EV/sales and P/E, gross margin against its five-year low, and the share change over a year.
-   - **Price and the business:** the last 8 quarters and today, with the share price and its change over a year, sales and their growth, gross margin, net income, EV/sales and P/E.
-   - **Gross margin, last ten fiscal years.**
-5. **Writes the read batches.** With no companies named, it writes `valuation_read_batches.md`: every company in `high_growth_ai_companies.csv`, in industry order, in batches of 10 (`BATCH_SIZE` in the script).
-
-#### API calls
-- **FMP:**
-  - `income-statement` (quarterly and annual): two calls per company.
-  - `balance-sheet-statement` (quarterly): one call per company.
-  - `historical-price-eod/light`: one call per company.
-  - `quote`: one call per company.
-  - `quote-short`: up to two calls, for a company that reports in another currency.
-
-#### Known limitations
-- A quarter's share count is an average over the quarter, so it lags a large share issue. A quarter around a listing or a share-paid deal can show a market cap that's too low.
-- FMP's share counts can be wrong for a quarter, which makes that quarter's multiples wrong.
-- Past quarters' multiples use today's exchange rate, not the rate at the time.
-- P/E uses reported net income, so one-off gains and charges move it.
-
-#### Output
-In `output/part4_funding_valuation/valuation_sources/`:
-- `{SYMBOL}_valuation_sources.md`: one per company, the file the valuation read reads.
-- `valuation_read_batches.md`: the read batches (see What it does).
-
-It prints each company as written, or FAILED with the reason.
 
 ### Step 19: Valuation read
 
