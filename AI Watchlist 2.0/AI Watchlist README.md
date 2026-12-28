@@ -11,7 +11,10 @@ The result is one table, with a written account of the evidence behind every ans
 
 ## Map
 
-**Part 1: Potential AI companies.** Screens every stock on US exchanges for our minimum criteria, then has the model judge each remaining company from its description and keep those that might have a substantial role in AI. The kept companies are the potential AI companies.
+**Part 1: Potential AI companies.** AI isn't one industry. It runs through a whole value chain, split here into 12 sub-sectors, described in `AI Sub-Sectors.md`. The physical sub-sectors are the hardware AI runs on, from processors and memory to the power that runs data centers. The digital sub-sectors are what AI agents need to do real work, from the data that gives models context to the controls that make agents safe to trust. This part casts a wide net across all 12, keeping every company that might have a substantial role in AI. The kept companies are the potential AI companies.
+
+The screen starts from every stock on US exchanges and keeps companies of real size and growth: at least $1B in market cap, $1M in daily trading, $10M in yearly sales and 10% sales growth, outside a few excluded industries such as banks, REITs and biotech. Each sub-sector's candidates are gathered by their industry or by keywords in their description, and the model keeps those positioned to meaningfully benefit from that sub-sector's growth, judging from their descriptions.
+
 1. AI market screen (script) → `ai_market_screen.csv`
 2. AI sub-sector keyword match (script)
 3. AI description pass (prompt, one session per sub-sector)
@@ -86,7 +89,9 @@ Each step's Output section lists its files.
 
 ## Part 1: Potential AI companies
 
-Screens every stock on US exchanges for our minimum criteria, then has the model judge each remaining company from its description and keep those that might have a substantial role in AI. The kept companies are the potential AI companies.
+AI isn't one industry. It runs through a whole value chain, split here into 12 sub-sectors, described in `AI Sub-Sectors.md`. The physical sub-sectors are the hardware AI runs on, from processors and memory to the power that runs data centers. The digital sub-sectors are what AI agents need to do real work, from the data that gives models context to the controls that make agents safe to trust. This part casts a wide net across all 12, keeping every company that might have a substantial role in AI. The kept companies are the potential AI companies.
+
+The screen starts from every stock on US exchanges and keeps companies of real size and growth: at least $1B in market cap, $1M in daily trading, $10M in yearly sales and 10% sales growth, outside a few excluded industries such as banks, REITs and biotech. Each sub-sector's candidates are gathered by their industry or by keywords in their description, and the model keeps those positioned to meaningfully benefit from that sub-sector's growth, judging from their descriptions.
 
 ### Step 1: AI market screen
 
