@@ -380,7 +380,7 @@ It prints the number of reads checked and the number of batches.
 ### Step 8: AI role judge
 
 #### What it's for
-For each potential AI company, the model decides from its read whether it belongs on a watchlist of AI companies, and in which sub-sectors its AI role sits.
+For each potential AI company, the model decides from its read whether it has a meaningful role in AI, and in which sub-sectors that role sits.
 
 #### How to run
 Give `AI Role Judge Prompt.md` to the model. It does the first batch in `ai_role_judge_batches.md` not marked done, then marks it done.
@@ -392,7 +392,7 @@ Give `AI Role Judge Prompt.md` to the model. It does the first batch in `ai_role
 1. Reads `ai_role_judge_batches.md` to find its batch.
 2. Reads `AI Sub-Sectors.md` in full.
 3. For each company in the batch, in order: reads its `{SYMBOL}_ai_role_read.md` in full, then decides and saves its judgment before moving on.
-4. Each judgment answers this question: *"does it belong on a watchlist of AI companies? To answer it, ask: based on its AI Role read, does the company have a meaningful role in the AI sub-sectors today, or a credible path to meaningfully benefit from their growth, and in which sub-sectors? Meaningful means large enough to matter to the company as a whole."*
+4. Each judgment answers this question: *"does it have a meaningful role in the AI sub-sectors today, or a credible path to meaningfully benefit from their growth, and in which sub-sectors? Meaningful means large enough to matter to the company as a whole."*
 
    It works through the question in two parts:
    - First, is the role real? Using AI is not a role.
