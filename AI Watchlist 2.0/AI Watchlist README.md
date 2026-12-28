@@ -915,3 +915,83 @@ In `output/part4_funding_valuation/funding_valuation_judge_batches/`:
 - `funding_reads_all.md` and `valuation_reads_all.md`: every read of each kind, in industry order. For reference only; no later step uses them.
 
 It prints the number of companies checked and the number of batches.
+
+### Step 19: Funding and valuation judges
+
+Two prompts, each judging one read. Neither needs the other, so they can run at the same time.
+
+#### Funding judge
+
+##### What it's for
+For each high growth AI company, the model answers the funding read's question from that read.
+
+##### How to run
+Give `Funding Judge Prompt.md` to the model. It does the first batch in `funding_judge_batches.md` not marked done, then marks it done.
+- Repeat, one session per batch, until every batch is marked done.
+- To run batches in parallel, give each session its own batch number, for example "Do batch 3." Sessions left to choose would all pick the same first unmarked batch.
+- Run it after the **Funding and valuation judge batches** step.
+
+##### What it does
+1. Reads `funding_judge_batches.md` to find its batch.
+2. For each company in the batch, in order: reads its `{SYMBOL}_funding_read.md` in full, then decides and saves its judgment before moving on. It answers *"Can the company keep funding its own growth from the cash its business generates, in good times and in a downturn?"* with one of four answers:
+   - `yes, even in a downturn`: the cash its business generates pays for its growth, and would still pay for it in a downturn.
+   - `yes, only in good times`: that cash pays for its growth now, but a downturn could strain it.
+   - `no, but funded`: that cash doesn't yet pay for its growth, but the company has years of cash in hand, or steady access to money, to keep funding it.
+   - `no`: that cash doesn't pay for its growth, and the company depends on raising new money soon.
+3. Marks the batch done.
+
+It judges from the read alone.
+
+##### Known limitations
+- It judges from the read only, so it inherits any gaps in the read.
+- Neighboring answers can be close calls, especially `yes, even in a downturn` and `yes, only in good times`, and the answer can differ between runs.
+- Each batch holds up to 30 companies from the same industries, so the judge could compare them with each other, or judge the later ones less carefully. The prompt warns against both.
+
+##### Output
+In `output/part4_funding_valuation/funding_judge/`:
+- `{SYMBOL}_funding_judge.md`: one per company, starting `# SYMBOL: Company Name`, then two lines:
+  - `Decision:` one of the four answers;
+  - `Reason:` three to five sentences explaining the decision.
+
+The model's reply gives the batch number out of the total, the number judged, how many got each answer, and the next batch.
+
+#### Valuation judge
+
+##### What it's for
+For each high growth AI company, the model answers the valuation read's question from that read, twice: against current growth and against potential growth.
+
+##### How to run
+Give `Valuation Judge Prompt.md` to the model. It does the first batch in `valuation_judge_batches.md` not marked done, then marks it done.
+- Repeat, one session per batch, until every batch is marked done.
+- To run batches in parallel, give each session its own batch number, for example "Do batch 3." Sessions left to choose would all pick the same first unmarked batch.
+- Run it after the **Funding and valuation judge batches** step.
+
+##### What it does
+1. Reads `valuation_judge_batches.md` to find its batch.
+2. For each company in the batch, in order: reads its `{SYMBOL}_valuation_read.md` in full, then decides and saves its judgment before moving on. It answers *"What is the gap between the company's price and its growth?"* twice, against current growth and against potential growth. Each answer says how much growth the price assumes against the growth that read supports:
+   - `well below`: far less growth than the read supports.
+   - `below`: somewhat less.
+   - `in line`: roughly the same.
+   - `above`: somewhat more.
+   - `well above`: far more.
+
+   The two answers are independent, so the price can sit below one and in line with or above the other.
+3. Marks the batch done.
+
+It judges from the read alone. Where the read's own evidence clearly points to a different answer from the one the read states, it gives that answer and says why.
+
+##### Known limitations
+- It judges from the read only, so it inherits any gaps in the read.
+- Neighboring answers can be close calls, and the answer can differ between runs.
+- The answers are only as current as the price in the **Valuation sources**.
+- Each batch holds up to 30 companies from the same industries, so the judge could compare them with each other, or judge the later ones less carefully. The prompt warns against both.
+
+##### Output
+In `output/part4_funding_valuation/valuation_judge/`:
+- `{SYMBOL}_valuation_judge.md`: one per company, starting `# SYMBOL: Company Name`, then four lines:
+  - `Current growth:` one of the five answers;
+  - `Current growth reason:` three to five sentences explaining it;
+  - `Potential growth:` one of the five answers;
+  - `Potential growth reason:` three to five sentences explaining it.
+
+The model's reply gives the batch number out of the total, the number judged, how many got each answer for current growth and for potential growth, and the next batch.
