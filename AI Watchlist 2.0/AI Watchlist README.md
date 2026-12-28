@@ -799,18 +799,21 @@ In `output/part4_funding_valuation/valuation_sources/`:
 
 It prints each company as written, or FAILED with the reason.
 
-### Step 17: Funding read
+### Step 17: Funding and valuation reads
 
-#### What it's for
+Two prompts, each writing one read for one judge. Neither needs the other, so they can run at the same time, and each can start as soon as its own sources are written.
+
+#### Funding read
+##### What it's for
 For each high growth AI company, the model writes a factual account of whether the company can keep funding its own growth from the cash its business generates. It describes; it doesn't judge. The funding judge works from this read.
 
-#### How to run
+##### How to run
 Give `Funding Read Prompt.md` to the model. It does the first batch in `funding_read_batches.md` not marked done, then marks it done.
 - Repeat, one session per batch, until every batch is marked done.
 - To run batches in parallel, give each session its own batch number, for example "Do batch 3." Sessions left to choose would all pick the same first unmarked batch.
-- Run it after step 16.
+- Run it after the **Funding sources**.
 
-#### What it does
+##### What it does
 1. Reads `funding_read_batches.md` to find its batch.
 2. For each company in the batch, in order: reads its `{SYMBOL}_funding_sources.md` in full, then writes and saves its read before moving on. The read answers this question: *"Can the company keep funding its own growth from the cash its business generates, in good times and in a downturn?"*
 
@@ -822,12 +825,12 @@ Give `Funding Read Prompt.md` to the model. It does the first batch in `funding_
 
 Points from the model's own knowledge are labeled "(background knowledge)".
 
-#### Known limitations
+##### Known limitations
 - The read works from FMP's figures alone. It doesn't see the company's contracts or growth prospects, so a company whose debt is backed by long contracts can read as riskier than it is.
 - Where FMP's figures are inconsistent, the read says so and doesn't draw conclusions from them; those companies get thinner reads.
 - It can miss acquisitions paid in shares or with debt, because the figures show only cash paid.
 
-#### Output
+##### Output
 In `output/part4_funding_valuation/funding_read/`:
 - `{SYMBOL}_funding_read.md`: one per company, starting `# SYMBOL: Company Name`, then three sections:
   - How much it reinvests, and whether its own cash pays for it (up to 200 words);
@@ -836,18 +839,17 @@ In `output/part4_funding_valuation/funding_read/`:
 
 The model's reply gives the batch number out of the total, the companies read, and the next batch.
 
-### Step 19: Valuation read
-
-#### What it's for
+#### Valuation read
+##### What it's for
 For each high growth AI company, the model writes a factual account of the gap between the company's price and its growth: against its current growth, and against its potential growth. It describes; it doesn't judge. The valuation judge works from this read.
 
-#### How to run
+##### How to run
 Give `Valuation Read Prompt.md` to the model. It does the first batch in `valuation_read_batches.md` not marked done, then marks it done.
 - Repeat, one session per batch, until every batch is marked done.
 - To run batches in parallel, give each session its own batch number, for example "Do batch 3." Sessions left to choose would all pick the same first unmarked batch.
-- Run it after step 18.
+- Run it after the **Valuation sources**.
 
-#### What it does
+##### What it does
 1. Reads `valuation_read_batches.md` to find its batch.
 2. For each company in the batch, in order: reads its `{SYMBOL}_valuation_sources.md`, current growth read and potential growth read in full, then writes and saves its read before moving on. The read answers this question: *"What is the gap between the company's price and its growth?"*
 
@@ -861,13 +863,13 @@ Give `Valuation Read Prompt.md` to the model. It does the first batch in `valuat
 
 Points from the model's own knowledge are labeled "(background knowledge)", and markings carried over from the growth reads are kept.
 
-#### Known limitations
-- The read is only as current as its price. The longer it sits after step 18, the further the price may have moved.
+##### Known limitations
+- The read is only as current as its price. The longer it sits after the **Valuation sources**, the further the price may have moved.
 - The growth reads are older than the price. Where the price has moved a lot since the latest quarter, the read says so, but it can't say why.
 - It works from the two growth reads, so their errors carry into it.
 - Where FMP's figures are inconsistent, the read says so and doesn't draw conclusions from them.
 
-#### Output
+##### Output
 In `output/part4_funding_valuation/valuation_read/`:
 - `{SYMBOL}_valuation_read.md`: one per company, starting `# SYMBOL: Company Name`, then three sections:
   - What the price reflects (up to 300 words);
