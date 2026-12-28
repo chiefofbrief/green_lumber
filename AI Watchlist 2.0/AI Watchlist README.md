@@ -833,3 +833,43 @@ In `output/part4_funding_valuation/18_valuation_sources/`:
 - `valuation_read_batches.md`: the read batches (see What it does).
 
 It prints each company as written, or FAILED with the reason.
+
+### Step 19: Valuation read
+
+#### What it's for
+For each high growth AI company, the model writes a factual account of the gap between the company's price and its growth: against its current growth, and against its potential growth. It describes; it doesn't judge. The valuation judge works from this read.
+
+#### How to run
+Give `Valuation Read Prompt.md` to the model. It does the first batch in `valuation_read_batches.md` not marked done, then marks it done.
+- Repeat, one session per batch, until every batch is marked done.
+- To run batches in parallel, give each session its own batch number, for example "Do batch 3." Sessions left to choose would all pick the same first unmarked batch.
+- Run it after step 18.
+
+#### What it does
+1. Reads `valuation_read_batches.md` to find its batch.
+2. For each company in the batch, in order: reads its `{SYMBOL}_valuation_sources.md`, current growth read and potential growth read in full, then writes and saves its read before moving on. The read answers this question: *"What is the gap between the company's price and its growth?"*
+
+   It answers in three parts, the last two each built on the first:
+   - **What the price reflects:** what investors pay for the company today, whether the multiples mislead, how the price has moved against sales, and what the price assumes about growth.
+   - **The price against current growth:** which way the gap runs between what the price assumes and the growth the current growth read supports, and how wide it is.
+   - **The price against potential growth:** the same, against the growth the potential growth read supports.
+
+   The two gaps are separate: either growth read can support more growth than the other.
+3. Marks the batch done.
+
+Points from the model's own knowledge are labeled "(background knowledge)", and markings carried over from the growth reads are kept.
+
+#### Known limitations
+- The read is only as current as its price. The longer it sits after step 18, the further the price may have moved.
+- The growth reads are older than the price. Where the price has moved a lot since the latest quarter, the read says so, but it can't say why.
+- It works from the two growth reads, so their errors carry into it.
+- Where FMP's figures are inconsistent, the read says so and doesn't draw conclusions from them.
+
+#### Output
+In `output/part4_funding_valuation/19_valuation_read/`:
+- `{SYMBOL}_valuation_read.md`: one per company, starting `# SYMBOL: Company Name`, then three sections:
+  - What the price reflects (up to 300 words);
+  - The price against current growth (up to 200 words);
+  - The price against potential growth (up to 200 words).
+
+The model's reply gives the batch number out of the total, the companies read, and the next batch.
