@@ -1,6 +1,13 @@
 # AI Watchlist 2.0
 
-Builds the list of confirmed AI companies from every stock on US exchanges, then narrows it by growth, in three parts.
+This pipeline searches the entire US stock market for AI investment opportunities. It finds every company with a meaningful role in AI, across the whole AI value chain, and judges each one on the questions that matter to an investor: is AI driving its growth, can it pay for that growth, and is that growth already in the price?
+
+- **AI role:** from every stock on US exchanges, it finds the companies with a meaningful role in AI, from chips to software, confirmed from their filings, revenue and news.
+- **Growth:** it keeps those whose growth from AI is high now, or could become high.
+- **Funding:** it judges whether each can pay for its own growth, even in a downturn.
+- **Valuation:** it judges whether the share price already reflects the company's current and potential growth.
+
+The result is one table, with a written account of the evidence behind every answer, to help decide which companies to prioritize.
 
 ## Map
 
