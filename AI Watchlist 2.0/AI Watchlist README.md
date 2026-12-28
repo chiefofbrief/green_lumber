@@ -740,3 +740,40 @@ In `output/part4_funding_valuation/16_financial_status_sources/`:
 - `financial_status_read_batches.md`: the read batches (see What it does).
 
 It prints each company as written, or FAILED with the reason.
+
+### Step 17: Financial status read
+
+#### What it's for
+For each high growth AI company, the model writes a factual account of whether the company can keep funding its own growth from the cash its business generates. It describes; it doesn't judge. The financial status judge works from this read.
+
+#### How to run
+Give `Financial Status Read Prompt.md` to the model. It does the first batch in `financial_status_read_batches.md` not marked done, then marks it done.
+- Repeat, one session per batch, until every batch is marked done.
+- To run batches in parallel, give each session its own batch number, for example "Do batch 3." Sessions left to choose would all pick the same first unmarked batch.
+- Run it after step 16.
+
+#### What it does
+1. Reads `financial_status_read_batches.md` to find its batch.
+2. For each company in the batch, in order: reads its `{SYMBOL}_financial_status_sources.md` in full, then writes and saves its read before moving on. The read answers this question: *"Can the company keep funding its own growth from the cash its business generates, in good times and in a downturn?"*
+
+   It answers in three parts, each built on the one before:
+   - **How much it reinvests, and whether its own cash pays for it:** whether operations generate cash, how much goes back into the business, whether that investment is for growth or maintenance, and how much of the cash depends on paying staff in stock.
+   - **How dependable that cash is:** whether the cash flow is consistent, and whether it rests on margins or customer prepayments that may not last.
+   - **What fills the gap, and whether it could hold up in a downturn:** how any shortfall is funded, with stock, debt or cash on hand, and whether the company could carry its debt, or how long its cash would last, if sales fell.
+3. Marks the batch done.
+
+Points from the model's own knowledge are labeled "(background knowledge)".
+
+#### Known limitations
+- The read works from FMP's figures alone. It doesn't see the company's contracts or growth prospects, so a company whose debt is backed by long contracts can read as riskier than it is.
+- Where FMP's figures are inconsistent, the read says so and doesn't draw conclusions from them; those companies get thinner reads.
+- It can miss acquisitions paid in shares or with debt, because the figures show only cash paid.
+
+#### Output
+In `output/part4_funding_valuation/17_financial_status_read/`:
+- `{SYMBOL}_financial_status_read.md`: one per company, starting `# SYMBOL: Company Name`, then three sections:
+  - How much it reinvests, and whether its own cash pays for it (up to 200 words);
+  - How dependable that cash is (up to 200 words);
+  - What fills the gap, and whether it could hold up in a downturn (up to 300 words).
+
+The model's reply gives the batch number out of the total, the companies read, and the next batch.
