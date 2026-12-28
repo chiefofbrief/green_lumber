@@ -150,7 +150,7 @@ For each of the 12 sub-sectors, gathers every screened company that might belong
 ```bash
 python3 "AI Watchlist 2.0/ai_keyword_match.py"
 ```
-- Run it after step 1. It reads `ai_market_screen.csv`.
+- Run it after the **AI market screen** step. It reads `ai_market_screen.csv`.
 
 #### What it does
 For each sub-sector, a company is matched if either:
@@ -170,8 +170,8 @@ None.
 
 #### Output
 In `output/part1_potential_ai_companies/keyword_match/`:
-- `ai_keyword_match_{subsector}.md`: 12 files, one per sub-sector. These are what the model reads in step 3. Each company is one entry, sorted by industry, then company name: a tag `[SYMBOL | Company Name | Industry | matches]` followed by its description. A company matched by its industry alone is tagged `no match`.
-- `ai_keyword_match_all.csv`: one row per matched company. Step 4 uses it to check the picks. Its columns:
+- `ai_keyword_match_{subsector}.md`: 12 files, one per sub-sector. These are what the model reads in the **AI description pass** step. Each company is one entry, sorted by industry, then company name: a tag `[SYMBOL | Company Name | Industry | matches]` followed by its description. A company matched by its industry alone is tagged `no match`.
+- `ai_keyword_match_all.csv`: one row per matched company. The **Potential AI companies** step uses it to check the picks. Its columns:
   - `symbol`, `company_name`, `industry`, `description`: from `ai_market_screen.csv`;
   - `subsectors`: the sub-sectors it matched, separated by ", ";
   - `why`: why it matched each one (its industry, or the searches and terms that matched).
@@ -184,8 +184,8 @@ It prints the number matched in each sub-sector, split by industry and by search
 Decides which matched companies might have a substantial role in AI, judging one sub-sector at a time from each company's description. The companies it keeps become the potential AI companies.
 
 #### How to run
-Give `AI Description Pass Prompt.md` to the model with one sub-sector name. Run one session for each of the 12 names: `networking`, `power`, `electrical`, `wafers`, `cooling`, `data`, `trust`, `runtime`, `processors`, `racks`, `memory`, `tools`. These are the sub-sectors in `AI Sub-Sectors.md`, and step 2 made one list for each.
-- Run the sessions after step 2. They can run in parallel, since each reads and writes only its own sub-sector's files.
+Give `AI Description Pass Prompt.md` to the model with one sub-sector name. Run one session for each of the 12 names: `networking`, `power`, `electrical`, `wafers`, `cooling`, `data`, `trust`, `runtime`, `processors`, `racks`, `memory`, `tools`. These are the sub-sectors in `AI Sub-Sectors.md`, and the **AI sub-sector keyword match** step made one list for each.
+- Run the sessions after the **AI sub-sector keyword match** step. They can run in parallel, since each reads and writes only its own sub-sector's files.
 
 #### What it does
 1. Reads the sub-sector's section of `AI Sub-Sectors.md`.
@@ -223,7 +223,7 @@ python3 "AI Watchlist 2.0/potential_ai_companies.py"
 It stops, listing every problem, and writes nothing if:
 - any of the 12 picks files is missing;
 - a line is not `SYMBOL:reason`;
-- a symbol was not matched for that sub-sector in step 2;
+- a symbol was not matched for that sub-sector in the **AI sub-sector keyword match** step;
 - a symbol appears twice in one file.
 
 #### API calls
@@ -256,7 +256,7 @@ For each potential AI company, gathers what its SEC filings, revenue figures and
 ```bash
 python3 "AI Watchlist 2.0/ai_role_sources.py" --potential
 ```
-- Run it after step 4. It reads `potential_ai_companies.csv`. Needs `FMP_API_KEY`. Takes about 11 seconds a company.
+- Run it after the **Potential AI companies** step. It reads `potential_ai_companies.csv`. Needs `FMP_API_KEY`. Takes about 11 seconds a company.
 - `--potential power` (or several, comma-separated, such as `--potential data,trust`) runs only the companies kept for at least one of those sub-sectors.
 - To refetch specific companies, name them with their sub-sectors: `python3 "AI Watchlist 2.0/ai_role_sources.py" ANET=networking`. Use this while the read batches are under way, because a run with `--potential` rewrites `ai_role_read_batches.md` and clears its done marks.
 - `--combine-only SYMBOL ...` rebuilds the source files from the part files already saved, with no fetching.
@@ -316,7 +316,7 @@ For each potential AI company, the model writes a factual account of its AI role
 Give `AI Role Read Prompt.md` to the model. It does the first batch in `ai_role_read_batches.md` not marked done, then marks it done.
 - Repeat, one session per batch, until every batch is marked done.
 - To run batches in parallel, give each session its own batch number, for example "Do batch 3." Sessions left to choose would all pick the same first unmarked batch.
-- Run it after step 5.
+- Run it after the **AI role sources** step.
 
 #### What it does
 1. Reads `ai_role_read_batches.md` to find its batch.
@@ -386,7 +386,7 @@ For each potential AI company, the model decides from its read whether it belong
 Give `AI Role Judge Prompt.md` to the model. It does the first batch in `ai_role_judge_batches.md` not marked done, then marks it done.
 - Repeat, one session per batch, until every batch is marked done.
 - To run batches in parallel, give each session its own batch number, for example "Do batch 3."
-- Run it after step 7.
+- Run it after the **AI role judge batches** step.
 
 #### What it does
 1. Reads `ai_role_judge_batches.md` to find its batch.
@@ -474,7 +474,7 @@ For each confirmed AI company, gathers what the current growth read works from: 
 ```bash
 python3 "AI Watchlist 2.0/growth_sources.py"
 ```
-- Run it after step 9. It reads `confirmed_ai_companies.csv` and step 5's revenue tables. Needs `FMP_API_KEY`.
+- Run it after the **Confirmed AI companies** step. It reads `confirmed_ai_companies.csv` and the revenue tables from the **AI role sources** step. Needs `FMP_API_KEY`.
 - To refetch specific companies, name them: `python3 "AI Watchlist 2.0/growth_sources.py" APH NVDA`. Named companies don't rewrite the batches file.
 
 #### What it does
@@ -498,7 +498,7 @@ python3 "AI Watchlist 2.0/growth_sources.py"
        - its acceleration, which is that growth minus the previous quarter's growth;
        - its gross margin, which is gross profit divided by sales.
      - **Annual sales and gross margin.** The last 5 fiscal years and the TTM, each with sales, growth against the year before, and gross margin. The TTM's growth is against the four quarters before it.
-   - **Revenue breakdown.** Step 5's `{SYMBOL}_revenue.md`, copied as it is: revenue by segment, product and market from the filings, with FMP's product figures as a check.
+   - **Revenue breakdown.** The `{SYMBOL}_revenue.md` from the **AI role sources** step, copied as it is: revenue by segment, product and market from the filings, with FMP's product figures as a check.
    - **Acquisitions.** Cash spent buying businesses, net of the cash those businesses held, shown as a positive amount: an annual table (the last 5 fiscal years and the TTM) and a quarterly table (the last 8 quarters).
    - **Investment**, in an annual table (the last 5 fiscal years and the TTM) and a quarterly table (the last 8 quarters), each with:
      - capex, and capex as a % of sales;
@@ -527,7 +527,7 @@ python3 "AI Watchlist 2.0/growth_sources.py"
 - Growth is reported growth: sales from acquisitions and the effect of exchange rates are included, and the script doesn't separate them.
 - Acquisitions are cash spent, so a deal paid in stock is missed.
 - FMP's standardized figures can be wrong or patchy for some companies, especially foreign ones, and its quarterly and annual capex, D&A and R&D don't always agree.
-- The revenue breakdown is step 5's, with its gaps. Its unit labels can show the filing's internal codes (for example `UREF_…`); the numbers are unaffected.
+- The revenue breakdown comes from the **AI role sources** step, with its gaps. Its unit labels can show the filing's internal codes (for example `UREF_…`); the numbers are unaffected.
 - The searches find only the terms they list, so disclosures worded differently are missed. The passages include risk-factor wording, which describes what could happen, not what has.
 - Companies without SEC filings get the figures only.
 
@@ -547,7 +547,7 @@ For each confirmed AI company, the model writes a factual account of whether AI 
 Give `Current Growth Read Prompt.md` to the model. It does the first batch in `current_growth_read_batches.md` not marked done, then marks it done.
 - Repeat, one session per batch, until every batch is marked done.
 - To run batches in parallel, give each session its own batch number, for example "Do batch 3." Sessions left to choose would all pick the same first unmarked batch.
-- Run it after step 10.
+- Run it after the **Growth sources** step.
 
 #### What it does
 1. Reads `current_growth_read_batches.md` to find its batch.
@@ -587,7 +587,7 @@ For each confirmed AI company, the model reasons about whether AI could drastica
 Give `Potential Growth Read Prompt.md` to the model. It does the first batch in `potential_growth_read_batches.md` not marked done, then marks it done.
 - Repeat, one session per batch, until every batch is marked done.
 - To run batches in parallel, give each session its own batch number, for example "Do batch 3." Sessions left to choose would all pick the same first unmarked batch.
-- Run it after step 11.
+- Run it after the **Current growth read** step.
 
 #### What it does
 1. Reads `potential_growth_read_batches.md` to find its batch and each company's sub-sectors.
