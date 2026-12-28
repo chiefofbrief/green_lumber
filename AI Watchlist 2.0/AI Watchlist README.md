@@ -695,6 +695,14 @@ None.
 
 It prints the number judged, the number kept and how many of those were kept on both lenses, and for each judge, how many got each answer.
 
+## Part 4: Funding and valuation
+
+Records, for each high growth AI company, whether it can fund its own growth and how its price compares with its growth. Nothing is dropped: two judges answer for every company, and their answers go into one table with the growth answers.
+
+Funding asks whether the company can keep funding its own growth from the cash its business generates, in good times and in a downturn. From its sales, cash flow, investment, balance sheet and debt figures, the model writes an account of how its growth is paid for and whether that would hold up in a downturn.
+
+Valuation asks what the gap is between the company's price and its growth. From its price, multiples and margins, and both growth reads, the model writes an account of what the price assumes, against current growth and against potential growth.
+
 ### Step 16: Funding and valuation sources
 
 Two scripts, each gathering the sources for one read: the **Funding read** and the **Valuation read**. Neither needs the other, so they can run at the same time.
