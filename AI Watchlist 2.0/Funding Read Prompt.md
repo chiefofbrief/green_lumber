@@ -66,7 +66,7 @@ The read answers the question ***Can the company keep funding its own growth fro
 - **In your reply:** the batch number out of the total, the companies read, the files written, and the next batch.
 
 ## Common mistakes to avoid
-- **Judging funding on the company's size rather than its figures.**
+- **Judging whether a company can fund its growth by its size rather than its figures.**
 - **Treating a low gross margin as weakness.** A low gross margin reflects the business model, so it is not a reason to mark a company down.
 - **Missing acquisitions not paid in cash.** The acquisition figures show only the cash paid at closing, so a deal paid any other way, such as in shares, by taking on debt or with later payments, can be missed. A jump in sales with no matching acquisition spending may be one; a jump in the share count at the same time points to a deal paid in shares.
 - **Building on figures that don't fit together.** The figures come from FMP, and some are missing (n/a) or inconsistent. FMP's annual and quarterly figures, such as capex, D&A and SBC, do not always agree: small gaps are normal, but a sharp gap means one of the figures is wrong. Say so, and do not draw conclusions from them.
