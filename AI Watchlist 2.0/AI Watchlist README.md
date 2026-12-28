@@ -694,3 +694,49 @@ None.
 - `current_growth_judged_all.md` and `potential_growth_judged_all.md`, in `output/part3_growth/15_high_growth_ai_companies/`: every company's judge file for each judge (heading, Decision, Reason), in industry order. For reference only.
 
 It prints the number judged, the number kept and how many of those were kept on both lenses, and for each judge, how many got each answer.
+
+### Step 16: Financial status sources
+
+#### What it's for
+For each high growth AI company, gathers what the financial status read works from: its sales and gross margin, the cash it generates, what it invests, its balance sheet and funding, and its debt and runway, all from FMP's figures. They go into one file per company.
+
+#### How to run
+```bash
+python3 "AI Watchlist 2.0/financial_status_sources.py"
+```
+- Run it after step 15. It reads `high_growth_ai_companies.csv`. Needs `FMP_API_KEY`.
+- To refetch specific companies, name them: `python3 "AI Watchlist 2.0/financial_status_sources.py" APH NVDA`. Named companies don't rewrite the batches file.
+
+#### What it does
+1. **Fetches each company's statements from FMP.** It takes the last 12 quarters and the last 10 fiscal years of income statements, and the last 8 quarters and the last 5 fiscal years of cash flow statements and balance sheets.
+2. **Handles the reporting periods and FMP's errors.**
+   - **How often the company reports.** If its latest two periods end more than 120 days apart, it reports every six months, and its periods are half-years.
+   - **A quarter that copies the year.** A quarterly cash flow statement identical to a fiscal year's is FMP filling the quarter with the year's figures. That quarter's cash flow figures show n/a.
+   - **Out-of-date annual figures.** If FMP's latest fiscal year ends more than 15 months before the latest quarter, the annual figures are left out, with a note in the header.
+   - **Figures FMP shows as zero.** A company that doesn't report a figure separately, such as stock pay or deferred revenue, gets a zero from FMP. It shows here as n/a.
+3. **Writes one file per company.** It has a header with the currency, the latest period and any notes, then a legend defining every figure, then five sections. Each has an annual table (the last 5 fiscal years and the TTM) and, except the last, a quarterly table (the last 8 quarters):
+   - **Sales and gross margin:** sales, growth and gross margin, plus gross margin over the last ten fiscal years and how far today's sits above its five-year low.
+   - **Cash generation:** operating and free cash flow, each with its margin. The annual table adds stock pay, stock pay as a % of sales, and free cash flow minus stock pay.
+   - **Investment:** capex and capex as a % of sales, D&A, capex divided by D&A, and acquisitions.
+   - **Balance sheet and funding:** cash, short-term investments, total debt, net cash, deferred revenue, shares outstanding and share change, at each period's end.
+   - **Debt and runway:** debt divided by operating cash flow, and cash runway. This section is annual only.
+4. **Writes the read batches.** With no companies named, it writes `financial_status_read_batches.md`: every company in `high_growth_ai_companies.csv`, in industry order, in batches of 10 (`BATCH_SIZE` in the script).
+
+#### API calls
+- **FMP:**
+  - `income-statement` (quarterly and annual): two calls per company.
+  - `cash-flow-statement` (quarterly and annual): two calls per company.
+  - `balance-sheet-statement` (quarterly and annual): two calls per company.
+
+#### Known limitations
+- FMP's standardized figures can be wrong or patchy, especially for foreign companies, and its annual and quarterly figures don't always agree. The legend says so, and the read is told to flag figures that don't fit.
+- Capex leaves out equipment taken on finance leases, so it can understate investment.
+- Acquisitions are cash paid at closing, so a deal paid in shares or with debt is missed.
+- Debt divided by operating cash flow, and cash runway, assume the last four quarters continue, and runway leaves out undrawn credit lines.
+
+#### Output
+In `output/part4_funding_valuation/16_financial_status_sources/`:
+- `{SYMBOL}_financial_status_sources.md`: one per company, the file the financial status read reads.
+- `financial_status_read_batches.md`: the read batches (see What it does).
+
+It prints each company as written, or FAILED with the reason.
