@@ -38,6 +38,18 @@ Potential growth reasons beyond the growth that already shows. From the AI role 
 14. Current and potential growth judges (a prompt for each, one session per batch)
 15. High growth AI companies (script) → `high_growth_ai_companies.csv`
 
+**Part 4: Funding and valuation.** Strong growth is only half the picture. For every high growth AI company, this part asks the two questions that turn a growth story into an investment case: can the company pay for its growth, and is that growth already in the price? Nothing is dropped: two judges answer for every company, and their answers go into one table alongside the growth answers.
+
+Funding asks whether the company can keep funding its own growth from the cash its business generates, in good times and in a downturn. A company that pays its own way can keep growing whatever markets do; one that depends on raising money can be stalled by a downturn, or dilute its shareholders along the way. From its sales, cash flow, investment, balance sheet and debt figures, the model writes an account of how its growth is paid for, and whether that would hold up.
+
+Valuation asks what the gap is between the company's price and its growth. A great company can still be a poor investment if its price assumes more growth than it can deliver, and an overlooked one can be priced for far less. From its price, multiples and margins, and both growth reads, the model writes an account of what the price assumes, against current growth and against potential growth.
+
+16. Funding and valuation sources (a script for each, run at the same time)
+17. Funding and valuation reads (a prompt for each, one session per batch, run at the same time)
+18. Funding and valuation judge batches (script)
+19. Funding and valuation judges (a prompt for each, one session per batch, run at the same time)
+20. Funding and valuation summary (script) → `funding_valuation_summary.csv`
+
 ## Running it
 - Run the steps in order. Each step's How to run says when it can start.
 - Run scripts from the repository root, as `python3 "AI Watchlist 2.0/{script}"`. Steps 1, 5 and 10 need the `FMP_API_KEY` environment variable.
@@ -704,11 +716,11 @@ It prints the number judged, the number kept and how many of those were kept on 
 
 ## Part 4: Funding and valuation
 
-Records, for each high growth AI company, whether it can fund its own growth and how its price compares with its growth. Nothing is dropped: two judges answer for every company, and their answers go into one table with the growth answers.
+Strong growth is only half the picture. For every high growth AI company, this part asks the two questions that turn a growth story into an investment case: can the company pay for its growth, and is that growth already in the price? Nothing is dropped: two judges answer for every company, and their answers go into one table alongside the growth answers.
 
-Funding asks whether the company can keep funding its own growth from the cash its business generates, in good times and in a downturn. From its sales, cash flow, investment, balance sheet and debt figures, the model writes an account of how its growth is paid for and whether that would hold up in a downturn.
+Funding asks whether the company can keep funding its own growth from the cash its business generates, in good times and in a downturn. A company that pays its own way can keep growing whatever markets do; one that depends on raising money can be stalled by a downturn, or dilute its shareholders along the way. From its sales, cash flow, investment, balance sheet and debt figures, the model writes an account of how its growth is paid for, and whether that would hold up.
 
-Valuation asks what the gap is between the company's price and its growth. From its price, multiples and margins, and both growth reads, the model writes an account of what the price assumes, against current growth and against potential growth.
+Valuation asks what the gap is between the company's price and its growth. A great company can still be a poor investment if its price assumes more growth than it can deliver, and an overlooked one can be priced for far less. From its price, multiples and margins, and both growth reads, the model writes an account of what the price assumes, against current growth and against potential growth.
 
 ### Step 16: Funding and valuation sources
 
