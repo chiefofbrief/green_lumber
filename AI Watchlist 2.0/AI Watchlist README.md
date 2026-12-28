@@ -878,7 +878,7 @@ In `output/part4_funding_valuation/valuation_read/`:
 
 The model's reply gives the batch number out of the total, the companies read, and the next batch.
 
-### Step 20: Funding and valuation judge batches
+### Step 18: Funding and valuation judge batches
 
 #### What it's for
 Checks that every high growth AI company has a complete funding read and valuation read, then splits the companies into batches for the funding and valuation judges.
