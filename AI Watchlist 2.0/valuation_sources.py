@@ -9,7 +9,7 @@ Usage (from the repository root):
     python3 "AI Watchlist 2.0/valuation_sources.py" SYMBOL [SYMBOL ...] [--out DIR]
         Only these companies; the batches file is left as it is.
 
-Writes to part4_financial_status_valuation/18_valuation_sources/ in the output folder: {SYMBOL}_valuation_sources.md,
+Writes to part4_funding_valuation/18_valuation_sources/ in the output folder: {SYMBOL}_valuation_sources.md,
 with a header (currency, latest period, price date, notes), a legend, then Quick reference, Price and the business,
 and Gross margin, last ten fiscal years.
 Figures come from FMP's income statements and balance sheets, its daily closing prices and its current quote.
@@ -30,7 +30,7 @@ import requests
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
-STEP = os.path.join("part4_financial_status_valuation", "18_valuation_sources")
+STEP = os.path.join("part4_funding_valuation", "18_valuation_sources")
 
 BASE = "https://financialmodelingprep.com/stable"
 API_KEY = os.environ.get("FMP_API_KEY")

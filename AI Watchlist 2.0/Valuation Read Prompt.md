@@ -23,20 +23,20 @@ You describe each company; you do not judge it. Later steps build on your read, 
 
 ### 1. Find the batch
 Read `valuation_read_batches.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-`python3 - "AI Watchlist 2.0/output/part4_financial_status_valuation/18_valuation_sources/valuation_read_batches.md" <chunk number> <<'PY'`
+`python3 - "AI Watchlist 2.0/output/part4_funding_valuation/18_valuation_sources/valuation_read_batches.md" <chunk number> <<'PY'`
 
 Do the first batch not marked done. If you were given a batch number, do that batch instead. Note the batch's symbols and the total number of batches. If you were not given a number and every batch is marked done, say so and stop.
 
 ### 2. Read and write each company
 For each symbol in the batch, in order:
 1. Read `{SYMBOL}_valuation_sources.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-   `python3 - "AI Watchlist 2.0/output/part4_financial_status_valuation/18_valuation_sources/{SYMBOL}_valuation_sources.md" <chunk number> <<'PY'`
+   `python3 - "AI Watchlist 2.0/output/part4_funding_valuation/18_valuation_sources/{SYMBOL}_valuation_sources.md" <chunk number> <<'PY'`
 2. Read `{SYMBOL}_current_growth_read.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
    `python3 - "AI Watchlist 2.0/output/part3_growth/11_current_growth_read/{SYMBOL}_current_growth_read.md" <chunk number> <<'PY'`
 3. Read `{SYMBOL}_potential_growth_read.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
    `python3 - "AI Watchlist 2.0/output/part3_growth/12_potential_growth_read/{SYMBOL}_potential_growth_read.md" <chunk number> <<'PY'`
 4. Write **What the price reflects**, **The price against current growth** and **The price against potential growth**, as defined in the **Output** section.
-5. Save the read with the Write tool at `AI Watchlist 2.0/output/part4_financial_status_valuation/19_valuation_read/{SYMBOL}_valuation_read.md`, in the format shown in the **Output** section.
+5. Save the read with the Write tool at `AI Watchlist 2.0/output/part4_funding_valuation/19_valuation_read/{SYMBOL}_valuation_read.md`, in the format shown in the **Output** section.
 6. Move to the next company.
 
 ### 3. Mark the batch done
