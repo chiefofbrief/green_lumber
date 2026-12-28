@@ -25,11 +25,11 @@ The result is one table, with a written account of the evidence behind every ans
 8. AI role judge (prompt, one session per batch)
 9. Confirmed AI companies (script) → `confirmed_ai_companies.csv`
 
-**Part 3: Growth.** Narrows the confirmed AI companies by growth, through two lenses that can overlap: current growth and potential growth. A judge answers each lens's question for every company, and a company either judge says yes to is kept. The kept companies are the high growth AI companies.
+**Part 3: Growth.** A meaningful role in AI doesn't guarantee growth. This part finds the companies where AI is actually moving the numbers, or could, through two lenses that can overlap: current growth and potential growth. A judge answers each lens's question for every company, and a company either judge says yes to is kept. The kept companies are the high growth AI companies.
 
-Current growth gathers each company's sales, margin, acquisition, investment and financing figures, and filing passages on contracted demand, investments and customer concentration. From these and the AI role read, the model writes an account of whether AI is driving substantial sales growth at the company now or in the near term, and whether that growth can last.
+Current growth looks for growth that already shows in the results, or is already lined up. It separates growth that AI is driving from growth with other causes, and growth that can last from a short-lived spike. From each company's sales, margin, acquisition, investment and financing figures, its filings on contracted demand, investments and customer concentration, and its AI role read, the model writes an account of whether AI is driving substantial sales growth now or in the near term, and whether that growth can last.
 
-Potential growth reasons beyond the growth that already shows. From the AI role and current growth reads and the AI sub-sectors, the model writes an account of whether AI could drastically increase the company's sales.
+Potential growth looks past what already shows, so the biggest opportunities aren't missed just because they haven't reached the sales figures yet. From the AI role and current growth reads and the AI sub-sectors, the model writes an account of whether AI could drastically increase the company's sales.
 
 10. Growth sources (script)
 11. Current growth read (prompt, one session per batch)
@@ -440,11 +440,11 @@ It prints the number judged, kept and dropped, and how many were kept with no su
 
 ## Part 3: Growth
 
-Narrows the confirmed AI companies by growth, through two lenses that can overlap: current growth and potential growth. A judge answers each lens's question for every company, and a company either judge says yes to is kept. The kept companies are the high growth AI companies.
+A meaningful role in AI doesn't guarantee growth. This part finds the companies where AI is actually moving the numbers, or could, through two lenses that can overlap: current growth and potential growth. A judge answers each lens's question for every company, and a company either judge says yes to is kept. The kept companies are the high growth AI companies.
 
-Current growth gathers each company's sales, margin, acquisition, investment and financing figures, and filing passages on contracted demand, investments and customer concentration. From these and the AI role read, the model writes an account of whether AI is driving substantial sales growth at the company now or in the near term, and whether that growth can last.
+Current growth looks for growth that already shows in the results, or is already lined up. It separates growth that AI is driving from growth with other causes, and growth that can last from a short-lived spike. From each company's sales, margin, acquisition, investment and financing figures, its filings on contracted demand, investments and customer concentration, and its AI role read, the model writes an account of whether AI is driving substantial sales growth now or in the near term, and whether that growth can last.
 
-Potential growth reasons beyond the growth that already shows. From the AI role and current growth reads and the AI sub-sectors, the model writes an account of whether AI could drastically increase the company's sales.
+Potential growth looks past what already shows, so the biggest opportunities aren't missed just because they haven't reached the sales figures yet. From the AI role and current growth reads and the AI sub-sectors, the model writes an account of whether AI could drastically increase the company's sales.
 
 ### Step 10: Growth sources
 
