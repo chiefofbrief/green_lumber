@@ -1,0 +1,19 @@
+# XE: X-Energy, Inc. Class A Common Stock
+
+## What the price reflects
+
+At $10.61, X-energy trades at 13.4 times trailing sales of $198 million, an enterprise value of about $2.7 billion; adding the $1.53 billion of net cash that the current-growth read reports implies a market cap of roughly $4.2 billion. P/E is n/a because the company loses money. The sales multiple says little about what investors are buying: the revenue is mostly development and cost-share work, and gross margin has been negative in every year shown, between −40% and −64%, and is −53% over the trailing year. The +10.4pp against the five-year low only means the margin is less negative than in 2023; there is no normal margin against which the multiple could look cheap or dear. The −30.2% share change rests on share data the current-growth read calls inconsistent.
+
+The shares have traded only since mid-2026. The price fell from $18.36 in June to $14.18 in September and $10.61 today, 70.5% below its 52-week high, while quarterly sales rose from $54.6 million to $66.3 million. EV/sales fell from 21.8x to 13.4x, so the price has fallen well behind sales, though these sales are not what the price rests on. The price is down about 25% since the September quarter ended but up 27.7% over the last month, which may reflect the December Tract partnership the reads report; that is an inference. The price assumes that X-energy will build and sell reactors and fuel in the 2030s: almost all of its value rests on that future business, discounted for delay, cost overruns and the further funding it will need.
+
+## The price against current growth
+
+The price assumes much more growth than current growth supports, and the gap is wide, though it is the kind of gap any pre-reactor developer carries. Current growth is fast: trailing sales rose 125% and quarterly sales nearly doubled within a year to $66.3 million. But the current-growth read describes this as development and engineering work, probably mostly Department of Energy cost-share (background knowledge), sold below its direct cost, at −41% gross margin in the latest quarter.
+
+That revenue cannot carry a $2.7 billion enterprise value on its own. Free cash flow was −$489 million over the trailing year, capex of $216 million exceeded sales, and the read expects more shares or debt before reactors earn revenue. The revenue has also fallen before, by 31.1% in 2024, and rests on a few counterparties, chiefly Dow, which can terminate for convenience. Even development revenue in the hundreds of millions would not justify the price at negative margins. The price rests almost entirely on the reactor business, not on the growth the company shows today.
+
+## The price against potential growth
+
+The price roughly matches the potential growth the read describes once its risks are weighed, and assumes less than the success case. The potential-growth read says that if Amazon's 5 GW, the Tract projects and Energy Northwest's Cascade plant are built, reactor, fuel and service sales could reach billions of dollars a year in the 2030s, many times today's $198 million. An enterprise value of about $2.7 billion is roughly one such year of sales, so the price does not assume that outcome in full.
+
+The read also gives reasons to discount it heavily. Reactor and power sales are unlikely before the early 2030s; customer commitments are contingent; the fuel plant has already met delays and cost increases; and first-of-a-kind nuclear projects have a long record of overruns (background knowledge). The company will need more capital first, diluting today's holders. The 70.5% fall from the 52-week high suggests the market has already marked down earlier hopes. The price sits between failure and success, and Dow's 2027 investment decision is the first milestone that would show which way it should move.

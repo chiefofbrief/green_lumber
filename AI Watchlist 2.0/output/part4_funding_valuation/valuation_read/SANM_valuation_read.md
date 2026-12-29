@@ -1,0 +1,19 @@
+# SANM: Sanmina Corporation
+
+## What the price reflects
+
+At $175.06, investors pay 0.7x trailing sales of $14.53B and 24.8x trailing earnings of about $378M (the sum of the last four quarters' net income). For a contract manufacturer with gross margins near 10%, a multiple below 1x sales is usual (background knowledge), and 0.7x sits in the middle of the company's own 0.5x–1.0x range over the last two years. P/E has ranged from 17x to 41x; today's 24.8x is below the 32–41x of mid-2026 but above the 17–18x of early 2025. Gross margin is at its ten-year high (10% for fiscal 2026 against 7–9% before), which flatters the multiples a little, but net margin fell from about 3.0% in the year to September 2025 to 2.6% now. The weak December 2025 quarter ($49M on $3.19B), when ZT was bought, suggests acquisition costs and new interest depress earnings, so P/E may overstate the price somewhat (inference).
+
+The share price tripled from $76.64 at the end of 2024 to $229 in October 2026, ahead of quarterly sales, which nearly doubled, mostly by acquisition. Since the quarter ended it has fallen 24% to $175.06, despite a 20.5% rise in the last month, and is 38% below its 52-week high. The reads report fiscal 2027 guidance of 20–34% growth, a sharp slowdown from 79% reported, which may have contributed (inference). On the guided midpoint of $18.5B and today's net margin, earnings would be about $480M, putting the price near 20x forward earnings (worked from the figures above). The price assumes growth slows to roughly the guided pace and that sales stay low-margin, with little credit for AI growth lasting beyond fiscal 2027.
+
+## The price against current growth
+
+Sales excluding ZT grew about 17%, the fastest since 2022, and quarterly growth was about 71% adjusted for an extra week in October. Management guides fiscal 2027 to 20–34%, almost all organic, customer deposits rose $386M in the last quarter alone, and capex more than doubled to $404M. If the guided midpoint is reached, today's EV of about $10.2B (worked from 0.7x on $14.53B) is about 0.55x those sales, and the price is near 20x forward earnings, below most of the last two years' range.
+
+Against that, the guidance is not firm: orders are firm only 30–90 days ahead with no minimum quantities, the top ten customers are 63% of sales, and October's run rate of about $14.3B over 52 weeks sits below the guided range, so sales must keep climbing. Reported growth will also fall from 79% now that ZT has been owned a year. The price assumes somewhat less growth than the read supports; the gap is narrow to moderate, held down by the uncertain, concentrated nature of the demand.
+
+## The price against potential growth
+
+The potential growth read describes more than the price assumes. It sees AI infrastructure lifting total sales well above $20B over several years, from $14.53B now and about $8B before ZT, if AMD's rack-scale systems gain substantial share and hyperscalers keep spending. Sanmina's breadth across racks, optical transceivers, liquid cooling, boards and storage lets it capture much of a rack's content, and as AMD's preferred partner it has a route to large volumes. At $20B of sales and today's 2.6% net margin, earnings would be about $520M, putting today's market cap of roughly $9.4B (worked from 24.8x on $378M) at about 18x those earnings, so the price gives little credit for that path.
+
+The gap is moderate rather than wide, because the read ties the upside to conditions outside Sanmina's control: AMD's systems winning acceptance, a few hyperscalers' spending, and short, cancellable orders that would show a slowdown within a quarter or two. Margins also stay thin, with adjusted operating margin expected to normalize to 7–7.5%, which limits what each extra dollar of sales is worth. The price assumes less growth than the potential read supports, by a moderate margin.
