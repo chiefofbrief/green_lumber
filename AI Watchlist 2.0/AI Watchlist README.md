@@ -4,10 +4,10 @@ This pipeline searches the entire US stock market for AI investment opportunitie
 
 - **AI role:** from every stock on US exchanges, it finds the companies with a meaningful role in AI, from chips to software, confirmed from their filings, revenue and news.
 - **Growth:** it keeps those whose growth from AI is high now, or could become high.
-- **Funding:** it judges whether each can pay for its own growth, even in a downturn.
-- **Valuation:** it judges whether the share price already reflects the company's current and potential growth.
+- **Funding:** it judges whether each can pay for its own growth, even in a downturn, and keeps those that don't depend on raising new money soon.
+- **Valuation:** it judges whether the share price already reflects the company's current and potential growth, and keeps those whose price is in line with or below at least one of them.
 
-The result is one table, with a written account of the evidence behind every answer, to help decide which companies to prioritize.
+The result is the investable AI companies: one table of every answer, with a written account of the evidence behind it, to help decide which companies to prioritize.
 
 ## Map
 
@@ -43,7 +43,7 @@ Potential growth looks past what already shows, so the biggest opportunities are
 14. Current and potential growth judges (a prompt for each, one session per batch)
 15. High growth AI companies (script) → `high_growth_ai_companies.csv`
 
-**Part 4: Funding and valuation.** Strong growth is only half the picture. For every high growth AI company, this part asks the two questions that turn a growth story into an investment case: can the company pay for its growth, and is that growth already in the price? Nothing is dropped: two judges answer for every company, and their answers go into one table alongside the growth answers.
+**Part 4: Funding and valuation.** Strong growth is only half the picture. For every high growth AI company, this part asks the two questions that turn a growth story into an investment case: can the company pay for its growth, and is that growth already in the price? Two judges answer for every company, and a company is kept if it doesn't depend on raising new money, and its price is in line with or below at least one view of its growth, current or potential. The kept companies are the investable AI companies.
 
 Funding asks whether the company can keep funding its own growth from the cash its business generates, in good times and in a downturn. A company that pays its own way can keep growing whatever markets do; one that depends on raising money can be stalled by a downturn, or dilute its shareholders along the way. From its sales, cash flow, investment, balance sheet and debt figures, the model writes an account of how its growth is paid for, and whether that would hold up.
 
@@ -53,7 +53,7 @@ Valuation asks what the gap is between the company's price and its growth. A gre
 17. Funding and valuation reads (a prompt for each, one session per batch, run at the same time)
 18. Funding and valuation judge batches (script)
 19. Funding and valuation judges (a prompt for each, one session per batch, run at the same time)
-20. Funding and valuation summary (script) → `funding_valuation_summary.csv`
+20. Investable AI companies (script) → `investable_ai_companies.csv`
 
 ## Running it
 - Run the steps in order. Each step's How to run says when it can start. Where a step has more than one piece, the pieces can run at the same time.
@@ -64,12 +64,12 @@ Valuation asks what the gap is between the company's price and its growth. A gre
 - **Before a full rerun, move or delete the old `output/` folder.** Some steps can't tell an old run's files from new ones.
 
 ## Output layout
-- **At the top of `output/`:** the four lists, and the funding and valuation summary.
+- **At the top of `output/`:** the five lists.
   - `ai_market_screen.csv`
   - `potential_ai_companies.csv`
   - `confirmed_ai_companies.csv`
   - `high_growth_ai_companies.csv`
-  - `funding_valuation_summary.csv`
+  - `investable_ai_companies.csv`
 - **`part1_potential_ai_companies/`**
   - `keyword_match/`
   - `description_pass/`
@@ -95,7 +95,7 @@ Valuation asks what the gap is between the company's price and its growth. A gre
   - `funding_valuation_judge_batches/`
   - `funding_judge/`
   - `valuation_judge/`
-  - `funding_valuation_summary/`
+  - `investable_ai_companies/`
 
 Each step's Output section lists its files.
 
@@ -739,7 +739,7 @@ python3 "AI Watchlist 2.0/high_growth_ai_companies.py"
 
 #### What it does
 1. Checks every company's two judge files (see Checks).
-2. Writes the kept companies: those with an answer other than `no` from either judge, with both answers.
+2. Writes every company with both answers, for reference, and the kept companies: those with an answer other than `no` from either judge.
 3. Writes every judgment of each kind into one file, for reference.
 
 #### Checks
@@ -761,13 +761,14 @@ None.
 - `high_growth_ai_companies.csv`, at the top of `output/`: one row per kept company, in industry order, with these columns:
   - `symbol`, `company_name`, `industry`, `subsectors`: from `confirmed_ai_companies.csv`;
   - `current_growth` and `potential_growth`: each judge's answer.
-- `current_growth_judged_all.md` and `potential_growth_judged_all.md`, in `output/part3_growth/high_growth_ai_companies/`: every company's judge file for each judge (heading, Decision, Reason), in industry order. For reference only.
+- `growth_judged_all.csv`, in `output/part3_growth/high_growth_ai_companies/`: every confirmed AI company, with the same columns. For reference only.
+- `current_growth_judged_all.md` and `potential_growth_judged_all.md`, in the same folder: every company's judge file for each judge (heading, Decision, Reason), in industry order. For reference only.
 
 It prints the number judged, the number kept and how many of those were kept on both lenses, and for each judge, how many got each answer.
 
 ## Part 4: Funding and valuation
 
-Strong growth is only half the picture. For every high growth AI company, this part asks the two questions that turn a growth story into an investment case: can the company pay for its growth, and is that growth already in the price? Nothing is dropped: two judges answer for every company, and their answers go into one table alongside the growth answers.
+Strong growth is only half the picture. For every high growth AI company, this part asks the two questions that turn a growth story into an investment case: can the company pay for its growth, and is that growth already in the price? Two judges answer for every company, and a company is kept if it doesn't depend on raising new money, and its price is in line with or below at least one view of its growth, current or potential. The kept companies are the investable AI companies.
 
 Funding asks whether the company can keep funding its own growth from the cash its business generates, in good times and in a downturn. A company that pays its own way can keep growing whatever markets do; one that depends on raising money can be stalled by a downturn, or dilute its shareholders along the way. From its sales, cash flow, investment, balance sheet and debt figures, the model writes an account of how its growth is paid for, and whether that would hold up.
 
@@ -834,7 +835,7 @@ python3 "AI Watchlist 2.0/valuation_sources.py"
 ```
 - Run it after the **High growth AI companies** step. It reads `high_growth_ai_companies.csv`. Needs `FMP_API_KEY`.
 - To refetch specific companies, name them: `python3 "AI Watchlist 2.0/valuation_sources.py" APH NVDA`. Named companies don't rewrite the batches file.
-- **Prices move, so the valuation goes stale.** To refresh it, rerun this script, then the **Valuation read**, the **Funding and valuation judge batches**, the **Valuation judge** and the **Funding and valuation summary**.
+- **Prices move, so the valuation goes stale.** To refresh it, rerun this script, then the **Valuation read**, the **Funding and valuation judge batches**, the **Valuation judge** and the **Investable AI companies**.
 
 ##### What it does
 1. **Fetches each company's figures from FMP.** It takes:
@@ -1077,21 +1078,22 @@ In `output/part4_funding_valuation/valuation_judge/`:
 
 The model's reply gives the batch number out of the total, the number judged, how many got each answer for current growth and for potential growth, and the next batch.
 
-### Step 20: Funding and valuation summary
+### Step 20: Investable AI companies
 
 #### What it's for
-Checks every judgment from the funding and valuation judges, and writes one table of every judge's answer for the high growth AI companies. It records the answers; it drops and ranks nothing.
+Checks every judgment from the funding and valuation judges and writes the investable AI companies: every high growth AI company that doesn't depend on raising new money, and whose price is in line with or below at least one view of its growth, with all its answers.
 
 #### How to run
 ```bash
-python3 "AI Watchlist 2.0/funding_valuation_summary.py"
+python3 "AI Watchlist 2.0/investable_ai_companies.py"
 ```
 - Run it once every batch in `funding_judge_batches.md` and `valuation_judge_batches.md` is marked done. It reads `high_growth_ai_companies.csv`, both sets of judge files, and the **Valuation sources** files.
 
 #### What it does
 1. Checks every company's two judge files and its valuation sources file (see Checks).
-2. Writes every company with the growth answers from `high_growth_ai_companies.csv`, the funding answer, both valuation answers, and the date of the price the valuation used.
-3. Writes every judgment of each kind into one file, for reference.
+2. Writes every company with the growth answers from `high_growth_ai_companies.csv`, the funding answer, both valuation answers, and the date of the price the valuation used, for reference.
+3. Writes the kept companies: those whose funding answer isn't `no` (`DROP_FUNDING` in the script), and whose two valuation answers aren't both `above` or `well above` (`DROP_VALUATION`).
+4. Writes every judgment of each kind into one file, for reference.
 
 #### Checks
 It stops, listing every problem, and writes nothing if:
@@ -1108,13 +1110,15 @@ None.
 - It can't tell a judgment from an earlier run from a new one, so a full rerun must start with an empty `output/` folder.
 - A reason written on the line below its label rather than on the same line is reported as empty, and the run stops.
 - The price date comes from the **Valuation sources** file, not the read. If the sources are refetched without rerunning the **Valuation read** and **Valuation judge**, the date is newer than the price the answers used.
+- The cut trusts each judge's answer. A narrow gap can be answered `in line` in one run and `above` in another, so a company near the line may be kept in one run and not in the next.
 
 #### Output
-- `funding_valuation_summary.csv`, at the top of `output/`: one row per high growth AI company, in industry order, with these columns:
+- `investable_ai_companies.csv`, at the top of `output/`: one row per kept company, in industry order, with these columns:
   - `symbol`, `company_name`, `industry`, `subsectors`, `current_growth`, `potential_growth`: from `high_growth_ai_companies.csv`;
   - `funding`: the funding judge's answer;
   - `valuation_current` and `valuation_potential`: the valuation judge's two answers;
   - `price_date`: the date of the price the valuation used, as `YYYY-MM-DD`.
-- `funding_judged_all.md` and `valuation_judged_all.md`, in `output/part4_funding_valuation/funding_valuation_summary/`: every company's judge file for each judge, in industry order. For reference only.
+- `funding_valuation_judged_all.csv`, in `output/part4_funding_valuation/investable_ai_companies/`: every high growth AI company, with the same columns. For reference only.
+- `funding_judged_all.md` and `valuation_judged_all.md`, in the same folder: every company's judge file for each judge, in industry order. For reference only.
 
-It prints the number of companies, and for each of the three new columns, how many got each answer.
+It prints the number judged and the number kept, and for each of the three new columns, how many got each answer.
