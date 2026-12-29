@@ -1,0 +1,166 @@
+symbol,company_name,industry,subsectors,current_growth,potential_growth,funding,valuation_current,valuation_potential,price_date
+BWXT,"BWX Technologies, Inc.",Aerospace & Defense,power,no,yes,"yes, even in a downturn",above,in line,2026-12-28
+PL,Planet Labs PBC,Aerospace & Defense,data,no,"yes, multiplying","no, but funded",in line,in line,2026-12-28
+CAT,Caterpillar Inc.,Agricultural - Machinery,"power, electrical",yes,no,"yes, even in a downturn",in line,above,2026-12-28
+AAOI,"Applied Optoelectronics, Inc.",Communication Equipment,networking,"yes, multiplying","yes, multiplying",no,well below,well below,2026-12-28
+CIEN,Ciena Corporation,Communication Equipment,networking,yes,"yes, multiplying","yes, even in a downturn",in line,in line,2026-12-28
+CSCO,"Cisco Systems, Inc.",Communication Equipment,"networking, trust",yes,no,"yes, even in a downturn",above,above,2026-12-28
+LITE,Lumentum Holdings Inc.,Communication Equipment,networking,"yes, multiplying","yes, multiplying","yes, only in good times",above,in line,2026-12-28
+VIAV,Viavi Solutions Inc.,Communication Equipment,networking,yes,yes,"yes, even in a downturn",in line,above,2026-12-28
+ANET,"Arista Networks, Inc.",Computer Hardware,networking,yes,"yes, multiplying","yes, even in a downturn",above,above,2026-12-28
+DELL,Dell Technologies Inc.,Computer Hardware,racks,"yes, multiplying",yes,"yes, only in good times",well below,well below,2026-12-28
+P,"Everpure, Inc.",Computer Hardware,"memory, data",no,yes,"yes, even in a downturn",in line,in line,2026-12-28
+SNDK,Sandisk Corporation,Computer Hardware,memory,"yes, multiplying",no,"yes, only in good times",below,in line,2026-12-28
+STX,Seagate Technology Holdings plc,Computer Hardware,memory,yes,no,"yes, even in a downturn",above,well above,2026-12-28
+SMCI,"Super Micro Computer, Inc.",Computer Hardware,"racks, cooling","yes, multiplying",yes,no,well below,well below,2026-12-28
+WDC,Western Digital Corporation,Computer Hardware,memory,yes,no,"yes, only in good times",above,well above,2026-12-28
+JCI,Johnson Controls International plc,Construction Materials,cooling,yes,no,"yes, even in a downturn",in line,in line,2026-12-28
+SPXC,"SPX Technologies, Inc.",Construction Materials,cooling,yes,yes,"yes, only in good times",below,below,2026-12-28
+BE,Bloom Energy Corporation,Electrical Equipment & Parts,power,"yes, multiplying","yes, multiplying","yes, only in good times",well above,in line,2026-12-28
+ETN,Eaton Corporation plc,Electrical Equipment & Parts,"electrical, cooling",yes,no,"yes, even in a downturn",below,below,2026-12-28
+FPS,"Forgent Power Solutions, Inc.",Electrical Equipment & Parts,electrical,"yes, multiplying","yes, multiplying","no, but funded",below,well below,2026-12-28
+POWL,"Powell Industries, Inc.",Electrical Equipment & Parts,electrical,yes,yes,"yes, even in a downturn",in line,below,2026-12-28
+VRT,Vertiv Holdings Co,Electrical Equipment & Parts,"electrical, cooling, racks",yes,"yes, multiplying","yes, only in good times",below,well below,2026-12-28
+NVT,nVent Electric plc,Electrical Equipment & Parts,"cooling, racks, electrical",yes,yes,"yes, even in a downturn",in line,below,2026-12-28
+FIX,"Comfort Systems USA, Inc.",Engineering & Construction,"cooling, electrical",yes,"yes, multiplying","yes, even in a downturn",below,well below,2026-12-28
+EME,"EMCOR Group, Inc.",Engineering & Construction,"electrical, cooling",yes,no,"yes, even in a downturn",below,below,2026-12-28
+ECG,"Everus Construction Group, Inc.",Engineering & Construction,"electrical, cooling",yes,yes,"yes, only in good times",well below,well below,2026-12-28
+IESC,"IES Holdings, Inc.",Engineering & Construction,"electrical, networking",yes,yes,"yes, only in good times",well below,well below,2026-12-28
+MYRG,MYR Group Inc.,Engineering & Construction,electrical,yes,yes,"yes, only in good times",in line,below,2026-12-28
+PWR,"Quanta Services, Inc.",Engineering & Construction,"electrical, power",yes,yes,"yes, only in good times",above,in line,2026-12-28
+STRL,"Sterling Infrastructure, Inc.",Engineering & Construction,electrical,"yes, multiplying",yes,"yes, even in a downturn",well below,well below,2026-12-28
+AEIS,"Advanced Energy Industries, Inc.","Hardware, Equipment & Parts","racks, electrical, wafers, memory",yes,yes,"yes, even in a downturn",well below,well below,2026-12-28
+APH,Amphenol Corporation,"Hardware, Equipment & Parts","networking, racks, electrical",yes,yes,"yes, even in a downturn",in line,in line,2026-12-28
+BELFB,Bel Fuse Inc.,"Hardware, Equipment & Parts","racks, electrical",no,yes,"yes, even in a downturn",below,in line,2026-12-28
+CLS,Celestica Inc.,"Hardware, Equipment & Parts","racks, networking","yes, multiplying","yes, multiplying","yes, only in good times",well below,well below,2026-12-28
+COHR,"Coherent, Inc.","Hardware, Equipment & Parts",networking,"yes, multiplying","yes, multiplying",no,in line,below,2026-12-28
+GLW,Corning Inc,"Hardware, Equipment & Parts",networking,yes,yes,"yes, only in good times",in line,above,2026-12-28
+FN,Fabrinet,"Hardware, Equipment & Parts",networking,yes,"yes, multiplying","no, but funded",well below,well below,2026-12-28
+JBL,Jabil Inc.,"Hardware, Equipment & Parts","racks, networking",yes,yes,"yes, even in a downturn",in line,in line,2026-12-28
+KEYS,"Keysight Technologies, Inc.","Hardware, Equipment & Parts","networking, wafers",yes,yes,"yes, even in a downturn",in line,above,2026-12-28
+MKSI,MKS Inc.,"Hardware, Equipment & Parts","wafers, memory",yes,yes,"yes, only in good times",below,below,2026-12-28
+SANM,Sanmina Corporation,"Hardware, Equipment & Parts","racks, networking, cooling",yes,yes,"yes, only in good times",below,below,2026-12-28
+TTMI,"TTM Technologies, Inc.","Hardware, Equipment & Parts","racks, networking",yes,yes,"yes, only in good times",well below,well below,2026-12-28
+VICR,Vicor Corporation,"Hardware, Equipment & Parts",electrical,yes,"yes, multiplying","yes, only in good times",in line,well below,2026-12-28
+WCC,"WESCO International, Inc.",Industrial - Distribution,"electrical, networking",yes,no,"yes, only in good times",in line,in line,2026-12-28
+XMTR,"Xometry, Inc.",Industrial - Distribution,"data, tools",yes,"yes, multiplying","no, but funded",above,in line,2026-12-28
+AAON,"AAON, Inc.",Industrial - Machinery,cooling,yes,yes,no,in line,below,2026-12-28
+GEV,GE Vernova Inc.,Industrial - Machinery,"power, electrical",yes,no,"yes, only in good times",in line,above,2026-12-28
+GNRC,Generac Holdings Inc.,Industrial - Machinery,electrical,yes,yes,"yes, even in a downturn",in line,below,2026-12-28
+MOD,"Modexus Solutions, Inc.",Industrial - Machinery,cooling,"yes, multiplying","yes, multiplying",no,above,in line,2026-12-28
+TT,Trane Technologies plc,Industrial - Machinery,cooling,yes,no,"yes, even in a downturn",below,below,2026-12-28
+XE,"X-Energy, Inc. Class A Common Stock",Industrial - Machinery,power,no,"yes, multiplying","no, but funded",well above,in line,2026-12-28
+APLD,Applied Digital Corp.,Information Technology Services,,"yes, multiplying","yes, multiplying",no,well below,well below,2026-12-28
+EXLS,"ExlService Holdings, Inc.",Information Technology Services,data,yes,yes,"yes, even in a downturn",in line,in line,2026-12-28
+GDS,GDS Holdings Limited,Information Technology Services,,no,yes,"no, but funded",well below,well below,2026-12-28
+GOOGL,Alphabet Inc.,Internet Content & Information,"processors, runtime, data, trust",yes,no,"yes, only in good times",in line,in line,2026-12-28
+GENI,Genius Sports Limited,Internet Content & Information,data,no,yes,"no, but funded",well below,below,2026-12-28
+META,"Meta Platforms, Inc.",Internet Content & Information,data,yes,yes,"yes, only in good times",in line,in line,2026-12-28
+RUM,Rumble Inc.,Internet Content & Information,runtime,no,"yes, multiplying",no,in line,below,2026-12-28
+WGS,GeneDx Holdings Corp.,Medical - Diagnostics & Research,data,no,yes,no,above,in line,2026-12-28
+HTFL,"Heartflow, Inc. Common Stock",Medical - Healthcare Information Services,data,yes,"yes, multiplying","no, but funded",in line,below,2026-12-28
+TEM,"Tempus AI, Inc.",Medical - Healthcare Information Services,data,no,yes,"no, but funded",above,in line,2026-12-28
+WAY,Waystar Holding Corp.,Medical - Healthcare Information Services,"data, tools",no,yes,"yes, even in a downturn",in line,below,2026-12-28
+LBRT,Liberty Energy Inc.,Oil & Gas Equipment & Services,power,no,yes,no,below,well below,2026-12-28
+SEI,"Solaris Energy Infrastructure, Inc.",Oil & Gas Equipment & Services,power,"yes, multiplying","yes, multiplying",no,in line,in line,2026-12-28
+BKV,BKV Corporation,Oil & Gas Exploration & Production,power,no,yes,"no, but funded",below,well below,2026-12-28
+CRK,"Comstock Resources, Inc.",Oil & Gas Exploration & Production,power,no,yes,no,in line,below,2026-12-28
+LB,LandBridge Company LLC,Oil & Gas Exploration & Production,power,no,yes,"no, but funded",well above,well above,2026-12-28
+AEP,"American Electric Power Company, Inc.",Regulated Electric,power,yes,yes,"no, but funded",in line,in line,2026-12-28
+D,"Dominion Energy, Inc.",Regulated Electric,power,yes,yes,"no, but funded",in line,in line,2026-12-28
+ETR,Entergy Corporation,Regulated Electric,power,yes,yes,"no, but funded",in line,in line,2026-12-28
+IDA,"IDACORP, Inc.",Regulated Electric,power,no,yes,"no, but funded",in line,in line,2026-12-28
+PPL,PPL Corporation,Regulated Electric,power,no,yes,"no, but funded",below,below,2026-12-28
+SO,The Southern Company,Regulated Electric,power,no,yes,"no, but funded",in line,below,2026-12-28
+ORA,"Ormat Technologies, Inc.",Renewable Utilities,power,no,yes,"no, but funded",above,in line,2026-12-28
+MWH,"SOLV Energy, Inc. Class A Common Stock",Renewable Utilities,power,no,yes,"yes, only in good times",in line,above,2026-12-28
+ACMR,"ACM Research, Inc.",Semiconductors,"wafers, memory",no,yes,"no, but funded",below,well below,2026-12-28
+ASX,"ASE Technology Holding Co., Ltd.",Semiconductors,wafers,yes,yes,"no, but funded",in line,in line,2026-12-28
+ASMIY,ASM International N.V.,Semiconductors,"wafers, memory",yes,yes,"yes, even in a downturn",below,below,2026-12-28
+ASML,ASML Holding N.V.,Semiconductors,"wafers, memory",yes,yes,"yes, even in a downturn",in line,in line,2026-12-28
+AXTI,"AXT, Inc.",Semiconductors,networking,"yes, multiplying","yes, multiplying","no, but funded",above,in line,2026-12-28
+AMD,"Advanced Micro Devices, Inc.",Semiconductors,"processors, racks, networking","yes, multiplying","yes, multiplying","yes, even in a downturn",in line,in line,2026-12-28
+ATEYY,Advantest Corporation,Semiconductors,"wafers, memory",yes,yes,"yes, even in a downturn",below,in line,2026-12-28
+AEHR,Aehr Test Systems,Semiconductors,"wafers, networking","yes, multiplying","yes, multiplying","no, but funded",above,in line,2026-12-28
+AMKR,"Amkor Technology, Inc.",Semiconductors,wafers,no,yes,"no, but funded",below,well below,2026-12-28
+AMAT,"Applied Materials, Inc.",Semiconductors,"wafers, memory",yes,yes,"yes, even in a downturn",below,well below,2026-12-28
+ARM,Arm Holdings plc American Depositary Shares,Semiconductors,processors,yes,yes,"yes, even in a downturn",well above,above,2026-12-28
+ALAB,"Astera Labs, Inc. Common Stock",Semiconductors,"networking, memory","yes, multiplying","yes, multiplying","yes, only in good times",below,well below,2026-12-28
+AVGO,Broadcom Inc.,Semiconductors,"processors, networking, racks","yes, multiplying","yes, multiplying","yes, even in a downturn",below,well below,2026-12-28
+CAMT,Camtek Ltd.,Semiconductors,"wafers, memory",no,"yes, multiplying","yes, even in a downturn",below,well below,2026-12-28
+CBRS,Cerebras Systems Inc.,Semiconductors,"processors, runtime","yes, multiplying","yes, multiplying","no, but funded",above,in line,2026-12-28
+COHU,"Cohu, Inc.",Semiconductors,"wafers, memory",yes,yes,"yes, only in good times",below,below,2026-12-28
+CRDO,Credo Technology Group Holding Ltd,Semiconductors,networking,"yes, multiplying","yes, multiplying","yes, only in good times",well below,well below,2026-12-28
+FORM,"FormFactor, Inc.",Semiconductors,"wafers, memory",yes,yes,"yes, even in a downturn",in line,below,2026-12-28
+IFNNY,Infineon Technologies AG,Semiconductors,electrical,yes,no,"yes, even in a downturn",in line,in line,2026-12-28
+KLAC,KLA Corporation,Semiconductors,"wafers, memory",yes,yes,"yes, even in a downturn",in line,in line,2026-12-28
+KLIC,"Kulicke and Soffa Industries, Inc.",Semiconductors,wafers,no,yes,"yes, even in a downturn",well below,well below,2026-12-28
+LRCX,Lam Research Corporation,Semiconductors,"wafers, memory",yes,yes,"yes, even in a downturn",in line,in line,2026-12-28
+LSCC,Lattice Semiconductor Corporation,Semiconductors,racks,yes,yes,"yes, only in good times",above,above,2026-12-28
+MTSI,"MACOM Technology Solutions Holdings, Inc.",Semiconductors,networking,yes,yes,"yes, even in a downturn",in line,below,2026-12-28
+MRVL,"Marvell Technology, Inc.",Semiconductors,"processors, networking","yes, multiplying","yes, multiplying","yes, even in a downturn",in line,below,2026-12-28
+MXL,"MaxLinear, Inc.",Semiconductors,networking,yes,yes,"no, but funded",in line,in line,2026-12-28
+MU,"Micron Technology, Inc.",Semiconductors,memory,"yes, multiplying",no,"yes, only in good times",below,in line,2026-12-28
+MPWR,"Monolithic Power Systems, Inc.",Semiconductors,electrical,yes,yes,"yes, even in a downturn",above,in line,2026-12-28
+NVDA,NVIDIA Corporation,Semiconductors,"processors, networking, racks, runtime","yes, multiplying",yes,"yes, even in a downturn",well below,well below,2026-12-28
+NVTS,Navitas Semiconductor Corp,Semiconductors,electrical,no,"yes, multiplying","no, but funded",well above,well above,2026-12-28
+NVMI,Nova Ltd.,Semiconductors,"wafers, memory",yes,yes,"yes, even in a downturn",in line,in line,2026-12-28
+ONTO,Onto Innovation Inc.,Semiconductors,"wafers, memory",yes,yes,"yes, even in a downturn",below,below,2026-12-28
+PENG,"Penguin Solutions, Inc.",Semiconductors,"racks, memory",no,yes,"no, but funded",below,below,2026-12-28
+Q,"Qnity Electronics, Inc.",Semiconductors,"wafers, memory",yes,no,"yes, even in a downturn",in line,in line,2026-12-28
+RMBS,Rambus Inc.,Semiconductors,memory,no,yes,"yes, even in a downturn",in line,in line,2026-12-28
+SKHY,SK hynix Inc.,Semiconductors,memory,"yes, multiplying",yes,"yes, only in good times",well below,well below,2026-12-28
+SMTC,Semtech Corporation,Semiconductors,networking,yes,"yes, multiplying","yes, only in good times",in line,below,2026-12-28
+SITM,SiTime Corporation,Semiconductors,networking,"yes, multiplying","yes, multiplying","yes, only in good times",in line,above,2026-12-28
+TEL,TE Connectivity plc,Semiconductors,"networking, racks",yes,no,"yes, even in a downturn",below,in line,2026-12-28
+TSM,Taiwan Semiconductor Manufacturing Company Limited,Semiconductors,wafers,yes,"yes, multiplying","yes, even in a downturn",below,well below,2026-12-28
+TER,"Teradyne, Inc.",Semiconductors,"wafers, memory",yes,yes,"yes, even in a downturn",below,below,2026-12-28
+TSEM,Tower Semiconductor Ltd.,Semiconductors,networking,yes,"yes, multiplying","no, but funded",in line,below,2026-12-28
+UCTT,"Ultra Clean Holdings, Inc.",Semiconductors,"wafers, memory",no,yes,no,well below,well below,2026-12-28
+VECO,Veeco Instruments Inc.,Semiconductors,"wafers, memory",yes,yes,"yes, even in a downturn",below,below,2026-12-28
+AMPL,"Amplitude, Inc.",Software - Application,"data, tools, trust",no,yes,"yes, only in good times",in line,in line,2026-12-28
+APP,AppLovin Corporation,Software - Application,data,"yes, multiplying","yes, multiplying","yes, even in a downturn",in line,below,2026-12-28
+CDNS,"Cadence Design Systems, Inc.",Software - Application,"processors, networking, memory",yes,no,"yes, even in a downturn",in line,below,2026-12-28
+DDOG,"Datadog, Inc.",Software - Application,trust,no,yes,"yes, even in a downturn",in line,in line,2026-12-28
+DT,"Dynatrace, Inc.",Software - Application,trust,no,yes,"yes, even in a downturn",in line,below,2026-12-28
+FSLY,"Fastly, Inc.",Software - Application,"trust, tools, runtime",no,yes,"yes, only in good times",above,in line,2026-12-28
+FIG,"Figma, Inc.",Software - Application,"tools, data",no,"yes, multiplying","yes, only in good times",well below,well below,2026-12-28
+GTLB,GitLab Inc.,Software - Application,"trust, tools, runtime, data",no,yes,"yes, only in good times",in line,below,2026-12-28
+INTA,"Intapp, Inc.",Software - Application,"data, trust, tools",no,yes,"yes, even in a downturn",in line,below,2026-12-28
+FROG,JFrog Ltd.,Software - Application,"trust, tools, runtime",yes,yes,"yes, even in a downturn",above,in line,2026-12-28
+KC,Kingsoft Cloud Holdings Limited,Software - Application,runtime,yes,"yes, multiplying","no, but funded",below,well below,2026-12-28
+NAVN,"Navan, Inc.",Software - Application,data,no,yes,"yes, only in good times",in line,in line,2026-12-28
+NBIS,Nebius Group N.V.,Software - Application,runtime,"yes, multiplying","yes, multiplying",no,well below,well below,2026-12-28
+PDFS,"PDF Solutions, Inc.",Software - Application,"wafers, data",no,yes,"yes, only in good times",in line,in line,2026-12-28
+PUBM,"PubMatic, Inc.",Software - Application,"data, tools",no,yes,"yes, even in a downturn",above,above,2026-12-28
+RDVT,"Red Violet, Inc.",Software - Application,data,no,yes,"yes, even in a downturn",in line,in line,2026-12-28
+SDGR,"Schrödinger, Inc.",Software - Application,data,no,yes,"no, but funded",above,in line,2026-12-28
+NOW,"ServiceNow, Inc.",Software - Application,"tools, trust, data",yes,yes,"yes, even in a downturn",well below,well below,2026-12-28
+SNOW,Snowflake Inc.,Software - Application,"data, tools",yes,"yes, multiplying","yes, only in good times",in line,in line,2026-12-28
+SOUN,"SoundHound AI, Inc.",Software - Application,data,no,"yes, multiplying",no,in line,below,2026-12-28
+U,Unity Software Inc.,Software - Application,data,yes,yes,"yes, even in a downturn",above,above,2026-12-28
+WIX,Wix.com Ltd.,Software - Application,"tools, data",no,yes,"yes, only in good times",well below,well below,2026-12-28
+ZETA,Zeta Global Holdings Corp.,Software - Application,data,yes,yes,"yes, even in a downturn",above,in line,2026-12-28
+ATEN,"A10 Networks, Inc.",Software - Infrastructure,"trust, networking",no,yes,"yes, even in a downturn",well above,well above,2026-12-28
+APPN,Appian Corporation,Software - Infrastructure,"trust, data",no,yes,"yes, only in good times",above,in line,2026-12-28
+AVPT,"AvePoint, Inc.",Software - Infrastructure,"trust, data",no,yes,"yes, even in a downturn",in line,in line,2026-12-28
+NET,"Cloudflare, Inc.",Software - Infrastructure,"runtime, trust, tools",yes,"yes, multiplying","yes, even in a downturn",well above,well above,2026-12-28
+CORZ,"Core Scientific, Inc.",Software - Infrastructure,power,"yes, multiplying","yes, multiplying",no,below,well below,2026-12-28
+CRWV,"CoreWeave, Inc. Class A Common Stock",Software - Infrastructure,runtime,"yes, multiplying","yes, multiplying",no,below,below,2026-12-28
+DOCN,"DigitalOcean Holdings, Inc.",Software - Infrastructure,runtime,yes,"yes, multiplying","no, but funded",in line,in line,2026-12-28
+MSFT,Microsoft Corporation,Software - Infrastructure,"runtime, data, tools, trust",yes,yes,"yes, even in a downturn",in line,in line,2026-12-28
+MDB,"MongoDB, Inc.",Software - Infrastructure,"data, runtime",no,yes,"yes, even in a downturn",below,below,2026-12-28
+NTSK,"Netskope, Inc. Class A Common Stock",Software - Infrastructure,trust,no,yes,"no, but funded",well above,in line,2026-12-28
+OKTA,"Okta, Inc.",Software - Infrastructure,"trust, tools",no,yes,"yes, even in a downturn",well above,above,2026-12-28
+ORCL,Oracle Corporation,Software - Infrastructure,"runtime, data, tools","yes, multiplying","yes, multiplying",no,well below,well below,2026-12-28
+PLTR,Palantir Technologies Inc.,Software - Infrastructure,"data, tools, trust","yes, multiplying","yes, multiplying","yes, even in a downturn",well above,in line,2026-12-28
+RBRK,"Rubrik, Inc.",Software - Infrastructure,"trust, data",no,yes,"yes, only in good times",well above,above,2026-12-28
+SAIL,"SailPoint, Inc.",Software - Infrastructure,trust,no,yes,"yes, only in good times",well above,in line,2026-12-28
+IOT,Samsara Inc.,Software - Infrastructure,"data, tools",no,yes,"yes, only in good times",in line,in line,2026-12-28
+TWLO,Twilio Inc.,Software - Infrastructure,"tools, trust",no,yes,"yes, even in a downturn",in line,below,2026-12-28
+PATH,UiPath Inc.,Software - Infrastructure,"runtime, trust, tools",no,yes,"yes, even in a downturn",well below,well below,2026-12-28
+VRNS,"Varonis Systems, Inc.",Software - Infrastructure,trust,no,yes,"yes, only in good times",in line,below,2026-12-24
+ZS,"Zscaler, Inc.",Software - Infrastructure,trust,no,"yes, multiplying","yes, even in a downturn",above,in line,2026-12-28
+SHLS,"Shoals Technologies Group, Inc.",Solar,"power, electrical",no,yes,no,in line,below,2026-12-28
+SEDG,"SolarEdge Technologies, Inc.",Solar,electrical,no,yes,"yes, only in good times",in line,below,2026-12-28
+AMZN,"Amazon.com, Inc.",Specialty Retail,"runtime, processors, data, tools",yes,yes,"no, but funded",in line,below,2026-12-28
