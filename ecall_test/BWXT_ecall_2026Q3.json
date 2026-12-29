@@ -1,0 +1,462 @@
+{
+ "symbol": "BWXT",
+ "quarter": "2026Q3",
+ "transcript": [
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Ladies and gentlemen, welcome to BWX Technologies' Third Quarter 2026 Earnings Conference Call. I would like to turn the call over to our host, Chase Jacobson, BWXT's Vice President of Investor Relations. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Chase Jacobson",
+   "title": "Vice President of Investor Relations",
+   "content": "Thank you. Good evening, and welcome to today's call. Joining me are Rex Geveden, President and CEO, and Mike Fitzgerald, Senior Vice President and CFO. On today's call, we will reference the third quarter 2026 earnings presentation that is available on the Investors section of the BWXT website. We will also discuss certain matters that constitute forward-looking statements. These statements involve risks and uncertainties, including those described in the safe harbor provision found in the investor materials and the company's SEC filings. We will frequently discuss non-GAAP financial measures, which are reconciled to GAAP measures in the appendix of the earnings presentation that can be found on the Investors section of the BWXT website. I would now like to turn the call over to Rex.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Rex Geveden",
+   "title": "President and CEO",
+   "content": "Thank you, Chase, and good evening to all of you. Just over a month ago at Investor Day, we outlined our path to $5.5 billion to $6 billion of revenue and $1.1 billion to $1.2 billion of Adjusted EBITDA by 2030, supported by our predictable core, significant incremental organic growth opportunities, focus on operational excellence, and disciplined capital allocation. Our third quarter results reinforce that guidance with 10% revenue growth and 19% Adjusted EBITDA growth, including double-digit growth in both operating segments. Our businesses continue to execute well. We are converting opportunities into meaningful new awards, and we are expanding the industrial capabilities needed to support the next phase of nuclear growth. The demand environment remains exceptionally strong. The need to address economic, national, and energy security challenges globally is driving increased investment by our customers in nuclear national security and commercial power markets. Our national security customers are investing to reconstitute strategic deterrence capabilities that diminished after the Cold War and to radically improve energy resilience. Our commercial customers are investing in sustaining and growing their nuclear power generation fleets. Funding is coming from public and private sources, and there is solid bipartisan political support. What differentiates BWXT is our ability to translate that demand into executable programs and sustained financial growth. Our technical capabilities, industrial scale, and position in the nuclear value chain enable us to deliver integrated solutions for our customers and capture opportunities across these markets. Turning to our segment results and outlook. Government Operations delivered a strong quarter with good operating performance across business lines, driving Adjusted EBITDA margin of 22.6%, reflecting the continued benefit of improved efficiency, operational discipline, and higher manufacturing volume. In Naval Propulsion, we booked our annual fuel contract for $189 million and are actively negotiating the next multiyear pricing agreement. In Special Materials, our defense fuels enrichment and high-purity depleted uranium programs continue to ramp, driving the majority of Government Operations revenue growth in the quarter. For defense fuels, we are designing an HEU enrichment facility in Erwin, Tennessee, and industrializing centrifuge technology in our Oak Ridge facility. We remain on track to test a prototype centrifuge by the end of this year. On HPDU, as part of our $1.6 billion contract to produce 300 metric tons of high-purity depleted uranium annually, we initiated construction of a new large-scale facility in Jonesborough, Tennessee, that will drive meaningful revenue growth in the fourth quarter and through 2027. Our technical services teams once again boosted earnings in the quarter with outperformance on key programs, including Hanford and Savannah River, among others. From a business development standpoint, we were selected to provide a conceptual design for a lithium processing facility at the Y-12 National Security Complex in support of strategic deterrence. We expect the down selection for the next phase of this program in the first half of 2027. Further, our technical services team is rapidly adopting AI to drive site performance and generate operating efficiencies. This further differentiates TSG as we develop new growth opportunities in that business to augment our base of predictable core earnings. Moving to Advanced Nuclear. It was a busy quarter for operations and business development. We completed the core barrel assembly for Project Pele. Just a few weeks ago, we hosted Energy Secretary Chris Wright at the BWXT Innovation Campus to see our progress firsthand before we deliver the reactor to Idaho National Laboratory next year. We also secured new wins for the BWXT advanced nuclear reactor called BANR. We were selected for the U.S. Army's Janus Program, which aims to install more than 20 microreactors of various sizes across five military bases. We are working through the first phase of the contract, including final site selection at Fort Campbell, initiating nuclear regulatory processes, and TRISO fuel production. In parallel, we are working with our partners to fully define the program's costs, execution approach, and operating plan. In addition, BANR was selected by Prodigy Clean Energy for its transportable nuclear power plant project in Belledune, New Brunswick, Canada, our first international microreactor win. This is an excellent example of cross-segment collaboration, as it brought together capabilities from our advanced nuclear teams in Lynchburg and commercial power and Kinectrics teams from Ontario, which will supply chain development and licensing services to Prodigy, highlighting the benefits of our broad capabilities across the nuclear value chain. Lastly, we entered into a multiyear agreement to supply an initial allocation of one metric ton of TRISO fuel to Antares, our first large-scale commercial customer. This fuel will be manufactured in Lynchburg on the same TRISO production line used for Project Pele, the Antares Mark-0 criticality demonstration reactor, and others. We will also manufacture TRISO for the Janus Program on that line. These awards are tangible proof of BWXT's leading position in the advanced nuclear market, as we uniquely combine microreactor technology, TRISO fuel manufacturing, and life cycle services into a differentiated integrated offering. Turning now to Commercial Operations. Organic revenue increased 15% and total revenue grew 25%, driven by double-digit growth in commercial power, Kinectrics, and medical, along with contribution from the PCG acquisition. During the quarter, we completed the expansion of our Cambridge facility and began utilizing new sections of the plant. The expansion increases our heavy component manufacturing capacity by about 50% and will improve operating efficiency and throughput as we execute on our deep backlog associated with CANDU life extensions and SMR projects and other new awards. In the United States, we are finalizing design details for a new commercial manufacturing facility for large steam generators and reactor pressure vessels. The expansion will complement our existing operations and amplify our role as a super-merchant supplier of critical, highly engineered nuclear components. We intend to make a final investment decision by the end of the year. In Europe, we are also seeing high interest in nuclear power, particularly in markets where energy security is a national priority. I recently met with government officials and business leaders in Poland, where there is a strong appetite for nuclear power to address their energy security and decarbonization goals. Specific to BWXT, there is a meaningful opportunity to deploy microreactors there and participate in the SMR supply chain. Any decision to invest in manufacturing capacity in Poland would be backed by firm orders and appropriate government partnerships. Commercial nuclear demand is materializing rapidly on a global scale now, and we continue to expect to convert that demand into firm orders in 2027 and in the years to come as the trickle becomes a flood. With that, I will turn the call over to Mike.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Michael Fitzgerald",
+   "title": "Senior Vice President and CFO",
+   "content": "Thanks, Rex, and good evening, everyone. I'll begin with total company financial highlights on Slide 4 of the earnings presentation. Third quarter revenue was $953 million, up 10% year-over-year, including 7% organic growth. Strong Commercial Operations performance was complemented by steady growth in Government Operations. Adjusted EBITDA increased 19% to $180 million, driven by double-digit growth in both operating segments, partially offset by higher corporate expense as we continue to invest for the future. Adjusted earnings per share increased 26% to $1.26, driven largely by higher operating income, as nonoperating benefits from lower interest expense and a lower tax rate were partially offset by lower other income. Third quarter free cash flow was $151 million, reflecting strong earnings, favorable advanced billings, and disciplined working capital management. Given our year-to-date performance, we raised the low end of our 2026 free cash flow guidance, resulting in a revised range of $350 million to $360 million. We continue to expect capital expenditures of approximately 6% of revenue in both 2026 and 2027. These investments are focused on expanding our manufacturing capacity, scaling fuel capabilities, and supporting programs where we see significant long-term demand. Our improving credit profile, including Fitch's inaugural investment-grade rating and Moody's positive outlook revision, reinforces the strength of our financial position and provides flexibility as we execute on our disciplined capital allocation strategy. As we discussed at Investor Day, our top capital allocation priority is investing in attractive organic growth opportunities, maintaining the capacity to pursue disciplined acquisitions, and returning capital to shareholders when appropriate. We continue to view balance sheet flexibility as an important competitive advantage as BWXT executes on its next phase of growth. Moving to the segment results on Slide 6. Government Operations revenue increased 4%, driven by growth in Special Materials and Advanced Nuclear, partially offset by modestly lower Naval Propulsion revenue from reduced materials procurement compared with a strong prior-year quarter. Adjusted EBITDA was $144 million, representing a margin of 22.6% and up 22% from last year, supported by strong operational performance, productivity improvements, and higher technical services equity income. As we look ahead, we remain focused on sustaining productivity improvements in our established businesses while scaling special material programs, supporting our expectation for Adjusted EBITDA growth broadly in line with revenue in 2027. Turning to Commercial Operations. Revenue increased 25%, including 15% organic growth, driven by increases in commercial power, Kinectrics, and medical, plus the contribution from the PCG acquisition, which closed in early July. Growth in commercial power and Kinectrics reflected the continued strength of our Canadian components manufacturing and services businesses, as well as increased engineering services revenue in the United States. Adjusted EBITDA in the segment grew 17% to $41 million. Adjusted EBITDA margin in the quarter was 13.2%, as higher volume and good execution more than offset mix and continued investments to scale the business for future growth. Turning to our consolidated guidance for the remainder of 2026 and our preliminary outlook for 2027. In 2026, the assumptions in our operating guidance are unchanged. We anticipate Adjusted EBITDA of approximately $667 million and adjusted earnings per share of $4.72 to $4.77, both at the midpoint of the previous guidance ranges. Looking ahead to 2027, our preliminary outlook reinforces the financial trajectory outlined at Investor Day. We expect high single-digit to low double-digit growth in Adjusted EBITDA and adjusted earnings per share. Importantly, we expect this growth to be driven by continued expansion in our core businesses, increased contributions from Special Materials, and ongoing improvements in operational execution and productivity. 2026 has been an exceptionally strong year, and we have a solid foundation for continued earnings growth in 2027, primarily supported by our existing businesses and programs, with additional opportunities as new programs and commercial awards progress. Within Government Operations, we expect high single-digit to low double-digit revenue and Adjusted EBITDA growth. Special Materials will remain a significant growth driver, complemented by increased Naval Propulsion and Advanced Nuclear activity. We expect continued productivity improvements and operational execution to help offset the margin mix effects associated with scaling new programs. In Commercial Operations, we expect high single-digit organic revenue growth and low single-digit total revenue growth due to the planned medical divestiture, which is on track to close later this year. Organic revenue growth will be supported by our components manufacturing and services businesses. We also expect Commercial Operations Adjusted EBITDA margins to improve by 50 to 100 basis points, reflecting higher volume, continued operational improvements, and better absorption of growth investments, resulting in high single-digit Adjusted EBITDA growth. From a cash perspective, we expect another year of solid generation in 2027, with free cash flow anticipated to be flat to slightly higher compared to 2026. While earnings growth should support increased operating cash flow, we expect continued investments in working capital and capital expenditures to support the significant growth opportunities across our business. We remain focused on disciplined cash conversion and capital deployment as we execute our long-term growth strategy. Importantly, our preliminary 2027 outlook remains consistent with the longer-term financial framework presented at Investor Day and reinforces our confidence in achieving our 2030 targets. Overall, we had a solid quarter. Our focus on operational excellence, converting our bid pipeline into firm awards, and driving profitable growth, combined with our strong balance sheet and disciplined capital allocation strategy, positions us well to deliver another strong year in 2027. With that, I'll turn it back to Rex for closing remarks.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Rex Geveden",
+   "title": "President and CEO",
+   "content": "Thanks, Mike. To date, 2026 has been an excellent year for BWXT, and I'm excited about what lies ahead. As we close, I will leave you with three thoughts. First, our core businesses continue to deliver strong, predictable performance, providing the foundation for our long-term growth. Second, the opportunities we discussed at Investor Day are blossoming. We are securing new contracts, executing on strategically important programs, and investing in the industrial capacity needed to grow the business. Third, our focus remains on execution. We recognize the significant opportunities ahead of us and know that long-term value creation depends on converting those opportunities into profitable growth and strong cash generation. BWXT is exceptionally well positioned to do that, and our performance this quarter underscores our confidence in the 2030 financial targets we established at Investor Day. With that, we look forward to your questions.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your first question comes from the line of Matt Akers with BNP Paribas.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Matthew Akers",
+   "title": "Analyst",
+   "content": "I wonder if you could touch a little bit more on the Government Operations margins. It was a really good quarter, and I know you called out the equity income. I think even excluding that, margins were pretty good. Could you talk through the big drivers there?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Michael Fitzgerald",
+   "title": "Senior Vice President and CFO",
+   "content": "Yes. Thanks, Matt. Look, we're really proud of the execution we're delivering within Government Operations. We've seen a significant increase in our overall margin from our expectations at the beginning of 2026. I think when you get down to it, what's happening is we're seeing a substantial increase in the efficiency of the volume of work we've performed, specifically in our naval nuclear business. Those contracts are performing very well. We're very focused on managing our volume so that it's highly efficient work, and we're seeing the results of that. We're excited to see it. I think if you look at some of the newer programs we've talked about, there are no major changes there. Those programs are performing well, but they're in early stages. As we've discussed before, we don't take large margin adjustments on those until we get further along from a progress standpoint. So what you're seeing is really excellence in the efficiencies of our core business. Certainly, it's great to see.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Matthew Akers",
+   "title": "Analyst",
+   "content": "Yes. And then, was there backlog acquired as part of the PCG deal? It looks like your commercial backlog is up a bit. If so, can you talk about what that is, how it runs off, and how that fits in with your plan to use that capacity for BWXT work?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Michael Fitzgerald",
+   "title": "Senior Vice President and CFO",
+   "content": "Yes, that's right. When we announced the PCG deal, what we said at the time was that most of that business\u2014I think 75% to 80%\u2014was still in naval work, and ultimately the rest is commercial. We had close to $500 million in backlog associated with that transaction, so that came onto the books with the acquisition. That will burn off over a period of time. The encouraging thing is we're seeing growth in the PCG business. But as we stated before, a lot of the capacity\u2014we thought the factories were about 50% unutilized, and that with some modest CapEx investments, we could get another 50% of that. So we still want to see that government work continue to be performed, and we'll see some growth in that, probably at a low single digit. But we'll do the commercial work by tapping into the unutilized capacity that currently exists at the site.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Bob Labick with CJS Securities.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Bob Labick",
+   "title": "Analyst",
+   "content": "Great. Congratulations on another strong execution and continued great outlook. I wanted to dig into your capital allocation comments today and some from Investor Day as well. I think to maintain 2 to 3x leverage by 2030, you'll be spending somewhere between $3 billion and $4 billion going forward. You reiterated that you want to spend this on attractive organic opportunities first. Could you tell us the top priorities\u2014maybe three, four, or five opportunities out there? And how much of that $3 billion-plus spending is necessary to reach your revenue and EBITDA numbers? How much is upside? How should we think about that capital allocation?",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Michael Fitzgerald",
+   "title": "Senior Vice President and CFO",
+   "content": "One of the things we laid out on the Investor Day slide was that amount of additional capital. The way I would think about it is that the 2030 targets are really anchored to the 5% to 6% core CapEx spending we've discussed from a target standpoint. We also stated that we didn't need any specific M&A per se to be able to hit those 2030 targets. So I would think of that as additional deployment opportunities above and beyond the core business and what we laid out there from a 2030 target standpoint. With that said, I think we're seeing opportunities out there. However, we've made it very clear that when there aren't organic opportunities or additional M&A targets, we would return that capital to shareholders as appropriate. I still think there's a real possibility for that. If you look at our 2027 guidance, we'll do some modest share repurchases, consistent with our prior practice of offsetting dilution. But we are focused on the capital allocation priorities as stated. From a priority standpoint, we want to continue to build off the momentum we've been seeing. We've talked about capacity investments we've made across the business. We've certainly talked about Special Materials, and that's been a great part of our growth story. I think you'll hear more about the traction we're seeing with our microreactor business, with the Janus program win and BANR being selected in Canada as well. We're excited to see that market, and hopefully there are additional opportunities there.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question is from the line of Tomo Sano with JPMorgan.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Tomohiko Sano",
+   "title": "Analyst",
+   "content": "Maybe just on Commercial Operations. Your full-year guidance calls for roughly 45% growth in this business. Given where you are through Q3, that implies a pretty big step-up in Q4. Is there something specific, like a large order or revenue recognition event, driving that acceleration?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Michael Fitzgerald",
+   "title": "Senior Vice President and CFO",
+   "content": "Nothing unusual to call out. We've always experienced some ramp in the fourth quarter when we look at the timing of overall execution. We are also seeing a contribution from PCG. So if you look at that on a year-over-year basis, you're going to see some additional growth there. But I don't think there's anything unusual from a fourth-quarter perspective.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Tomohiko Sano",
+   "title": "Analyst",
+   "content": "And just a follow-up on the PCG acquisition. It's been a few months since you closed the acquisition. How is integration tracking? Are you seeing the synergies and cost benefits you expected on schedule?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Michael Fitzgerald",
+   "title": "Senior Vice President and CFO",
+   "content": "Yes, absolutely. The integration is going very well. If you remember, the thesis around this transaction was not necessarily revenue synergies. We did see some opportunities on the cost side, but we didn't put out any specific targets related to that. However, I would say we're finding a lot of opportunities, and the team has been getting very involved in how we can address this from a U.S. commercial market standpoint. I'm very pleased with the progress we've made, and they've been a great addition to the overall company.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Jeffrey Campbell with Seaport Research.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Jeffrey Campbell",
+   "title": "Analyst",
+   "content": "Your recent press release concerning rumors of a Poland investment was explicit in saying that such a decision would require firm orders of sufficient size to transact. Should we assume the same structure applies to beginning construction of a new U.S. commercial heavy component facility?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Rex Geveden",
+   "title": "President and CEO",
+   "content": "No, Jeff. The U.S. facility does not depend on firm orders. That said, there are so many things in the pipeline that we're certainly compelled to go ahead with that U.S. plant. The Poland situation had to do with discussions around how much demand we think will materialize for microreactors and small modular reactors in Poland. There were certainly gigawatt scales of demand that we discussed. But no, we're going ahead with the U.S. plant regardless.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Jeffrey Campbell",
+   "title": "Analyst",
+   "content": "Okay. Great. One of the things that impressed me at Investor Day was the potential remuneration from your exposure to CANDU. Recently, I read that AtkinsR\u00e9alis, the state of Indiana, and Hoosier Energy had partnered to evaluate up to 6 gigawatts of CANDU reactors for that state. At a high level, what do you think about CANDU potentially finally making inroads into the U.S.? Is it reasonable to assume BWXT could potentially be a component supplier to this project if it ever materializes?",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Rex Geveden",
+   "title": "President and CEO",
+   "content": "Yes. Maybe to put some things in context, if you look back at the history of CANDU, about 30 CANDU units were delivered globally, 20 in Canada itself and about 10 in other places: South Korea, China, India, Romania, and Argentina. That's 30 large plants compared to a total global installed base of about 600. So let's say it captured 5% of the international market over the course of those years, and maybe that's a reasonable assumption going forward. I certainly hope, and the Canadians certainly hope, that they can build an international market for CANDU and have a real export capability. I think that's feasible, and I certainly hope they can export into the U.S. If they do, we will certainly be in that supply chain, probably supplying fuel, major components, feeders, and all the things that we normally do. That's the purpose of Canada's investment in the CANDU industrial supply base: to create an industry there that's durable and has export qualities.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Marc Bianchi with TD Cowen.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Marc Bianchi",
+   "title": "Analyst",
+   "content": "I want to ask first about the 2027 outlook. It looks like you upgraded the EBITDA growth expectation a little bit from Investor Day. Could you talk a little bit about that?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Michael Fitzgerald",
+   "title": "Senior Vice President and CFO",
+   "content": "Yes. I think we're seeing some really strong performance in the underlying margin for this year. We're seeing some continued momentum as we go into 2027. So I would think of it as a refinement of our expectations, nothing material, but we feel confident in ultimately getting to high single-digit to low double-digit growth in both Adjusted EBITDA and EPS.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Marc Bianchi",
+   "title": "Analyst",
+   "content": "Okay. Is that coming more from the government side of the business, given the beat in Q3 here?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Michael Fitzgerald",
+   "title": "Senior Vice President and CFO",
+   "content": "I think we look at this from different scenarios, so we'll run multiple scenarios. I think it's fair to assume that our government business will continue to perform very well. As mentioned, we're coming off some of those older pricing arrangements, and we're starting to see that come into the financials as we execute successfully on those programs. But I would say we're also seeing continued momentum in commercial. It's positive across the board.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Marc Bianchi",
+   "title": "Analyst",
+   "content": "Okay. And then if I could just ask one more. On the potential orders for commercial, I think everybody read the news about the DOE long-lead program for large reactors, and then there's a Department of Commerce track for eight reactors, and there was an announcement several weeks ago about the Korean program. Which one of those feels like we could get a quicker hit? Do you think BWXT is equally positioned for both of those programs, or perhaps more weighted to one than the other? Just curious for any color you can provide.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Rex Geveden",
+   "title": "President and CEO",
+   "content": "Yes, Marc, I'll add some color there. My opinion is that the SMR opportunity is a bit ahead of the large reactor opportunity. That's just my feel for it. We're certainly in active discussions with Westinghouse and GE on all of that. I think we'd see more activity in our order book first from the Darlington project, units 2, 3, and 4. I think closely following that would be the TVA opportunities, the 10 reactors there, five at Clinch River and then five at Bellefonte, I think. Then the APs would follow, that would be my guess. All those discussions are active, and I think all of that represents opportunity for us, but that's how I see the sequencing. I said at the beginning of this year that I expected us to have new orders for U.S. reactor plant builds by the end of this year. I still think that's a possibility for us, but certainly no later than about the first half of next year.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Scott Deuschle with Deutsche Bank.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Scott Deuschle",
+   "title": "Analyst",
+   "content": "Mike, can you walk through what's been driving the relatively slow organic growth at Government Operations year-to-date? What have the headwinds been? Has the revenue cadence surprised you at all, or is it consistent with how you thought the year would play out?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Michael Fitzgerald",
+   "title": "Senior Vice President and CFO",
+   "content": "No, I would say it's consistent. One of the things as we came into 2026 was that we were going to see a larger ramp on the newer programs, specifically on the HPDU program as we get into the third and fourth quarters. We're continuing to see that. We discussed a little bit last quarter how we were performing really well on that program. Because of that, revenue was lower simply because we had really strong margin performance, which under a percentage-of-completion model actually results in lower revenue. No surprises. I think those programs are performing well, and we'll continue to see them into 2027 as well.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Scott Deuschle",
+   "title": "Analyst",
+   "content": "Okay. And then, Rex, if the first U.S. AP1000 builds ultimately get funded by South Korea as opposed to another funding source, is that a negative as it relates to your content opportunity on those initial builds? Or is the funding source not expected to influence supplier content allocations?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Rex Geveden",
+   "title": "President and CEO",
+   "content": "I think it's hard for me to say on that one, Scott. I would say it's our expectation that we will have to compete with Doosan and IHI and all the usual suspects when those opportunities come up. That said, I think there's going to be plenty of opportunity for all the players because there's actually still not that much capacity globally for these kinds of components. So we'll compete and hopefully get our share and make a great business out of it.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Scott Deuschle",
+   "title": "Analyst",
+   "content": "Is Westinghouse typically the one deciding who gets the content, or someone else?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Rex Geveden",
+   "title": "President and CEO",
+   "content": "No. It's my expectation that Westinghouse will be making those decisions.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Jeff Grampp with Northland Capital Markets.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Jeffrey Grampp",
+   "title": "Analyst",
+   "content": "Rex, sticking with the new-build topic. From your perspective, what are the main gating items keeping new-build projects from reaching an FID? Is it predominantly financing and structuring, or are there other particular items you see holding things up from getting a couple of projects across the finish line?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Rex Geveden",
+   "title": "President and CEO",
+   "content": "Yes, I'm not in those discussions, but what I'm hearing is that it has to do with the allocation of risk. How much are the hyperscalers going to take, how much is the utility going to take, if that applies, how much is the government going to take? Are there any backstops, and how much will the technology provider itself take? We've been hearing this concept that everyone bleeds, but no one bleeds to death, as it relates to any overruns or risks in the project. So I think it's about the distribution of risk. I don't think it's so much about financing because, in the case of the 10 X-300s and certainly those 10 AP1000s and then that second tranche, those are going to be funded through the sovereign investments from South Korea and Japan, as I understand it. So I think it's less about financing and more about the allocation of risk.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Jeffrey Grampp",
+   "title": "Analyst",
+   "content": "Got it. I appreciate those details. For my follow-up, can you touch on BWXT's capabilities to handle multiple awards for larger nuclear new-build projects if this accelerates in the coming years? How does your ability to scale compare to the business opportunities you're seeing? Where does that rank on your list of concerns in terms of capacity to meet the demand that's out there?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Rex Geveden",
+   "title": "President and CEO",
+   "content": "Yes. Well, that's a good problem to have. I would say we've been trying to anticipate all that. We, of course, just increased our production capacity by about 50% at Cambridge, Ontario. We literally just completed that expansion under budget\u2014slightly under budget\u2014and about on the original schedule. So we're prepared there. Of course, the PCG acquisition was around that thesis. As Mike said in an earlier question, we think that asset is about 50% underutilized, and we can build some capacity there for medium reactor components. The U.S. plant we've been talking about for the past couple of quarters is intended to deal with that demand. So we're stacking them up; we're stacking up our capacity. We're certainly one of the largest players in the world, and I think we'll be prepared for it.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question is from the line of Mark Shooter with William Blair.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Mark Shooter",
+   "title": "Analyst",
+   "content": "Congratulations on the quarter. Rex, I heard you mention that you'll have a prototype test of the DUECE centrifuge by the end of the year. I was wondering if you could give us some color on the metrics you'll be judging it by. Speaking of the NNSA program, I know we also talked about the potential of widening that scope to include unobligated LEU and HALEU enrichment. Could you tell us how you're thinking about that now?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Rex Geveden",
+   "title": "President and CEO",
+   "content": "Yes, sure thing, Mark. What we're doing in that program is taking technology developed at Oak Ridge National Laboratory, industrializing that technology, building production capacity, and ultimately a demonstration cascade at our plant in Oak Ridge. I certainly can't cite the particular success criteria for that demonstration. It is just a demo. What we're doing, of course, is trying to reduce the complexity, exercise the supply chain, and be able to build an unobligated system. So I think just spinning that thing will be the proof we're looking for, and we'll certainly be building many more units in the future. As it relates to the opportunity between the technology transfer and the high-enriched uranium scope we have at our Erwin, Tennessee, plant, we are certainly pursuing adding low-enriched uranium and high-assay, low-enriched uranium to the scope. Those discussions are ongoing. I can't offer any details on that, but it's certainly in our sights, and we hope to add it.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Mark Shooter",
+   "title": "Analyst",
+   "content": "That's great. Switching gears to the other fuel, TRISO. Congratulations on the Antares win. You'll be supporting Antares, Project Pele, Project Janus, and others from the Lynchburg facility. Can you remind us what capacity increases are needed today to meet those commitments? What level of fuel contracting do you need to see to require an expansion beyond Lynchburg?",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Rex Geveden",
+   "title": "President and CEO",
+   "content": "Yes, I'll offer some details there, Mark. We were able to produce a couple of hundred kilograms a year on that Lynchburg line, and that's enough capacity to fully fuel the core of the Pele reactor and some other things we've done, the Antares demo and a couple of other customers that we actually haven't disclosed. Through some technology changes, some capacity we can add, and operational improvements, we can at least quadruple the output of that facility. That's our Lynchburg plant I'm talking about, not the greenfield. So that gives us quite some capacity for the near term. In terms of making the larger investment decision and getting to multiple metric tons of capacity, say, at a Wyoming plant, we're going to need to see two things. We need to see larger demand materialize first with our partner, Kairos, for the Hermes reactor. That one, as an anchor tenant, will consume a lot of TRISO, and then others, right\u2014multiple BANR orders, for example. So we need concrete, significant demand to materialize in the future. We also need to see HALEU become available commercially. Those are two important gates, and we'll get to that decision as things become clearer.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Laurence Alexander with Jefferies.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Laurence Alexander",
+   "title": "Analyst",
+   "content": "Just a simple one on Commercial Operations. How important is the margin improvement expected for 2027? Given the range of growth opportunities you're evaluating and the incremental investments to support that, do you need that, or is it a flexible part of your bridge for next year?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Michael Fitzgerald",
+   "title": "Senior Vice President and CFO",
+   "content": "Yes. Sorry, I'm not sure I follow. We are seeing some margin improvement as we look into 2027. There's a large mix. If you remember Commercial, we have a services business component and ultimately the components margin. That's just on the components manufacturing. We will also have the contribution of PCG continuing. There are different margin mix profiles. I think we're seeing substantial growth in the underlying revenue base for the components business. That is offsetting some of the headwinds associated with the divestiture of Medical, which was a higher-growth, higher-margin business as well. When you blend all that together, we're not seeing anything unusual. The margin continues to perform well, and we're seeing a slight uptick primarily as a result of overall mix and growth in different aspects of the business.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Andre Madrid with BTIG.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Andre Madrid",
+   "title": "Analyst",
+   "content": "You mentioned before that perhaps the gating factor in seeing more commercial orders convert was the allocation of risk. Do you expect tomorrow's midterm elections to potentially complicate those conversations further, or is that not really a concern?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Rex Geveden",
+   "title": "President and CEO",
+   "content": "I don't think it's a big concern, Andre, because those deals are constructed outside the framework of congressional appropriations and authorization, and they don't come through the President's budget request. In some ways, it's outside that whole system. It obviously relates to the tariff deals that were done and the sovereign investments that were made to offset the threat of tariffs. So I think those deals go forward regardless. All that said, and I've said this often, I've been in the seat for 10 years and through multiple administrations, and support for nuclear has only gotten stronger and stronger. It's bicameral and bipartisan. It makes sense for so many different reasons, and just about everyone lines up behind nuclear now. So I don't expect a lot of impediments here.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Andre Madrid",
+   "title": "Analyst",
+   "content": "Got it, Rex. That's helpful. Staying on commercial order flow, you said you expected some of these to start picking up in the latter part of this year, but definitely no later than the first half of next year. Given the back-end-weighted nature of your 2030 targets, at what point does the pace of commercial order flow start to become a concern? If we don't see a specific number of awards in the first half of next year, does that put your long-term guidance at risk?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Rex Geveden",
+   "title": "President and CEO",
+   "content": "I don't think so, Andre. I think we've got multiple ways of achieving that guidance, as we said, and we've mapped in some modest success in commercial orders for new builds. We've got multiple ways to win, and we intend to do so.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Pete Skibitski with Alembic Global.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Peter Skibitski",
+   "title": "Analyst",
+   "content": "Rex, I'd love to get a sense for the revenue opportunity with this New Brunswick Prodigy win, I guess we can call it. My simplistic math suggests it could be maybe two or three BANR reactors. Can you give us a sense of when a contract will be signed and perhaps size it or put a framework around it?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Rex Geveden",
+   "title": "President and CEO",
+   "content": "Yes. Maybe I'll be a little bit coy here, Pete, because if you look at the way the Janus program is structured by the Army and DIU, what they're intending to do is create a commercial opportunity for microreactors, even though in that case you're selling into the government market. This one in Canada, of course, is a purely commercial endeavor, and we've got multiple other commercial opportunities around BANR. We're certainly not intending to disclose any pricing details because of competitive sensitivities. But yes, if you think about selling three microreactors, it is a significant revenue opportunity for us and has the potential to be an exciting business. But it's super early days on this one, right? We've been selected for the technology. The financing has a lineup behind it. New Brunswick has committed to an MOU for a power purchase agreement. So there's some government strength behind it, but there's a long road ahead on this one. I'd like to offer you more details, but I just can't right now.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Peter Skibitski",
+   "title": "Analyst",
+   "content": "Understood. On timelines, do you do Fort Campbell first, and then would Tata be the first commercial deployment, and maybe then New Brunswick?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Rex Geveden",
+   "title": "President and CEO",
+   "content": "Certainly, Fort Campbell is first in line. But opportunities in Wyoming, Poland, and Canada are all, to me, sort of running in parallel for second place.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Peter Skibitski",
+   "title": "Analyst",
+   "content": "Okay. Got it. If I can ask one last one, because it just popped up: obviously, the Army and Janus are together, but now the Navy is talking about microreactors. I was wondering if you guys are going to do the reactor for the Navy at NSWC Crane in Indiana.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Rex Geveden",
+   "title": "President and CEO",
+   "content": "No. That's a smaller microreactor and is being done by one of our competitors. By the way, Pete, if I could just add a footnote to this whole discussion: a lot of these microreactors out there are in the megawatt range, let's call it. There is one 5-megawatt reactor. What we have, of course, with our product, the BANR reactor on the Janus program and elsewhere, is a 20-megawatt electrical output\u201422 megawatts, actually\u2014and 75 megawatts thermal. It's a very high-temperature reactor. So it's suitable for some large-scale applications, even though it's a microreactor. You can run large military bases with that. You could provide industrial heat at a large chemical plant, for example. We're seeing a range of opportunities that are completely unavailable to our competitors in that space because of the scale of that reactor. That said, it still fits on a train. This is a rail-shippable, modular reactor. When we talk about small modular reactors, those are not small. Frankly, they're not modular; they're built in the field. These things are actually literally built in the factory, just as our naval reactors are. So we've got the largest-scale microreactor that's capable of addressing some very big problems, and that's one of the reasons we're bullish on it.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of David Strauss with Wells Fargo.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joshua Korn",
+   "title": "Analyst",
+   "content": "It's Josh Korn on for David. I wanted to ask about the free cash flow guidance. What's weighing on cash in the fourth quarter? You also seem to be implying a pretty big working capital headwind into next year. Is there anything you could provide there?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Michael Fitzgerald",
+   "title": "Senior Vice President and CFO",
+   "content": "Yes. Fourth quarter is just timing. We had a really strong third quarter, so you're seeing some of that timing carry into the fourth quarter. But we feel good about where we're guiding for the year, and I think we have a great opportunity to execute on that. When you look at 2027, a couple of things are going on. One, we've got about a $10 million headwind to pension contributions. This is normal course, primarily associated with the Kinectrics acquisition. We have a little bit of working capital investment for some of the growth opportunities, and there is some timing of overall milestones, specifically on HPDU and our newer enrichment programs. But at the end of the day, if you look at the underlying true performance from an OCF perspective, we're still seeing good conversion in our core businesses. So there's a little bit of headwind as we invest for growth and some other unique items, but we still ultimately feel good about where we're going to land for the year.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Peter Arment with Baird.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Peter Arment",
+   "title": "Analyst",
+   "content": "A lot of questions have been asked. Rex, maybe just a quick one on the budgets. If we don't have any budgets resolved after the midterms and things linger into next year, does that have any impact on your thoughts on 2027, or is that not really an issue for you?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Rex Geveden",
+   "title": "President and CEO",
+   "content": "Peter, historically, we've been able to work through those continuing resolutions in pretty good shape because almost everything in our portfolio is a program of record, and those get funded at 95% of the prior year or whatever. We typically have some uncosted carryover that's able to sustain us. We sort of got to the end of our rope on some TSG programs last year when that one ran extra long. But broadly speaking, we've been a little bit immune to CRs, so I don't think it influences how we think about the forecast right now.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "And our final question comes from the line of Michael Ciarmoli with Guggenheim Securities.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Michael Ciarmoli",
+   "title": "Analyst",
+   "content": "Rex, we get this question a lot from investors about the AP1000, the Westinghouse. You guys have already sized it as a couple hundred million dollars of content. Given the comments you made, how much blood are you willing to lose on that content if risk is going to be spread around? From a margin standpoint, are there any terms, potential content, or undertaking that would be too risky for you?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Rex Geveden",
+   "title": "President and CEO",
+   "content": "I think component manufacturing is something that we understand very, very well. The opportunities we'll go after would be things like reactor pressure vessels and steam generators and those kinds of components that we understand how to make. I think that's a very different category of risk from delivery risk. Project delivery risk is what it's all about. I've been saying of late that we need more innovation on the delivery side because these final investment decisions, ultimately in the commercial sense, are driven by the capital cost and the cost of capital. So we, the industry, have to deliver these reactors more quickly and more reliably. I don't see component manufacturing bearing the same kind of risk as delivery. We'll certainly experience price pressure; we always do. But we know how to make steam generators, heat exchangers, control rod drive mechanisms, and reactor pressure vessels. Bring it on\u2014we can accept that risk, and we do every day.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Michael Ciarmoli",
+   "title": "Analyst",
+   "content": "Got it. And presumably, that's all contemplated in your 2030 forecast in terms of a margin profile?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Rex Geveden",
+   "title": "President and CEO",
+   "content": "Absolutely.",
+   "sentiment": "0.4"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "And with no further questions in queue, I will now hand the call back to Chase Jacobson for closing remarks.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Chase Jacobson",
+   "title": "Vice President of Investor Relations",
+   "content": "Thank you to everyone for joining us today. We look forward to seeing and speaking with many of you at upcoming investor events. You can all feel free to reach out to us at investors@bwxt.com, and we look forward to talking to you and seeing you soon. Thanks for the support.",
+   "sentiment": "0.4"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Thank you again for joining us today. This does conclude today's conference call. You may now disconnect.",
+   "sentiment": "0.0"
+  }
+ ]
+}

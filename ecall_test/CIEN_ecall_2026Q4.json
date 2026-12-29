@@ -1,0 +1,456 @@
+{
+ "symbol": "CIEN",
+ "quarter": "2026Q4",
+ "transcript": [
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "To investor relations. Gregg, please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Gregg Lampf",
+   "title": "Investor Relations",
+   "content": "Thank you, Jennifer. Good morning, and welcome to Ciena's 2026 fiscal fourth quarter and year-end results conference call. On the call today is Gary Smith, president and CEO, and Mark Graff, CFO. In addition to this call and the press release, we've posted in the investor section of our website an accompanying investor presentation that reflects this discussion, as well as certain highlighted items from the quarter. Our comments today speak to our recent performance, our view on current market dynamics and drivers of our business, as well as a discussion of our financial outlook. Today's discussion includes certain adjusted or non-GAAP measures of Ciena's results of operations. A reconciliation of these non-GAAP measures to our GAAP results is included in today's press release. Before turning the call over to Gary, I'll remind you that during this call, we'll be making certain forward-looking statements. Such statements, including our quarterly and annual guidance, commentary on market dynamics, and discussion of our opportunities and strategy, are based on current expectations, forecasts, and assumptions regarding the company and its markets, which include risks and uncertainties that could cause actual results to differ materially from the statements discussed today. Assumptions relating to our outlook, whether mentioned on this call or included in the investor presentation that we posted earlier today, are an important part of such forward-looking statements, and we encourage you to consider them. Our forward-looking statements should also be viewed in the context of the risk factors detailed in our most recent 10-Q and in our upcoming 10-K filing. Ciena assumes no obligation to update the information discussed in this conference call, whether as a result of new information, future events, or otherwise. As always, we'll allow for as much Q&A as possible today, though we ask that you limit yourselves to one question and one follow-up. With that, I'll turn the call over to Gary.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Gary Smith",
+   "title": "President and CEO",
+   "content": "Thanks, Gregg, and good morning, everyone. Fiscal 2026 was truly an exceptional year for Ciena. We delivered annual revenue of $6.5 billion, representing 36% year-over-year growth. Q4 customer orders exceeded our expectations, leading to nearly $11 billion in backlog exiting fiscal 2026. This is more than double 2025 levels. As a result of this accelerating demand, we executed long-term agreements with our suppliers and, for the first time, with our customers, running through to 2029. We delivered adjusted gross margin of 44.3%, an expansion of 160 basis points from fiscal 2025. Excluding certain Q4 adjustments that Mark will speak to shortly, adjusted gross margin was 45.3%. Adjusted EPS was $6.98, up 164% year over year, clearly demonstrating the operating leverage of our business model as the only pure-play optical systems provider. In addition to our outstanding financial performance, fiscal 2026 included several important milestones that further reinforce our expanding and increasingly critical role across the compute, data center, and network ecosystem, all required to deliver AI at scale. Firstly, we demonstrated that Ciena is the de facto industry standard for intelligent line systems. The widespread adoption of RLS is providing the backbone infrastructure required to support rapidly growing AI traffic. And we raised the bar again in 2026 with our HyperRail solution, the industry's first multi-rail architecture for the next generation of high-density intelligent line systems. Co-created with customers, we've already received early validation from three hyperscalers, with over $0.5 billion of orders already ahead of general availability in fiscal Q1 2027. Our industry-leading WaveLogic 5 Extreme technology remains the industry's only commercially deployed 1.6-terabit-per-wavelength coherent modem solution. In fact, we maintained our two-year innovation lead while expanding our market share by adding 64 new customers during the year. And strong momentum continued with our service provider customers. We secured more than 20 MoFN wins in Q4 alone across multiple geographies, and we see a strong pipeline building across traditional and AI WAN service provider infrastructure for 2027 and beyond. I think this pipeline really reflects the critical and growing role that service providers have to play in supporting AI workloads as they distribute globally. In our interconnects portfolio, we ramped WaveLogic 6 Nano 800ZR and ZR+ pluggables in volume, more than doubling our annual pluggables revenue for the second consecutive year and growing share in this rapidly growing market. We also ramped revenue from our DC-OM solution, establishing an entirely new application for Ciena inside the data center with a novel out-of-band data center management solution. In all respects, this was truly a remarkable year for Ciena. And we see this as just the beginning of a very necessary phase of investment in AI network infrastructure. To underscore this point at the highest level, investment in compute over the past several years has significantly outpaced investment in the networks required to operationalize compute's value. Recent industry analysts' estimates illustrate the imbalance here. From 2000 to 2025, CapEx on data center compute increased roughly fivefold. But perhaps even more importantly, AI compute capacity has broadly tripled every year for the past five years, with generational improvements in silicon performance, while investments in wide-area network CapEx have increased only 1.2 times during that same period. It is this disparity that is driving the need to catch up the networks to unlock the value of compute. Customers have realized that investing in the network has become increasingly important as AI workloads grow larger and more distributed. Training, inference, agentic, and physical AI will all drive increasingly compounding traffic flows across data centers, enterprises, and end users, requiring significantly more high-capacity, low-latency, wide-area network connectivity. The WAN is therefore critical to unlocking the value of AI. It connects compute across data centers and delivers AI workloads to enterprises and consumers, enabling these enormous investments to be operationalized and, critically, monetized. Optical networking provides the scalable, distance-agnostic connectivity that makes all this possible. As a result, we expect optical networking to become a much larger share of the AI CapEx wallet over the next few years, expanding our addressable opportunity and Ciena's role in the growth of AI. Consequently, and to be crystal clear, Ciena's growth over the next few years is not dependent on the proliferation of new data centers or the continued development of new frontier models, but rather the growing need to connect distributed compute and increase the utilization and monetization of existing investments in infrastructure and models. It's really all about the AI workloads now coming out of the data center. These dynamics are driving the step-function increase we are seeing in orders, backlog, long-term commitments, and design wins. Together, they give us strong visibility into future revenue and reinforce our confidence in the durability of customer demand underlying our three-year financial targets. I would also add that, given the scale and structural nature of these AI infrastructure build-outs, we expect our momentum to continue, as it will take many years to service the growth necessary in AI compute traffic. Ciena is uniquely positioned to capitalize on these dynamics. We are the only pure-play optical systems player with global scale. Let me explain the relevance of this strategic position relative to the market opportunity ahead of us. Ciena is the only focused optical player delivering complete systems across the full networking continuum, from the traditional WAN, such as subsea, long-haul, and regional networks, to the AI WAN, like data center interconnect and scale-across applications, all supported by software and full lifecycle services\u2014a true systems play. This very focused strategy has made us the global generational market leader in optical connectivity and gives us the technology depth, customer insights, and operating scale to extend our lead as AI drives a wave of network investment that is only just beginning. Our position in the wide-area network, or WAN, both traditional and now AI, has been built over many decades, and the confluence of this expertise provides us considerable competitive advantage that is highly valued by our customers. We are deeply embedded in the optical networks of the world's largest service providers and hyperscalers, a position built on more than 30 years of innovation and critical co-creation relationships. That experience gives us a deep understanding of our customers' networks and brings us into their planning cycles early. This really allows us to help solve their most complex architectural and operational challenges. And we continue to strengthen that position. We expect to gain roughly three points of global optical market share year over year in 2026 alone, and to further extend those share gains in 2027. In addition, our extensive services capability supports customers throughout the full lifecycle of their networks globally, from design, deployment, and integration to 24/7 support around the globe. This is also backed by the world's largest organization dedicated to optical networking. It spans customer engagement, research and development, and global services, with a depth of expertise and focus that no other vendor can begin to match. As I reflect on this position and this opportunity, I truly don't believe the market fully appreciates the scale of WAN investment required to make AI a reality or how long this will take. Importantly, everything I've discussed so far really relates to wide-area networking optical connectivity alone. It does not include the emerging opportunities for Ciena to apply our systems expertise to the opticalization of the data center. That opportunity is additional and still lies ahead of us. In fact, I would reiterate that we are currently investing to take advantage of four distinct market opportunities inside and around the data center over the longer term. These include data center operations, as I mentioned earlier, with our data center out-of-band management solution, DC-OM; reaching scale-up applications with our Nitro active copper cable product; scale-up and scale-out applications with our Vesta 200 co-packaged and near-packaged optical solutions; and metro data center campus connectivity with 1.6T coherent lite. In terms of revenue timing, these opportunities range from DC-OM, which is contributing today, to Nitro, Vesta, and coherent lite starting to contribute in fiscal 2028 and growing significantly from there. Let me close my comments with this. The momentum across our business reflects Ciena's pivotal position in a market characterized by strong and very durable demand. As network infrastructure scales to enable monetization of the enormous investments that have been made in AI compute, our visibility continues to strengthen across the board. With our pure-play optical advantage, Ciena is truly uniquely positioned with the technology, customer relationships, and execution capabilities required to deliver the high-speed connectivity that AI needs for global scale. Quite frankly, there simply is no alternative. The wide-area network must scale to unlock the potential of AI. With that, let me hand the call over to Mark to review our 2026 financial performance in more detail and provide our 2027 guidance.",
+   "sentiment": "0.9"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Thanks, Gary, and good morning, everyone. Thanks for joining the call this morning. As we close out a phenomenal fiscal 2026, let me briefly review progress against Ciena's three financial priorities. First, gross margin. Disciplined value capture, design-led cost reductions, and favorable product mix drove adjusted gross margins of 44.3% for the year, or 45.3% before certain non-cash impacts in Q4 that I'll speak to shortly. Second, working capital. Inventory turns increased from 3.1 to 4.4 times, while our cash conversion cycle improved by 43 days from the year-ago period. This progress helped to generate $684 million in free cash flow for the year and fund the longer-term supply agreements to support our accelerating demand. Finally, capital allocation. We further strengthened our balance sheet with convertible debt issuance in June, lowering our cost of capital and increasing our flexibility to secure supply over the next three years. We invested $260 million in CapEx, a significant portion to secure forward manufacturing capacity. We acquired PhotonPath in September, and notably, we returned $450 million to our owners through share repurchases during the year. Our fiscal 2026 performance reflects strong execution of our operating strategy and the earnings power of our business model. At the core of that model is a focused product portfolio based on a scalable engineering approach that allows us to invest in foundational technologies and apply them across multiple products, customers, and use cases. Combined with disciplined cost execution and increasing go-to-market efficiencies, we have grown revenues significantly faster than operating expenses, and we expect to continue doing so moving forward. Against the backdrop of accelerated demand, we significantly outperformed the expectations we set at the beginning of fiscal '26. We received record orders, ending the year with $10.9 billion of backlog, with deliveries into 2028 and customer commitments extending into 2029. We generated $6.5 billion in revenue, up 30% year on year, a growth rate more than double our initial guide of 17%. We achieved adjusted gross margin of 44.3%, exceeding our initial guidance range of 42% to 44%. And we delivered adjusted operating margin of 19.6%, significantly outperforming our initial guide of 15% to 16%. Importantly, this leverage came while absorbing higher OpEx associated with our stronger financial and order performance while we continued to invest in technology and supply security. Finally, we delivered adjusted EPS of $6.98, up more than 2.5 times year on year on 36% revenue growth, a clear demonstration of the earnings power of our business model. Now let me turn to the specifics of our Q4 '26 performance. Revenue was $1.8 billion, up 33% year over year, driven by a nearly 68% increase in our direct cloud business. Adjusted gross margin was 41.5%, below our guide, but let me spend a minute dissecting the quarter's gross margin dynamics. In Q4, coincident with the planned resegmentation of our business in fiscal '27, we conducted a review of our excess and obsolete inventory, or E&O, in response to increased demand for our next-generation optical portfolio, customer and product mix expectations, and the current supply environment. Put simply, our focus, and that of our customers, is on the enormous optical opportunities in front of us in both the WAN and the data center. As a result of this effort, we recorded a higher-than-normal $128 million non-cash inventory charge, primarily in our Routing and Switching and legacy 6500 portfolios. This charge, offset with certain other non-cash benefits, led to a 3.4-point reduction in Q4's gross margin and an approximately one-point reduction to Ciena's full-year adjusted gross margin results. Adjusted earnings per share was impacted by $0.34 for Q4 and the full year. These proactive actions do not in any way impact our three-year financial targets or reflect any changes to the massive demand for optical connectivity we are experiencing over the coming years. Rather, it's a reflection of where we see our business heading. Continuing on, Q4 adjusted operating margin was 18.3%, up 510 basis points year on year, or 21.8% excluding the accounting impacts noted earlier. Q4 adjusted EPS was $1.89. Our ending cash balance was $2.6 billion, with Q4 free cash flow of $195 million. And we repurchased 300,000 shares at an aggregate price of $115 million. Now let me turn to the supply environment. Consistent with other market commentary, supply remains constrained. While the industry has made progress, we do not expect supply and demand to come into balance before 2028. We further strengthened supply security in Q4, signing two additional long-term supply agreements as well as expanding long-term customer commitments through 2029. These agreements better align demand, commercial terms, and the capacity required to support them. They also improve our multi-year visibility and strengthen our ability to convert demand into revenue as supply becomes available. As part of these agreements, we deployed approximately $360 million in Q4 to secure additional supply capacity, reflected in our cash flow and supporting the revenue opportunity in our multi-year outlook. And we expect to continue our focus on supply security throughout 2027. Against this supply environment, at our investor forum in September, we introduced financial targets through fiscal '29. These targets reflect our expectations for strong revenue growth, structural gross margin improvement, and increasing operating leverage. We remain confident in those targets. As Gary said, the network has been underinvested in and its build-out is just beginning. The current demand, customer commitments, and supply visibility reinforce our expectations for multiple years of strong growth and increasing profitability. Consistent with this belief, our board of directors has approved a new $5 billion share repurchase program. We expect to use this new authorization to meet our commitment to return capital to our owners while simultaneously offsetting the dilutive impacts of equity compensation. Turning now to guidance. For all the reasons Gary and I have discussed, industry dynamics and the customer demand environment not only remain robust, they continue to accelerate. As a result, I'm pleased to update the preliminary annual guidance we provided in September. We now expect fiscal 2027 revenue to be approximately $8.6 billion, plus or minus $200 million, or approximately a 33% annual growth rate at the midpoint. The additional supply secured through our LTAs is largely expected to begin contributing in the second half. Adjusted gross margin will be 46%, plus or minus a point, and adjusted operating margin will be 27%, plus or minus a point. Our capital expenditures in fiscal 2027 are expected to be between $300 million and $350 million. This will support ongoing efforts to further secure supply and invest in next-generation optical technology. Finally, with respect to Q1 '27, we expect to deliver revenue of $1.85 billion, plus or minus $50 million, an increase of roughly 30% year on year. We expect gross margin to be 44% to 45% and operating margin of 22% to 23%. To conclude, our fiscal 2026 results demonstrate both the strength of customer demand and the earnings power of Ciena's operating model. We enter fiscal 2027 with record backlog, expanded customer commitments, greater supply visibility, and a clear path to further revenue growth and operating leverage. In fact, all indicators have improved since our investor forum. Taken together, this gives us greater confidence to deliver multiple years of strong growth, expanding profitability, and significant value creation for our owners. With that, operator, we'll now take questions from our sell-side analysts.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Thank you. We will now begin the question-and-answer session. Please limit yourself to one question and one follow-up. If you would like to ask a question, please press star 1 to raise your hand. To withdraw your question, press star 1 again. We ask that you pick up your handset when asking a question to allow for optimum sound quality. If you are muted locally, please remember to unmute your device. Please stand by while we compile the Q&A roster. Your first question comes from the line of Simon Leopold with Raymond James. Your line is open. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Simon Leopold",
+   "title": "Analyst",
+   "content": "Great. Appreciate it. I'll ask both questions up front. The first one is, the gross margin hit primarily came from the inventory write-offs. I want to understand why that was unanticipated, and how did your suppliers raising prices, particularly on their backlog, affect your gross margin? My second one is really more of a bigger-picture question. Just versus your prior quarterly report, how has your visibility and confidence changed regarding your fiscal '28 and fiscal '29? Thank you.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Yeah. Hey, Simon, it's Mark. I'll hit those, and then Gary can add some color. On your first question around gross margin and the anticipation of it, I think there were really three things that catalyzed for us in Q4 as we were going through this resegmentation process. The first is, we signed those LTAs, and we had record orders for Q4. As we looked at the profile of that demand through 2028 and 2029, it really was focused on the newer optical products that we're either in market with now or about to bring into market. The second piece was our customer profile continues to evolve, and those new customers that we're seeing are really driving demand, not for the older products, but for the newer optical-focused products. And then the third is, as we think about the deployment of our resources, we're really focused on where we put that last dollar, whether it be into R&D investment, go-to-market investments, or even where we're positioning our inventory. All of those would lead us to put that into our optical portfolio. Taken together, we looked at where we thought the demand profile was going versus what we had on hand, and we thought it was pretty prudent to take that $128 million charge. As I said in my comments, that charge is really against our Routing and Switching portfolio as well as the legacy 6500 portfolio. When we put all that in the mix, it was the right thing to do. You asked a question about price increases. While they had some impact in Q4, I would say most of that we're expecting to see in 2027 as those LTAs come online, and we've reflected that in the guidance that we gave. We raised the midpoint of our guidance by about 50 basis points, so we're taking all of that into the mix. Your last question, if I'm remembering correctly, was around 2028 and 2029. It's a good question, but we're literally 40 days into the new fiscal year. As I think about the work that we've got to do to supply or secure supply moving forward, we're really focused on delivering a higher number than we told you about 90 days ago. We still feel very confident about the landing zone that we gave you for 2029 at $14 billion. In fact, everything that we've seen since our investor forum in September\u2014all of those indicators have improved\u2014and that's really increased our confidence in hitting that $14 billion. But to be honest, Simon, 90 days after our investor forum, we're not really going to update that three years. We want to get past the first 40 days of that three-year period before we start talking about that.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Simon Leopold",
+   "title": "Analyst",
+   "content": "Yeah. Thank you.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Gary Smith",
+   "title": "President and CEO",
+   "content": "Simon, does that answer your question?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Simon Leopold",
+   "title": "Analyst",
+   "content": "Pretty much, yes. Thank you. Got it.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Thanks. Thanks, Simon.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Joseph Cardoso with J.P. Morgan. Your line is open. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joseph Cardoso",
+   "title": "Analyst",
+   "content": "Hey, good morning. Thanks for the question. Maybe a follow-up on the gross margin side. Obviously, you're guiding for sequential moderation in Q1, and maybe that's implying a little bit of a steeper recovery through the remainder of '27 on the full-year raise. Can you maybe just help us bridge this? How should we be thinking about a gross margin trough as well as the timing and contribution? I know you just talked about pricing, but maybe you can flesh out mix and cost-downs against input costs and how those evolve through the year.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Yeah. Hey, Joseph, it's Mark. As I think about sequentially from Q4 to Q1, obviously you've got to take the E&O piece off the table. What we're seeing happen in Q4 is really just about mix, to be honest. To bring this to life a little bit, we're expecting services at the end of the year to be a little lower than they were in our fiscal Q4. That's going to give us a little bit of a gross margin tailwind. So I don't think I would read too much into the Q4 number. As I think about the full year, our confidence has grown in what we can deliver from a gross margin perspective, which is why we increased the midpoint by 50 basis points to 46%. I would expect the gross margin to expand throughout the year and land at 46% on average across the year. The same dynamics that I would describe for why we expect it to expand within the year are what we would expect to drive expansion over the next three years through '29. It's really about engineering-led cost reductions and a richer product mix. I think at the investor forum, we talked about the introduction of HyperRail. You'll see that grow in revenue throughout the year. That'll be, as we talked about, pretty margin-accretive for us. A DC-OM mix that will improve as we bring on that second DC-OM customer. And then lastly, pricing tailwinds. The good news and bad news about the demand is we have a ton of backlog. The pricing actions that we take have to work their way through that backlog for those pricing actions to take effect, and we expect to see that happen throughout this year.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Joseph Cardoso",
+   "title": "Analyst",
+   "content": "Got it. Thanks for the color there. And then maybe I just wanted to follow up on the comments around\u2014",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Joe, do we still have you? Maybe not.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joseph Cardoso",
+   "title": "Analyst",
+   "content": "Yeah. Sorry.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Operations, Jennifer.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joseph Cardoso",
+   "title": "Analyst",
+   "content": "I thought someone was trying to speak. Yeah, sorry. So\u2014",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Go ahead, Joe.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joseph Cardoso",
+   "title": "Analyst",
+   "content": "Sorry, real quick. Just on the long-term agreements through 2029, can you maybe just talk about how these are structured? Customers are reflecting their commitments out to 2029. For example, are you starting to see them commit to volumes? Are there prepays, et cetera, and to what degree? Thank you.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Yeah. So those LTAs that I talked about earlier, there are two, right? There's the supplier ones that really supply\u2014or secure\u2014supply through 2029, and those have all the commercial aspects that you would expect. It would be volumes that our suppliers are committing to us, pricing, terms and conditions, those types of things. Very similar on the customer side. What's unique about these customer LTAs is they're really the first of their kind for us as a system supplier. You hear a lot of LTAs with component suppliers. The customers that we're engaged with, these are the first time they're putting LTAs in place for their system providers. The requirements are very similar: we're committing to supply, they're committing to demand, and we've got commercial terms in there like payments and prices and things like that. It's very similar to what you would expect on the supplier side, which we're able to implement for the first time with customers. Thanks, Joe.",
+   "sentiment": "0.4"
+  },
+  {
+   "speaker": "Joseph Cardoso",
+   "title": "Analyst",
+   "content": "No, got it. Thank you. Appreciate it.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Sean O'Loughlin with TD Cowen. Your line is open. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Sean O'Loughlin",
+   "title": "Analyst",
+   "content": "Hey, everyone. Good morning, and thanks for letting me hop on and ask a question here. I wanted to stay on theme and ask about gross margin, really the inputs to that gross margin, specifically on the COGS side. With the tightness in the supply chain, we've talked about input pricing coming up. I think because it's been a bottleneck this year, and also because some of your suppliers in this area are quite vocal and well-covered, there's an assumption that indium phosphide-based devices and pump lasers specifically are maybe a large part of your COGS. So, with that as a preamble, could you help us size the inputs into COGS into some buckets across the foundry, lasers, memory, et cetera? Thanks.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Yeah. I probably won't give you as much detail as you're looking for, Sean. As I think about where our constraints are, we've been pretty public around the optical components, such as the pump lasers and ceramic packaging. We've also talked about memory. As we think about entering into these LTAs that I've talked about, all of those prices are increasing as supply becomes constrained. We've rolled those into our gross margin expectations as we got to 46%. As I mentioned, we've raised that from our earlier guidance. In terms of how much of our cost of goods are lasers versus sheet metal versus memory versus other components, we're not going to get into that detail. I will tell you, though, that those cost input pressures that you were talking about are pretty fully baked into our 46% guidance. One of the things that I think Dino and Gregg are working on are those engineering-led cost reductions. Those are a meaningful offset to help us manage those cost increases.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Sean O'Loughlin",
+   "title": "Analyst",
+   "content": "Got it. Understood. Thanks for that color, Mark. I understand. Just real quick on the follow-up. Obviously, we've seen some strong operating leverage in the second half. I think it seems like OpEx is being relatively constrained. Is there a risk that there's maybe an underinvestment on the R&D side? Or, below that sort of high-level R&D number that we'll see, are you seeing moving pieces because you're de-emphasizing the Routing and Switching portfolio and maybe moving resources into doubling down on optics? Thanks.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Yeah. No, it's a great question, and let me take a minute and talk through some of the dynamics. If you compare OpEx year on year, it does look relatively flat. But you've got to look closely, and the OpEx that you see in 2026 includes a higher degree of variable compensation. What we do is take that higher variable compensation and reinvest it in the business. Nominally, it looks pretty flat, but we are reinvesting, primarily in R&D and some go-to-market motions, so that we're not constraining our growth. The last thing that we want to do is sacrifice additional revenue for a point of spending. That's just not in our vocabulary right now. As we think through where we want to invest, first, it's reinvesting the dollars that we had in 2026. There's also the fact that we look pretty actively at what our portfolio is going to be. We're constantly reprioritizing our portfolio to make sure that we're addressing future market requirements. Probably the latest example of that you saw was last year, when we stopped the forward investment in broadband PON at 25 gig. We're constantly doing that work, but I don't think personally that we're constraining our investment in R&D for future revenue at all. In fact, I would say it's quite the opposite. It gets to the power of this business model, where we get to invest in optical technology and deploy it across different customers, different product lines, and different use cases. That's really what's driving the operating leverage you noted.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Sean O'Loughlin",
+   "title": "Analyst",
+   "content": "Got it. Great. Thank you.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Thanks.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Tal Liani with Bank of America. Your line is open. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Tomer Zilberman",
+   "title": "Analyst",
+   "content": "Hey, guys. How are you? It's Tomer Zilberman on for Tal today. Just maybe two questions for you, Mark. You kind of mentioned it earlier, I think, in the Q&A. But I think last quarter you said that you raised prices by high single digits to low 20s, and I actually think you said some of it did hit the backlog, meaning you did reprice some of the existing backlog. Was that anything meaningful? Did you already see that flow through, and is that already starting to have an impact on your revised '27 outlook?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Yeah. There's a little bit there in terms of what's hitting 2027, as you think about how much of that backlog we repriced. Again, thinking about backlog of $11 billion, a lot of that backlog is stretching into '28 and '29. You're going to see some benefit more toward the second half of this year. And that helped us a little bit with the 50-basis-point increase that we guided to today. But we're not counting on multiple points of gross margin this year for that.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Tomer Zilberman",
+   "title": "Analyst",
+   "content": "Got it. Maybe another follow-up on the backlog, then. $11 billion is coming in above your previous guidance of $10 billion. Now that we have this higher bar, how are you expecting backlog to trend in the next year? I think previously you said there could be a chance that it starts to normalize as supply meets demand.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Yeah, it's a great question. Again, I think we're pretty early in the year to be talking about what we think end-of-year backlog is going to be. As I said in the prepared remarks, we don't expect this supply-demand imbalance dynamic to really change before 2028. Our revenue growth is going to be much more dictated\u2014not necessarily by backlog, because, to be honest, we're so far behind right now\u2014by how successful we are at unlocking additional supply. From that perspective, we're working every day, every night, every week to get additional supply. That was really what drove us to take our revenue up from $8.3 billion to $8.4 billion, and then up to $8.6 billion today.",
+   "sentiment": "0.4"
+  },
+  {
+   "speaker": "Tomer Zilberman",
+   "title": "Analyst",
+   "content": "Got it. Thank you.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "You bet. Thanks.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Amit Daryanani with Evercore ISI. Your line is open. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Caden",
+   "title": "Analyst",
+   "content": "Hi there. This is Caden on for Amit. I guess maybe first, how are you guys thinking about the competitive dynamics you're seeing at the 800G ZR pluggables? Are you seeing anything coming from other competitors in that space, and how are you feeling about your position?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Gary Smith",
+   "title": "President and CEO",
+   "content": "Hi. This is Gary. Listen, I think you've seen our increase year over year. We basically doubled revenues for the second consecutive year. We're taking share in the plug market even as it grows. We had a record interconnect quarter. We added three more strategic AI customers in Q4, and we see that market continuing to ramp. Obviously, if you think about things like scale-across, we have 100% market share in terms of the line systems for that, and we have a growing share of the pluggables part of that and the modem technologies to it as well. As we provide complete systems, we're particularly well-placed for scale-across outside of the data center.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Yeah. Maybe, Caden, I would just add one more data point for you. Our estimates for '26 are that we're going to gain somewhere between 1.5 and 2 points of share in the plug market. Again, I think we feel pretty positive about our plug trajectory.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Caden",
+   "title": "Analyst",
+   "content": "Got it. That's great. And then maybe just talking about the implementation line, $103 million, up 39%, was pretty strong for you guys. Could you share a little more color on what was driving that performance?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Gary Smith",
+   "title": "President and CEO",
+   "content": "Yeah, I think really it's a reflection of the widespread deployment that has to go on for this infrastructure, and I don't think this is fully appreciated. You look at our services business, significant growth in '26, largely on the implementation side, and that's increasingly with the large hyperscalers. As they're faced with rolling out this global infrastructure on the networking side and trying to catch up with the disparity with compute, they're leaning more and more into our Global Services, particularly on implementation, for installation around the globe. We expect that to continue to increase during the next few years, frankly. We're also helping them with project management and various other professional services to help them scale up. The fact that we have this capability on a global basis around all of our systems business positions us incredibly well to help them scale up this rollout.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Thank you. Ready for the next question, Jennifer?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of George Notter with Wolfe Research. Your line is open. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "George Notter",
+   "title": "Analyst",
+   "content": "Hi, guys. Thanks very much. I was just curious about where RLS lead times are right now. I'm thinking more about unforecasted demand. I think in the past you've talked about 12 to 18 months, but I'm curious what that looks like right now. The other question was about the in-and-around-the-data-center mix of business. You've talked about that in the past. I'm curious about what that looked like exiting the year. I assume much of that is driven by DC-OM, but any comments there would be great. Thanks a lot.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Yeah, George, I'll take your RLS question and talk a little bit about in and around the data center. On RLS, we're still seeing those lead times exceed a year, so think four to five quarters on average. Again, it's back to the normal suspects: pumps, ceramic packaging, et cetera. We've not really seen any contraction in lead times. In fact, there's probably pressure on the other side. On in and around the data center, it's a really good question. We didn't comment on it. If you recall last year, we said, 'Hey, we think our share of revenue will triple,' from 2025 into 2026, and we were guiding you guys to a low-teens type of number. We've actually quadrupled that. So we're really in the mid-teens. You can squint and maybe see high teens of that. We feel really good about our in-and-around-the-data-center growth. Again, those are as a percentage of revenue, but we exceeded our expectations on how successful we'd be there and, at the end of the year, were in the mid-teens-ish in that segment.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Gary Smith",
+   "title": "President and CEO",
+   "content": "George, the only thing I'd add is specifically on DC-OM. We have a co-created hyperscaler that we've ramped up during 2026, and it continues to ramp through 2027 and 2028. We also secured a new hyperscaler this year, and we're going to begin to ramp that up as well as we go through 2027 and 2028. That's just beginning.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "George Notter",
+   "title": "Analyst",
+   "content": "Got it. Great. I assume the growth in the in-and-around-the-data-center piece is DC-OM. Is that a fair statement, or is it scale-across as well, or any other comments on that?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Gary Smith",
+   "title": "President and CEO",
+   "content": "Yeah, it's both inside the data center with DC-OM, but as you get outside onto scale-across, we're just beginning to roll out all of the training connectivity for that. We see inference traffic also now beginning on that same inter-data-center connectivity, and that's just beginning to roll out. That's before we start ramping up HyperRail, which is specifically around this high-density application, largely around training. But then we'll have inference in its various forms on top of it as well, which also speaks to the plug ramp that we're seeing\u2014not just the line systems, but the plug ramp as well.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "George Notter",
+   "title": "Analyst",
+   "content": "Thank you.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Gary Smith",
+   "title": "President and CEO",
+   "content": "Thanks, George.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Daniel Zhu with Bernstein. Your line is open. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Zhu",
+   "title": "Analyst",
+   "content": "Quick question. On the supply side, you're guiding to 33% growth in 2027 at the midpoint and a 24% TAM CAGR for 2026 to 2029. By contrast, one of your Japanese ceramic suppliers just said on their Investor Day they're expecting 19% growth for AI optical transceivers. Should we be worried that ceramic packaging can continue to be very constrained going forward?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Yeah. Hey, thanks, Daniel. It's Mark. We're working the supply aspects up and down the BOMs. As we think through the supply allocations that we're getting from our suppliers, we've actually made really good progress, particularly with these LTAs that we've put in place. I think one of the things that we said at our investor forum is that we're positioning ourselves to grow faster than the market, and I think you're seeing that flow through the supply chain as well.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Daniel Zhu",
+   "title": "Analyst",
+   "content": "Got it. Thanks. That's helpful. And just for a follow-up, the inventory charge is higher than normal. I think you had about a 4% margin hit, which would imply that the charge is about $60 million above what would be considered normal. Even if you adjust out that gross margin impact, it would have been 44.9% gross margin, which is within the guided range but slightly below the midpoint. Is there any other headwinds to margins that we should be aware of for the quarter?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "No, I don't think so, Daniel. As we go through the calculation of gross margin, we were in the range. The inventory charge being greater than normal\u2014I think you've got to think through what you believe normal should be. Sorry, Daniel. You've got to think about what that normal charge would be. So I wouldn't read any more into it about additional headwinds from a gross margin perspective.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Daniel Zhu",
+   "title": "Analyst",
+   "content": "Thank you.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Yeah. Thanks, Daniel.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Meta Marshall with Morgan Stanley. Your line is open. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Antonio Jaramillo",
+   "title": "Analyst",
+   "content": "Hey, guys. Thanks for the question. It's Antonio on for Meta. I wanted to ask, on your top two customers, could you walk through any spending trends there? I think sequentially there was a bit of a deceleration, but I know there's some seasonality there. I'd be curious to hear how your conversations are with those customers on their scale-across build-out. Thanks.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Gary Smith",
+   "title": "President and CEO",
+   "content": "Yeah. Antonio, this is Gary. I would say, first of all, which should be no surprise to anybody, the top two are hyperscalers. You're going to get some ebbs and flows as we go through the quarterly revenue, too. But I would say absolutely, comprehensively, both in terms of orders, demand, pipeline, and design wins, it's all up and to the right with both of them. Expect them to continue to drive strong revenue growth from '27, '28, and '29, and into '30. This is a massive infrastructure build that they and the other hyperscalers and neoscalers are embarking on. So we would expect them to continue to grow and actually to be an increasing part of our business, even though the overall business grows with service providers as well. I would say that all of my executive conversations with these hyperscalers reflect that. The conversation is all about expanding opportunity and expanding the amount of shipments that we can get to them. That really is the focus of the conversation. The point I would make is that the focus of that conversation is really 2028, 2029, and 2030. We have very good insights and visibility into their plans for the next few years. And the point I would make is it takes a long time for this infrastructure to get into the ground. Therefore, being co-created and in partnership with them, we have extremely good visibility to it. Back to Mark's point around increased confidence in our three-year plan, that's what it comes from. It's the engagement with these folks, and all of the dimensions of demand\u2014orders, LTAs, pipeline, design wins, planning, and executive engagements\u2014are all up and to the right because they realize that to unlock and operationalize AI, you have to put the network in for it.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Antonio Jaramillo",
+   "title": "Analyst",
+   "content": "Yeah, that's helpful. And then maybe as a follow-up, I'd be curious to hear your thoughts on industry consolidation and the potential impact it'll have on your business. I'm also curious about the nature of your supplier conversations and whether those have changed in response to that.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Gary Smith",
+   "title": "President and CEO",
+   "content": "I would say\u2014and then Mark, you can add any comments\u2014I think we feel very comfortable around our security of supply. We have LTAs with a large number of our key suppliers that go out for many years. We're also very vertically integrated. I would remind folks of that, so that we've got control of our own destiny around that, with a very broad range of suppliers that continues to expand as we seek to address the massive amount of scale that's coming up for us.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Yeah. I think the only thing that I would add is that the LTAs we have in place with our suppliers are with critical suppliers to us. Regardless of whatever else they have going on, I think they've been very good to work with. They'll continue to be key partners with us, and I wouldn't expect any change to that.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Antonio Jaramillo",
+   "title": "Analyst",
+   "content": "Thank you.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Gary Smith",
+   "title": "President and CEO",
+   "content": "Thanks, Antonio.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Thanks, Antonio.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Ryan Koontz with Needham. Your line is open. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Ryan Koontz",
+   "title": "Analyst",
+   "content": "Great. Thanks. I'm going to ask about the scale-across market right now. I know you guys have talked about a few very large design wins. How would you characterize the pipeline for scale-across projects? That's my primary question. And then the follow-up, please: if you exclude scale-across and think about the cloud business, what sort of trends are you seeing there with respect to your traditional optical business apart from scale-across in cloud? Thank you.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Gary Smith",
+   "title": "President and CEO",
+   "content": "Yeah. Ryan, I would say scale-across continues to be a major driver. The point I would make is we're at the early stages of this. We're just rolling out some of the awards that we got last year with a couple of the major hyperscalers. We have our pipeline, both in terms of our backlog as part of the close to $11 billion. A good chunk of that is scale-across in its various forms. We're defining scale-across as outside of the data center, just to be clear here. This is really joining together distributed compute, typically connecting data centers together. We're seeing that ramp up. The fact that we've got $0.5 billion of our next-generation multi-rail system, and we haven't even really started shipping yet, is testament to the demand for that. Initially, that's been driven by training. But increasingly, what we're also seeing around AI workloads is that they want to use that for inference as well. Again, those are early stages. Our more traditional cloud business, to your point, continues to expand as well. A sort of proxy for that, to some extent, is the MoFN deals that we're seeing with our service providers around the globe. We had a record number of wins in Q4. The pipeline continues to expand. I think we got 20 new MoFN wins in Q4 across multiple geographies, particularly strong in Asia and India, where very large investments are going in. We expect that to continue to grow through '27, '28, and '29 as they look to basically get inference out into the globe. And that's before we start talking about things like sovereignty, et cetera.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Mark Graff",
+   "title": "CFO",
+   "content": "Thanks, Ryan. We are at time.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Ryan Koontz",
+   "title": "Analyst",
+   "content": "Okay.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Gregg Lampf",
+   "title": "Investor Relations",
+   "content": "Yeah, Ryan, thank you. We are at time. I want to wish everybody happy holidays and a happy New Year. We are on the road next week, and we'll be on the road again after the new year. We look forward to connecting during that time.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "This concludes today's call. Thank you for attending. You may now disconnect.",
+   "sentiment": "0.0"
+  }
+ ]
+}

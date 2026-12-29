@@ -1,0 +1,378 @@
+{
+ "symbol": "P",
+ "quarter": "2027Q3",
+ "transcript": [
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "All lines will be muted during the presentation portion of the call, with an opportunity for questions and answers at the end. If you would like to ask a question, please press star 1 on your telephone keypad. At this time, I'd like to turn the call over to Paul Ziots, Vice President of Investor Relations. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Paul Ziots",
+   "title": "Vice President of Investor Relations",
+   "content": "Thank you. Good afternoon, everyone, and welcome to Everpure's third quarter fiscal year 2027 earnings conference call. On the call, we have Charlie Giancarlo, Chief Executive Officer, Tarek Robbiati, Chief Financial Officer, and Rob Lee, Chief Technology and Growth Officer. Following Charlie's and Tarek's prepared remarks, we will take questions. Our press release was issued after close of market and is posted on our website, where this call is being simultaneously webcast. The slides that accompany this webcast can be downloaded at investor.everpuredata.com. On this call today, we will make forward-looking statements which are subject to various risks and uncertainties. These include statements regarding our financial outlook and operations, our strategy, technology and its advantages, our current and new product offerings, our ability to procure a sufficient supply of components and manage our supply chain, our hyperscale opportunity and competitive industry and economic trends. Any forward-looking statements that we make are based on facts and assumptions as of today, and we undertake no obligation to update them. Our actual results may differ materially from the results forecasted, and reported results should not be considered an indication of future performance. A discussion of some of the risks and uncertainties relating to our business is contained in our filings with the SEC, and we refer you to these public filings. During this call, all financial metrics and associated growth rates are non-GAAP measures other than revenue, remaining performance obligations, or RPO, and cash and investments. Reconciliations to the most directly comparable GAAP measures are provided in our earnings press release and slides. This call is being broadcast live on the Everpure Investor Relations website and is being recorded for playback purposes. An archive of the webcast will be available on the IR website and is the property of Everpure. Our fourth quarter fiscal year 2027 quiet period begins at the close of business Friday, January 15, 2027. With that, I'll turn it over to Charlie.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Charlie Giancarlo",
+   "title": "CEO",
+   "content": "Thank you, Paul. Good afternoon, everyone, and welcome to Everpure's Q3 fiscal 2027 earnings call. Q3 was another strong quarter for Everpure, reflecting our role as the most trusted partner customers can rely on for their most critical data infrastructure. We exceeded our guidance range on both the top and bottom lines. Revenue growth of 51% year on year continued our 3-quarter track record of over 35% growth performance. Operating profit surged 76% year on year to $345 million, resulting in a record 24% operating margin. We had solid revenue growth and sales momentum across geographies, products, and customer segments. Last quarter in our Q2 earnings call and later in our financial analyst meeting, we outlined our expansion into a number of new businesses. We qualified these areas as, 1, core, including our system product sales and our Evergreen//One subscription sales, as well as core AI, representing our sales of core products which plug directly into GPU-based systems. 2, hyperscale solutions, inclusive of our specialized solutions for hyperscalers and qualifying tech titans. 3, scale AI, representing sales of our FlashBlade//EXA product. And 4, modern data software, including Portworx, Everpure Cloud, Everpure Protect, and Data Intelligence. As Tarek explained, we will report on the new revenue streams in aggregate at the end of each fiscal year to highlight the progress we are making in expanding our core business. Our strength in Q3 was driven by both core revenue as well as our new business revenue. It is important to underscore that the vast majority of our dollar revenue growth in Q3 came from our core business, while revenue percentage growth in new business grew faster than the company average, as expected. We saw strong growth in this quarter in our core sales, which includes a strong showing in products directly connected to GPU environments. We are beginning to see a significant upturn in the number of enterprises now adding GPU environments on-prem. A standout win this quarter was Databento, a financial market data provider that chose FlashBlade//S to replace its open-source infrastructure. Databento distributes high-volume market data with microsecond precision and is establishing an enterprise foundation for future AI workloads. FlashBlade//S is proving to be the go-to workhorse in enterprise AI factory build-outs, combining performance, ease of use, reliability, and upgrade flexibility in one integrated package. In Q3, we further improved FlashBlade AI system performance by delivering Pure KVA, meaning key value accelerator, which pre-stages inference context directly into GPU memory to deliver up to 20 times faster time to first token for large language models. TCV for Evergreen//One continues its strong trajectory, with 9 straight quarters of double-digit growth, reaching 57% year over year in Q3. One of the world's largest insurance companies expanded its relationship with Everpure this quarter, replacing a legacy competitor in its production and disaster recovery environments to complete a single worldwide standard on Evergreen//One. The insurer chose Everpure for its proven reliability and service, and now manages its entire storage fleet from one place. And a leading financial technology provider also chose Everpure Evergreen//One over a competing bid to extend its existing platform to additional US data centers. Evergreen//One gives this institution a scalable foundation for continued growth as part of its multi-year infrastructure modernization program. Evergreen//One continues to earn industry validation. During the quarter, Gartner named Everpure a leader in their Magic Quadrant for Infrastructure Platform Consumption Services for the second year in a row, positioning us highest in execution and furthest in vision. Turning now to our three new growth areas. Hyperscale solutions, scale AI, and modern data software delivered a strong quarter. Hyperscale solutions led this growth, with sales increasing substantially during the quarter and continued expansion expected next quarter and into next year, fully consistent with our expectations and timing of deployments. We continue to make solid progress in discussions across the hyperscale and tech titan landscape. As these customers scrutinize performance, power consumption, reliability, and maximizing their overall value, our hyperscale solutions provide distinct advantages. The software-driven architecture of our DirectFlash technology replaces inefficient legacy storage with dense QLC flash, delivering greater performance and reliability with less power. In hyperscalers, NeoClouds, and even in the enterprise, we see data getting hotter. By this, we mean that storage purchases are shifting towards ever faster and lower latency storage systems. Everpure is in a perfect position to take advantage of this trend by having the most performance systems in the market in every category of data storage. In scale AI, FlashBlade//EXA continues to expand its market reach. During the quarter, EXA ranked first on every checkpointing and KV-cache metric submitted to MLPerf Storage v3.0, an industry-standard AI storage benchmark with linear performance scaling. We continue to advance sales pursuits across multiple segments of customers, from AI technology providers to GPU-accelerated quantitative trading to NeoClouds of all scales. Our modern data software offerings reflect fundamental architectural shifts in applications. One, the necessity to unlock data from applications. Two, the shift to container-deployed software environments. And three, cloud and hybrid cloud interoperability. AI has broken traditional application-centric IT and highlights the need for faster access to higher quality data, making Data Primacy an architectural necessity. Rather than allowing every application to silo and fragment customers' data, Data Primacy enables enterprises to establish unified proprietary data models to drive downstream application workflows. For any enterprise deploying operational AI, developing single sources of truth is a prerequisite. Everpure Data Intelligence is the first step to achieving Data Primacy. It gives customers a clear view of their data estate wherever it lives and builds a contextual graph designed for AI, so AI delivers more accurate answers by working only on the most relevant context-rich data. In Q3, we announced Everpure Data Intelligence File Edition, combining PureOS intelligence with file metadata to help customers manage, govern, and understand their data. Installed base buyers are responding strongly because it supports better security, stronger compliance, and a first step on the AI-ready journey towards Data Primacy. Data Intelligence continues to drive the most customer demand and interest that I have seen in many years. Customers intuitively understand the need to catalog, understand, and organize their data to better secure it and to deliver more accurate and deterministic results. To activate data intelligence through natural language, we also introduced native Model Context Protocol, or MCP, integration, deployed automatically through our management console. AI agents get secure, real-time access to governed enterprise context, protecting sensitive data with zero manual integration. Portworx further solidified its market leadership this month, earning recognition as a leader in the 2026 IDC MarketScape for Container Data and Infrastructure Management Software. We are seeing strong customer traction as enterprises move away from legacy virtualization, highlighted by a leading global freight supplier selecting Portworx to modernize and provision their VMs, and a Global 100 automaker recently completing its migration of tens of thousands of virtual machines from VMware to Kubernetes-based virtualization with Portworx. Just as Portworx frees modern containerized applications from cloud and hardware lock-in, our partnership with Nutanix delivers the same architectural freedom for customers' traditional VM estates. Customer adoption has ramped quickly, and we have now surpassed 100 joint production deployments. Many enterprises are choosing to standardize their new application developments on containers in Kubernetes, both in the cloud and on-prem. Our leadership in container storage management with Portworx and cloud storage management with Everpure Cloud directly supports these initiatives. Everpure Cloud now supports Azure Red Hat OpenShift and Azure Kubernetes Service, and improves upon standard cloud storage with enterprise-level functionality, higher reliability, and lower overall costs. Demand in Q3 remained solid overall, especially when considering that component costs per terabyte have risen to levels last seen a decade ago. Our pipeline visibility for the next 2 quarters is solid. With these higher prices, we are seeing the shape of customer demand shift toward higher performance workloads and towards greater value, especially in large deals. On the supply side, component costs continued to increase through Q3, albeit at a slower pace than in the first half. Through strong supply chain and procurement processes and support from our key suppliers, Everpure was able to maintain our prices from Q2 into and through Q3. At the beginning of this Q4, we were able to reduce our product prices on average for most models based on value engineering and data reduction improvements initiated at the beginning of the year, lowering our product costs. As stated previously, we continue to operate our core product sales, excluding hyperscale solution sales, at the lower end of our 65% to 70% gross margin range, and will do so while these very high semiconductor prices continue. The higher component market pricing has continued to encourage customers to leverage our Evergreen//One storage subscription offering. Sales of Evergreen//One continue to exceed our beginning of year plan and company growth average and enhance our share gain. From component costs to broader concerns around the pace of AI infrastructure investment, the macro backdrop continues to change rapidly. But demand for storing more data will continue to increase regardless of the details of the macro, and we continue to be the best choice in the industry. We expect component costs to stabilize towards the end of the year and to remain high going into next year. We do not share the concerns of some market pundits on how the pace of new data center build-outs will affect our business. Our hyperscale business is resilient in multiple ways. We are only beginning to enter this space, and our solution is superior to legacy approaches in cost, performance, and operational efficiency. We will continue to pick up share in our hyperscale solution regardless of the pace of that build-out or the choice or price of storage media over the next several years. Before I turn the call over to Tarek, I'd like to compliment him and our finance and IT teams on the remarkable achievement of accelerating our close process such that Everpure can now announce earnings 17 days after quarter end. The team has developed system and process innovations leading towards the goal of continuous close. Thank you all for advancing Everpure's operational excellence, efficiency, and agility. With that, I'll turn the call over to Tarek to walk through our financial performance and outlook.",
+   "sentiment": "0.9"
+  },
+  {
+   "speaker": "Tarek Robbiati",
+   "title": "CFO",
+   "content": "Thank you, Charlie. Q3 marked another quarter of outstanding execution for Everpure, with strong revenue growth, expanding profitability, and broad-based momentum across our business. Revenue increased 51% year over year, while operating profit grew 76%, with both metrics exceeding the high end of our guidance ranges. Our operating margin reached 23.6%, the highest in company history, demonstrating the expanding operating leverage in our business model. Our results reflect the strength of our diversified portfolio and the growing opportunities across both our established core and core AI business and our emerging new revenue growth vectors. While the vast majority of our growth this quarter was driven by our core business, we also made meaningful progress across all three new revenue opportunities: hyperscale solutions, scale AI, and modern data software. We continue to expect these businesses to become increasingly important contributors to our overall growth over time. As expected, hyperscale solutions led the momentum across our new revenue category, with sales increasing substantially during the quarter. We expect continued expansion in Q4 and into the next fiscal year, supported by ongoing customer engagement and steady progress in discussions across the hyperscale and tech titan landscape. Turning to the component cost environment, NAND and other component costs continued to increase in Q3, although at a more moderate pace. While we expect commodity cost pressures to continue, our architectural advantages and engineering team capability are enabling us to simplify the bill of materials, reducing component costs thanks to our software. Customers continue to prioritize mission-critical infrastructure investments, placing greater emphasis on quality, reliability, efficiency, and the ability to modernize and upgrade their environments over time. At the same time, they are increasingly focused on managing the broader and often more persistent element of total cost of ownership, including labor, power, cooling, floor space, and data center infrastructure. These dynamics reinforce the differentiation of our technology and the value of our Evergreen architecture. By delivering greater reliability, energy efficiency, simplifying infrastructure management, and reducing total cost of ownership, our solutions are very well-positioned to capture customer spending, even in a challenging component cost environment. Looking ahead, we enter Q4 with a healthy pipeline, strong customer engagement, and continued momentum across the organization. The fundamental drivers of our business remain firmly in place, and our Q3 performance further strengthens our confidence in the opportunities ahead. As a result, we are once again raising our full-year revenue growth guidance to reflect our strong execution and improved outlook for the remainder of the fiscal year. We are also reiterating our fiscal year '28 preliminary outlook as presented at our Financial Analyst Day in September. In Q3, product revenue, which excludes Evergreen//One shipments, increased 77% year over year to $948 million. As a reminder, product revenue now includes royalties generated from our hyperscale solutions business. Consistent with our expectations and commentary on prior earnings calls, we are seeing an increase of hyperscale-related revenue in the second half of the fiscal year, in line with the anticipated deployment plans of our customers. Turning to our subscription business, subscription services revenue in Q3 increased 19% year over year to $512 million, representing 35% of total company revenue. Annual recurring revenue, or ARR, grew 20% year over year to more than $2.2 billion, maintaining the consistent growth trajectory we've seen throughout the year. This performance was driven primarily by continued momentum in Evergreen//One and strong renewal activity during the quarter. Remaining performance obligations, or RPO, increased 44% year over year to more than $4.2 billion, reflecting the continued strength of our subscription business and the value of our long-term customer relationships. As a reminder, RPO represents contracted revenue that has yet to be recognized, while ARR reflects the annualized value of recurring revenue in our business. Because RPO captures the value of multi-year contracts when they are signed, it can provide visibility into future recurring revenue growth with a contribution to ARR developing over time. It is also important to put our RPO growth into perspective. Beginning the second half of fiscal year '26, we saw a meaningful acceleration in RPO growth, driven by the execution of several large customer contracts and strong demand for both Evergreen//Forever and Evergreen//One. As we begin to lap those particularly strong quarters, we expect year-over-year comparisons to become more challenging, which could moderate reported RPO growth rates even as we continue to see healthy underlying demand and strong customer engagement. Overall, we remain encouraged by the momentum across our subscription business, the strength of our customer relationships, and the long-term revenue visibility provided by our growing base of contracted commitments. Turning to our storage-as-a-service business, we continue to see exceptional momentum led by the strength of Evergreen//One. Total contract value, or TCV, sales for our storage-as-a-service portfolio, which includes Evergreen//One, grew 57% year over year to $188 million in Q3, reflecting continued customer adoption of consumption-based infrastructure solutions that offer greater flexibility, operational efficiency, and cost predictability. Importantly, our storage-as-a-service business continues to gain scale, with TCV accelerating towards an annualized run rate exceeding $1 billion in fiscal year '27, underscoring the strength of customer demand and our confidence in the long-term growth opportunity. Turning to gross margins, total gross margin in Q3 was 69.2%. Product gross margin was 67.3%, an increase of 110 basis points sequentially. As anticipated, revenue contributions from our hyperscale solutions business increased during the quarter. With gross margins ranging from 75% to 85%, the growing contribution from hyperscale deployments provided an incremental benefit to overall product gross margin as volumes began to ramp in Q3. We continue to take a deliberate and balanced approach to pricing and profitability. Beginning in Q4, we reduced pricing on average across most of our product models, taking advantage of the benefits of value engineering cost reductions and improved data reductions initiated earlier this year. These efficiencies provide us with greater flexibility to respond to evolving market conditions while continuing to deliver compelling value to our customers. As a reminder, our objective is not to maximize gross margins in the near term, but to leverage our competitive advantages to drive sustainable revenue growth and capture additional market share. We believe this approach positions us to strengthen customer relationships, accelerate competitive displacements, and expand our presence in the data center. Accordingly, we continue to manage product gross margins, excluding the contribution from hyperscale solutions, towards the lower end of our long-term 65% to 70% range, while elevated semiconductor costs persist, balancing competitive pricing with disciplined profitability. Turning to subscription services, gross margin was 72.6%, a sequential decline of 230 basis points, primarily reflecting higher bonus accruals and costs of spares. We will continue to closely monitor component costs and market conditions, adjusting our approach as appropriate to support competitive pricing and sustainable margins. Overall, we believe this balanced strategy is delivering results, as evidenced by our strong revenue growth and operating leverage, with operating profit continuing to grow significantly faster than revenue. Our operating profit of $345 million grew 76% year over year, resulting in a record operating margin of 23.6%. This performance reflects the significant operating leverage in our business model, driven by strong revenue growth, disciplined expense management, and the benefits of our pricing strategy. Importantly, this operating leverage is intentional and reflects our continuous focus on scaling the business efficiently, with total operating expenses now representing less than 50% of revenue. We believe these results demonstrate the progress we are making towards the long-term financial objectives outlined at our recent Financial Analyst Day, including operating margins exceeding 25% and a Rule of 40 score above 60 on an annualized basis. As a reminder, we define Rule of 40 as revenue growth plus non-GAAP operating margin. With respect to our geographic mix of revenues, US revenue was $972 million, growing 42%, and international revenue was $488 million, growing 73% year over year. International revenue represented 33% of total revenue in Q3. Moving on to our balance sheets, our liquidity remains robust with over $1.1 billion in cash and investments at the end of the quarter. Cash flow from operations was $443 million in the quarter. Capital expenditures were $178 million, or approximately 12% of revenue, reflecting continued investment to support the strong growth of Evergreen//One, as well as higher component prices. While these elevated costs are increasing the dollars required to support our growing subscription business, our underlying capital efficiency remains consistent. Free cash flow performance was strong as we generated $265 million of free cash flow, resulting in a free cash flow margin of 18.1%. In Q3, we repurchased 542,000 shares, returning approximately $67 million to shareholders. We also paid $101 million in withholding taxes on employee awards, offsetting dilution of approximately 1 million shares. We currently have about $109 million remaining under our existing $400 million repurchase authorization announced in Q4 of fiscal year 26. Finally, our headcount increased sequentially by 269 employees in Q3, bringing our total headcount to approximately 7,200 employees. Now turning to guidance. As I previously mentioned, our outstanding Q3 performance, strong pipeline visibility, and continued momentum across both our core business and emerging growth opportunities give us the confidence to raise our full-year revenue guidance and to reiterate our fiscal year 28 preliminary outlook. We remain encouraged by the breadth of customer demand, the accelerating contribution from hyperscale solutions, and the continued strength of Evergreen//One as we enter the final quarter of the fiscal year. For Q4, we anticipate revenue to be in the range of $1.505 billion to $1.515 billion, representing approximately a 43% year-over-year increase at the midpoint. We expect operating profit to be in the range of $350 million to $360 million, representing approximately a 57% year-over-year increase at the midpoint. For fiscal year 27, we now anticipate revenue to be in the range of $5.2 billion to $5.21 billion, representing at the midpoint an increase of almost $160 million relative to prior fiscal year 27 guidance. In growth terms, we expect revenue growth year-on-year to be at 42% at the midpoint. This is an increase of 4 points in the growth rate from prior guidance. We expect operating profit to be in the range of $1.08 to $1.09 billion, representing approximately at the midpoint an increase of $138 million relative to prior fiscal year 27 guidance. In growth terms, we expect operating profit growth year on year to be at 72% at the midpoint. This is an increase of 22 points in growth rate from prior guidance, and this implies a Rule of 40 score well above 70, the top end of our long-term financial profile on an annual basis. From a free cash flow perspective, we continue to expect annual free cash flow to range between $600 and $800 million. In closing, I would like to reiterate that Everpure is extremely well-positioned to capture substantial growth in a Data Primacy age. With a well-diversified business model and energy-efficient solutions catering to different business segments, encompassing commercial, enterprise, and hyperscale customers, and supporting a multitude of workloads, some of which are AI-related. This is why Everpure's financial profile is so unique. With that, I'll now turn the call back to Paul for Q&A.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Paul Ziots",
+   "title": "Vice President of Investor Relations",
+   "content": "Thanks, Tarek. Before we begin the Q&A session, I'll ask you to please limit yourselves to one question consisting of one part, so we can get to as many people as possible. If you have additional questions, we kindly ask that you please rejoin the queue, and we'll be happy to take those additional questions as time allows. Operator, let's get started.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Thank you. If you would like to ask a question, please press star followed by the number 1 on your telephone keypad. If for any reason you would like to remove that question, please press star followed by 1 again. To ask a question again, please press star 1. As a reminder, if you are using a speakerphone, please remember to pick up your handset before asking your question. Please limit yourself to one question. We will pause here briefly as questions are registered. Your first question comes from the line of Amit Daryanani from Evercore ISI. Your line is open. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Amit Daryanani",
+   "title": "Analyst",
+   "content": "Yep, thanks a lot, and congrats on some really impressive numbers here. Charlie, Q3 growth at 51% clearly very, very impressive, and you folks will do well over 40% growth, I think, for this year and next year right now. Can you just talk about where are you seeing the biggest change in customer buying behavior? Is it the larger enterprise-wide commitments, or is it faster competitive displacements of these AI projects that are moving to production quicker? We'd love to just understand how much of the core growth acceleration will also remain at constant pricing. So anything that helps us appreciate the vectors for growth and durability would be really helpful. Thanks.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Charlie Giancarlo",
+   "title": "CEO",
+   "content": "Absolutely. Hi, Amit, thank you so much for the question. So, at 51% top line but comprised of 77% product growth and 57% Evergreen//One growth, I think you can see we're picking up market share. So that's a very big part of the overall performance of the company. I would say in terms of changes in customer buying criteria, I'd first point to the fact that we are, as we've been saying all along, seeing increases in what we would call franchise deals, where customers are standardizing more and more on Pure for all of their different workloads. Yet again, the number of large customers transacting in the quarter is very high, so that's good. At another level, though, yes, there is a change, I would say, in the areas of focus for customers. They're now buying in the areas of critical importance, where they absolutely have to buy, and we're seeing a shift towards higher performance, higher scale, lower latency workloads. So that has been a shift, and I think it reflects the fact that for many customers, their budgets have been spent through the year. They're really just focusing on those things that are of critical importance at this point. Thank you, Amit. Next question, please.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Howard Ma from Guggenheim. Your line is open. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Howard Ma",
+   "title": "Analyst",
+   "content": "Great. Thank you. Good afternoon, and outstanding performance and financial discipline. My question is, Everpure seems to be in a unique position in your ability to keep core pricing unchanged in the quarter. I'm wondering, did this result in an improvement in year-over-year unit growth and capacity relative to last quarter? And the price reduction in Q4, just to be clear, is that on a per-unit list price basis or is that on an imputed ASP per bit basis?",
+   "sentiment": "0.4"
+  },
+  {
+   "speaker": "Charlie Giancarlo",
+   "title": "CEO",
+   "content": "Yeah. Thanks for the question, Howard. One of the things we implemented at the beginning of this year was standardization in our discount policy. So a change now in list prices will flow directly to the street. That would also mean a change in expected ASPs as we go forward. I think, look, there's no question that price and volume are connected, standard supply-demand economics. And right at the beginning of the year, as we started to see core pricing\u2014that is, semiconductor pricing\u2014go up, we implemented value engineering activities to reduce the overall cost of our products. And those are now coming into our ability to be able to produce that for the customer. And we're able to extend that then. As you know, we're operating at the lower end of our 65% to 70% range. That's a very disciplined approach, and we want to continue to use our skills to be able to pick up market share in the business. So that has allowed us to lower, on average\u2014I want to be clear, it's on average\u2014our overall pricing into the market. That's been communicated to our resellers and increasingly to our customers now, as we speak. So, yeah, we're going to continue those value engineering exercises, and those, of course, will continue to aid us even as we all believe over time semiconductor prices come down. So, a positive thing for ourselves and for our customers.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Paul Ziots",
+   "title": "Vice President of Investor Relations",
+   "content": "Thank you, Howard. Next question, please.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Wamsi Mohan from Bank of America. Please proceed with your question.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Wamsi Mohan",
+   "title": "Analyst",
+   "content": "Yes, thank you so much, and nice results here. Charlie, there's obviously a lot of concern around macro and the rate of build-out of data centers. And I think you said you're going to pick up share in hyperscale solutions regardless. I was wondering if you can share some more color on why you feel that you will be decoupled from any potential data center delays, and what you're seeing in your backlog and pipeline, maybe that's giving you the confidence. And I'm just also curious about your comment about hyperscale, NeoClouds, and enterprise, where data is getting hotter. Can you help us think through what you are seeing that is driving that conclusion? Thank you so much.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Charlie Giancarlo",
+   "title": "CEO",
+   "content": "Sure thing. On the first part of it, remember, really the thing that insulates us is we have such a small share going into the hyperscale market. And we have a superior solution. It's superior in cost, it's superior in cost of operation, it's superior in performance. And so even in a down market, they're going to spend a lot more than our current share amounts to, and we'll just take share from other solutions because we have the superior product. Not only that, as prices come down, again, our ability to be able to begin to substitute for hard disk will start all over again, and that opens up even more opportunity. So we're insulated, regardless of whether prices go up, in which case we're more competitive against SSDs, or go down, in which case we're more competitive against both SSDs and hard disk. In terms of the\u2014we're seeing the buying patterns trend towards higher-performance products. I had mentioned that in Howard's question. Or, sorry, in Amit's question. Higher performance means hotter. Our team calls it hotter data, and what they mean by that is more performance out of the system, which is one of two things: either faster delivery of data or lower-latency access to that data, or both together. That's what we mean by hotter. And hotter workloads generally mean higher-performance systems, which means higher ASPs.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Paul Ziots",
+   "title": "Vice President of Investor Relations",
+   "content": "Thank you, Wamsi. Next question, please.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of James Fish from Piper Sandler. Your line is open. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "James Fish",
+   "title": "Analyst",
+   "content": "Hey, guys. Just with limited supply still but pipeline increasing, how are you prioritizing customers? And understanding that you're seeing some peak in component costs, why look to lower pricing this early on? Is it becoming more competitive or just trying to be more at parity given you guys have historically been a premium-priced product? And kudos for being able to lower pricing using software.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Charlie Giancarlo",
+   "title": "CEO",
+   "content": "Yeah, you bring up a very interesting thought there, which is, how can you lower pricing with limited supply? I would say that in general our supply chain now, whereas earlier in the year we were very concerned about allocations and availability of supply to be able to ship, we still are seeing higher pricing, but we are less concerned at this point in time with ability to ship based on allocations. Now, who knows if that rears its ugly head in the future, but at the moment, we're feeling more comfortable with our ability to supply. So that also allows us then to look to expand volumes. And again, we view this as a market share game. We're well within our long-term range of 65% to 70% gross margin on the core infrastructure side. And finally, this is not just something we say for good marketing. These prices are very high for our customers. Our customers have had a challenging time with all of their supply at these\u2014 we're not talking about 20% higher. We're talking in many cases across the industry, not just our industry, but compute and everything else, over 100% higher. And we're in the game with them. We want to make sure they understand that we're doing our share to help them through these difficult times.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Paul Ziots",
+   "title": "Vice President of Investor Relations",
+   "content": "Thank you, Fish. Next question, please.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Simon Leopold from Raymond James. Your line is open. Please go ahead. A kind reminder to unmute yourself locally on your device if you are. I will proceed to the next question. Please rejoin the queue by selecting star followed by the number 1 on your telephone keypad. Your next question comes from the line of Krish Sankar from TD Cowen. Your line is open. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Eddie (for Krish Sankar)",
+   "title": "Analyst",
+   "content": "Hey, hey, guys, this is Eddie for Krish. Congrats on strong results. You raised fiscal '27 revenues by $160 million, but kept the fiscal '28 outlook unchanged, and now the growth rate is like 4 percentage points lower. I'm wondering if you can give us some color on where that $160 million came from. Is it some pull-ins from fiscal '28? Or are you including some low revenue growth-rate assumptions because of a price decrease you guys announced? I'm just wondering why keep fiscal '28 unchanged at a time when you're increasing fiscal '27. Thank you.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Charlie Giancarlo",
+   "title": "CEO",
+   "content": "Eddie, we anticipated this question, so you win the big bingo category here. The reason we kept FY28 the same is because we're not guiding on fiscal '28, and we're not guiding at this time. So you're correct that an overperformance in Q3 would normally mean\u2014but we don't guide on next year's. We gave a look into it. It wasn't a guide. It was flavor. And I would say that our confidence in our growth for next year is just as high as it ever was, and this quarter doesn't change that. But we're not guiding on next year, so no one should take anything away from the fact that we did not raise a non-guide for FY28. Just to make it clear. Did I make that clear enough, Tarek?",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Tarek Robbiati",
+   "title": "CFO",
+   "content": "Yeah. No, absolutely. You couldn't have said it any better.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Charlie Giancarlo",
+   "title": "CEO",
+   "content": "Thank you, Eddie. Next question, please.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "The next question comes from the line of Simon Leopold from Raymond James. Your line is open. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Simon Leopold",
+   "title": "Analyst",
+   "content": "Yes. Do you hear me, guys? Testing. Hello?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Tarek Robbiati",
+   "title": "CFO",
+   "content": "Yes, I can.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Charlie Giancarlo",
+   "title": "CEO",
+   "content": "Yes, we got you. Do\u2014",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Simon Leopold",
+   "title": "Analyst",
+   "content": "\u2014you hear me? Yay. I promise I wasn't muted. Now, appreciate you taking the question. I wanted to ask about the trajectory of the royalty business in sort of two parts: did it surprise you on the upside this quarter? And then if you could update us on how your second hyperscaler is coming along, timing of that revenue as well as the sales funnel to land new deals. Thank you.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Charlie Giancarlo",
+   "title": "CEO",
+   "content": "Yeah, no. I would say, because, look, the revenue is never quite exact, but it's exactly what we expected for the quarter. So we get pretty long-term agreements. Well, first of all, we have long-term agreements, but we also have the plan for the quarter well in advance, and we pretty much ship to that amount. There's a slight timing difference, but for the most part it's exactly what we expected. And I don't expect to be surprised one quarter ahead in any quarter. That would, in fact, be a surprise. In terms of the second hyperscaler, we do expect to ship next year, probably beginning towards the middle of the year, but I don't have an exact quarter for that yet.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Tarek Robbiati",
+   "title": "CFO",
+   "content": "And Simon, on the second hyperscaler, when we announced it, we said that any contribution this fiscal year would be de minimis, so\u2014",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Charlie Giancarlo",
+   "title": "CEO",
+   "content": "Yeah, there are contributions from testing and other things, but it's very small. Thank you, Simon. Next question, please.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "The next question comes from the line of Erik Woodring from Morgan Stanley. Your line is open. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Erik Woodring",
+   "title": "Analyst",
+   "content": "Great. Thank you very much for taking my question, guys. Congrats on the nice quarter. Charlie, we are seeing a little bit of weakness in NAND spot prices, and it's primarily coming from consumer markets. But if we were to say NAND pricing moved lower at some point in the not-so-distant future, what gives you comfort that customers would buy more exabytes versus the risk of customers cutting budgets like we saw back in 2019? And just since you've already cut product prices, in this scenario, would lower NAND costs flow through to better product gross margins, or would you try to lower prices just to remain competitively priced given you've done this value engineering work that you outlined on the call? Thank you so much.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Charlie Giancarlo",
+   "title": "CEO",
+   "content": "You bet. Well, this is a little bit of a theoretical discussion, but let's go down that path. Look, we live in a supply-demand environment, and as prices come down, volumes go up. And we've seen that, and we showed that. We showed evidence of that at our Analyst Day last couple months ago. And so, basically, 10 years or more of history of living in a variable cost market and its effect on customer demand is very clear. So, yeah, when pricing comes down, what's going on now\u2014we all recognize the fact that higher prices have caused customers to only purchase what they actually need. Well, data continues to grow regardless, which means that the average amount of capacity that customers have spare is going down. And so demand is building up waiting for prices to come down, and when prices come down, demand will go up. Now, that being said, it will still present a challenge for sure. The real question is: When do prices actually start to return to 2024 levels? If prices come down slowly, I expect to see demand come up along with that. If prices suddenly drop, we're going to have a different several quarters, and that remains to be seen. Thank you, Erik. Next question, please.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Param Singh from Oppenheimer. Your line is open. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Paramveer Singh",
+   "title": "Analyst",
+   "content": "Yeah, hi. Thanks for taking my question. Maybe I want to dive a little bit more into the data management layer. So firstly, how early are we in the adoption, and what are some of the critical components from a comprehensive data management layer that our customers feel you still need to improve either organically or inorganically? Thanks.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Charlie Giancarlo",
+   "title": "CEO",
+   "content": "Yeah, no, data management is becoming increasingly important. The conversations with chief data officer organizations are becoming very rich, and they're concerned about it for several reasons. One is security. And I think we're seeing increased concerns around security of critical infrastructure. Being able to recover from major critical infrastructure outages, from a minimum viable enterprise standpoint, is starting to become uppermost in the minds of many customers now. So you have the security arrangements. And by the way, having known-good copies, immutable copies of fundamental data, and of the applications that that data runs on, is of critical importance, and we play a major role there. Secondly, corporations are finding that to be able to use AI better, it is both more accurate and less expensive if they have their data house in order. Or put on the flip side, if their data house is not in order, meaning if they don't understand where their critical sources of truth are, or if they don't have them established, this is causing them to not be able to take advantage as much of AI and causing them higher overall costs in their IT budgets. So these conversations about how to improve their data hygiene are becoming a very strong indicator of customer interest in our data management solutions.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Tarek Robbiati",
+   "title": "CFO",
+   "content": "Thank you, Param.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Charlie Giancarlo",
+   "title": "CEO",
+   "content": "Rob, yep. No, let me just see if Rob had anything to add.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Tarek Robbiati",
+   "title": "CFO",
+   "content": "Oh, Rob?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Robert Lee",
+   "title": "Chief Technology and Growth Officer",
+   "content": "No, I think you summarized it well, and Param, I would just say that we're early on in this journey. As Charlie mentioned, the two biggest themes that we see from the install base in terms of interest, early interest, are around governance, data security, and this concept of AI readiness. And that's where 1touch, which is now rebranded Everpure Data Intelligence, really brings together a couple of the critical capabilities that enterprises need to get started, which frankly starts with just figuring out where data sits, right? So data discovery, helping an enterprise figure out where their various silos of data sit, what's in them, better understanding the nature of the data, so it can be understood and connected to the proper governance and security policies. And then, as Charlie mentioned, connected in more efficient ways into AI and agentic systems.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Tarek Robbiati",
+   "title": "CFO",
+   "content": "Okay. Thank you, Param. Next question, please.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Joseph Cardoso from J.P. Morgan. Your line is open. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joseph Cardoso",
+   "title": "Analyst",
+   "content": "Hi. Thanks for the questions, and also we'll echo the congrats here. Maybe just wanted to touch on the product gross margins. Maybe it's a two-parter, sorry. But how much of the sequential improvement in product gross margins came from hyperscaler mix versus improvements in the core? And then given the Q4 price cuts, how should we think about the core and aggregate product gross margins into Q4 and into '27? I guess the crux of the question here is just, is there further downside on the core within that range you kind of have been highlighting now? And then from an aggregate perspective, should we think about product gross margins as being a floor in Q3 and improvement there as hyperscale mix is up?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Tarek Robbiati",
+   "title": "CFO",
+   "content": "All right. Well, thank you for the question. Undoubtedly, some of the uplift in product gross margin sequentially between Q2 '27 and Q3 '27 was due to the contribution of new revenue, including hyperscalers. But we won't disclose the quantum of the improvement because, as we said during our analyst meeting in September, we will report at the end of each fiscal year, including fiscal year '27, the contribution of new revenue to total revenues, and we intend to stick to that plan. Now, in terms of pricing, we feel very good about the value engineering benefits that we get in reducing our cost of revenue underpinning product revenue. And that is why we were able to reduce prices on average across the portfolio. So you can expect moving forward that we stick to our long-term guidance range of 65% to 70% for product revenue gross margin, excluding contribution from new revenue, and we intend to drive that moving forward. I wouldn't venture to say that Q3 is a trough. It's probably too early to say so, as there's still movement in underlying commodity costs, but we feel very comfortable with where we are today on product gross margins overall. Thank you, Joe. Next question, please.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Matt Calitri from Needham. Your line is open. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Matthew Calitri",
+   "title": "Analyst",
+   "content": "Hey, guys. This is Matt Calitri over at Needham. Thank you for taking our question. You mentioned the continued strength you're seeing with Evergreen, particularly as companies are battling some of these higher component prices that we spoke about, and great to see the continued double-digit growth. I think you said that's 9 straight quarters. But that storage-as-a-service TCV number did come down quite a bit sequentially. Is there anything we should be thinking about, like puts and takes around the Q3 or the Q2 number that led to that sequential drop?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Tarek Robbiati",
+   "title": "CFO",
+   "content": "I'm very pleased with the performance of our Evergreen//One business. It's well on track to achieve an annualized run rate of TCV at the $1 billion mark. I want to also point you to what's going on in our cash flow statement, and it would be worth taking a minute to look at that together. If you look at our cash flow from operations, it's been probably the most solid performance ever for the company, where we delivered $443 million of operating cash flow. But when you look at the CapEx, the CapEx has increased quite substantially to about $178 million, and that is entirely Evergreen//One. Or the vast majority of it, I should say, is Evergreen//One. And so Evergreen//One is there to achieve its goal of the $1 billion TCV. We're very pleased with this performance, and we continue to see strength in RPO. I want to remind you all that our RPO has grown 44%, well north of $4.2 billion, and also our ARR continued to grow very solidly at 20%, north of $2.2 billion. So all good there.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Charlie Giancarlo",
+   "title": "CEO",
+   "content": "Thank you, Matt. Next question, please.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your next question comes from the line of Asiya Merchant from Citi. Your line is open. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Asiya Merchant",
+   "title": "Analyst",
+   "content": "Great. Thanks for taking my question. Charlie, in your prepared comments, you talked about an upturn of GPUs being deployed on-prem at the enterprise. Just how should we think about that? When you guys had your analyst day, you talked about growth rates. I know you're sort of talking about reiterating that, but when we think about your TAM that you guys gave at the analyst day across your different subsectors, how should we think about that upturn in GPUs affecting the growth rates that you guys had talked about in terms of your serviceable addressable market? Thank you.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Charlie Giancarlo",
+   "title": "CEO",
+   "content": "Yeah. Thanks for the question, Asiya. So what we're seeing\u2014obviously, we were partway into the quarter. Some of these observations we had going into the analyst day, so I would say it's consistent with our comments on analyst day. But that being said, let me explain it a bit more. What we're seeing, especially since the beginning of this year, was that the open-weight models in particular, but frankly all the models, dramatically improved in terms of their results in a number of different areas, but especially in the area of software coding. And based on that, what we've started to see is\u2014and I'm not speaking about the companies that have always been doing high-performance computing, that is, they've been buying GPU-based systems for years. I'm talking about standard enterprises, regular finance organizations. So again, outside of the high-speed trading environments, regular insurance companies, et cetera, a wide variety of organizations that are starting to buy these AI factories for the purpose of running their own open-weight models. Why are they doing that? Because, two reasons. One is they're starting to see that these open-weight models are actually able to provide good results, and they're doing so at a fraction of the cost of using the cloud for these workloads. And so now the ROI\u2014the world's been waiting for this\u2014the ROI for companies to buy their own GPU environments and run their own models is starting to come to the forefront. And when standard companies that have not been doing high-performance computing are looking for infrastructure to build out around that, we're a natural go-to partner because of our reliability, the ease of use, the very standardized and consistent performance that we bring. And we're seeing a lot of success in this area. It's really just getting started, but I expect this to grow substantially over the next year.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Robert Lee",
+   "title": "Chief Technology and Growth Officer",
+   "content": "And Asiya, this is Rob. If I could just add to that. The effect that Charlie was talking about in the prepared remarks of greater GPU deployment, I think, is just one of many that we did contemplate in the CAGR expectations that we laid out at the financial analyst day, specific to expectations of the core market and the core AI market, and how we see that growing for the next several years. At the end of the day, if you step back from it, whether it's enterprises deploying open-weight models on their own or just simply having greater access to AI-driven technologies, as Charlie said in the prepared remarks today, we see data getting hotter. We see that as a secular trend. And that alone is going to drive a greater value to the data and market growth. And that data getting hotter, those higher-performance demands could come in several forms. Charlie outlined one specific to deployment of open-weight models. If I simplify it, just think of it this way. If an application or an agent can now make use effectively of twice as much data to make a better decision, enterprises are going to do that thing. And if that agent now needs twice as much data as it did before, on aggregate, in whole, that system now has twice the performance demand. And so, as you can see, the performance demands of these systems, we expect to continue to increase. And as Charlie mentioned, we believe we're ideally positioned to go meet that need.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Paul Ziots",
+   "title": "Vice President of Investor Relations",
+   "content": "Thank you, Asiya. We have time for one more question, so the next question will be the last question.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Your final question comes from the line of David Vogt from UBS. Your line is open. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "David Vogt",
+   "title": "Analyst",
+   "content": "Great. Thanks, guys, for squeezing me in at the end. Maybe Charlie and Tarek, can you help us understand the pricing strategy in a little more detail? I know you talked about it in some detail, but I think you said pricing was flat-ish or basically the same pricing in Q2 versus Q3. What informed your view in terms of how to think about Q4 pricing? Was it just the value engineering that you'd been working on all year? Was it a combination of the NAND pricing softness that we're starting to see in the marketplace? Is it customer feedback or receptivity to the higher price points leading to a little bit of demand elasticity? Just want to get a more holistic view of how you thought about what the pricing strategy should look like going forward against what has been effectively decade-high prices for terabytes going forward.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Charlie Giancarlo",
+   "title": "CEO",
+   "content": "Yeah. So, thanks for the question, David. First of all, yeah, we're pricing\u2014I want to be very clear\u2014we are pricing to be competitive. So we do a deep analysis on each and every product, all of our competitors, win-loss races, et cetera, to come up with pricing. And we now review pricing on a monthly basis. So we price to be competitive. But then, of course, we're in business. We have an overall target\u2014for gross margin, we don't really have a target for gross margin, but we want to stay in the 65% to 70% range. Our pricing has some effect on that. Right now, to the extent that we are capable, we are focused on staying at the lower end of that range. Now, typically, when prices go down, we can easily get to the higher end of the range. Right now, because costs are high and we want to share that with our customers, we're operating at the low end of the range. So that's a general view of the way we think about pricing. Of course, if we could be more competitive by having, for the same set of capability, a lower-cost product, which can either, in your choice, mean higher margin or better competitiveness and therefore higher volume, we're going to do that. And so when we saw component prices go up at the beginning of the year, we immediately engaged in what's called value engineering. Simply put, focusing a lot of our engineering organization on looking to see what they could do to lower the component count, the amount of memory, the amount of capacity that a system requires, and the amount of compute that a system requires to provide the same performance level, which we did. We were able to, on a large fraction of our products, put changes in place to lower their costs, and that allows us to be more competitive in the market. And therefore, we reduce prices again to maintain that lower end of the 65% to 70% gross margin and to extend lower prices to our customers. Hope that helps.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Paul Ziots",
+   "title": "Vice President of Investor Relations",
+   "content": "Thank you, David. Before we conclude, I think Charlie has a final comment.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Charlie Giancarlo",
+   "title": "CEO",
+   "content": "Yeah. Thank you, Paul. I do want to thank our customers, our employees, partners, investors, and suppliers. Our continued success is made possible by your trust and commitment to us. I would also like to wish everyone on the call who celebrates a holiday, this holiday, a wonderful Thanksgiving. Thank you very much.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "That concludes the Everpure third quarter fiscal 2027 financial results conference call. Thank you for your participation. You may now disconnect.",
+   "sentiment": "0.0"
+  }
+ ]
+}

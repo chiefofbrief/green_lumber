@@ -1,0 +1,558 @@
+{
+ "symbol": "JCI",
+ "quarter": "2026Q4",
+ "transcript": [
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Hello, everyone, and welcome to the Johnson Controls Q4 2026 Earnings Conference Call. My name is Ryan, and I will be coordinating the call today. If you would like to ask a question at the end of the presentation, please use the following method based on how you are joining us today. If you are attending via the webinar, please click the Raise Hand icon at the bottom of your screen to be added to the question queue. If you are dialing in by phone, please press star, followed by five, on your telephone keypad. I will now hand the call over to Eric Swanson, VP, Investor Relations, to begin. Eric, please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Eric Swanson",
+   "title": "VP, Investor Relations",
+   "content": "Good morning, and thank you for joining Johnson Controls Fiscal Fourth Quarter 2026 Earnings Conference Call. Joining me on the call today are Johnson Controls Chief Executive Officer, Joakim Weidemanis, and Marc Vandiepenbeeck, our Chief Financial Officer. As a reminder, today's discussion will include forward-looking statements that are subject to risks and uncertainties that could cause actual results to differ materially. Please refer to our SEC filings for additional information. We will also reference non-GAAP measures. Reconciliations are included in our earnings release and presentation appendix available on our investor relations website. I will now turn the call over to Joakim.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "Thanks, Eric, and good morning, everyone. This is Eric's first earnings call since joining our investor relations team last month, and we're excited to have him on board. I want to start by recognizing Johnson Controls colleagues around the world. Over the last 18 months, we've made significant progress toward becoming a more focused thermal technology company, growing at a faster rate with more investment capacity and higher profitability. At the end of the day, it's our people who bring those strategies to life, combining our technology and deep field and manufacturing expertise to deliver for customers. Their commitment to customers and disciplined execution is reflected in the consistency of our performance. Fiscal 2026 was an important proof point for the framework we introduced at our Going to Gemba Day in June. Our differentiated technological capabilities, unmatched field presence, global manufacturing strength, and proprietary business system are helping us move with speed, win with customers, and strengthen performance. For the full year, we exceeded both our initial fiscal 2026 guidance and the raised outlook we provided during the year. Organic revenue increased more than 8%, adjusted EPS increased 37%, and adjusted free cash flow conversion was 103%. We enter fiscal 2027 with momentum and confidence in our ability to continue creating value for customers and shareholders. That confidence is grounded in a business model built around three reinforcing elements. Our strategic pillars focus resources on the most attractive opportunities, including AI and data centers, mission-critical environments, and decarbonization. Our proprietary business system empowers frontline teams, accelerates problem-solving, and drives continuous improvement everywhere in our company. Our economic engine converts those advantages into differentiated customer value, innovation, manufacturing scale, and frontline productivity. The result is a powerful value creation engine that helps our colleagues win and deliver for our customers and grow profitably and compound value over time. These capabilities are increasingly relevant as our priority customers are investing in some of the world's most demanding operating environments to deliver the outcomes they aspire to. This is especially evident across AI and data centers, advanced manufacturing, and biopharma. As customers scale capacity in these verticals, the environments supporting their operations are more heat- and energy-intensive, need to be controlled within tighter tolerances, and are less tolerant of disruption. Our portfolio brings together integrated thermal management and controls with liquid cooling technologies, including cooling distribution units and cold plates for data centers. We combine subsystem technology developed in-house with the ability to design, deliver, and service the broader architecture across the thermal chain, including controls. As data center architectures continue to evolve, we see additional opportunity in modular data centers. We believe our differentiated capabilities position us well in this emerging segment, and we are investing to win and building a stronger partner ecosystem. Our collaboration with Armada is one example. As announced at the NVIDIA GTC in Berlin, together, we plan to build 500 MW of distributed edge compute capacity in 2027, bringing together our thermal management technology, engineering capabilities, and global manufacturing scale to bring capacity online faster. Our advantage comes from bringing together five areas of expertise: a focused portfolio oriented toward high-growth, mission-critical verticals; proprietary technologies built over the last 150 years; an unmatched global field presence of approximately 50,000 sales solution architects and highly skilled technicians; an emerging manufacturing advantage focused on quality, capacity, and delivery; and our proprietary business system. These five areas of expertise allow us to solve complex customer challenges with greater speed, create differentiated value, and support sustained profitable growth. We are a global thermal technology leader that is built for this time. With that context, Marc will take you through the financial results in more detail.",
+   "sentiment": "0.9"
+  },
+  {
+   "speaker": "Marc Vandiepenbeeck",
+   "title": "CFO",
+   "content": "Thanks, Joakim, and good morning, everyone. We finished the year with strong fourth quarter results. Organic revenue increased 12%, led by strong double-digit growth in Americas and APAC. Systems grew 13%, reflecting continued strength in data centers, while service continues to deliver with a solid 8% growth. That top-line growth, combined with continued productivity, contributed to margin expansion across all three regions. Americas adjusted segment EBITDA margin expanded 210 basis points to 22%. EMEA expanded 80 basis points to 16.4%, and APAC expanded 110 basis points to 19%. Strong operating performance, combined with lower corporate expense, drove significant adjusted EBIT margin expansion of 300 basis points to 18%, aligning our operating leverage well within range despite much higher growth. Adjusted EPS increased 32% to $1.66. The demand environment also accelerated as we exited the year. Orders increased 44%, driven by continued data center demand, along with strong growth across other mission-critical verticals, including battery and semiconductor manufacturing, and large research universities. Backlog grew 43% to a record $23 billion, reflecting sustained demand for our differentiated technology and capabilities. Our operating performance translated to strong cash flow generation, supported by the disciplined execution and working capital focus embedded in our business system. For the full year, adjusted free cash flow was $3.2 billion, representing 103% conversion. We ended the year with $600 million of cash, while net debt declined to 1.8x, below our long-term target range. We returned $2.5 billion to shareholders through share repurchases and dividends. This performance provides capacity to invest for growth, maintain our investment-grade credit profile, and return capital to shareholders. With customer demand extending well beyond fiscal year 2027 and requirements continuing to scale, customers need a partner with the capabilities and willingness to invest alongside them. Joakim will now discuss how we are investing to meet that demand.",
+   "sentiment": "0.9"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "As Marc said, we see customer demand translating into record backlog, a strong pipeline, and increasing visibility into longer-term demand with our largest customers. We are acting decisively on that opportunity, investing ahead to expand capacity and capture a larger portion of the growth in our highest-growth markets while simplifying Johnson Controls to reduce complexity, move faster, and increase earnings power. Both are integral to our value creation plan and reflect a consistent and disciplined approach to capital allocation, investing where we see the greatest opportunities for growth while building a simpler, more productive company. We expect approximately $900 million of capital expenditures in fiscal 2027. This investment puts us in a strong position to capture a larger portion of the growth. It is anchored in the demand we see across our backlog and pipeline, as well as the longer-term requirements we are planning for with our largest customers, particularly in our highest-growth markets. This capital will strengthen our ability to win new business and capture the significant opportunity ahead. It will also expand capacity, improve lead times, delivery, and quality, and enable us to serve customers as their requirements scale. Our business system is enabling us to add that capacity more efficiently. Without the productivity and capital efficiency we are driving across the company, we estimate the capital requirement would have been more than two times higher. We are applying that same discipline to our restructuring actions, reallocating resources and capacity toward the areas where we see the strongest opportunities for growth. While our growth investment is focused on thermal technology, our restructuring actions are concentrated primarily in other parts of our portfolio outside our most technology-differentiated mission-critical verticals. There, we are optimizing our manufacturing and warehouse footprint, streamlining the functions that support those operations, and moving accountability closer to customers. We anticipate approximately $400 million of restructuring expense over fiscal 2027 and fiscal 2028 and expect approximately $600 million of gross annualized savings by fiscal 2029. These actions will position us to support the growth we see today and the opportunities ahead. Additional capacity positions us to capture increasing demand. Simplification improves speed and accountability, and productivity creates room to reinvest, expand margins, and increase earnings power. Marc will now review our fiscal 2027 guidance.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Marc Vandiepenbeeck",
+   "title": "CFO",
+   "content": "The investments and actions Joakim just outlined position Johnson Controls to accelerate growth while maintaining our margin expansion trajectory. Our fiscal year 2027 outlook reflects the strength of the demand environment, the visibility provided by our backlog, and continued improvement in execution. For the first quarter, we expect organic revenue growth of 12%\u201314%, operating leverage of 30%\u201335%, and adjusted EPS of $1.15\u2013$1.20. For the full year, we expect organic revenue growth of 11%\u201312%, ahead of the high single-digit growth in our long-term algorithm. We expect operating leverage of greater than 30% and adjusted EPS of $6.15\u2013$6.30. At the midpoint, that represents 21% EPS growth from fiscal 2026. As we meaningfully increase capital expenditure to support growth, we expect adjusted free cash flow conversion of approximately 95%. Our ability to maintain such a strong cash flow conversion while increasing investment, investing in restructuring, and increasing manufacturing capacity demonstrates the strength and quality of our earnings and disciplined capital allocation. Operator, we are now ready for questions.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "We will now begin the question and answer session. As a reminder, to ask a question, please click the Raise Hand icon at the bottom of your screen if attending via the webinar, or press star followed by five if dialing in by phone. Please also ensure your phone is unmuted locally when preparing to ask your question. We ask you to please limit yourselves to one question and one follow-up. We will wait one moment to allow the queue to form. Our first question will come from Amit Mehrotra with UBS. Your line is now unmuted.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Amit Mehrotra",
+   "title": "Analyst",
+   "content": "Thanks, operator. Good morning, everybody.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Marc Vandiepenbeeck",
+   "title": "CFO",
+   "content": "Hi, Amit.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "Good morning.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Amit Mehrotra",
+   "title": "Analyst",
+   "content": "Appreciate the question. Maybe we can start with backlog and growth, obviously both extremely strong. Maybe you can just talk about your ability to keep growing the backlog as the revenue growth picks up. Do you still expect to convert 70%\u201380% of that over the next 12 months? I noticed F&S growth perked up in the Americas, which is encouraging to see. Maybe you can just talk about the expectations there as well. Thank you.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "Good morning, Amit. We had very healthy order entry in the quarter, coming off of a prior quarter where the order entry also was very strong. Our backlog continues to grow while our ability to execute and deliver through our manufacturing operations, but also our field teams, continues to improve. Our pipelines, Amit, continue to grow. They are very healthy in multiple verticals. Of course, data centers were very strong, but we also have a number of other mission-critical verticals that continue to grow here from both a pipeline and orders point of view. We are very confident with the guide that we have given here.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Amit Mehrotra",
+   "title": "Analyst",
+   "content": "Marc, just as a follow-up on the incremental margin of 30%+, that is obviously consistent with the long-term framework. I understand that there is a need for capacity, but at Investor Day, we talked a lot about this opportunity to create synthetic capacity. Maybe you can balance those two. Is there maybe an opportunity to exceed the long-term framework in 2027, just given how early we are in the journey of the productivity initiatives?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Marc Vandiepenbeeck",
+   "title": "CFO",
+   "content": "Yeah. So, we are already exceeding the long-term algorithm on the top line, right? We guided that 30%+ incremental on a high single-digit long-term algorithm, which we are seeing at a much faster growth rate now, going into fiscal year 2027, and yet are maintaining that operating leverage well above 30%. The underlying question is how much headwind do we see as we build that capacity into the factory? There is an opportunity to accelerate growth and potentially create higher operating leverage in the back end of the year, as the ramp-up stabilizes a little bit and we get to a better run rate from the infrastructure we have built. Of course, the business system continues to drive enormous opportunities for us to create that soft or synthetic capacity within the factory, allowing us to really create more output with much, much less capital. As Joakim laid it out in his opening remarks, we think we would have probably needed about twice as much capital as we are going to need over the next year or so to be able to invest in the growth we are seeing, which continues to increase from our customers.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "The $900 million, Amit, in investment and capacity here is obviously in manufacturing, but it is also in innovation, as well as investing in digital and AI approaches to continue to drive more productivity and better execution capabilities in our field operations, as part of our proprietary business system.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Amit Mehrotra",
+   "title": "Analyst",
+   "content": "Got it. Makes sense. Thank you very much. Appreciate it.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "Thanks, Amit.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question will come from Nigel Coe with Wolfe Research. Your line is now unmuted.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Nigel Coe",
+   "title": "Analyst",
+   "content": "Oh, thanks. Good morning, everyone. Not a bad FY 2026. Congratulations on wrapping that up. I want to go back to the orders and, obviously, the standard strength in the Americas and good traction elsewhere. But just curious if there's any change in the contours of the orders. Is this still largely a chiller story, or are we starting to see a bigger mix of, I don't know, modular or CDUs? Just wondering if there is any change in the mix of orders.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "Yeah. So what we've been working on, in particular in the data center area, is to increase our TAM. As you've heard over the last couple of quarters, we've increased our offering, added CDUs, and acquired a cold plate company that we're now making good progress with several major customers. In modular data centers, that is not a new product line for us, but with a little increased focus here and a little more innovation work, you've been able to read about some of the progress that we've been making more recently. So chillers are still the largest part of our portfolio, but a good part of our growth is starting to come from these efforts that I outlined here to increase our TAM. So we're very encouraged about what we're seeing here.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Nigel Coe",
+   "title": "Analyst",
+   "content": "No question. Then just coming back to the restructuring program, it looks like it's a new program, Marc: $400 million of expense to yield $600 million of savings by FY 2029. Number one, I just want to make sure this is a new program on top of the existing program. Maybe just bring us up to speed in terms of where we are right now on the current program and the sort of savings you expect to realize on the current program.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Marc Vandiepenbeeck",
+   "title": "CFO",
+   "content": "Yeah. So if you look at the existing program, that really came from the divestiture of our residential light commercial business. A lot of that program had to do with fixing how we organize and the base cost and the support infrastructure that drives solutions and functional support for customers. We are very pleased with how that came about. So we had announced about $400 million of expense for $500 million of savings. We've spent about 85% of that $400 million. You can see as it translates into the earnings here this year, the run-rate savings is probably $100 million\u2013$150 million above that original $500 million target. The outcome, and the speed at which we generate the savings, ended up, first, being much faster on the old program, but also being much higher. As we looked at more opportunity to simplify the portfolio, we clearly saw the opportunity to simplify the part of the portfolio that is less geared toward the mission-critical and data center businesses, simplify a little bit our logistics and manufacturing footprint, which hasn't been touched as part of the original program. So that new program we expect will have maybe a little bit longer lead time than the original program, with fewer low-hanging fruits. But I think it will bear probably as good a level of return as the first program did. And we are very excited about the opportunity to further simplify our infrastructure.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question will come from Steve Tusa with Wells Fargo. Your line is now unmuted.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Steve Tusa",
+   "title": "Analyst",
+   "content": "Hi, good morning.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "Good morning, Steve.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Marc Vandiepenbeeck",
+   "title": "CFO",
+   "content": "Hey, Steve.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Steve Tusa",
+   "title": "Analyst",
+   "content": "Just on the earnings bridge for 2027. I think you break out mix and things like that. You mentioned the savings this year. Can you maybe give us a little bit of color on mix, price-cost, and then any kind of savings you have flowing through, just to help decompose the margin a little bit?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Marc Vandiepenbeeck",
+   "title": "CFO",
+   "content": "Yeah. I'll get past the divestiture item that we put on that bridge. But clearly, the year was really supported by the accelerated growth that we saw mostly in Systems, and that's our chiller output revenue that came about. Because of the efforts we made from a business system standpoint, we saw a lot of productivity. The mix uplift we saw really had to do with the different mixes of businesses that generated that incremental revenue: less of the traditional fire and security business and more of the higher-end-margin chiller business, where we differentiate more and have the ability to really deploy our technological advantage, and that created a gross margin lift. Now, transparently, service was a slight drag on that internal mix, but if you net all of that out, it's really about focusing and orienting our growth opportunity toward end markets where we can differentiate and provide solutions for customers that they're willing to pay for.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Steve Tusa",
+   "title": "Analyst",
+   "content": "Okay. And you are price-cost positive?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Marc Vandiepenbeeck",
+   "title": "CFO",
+   "content": "We are price-cost positive for the year. There was a lot of inflation on both materials and a little bit on raw materials. You can see that while we maintain price-cost positivity, the incremental price we got on top of inflation does not fully translate into the same margin rate. Said differently, we do not get exactly the 37% gross margin rate we have on our recovery on inflation, but we are absolutely price-cost positive. It is just slightly margin-dilutive for the year.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Steve Tusa",
+   "title": "Analyst",
+   "content": "Okay. Thanks a lot. Appreciate it.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question will come from Scott Davis with Melius Research. Your line is now unmuted.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Scott Davis",
+   "title": "Analyst",
+   "content": "Hey. Hey, good morning, guys. And congrats on a great year. Just quick to clarify on Steve's question: do you need more price in 2027 to be price-cost positive?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Marc Vandiepenbeeck",
+   "title": "CFO",
+   "content": "No, we are price-cost positive in 2026, and we will be price-cost positive in 2027. We don't need more relative price. My point, Scott, was if you get 100 points of price and you have a cost increase of 80, you're price-cost positive by 20, but that 20 is less than your normal 37% gross margin rate in our case. So, yes, ideally, I'd always love more price, but we want to remain competitive in the way we play in the market. So we'll continue to act as good guardians of our shareholders' money and price well above what we see in inflation. But our ability to maintain, from an inflation rate standpoint, the entirety of the gross margin rate of the enterprise at times will become challenged.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Scott Davis",
+   "title": "Analyst",
+   "content": "Okay, that's helpful. Then are you guys done with 80/20 in fire and security? I don't mean that. Well, growth reaccelerated, so have you anniversaried the tougher comps there on 80/20, or was growth itself just that much stronger?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "Well, when it comes to the business system that we have built and are deploying, that's a multi-year journey. So, to some extent, and it's the good news, you're never done, because there's always more opportunity. I think what we're seeing, to go back to the performance of some of those businesses, is that as a result of leveraging our business system, but also as a result of some organizational changes we made a couple of quarters ago, where we have decentralized decision-making and empowered frontline general managers with a broader scope of responsibility, including being able to influence the customer end to end, I think we're starting to see the early benefits of that. So, very encouraged and expect to see more here going forward.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Scott Davis",
+   "title": "Analyst",
+   "content": "Makes sense. Congrats again, guys. I will pass it on. Thank you.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Marc Vandiepenbeeck",
+   "title": "CFO",
+   "content": "Thanks, Scott.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question will come from Joe Ritchie with Goldman Sachs. Your line is now unmuted.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joe Ritchie",
+   "title": "Analyst",
+   "content": "Thank you. Good morning, guys, and I echo everybody's congratulations on a great year. The first question I have is really just around the backlog conversion. So your guidance implies, call it, roughly around $3 billion in incremental revenue in FY 2027 versus FY 2026. Obviously, backlog is up $8 billion. What I am trying to understand is: is it just the nature of the projects that you are booking and when those projects are expected to deliver? And is there potential upside to Amit's question from earlier around synthetic capacity to be able to deliver more of your backlog in FY 2027 than what is implied in your guidance?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Marc Vandiepenbeeck",
+   "title": "CFO",
+   "content": "Yeah, no, fair question, Joe. The $23 billion backlog we have now accumulated over the past year really provides us very clear visibility into the growth for 2027 and is fully embedded in how we have outlooked the 11%\u201312% organic revenue growth for the year. We still anticipate 70%\u201380% of that backlog to convert into revenue over the next 12 months. That is not something that has changed. The remainder of that balance extends beyond fiscal year 2027. The primary constraint really is not demand. Demand continues to accumulate, and the mix of projects is not materially changing. But in some cases, we see customers continue to face power and electrical infrastructure limitations. That influences their commitment on when they want to take delivery, the project timing, and simply the schedule of how that will all unfold. But we are very confident that we are going to continue to build a backlog and continue to build capacity to accelerate growth.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Joe Ritchie",
+   "title": "Analyst",
+   "content": "That is great, Marc. And then I guess just my follow-on question, maybe just on that capacity. You guys talked about this ability to create synthetic capacity. I am just curious, given the demand environment remains so strong, is there a point where this capital-efficient approach that you guys have maybe requires additional hard CapEx, or do you feel like you have good line of sight for the next couple of years?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "I think we have pretty good line of sight for the next couple of years. And I will back that up with what many of you who participated in our Going to Gemba Day in June saw, where we showed an example of how we had taken a part of a factory and quadrupled the capacity without adding headcount or capital, and had actually reduced the amount of space needed. So there are still many opportunities like that available to us. Our capacity expansion going forward is going to continue to be less capital-intensive than in the past.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question will come from Andrew Obin with Bank of America. Your line is now unmuted.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Andrew Obin",
+   "title": "Analyst",
+   "content": "Yes, good morning.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "Morning, Andrew.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Andrew Obin",
+   "title": "Analyst",
+   "content": "Good morning. How are you? Can you just talk about what's happening in the HVAC supply chain? Specifically, I'm thinking Silent-Aire. A lot of headlines, a lot of concerns. You seem to have been able to deal with it well. Where are we? What does it look like into next quarter, and what are your assumptions into next year? How are you managing it?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "Well, first of all, thanks for that question. As you also heard at the Going to Gemba Day\u2014and those materials, for those of you who weren't there, are on our website\u2014our vertical integration here is really a significant advantage in the high-demand environment that we're living in right now. You'll recall we talked about how, for chillers, for example, a chiller is really five key subsystems, and we own not just the proprietary technological know-how, but also control the COGS. We manufacture the five subsystems and are quite vertically integrated. But we're not vertically integrated on everything, so we continue to look at what would make sense economically to do more in-house to reduce the dependency on potential shortages from a variety of vendors. Included in that is also looking at potential acquisitions. I think of them more as surgical acquisitions, bolt-on acquisitions to help protect our supply chain here. But so far, our teams are executing very well. Even though there are the odd issues, which there always are in manufacturing, we're able to execute pretty well here, as you see from the results.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Andrew Obin",
+   "title": "Analyst",
+   "content": "Thank you. Then just maybe a more technical question. Given your relationship with Armada, how does the modular product flow through your P&L? How should we think about it? Because you decided on capacity additions. Do we just assume all of this revenue flows through the P&L and margin, or how should we think about modeling it? Thank you.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Marc Vandiepenbeeck",
+   "title": "CFO",
+   "content": "Yeah. The way that flows through is through our Silent-Aire business. Our relationship with Armada is that we are really the infrastructure provider of those containerized modular edge compute sovereign AI pods. As you know, we are very proud to have now been qualified for the new NVIDIA program, and we announced that plan to ramp up 500 MW with them. Armada has the entirety of the software layer and distributed application that goes through that compute, and we take care of and recognize revenue in our P&L over the next 12\u201318 months for everything that has to do with the equipment and those containerized modular data centers. We're very excited about that opportunity and the growth it represents. We think that market will continue to evolve, and it will continue to evolve positively, as some of the political environment and the uncertainty around logistics and location, and the need to accelerate the speed to compute, will continue to be critical items for our customers.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "Our TAM, our dollars per megawatt, if you will, is higher in this kind of business than in most other parts of the data center business that we're in. I'm talking about per megawatt now. You should think about those modular data centers as having pretty much everything we develop and own included in them.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question will come from Nicole DeBlase with Deutsche Bank. Your line is now unmuted.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Nicole DeBlase",
+   "title": "Analyst",
+   "content": "Yeah, thanks. Good morning, guys.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Marc Vandiepenbeeck",
+   "title": "CFO",
+   "content": "Hey, Nicole.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Nicole DeBlase",
+   "title": "Analyst",
+   "content": "Can we just talk a little bit about what you're seeing with respect to the Middle East and what you've baked in for the Middle East within the EMEA outlook for 2027?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "The Middle East was challenged in 2026. Over the last couple of quarters, it would seem like some customers have figured out how to live with the uncertainty of the environment. Therefore, we are projecting a slight improvement in what we expect from that region. Of course, there's still a lot of uncertainty around what's going to happen there. We're not back to where we were before the uncertainties.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Nicole DeBlase",
+   "title": "Analyst",
+   "content": "Okay, understood. With respect to the global intrusion announcement yesterday, is it possible to size that business in terms of the total divestitures that you guys have been considering that you've disclosed? Any update on the progress or the timeline for additional divestitures?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Marc Vandiepenbeeck",
+   "title": "CFO",
+   "content": "Yeah. First, that intrusion business, if you remember, is a residential, very light commercial type of business. As you know, those are two end markets that we've really decided were non-core for what JCI does and really not aligned with our mission-critical approach. We anticipate closing that transaction toward the end of the second quarter of 2027. That transaction will be slightly dilutive. Think about $0.15 on an annualized basis once it closes. So for the balance of fiscal year 2027, it won't be highly material as we look into it. But depending on the timing, we'll keep you posted. The annual revenue of that business is right around half a billion dollars.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "Nicole, we continue to work on our overall portfolio, and the overarching goal here is, of course, to create shareholder value. So there is more work going on, and we'll keep you posted. But meanwhile, of course, as per the other question that was asked, we're making sure that we continue to execute better across the portfolio.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question will come from Noah Kaye with Oppenheimer. Your line is now unmuted.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Noah Kaye",
+   "title": "Analyst",
+   "content": "Yeah. Thank you. Your comment earlier about the productivity of the CapEx you're adding and how it would have been twice as high were it not for the business system\u2014I wonder if we could put some additional parameters around that. Is there a way to think about the revenue capacity that this investment is bringing? Because I think it would be a good measure of your capital efficiency here, and obviously help us understand some of the longer-term growth possibilities.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Marc Vandiepenbeeck",
+   "title": "CFO",
+   "content": "The goal is to keep up with the demand as we see it coming from mission-critical verticals like data centers, meaning the goal is to keep up for a longer period of time with double-digit growth demand in terms of revenue opportunity. It doesn't mean we'll be a double-digit growth company forever, but it means that the objective of the buildup of our infrastructure in 2027 and in 2028 is to maintain that double-digit trajectory and capture as much as we can of the opportunity as we see it, and maintain that leadership position in those critical domains that JCI has been operating in.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "Keep in mind, again, the $900 million, of course, manufacturing is an important part of that, but an important part is innovation and investments as well, to accelerate the speed and rate of innovation and further our competitive advantage, capitalizing on 150 years of know-how, technological know-how that we built up. Then there's also a chunk of investment related to\u2014basically, think of it as productivity in the field\u2014that will, with AI and digital approaches and tools, enable our field teams to serve and win more customers.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Noah Kaye",
+   "title": "Analyst",
+   "content": "Thank you both. A question on some of the regional orders dynamics. I think it's striking that the Americas was so robust this quarter. But when we look at the pipelines and where we're seeing inflection in pipeline growth, one could argue that EMEA and APAC are perhaps seeing more acceleration at this point. I'm curious to know if you see that in your pipelines as well, and how you think about the implications for orders growth from here, moving into the next several quarters.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "Our pipelines continue to grow at a nice rate in all three regions. Now, having said that, some of the secular drivers around data centers and semiconductors\u2014those two verticals that really are related to the world's desire and need for more compute\u2014the drivers are much stronger in the U.S. and Asia-Pacific. By the way, in Asia-Pacific, they have strengthened in a very nice way over the last couple of quarters. Europe is simply a little bit earlier in its journey when it comes to all things compute. But we expect that to hopefully change over the next year. Beyond those verticals, there is healthy pipeline growth in, for example, biopharma, but also defense, for the obvious reasons. You can read in the paper every day what's going on in the world, right? The mix of what is happening in the pipelines is a little bit different by region here, but generally, pipelines are growing very nicely in every region.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question will come from Jeffrey Sprague with Vertical Research. Please unmute your line and ask your question.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Jeffrey Sprague",
+   "title": "Analyst",
+   "content": "Thank you. Good morning, everyone.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Marc Vandiepenbeeck",
+   "title": "CFO",
+   "content": "Hey, Jeff.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "Hey, Jeff.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Jeffrey Sprague",
+   "title": "Analyst",
+   "content": "Hey. Couldn't stay away, guys. Hope you're doing well. Just coming back to backlog and conversion. I know there's been a couple of questions on this, but the fundamental principle of the backlog you share with us, I believe, is backlog that you can deliver within the next 12 months. Obviously, what you can deliver and what the customer can accept are maybe two different things, which gets us to maybe that 70%\u201380%. But I wanted to confirm that's fundamentally correct: the backlog is technically deliverable within 12 months. If that's so, then the numbers do suggest fairly significant revenue upside relative to your guide, and it obviously is an initial guide\u2014we get that. But maybe just talk about the customer bottlenecks. Are they getting more significant? What role could you maybe play in helping untangle some of this stuff, and just any other perspective on that broader question?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Marc Vandiepenbeeck",
+   "title": "CFO",
+   "content": "Yeah. As I mentioned earlier, the primary constraint is really not demand. And yes, the definition, as you laid it out, is exactly what it is. If we unconstrained supply and demand, we could deliver the entirety of that backlog in the next 12 months. It doesn't mean that our customers will be able to. And in some cases, customers continue to face the same problem as they have historically. I wouldn't say it's happening at a faster pace. Dynamically, the market isn't changing. The location, maybe in some of those data centers, is moving a little bit around. But we don't see really a slowdown or more difficulty from a customer standpoint to accept the orders. But your point stands. If some of those constraints simplify or loosen up a little bit over the next 12 months, our ability to unfold more of the backlog quicker is absolutely an opportunity. As you said, 11%\u201312% is where we see the year coming in. Should the market evolve a little bit differently, we could potentially do better.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Jeffrey Sprague",
+   "title": "Analyst",
+   "content": "Then maybe since we're near the tail end of the call and we've covered a lot of ground, I'll just throw a modeling note at you, Marc. The movement in corporate and amortization looks a little odd, dropping down the way it did in Q4 and then back up in Q1. Can you just provide a little color on what's going on there?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Marc Vandiepenbeeck",
+   "title": "CFO",
+   "content": "Yeah. The amortization coming down was just part of the normal amortization schedule, and when you see it coming back up, it's associated with the transaction we did on Alloy, which increased the amortization expense in the quarter. As you know, new acquisitions, especially technology capability acquisitions, will sometimes come with a little bit more amortization than you normally do. But those are for good reasons, and we're really excited about the opportunity that Alloy brings in heat exchanger differentiation, as well as our entry into the cold plate market and differentiated CDU opportunities.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question will come from Varun Govindaraj with Bernstein. Your line is now unmuted.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Varun Govindaraj",
+   "title": "Analyst",
+   "content": "Morning, everyone. Thanks for the question. Every few months, there is always this scare that, hey, chillers are going away. At GTC in Berlin, NVIDIA put out another video showing that. Clearly, it is not reflected in your strong order numbers, but are you hearing anything at all from customers indicating a shift away from chillers? Just as you plan for this over the longer run, how are you thinking of managing that risk?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "Thank you for the question. I think a lot has been written on that topic by many on this call. I think there will be some situations over time where, on the margin, perhaps one or two fewer chillers will be needed. But by and large, customers are designing data centers with redundancy and designing them to operate at certain peak conditions, which, even though you would think you may be able to reduce the number of chillers, in practice, in reality, that is not how they are being designed, at least not yet with fewer chillers. Regardless of that, as I mentioned before, our strategy in the data center market is to continue to increase our TAM per megawatt, and we are doing that in a number of ways. If I talk about two approaches, and we have talked about this before, one is simply approaching our strategies to win in the overall thermal architecture of the entire data center to be able to reduce the amount of energy used for even higher capacity and more rapid-response cooling. We are doing that by adding capabilities in CDUs, cold plates, and controls, and there's more to come. We will be announcing more over the next couple of quarters. That is one way to increase the TAM and help our customers basically design and operate much more efficient data centers. The second thing, which we talked about earlier on this call, is really the modular segment that we have been in for a number of years, but that we have decided to double down on because we think the opportunity is very compelling in the near and medium term. There again, as I alluded to, our TAM per megawatt is even higher than in the larger gigawatt data centers.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Varun Govindaraj",
+   "title": "Analyst",
+   "content": "Got it. Thanks, Joakim. Then as a quick chiller-related follow-up, are you seeing anything happen in the mix between air-cooled and water-cooled units just with this whole narrative around water conservation? Whatever you can share qualitatively.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "The mix has not changed materially recently. As you know, almost all of the data centers that are being built today have closed-loop water cooling systems and consume much less than your local golf course. So I think this water consumption point is something many of our customers are addressing now with the general public through their ramping PR agencies. It's quite frankly old news and not the way data centers have been designed for a long time.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question will come from Brett Linzey with Mizuho. Your line is now unmuted.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Brett Linzey",
+   "title": "Analyst",
+   "content": "Hey, good morning, all. Hey, wanted to follow up on the pipeline, the CDU, and then the incremental business on cold plates. I guess as we look at that billion-dollar pipeline, how much of that has already converted into firm orders here? Then, thinking about as that new capacity comes online, how much is effectively spoken for versus really dependent on future order conversion?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Marc Vandiepenbeeck",
+   "title": "CFO",
+   "content": "Only a small portion of that billion-plus-dollar pipeline has converted to date. There's a lot of upside opportunity, and we continue to see that pipeline growing. We are ramping up capacity for CDUs in all three regions. That capacity is mostly spoken for as we look at it, but part of the investment we're making\u2014the $900 million of CapEx\u2014has to do with ramping up that capacity at speed to reduce our lead time and have the opportunity to accelerate the order rate for a very differentiated CDU product offering.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "In general on capacity, let me share a little bit about the types of discussions I'm having with some of our larger customers, which basically go along the following lines. Over the last year, we have staffed up with an incredibly strong manufacturing and operations team, which is why they're helping us deploy the business system to create capacity through lean manufacturing. But they're also very strong and experienced at standing up new capacity, as we continue to do and have talked about on this call. We're able to, for many of our product lines, stand up new physical plant capacity within 12 months. With lean manufacturing and the business system, we're able to create meaningful capacity within quarters in addition to what we get with the hard capacity that we create. Many of our customers take more than a year to build the data center, right? They are ordering, in some cases, up to a year ahead of when they need the actual equipment. So we're trying to create a situation here, and I think we're there, where we have flexibility to create capacity faster than the demand requires it. We're trying to create a bit of a business model change, which we believe is going to be part of many aspects of our differentiation.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Brett Linzey",
+   "title": "Analyst",
+   "content": "Yeah, appreciate that. Just a quick follow-up on service and specifically the attachment rates. Very strong growth in systems, service obviously strong, but the rate of growth is not at the same level. What really explains that, I guess? Is it duration or is there resource allocation? Maybe just talk about the uptake in your attachment rate trends.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "Well, we're in many different service businesses, right? You've got HVAC, fire, and security, and within those businesses, there are different service games, right? You can't really generalize. We've spoken in prior quarters about where the growth has been more subdued, in particular in our security part of the portfolio, the service and security portfolio, where we have done work to look at what kind of contracts we want to be involved in, the growth run rate, and the profitability of those. As we're repositioning a little bit on the security service side of the business, we're still seeing a little subdued growth there, but it's starting to pick up. As we've said in prior quarters, we still probably have another one or two quarters ahead before we're on the other side of that. The security service business is the one that has the biggest opportunity here.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question will come from Toby Okwara from Morgan Stanley. Your line is now unmuted.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Toby Okwara",
+   "title": "Analyst",
+   "content": "Hi, thank you. Congrats on the great quarter. I just wanted to follow up on some of the service questions and specifically in data centers. I guess, as the business mixes more toward data centers, does that change the service opportunity long term at all? Or how do you think about that?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "Yes, it will. The systems growth is very healthy, and the attachment rates in the data center world are higher than the fleet average. So over time, that will benefit us. We believe that our field footprint is one of the industry's largest. As we're deploying our business system, as many of you who visited us on the Going to Gemba Day could see, we're not just improving our ability to productize and sell services, but we're also improving our ability to execute on those services more productively. We believe there's both a top-line acceleration opportunity over time, but also a very nice margin opportunity here.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Toby Okwara",
+   "title": "Analyst",
+   "content": "Thank you. Following up on some of the international questions. I guess outside of the Middle East, how did the growth look in Europe there, and what would you need to see in the market to see acceleration and a catch-up to the growth that we've seen in the Americas and APAC?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "Yeah. First of all, I think it's important to understand that our business mix is quite different in Europe than in the other two regions. We're much heavier on fire and security in Europe. We're building our presence in thermal management, meaning HVAC and controls. That's where the investments are going in Europe. As you heard, the market in Europe for data centers and semiconductors is in earlier stages than it is in the U.S. and Asia-Pacific. I think that over the next few years we're going to see a significant pickup in that, and we're positioning ourselves to be ready for that.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "This concludes our Q&A session. I will now hand the call back to Joakim Weidemanis for any closing comments.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joakim Weidemanis",
+   "title": "CEO",
+   "content": "Thank you all for joining us today. We exit fiscal 2026 with great momentum, record backlog, and clear visibility into the year ahead. Our differentiated technological capabilities, our unmatched field presence, and proprietary business system position us to support customers as their requirements continue to scale and to create increasing value for our shareholders. I want to thank our more than 90,000 colleagues around the world for their commitment to our customers and for continuing to raise the standard of execution across Johnson Controls. Thank you for joining us today.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "This now concludes today's call. Thank you all for joining. You may now disconnect your lines.",
+   "sentiment": "0.0"
+  }
+ ]
+}

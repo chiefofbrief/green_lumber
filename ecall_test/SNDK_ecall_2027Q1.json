@@ -1,0 +1,480 @@
+{
+ "symbol": "SNDK",
+ "quarter": "2027Q1",
+ "transcript": [
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Good afternoon, and welcome to Sandisk's First Quarter Fiscal Year 2027 Earnings Conference Call. Please also note today's event is being recorded. At this time, I'd like to turn the floor over to Ivan Donaldson, Vice President of Investor Relations. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Ivan Donaldson",
+   "title": "Vice President of Investor Relations",
+   "content": "Before we begin, please note that today's discussion will contain forward-looking statements based on management's current assumptions and expectations, which are subject to various risks and uncertainties. These forward-looking statements include expectations for our technology and product portfolio, our business plans and performance, our capital allocation priorities, market trends and opportunities, and our financial results. We assume no obligation to update these statements. Please refer to our annual report on Form 10-K and our other filings with the SEC for more information on the risks and uncertainties that could cause actual results to differ materially from expectations. We will also make references to non-GAAP financial measures today. Reconciliations between the non-GAAP and comparable GAAP financial measures are included in the written materials posted in the Investor Relations section of our website. With that, I'll turn the call over to David.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "Thanks, Ivan. Good afternoon, and thank you for joining Sandisk's Fiscal First Quarter 2027 Earnings Call. We began fiscal year 2027 with another strong quarter, creating value for customers and shareholders and delivering results above guidance. Our strategy is working, and our execution is delivering strong results. Revenue for the quarter was $11 billion. Non-GAAP gross margin was 85.1%, and non-GAAP earnings per share was $49.51. We generated $5.7 billion of adjusted free cash flow and returned $5 billion to shareholders through share repurchases. Our confidence in the long-term trajectory of the business is grounded in three enduring strengths: technology leadership, deep customer partnerships, and disciplined financial management. These strengths are reinforced by a structural increase in NAND demand, driven particularly by AI, and by customer signals now extending beyond fiscal year 2030 through our new business models, our NBM partnerships. Together, they position us to invest with confidence in our technology road map, strengthen and expand our customer relationships, and deliver growing and durable free cash flow while returning capital to shareholders. It starts with our technology leadership. BiCS8 is the backbone of our current production portfolio and the industry benchmark for performance and density across TLC and QLC. BiCS8 introduced our CMOS Directly Bonded to Array, our CBA architecture, enabling the performance required by AI data center customers and establishing the framework for future generations. BiCS9 pairs the proven BiCS8 cell array with next-generation CMOS, significantly increasing interface performance while retaining a mature memory architecture. BiCS10 advances the full node architecture across both TLC and QLC with a 1-terabit TLC die designed for performance-intensive workloads and a 2-terabit QLC die, delivering industry-leading density and twice the read and write bandwidth of BiCS8. Together, these technologies will extend the BiCS8 foundation to meet the evolving performance and capacity requirements of next-generation infrastructure. Beyond the core road map, High Bandwidth Flash, or HBF, reached an important milestone in the fiscal first quarter with the tape-out of our first HBF memory die, with fabrication now underway. As we outlined at Investor Day, HBF is a new memory architecture for inference that targets HBM-class read bandwidth with substantially greater capacity to support larger models, longer context lengths, and growing KV caches. It is designed to complement HBM by bringing NAND-class capacity closer to the processor, and we remain on track to deliver samples of our first HBF-based products next calendar year. HBF remains a future innovation and is not included in the long-term financial model we introduced at Investor Day. As customer adoption, product requirements, and manufacturing readiness become more clearly defined, we expect to provide further perspective on the market opportunity. Customers recognize the strength of our innovation and increasingly view Sandisk as an important partner in achieving their growth objectives. Through our NBMs, we continue to evolve customer relationships into long-term partnerships grounded in innovation, collaboration, and shared commitment. Our most recent customer engagements with the world's leading AI companies indicate further upside in demand for our technology. Our market-leading technology, product portfolio, and customer partnerships are the backbone of our strong financial position, which allows us to reinvest to maintain our technology leadership and expand supply through R&D-focused CapEx. Each of these strengths is reinforced by tailwinds from AI. The need for scalable memory and storage is expanding as inference workloads grow, making NAND increasingly integral to AI infrastructure. During inference, each generated token must reference the context that precedes it, creating a growing KV cache that serves as the model's working memory. Longer prompts, more complex reasoning, multimodal inputs, and persistent user context materially increase these storage requirements. HBM and DRAM support the highest performance tier, while flash provides the capacity required to retain broader context efficiently and avoid costly recomputation. We believe this is a secular dynamic that is expanding NAND's role across the AI stack. The memory hierarchy defines the role of each NAND architecture. TLC provides the lower latency, higher write performance, and greater endurance required for active data sets, checkpointing, and latency-sensitive KV cache workloads. In our AI lab comparison we presented at Investor Day, systems utilizing SSD delivered approximately three times the token throughput while using approximately 75% less energy than comparable systems relying on volatile memory alone. QLC further increases storage density for capacity-intensive applications such as data lakes, vector databases that power AI search, and retrieval repositories. Between these layers, a growing persistent context tier establishes data to be retained and recalled rather than regenerated. As inference costs decline, we expect adoption and usage to expand, supporting our view that KV cache will represent approximately one-third of the AI data center flash market by the end of the decade and that the AI data center opportunity will approach the size of the NAND industry today. Turning to our end markets. In data center, our portfolio addresses the full range of AI infrastructure requirements, from performance-intensive enterprise SSDs to high-capacity platforms. Demand remains strong and continues to grow, and we estimate that data center has expanded from approximately 20% of industry bits early in the decade to roughly half of the industry bits today. This structural shift in customer mix is reshaping industry economics and is central to the transformation underway at Sandisk. This quarter, data center again delivered strong growth and continued to outpace the broader market as we allocated more supply to address the growing demand from this end market. Edge is a large and strategically important market for Sandisk, spanning smartphones, PCs, automotive, tablets, and an expanding range of physical AI applications. Automotive is becoming an increasingly important growth vector in our Edge business and a meaningful long-term growth opportunity. We have deepening engagements with leading customers, reinforcing our confidence that automotive can become one of the largest markets within Edge over time. Our Consumer business remains a differentiated strategic asset, combining direct brand engagement with hundreds of millions of end users and broad shelf presence across the world's leading channel partners. The consumer end market provides a durable foundation for our business, while its direct connection to the market informs product development and provides early insight into shifts in end-user demand. Taken together, these results reinforce the durability of the model we outlined at our Investor Day. We have established a strong level of profitability and cash generation, and our focus from here is consistent execution across the portfolio. With that, I'll turn the call over to Luis for a detailed update on our business and outlook.",
+   "sentiment": "0.9"
+  },
+  {
+   "speaker": "Luis Visoso",
+   "title": "CFO",
+   "content": "Thank you, David. We're executing the strategies and plans that we outlined at Investor Day, and we're delivering attractive financial results. In the first quarter, we closed two NBMs. Because both deals closed before our fourth quarter earnings call, we announced these partnerships on that call. We're in active conversations with existing NBM customers that are evaluating extending existing agreements and with new customers that are evaluating new NBMs. These long-term partnerships provide greater visibility into demand and financial performance, supporting a more durable financial model. We will remain patient and disciplined in selecting the right long-term partners as we define the optimal percentage of our bits that we allocate to NBMs, which is likely higher than our current levels. Revenue for the first quarter was $11 billion, up 23% sequentially and 378% year-over-year. This compares favorably with our guidance range of $10.3 billion to $10.8 billion. Both volume growth and higher pricing contributed to revenue growth, with approximately 60% of the increase attributable to volume growth and 40% to higher pricing. Data center revenue was $4.8 billion, up 61% sequentially, outpacing estimated market growth for the quarter. Our leading products and strong customer partnerships, including three U.S. hyperscalers, underpin our continued expansion in this fast-growing end market. Edge revenue was $5.8 billion, up 7% sequentially, reflecting resilience in premium and mainstream markets, partially offset by contraction at the lower end. Within Edge, we saw strong growth with automotive and IoT customers. Consumer revenue was $397 million, down 29% sequentially as the market adjusts to higher pricing. We remain committed to serving all three end markets with a diversified portfolio that optimizes our performance over time. Non-GAAP gross margin for the first quarter was 85.1%, up from 84.6% in the prior quarter, driven by higher volumes and pricing. This compares favorably with our guidance range of 83% to 85%. Non-GAAP operating expenses were $513 million, representing 4.7% of revenue. Non-GAAP operating margin was 80.4%, compared to 79.2% in the prior quarter. Non-GAAP EPS was $49.51, up from $39.25 in the prior quarter and $1.22 in the same quarter of the prior fiscal year. This compares favorably with our guidance range of $44 to $46. We closed the quarter with 154 million diluted shares outstanding. Key GAAP-to-non-GAAP reconciliation items include $91 million in stock-based compensation, representing 0.8% of revenue, and a $513 million gain on equity securities, primarily attributable to our investment in Nanya. During the quarter, we repurchased approximately 3.2 million shares of our common stock for $5 billion. Over the past two quarters, we have repurchased 6 million shares, representing approximately 4% of our total shares outstanding. Our repurchases reflect our conviction in the long-term value of the business and our disciplined approach to capital allocation. We continue to invest appropriately in the business while returning 100% of excess cash to shareholders. Moving on to free cash flow. Cash flow from operations was $6.4 billion. Gross capital expenditures totaled $378 million, representing 3.4% of revenue. We expect gross capital spending to increase during the balance of the year and represent a mid-single-digit percentage of revenue for fiscal year 2027. During the quarter, we generated $5.7 billion in adjusted free cash flow, representing approximately a 52% margin. We closed the quarter with $5.1 billion in cash and cash equivalents and no debt. Moving on to guidance. Our confidence in the long-term health of the market is reinforced by the structural growth of AI infrastructure and the expanding role of NAND across inference workloads. Before turning to our second-quarter outlook, I will announce that the Sandisk Board of Directors has approved an 8-for-1 stock split of the company's common stock. The additional shares are expected to be distributed on November 19, and trading on a split-adjusted basis is expected to begin on November 20. For the second quarter of fiscal year 2027, we expect revenue between $12.2 billion and $12.6 billion. We expect non-GAAP gross margin between 84.5% and 85.5%, which includes modest like-for-like price increases. On a pre-split basis, we expect non-GAAP EPS between $55 and $57, assuming 151 million fully diluted shares. On an 8-for-1 split-adjusted basis, this equates to non-GAAP EPS between $6.88 and $7.13, assuming approximately 1,208 million fully diluted shares. For context, we expect a strong market in calendar year 2027. Data center is expected to be, again, the engine of growth and represent over 55% of the market, with bit demand growing about 40% year-on-year, enabled by higher AI-driven capital spending. This is after more than doubling in 2026. Our NBM pipeline exceeds our supply throughout the end of the decade. With that, let me turn the call back to David.",
+   "sentiment": "0.9"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "Thank you, Luis. We continue to execute on the strategy we outlined at Investor Day, reinforcing our confidence in Sandisk's long-term trajectory. Our technology leadership, deep customer partnership, and disciplined financial management, supported by a structural increase in NAND demand driven by AI, position us to serve our customers, deliver growing and durable free cash flow, and return capital to shareholders. Over the past year, we have transformed the earnings and cash generation power of the business and established a strong foundation for durable performance. We remain focused on disciplined execution, sustained value creation, and delivering against our long-term financial objectives. With that, Ivan, let's open it up for questions.",
+   "sentiment": "0.9"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our first question today comes from Ben Reitzes of Melius.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Benjamin Reitzes",
+   "title": "Analyst",
+   "content": "I wanted to ask two questions, if I could. One on the NBMs. You signed two before the last call. So I'm just wondering if we're going to have a lot more of them, because it seems like you're already capacity constrained to agree to them. And then, do you mind reminding us what the bits under contract will be in the next few years, if that's changed at all? And then I have a quick follow-up.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "I'll make a few comments. Thanks, Ben. We appreciate it. Always good to hear from you. So I'll make a few comments on NBMs, and then Luis will fill in. We've got a very strong pipeline of NBMs, and you kind of hit on all the issues there. As the portfolio gets more subscribed and more committed, and we're at half the bits for this fiscal year and two-thirds for next year, it's a fitting exercise to get the next tranche of them in there. But the pipeline is very strong. I think we said last quarter\u2014I know we said last quarter\u2014that we're going to be patient and consider the next set of customers. And that's exactly what we're doing. And we expect more of them over the next several months, several quarters, as we continue to allocate the rest of the portfolio. So the pipeline is very strong and growing, quite frankly, and it's become the predominant way we deal with our customers. And I expect the percentage of the portfolio committed to continue to go up over the next couple of quarters. Luis?",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Luis Visoso",
+   "title": "CFO",
+   "content": "Yes. I mean, just a few things because I think David covered most of it. We feel very good about where we are with the NBMs. As you know, we've been very selective, very strategic in who we chose to sign these deals with. We're looking at the companies we have, and 95% of our NBMs are with companies that are investment grade, and they generated about $130 billion in operating cash flow. So we feel that we've made the right choices. And as David just mentioned, we'll continue to be patient. We'll continue to be selective, and the pipeline is terrific. So you should expect us to continue to make progress. I think in my prepared remarks, I said that we expect the bits to continue to grow. We had shared with you that about 50% of our bits are under NBM for '27 and about two-thirds for '28. And we expect that number to continue to go a little bit higher from the two-thirds.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "Ben, I'll just make one more comment. You got to ask two questions, so I'll make two comments. We're also balancing customers that are coming back for more; that is a real thing. And in general, we're hearing from our customers that they have underestimated the amount of NAND they need to run their infrastructure. So we have multiple customers coming back for a second round, and then we're balancing that against bringing new customers into the portfolio. There's a lot to sort out, and these are big, complicated agreements, but we feel very, very good about where the pipeline is, where the portfolio is at, and the products are resonating. We'll continue to update you as we build out the portfolio of NBMs over the next couple of quarters.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Benjamin Reitzes",
+   "title": "Analyst",
+   "content": "Okay. Great. And just a quick follow-up. You may have seen that Intel guided down for the next quarter due to PCs, and the impact of memory is more than anybody thought, at least with their guidance. I don't know about anybody else. I'm just wondering if you are seeing more NBM interest from those in the PC market. And how should we think about whether that market, with regard to some of the device makers, will become an NBM or is actually now getting more attractive because they're willing to pay more? How should we think about that, as it looks like they're starved for product and missing numbers in that segment?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Luis Visoso",
+   "title": "CFO",
+   "content": "I mean, Ben, we cannot talk about specific customers. What we've said in the past is we do have NBMs in the data center business. It's data center-centric, but we also have customers on the Edge. And we've offered this construct to any customer that wants it and started a process where it makes sense. So we're not trying to restrict it from any customer. We're open for business.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "So, Ben, the other thing I'll say to this is that we are looking at this in our own reviews. We know that units were down this year. They're going to be slightly down next year, low single digits. These two calendar quarters right now are really the trough of the year-over-year comparisons, where they're the most negative. And so this is where we're feeling the biggest amount of change in that market on a unit basis, on a year-over-year basis. All that said, we expect the PC exabytes to grow next year. In fact, we think our internal models show every segment in the NAND market\u2014PCs, smartphones, and data center\u2014will all show positive growth next year because content per device continues to go up, and part of that is mixing to premium. So there's no doubt there's been a market adjustment. In many ways, we're in the teeth of that on a unit basis, as I said, from a year-over-year basis, but we see improvement from here.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from Joe Moore from Morgan Stanley.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joseph Moore",
+   "title": "Analyst",
+   "content": "It seems like the underlying story here, in addition to just how good the market is, is your presence in data center. You're up almost 20 times year-on-year, up 61% sequentially. Can you talk about\u2014obviously, the market is good\u2014but it seems like your participation is also a lot better. Is that because of BiCS8? Is that just because the market is different? What is it that's allowing you to get to those levels of penetration? And if data center is half of bits at some point, will you get to that in your own mix as well?",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "Yes, Joe, so thanks for the comment. We feel very good about where we're at in data center. Anything where you see the kind of numbers we posted year-over-year is a combination of things. It starts with the fundamental NAND node. BiCS8 is a very good node. CBA gives you very, very clean CMOS, which provides very good interface speeds and all those kinds of things. We built the right products. We've had a TLC product in the market for several years now. It was just a couple of quarters ago that we started selling our QLC product for revenue, and we expected that to ramp, and that's happening. So we've got the right product at the right time based on the right technology. And then over the last quarter or so, there's been a lot more refinement of the AI inference architecture, is what I would say. When I look at the market and we decompose it internally, customers are just getting more refined about how they're using NAND, where they're using TLC, where they're using QLC, all different phases, from KV cache to staging, to fast data lakes, and all the subparts of those markets: inference and agent orchestration, model pre-training, and model post-training. There's just a general\u2014 we're seeing NAND be applied in a more nuanced way. In the past, QLC is being used in the right places. You're even seeing QLC\u2014some customers even move into KV cache where it can be supported. On the other side of the spectrum, we're seeing SLC being pulled into the architecture. It's not really in sales yet. It's more in architectural conversations. And it's not a performance-type conversation. It's more about endurance during agentic workloads and the amount of endurance required. In that place, it's about where we can substitute NAND for DRAM. We think those kinds of architectures will be very sticky over time. Once you make that transition, you're going to stick with it, given the price differential. We see all of these things working together. I think these NBMs set us up for very deep and strategic-level conversations with our customers about how they're using our product, and deep discussions with our engineers about how they could use our product to solve different use cases. All of that is leading to a tremendous pull on our portfolio. Like I said, our biggest customers\u2014we've already signed one second tranche of an NBM, and we're in discussions with others. So the whole setup is very strong, and we feel good about it. We appreciate your recognition of the performance on a year-over-year basis. It really is quite outstanding.",
+   "sentiment": "0.9"
+  },
+  {
+   "speaker": "Joseph Moore",
+   "title": "Analyst",
+   "content": "It is surprising. And where do you think the mix goes long term in terms of getting over half...?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "So we're working hard to catch up to have our portfolio mix equal what the market bits are. We're going to continue to make progress throughout calendar year '27. We'll see if we actually catch up by the end of the quarter, but I think we'll get to a substantially higher number on mix than we are if we look back at calendar year\u2014or fiscal year\u2014'26. We'll continue to make progress here.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from Mark Newman from Bernstein.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Mark Newman",
+   "title": "Analyst",
+   "content": "If I could, first of all, talk about price and volume in the guidance. You talked about the fiscal Q1 that you just reported. I think you said 60% of the revenue growth came from volume and 40% from pricing. Baked into your guide, how do you expect that mix to progress? Any comments on pricing? I appreciate that you've got a very high portion of the volumes on these NBMs, but I still wanted to get some clarity on pricing. I think there was a comment about modest improvement in pricing in FQ2. Any further clarity on that? And then I have a follow-on question on HBF and some of the new NAND technologies as well.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Luis Visoso",
+   "title": "CFO",
+   "content": "So let me take the first one. Yes, you're right. We reported that about 60% of the revenue growth came from volume and 40% from pricing in Q1, roughly. We do expect both to contribute in the next quarter. We normally don't break this into its pieces, Mark, but we do expect some modest pricing, as we put in our prepared remarks. So we expect both to contribute during the quarter, and we expect pricing to continue to increase modestly throughout the year.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Mark Newman",
+   "title": "Analyst",
+   "content": "That's helpful. Fair enough. And a follow-up question is on HBF and other new NAND technologies in the data center. There was a comment about some progress on HBF, which was great to hear. But I wondered if there's any more comments on progress and discussions with partners and customers, anything there? The other thing, Dave, you mentioned some of the other new NAND technologies in the data center, Storage-Next, and then there's also the CMX context memory. What's your view on all these types of new NAND tiers in the data center? Do you think that they all win? Any comments on the interplay of all these, the roles for each, how Sandisk plays in them, and the timing would be really appreciated.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "Sure. So, Mark, the conversations with potential customers on HBF are robust and continue to be. We'll continue to have those conversations as we move toward putting product samples in their hands so they can start to use and understand how it's going to fit in their system. We'll continue to update you on that, but it's an always-on conversation. On your second question, I think this is very, very healthy for where AI inference is. As it scales out, the architecture is being relentlessly refined for economics. That's a very good thing because if it's going to scale, the more economical it is, the better. And that's pulling NAND into more parts of the architecture because NAND is the most scalable semiconductor technology. Like I said, we're seeing\u2014if you go back a couple of years ago, it was all about going for more density again, going from TLC to QLC. We're still doing that; that's still a big part of the strategy. But now some of it is even going in the other direction. How do I get more endurance in specific parts of the architecture? Is the endurance and performance I get out of NAND good enough to solve the use case in a part of the architecture where I can use it over competing technologies that may be significantly more expensive and difficult to acquire? I would say this is a very, very dynamic discussion. There's a lot of ideas on the table. There should be a lot of ideas on the table. I think they'll all be pursued. The most important thing is to stay close to the people who are spending the money to scale the infrastructure because, in the end, they'll make the decisions about what's right for them based on the use cases they're trying to solve at scale and where they're putting all this money behind it. We're deeply engaged in those conversations, and I expect them to continue to be very robust, with a lot of different ideas about how we could stretch our technology in different directions to fit more and more use cases. Building a product is always the same thing: I want the right technology at the right time, with the right intensity and at the right cost, and really not anything less or anything more. That's what building a product is all about, because you can deliver it at the right price and then get the right return on it. That process is fully underway in AI inference architecture, working with our customers.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from David Gibson from MST Financial.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "David Gibson",
+   "title": "Analyst",
+   "content": "A really great quarter. Well done. Can you hear me?",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "Yes, yes. Hi, David.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "David Gibson",
+   "title": "Analyst",
+   "content": "Just a quick one. I'm wondering whether you're looking to accelerate the BiCS transition from 8 to 9, 10, and so forth as a way to accelerate bit growth in the short term and satisfy some of that very strong customer demand?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "No. We're committed to the bit growth we talked about, mid- to high teens. Those nodal transitions require a lot of planning, tool purchases, and decisions about where lines are set up. So we still have that fab plan set up for the kind of bit growth we've been talking about for a long time. No plans to change that at this point.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "David Gibson",
+   "title": "Analyst",
+   "content": "Okay. And just one follow-up. You talked earlier about allocating more supply to the data center in Q1. Are there any limits to increasingly allocating your bits to data center?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "Well, in some ways, yes. Out of the fab, you come out with a certain mix of TLC, QLC, a certain die mix, and all these kinds of issues. So it's a constant fitting exercise of getting the right product to the right customer. There's a lot of magic that goes on in the organization, and Luis's organization is a big part of that, working with our sales teams to figure out what the available inventory is, what's coming out of the fab, what's the mix, and where it's all going to go. Do you want to say a little bit more about that, Luis?",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Luis Visoso",
+   "title": "CFO",
+   "content": "Yes. I think the only thing I would add is that obviously it changes depending on the time frame you're looking at. Over the short term, it's almost impossible to do anything. It takes about 120 days to produce a wafer. But obviously, as you look further out, there are more degrees of freedom.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from C.J. Muse from Cantor Fitzgerald.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Christopher Muse",
+   "title": "Analyst",
+   "content": "Just a question on the comment in the slide deck about your NBM pipeline exceeding supply through the end of the decade. Can you elaborate on that? And how is that changing your thought process around what bit supply will look like for the industry over the next handful of years? How are you adjusting, if at all, your CapEx plans? I know you talked about mid-single digits, which implies roughly $2.5 billion to $3 billion gross CapEx, a fairly low number. I would love to hear your thoughts on how the visibility is impacting your thoughts around bit growth and supply.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "Well, I think the first thing I'd say about it, C.J., is the process is working. It was only two or three quarters ago that we talked about even instituting this kind of business model. We had some like-minded customers, and we made some very good progress. Here we are a couple of quarters later, and as we talked about after our Investor Day, we had customers coming to us offering NBMs. That now becomes\u2014not the only way we do business. There are lots of customers with lots of different volume levels and different products, and we want to meet our customers where they are. There's no doubt about that. But it's very good to see that we have a robust pipeline now through the end of 2030, and we're even getting beyond that, as we talked about, with customers that are really willing to give us their demand signals and financial commitments. To the question earlier, those kinds of things will allow us, if we choose to, to eventually start changing supply and demand and all those kinds of things. But we're just not there yet. We have to go through negotiations on all of those. We have to get commitments and get everything aligned. I would say the process is working well, and we're very happy with where it's at. It gives us a lot more visibility into how we plan. But the process is still underway. We'll continue to update you over the next couple of quarters as we make progress.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Christopher Muse",
+   "title": "Analyst",
+   "content": "Just a quick follow-up for Luis. On these contracts, considering some have deposits, are you able to use those deposits for buybacks, or is that cash restricted?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Luis Visoso",
+   "title": "CFO",
+   "content": "Yes. In theory, we could, C.J. But as we explained at Analyst Day, the vast majority are financial guarantees, which are held by third-party financial institutions. So they are not on my balance sheet. The only thing that's on the balance sheet is prepayments, and that's by far the smallest amount. But there is no legal restriction on that.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from Karl Ackerman from BNP Paribas.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Karl Ackerman",
+   "title": "Analyst",
+   "content": "It's encouraging to see increasing NAND content for xPU and AI servers to support KV cache demand, which I think compares to reductions in memory content in some server SKUs. But, Dave, could you discuss how you see enterprise SSD content per server progressing in 2027 in the context of this agentic AI proliferation? It's certainly becoming a larger portion of your portfolio.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "That's a big question, Karl. Look, what we're doing\u2014there's no doubt that in inference and agent orchestration, our product is tied to CPU demand for those types of applications. We know at a pretty granular level the amount of demand we expect per CPU, something like 60 to 90 gigabytes per CPU in those kinds of applications. I haven't run the math against what the server TAM is and what the elasticity is between those two, but we can follow up on that. As I said earlier, we continue to see more NAND being pulled into the inference architecture in all parts of the architecture and in very different ways: TLC, QLC, and, as I said earlier, people now looking for high-endurance solutions that will fit parts of the workload where they don't need to use DRAM and can use that type of NAND. So it's all very encouraging, and we'll continue to stay close. We'll do some work on the two TAM analyses and what the trade-offs are between them.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Karl Ackerman",
+   "title": "Analyst",
+   "content": "Sure. If I may, a quick follow-up. Do you have an updated view or progress on your goal for enterprise SSD share? Can you achieve perhaps that low- to mid-teens share in 2027, given the success you're seeing right now?",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "We've tried not\u2014in the past, many, many years ago, we put some share goals out there, and I've tried very hard not to put share goals out there because sometimes it leads to perverse choices in the portfolio. We want to maximize the value of the portfolio across all time horizons: near term, midterm, and long term. So we want to keep some balance in it. Clearly, we're going to mix higher into data center. You see that. We talked about that earlier. I think 17 times growth year-over-year\u2014you don't see that very often in a business at this scale. As I said, I expect that to go higher as we go through '27. The balance point will depend quarter by quarter on what we see and what NBMs we sign. Those will give us a lot of visibility over the next several years into where we see that mix going. So it's going higher, but I'm not going to put a specific target out there.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from Vijay Rakesh from Mizuho.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Vijay Rakesh",
+   "title": "Analyst",
+   "content": "Great quarter and guide. Just a quick question. As you look at data center, 2027 looks like, as you mentioned, 40% demand bit growth, which is massive. As you look at the BiCS8, BiCS9, and BiCS10 transition, do they help you drive some bits to meet that demand? How is the supply on that side? I have a quick follow-up.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "Look, BiCS8 and BiCS9\u2014BiCS9 is a big part of a data center strategy of being able to get faster interface speeds with the same cell, and CBA gives us that flexibility we talked about at Investor Day. In that sense, yes, those are big parts of the strategy. There's no doubt about it. As I said earlier, it's about getting the right product to the right customer. The TLC product has been performing very, very well for quite some time now, and now we're seeing the ramping of QLC. We'll see some ramp of BiCS9, but BiCS10 is still a little ways out. We announced BiCS10, but we're still ramping BiCS8. We've got a ways to go before we get out to some of those future BiCS nodes.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Vijay Rakesh",
+   "title": "Analyst",
+   "content": "Got it. And then on the endurance side, as you mentioned, some of your peers are talking about SLC NAND out there. Any thoughts on how that plays out next year? Obviously, that could tighten up the NAND market as well, in addition to what you're seeing in overall demand growth.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "Yes, I think it's a little early to have a very strong view on that. We are talking to some customers that are giving us some signals of demand for SLC. Clearly, if you start mixing SLC, you're going to take away\u2014there's a clear trade ratio of 3:1 or 4:1, whether it's TLC or QLC. So it will impact the overall supply in the market depending on how much SLC is used and how much actually gets deployed. But it's a little early to put a specific forecast on it right now. What I would say is that it's an architectural discussion and a request from customers to better understand the technology and how it could fit parts of the use case as they build out their inference architecture. We'll update you over the next couple of quarters, and we'll see how this develops, but it's definitely something to keep an eye on.",
+   "sentiment": "0.4"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from Jim Schneider from Goldman Sachs.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "James Schneider",
+   "title": "Analyst",
+   "content": "I was wondering, maybe on a more tactical basis, your consumer business obviously has seasonality in Q1 historically. And the PC business does too, but data center is in secular growth mode. Luis, based on your visibility at this point, could you give us any color on whether you'd expect Q1 to be sequentially up, down, or sideways, roughly?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Luis Visoso",
+   "title": "CFO",
+   "content": "So, fiscal Q3, you mean?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "James Schneider",
+   "title": "Analyst",
+   "content": "Yes, fiscal, the March quarter.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Luis Visoso",
+   "title": "CFO",
+   "content": "If you look historically, our Q3 is normally our weakest sequential quarter. Last quarter, for example, our bits were down 19% sequentially. So, we're not guiding Q3, but for modeling purposes, I would be conservative in your sequential growth from Q2 to Q3.",
+   "sentiment": "-0.2"
+  },
+  {
+   "speaker": "James Schneider",
+   "title": "Analyst",
+   "content": "And then, just as a matter of principle on the buyback, it's good to see the continued execution there. I'm curious, as you start to run down the authorization, would you expect the Board to renew its authorization on a quarterly basis? Or could you provide any more color on how you're thinking about executing on the actual buybacks given a much lower stock price today?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "We're\u2014we have a very clear strategy. 100% of excess cash is going to go back to shareholders. We're going to execute that aggressively or appropriately. We know how to get a hold of the Board. We have meetings every quarter, and so I don't expect any impediment on that side of how we execute. I don't expect us to be\u2014we will continue to be faithful to our strategy, which is to return 100% of excess cash to shareholders. We're off to a good start over the last couple of quarters. I think we bought back 4% of the market cap of the shares outstanding from where we started, and we're going to continue to execute that program appropriately.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from Krish Sankar from TD Cowen.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Steven",
+   "title": "Analyst, calling on behalf of Krish Sankar",
+   "content": "This is Steven calling on behalf of Krish. First question I have for Dave. Looking at your CSP customer base, I wanted to get some color on what the prevailing demand currently is between TLC versus QLC bits. Going forward, with the NBMs in place, does that TLC-versus-QLC mix shift meaningfully later this decade?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "We're still at that 70-30 number on TLC to QLC. TLC has been a big driver of the portfolio. We are hearing more from our customers about a reacceleration of QLC in different use cases. We'll see how that plays out, as you said, through the end of the decade. But that's where it is. That 70-30 number is a pretty good number. Of course, there's some fluctuation quarter to quarter, a little bit up and down here and there, but that's where it's been, and that's where we expect it to be, at least for the rest of this fiscal year. Let me put that time horizon on it, and then we'll see what customers are thinking about QLC as we continue to have those discussions. I will say the ramp\u2014the Stargate product, which is our QLC product\u2014has been very well received. There are too many internal names here, but it has been very well received. It was not that many quarters ago that we were talking about going through qualifications. That's all 100% behind us. Customers are ramping. It's been a very, very well-received product and a very key part of the portfolio.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Steven",
+   "title": "Analyst, calling on behalf of Krish Sankar",
+   "content": "Got you. And as a quick follow-up, a question on the mobile Edge market. Given the double-digit unit declines in that market this year, albeit concentrated in the entry and mid-tier of the market, I'm curious: from the demand signals some of your customers in that market are giving you, can your mobile bits still grow next year overall?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "Yes. I think\u2014let's talk about the market first. You've got it. The low end is under pressure, but that leads to a unit decline and content per unit increasing. When you add it all up, we expect growth of exabytes in that market next year on a slightly declining unit count. As far as our portfolio, we don't want to make projections on individual markets. We will manage the portfolio with agility and flexibility. We've been very clear that we want balance in the portfolio, but we're going to optimize the financial outcome over the short, mid, and long term, integrating those to get the best outcome. We'll update you on what the mix of mobile is as we go forward.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from Wamsi Mohan from Bank of America.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Wamsi Mohan",
+   "title": "Analyst",
+   "content": "In your slide deck, you say leading AI companies could indicate further demand upside. I was wondering if these are AI labs or neoclouds. And are any of the credit concerns around the neoclouds filtering back to you in any way that you can see at the moment? I have a follow-up.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Luis Visoso",
+   "title": "CFO",
+   "content": "We haven't seen any of that. To the contrary, we're seeing very strong demand from our customers. As I said, if I look at our largest customers, they're basically all investment-grade companies, generating very strong cash. So we're not seeing any impacts from any credit issues whatsoever, if they are out in the market. Demand from our customers is, if anything, strengthening versus what it was a quarter ago.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Wamsi Mohan",
+   "title": "Analyst",
+   "content": "So to clarify there, Luis, when you say leading AI companies, are you referring to AI labs?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Luis Visoso",
+   "title": "CFO",
+   "content": "We sell to everybody in our business. We sell to hyperscalers. We sell to model makers. We sell to everybody.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Wamsi Mohan",
+   "title": "Analyst",
+   "content": "Okay. And then just on linearity in the quarter. It seems like receivables picked up a little bit. Is that something we should expect because of payment terms as more bits go under NBM, or was there something else in the quarter?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Luis Visoso",
+   "title": "CFO",
+   "content": "No. We basically saw a little bit of a change in customer mix, and that has a little bit of an impact on our receivables, a little bit on linearity, but it's mostly customer mix.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from Amit Daryani from Evercore.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Amit Daryanani",
+   "title": "Analyst",
+   "content": "I guess, David, just to start with the capital allocation side: as you transition toward becoming a more predictable, NBM-driven business model, does that change how you think about your capital structure? Historically, I think memory is perceived to be more cyclical, so balance sheet flexibility has been important. But as you become structurally less cyclical, would that support a willingness to take on leverage and potentially accelerate the capital returns? Or is the comfort still with the $5 billion-a-quarter buyback, which is fairly impressive? I'm wondering, at what point do you say we can take on more leverage and take advantage of the fact that we're less cyclical?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "We put a financial model out. We just spent three and a half hours talking about this at our Analyst Day, and we committed to a financial model through the end of 2030, which I think was pretty impressive. We plan to execute that, and we're very comfortable with the strategy we have: staying debt-free, maintaining a very strong balance sheet, and returning\u2014investing in our business. We have a growing business and lots of opportunities for internal innovation, which we're going to continue to invest in, like HBF and 3D Matrix Memory, in addition to the BiCS road map and all the great products we build. After we do that, we're going to return 100% of the cash flow to shareholders. That's the plan, and we're going to execute it for the foreseeable future until we get to another point and tell you we're going to change it. I don't anticipate that happening in any kind of near-term time frame.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Amit Daryanani",
+   "title": "Analyst",
+   "content": "Fair enough. And then maybe just on HBF, rather than trying to ask you to frame how big this TAM could be, could you talk about what the scaling variable really is as inference models and context windows expand? Should we think HBF capacity will grow in line with GPU compute or potentially faster? And I think you said you'll start initial sampling in '27. What are the key milestones from there to becoming a meaningful revenue ramp as well?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "Well, it's a little early for your first question. On the second question, we get the die back. We have the base die, which we'll tape out, which is the controller. We'll put them together and put it in customers' hands. Then they start to see how the product is going to work in their infrastructure. We've obviously done a lot of modeling on that, but actually having the product and then doing the integration work\u2014that customer feedback will then allow us to start answering some of the questions people have, like what's the market opportunity, how fast is it going to happen, what's the TAM, and where exactly is the architecture going to fit. We're going to follow our customers on that. The big step is to actually put a product in their hands. That leads to a whole other set of conversations with them where we actually have the device, instead of running simulations, and can see exactly how it performs in their infrastructure and whether it delivers the results they're expecting. That also helps you continue to expand the set of use cases. At this point in the development process, you want to be a little careful. You don't engage too much because you're overwhelming your engineering team with 1,000 ideas about how the product can be used. As we get an actual device that we can put in people's hands, we can open the aperture on those kinds of conversations, which I think will lead to more use cases for the product. But that's still to be determined. A lot of things start to happen when you get to that next milestone of actually having a real product that people can use and understand in terms of how it impacts what they're trying to do, which is deliver a world-class inference architecture at the best cost point possible. We think this is a fantastic technology for doing that, but we'll see when we get there and produce it.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from Mehdi Hosseini from SIG.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Mehdi Hosseini",
+   "title": "Analyst",
+   "content": "David, I want to go back to\u2014sorry about the audio. David, I want to go back to what you said earlier. You said that AI inferencing is being refined, having an impact, and more SLC is needed. My question to you is, is this having an adverse impact on adoption or growth of TLC, or is SLC additive to the bit demand for TLC and QLC?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "No, I don't think it's cannibalization of other NAND products. I think it's an expansion of the TAM into areas where you need different attributes of the technology. You need different endurance and different performance. We can take our product and run anything out of the fab in an SLC mode. There's a lot of flexibility in the product, and I think our people are discovering that and starting to understand how they can apply this in ways where they get the attributes they want for the problem they're trying to solve. So it's just a more refined view of the architecture, but I don't see it as cannibalizing other parts of the NAND stack. If anything, I see it as\u2014and I want to be careful because it's still early\u2014is it good enough to replace places where I'm using DRAM? Can I get enough endurance and enough performance if I run NAND in an SLC mode? The cost differential is huge, 20 to 40 times. So I take it as a very healthy sign in many ways, Mehdi. One is that it's very real about how you scale an architecture. When you scale an architecture, you have to do it in the most cost-effective way possible. Again, NAND is the most scalable semiconductor technology. So it doesn't surprise me that people are finding more ways to use it. In many ways, scalable technologies attract TAM, and I think that's what's happening here as these architectures are getting more detailed and more refined.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Mehdi Hosseini",
+   "title": "Analyst",
+   "content": "Okay. Let me come at it from a different angle. If there is this demand for more enduring SLC and customers are waiting for commercialization of HBF, what is the JV's flexibility in adding some SLC capacity to meet that short-term demand?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "No, we don't\u2014I mean, there is no\u2014I wouldn't think of it as SLC capacity. Our cells are flexible enough that we can run them in whatever mode we want: SLC, MLC, or TLC. So we can supply the market with the wafers we have. That's how we think about it. I understand the question of wanting to go to the supply question right away, but it's just super early for that. These are just conversations at this point, with customers exploring how they can use the technology and starting to get some idea of what their demand would be if they use it this way. It's something to keep your eye on. It will impact the market, no doubt about that, because a little bit of SLC is a lot of QLC. But there's more to come, Mehdi.",
+   "sentiment": "0.4"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "At this point, ladies and gentlemen, we'll be ending today's question-and-answer session. I'd like to turn the floor back over to management for any closing remarks.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "David V. Goeckeler",
+   "title": "CEO",
+   "content": "All right, everyone. Thanks for joining us on the call. We appreciate it. Great conversation, and we look forward to seeing you throughout the quarter. Thank you.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Luis Visoso",
+   "title": "CFO",
+   "content": "Thank you.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "And with that, we'll conclude today's conference call and presentation. We do thank you for joining. You may now disconnect your lines.",
+   "sentiment": "0.0"
+  }
+ ]
+}
