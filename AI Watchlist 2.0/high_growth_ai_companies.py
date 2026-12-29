@@ -14,8 +14,9 @@ Otherwise it writes, in industry order:
     high_growth_ai_companies.csv   at the top of the output folder: every company either judge said yes to,
                                    with symbol, company_name, industry and subsectors from confirmed_ai_companies.csv, plus current_growth and
                                    potential_growth, each judge's Decision
-    current_growth_judged_all.md   in part3_growth/high_growth_ai_companies/: every current growth
-                                   judgment, for reference
+    growth_judged_all.csv          in part3_growth/high_growth_ai_companies/: every company, with the same columns,
+                                   for reference
+    current_growth_judged_all.md   in the same folder: every current growth judgment, for reference
     potential_growth_judged_all.md in the same folder: every potential growth judgment, for reference
 Makes no API calls.
 
@@ -91,11 +92,13 @@ def main():
         print("\n".join(failed))
         sys.exit(1)
     kept = [row for row in rows if any(row[f"{lens}_growth"] != "no" for lens in LENSES)]
-    with open(os.path.join(out_dir, "high_growth_ai_companies.csv"), "w", encoding="utf-8", newline="") as fh:
-        writer = csv.DictWriter(fh, fieldnames=columns, extrasaction="ignore")
-        writer.writeheader()
-        writer.writerows(kept)
     os.makedirs(step_dir, exist_ok=True)
+    for path, table in ((os.path.join(out_dir, "high_growth_ai_companies.csv"), kept),
+                        (os.path.join(step_dir, "growth_judged_all.csv"), rows)):
+        with open(path, "w", encoding="utf-8", newline="") as fh:
+            writer = csv.DictWriter(fh, fieldnames=columns, extrasaction="ignore")
+            writer.writeheader()
+            writer.writerows(table)
     for lens in LENSES:
         with open(os.path.join(step_dir, f"{lens}_growth_judged_all.md"), "w", encoding="utf-8") as fh:
             fh.write("\n\n".join(judged[lens]) + "\n")
