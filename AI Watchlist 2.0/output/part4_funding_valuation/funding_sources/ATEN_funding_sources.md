@@ -7,7 +7,7 @@ Currency: USD · Latest quarter: Sep 2026
 - **Periods:** each is labeled by the month it ends. FY = the company's fiscal year.
 - **Half-yearly reporters:** a company that reports every six months has half-years in place of quarters, and its TTM is the last two half-years. The header says so.
 - **TTM:** the last four reported quarters.
-  - Sales, gross margin, cash flows, capex, D&A, SBC and acquisitions: those four quarters together.
+  - Sales, gross margin, cash flows, capex, D&A, SBC, acquisitions, stock issued and buybacks: those four quarters together.
   - Balance sheet items and shares outstanding: the latest quarter's figure.
 - **Growth:** how much sales rose or fell against an earlier period, in %.
   - Quarterly: (the quarter's sales ÷ the same quarter's sales a year earlier − 1) × 100.
@@ -20,7 +20,7 @@ Currency: USD · Latest quarter: Sep 2026
 - **OCF margin:** OCF ÷ sales × 100
 - **Free cash flow (FCF):** operating cash flow − capital spending
 - **FCF margin:** FCF ÷ sales × 100
-- **SBC:** stock-based compensation: pay to employees in shares instead of cash. It is added back to operating cash flow, so OCF and FCF do not show it as a cost.
+- **SBC:** stock-based compensation: pay to employees in shares instead of cash. It is added back to operating cash flow, so OCF and FCF do not show it as a cost. A negative figure is usually an FMP error, but can be genuine where a company reversed the expense on awards that were forfeited, or revalued awards paid in cash. Either way it doesn't show the company's normal stock pay, so compare it with the fiscal years.
 - **SBC % of sales:** SBC ÷ sales × 100
 - **FCF − SBC:** free cash flow minus stock-based compensation.
 - **Capex:** cash spent on property, plant and equipment. Equipment acquired through finance leases is not included, so capex can understate investment for companies that lease their equipment.
@@ -34,8 +34,10 @@ Currency: USD · Latest quarter: Sep 2026
 - **Net cash:** cash + short-term investments − total debt
   - Negative means net debt.
 - **Deferred revenue:** payments received from customers before the revenue is recognized, current and non-current together.
-- **Shares outstanding:** diluted weighted-average shares.
+- **Shares outstanding:** the smaller of basic and diluted weighted-average shares. Diluted shares swing with profit and loss and with convertible debt, so the smaller figure gives the steadier trend.
   - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; for a quarter, and in the TTM column, against the same quarter a year earlier.
+- **Stock issued:** cash received from issuing new shares, such as share sales and employees exercising stock options.
+- **Buybacks:** cash spent buying back the company's own shares, shown as a positive amount.
 - **Debt / OCF:** total debt ÷ OCF: how many years of operating cash flow would repay all the debt. For a fiscal year, the debt at its end over its OCF; in the TTM column, the latest quarter's debt over TTM OCF. Shown as n/a (OCF negative) where OCF is zero or negative.
 - **Cash runway:** (cash + short-term investments) ÷ free cash outflow: how many years the cash would last at that rate. For a fiscal year, the cash at its end over its FCF; in the TTM column, the latest quarter's cash over TTM FCF. Shown as n/a (FCF positive) where FCF is zero or positive.
 - **Annual and quarterly figures:** they come from separate FMP statements and do not always add up. A company can restate a year after reporting its quarters, and FMP's data has errors. Small gaps are normal; a sharp gap means one of the figures is wrong.
@@ -123,8 +125,10 @@ Annual figures (balance sheet items at each period end)
 | Total debt | 23.30M | 21.64M | 16.82M | 11.94M | 222.63M | 219.88M |
 | Net cash (−: net debt) | 161.74M | 129.35M | 142.48M | 183.62M | 155.22M | 140.48M |
 | Deferred revenue | 121.63M | 126.99M | 141.33M | 148.26M | 61.98M | 157.02M |
-| Shares outstanding | 80.04M | 77.75M | 75.55M | 75.30M | 73.59M | 75.70M |
-| Share change | 0.0% | −2.9% | −2.8% | −0.3% | −2.3% | +3.6% |
+| Shares outstanding | 77.05M | 75.53M | 74.21M | 74.09M | 72.25M | 72.41M |
+| Share change | −0.9% | −2.0% | −1.7% | −0.2% | −2.5% | +0.7% |
+| Stock issued | 0 | 0 | 0 | 0 | 3.37M | 3.38M |
+| Buybacks | 18.27M | 79.26M | 15.97M | 30.08M | 68.92M | 34.81M |
 
 Quarterly figures (balance sheet items at each period end)
 
@@ -135,8 +139,10 @@ Quarterly figures (balance sheet items at each period end)
 | Total debt | 11.94M | 228.41M | 229.83M | 228.83M | 218.79M | 219.15M | 219.52M | 219.88M |
 | Net cash (−: net debt) | 183.62M | 127.44M | 137.55M | 142.03M | 159.07M | 150.61M | 137.83M | 140.48M |
 | Deferred revenue | 148.26M | 152.74M | 144.37M | 143.49M | 142.81M | 147.16M | 154.83M | 157.02M |
-| Shares outstanding | 74.97M | 75.05M | 73.12M | 73.05M | 72.68M | 72.92M | 75.65M | 75.70M |
-| Share change | 0.0% | −0.4% | −3.2% | −2.3% | −3.1% | −2.8% | +3.5% | +3.6% |
+| Shares outstanding | 73.69M | 73.56M | 72.01M | 71.89M | 71.58M | 71.67M | 72.16M | 72.41M |
+| Share change | −0.8% | −1.2% | −3.2% | −2.6% | −2.9% | −2.6% | +0.2% | +0.7% |
+| Stock issued | 0 | 0 | 1.71M | 0 | 1.66M | 0 | 1.71M | 0 |
+| Buybacks | 5.76M | 47.03M | 3.94M | 11.04M | 6.91M | 2.50M | 2.38M | 23.02M |
 
 ## Debt and runway
 

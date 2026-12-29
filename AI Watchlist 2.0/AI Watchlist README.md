@@ -795,11 +795,12 @@ python3 "AI Watchlist 2.0/funding_sources.py"
    - **A quarter that copies the year.** A quarterly cash flow statement identical to a fiscal year's is FMP filling the quarter with the year's figures. That quarter's cash flow figures show n/a.
    - **Out-of-date annual figures.** If FMP's latest fiscal year ends more than 15 months before the latest quarter, the annual figures are left out, with a note in the header.
    - **Figures FMP shows as zero.** A company that doesn't report a figure separately, such as stock pay or deferred revenue, gets a zero from FMP. It shows here as n/a.
+   - **Shares outstanding.** The smaller of basic and diluted weighted-average shares. Diluted shares swing with profit and loss and with convertible debt, so the smaller figure gives the steadier trend.
 3. **Writes one file per company.** It has a header with the currency, the latest period and any notes, then a legend defining every figure, then five sections. Each has an annual table (the last 5 fiscal years and the TTM) and, except the last, a quarterly table (the last 8 quarters):
    - **Sales and gross margin:** sales, growth and gross margin, plus gross margin over the last ten fiscal years and how far today's sits above its five-year low.
    - **Cash generation:** operating and free cash flow, each with its margin. The annual table adds stock pay, stock pay as a % of sales, and free cash flow minus stock pay.
    - **Investment:** capex and capex as a % of sales, D&A, capex divided by D&A, and acquisitions.
-   - **Balance sheet and funding:** cash, short-term investments, total debt, net cash, deferred revenue, shares outstanding and share change, at each period's end.
+   - **Balance sheet and funding:** cash, short-term investments, total debt, net cash, deferred revenue, shares outstanding and share change, at each period's end, plus the cash received from issuing shares and spent on buybacks during each period.
    - **Debt and runway:** debt divided by operating cash flow, and cash runway. This section is annual only.
 4. **Writes the read batches.** With no companies named, it writes `funding_read_batches.md`: every company in `high_growth_ai_companies.csv`, in industry order, in batches of 10 (`BATCH_SIZE` in the script).
 
@@ -813,6 +814,7 @@ python3 "AI Watchlist 2.0/funding_sources.py"
 - FMP's standardized figures can be wrong or patchy, especially for foreign companies, and its annual and quarterly figures don't always agree. The legend says so, and the read is told to flag figures that don't fit.
 - Capex leaves out equipment taken on finance leases, so it can understate investment.
 - Acquisitions are cash paid at closing, so a deal paid in shares or with debt is missed.
+- Stock pay can show as negative. That's usually an FMP error, but it can be genuine; the legend tells the read to compare it with the fiscal years.
 - Debt divided by operating cash flow, and cash runway, assume the last four quarters continue, and runway leaves out undrawn credit lines.
 
 ##### Output
@@ -847,7 +849,7 @@ python3 "AI Watchlist 2.0/valuation_sources.py"
    - **Another reporting currency.** Sales, net income, debt and cash are converted to US dollars at today's exchange rate to work out the multiples, past quarters included.
 3. **Works out the market cap.**
    - **For each quarter:** its closing price × the smaller of its basic and diluted weighted-average shares.
-   - **For today:** today's price × FMP's current share count, from the quote.
+   - **For today:** today's price × the larger of FMP's current share count, from the quote, and the latest quarter's shares. The current count can miss a share class, and the quarter's average lags shares issued since.
 
    Enterprise value is the market cap plus debt, less cash and short-term investments.
 4. **Writes one file per company.** It has a header with the currency, the latest period, the date of the price and any notes, then a legend defining every figure, then three sections:
@@ -866,6 +868,7 @@ python3 "AI Watchlist 2.0/valuation_sources.py"
 
 ##### Known limitations
 - A quarter's share count is an average over the quarter, so it lags a large share issue. A quarter around a listing or a share-paid deal can show a market cap that's too low.
+- Where some shares sit outside the listed class, as in an Up-C structure, past quarters' market caps are too low.
 - FMP's share counts can be wrong for a quarter, which makes that quarter's multiples wrong.
 - Past quarters' multiples use today's exchange rate, not the rate at the time.
 - P/E uses reported net income, so one-off gains and charges move it.
@@ -943,7 +946,7 @@ Points from the model's own knowledge are labeled "(background knowledge)", and 
 
 ##### Known limitations
 - The read is only as current as its price. The longer it sits after the **Valuation sources**, the further the price may have moved.
-- The growth reads are older than the price. Where the price has moved a lot since the latest quarter, the read says so, but it can't say why.
+- The figures are older than the price. Where the price has moved a lot since the latest quarter, the read says so, and uses any later events the growth reads report to infer why, but it can't be sure.
 - It works from the two growth reads, so their errors carry into it.
 - Where FMP's figures are inconsistent, the read says so and doesn't draw conclusions from them.
 

@@ -16,7 +16,7 @@ Currency: USD · Latest quarter: Sep 2026 · Price as of Dec 28, 2026
 - **Sales growth, 1 yr:** (the quarter's sales ÷ the same quarter's sales a year earlier − 1) × 100.
 - **Gross margin:** gross profit ÷ sales × 100
 - **Net income:** reported (GAAP) net income for the quarter. It includes one-off gains and charges.
-- **Market cap:** share price × shares. For a period, its share price × the smaller of its basic and diluted weighted-average shares; for Today, today's price × FMP's current share count. A weighted average lags a large share issue during the period, so that period's market cap can be too low.
+- **Market cap:** share price × shares. A period uses the smaller of its basic and diluted weighted-average shares; Today uses the larger of FMP's current share count and the latest period's shares. A period's count can be too low after a large share issue, or where some shares sit outside the listed class, which makes that period's multiples too low.
 - **Enterprise value (EV):** market cap + total debt − cash and short-term investments. Total debt includes lease liabilities. The debt and cash are from the period's balance sheet.
 - **EV/sales (TTM):** EV ÷ TTM sales.
 - **P/E (TTM):** market cap ÷ TTM net income. Shown as n/a (loss) where TTM net income is zero or negative.
@@ -28,7 +28,7 @@ Currency: USD · Latest quarter: Sep 2026 · Price as of Dec 28, 2026
 
 | Price | 1-month change | 1-year change | vs 52-week high | EV/sales (TTM) | P/E (TTM) | Gross margin vs 5-yr low | Share change (1 yr) |
 |---|---|---|---|---|---|---|---|
-| 691.96 | +9.0% | +10.3% | −26.7% | 1.5x | 19.7x | +5.3pp | −1.7% |
+| 692.28 | +9.0% | +10.4% | −26.6% | 1.5x | 19.8x | +5.3pp | −1.7% |
 
 ## Price and the business
 
@@ -36,14 +36,14 @@ Quarterly figures. Sales, gross margin and net income are for each period; EV/sa
 
 |  | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 | Jun 2026 | Sep 2026 | Today |
 |---|---|---|---|---|---|---|---|---|---|
-| Share price | 453.90 | 369.63 | 534.89 | 649.54 | 611.79 | 738.31 | 829.88 | 754.49 | 691.96 |
-| Price change, 1 yr | +110.7% | +5.5% | +46.5% | +50.9% | +34.8% | +99.7% | +55.1% | +16.2% | +10.3% |
+| Share price | 453.90 | 369.63 | 534.89 | 649.54 | 611.79 | 738.31 | 829.88 | 754.49 | 692.28 |
+| Price change, 1 yr | +110.7% | +5.5% | +46.5% | +50.9% | +34.8% | +99.7% | +55.1% | +16.2% | +10.4% |
 | Sales | 3.77B | 3.87B | 4.30B | 4.30B | 4.52B | 4.63B | 5.15B | 5.54B |  |
 | Sales growth, 1 yr | +9.6% | +12.7% | +17.4% | +16.4% | +19.8% | +19.7% | +19.8% | +28.8% |  |
 | Gross margin | 20% | 19% | 19% | 19% | 21% | 19% | 20% | 20% |  |
 | Net income | 292.16M | 240.68M | 302.16M | 295.37M | 431.79M | 305.48M | 403.69M | 399.93M |  |
 | EV/sales (TTM) | 1.4x | 1.1x | 1.5x | 1.8x | 1.6x | 1.9x | 2.0x | 1.7x | 1.5x |
-| P/E (TTM) | 20.7x | 16.2x | 21.7x | 25.8x | 21.7x | 24.9x | 25.7x | 21.6x | 19.7x |
+| P/E (TTM) | 20.7x | 16.2x | 21.7x | 25.8x | 21.7x | 24.9x | 25.7x | 21.6x | 19.8x |
 
 ## Gross margin, last ten fiscal years
 
