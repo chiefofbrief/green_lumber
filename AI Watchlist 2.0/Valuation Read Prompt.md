@@ -64,16 +64,14 @@ The read answers the question ***What is the gap between the company's price and
     - A large rise well ahead of sales may mean much is already priced in.
     - A large fall while sales keep growing may mean the price has fallen behind the business.
     - A large fall as sales weaken may be justified.
-    - Where the price has moved a lot since the latest quarter ended, note it: today's multiples set that price against figures from before the move, and the figures do not show why it moved. Do not guess at the cause.
+    - Where the price has moved a lot since the latest quarter ended, note it: today's multiples set that price against figures from before the move. Do not guess at the cause, but where the reads report events after the quarter ended, use them to infer what may have moved it.
   - **What the price assumes.** End by saying plainly what the price assumes about the company's growth, such as that recent growth will continue, speed up, or fade. The next two sections test that against the growth reads.
 - **The price against current growth** (one to two paragraphs, up to 200 words): what is the gap between what the price assumes and the company's current growth, based on `{SYMBOL}_current_growth_read.md`?
   - Take what the price assumes from the **What the price reflects** section, and set it against the growth the whole read describes.
   - Say plainly which way the gap runs, in one of three ways: the price assumes more growth than the read supports; the price roughly matches the growth the read supports; or the price assumes less growth than the read supports. Where there is a gap, say how wide it is.
-  - Where the price has moved a lot since the latest quarter ended, say that the read predates the move.
 - **The price against potential growth** (one to two paragraphs, up to 200 words): what is the gap between what the price assumes and the company's potential growth, based on `{SYMBOL}_potential_growth_read.md`?
   - Take what the price assumes from the **What the price reflects** section, and set it against the growth the whole read describes.
   - Say plainly which way the gap runs, in one of three ways: the price assumes more growth than the read supports; the price roughly matches the growth the read supports; or the price assumes less growth than the read supports. Where there is a gap, say how wide it is.
-  - Where the price has moved a lot since the latest quarter ended, say that the read predates the move.
 - **In your reply:** the batch number out of the total, the companies read, the files written, and the next batch.
 
 ## Common mistakes to avoid

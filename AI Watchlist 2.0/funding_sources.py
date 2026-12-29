@@ -47,7 +47,7 @@ LEGEND = """## Legend
 - **Periods:** each is labeled by the month it ends. FY = the company's fiscal year.
 - **Half-yearly reporters:** a company that reports every six months has half-years in place of quarters, and its TTM is the last two half-years. The header says so.
 - **TTM:** the last four reported quarters.
-  - Sales, gross margin, cash flows, capex, D&A, SBC and acquisitions: those four quarters together.
+  - Sales, gross margin, cash flows, capex, D&A, SBC, acquisitions, stock issued and buybacks: those four quarters together.
   - Balance sheet items and shares outstanding: the latest quarter's figure.
 - **Growth:** how much sales rose or fell against an earlier period, in %.
   - Quarterly: (the quarter's sales ÷ the same quarter's sales a year earlier − 1) × 100.
@@ -76,6 +76,8 @@ LEGEND = """## Legend
 - **Deferred revenue:** payments received from customers before the revenue is recognized, current and non-current together.
 - **Shares outstanding:** the smaller of basic and diluted weighted-average shares. Diluted shares swing with profit and loss and with convertible debt, so the smaller figure gives the steadier trend.
   - Share change: (shares ÷ shares a year earlier − 1) × 100. For a fiscal year, against the fiscal year before; for a quarter, and in the TTM column, against the same quarter a year earlier.
+- **Stock issued:** cash received from issuing new shares, such as share sales and employees exercising stock options.
+- **Buybacks:** cash spent buying back the company's own shares, shown as a positive amount.
 - **Debt / OCF:** total debt ÷ OCF: how many years of operating cash flow would repay all the debt. For a fiscal year, the debt at its end over its OCF; in the TTM column, the latest quarter's debt over TTM OCF. Shown as n/a (OCF negative) where OCF is zero or negative.
 - **Cash runway:** (cash + short-term investments) ÷ free cash outflow: how many years the cash would last at that rate. For a fiscal year, the cash at its end over its FCF; in the TTM column, the latest quarter's cash over TTM FCF. Shown as n/a (FCF positive) where FCF is zero or positive.
 - **Annual and quarterly figures:** they come from separate FMP statements and do not always add up. A company can restate a year after reporting its quarters, and FMP's data has errors. Small gaps are normal; a sharp gap means one of the figures is wrong.
@@ -270,7 +272,7 @@ class Company:
         cf = None
         if self.cf_ok:
             cf = {k: total(self.cf_q, k, n) for k in
-                  ("operatingCashFlow", "freeCashFlow", "acquisitionsNet")}
+                  ("operatingCashFlow", "freeCashFlow", "acquisitionsNet", "commonStockIssuance", "commonStockRepurchased")}
             for k in ("capitalExpenditure", "stockBasedCompensation", "depreciationAndAmortization"):
                 cf[k] = ttm_sum(self.cf_q, k, n)
         bal = self.bal_q[0] if self.bal_ok else None
@@ -404,10 +406,10 @@ def shares_of(inc):
 
 
 def balance_rows(cells):
-    """cells: (balance row, shares, share change) per period."""
+    """cells: (balance row, shares, share change, cash flow row) per period."""
     rows = [["Cash"], ["Short-term investments"], ["Total debt"], ["Net cash (−: net debt)"], ["Deferred revenue"],
-            ["Shares outstanding"], ["Share change"]]
-    for bal, shares, change in cells:
+            ["Shares outstanding"], ["Share change"], ["Stock issued"], ["Buybacks"]]
+    for bal, shares, change, cf in cells:
         both = val(bal, "cashAndShortTermInvestments")
         rows[0].append(amount(val(bal, "cashAndCashEquivalents")))
         rows[1].append(amount(val(bal, "shortTermInvestments")))
@@ -416,27 +418,29 @@ def balance_rows(cells):
         rows[4].append(amount(deferred(bal)))
         rows[5].append(amount(shares))
         rows[6].append(pct(change))
+        rows[7].append(amount(val(cf, "commonStockIssuance")))
+        rows[8].append(amount(flip(val(cf, "commonStockRepurchased"))))
     return rows
 
 
 def balance_section(c):
-    bal_a = by_date(c.bal_a)
+    bal_a, cf_a = by_date(c.bal_a), by_date(c.cf_a)
     annual = []
     for r in c.years:
         i = c.inc_a.index(r)
         now = shares_of(r)
         before = shares_of(c.inc_a[i + 1]) if c.shift(c.inc_a, i, 1) else None
-        annual.append((bal_a.get(r["date"][:10]), now, growth(now, before)))
+        annual.append((bal_a.get(r["date"][:10]), now, growth(now, before), cf_a.get(r["date"][:10])))
     now = shares_of(c.inc_q[0])
     before = shares_of(c.inc_q[c.n]) if c.shift(c.inc_q, 0, c.n) else None
-    annual.append((c.bal_q[0] if c.bal_ok else None, now, growth(now, before)))
-    bal_q = by_date(c.bal_q)
+    annual.append((c.bal_q[0] if c.bal_ok else None, now, growth(now, before), c.ttm_rows()[1]))
+    bal_q, cf_q = by_date(c.bal_q), by_date(c.cf_q)
     quarterly = []
     for d in c.q_rows:
         i = c.q_index(d)
         now = shares_of(c.inc_q[i])
         before = shares_of(c.inc_q[i + c.n]) if c.shift(c.inc_q, i, c.n) else None
-        quarterly.append((bal_q.get(d), now, growth(now, before)))
+        quarterly.append((bal_q.get(d), now, growth(now, before), cf_q.get(d)))
     out = ["## Balance sheet and funding", "", "Annual figures (balance sheet items at each period end)", ""]
     out += table([""] + c.cols, balance_rows(annual))
     out += ["", f"{unit_label(c.n)} figures (balance sheet items at each period end)", ""]
