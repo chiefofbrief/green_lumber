@@ -1,0 +1,7 @@
+# NAVN: Navan, Inc.
+
+Current growth: in line
+Current growth reason: At 8.6 times trailing sales, after nearly tripling since January 2026, the price assumes growth near 40% continues for several years and that losses turn into profits. The current growth read supports that pace for the near term, with sales up 40.3% in the latest quarter, booking value up 46% and recent customer wins still to move their travel budgets onto the platform. It does not support certainty over several years, since only about 9% of sales is under multiyear contract, there is no guidance, travel volumes can fall quickly in a downturn and free cash flow is thin. The price roughly matches the growth the read supports, with a narrow gap toward assuming more because it leaves little room if travel slows.
+
+Potential growth: in line
+Potential growth reason: The price assumes growth near 40% for several years, and the potential read sees AI helping Navan take share from older agencies and unmanaged booking, with growth in the 30s that could roughly double or triple sales. The read adds that this effect is likely already embedded in today's 35–40% growth, so the price pays for the share gains it describes. Further upside from licensing its Cognition agent framework or serving outside agents is speculative and small, while suppliers banning AI agents and general assistants reaching travellers directly cut the other way. The price roughly matches the growth the potential read supports, with no cushion for those threats.

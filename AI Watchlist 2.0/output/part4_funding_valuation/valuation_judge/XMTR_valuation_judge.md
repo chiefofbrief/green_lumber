@@ -1,0 +1,7 @@
+# XMTR: Xometry, Inc.
+
+Current growth: above
+Current growth reason: At 7.6x trailing sales, the highest of the last two years and about 19.5x gross profit for a business at breakeven, the price assumes growth near 40% for several years and lasting, substantial earnings. The current growth read supports the current pace into 2027: sales grew 36.8% over the trailing year and 39.7% in the latest quarter, guidance was raised, and the run rate is above $1B. Little of it is committed, though, with no backlog, negative free cash flow, growth funded by convertibles and new shares, and a warning that agentic AI could make the platform less relevant. The price pays for more years of near-40% growth and rising profit than the read establishes, so it assumes somewhat more growth than the read supports, by a moderate gap.
+
+Potential growth: in line
+Potential growth reason: The price assumes growth near 40% for several years, which matches the potential growth read's path of 30% to 40% for three more years taking sales to roughly $2B to $2.4B. On $2.2B of sales, today's enterprise value would be about 3x sales, back near its 2025 level, so the price already pays for most of that path. The read's support rests on AI pricing and supplier selection on every order and hard-to-replicate data, while agents could also route work around Xometry and no agent integration exists yet. The price roughly matches the growth this read supports and the gap is narrow.

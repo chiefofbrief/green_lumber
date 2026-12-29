@@ -1,0 +1,7 @@
+# PENG: Penguin Solutions, Inc.
+
+Current growth: below
+Current growth reason: At 1.5 times trailing sales, about 1.2 times the August quarter's annualized pace and 13.1 times earnings that may include one-off gains, the price assumes the recent surge in sales and earnings is largely not durable. The read finds sales up 67.7% in the latest quarter, management reportedly expecting about 40% growth in fiscal 2027, a record backlog, rising deferred revenue and six new AI customer wins. Much of the growth is memory pass-through that could reverse with prices, free cash flow was deeply negative and former large customers have shrunk, so part of the price's caution matches the read. The gap is moderate, with the price assuming somewhat less growth than the read supports.
+
+Potential growth: below
+Potential growth reason: The price gives little credit for the read's potential case. The read sees AI plausibly lifting the company without LED from about $1.48 billion toward $2.5 billion or more within a few years through repeat neocloud and sovereign deployments and CXL memory, at which today's EV would be about 1.0 times sales. It also warns that much of that would be low-margin memory pass-through, that large AI deployments have been hard to make recurring and that the memory cycle could turn the boost into a decline. Those warnings explain much of the discount, leaving a moderate gap in which the price assumes somewhat less growth than the read supports.

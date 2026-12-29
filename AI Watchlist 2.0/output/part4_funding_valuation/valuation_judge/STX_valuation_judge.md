@@ -1,0 +1,7 @@
+# STX: Seagate Technology Holdings plc
+
+Current growth: above
+Current growth reason: At 10.2 times sales and 31.7 times earnings measured at peak margins, the price assumes shortage pricing and today's margins largely hold and that growth continues well beyond the near term. The current growth read supports strong growth through 2027, with sales up 61.0% in the latest quarter, 2027 capacity reported sold out and management expecting 2027 growth to outpace 2026. It does not support the durability, since much of the growth is pricing, reservations are less binding than firm orders, and sales fell 36.7% and 11.3% in fiscal 2023 and 2024 when margins collapsed. The gap is moderate for 2027 and wider beyond it, so overall the price assumes somewhat more growth than the read supports.
+
+Potential growth: well above
+Potential growth reason: The price assumes that a cyclical hard-drive maker's elevated sales and margins become a lasting base for further growth. The potential growth read sees AI as a meaningful addition but not a multiple of today's business, with AI-related storage reaching roughly $5 billion to $8 billion of annual sales, constrained by terabytes per drive and three makers' capacity. Even with that gain, today's enterprise value would be about 7.4x to 8.3x sales, more than double the multiple of early 2025, and the pricing part of the gain is the most exposed to reversal. The gap is wide, with the price assuming far more growth than the read supports.

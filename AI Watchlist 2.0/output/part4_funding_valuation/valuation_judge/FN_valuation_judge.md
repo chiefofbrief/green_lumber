@@ -1,0 +1,7 @@
+# FN: Fabrinet
+
+Current growth: well below
+Current growth reason: At 2.3x trailing sales and 25.9x earnings, back near the EV/sales it carried when sales grew 17%, the price assumes today's 40% to 50% growth fades toward that earlier pace. The current growth read describes growth that is very fast and still speeding up: 50.7% in the September quarter, the seventh straight quarter of faster growth, with a guide implying about 43% for December and purchase obligations equal to about 62% of trailing sales. On that guide, today's enterprise value would be about 2.1x trailing sales. Customer concentration, a 20% drop in NVIDIA purchases and negative free cash flow justify some discount, but nothing in the read points to growth falling back to 17% soon, so the gap is wide.
+
+Potential growth: well below
+Potential growth reason: The price assumes growth falls back toward its earlier pace, while the potential growth read sees sales nearing an estimated $9.8B production capability within about two years, adding $4B to $5B mostly from AI data center optics. At $9.8B of sales, today's enterprise value would be about 1.2x sales, and steady 12% gross margins mean earnings would rise roughly in step. The capacity figure is an outside estimate, Fabrinet captures manufacturing rather than design value, and losing a major customer could leave plants underused. Even a much smaller addition would leave sales well above what the price assumes, so the gap is wide.

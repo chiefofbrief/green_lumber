@@ -1,0 +1,7 @@
+# DELL: Dell Technologies Inc.
+
+Current growth: well below
+Current growth reason: At 14.6 times earnings, close to the multiple it carried when sales grew 5-7%, the price assumes the surge in sales and earnings is near its peak and will fade. The current growth read supports far more for the next year: sales grew 72.1% over the trailing year and doubled in the latest quarter, and remaining performance obligations of about $174 billion equal 97% of trailing sales, with $144 billion due within twelve months. Memory-inflated traditional server prices that could fall, thin AI server margins, one large customer and growing customer financing justify a discount. They do not close the gap between a slow-growth multiple and a backlog pointing to much higher sales, so it is wide.
+
+Potential growth: well below
+Potential growth reason: The price assumes the surge fades, while the potential growth read sees annual AI server sales exceeding $100 billion within a year or two, roughly doubling the company from its fiscal 2026 size. It judges Dell among the best placed server makers, with enterprise relationships, services and financing that rivals lack, and a backlog running through fiscal 2028. The read also expects easy vendor switching, lower product margins and accelerator makers keeping more systems themselves to limit how much of the sales gain reaches earnings. Those limits narrow the gap for profits more than for sales, but the price still sits far below the read's outcome.

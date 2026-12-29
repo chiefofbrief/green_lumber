@@ -1,0 +1,7 @@
+# ASMIY: ASM International N.V.
+
+Current growth: below
+Current growth reason: At 31.2 times earnings, the bottom of its two-year range after a 33% fall despite a raised outlook, the price assumes today's growth slows well short of the 2027 outlook and treats the surge as a cyclical peak. The current growth read describes the company expecting 2027 revenue about 43% to 49% above TTM sales, funded entirely from its own cash with free cash flow near 20% of sales. If earnings rose in line with that outlook, today's price would be near 21x to 22x them, below any P/E of the last two years. The lack of backlog figures, an easy comparison and a record of sharp order swings give the price some reason for caution, so it assumes somewhat less growth than the read supports, a moderate gap.
+
+Potential growth: below
+Potential growth reason: A price that treats the 2027 outlook as a peak gives little credit to growth beyond it. The potential growth read sees AI plausibly lifting sales by half or more over two to three years, through more deposition steps at each node, the 1.4nm ramp and HBM investment, built on a long-held lead in atomic layer deposition. The read calls the gap moderate to wide, but that growth is of a similar size to the 2027 outlook already weighed against current growth, and the business depends on a few chipmakers and can swing from growth to decline within a year. The price therefore assumes somewhat less growth than the potential read supports, a moderate gap rather than a wide one.

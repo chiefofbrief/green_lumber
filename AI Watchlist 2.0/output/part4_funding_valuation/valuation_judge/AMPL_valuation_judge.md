@@ -1,0 +1,7 @@
+# AMPL: Amplitude, Inc.
+
+Current growth: in line
+Current growth reason: At 5.7 times trailing sales, the top of its two-year range and with no earnings, the price assumes growth holds near its recent 20% to 25% pace rather than fading toward the high teens. The read finds sales up 24.9% in the latest quarter and 20.2% over the trailing year, with remaining performance obligations up 27%, large customers up 31% and net retention improving to 104%. Part of the step-up comes from the Statsig acquisition, which fades after May 2027, while gross margin is falling as inference costs rise and the company still loses money. The gap is narrow, leaning slightly toward the price assuming more, so the price roughly matches the growth the read supports.
+
+Potential growth: in line
+Potential growth reason: The price assumes growth holds near 20% to 25%, and the read sees AI lifting growth several points a year above the core, adding perhaps $100M to $200M of annual sales within a few years against trailing sales of about $396M. Amplitude is well positioned through its Behavioral Graph, MCP server, agent launches and Agent Analytics. None of this is proven: no AI revenue is reported, new products may not earn more than their inference cost, the market is crowded and a clean signal will not come until after the Statsig boost fades. The price fits the read's range with a narrow gap, though it leaves little room for the margin pressure the read describes.

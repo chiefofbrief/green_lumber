@@ -1,0 +1,7 @@
+# SO: The Southern Company
+
+Current growth: in line
+Current growth reason: At 22.0 times earnings, upper end for a utility but ordinary for Southern's own history, the price assumes steady growth in line with 8% to 9% earnings guidance, with a modest premium for data center contracts. The current growth read finds sales up 7.9% over the TTM, led by Georgia Power, with about 21 GW of large-load contracts carrying minimum bills and capex up to $14.5 billion. Against that, part of the growth is pass-through fuel, Alabama base rates are frozen until 2029, much new capacity starts only in 2028 to 2030, and new shares help fund negative free cash flow. The price roughly matches the growth the read supports, with a narrow gap.
+
+Potential growth: below
+Potential growth reason: EV/sales is about where it was two years ago even though contracted load has grown to 21 GW, so the price has not re-rated for this growth. The potential growth read sees that load adding roughly $5 billion to $10 billion of annual revenue once connected, about 15% to 30% of today's sales, and the signed contracts with minimum bills make it firmer than most potential growth. Most of the step arrives from 2028 into the early 2030s, needs more debt and new shares, and regulators are steering part of the revenue toward lower bills for other customers. The price therefore assumes somewhat less growth than the potential read supports, a moderate rather than wide gap.

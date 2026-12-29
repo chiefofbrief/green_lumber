@@ -1,0 +1,7 @@
+# MYRG: MYR Group Inc.
+
+Current growth: in line
+Current growth reason: At 1.2 times sales and 26.1 times earnings measured at ten-year-high margins, the price assumes the step-up in growth and margins lasts, with growth near the 20% to 30% of 2026. The current growth read supports continued growth through 2027, with backlog up 38% to $3.68 billion, about 66% of trailing sales due within twelve months before master service agreement work, and Commercial & Industrial up 58% in the latest quarter. Some evidence is weaker than it looks, since the Valley purchase inflates reported growth and backlog, sales fell 7.7% in 2024, net debt has risen and a two-point margin slip would cut close to half of net income. The read does not support much more growth than the price already assumes, so the gap is narrow.
+
+Potential growth: below
+Potential growth reason: The price assumes growth near the recent pace, while the potential growth read sees AI-related demand adding $1.5 billion to $2.5 billion of annual sales over several years, roughly 35% to 60% above today's level, from data center electrical work and transmission and substation work. At that level, today's enterprise value would be near 0.75x to 0.9x sales, back in the range of 2025. The read calls this a large increase rather than a transformation, with much demand coming from other buildings and grid needs and the grid side reaching sales only over two to five years, subject to permits. The gap is moderate, with the price assuming somewhat less growth than the read supports.

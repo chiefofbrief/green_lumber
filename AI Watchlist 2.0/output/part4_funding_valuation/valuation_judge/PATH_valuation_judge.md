@@ -1,0 +1,7 @@
+# PATH: UiPath Inc.
+
+Current growth: well below
+Current growth reason: At 2.1 times sales and about 10 times free cash flow, the lowest in its two-year range, the price assumes growth fades from the low teens to little or none. The read describes growth of 12–14%, about half of sales due within 12 months, 97% gross retention and AI ARR above $250M growing more than 50%. It gives real reasons for caution, including subscription growth slowing to 9%, modest net retention and a cut ARR guide, which point to growth slowing toward high single digits. That is well above the near-absence of growth the multiple implies, so the gap is wide.
+
+Potential growth: well below
+Potential growth reason: The price assumes AI erodes the core business faster than it adds to it. The read's strong case has UiPath lifting growth to the high teens and adding around $1B to annual sales over five years, while its weak case still has sales growing at a low-teens pace or slower as AI offsets the robot business. The read calls the gap modest in the weak case, but since the price sits at or below even that case, and that case implies at least the growth that already leaves a wide gap against current growth, the overall gap is wide rather than moderate. The read's doubts about reinvention, falling R&D and competition for orchestration are serious, but the price assumes more erosion than the read describes in either case.

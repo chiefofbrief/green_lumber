@@ -1,0 +1,7 @@
+# XE: X-Energy, Inc. Class A Common Stock
+
+Current growth: well above
+Current growth reason: At 13.4x trailing sales and an enterprise value of about $2.7 billion, the price assumes X-energy will build and sell reactors and fuel in the 2030s, with almost none of its value resting on today's business. The current growth read shows fast growth, with trailing sales up 125%, but it is development and cost-share work sold below direct cost at a -53% gross margin. Free cash flow of -$489 million, capex above sales, a 31.1% revenue drop in 2024 and reliance on a few counterparties mean this revenue cannot carry the valuation on its own, even if it grew into the hundreds of millions. The price assumes far more growth than current growth supports, and the gap is wide.
+
+Potential growth: in line
+Potential growth reason: The price assumes a reactor business in the 2030s, discounted for delay, overruns and further funding. The potential growth read says that if Amazon's 5 GW, the Tract projects and the Cascade plant are built, reactor, fuel and service sales could reach billions of dollars a year, many times today's $198 million, so an enterprise value of about one such year of sales does not assume full success. The read also gives heavy reasons to discount that outcome: no reactor sales before the early 2030s, contingent commitments, fuel plant delays and cost increases, and dilution ahead. Weighing those risks, the price sits between failure and success and roughly matches the growth the read supports.

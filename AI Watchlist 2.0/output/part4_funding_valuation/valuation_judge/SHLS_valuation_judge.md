@@ -1,0 +1,7 @@
+# SHLS: Shoals Technologies Group, Inc.
+
+Current growth: in line
+Current growth reason: At 2.1 times sales, near the low end of its two-year range, the price assumes the recent 44% to 49% growth fades quickly to roughly the pace of the order book. The read expects growth to slow considerably in 2027, with backlog and awarded orders up only 9.8% from a year earlier, new orders slightly below sales and much of the headline rate a recovery from the 2024 slump. A margin recovery could lift earnings faster than sales and leaves the price slightly on the low side, but customer concentration and negative free cash flow argue against a wider gap. The price roughly matches the growth the read supports.
+
+Potential growth: below
+Potential growth reason: The price gives essentially no credit for DC power equipment for data centers, where even a few hundred million dollars a year would be large against $648M of sales. The indirect route, AI raising electricity demand for solar and storage, is already part of demand and cannot be measured separately. The read is cautious about the direct route: nothing ships to data centers yet, the company calls it an emerging application that may take years, it has no record of new lines outside solar, and sales are unlikely before 2028. The price therefore sits somewhat below what the read supports, with the gap resting on an unproven outcome and further clouded by the pending ARRAY merger.

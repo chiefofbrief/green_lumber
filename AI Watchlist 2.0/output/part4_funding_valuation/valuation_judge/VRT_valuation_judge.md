@@ -1,0 +1,7 @@
+# VRT: Vertiv Holdings Co
+
+Current growth: below
+Current growth reason: At 5.5 times sales and 34.4 times earnings, the lowest P/E of the last two years, the price assumes strong growth continues for a time but slows well below the latest quarter's 61% and the trailing 35%. The current growth read supports more, with a $15.0 billion backlog about 1.5 times 2025 sales and mostly due within 12 to 18 months, organic orders more than doubling again, raised 2026 guidance and above-market organic growth signaled for 2027. It cautions that the 61% quarter partly reflects lumpy large projects and that large customers can defer some orders. Even so, growth well above the slowdown the price implies looks committed for the next year or so, so the gap is moderate.
+
+Potential growth: well below
+Potential growth reason: The price assumes growth slowing well below today's pace, while the potential growth read judges Vertiv very well placed across power, liquid cooling, racks and on-site power, with AI demand plausibly taking sales to around twice today's level over several years. At about $26 billion of sales, today's enterprise value would be near 2.8x sales, below anything in the last two years. The read sets real limits, including the pace of data center spending, price pressure from large customers and whether its 800 V DC products replace conventional UPS sales. Growth beyond the next two years rests on orders not yet committed, but if the read's outcome comes through, the price assumes far less growth than it supports.

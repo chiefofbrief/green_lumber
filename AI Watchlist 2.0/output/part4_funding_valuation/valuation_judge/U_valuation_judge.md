@@ -1,0 +1,7 @@
+# U: Unity Software Inc.
+
+Current growth: above
+Current growth reason: At 10.8 times trailing sales and about 39 times free cash flow, the highest multiple in two years and measured at margins above their usual level, the price assumes growth in the 20s to 30s continues for several years, led by advertising. The current growth read supports strong growth now, with sales up 32.2% in the September quarter, seven straight quarters of rising growth and the Grow segment up 44% on the Vector ad platform. But it expects that acceleration to slow, since advertising revenue has no contracts behind it, growth rests on one ad platform in a competitive market, AppLovin is challenging its ad-data collection and comparisons get harder. The read calls the gap narrow to moderate, but because the price needs several years of a pace the read expects to fade, it assumes somewhat more growth than the read supports.
+
+Potential growth: above
+Potential growth reason: The price assumes 20% to 30% growth for three or four years, which would add roughly $1.6–4B of annual sales. The potential read sees advertising adding several hundred million to over a billion dollars of annual sales over some years and the creation side adding tens to low hundreds of millions, mostly not before 2028. The price's path sits at or beyond the top of that combined range, and the read names a risk running the other way in AI that generates interactive content directly and bypasses the engine. So the price assumes somewhat more growth than the potential read supports, with a moderate gap.

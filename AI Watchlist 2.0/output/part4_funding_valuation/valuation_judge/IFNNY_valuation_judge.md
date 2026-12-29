@@ -1,0 +1,7 @@
+# IFNNY: Infineon Technologies AG
+
+Current growth: in line
+Current growth reason: At 4.3 times trailing sales, 43.2 times earnings and about 3.5 times guided fiscal 2027 sales, the price assumes the recent acceleration continues roughly as guided. The read finds quarterly growth improving for seven straight quarters to 19.3%, guidance of 22% growth to €20 billion and orders exceeding shipments, with much of the guided increase already in the run rate. Offsetting this, growth comes off a cyclical downturn, part is acquired and most of the business is automotive and industrial. A price that assumes guidance is met fits that picture, so the gap is narrow, with only the demanding P/E leaning somewhat ahead.
+
+Potential growth: in line
+Potential growth reason: The price already assumes fiscal 2027 guidance of about €20 billion. The read judges AI data center power could add perhaps 15% to 25% to sales over several years, taking them to roughly €19 to €20 billion, about where guidance already sits, so much of that potential is already priced. A P/E of 43.2x asks for earnings growth beyond what that sales gain alone would bring, and further upside depends on 800 V DC designs and solid-state transformers reaching scale amid competition. The price therefore roughly matches the potential growth the read supports, leaning slightly ahead of it by a narrow margin rather than far enough to call above.

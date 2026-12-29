@@ -1,0 +1,7 @@
+# NVMI: Nova Ltd.
+
+Current growth: in line
+Current growth reason: At 9.0 times trailing sales, 31.1 times earnings at normal margins and about 7.8 times the September quarter's annualized pace, the price assumes Nova keeps growing at roughly its 2024 and 2025 pace of about 30% for some years, without counting on more. The read finds growth speeding up from 10.3% to 28.2% over three quarters, back near that pace, with purchase commitments for 2026 to 2028 supporting it. It also notes thin remaining obligations, cancellable orders, customer concentration and a 9.3% sales fall in 2023, which explain why the price does not pay for more. The price pays for about the growth the read supports, so the gap is narrow.
+
+Potential growth: in line
+Potential growth reason: The price assumes roughly 30% growth for some years, and the read sees AI adding several hundred million dollars of sales over several years, enough to sustain 20% to 30% growth for longer than a normal equipment cycle. At about $1.6 billion of sales, today's EV would be about 5.6 times sales, below its two-year range, which leaves some room for that longer run. The read itself calls its case an extrapolation without guidance and notes that a pause in chipmaker budgets would delay it. The read describes the price as somewhat below but with a narrow gap, and weighing the whole section the gap is too small to call below, so the price roughly matches the potential growth the read supports.

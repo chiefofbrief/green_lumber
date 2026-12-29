@@ -1,0 +1,7 @@
+# PUBM: PubMatic, Inc.
+
+Current growth: above
+Current growth reason: At 3.4 times trailing sales, the highest in two years and about three times the multiple of late 2025, the price assumes the recent recovery to double-digit growth lasts well beyond the easy comparisons that produced it and that profits return. The current growth read gives less support: the 10.5% and 17.1% growth of mid-2026 came after falls a year earlier, September sales are up only about 11% over two years, comparisons get harder from June 2027, and there is no backlog. Its positives are real, with new publishers, free cash flow at about 14% of sales and about $100M of net cash, which keeps the multiple from being high in itself. The price assumes more growth than the read supports, with a moderate to wide gap and little room if growth falls back toward the low single digits of the past two years.
+
+Potential growth: above
+Potential growth reason: The potential read sets out a wide range, from AI yield products and agentic buying sustaining mid-teens growth and adding $100–200M of annual sales, to AI assistants shrinking open-web traffic and causing a net decline. The price roughly matches the favourable end of that range rather than its middle. It pays for growth the read says has yet to be shown, with AI's share of the recovery unmeasured and a clearer contribution not expected until 2027 and 2028. Because it leaves nothing for a downside the read calls equally real, the price assumes somewhat more growth than the potential read supports, by a moderate margin.

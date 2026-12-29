@@ -1,0 +1,7 @@
+# EME: EMCOR Group, Inc.
+
+Current growth: below
+Current growth reason: At 1.5 times sales and 19.8 times earnings, in the lower half of its two-year range, the price assumes growth fades from today's 22% to 29% back toward the 12% to 17% EMCOR managed from 2021 to 2025. The current growth read supports more, with record remaining obligations of $18.57 billion up 47%, $14.36 billion expected to convert within a year, acquisitions adding revenue and a raised 2026 outlook, so growth near 20% for another year looks well supported. The read also notes limits: the UK sale holds 2026 growth down, part of growth depends on further acquisitions, data centers are nearly half of contracted work and skilled labor binds. With a probable one-off gain and record margins flattering the multiples slightly, the gap is moderate.
+
+Potential growth: below
+Potential growth reason: The price assumes a return to the historical growth rate, while the potential growth read sees data center work lifting total sales by perhaps a third to a half over a few years, to roughly $26 billion to $30 billion. At that level today's enterprise value would be near 1.0x to 1.15x sales, around the bottom of the last two years' range. The read stresses that EMCOR's diversified base and large services business dilute the AI effect, that it owns no scarce equipment, and that growth beyond 2027 depends on new awards and labor. The gap is therefore moderate rather than wide.

@@ -1,0 +1,7 @@
+# DOCN: DigitalOcean Holdings, Inc.
+
+Current growth: in line
+Current growth reason: At 9.8 times trailing sales and about 5.7 times the sales 2027 guidance implies, after a 39% fall since the quarter ended, the price assumes the acceleration continues roughly as guided, with about 60% growth in 2027 and slowing after that. The current growth read describes five straight quarters of acceleration to 39.9%, remaining obligations up from $134M to $800M in nine months and guidance of at least 60% growth in 2027. It also gives reasons for caution the price seems to weigh: gross margin fell from 60% to 50%, the top 25 customers rose to 27% of sales, net debt rose to $1.21B and the core cloud grows only about 11%. The price takes the guidance largely at face value and roughly matches the growth the read supports.
+
+Potential growth: in line
+Potential growth reason: The price assumes guided growth that slows after 2027, and the potential read sees sales more than doubling within two to three years if AI demand holds, with Managed Agents and Agent Droplets adding from 2027. On today's enterprise value, sales of about $2.2B would mean about 5 times sales, close to the 2025 multiple, though lower margins and heavier capital needs mean that multiple buys less than it did. The read's upside rests on conditions the price leaves open: demand from a concentrated customer group, financing for new capacity and competition from hyperscalers and larger GPU clouds. The price roughly matches the growth the potential read supports.

@@ -1,0 +1,7 @@
+# ALAB: Astera Labs, Inc. Common Stock
+
+Current growth: below
+Current growth reason: At 22.6 times sales and 79.1 times earnings, near the bottom of its own range after a 41% fall since September, the price assumes the guided December quarter arrives but growth then slows sharply from today's triple-digit pace. The current growth read shows growth speeding up, from 153.7% in September to a guided 170% to 177% in December, which would put the quarterly pace near $3 billion a year, roughly double TTM sales. Real reasons for caution, including extreme customer concentration, little contracted visibility beyond December and one abandoned networking design, justify a discount. But a multiple that more than halved while growth accelerated means the price assumes somewhat less growth than the read supports, a moderate gap.
+
+Potential growth: well below
+Potential growth reason: The price leans heavily on the downside and gives little credit to the upside. The potential growth read sees sales plausibly reaching several times today's level over the next few years if Scorpio wins more scale-up designs and optical and CXL products reach volume. At three times TTM sales, today's EV would be about 7.5 times sales, a low multiple for a fabless business with gross margins above 70%. The read stresses that outcomes are unusually wide in both directions and that optical and CXL add only beyond the next year or two, but the price still assumes far less growth than the potential read supports, a wide gap.

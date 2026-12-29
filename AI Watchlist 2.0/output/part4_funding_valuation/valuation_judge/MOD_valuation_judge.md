@@ -1,0 +1,7 @@
+# MOD: Modexus Solutions, Inc.
+
+Current growth: above
+Current growth reason: At 4.0x trailing sales and about 62x earnings adjusted for a one-off loss, set close to Samsung's cash offer, the price assumes the company delivers 40% to 55% annual growth for three years and restores its margins. The current growth read describes fast growth short of that: trailing sales rose 35.1%, data center cooling rose 95%, and a hyperscale customer committed to more than $4B over 2027 to 2029, but first-half fiscal 2027 growth was 31% against a guide of about 52.5%. Component shortages, a gross margin slipping to about 21%, negative free cash flow and rising debt add strain. Even on guided sales and a 6% net margin the price would be over 45x earnings, so it assumes somewhat more growth than the read supports, by a moderate gap, although the Samsung offer now sets the price.
+
+Potential growth: in line
+Potential growth reason: The price, set near Samsung's offer, assumes the company's target path of fast growth for three years. The potential growth read describes about that path: up to $6.5B of data center revenue by fiscal 2029, about four times today's segment, with AI cooling adding $4B to $5B of annual sales within about three years from a portfolio that spans the whole facility. At about $8B of total sales and a 7% net margin, today's market cap would be about 24x earnings. The path depends on building capacity, ending shortages and restoring margins, but the price already pays for most of it, so it roughly matches the read and the gap is narrow.

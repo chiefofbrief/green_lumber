@@ -1,0 +1,7 @@
+# AMD: Advanced Micro Devices, Inc.
+
+Current growth: in line
+Current growth reason: At 17.3 times sales and 104.2 times earnings, about twice its 2025 multiples, the price assumes growth speeds up to about the 80% guided for 2027 and stays high afterwards. The current growth read supports that acceleration, with TTM growth rising to 41.9%, data center sales nearly doubling, December quarter guidance of 65% growth, $22.21 billion of 2027 purchase commitments and OpenAI's 6-gigawatt agreement. That evidence rests on guidance and supply commitments rather than firm orders, since remaining performance obligations are only $246 million and many orders can be cancelled. The price roughly matches the growth the read supports, but already counts on the guidance being delivered.
+
+Potential growth: in line
+Potential growth reason: The price already counts on most of the potential case arriving within a few years. The potential growth read sees more than $94 billion of sales in 2027 and potentially well above $100 billion within a few years, and at $100 billion today's EV would be about 7.9 times sales, near AMD's 2025 range. Gains beyond that need sales well above $100 billion, depending on ROCm maturing, wafer and HBM supply, and customers AMD has helped finance continuing to deploy. The price roughly matches the growth the potential read supports, with a narrow gap and little room if those risks slow the ramp.

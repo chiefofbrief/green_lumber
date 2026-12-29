@@ -1,0 +1,7 @@
+# FIG: Figma, Inc.
+
+Current growth: well below
+Current growth reason: At 4.2 times trailing sales, the lowest since listing and after a 33% fall since the quarter ended, the price assumes growth slows sharply from 40%-plus or that AI erodes the seat-based business. The current growth read describes sales growth of 38–50% in every quarter for two years, 42.8% in the latest, with net revenue retention above 130%, $1.62B of net cash and positive free cash flow. Its soft spots, slower growth in remaining obligations, a 5.5pp easing in September and falling gross margin, do not point to the sharp slowdown the price implies. The price assumes far less growth than the read supports, and the gap would close only if AI tools from model providers began to show in sales, which they have not.
+
+Potential growth: well below
+Potential growth reason: The price assumes sharp slowing or erosion, while the potential read sees AI possibly adding a sum comparable to today's $1.40B of sales over several years through AI credits, add-on packs, pay-as-you-go plans and Figma Make widening its users. The read is clear the outcome runs both ways, since agents could reduce paid seats and Figma depends on model providers that also compete with it. Even so, the price weighs that downside far more heavily than the read does. The price assumes far less growth than the potential read supports, and the gap is wide.

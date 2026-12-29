@@ -1,0 +1,7 @@
+# WIX: Wix.com Ltd.
+
+Current growth: well below
+Current growth reason: At 1.6 times trailing sales and about 9 to 13 times free cash flow, after a 73% fall since December 2024, the price assumes Wix's growth fades toward nothing, with AI eroding the core and Base44 bringing no lasting gain. The current growth read describes sales growth of 12.4–14.9% in each of the last eight quarters, bookings in line with revenue and 83% of $878M of remaining obligations due within a year. It gives the price some support, since the older business probably grows at a high single-digit rate, the CFO expects the core to stay broadly flat and free cash flow is falling. Even so, the growth the read describes sits well above the fade the price assumes, and the gap is wide.
+
+Potential growth: well below
+Potential growth reason: The price gives little weight to AI, while the potential read sees it adding several hundred million dollars of annual sales within a few years, and more than $1B if Base44 becomes a leading AI app builder, against $2.2B of sales today. Base44 already has a reported $100M of recurring revenue that should keep rising through 2027. The read names the risk the price seems to weigh, general AI coding tools eroding the core website business, along with Base44 customers who can leave quickly and close to $1B of net debt. Even a modest net effect would not produce the fade the price assumes, so the price assumes far less growth than the potential read supports.

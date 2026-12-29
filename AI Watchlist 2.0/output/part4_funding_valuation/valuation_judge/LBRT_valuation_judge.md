@@ -1,0 +1,7 @@
+# LBRT: Liberty Energy Inc.
+
+Current growth: below
+Current growth reason: At 0.8 times sales, near the bottom of its range, the price assumes Liberty stays a cyclical fracturing company with roughly flat sales and gives little credit to power. The current growth read sees the recent sales rebound as cyclical and unlikely to last, but adds a firm 400 MW reservation from Vantage for 2027 that could bring roughly $200 million to $400 million a year, about 5% to 9% of today's sales. Those sales are unpriced while the debt that funds the build is already in the EV, and the read gives no dollar values and final contracts are unsigned. The price therefore assumes somewhat less growth than the read supports, a modest gap.
+
+Potential growth: well below
+Potential growth reason: The price credits almost none of the power opportunity, valuing Liberty as an ordinary oilfield-services company with flat sales. The potential growth read sees 1.5 to 2.5 GW of on-site gas power for data centers adding about $1 billion to $2.5 billion a year by 2028 to 2031, roughly 25% to 55% of today's sales. The read calls that sizing uncertain and names real risks, including no record in utility-scale power, likely need for outside money and possible delays from equipment, permits and gas supply. Even so, the price assumes far less growth than the potential read supports, a wide gap whose width depends on the agreements becoming delivered revenue.

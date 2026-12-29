@@ -1,0 +1,7 @@
+# NVTS: Navitas Semiconductor Corp
+
+Current growth: well above
+Current growth reason: At 33.8 times trailing sales of $40.4 million, with large losses and a gross margin far below its usual range, the price assumes sales grow many times over as its chips are adopted in 800-volt AI racks. The read describes a business only just back to growth, with one quarter up 38.4% against a weak comparison while trailing sales fell 28.6% to about half of 2024's level. It finds no AI volume production yet, an undisclosed base behind the expected 2027 tripling, cancellable orders through two distributors and break-even not expected before 2029 or 2030. Paying more than 30 times sales for that leaves a very wide gap, with the price assuming far more growth than the read supports.
+
+Potential growth: well above
+Potential growth reason: The price treats the read's upper case as likely, since on $300 million of sales today's EV would be under 5 times sales. The read sees AI plausibly lifting sales to a few hundred million dollars only if 800 V DC designs reach scale and Navitas wins meaningful share against much larger rivals, and otherwise adding only tens of millions. It places meaningful AI revenue in 2028 or later and calls Navitas an early, small specialist in a market not yet formed that must reinvent itself. Because the price pays largely for two uncertain conditions both succeeding, years before the read expects them to show, the gap is wide.

@@ -1,0 +1,7 @@
+# TER: Teradyne, Inc.
+
+Current growth: below
+Current growth reason: At 7.1 times trailing sales and 26.0 times earnings at normal margins, near the bottom of its two-year ranges, the price assumes growth has levelled off and sales hold near the current level. The read finds trailing sales up 74.9% mostly on AI test demand, and although quarterly sales have been flat at about $1.3B, its forward signs point to more: a backlog reportedly headed for a record, unchanged customer plans for 2027, sharply higher purchase commitments and rising R&D and capex. Little is contracted beyond a year, orders can be delayed or cancelled, customers are concentrated and tester sales fell in 2022 and 2023, which justify caution. Weighing both, the gap is narrow to moderate, with the price assuming somewhat less growth than the read supports.
+
+Potential growth: below
+Potential growth reason: A price that assumes sales hold near today's level gives little credit to the read's larger opportunity. The read sees AI-related test sales growing from roughly $3B to $5B or more within a few years, lifting total sales toward $7B or beyond, at which today's EV would be about 5 times sales, helped by rising test time per device, HBM share gains and link and optical test. The path will be uneven with customers' capacity cycles, compute test requires winning against a stronger incumbent and robotics is unproven. Those limits narrow the gap to moderate, with the price assuming somewhat less growth than the read supports.

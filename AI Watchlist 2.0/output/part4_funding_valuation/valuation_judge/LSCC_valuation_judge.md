@@ -1,0 +1,7 @@
+# LSCC: Lattice Semiconductor Corporation
+
+Current growth: above
+Current growth reason: At 32.7 times trailing sales, about 23 times the annualized October quarter and about 17 times targeted 2027 sales, the price assumes very fast growth continues well beyond 2027. The read finds real momentum, with FPGA sales up 89% organically, data center demand driving 132% growth in Compute and Communications, supply allocation and a target of at least 60% growth next year, which supports a high multiple for the next year or so. It does not support several more years at that pace, since the AMI boost laps in July 2027, contracted demand is small and cancellable, distributors are concentrated and sales fell 30.9% in 2024. The gap is moderate, with the price somewhat ahead of the growth the read supports.
+
+Potential growth: above
+Potential growth reason: The price treats the top of the read's potential range as a starting point for further growth. The read judges AI servers could plausibly carry Lattice to $1.5 to $2 billion of annual sales within a few years, and even at $2 billion today's EV would be about 13 times sales. The read limits growth beyond that, because Lattice's FPGAs are a small-value supporting component tied to server numbers, the combined AMI offer is unproven and depends on integrating a $1.6 billion acquisition, and design wins take a year or two to reach volume. The price leaves little room for those limits, so it assumes somewhat more growth than the read supports, by a moderate gap.

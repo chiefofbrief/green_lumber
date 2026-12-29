@@ -1,0 +1,7 @@
+# GTLB: GitLab Inc.
+
+Current growth: in line
+Current growth reason: At 6.9 times trailing sales and about 30 times free cash flow, the price assumes the multiyear slowdown stops near 20% and that AI usage turns into reported sales. The current growth read gives evidence both ways: reported growth has slowed every quarter to 20.2%, self-managed subscriptions slowed and licence revenue fell, but net new recurring revenue grew 56%, guidance was raised and the AI run rate of over $160M has not yet reached reported sales. The price already counts on the slowdown ending, which the forward signals support but the reported figures do not yet show. The gap leans slightly toward the price assuming more but is narrow, so the price roughly matches the growth the read supports.
+
+Potential growth: below
+Potential growth reason: The price assumes growth holding near 20%, while the potential read sees AI consumption plausibly reaching several hundred million dollars a year on a $1.1B base, enough to lift total growth well above 20% from 2027. That is somewhat more growth than the price needs. The read itself limits the gap: some consumption may replace seat spending, agents could reduce paid developers, GitHub competes with Microsoft's backing, and the likely outcome is a substantial uplift that partly offsets erosion rather than a doubling of sales. So the price assumes somewhat less growth than the potential read supports, with a moderate gap.

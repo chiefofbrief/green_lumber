@@ -1,0 +1,7 @@
+# POWL: Powell Industries, Inc.
+
+Current growth: in line
+Current growth reason: At 4.1 times sales and 27.4 times earnings measured on margins far above the company's longer history, the price assumes the margin step-up largely holds and sales grow faster than the 14% of fiscal 2026, roughly in line with the backlog. The current growth read supports at least that, with about $1.3 billion of the $2.7 billion backlog due in fiscal 2027, bookings twice the year's sales and September-quarter growth of 33%. Its main cautions bear on margins rather than volume, including weaker pricing as equipment becomes easier to obtain, more competition for data center work and strained capacity and labor. The price assumes slightly less growth than the read supports, but because it already sets a high multiple on peak margins, the gap is narrow.
+
+Potential growth: below
+Potential growth reason: The price assumes growth roughly in line with the backlog, not the potential growth read's view that AI could lift sales by half or more over a few years, to roughly $1.9 billion. At that level today's enterprise value would be near 2.7x sales, close to where the shares traded before the AI orders arrived. The read ties the upside to conditions it cannot confirm, since Powell is small, capex is low and conversion depends on adding yard space and labor while keeping project discipline. With most backlog in oil, gas and utility work and an 800 V DC shift possible, the gap is moderate rather than wide.

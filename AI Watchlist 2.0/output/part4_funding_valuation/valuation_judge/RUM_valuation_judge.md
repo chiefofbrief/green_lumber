@@ -1,0 +1,7 @@
+# RUM: Rumble Inc.
+
+Current growth: in line
+Current growth reason: At about six times a run rate near $390 million that includes the acquired Quake AI business, the price assumes the GPU business holds its revenue and grows only modestly, constrained by funding. The current growth read supports that lift in hand: Quake AI alone would more than double sales from the trailing level, and the video business grew 15% with help from Tether's advertising commitment. It also gives strong reasons not to pay much more, since the acquired lift fades from mid-2027, new contracts have no stated value, free cash flow is deeply negative, more debt or shares are expected, five customers supplied 68% of sales and the fleet is ageing H100s. The price pays for the in-hand revenue and a little more, so it roughly matches the read and the gap is narrow.
+
+Potential growth: below
+Potential growth reason: The price gives limited credit for growth beyond the current fleet. The potential growth read says contracts such as Together AI's B300 capacity and the Maysville site could add hundreds of millions of dollars a year around 2027 to 2028 if funded and built, while the reported target of more than $3 billion of AI revenue rests on one report and unsecured financing. A short record in GPU cloud, limited management experience and harder, dearer financing point to that growth arriving late or needing heavy dilution. The price sits below the read's funded case but near its constrained one, so it assumes somewhat less growth than the read supports, by a moderate gap.

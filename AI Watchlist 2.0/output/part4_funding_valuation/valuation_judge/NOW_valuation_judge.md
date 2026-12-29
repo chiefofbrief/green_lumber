@@ -1,0 +1,7 @@
+# NOW: ServiceNow, Inc.
+
+Current growth: well below
+Current growth reason: At 5.6 times trailing sales, the lowest in two years after a 41% fall since the quarter ended, the price assumes growth fades well below its long-held 20% with lower margins persisting. The current growth read supports far more for the near term: sales grew 21.8% over the trailing year, annual growth has stayed between 20.9% and 23.8% since 2022, and $29.7B of remaining obligations is up 22%, with the portion due within a year up 20%. Its limits are real, including organic growth probably in the high teens, eased near-term contracted growth, a swing into net debt from acquisitions and AI pressure on seat pricing. Even so, the price assumes far less growth than contracted revenue points to, and the gap is wide.
+
+Potential growth: well below
+Potential growth reason: The price implies fading growth, while the potential read sees AI annual contract value of about $1.7B, already about 11% of sales, possibly reaching a quarter to a third of sales over several years and adding perhaps $4–6B a year. It expects AI to start lifting reported growth in 2027 and 2028. The read's main caution, that agents replacing seats reduce seat revenue and that AI has so far sustained growth rather than raised it, is the one the price seems to weigh most. Even allowing for that, the price assumes far less growth than the potential read supports, and the gap is wide.

@@ -1,0 +1,7 @@
+# AVGO: Broadcom Inc.
+
+Current growth: below
+Current growth reason: At 42.5 times earnings, near the low end of its two-year range, the price assumes strong growth continues into fiscal 2027 but falls well short of management's targets. The current growth read shows growth that is fast, accelerating for six quarters to 96.7%, and unusually well covered, with about $65 billion of firmly committed revenue due within 12 months and a $125 billion AI revenue forecast for fiscal 2027. Customer concentration and Broadcom's financing of some AI lab customers justify a discount on the targets. But the contracted revenue alone points to growth well above what the price implies, so it assumes somewhat less growth than the read supports, a moderate gap.
+
+Potential growth: well below
+Potential growth reason: The price gives only partial credit to a path that is partly under contract. The potential growth read sees total sales roughly doubling in fiscal 2027 and nearly tripling by fiscal 2028 if the AI targets of $125 billion and about $230 billion are met, which would put today's EV at about 6 times those sales and the price at about 14 times those earnings. The read warns that the upper end depends on frontier labs' funding, data center construction and power, lower-margin rack sales and customers staying with Broadcom. Even allowing for that, the price assumes far less growth than the potential read supports, a wide gap.

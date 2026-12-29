@@ -1,0 +1,7 @@
+# KC: Kingsoft Cloud Holdings Limited
+
+Current growth: below
+Current growth reason: At 1.4 times trailing sales, the lowest of the last two years after a 29% fall since the quarter ended, the price assumes current growth either fades or keeps consuming outside money so that little reaches shareholders. The current growth read describes strong, AI-led growth, with sales up 40.4% in the September quarter and AI cloud billings up 115%, and servers already bought should keep adding revenue. It also explains much of the low price: capex at about half of sales, negative free cash flow, reliance on debt and new shares, two customers at 35% of sales and chip supply capped by export controls. Counting that dilution and funding risk, the price assumes somewhat less growth than the read supports, with a moderate gap.
+
+Potential growth: well below
+Potential growth reason: The price assumes fading or value-consuming growth, while the potential read sees AI cloud billings near CNY 7B a year adding several billion yuan of sales a year, keeping growth well above 30% and possibly doubling sales within a few years. On sales, the price assumes far less growth than that, and the gap is wide. The read's limits keep it from being wider still: growth depends on GPUs under export controls, on lenders and investors continuing to fund servers, and on the AI budgets of a few large customers. Even allowing for those, the price assumes far less growth than the potential read supports.

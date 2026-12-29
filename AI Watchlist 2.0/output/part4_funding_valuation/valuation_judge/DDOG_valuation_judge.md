@@ -1,0 +1,7 @@
+# DDOG: Datadog, Inc.
+
+Current growth: in line
+Current growth reason: At 15.5 times trailing sales, after a 29% fall since the quarter ended, the price assumes growth slows from 35% to the mid-to-high 20s and holds there for several years. The current growth read supports about that: guidance implies about 26% next quarter as the largest AI-native customer drops to its minimum commitment, while the business outside the AI cohort grows in the high 20s with net revenue retention above 120%. Slowing growth in remaining obligations and the risk of other AI customers cutting usage could push growth below that base, but usage pricing would show a recovery quickly too. The gap is narrow, so the price roughly matches the growth the read supports.
+
+Potential growth: in line
+Potential growth reason: The price assumes growth in the mid-to-high 20s for several years, and the potential read sees AI keeping growth in the 20s to 30s for longer than Datadog's size would otherwise allow. Five years at 25% would take sales to about $13B, putting today's $66B enterprise value at about 5 times those sales, which leaves a narrow gap toward the price assuming less. The read does not describe a business multiplying many times over, and names real limits in clouds and model providers building their own tracing and AI customers pushing down usage and price. Weighing those, the price roughly matches the growth the potential read supports.

@@ -1,0 +1,7 @@
+# RDVT: Red Violet, Inc.
+
+Current growth: in line
+Current growth reason: At 10.1 times trailing sales and 65 times clean, rising earnings, near the top of its two-year range, the price assumes growth near 20% continues for many years with profits rising faster than sales. The current growth read supports growth near 20% well, with sales up 20.0% over the trailing year and 20.2% in the latest quarter, about 20% in four of the last five years, no customer above 10% of revenue and strong free cash flow. It shows no sign of faster growth, with flat remaining obligations and no guidance. The price roughly matches the growth the read supports, with a narrow gap toward assuming more because the multiple rose while growth held steady.
+
+Potential growth: in line
+Potential growth reason: The price assumes growth near 20% for many years, and the potential read expects AI to help sustain growth above 20% so that sales could roughly double over four years, about 19% a year. AI would add perhaps $30–80M of annual sales through more identity checks against AI-enabled fraud and more automated queries, as steady share gains rather than a drastic change. That is close to what the price assumes, so the gap is narrow. The read's limits, licensed public-record data, larger rivals with similar data, no agent product yet and possible privacy rules, argue against assuming more, so the price roughly matches the growth the potential read supports.

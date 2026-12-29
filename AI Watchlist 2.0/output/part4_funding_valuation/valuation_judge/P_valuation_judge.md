@@ -1,0 +1,7 @@
+# P: Everpure, Inc.
+
+Current growth: in line
+Current growth reason: At 9.5 times sales, above every quarter-end of the last two years, the price assumes the acceleration holds and management's fiscal 2028 target of about $7 billion is reached, with growth continuing beyond it. The current growth read supports much of that, with sales up 36.6% over four quarters and 51.4% in the latest quarter, remaining performance obligations up 44% and two hyperscale customers underpinning the target. The weaker parts sit where the price leans hardest: most growth is cancellable product sales, the hyperscale business rests on two customers, and some growth may be flash costs passed on. The price roughly matches the supported growth but allows little for slippage, so the gap is narrow and its risk runs downward.
+
+Potential growth: in line
+Potential growth reason: The price pays for most of the first step to $7 billion and only part of the potential growth read's further path to about twice today's size. The read sees hyperscalers replacing disk with dense flash and flash becoming a tier for inference context, which would leave today's enterprise value at about 4.8x doubled sales. The rest of that path is the least proven, with PureKVA lacking revenue, the Data tools likely to add only modestly and the AI share of hyperscale demand uncertain. The price assumes somewhat less than the full doubling, but the gap is narrow given how much of it rests on two customers and unproven products.

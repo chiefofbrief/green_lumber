@@ -1,0 +1,7 @@
+# SNDK: Sandisk Corporation
+
+Current growth: below
+Current growth reason: At 3.4 times sales and 5.3 times peak earnings, the price assumes today's profits are near a peak and fade sharply once flash prices fall, with little growth beyond the contracts. The current growth read supports more than a sharp fade in the next two years, with $88.9 billion of remaining performance obligations, about three times trailing sales, covering half of 2027 volume and two-thirds of 2028 at floor prices near an 80% gross margin. It also supports part of the fade, since nearly all growth is price, sequential growth has slowed from 97% to 23% and half of 2027 volume stays exposed to market prices. The gap is moderate rather than wide, and its width is less certain because today's share price matches the April 2026 quarter-end price to the cent and needs confirming.
+
+Potential growth: in line
+Potential growth reason: The price assumes sales stay high for a time and then fall back, which is the path the potential growth read describes once NAND capacity catches up with demand. The read sees AI keeping sales far above their pre-AI level for several years as flash takes inference context, but no further drastic growth, and warns total sales could decline even as AI demand grows. If anything, the price allows less for the several elevated years than for the decline. The gap is narrow, though it rests on a share price that needs confirming.

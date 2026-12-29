@@ -1,0 +1,7 @@
+# MKSI: MKS Inc.
+
+Current growth: below
+Current growth reason: At 21.4x trailing earnings, the lowest of the last two years, and after a 57% fall from its peak, the price assumes the current surge is a cyclical peak and that growth falls back to an ordinary pace. The current growth read describes growth that is fast and still rising: 43.0% in the September quarter, a December-quarter guide of about 44%, and about $5.2B of sales for 2026, up 33%, mostly driven by AI. At $5.2B, today's enterprise value would be about 3.1x sales. Low backlog, orders that ship within 90 days and can be cancelled, and the 2024 stall explain part of the discount, so the gap is moderate rather than wide.
+
+Potential growth: below
+Potential growth reason: The price assumes growth at or below the 13% a year implied by management's 2031 target, with the steepest gains already behind it. The potential growth read sees AI driving most of $4B to $5B of added annual sales over five years, roughly doubling the company toward $9.5B, supported by its wide reach in wafer equipment subsystems, recurring chemistry sales and new capacity through 2028. At $9.5B of sales, today's enterprise value would be about 1.7x sales. The read concedes the target implies only about 13% a year and depends on continued capacity additions, but a P/E at its two-year low still prices in less than that doubling, so the gap is moderate.

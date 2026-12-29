@@ -1,0 +1,7 @@
+# APPN: Appian Corporation
+
+Current growth: above
+Current growth reason: At 5.1 times trailing sales and over 100 times thin free cash flow, after a 62% rise since the quarter ended, the price assumes the acceleration to 25.5% lasts and that growth stays above 20% for years, with profits finally following. The current growth read attributes the 25.5% quarter largely to self-managed licenses that move with deal timing and to federal year-end buying, with underlying growth about 20%. The CFO's roughly 20% for 2026 implies about 14–15% in the December quarter, and remaining obligations have slipped 4% this year. The read supports growth near 20% from cloud subscriptions and expanding customers, but the jump since September rests on a partly one-off quarter, so the price assumes somewhat more growth than the read supports, with a moderate gap.
+
+Potential growth: in line
+Potential growth reason: The price assumes growth above 20% for years, and the potential read's plausible case sees AI keeping growth near 20% rather than fading to the low teens, which would take sales to about $2.1B in five years. That is the kind of path today's price assumes, so the gap is narrow. The price pays nothing for the read's drastic case of the agent control plane becoming widely used beyond Appian's own processes, which the read calls uncertain. It leaves little room for reliance on third-party models, larger platforms bundling agent governance and AI code generation eroding low-code demand, but overall it roughly matches the growth the potential read supports.

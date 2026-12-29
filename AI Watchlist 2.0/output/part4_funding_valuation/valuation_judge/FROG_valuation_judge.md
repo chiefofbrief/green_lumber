@@ -1,0 +1,7 @@
+# FROG: JFrog Ltd.
+
+Current growth: above
+Current growth reason: At 21.2 times trailing sales and about 66 times free cash flow, the highest of the last two years, the price assumes growth near or above 30% lasts for years; even five years at 30% would leave the enterprise value at about 5.7 times sales. The current growth read supports fast growth in the near term, with sales up 30.9%, cloud revenue up 60% and remaining obligations up 44% in nine months. But it supports that pace only into 2027, warning of harder comparisons, usage that can fall quickly if customers trim packages or cap AI spending, and large customers pushing down rates. The price assumes more growth than the read supports, with a moderate to wide gap between years of 30% and the year or so the read backs.
+
+Potential growth: in line
+Potential growth reason: The price assumes growth near or above 30% for years, and the potential read sees coding agents multiplying package volumes and AI-SEC and model governance adding several hundred million dollars a year within a few years, keeping growth near or above 30%. That is close to what the price assumes, so the gap is narrow. The price leaves little room for the risks the read names, that usage can fall quickly, that GitLab competes directly and that larger volumes may bring lower rates, so any miss would push it toward assuming more. On the read's own case, the price roughly matches the growth the potential read supports.

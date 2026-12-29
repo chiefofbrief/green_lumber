@@ -1,0 +1,7 @@
+# GNRC: Generac Holdings Inc.
+
+Current growth: in line
+Current growth reason: At 3.3x trailing sales and about 36x earnings adjusted for a one-off loss, the price assumes a sharp step up in growth from 2027 as the data center backlog is delivered. The current growth read supports that step up: sales growth turned from -11.6% to +16.2% in a year, Commercial and Industrial grew 28%, and a reported $4.5B data center backlog, with an Amazon agreement adding about $1.2B a year in 2027 and 2028, nearly equals a year of sales. Only about $330M of that shows in the 10-Q, Amazon is over half of it, and the product is new to Generac with lower margins. Adding Amazon's sales gives about 29x earnings on today's market cap, so the price roughly matches the growth the read supports and the gap is narrow.
+
+Potential growth: below
+Potential growth reason: The price assumes the step up from the Amazon backlog, while the potential growth read sees Generac filling a planned $4B of large-generator output by late 2027 and reaching $3B to $4B a year of data center sales, nearly doubling the company. Its generator and engine know-how, quick hyperscale wins and Amazon's warrant tied to up to $8B of payments support the case. At $7.6B to $8.6B of sales and an 8% net margin, today's market cap would be about 21x to 24x earnings. The path depends on tripling capacity on time, more hyperscaler orders and holding share, so the gap is moderate.

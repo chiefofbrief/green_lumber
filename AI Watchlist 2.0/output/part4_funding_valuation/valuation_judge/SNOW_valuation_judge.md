@@ -1,0 +1,7 @@
+# SNOW: Snowflake Inc.
+
+Current growth: in line
+Current growth reason: At 18.3 times trailing sales and roughly 87 times free cash flow, the price assumes the recent acceleration holds, with growth in the 30s to 40s for several years and losses turning into profits. The current growth read supports that for now, with sales up 43.1% in the October quarter, growth rising for four straight quarters, net revenue retention up to 129% and much of the gain from AI workloads. Its caution is that usage is running ahead of contracts, with remaining obligations growing 21%, half the pace of sales, and revenue that customers can cut quickly. The price roughly matches the growth the read supports, with a narrow gap leaning toward assuming a little more.
+
+Potential growth: in line
+Potential growth reason: The price assumes growth in the 30s to 40s for several years, which would roughly double sales within a few years. The potential read sees AI adding 10 or more points a year to growth through higher consumption of the core product, possibly adding several billion dollars a year, comparable to or larger than today's sales. That is close to what the price assumes, so the gap is narrow. The price leaves little room for AI projects stalling, margin pressure or model providers absorbing the data layer, but it does not assume more than the read's favourable path, so it roughly matches the growth the potential read supports.

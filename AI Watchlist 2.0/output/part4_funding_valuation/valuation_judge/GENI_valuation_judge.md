@@ -1,0 +1,7 @@
+# GENI: Genius Sports Limited
+
+Current growth: well below
+Current growth reason: At 2.8x trailing sales, down from a peak of 5.0x, the price assumes growth slows well below the recent organic rate of about 30% and that the company stays barely profitable for some time. The current growth read supports organic growth near 30%, in line with the six quarters before the Legend deal, with remaining performance obligations covering 77% of 2025 sales before sportsbook revenue share and a beat and raise in the latest quarter. About half of reported growth is acquired and drops out from mid-2027, free cash flow is negative, net debt is about 0.7 times sales, and dilution and the renewal of league rights are ongoing risks. These narrow the gap, but a price that assumes sharply slower growth still sits well below the organic growth in hand, so the gap is wide.
+
+Potential growth: below
+Potential growth reason: The price assumes slowing growth and gives little credit for AI upside. The potential growth read infers AI could add a quarter to a half of today's sales over several years through in-play betting products, AI-produced video for broadcasters and licensing tracking data to platforms such as TikTok. Genius is well placed because exclusive official rights and installed optical tracking yield data that models cannot get elsewhere. The acceleration is unlikely to show before late 2027 and AI scraping could weaken exclusivity, so the price assumes somewhat less growth than the read supports, by a moderate gap.

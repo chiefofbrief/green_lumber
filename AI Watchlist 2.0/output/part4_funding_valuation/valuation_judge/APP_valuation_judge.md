@@ -1,0 +1,7 @@
+# APP: AppLovin Corporation
+
+Current growth: in line
+Current growth reason: At 33.2 times trailing earnings, the price assumes growth slows from today's 55.5% but stays fast for several years, broadly matching management's 30% long-term target. The current growth read supports that and slightly more, with sales up 55.5%, guidance above 40% for the December quarter and free cash flow at 64% of sales. It also names real reasons not to extrapolate: growth has eased from 70%, ad spend carries no commitment, and mid-2026 showed that model gains are not automatic. The gap runs slightly toward the price assuming less growth, but it is narrower than the named risks could erase, so the price roughly matches the growth the read supports.
+
+Potential growth: below
+Potential growth reason: The price needs only growth that slows toward the 30% target, while the potential read describes sales of around $25–30B in five years from e-commerce, connected TV and AI-generated ads. At two-thirds net margins that would put today's market cap at about 8–10 times those earnings, and even the cautious case of growth in the 20s grows into the price within a few years. The gap is wide on the upside case but narrows on the risks the read stresses, chiefly competing with Meta and Google outside mobile apps and the mid-2026 slowdown in model improvement. Weighing both, the price assumes somewhat less growth than the potential read supports.

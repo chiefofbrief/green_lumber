@@ -1,0 +1,7 @@
+# SEDG: SolarEdge Technologies, Inc.
+
+Current growth: in line
+Current growth reason: At 0.9 times sales, below every quarter of the last two years, the price assumes sales stay roughly flat or drift lower with little lasting profit. The read describes a stalled recovery: sales fell 4.1% in the latest quarter, the 29.3% TTM growth was flattered by weak comparisons, and there is no backlog while purchase commitments have fallen sharply. The price may assume slightly less than the read supports on profitability, since gross margin rose to 33% and the loss has nearly closed. But cash flow was helped by rising supplier payables and the share count grew, so the price roughly matches the growth the read supports.
+
+Potential growth: below
+Potential growth reason: The price pays nothing for the data center power product, which in the read's success case could add several hundred million to over a billion dollars of annual sales against $1.32B. On paper that gap is wide, but the read gives the case low near-term odds: it needs 800 V DC designs to reach scale and SolarEdge to win share, the product has no customers, orders or launch date, and well-resourced competitors chase the same designs. The read's more likely outcome is little or no AI revenue before 2028, which the price already reflects. The price therefore sits somewhat below what the read supports, with the gap resting on an unproven option rather than growth on the way.
