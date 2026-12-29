@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-Funding and valuation summary: every judge's answer for the high growth AI companies, in one table.
+Investable AI companies: every funding and valuation answer for the high growth AI companies, and the companies kept.
 
 Usage (from the repository root):
-    python3 "AI Watchlist 2.0/funding_valuation_summary.py" [--out DIR]
+    python3 "AI Watchlist 2.0/investable_ai_companies.py" [--out DIR]
 
 Checks that every company in high_growth_ai_companies.csv has:
     a complete funding judge file                part4_funding_valuation/funding_judge/{SYMBOL}_funding_judge.md:
@@ -13,12 +13,14 @@ Checks that every company in high_growth_ai_companies.csv has:
                                              VALUATION_ANSWERS, and a reason line with text for each
     a valuation sources file with a price date   part4_funding_valuation/valuation_sources/{SYMBOL}_valuation_sources.md
 If any check fails, it lists every problem and writes nothing. Otherwise it writes, in industry order:
-    funding_valuation_summary.csv   at the top of the output folder: every company, with the columns of
-                                    high_growth_ai_companies.csv plus funding, valuation_current,
-                                    valuation_potential and price_date (the date of the price the valuation read used)
-    funding_judged_all.md           in part4_funding_valuation/funding_valuation_summary/: every funding
-                                    judgment, for reference
-    valuation_judged_all.md         in the same folder: every valuation judgment, for reference
+    investable_ai_companies.csv      at the top of the output folder: the kept companies, those whose funding is not in
+                                     DROP_FUNDING and whose valuation answers are not both in DROP_VALUATION, with the
+                                     columns of high_growth_ai_companies.csv plus funding, valuation_current,
+                                     valuation_potential and price_date (the date of the price the valuation read used)
+    funding_valuation_judged_all.csv in part4_funding_valuation/investable_ai_companies/: every company, with the same
+                                     columns, for reference
+    funding_judged_all.md            in the same folder: every funding judgment, for reference
+    valuation_judged_all.md          in the same folder: every valuation judgment, for reference
 Makes no API calls.
 
 Default output folder: AI Watchlist 2.0/output.
@@ -34,6 +36,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
 FUNDING_DECISIONS = ["yes, even in a downturn", "yes, only in good times", "no, but funded", "no"]
 VALUATION_ANSWERS = ["well below", "below", "in line", "above", "well above"]
+DROP_FUNDING = ["no"]                    # a company with this funding answer is not kept
+DROP_VALUATION = ["above", "well above"]  # a company with both valuation answers among these is not kept
 JUDGES = {  # judge: (folder, {field: allowed answers, or None for free text})
     "funding": ("funding_judge", {"Decision": FUNDING_DECISIONS, "Reason": None}),
     "valuation": ("valuation_judge", {"Current growth": VALUATION_ANSWERS, "Current growth reason": None,
@@ -80,7 +84,7 @@ def main():
         print(__doc__)
         sys.exit(1)
     part_dir = os.path.join(out_dir, "part4_funding_valuation")
-    step_dir = os.path.join(part_dir, "funding_valuation_summary")
+    step_dir = os.path.join(part_dir, "investable_ai_companies")
     companies_path = os.path.join(out_dir, "high_growth_ai_companies.csv")
     if not os.path.exists(companies_path):
         print("No high_growth_ai_companies.csv in the output folder.")
@@ -111,15 +115,19 @@ def main():
         print(f"{len(failed)} problems. Nothing written.")
         print("\n".join(failed))
         sys.exit(1)
-    with open(os.path.join(out_dir, "funding_valuation_summary.csv"), "w", encoding="utf-8", newline="") as fh:
-        writer = csv.DictWriter(fh, fieldnames=columns)
-        writer.writeheader()
-        writer.writerows(rows)
+    kept = [r for r in rows if r["funding"] not in DROP_FUNDING
+            and not (r["valuation_current"] in DROP_VALUATION and r["valuation_potential"] in DROP_VALUATION)]
     os.makedirs(step_dir, exist_ok=True)
+    for path, table in ((os.path.join(out_dir, "investable_ai_companies.csv"), kept),
+                        (os.path.join(step_dir, "funding_valuation_judged_all.csv"), rows)):
+        with open(path, "w", encoding="utf-8", newline="") as fh:
+            writer = csv.DictWriter(fh, fieldnames=columns)
+            writer.writeheader()
+            writer.writerows(table)
     for name in JUDGES:
         with open(os.path.join(step_dir, f"{name}_judged_all.md"), "w", encoding="utf-8") as fh:
             fh.write("\n\n".join(judged[name]) + "\n")
-    print(f"{len(rows)} companies in funding_valuation_summary.csv.")
+    print(f"{len(rows)} judged, {len(kept)} kept in investable_ai_companies.csv.")
     for column, answers in (("funding", FUNDING_DECISIONS), ("valuation_current", VALUATION_ANSWERS),
                             ("valuation_potential", VALUATION_ANSWERS)):
         print(f"{column}: " + ", ".join(f"{a} {sum(r[column] == a for r in rows)}" for a in answers) + ".")
