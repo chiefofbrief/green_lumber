@@ -1,0 +1,4 @@
+# BE: Bloom Energy Corporation
+
+Decision: yes, only in good times
+Reason: Over the last four quarters operating cash of 690.99M covered a jump in capex to 254.17M, so for now the business pays for its expansion. But that cash is not dependable: almost all of it came from a 666M rise in customer prepayments that can reverse as orders are delivered, FCF was negative or barely positive in each of the last five fiscal years, and FCF minus stock pay was negative in every one. Without the prepayments, OCF would have been close to zero and the 2.78B of debt, raised largely through convertible notes, could not be repaid from operations. The 2.49B cash pile would cover about 5.5 years of outflow at the FY Dec 2023 rate, so a downturn would be survivable, but the company would then be living off borrowed cash rather than its own.

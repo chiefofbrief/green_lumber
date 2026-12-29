@@ -1,0 +1,4 @@
+# D: Dominion Energy, Inc.
+
+Decision: no, but funded
+Reason: Dominion's business does not pay for its growth: steady operating cash of 5.67B over the last four quarters covered less than half of 11.95B of capex, leaving free cash flow of −6.28B, and free cash flow has been negative in each of the last five years. The company funds the rest with debt, which rose from 41.75B to 52.25B since FY2024, and with regular share sales, 1.42B over the last year. It holds little cash, about 0.1 years of the outflow, but as a regulated utility earning allowed returns on its spending, it has steady access to debt and equity markets, and its capex is easing as large projects finish. Its regulated cash flow should hold up in a downturn, but debt at 9.2 years of operating cash makes refinancing the main risk if capital becomes costlier.

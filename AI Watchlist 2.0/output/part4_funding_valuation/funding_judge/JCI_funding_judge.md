@@ -1,0 +1,4 @@
+# JCI: Johnson Controls International plc
+
+Decision: yes, even in a downturn
+Reason: Operating cash pays for the company's light capex many times over: capex is 1.8% of sales, FCF margin is 12.9% to 14.2% over the last year, and stock pay barely dents it. FCF was positive in all five fiscal years, at 7.0% to 7.9% of sales in normal years, and gross margin has climbed steadily, though part of today's elevated cash comes from customer prepayments that could reverse. Debt of 10.65B is moderate at 2.6 years of TTM OCF and about five years at the normal OCF of the past, with little cash behind it, so the cushion is thinner than the cash flow. Because so little needs to be reinvested and the services-heavy business has kept generating cash every year, its own cash should keep paying for growth and carrying its debt through a fall in sales, with buybacks the first thing to cut.

@@ -1,0 +1,4 @@
+# SO: The Southern Company
+
+Decision: no, but funded
+Reason: Southern's business does not pay for its growth: strong operating cash of 10.48B over the last four quarters covered about 72% of 14.48B of capex, leaving free cash flow of −4.01B, negative in five of the last six periods and widening as capex climbs. The company funds the rest with debt, which rose from 66.28B to 75.50B since December 2024, and with 5.37B of share sales over the last year. Its 1.74B of cash covers about 0.4 years of the outflow, but as a regulated utility whose operating cash has risen every year, even when sales fell, it has steady access to debt and equity markets. In a downturn its cash flow should hold up, but interest on more than 75B of debt, at 7.2 years of operating cash, would continue, and harder access to money would force it to slow capex.

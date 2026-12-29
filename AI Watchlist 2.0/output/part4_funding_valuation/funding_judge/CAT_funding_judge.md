@@ -1,0 +1,4 @@
+# CAT: Caterpillar Inc.
+
+Decision: yes, even in a downturn
+Reason: Operating cash of 14.18B over the last four quarters pays for 4.57B of stepped-up capex with a wide margin, leaving FCF of 9.62B, and FCF has been positive in each of the last five years. Margins are above the long-run norm and prepayments flatter today's OCF, but even with gross margin back at its five-year low FCF would still be roughly 5.8B, well above what the investment needs. Debt of 45.20B looks heavy at 3.2 years of OCF, but much of it funds the financing arm and is backed by customer loans and leases, and OCF held at 12.04B when sales fell in FY 2024. The business is cyclical, yet in a deeper downturn the company could cut its large buybacks rather than its growth spending, so its own cash should keep paying for growth.

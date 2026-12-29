@@ -1,0 +1,4 @@
+# ALAB: Astera Labs, Inc. Common Stock
+
+Decision: yes, only in good times
+Reason: Astera Labs' business pays for its growth: operating cash of 436.74M over the last four quarters covered 92.05M of capex, leaving free cash flow of 344.69M, though only 107.82M after heavy stock pay. That cash is not yet proven dependable, since the record covers only four years, free cash flow was negative as recently as FY2023, and the turn to self-funding has come only during a period of very fast growth that has not been tested by a slowdown. A downturn would face little financial strain, with no debt and 1.38B of net cash, about four times its annual free cash flow. But that cushion came mostly from its 2024 listing, so in a downturn it would be the money raised, rather than the cash the business generates, that carried its investment.

@@ -1,0 +1,4 @@
+# GOOGL: Alphabet Inc.
+
+Decision: yes, only in good times
+Reason: Operating cash of 179.6B still pays for capex of 159.8B, but only about 1.1 times over, leaving FCF of 19.8B, and FCF was negative in the last two quarters as capex reached 51.4B a quarter. Once stock pay of 30.4B is counted, the business is no longer generating cash after its investment. Operating cash is dependable, but advertising revenue is sensitive to the economy, and a fall in margins back to the FY2022 low would push FCF negative at the current rate of capex. Debt has risen to 142.9B, yet it is only 0.8 years of OCF, and net cash of 122.2B plus the option to slow capex mean the company is in no danger. The business pays for its growth today, but at this level of investment a downturn would tip it into relying on its reserves and borrowing.

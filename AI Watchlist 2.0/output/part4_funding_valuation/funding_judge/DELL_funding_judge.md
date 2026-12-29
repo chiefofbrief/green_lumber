@@ -1,0 +1,4 @@
+# DELL: Dell Technologies Inc.
+
+Decision: yes, only in good times
+Reason: Operating cash of 15.44B over the last four quarters pays for capex of 3.91B comfortably, leaving FCF of 11.53B, and FCF has been positive in each of the last five years. But that cash is not dependable: about half of TTM OCF came from a jump in customer prepayments tied to surging server sales, and FCF margin has swung as low as 0.5% when such advances unwound. Debt of 37.70B is 2.4 years of today's OCF but about 4.9 years without the prepayment build, and it reached 8.3 years of OCF in FY Feb 2023, on a business with thin and already low gross margins. Part of the debt is backed by customer-financing receivables and the buybacks could be cut, but a downturn that reversed the prepayments would strain the company's ability to carry its debt.

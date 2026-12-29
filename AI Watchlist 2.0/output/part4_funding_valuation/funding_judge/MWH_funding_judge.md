@@ -1,0 +1,4 @@
+# MWH: SOLV Energy, Inc. Class A Common Stock
+
+Decision: yes, only in good times
+Reason: SOLV's business pays for its growth many times over: free cash flow was 351.00M over the last four quarters, 9.6% of sales, against capex of only 1.0% of sales in an asset-light contracting model. That cash is not yet proven dependable, though: the record covers only four years, gross margin has only recently risen from 4% to 5% to 16%, and part of its cash likely came from project prepayments that can reverse. A slowdown in new solar and storage projects could cut its margins and turn operating cash negative for a period. It would weather that well, with 334.96M of net cash after using its listing proceeds to repay debt, but that cushion comes from the share sale rather than the cash the business itself generates.

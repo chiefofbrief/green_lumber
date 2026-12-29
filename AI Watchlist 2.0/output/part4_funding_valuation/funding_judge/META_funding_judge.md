@@ -1,0 +1,4 @@
+# META: Meta Platforms, Inc.
+
+Decision: yes, only in good times
+Reason: Operating cash of 133.1B pays for capex of 104.4B, leaving FCF of 28.7B, but after stock pay of 26.9B the business generated almost nothing for its owners, and the latest quarter's FCF was negative. Operating cash itself is dependable, and FCF stayed positive in the FY2022 weak year, though capex was then far lower than today's 43% of sales. To fund the build, Meta has stopped buybacks and roughly doubled its debt to 112.1B, moving from net cash to net debt of 29.7B. A downturn that cut advertising revenue while capex commitments continue would turn FCF negative at current spending. Debt is only 0.8 years of OCF, so solvency is not at risk, but the business pays for this pace of growth only while the cash keeps coming in strongly.

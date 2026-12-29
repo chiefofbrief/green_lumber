@@ -1,0 +1,4 @@
+# FPS: Forgent Power Solutions, Inc.
+
+Decision: no, but funded
+Reason: The cash its business generates does not yet pay for its growth: FCF was negative in all three fiscal years shown as heavy capacity spending outran operating cash. The positive FCF of the last four quarters rests on two quarters and on a 318M rise in customer prepayments, larger than TTM OCF, without which operating cash would likely have been negative. The company has been funded from outside, through stock and debt for the acquisition that formed it and 695.41M of stock in what looks like its recent IPO, and its 703.86M of debt is heavy against underlying cash flow. With 199.92M of cash, about 3.2 years of runway at the FY Jun 2026 rate of outflow, it is funded for now, but in a downturn with prepayments reversing it would likely have to cut investment or borrow more.

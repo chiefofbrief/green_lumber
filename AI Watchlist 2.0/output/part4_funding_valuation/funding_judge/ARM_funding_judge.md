@@ -1,0 +1,4 @@
+# ARM: Arm Holdings plc American Depositary Shares
+
+Decision: yes, even in a downturn
+Reason: Arm's business pays for its growth: operating cash of 1.73B over the last four quarters covered a stepped-up 522M of capex, leaving free cash flow of 1.21B, and free cash flow has been positive in all five fiscal years. Its high licensing and royalty margins are normal for the business, not a temporary peak, and prepayments are not inflating its cash. With almost no debt and 3.12B of net cash, it funded its investment from its own cash even through the sharp FY Mar 2025 dip in operating cash, and would likely do so again in a downturn. The weak point is stock pay of 1.26B, which exceeds free cash flow, so on that measure the business generates roughly nothing for its owners, though dilution has so far been modest.

@@ -1,0 +1,4 @@
+# PPL: PPL Corporation
+
+Decision: no, but funded
+Reason: PPL's business does not pay for its growth: steady operating cash of 2.60B over the last four quarters covered only about 55% of 4.69B of capex, leaving free cash flow of −2.09B, and free cash flow has been negative every year since FY2021 and is widening. The company funds the rest mainly with debt, which rose from 16.81B to 20.89B since December 2024, plus occasional share sales such as 401.00M in December 2025. Its 393.00M of cash covers only about 0.2 years of the outflow, but as a regulated utility with steadily growing sales and rates set to recover investment, it has steady access to debt markets. In a downturn its cash flow should hold up, but interest on more than 20B of debt, at 8.0 years of operating cash, would continue, and harder borrowing would force it to slow capex.

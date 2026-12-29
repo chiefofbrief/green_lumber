@@ -1,0 +1,4 @@
+# ETR: Entergy Corporation
+
+Decision: no, but funded
+Reason: Entergy's business does not pay for its growth: strong and rising operating cash of 6.17B over the last four quarters covered about 60% of 10.01B of capex, leaving free cash flow of −3.83B, and free cash flow has been negative in each of the last five years. The company funds the rest with debt, which rose about 4.36B over the year to 34.81B, and with 2.28B of share sales, helped a little by asset sales. Its 4.21B of cash covers about 1.1 years of the outflow, and as a regulated utility earning allowed returns on its spending it has steady access to debt and equity markets. Debt at 5.6 years of operating cash is moderate and improving, and regulated revenue should hold up in a downturn, though storms in its service area have cut its cash flow before.

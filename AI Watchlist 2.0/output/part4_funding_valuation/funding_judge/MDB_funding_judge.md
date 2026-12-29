@@ -1,0 +1,4 @@
+# MDB: MongoDB, Inc.
+
+Decision: yes, even in a downturn
+Reason: The cash MongoDB's business generates easily pays for its growth: TTM FCF was 687.48M, a 23.4% margin, with capex only 0.3% of sales, and even after 548.71M of stock pay FCF was positive at 138.76M. The record of self-funding is short, about two years, but it rests on a subscription business whose gross margin has stayed between 70% and 75% for ten years and whose deferred revenue is growing in line with sales. With capex this small, operating cash could fall a long way in a downturn and still cover reinvestment. Debt is negligible at 25.45M against 2.36B of net cash, so there is nothing to carry through a fall in sales. The weak point is its reliance on stock pay, which would cost more to offset with buybacks if the share price fell.

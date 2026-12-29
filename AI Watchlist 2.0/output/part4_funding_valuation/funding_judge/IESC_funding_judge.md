@@ -1,0 +1,4 @@
+# IESC: IES Holdings, Inc.
+
+Decision: yes, only in good times
+Reason: Operating cash of 364.51M in FY2026 pays for capex that has more than doubled to 163.08M, leaving FCF of 201.43M, and FCF has been positive for four years running. But that cash rests on gross margins of 26%, far above the 15% to 19% of the company's longer record, and roughly half of the year's OCF came from a rise in advance billings that will unwind. When margins fell to 15% in FY2022, OCF shrank to 16.30M and FCF turned negative, so the current level of investment would be hard to fund from the business in a similar year. Debt is light and the company holds net cash of 362.85M, much of it in short-term investments, so it could ride out a downturn, but by drawing on that cushion rather than on cash its business generates.

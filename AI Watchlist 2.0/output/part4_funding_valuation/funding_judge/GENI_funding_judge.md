@@ -1,0 +1,4 @@
+# GENI: Genius Sports Limited
+
+Decision: no, but funded
+Reason: The business's cash does not pay for its growth: OCF fell to 24.6M while capex was 56.6M, leaving FCF of −32.0M, and once stock pay is counted it has not generated cash for its owners in any of the last five years. The gap and a 578.8M acquisition have been filled with new debt, which rose to 821.0M, and with share issuance. Cash of 206.5M would cover about 6.5 years of the TTM outflow, so the company is not forced to raise money soon. But the debt is 33.4 years of TTM OCF, and its interest will weigh on a cash flow that is barely positive. A downturn in betting or sponsor spending would cut cash while debt payments and rights fees continue, leaving growth dependent on the acquired business producing cash or on outside funding.

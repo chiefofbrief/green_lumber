@@ -1,0 +1,4 @@
+# LB: LandBridge Company LLC
+
+Decision: no, but funded
+Reason: LandBridge's business generates a great deal of cash, with free cash flow of 67.8% of sales and almost no capex, but its growth comes from buying land, and the 508.01M of acquisitions over the last four quarters was about three times that free cash flow. The company has funded those purchases with outside money, first share sales around its 2024 IPO and since then debt, which doubled to 755.55M over the year. It holds only 16.77M of cash, so it relies on continued access to borrowing rather than cash in hand, an access its high-margin, low-capex cash flow supports. The purchases could be stopped and the core business would fund itself, but debt is growing faster than operating cash, and a slowdown in Permian drilling would cut revenue while the debt payments continue.

@@ -1,0 +1,4 @@
+# FN: Fabrinet
+
+Decision: no, but funded
+Reason: The business's cash no longer pays for its growth: OCF fell to 175.44M, 3.4% of sales, while capex climbed to 367.12M, leaving FCF of −191.67M, and the shortfall has widened for four quarters. The gap is being covered from savings, with cash and short-term investments down about 213M over the year and a little new debt. That cushion is still large, with net cash of 677.43M and 755.76M of cash and investments, about 3.9 years at the TTM burn though only about 1.4 years at the Sep 2026 rate. OCF is still positive, so the negative FCF is a choice to build capacity that the company could slow in a downturn. The risk is that thin OCF persists while the build-out continues, which would run the cushion down within a couple of years and force more borrowing.

@@ -1,0 +1,4 @@
+# AEP: American Electric Power Company, Inc.
+
+Decision: no, but funded
+Reason: AEP's business does not pay for its growth: steady operating cash of 7.58B over the last four quarters covered less than half of 15.89B of capex, leaving free cash flow of −8.31B, and the deficit has widened with its grid and generation build-out. The company funds the rest with debt, which rose about 7.2B over the year to 55.09B, and with share sales of 0.55B to 1.00B every year. It holds little cash, about 0.1 years of the outflow, but as a regulated utility whose spending earns allowed returns, it has steady access to debt and equity markets. Its regulated cash flow should hold up in a downturn; the risk lies in refinancing a debt load already at 7.3 years of operating cash if capital becomes costlier or scarcer.
