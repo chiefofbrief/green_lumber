@@ -1,0 +1,420 @@
+{
+ "symbol": "DY",
+ "quarter": "2027Q3",
+ "transcript": [
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Good day, and welcome to the Dycom Industries, Inc. Third Quarter 2027 Results Conference Call. Please be advised that today's conference is being recorded. I would now like to hand the conference over to Ms. Callie Tomasso, Dycom's Vice President of Investor Relations and Corporate Communications. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Callie Tomasso",
+   "title": "Vice President of Investor Relations and Corporate Communications",
+   "content": "Thank you, operator, and good morning, everyone. Welcome to Dycom's fiscal 2027 Third Quarter Results Conference Call. Joining me today are Dan Peyovich, our President and Chief Executive Officer, and Drew DeFerrari, our Chief Financial Officer. Earlier this morning, we released our fiscal 2027 third quarter results along with certain outlook information. The press release and accompanying materials are available in the Investor Relations section of our website, including the outlook expectation summary document, which provides additional outlook metrics beyond what will be discussed on today's call. These materials, which we will discuss during today's call, include forward-looking statements made pursuant to the safe harbor provisions of the Private Securities Litigation Reform Act of 1995. Our discussion and these statements reflect our expectations, assumptions, and beliefs regarding future events and are subject to risks and uncertainties that could cause actual results to differ materially. A detailed discussion of these risks and uncertainties is included in our filings with the SEC. Forward-looking statements are made as of today's date, and we undertake no obligation to update them. Additionally, we will reference certain non-GAAP financial measures during today's call. Explanations of these measures and reconciliations to the most directly comparable GAAP measures can be found in our press release and accompanying materials. With that, I will turn the call over to Dan Peyovich.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "Thank you, Callie, and good morning, everyone. We appreciate you joining us today. We delivered another strong quarter, with record revenue of $2.06 billion and adjusted EBITDA of $311.7 million, or 15.2% of revenue. Adjusted EPS was $5.23. Every one of these results exceeded the high end of our guidance. Our performance this quarter is a direct result of our market leadership in digital and critical infrastructure, paired with strict discipline in project selection to maintain the quality of our revenue and backlog. Quarterly revenue grew 41.6% year over year, including 11.2% organic growth in Communications. Consolidated adjusted EBITDA grew 42%, and adjusted EPS grew 33% year over year, demonstrating our commitment and ability to deliver attractive returns for shareholders as our platform scales. During the quarter, we significantly accelerated our share repurchases, taking advantage of the compelling value in Dycom shares to buy back $100 million of our common stock. As announced this morning, our Board of Directors has replaced the prior program with a new $200 million program for future share repurchases. We finished the quarter with record total backlog of $12.9 billion, a book-to-bill of 1.3x, and year-over-year backlog growth of 57%, including 36% growth in Communications. This growth gives us visibility and confidence in our long-term growth prospects, and we continue to diversify our backlog across demand drivers, positioning ourselves for durable growth in the coming years. Turning now to our segments, beginning with Communications. We had a strong third quarter and expect a solid finish to the year. Communications revenue grew more than 11% in the quarter and is up 17% year to date. That performance is backed by robust underlying demand. The country's ever-increasing data consumption requires significant, sustained investment in digital infrastructure, specifically in the outside plant and inside plant networks we have built. Our foundational service and maintenance platform directly supports our high-growth program builds. Maintaining and repairing our customers' networks day in and day out embeds us deeply into their operations, giving us unmatched visibility into their infrastructure, an established local workforce capacity, and trusted relationships at the field level. That presence, combined with our national scale and deep technical expertise, gives us a decisive advantage in winning and mobilizing large-scale deployments across numerous types of build programs, including fiber-to-the-home, BEAD, long-haul and data center interconnect, copper reclamation, and wireless network modernization and densification. We are pursuing large, long-term opportunities across the diverse programs that are driving durable growth in Communications. Following this year of incredible growth, we expect next year to return to a more normalized growth cadence. Based on our current visibility into customer build plans, we anticipate mid-single-digit revenue growth in the Communications segment for fiscal 2028, accelerating to higher growth levels in fiscal 2029. We also expect adjusted EBITDA margins to expand year over year, and we will provide formal fiscal 2028 guidance on our fourth quarter call. As we have continued to diversify our business, our fundamental growth drivers remain strong, with some near-term shifts in customer dynamics as pacing in some programs moderates and others accelerate. Let me walk through each of those drivers. I'll start with fiber-to-the-home, which has been our largest demand driver this year, fueled by increased deployment across key customer programs and our strong competitive position, which has resulted in a significant increase in our leading share of the market. This has been a year of exceptionally strong growth in our fiber-to-the-home business, with revenue up 50% through Q3. We continue to see many years of activity ahead as customers continue to reiterate their long-term build commitments. Having said that, the macro environment, combined with a higher cost of capital, is having an impact on regional fiber overbuilders, and some programs have slowed. What's most relevant to Dycom is the effect this is having on several of our large customers who, as the market has seen, have in recent weeks indicated decisions to moderate the pace of their fiber-to-the-home builds next year. Given this near-term shift in dynamics, we expect fiber-to-the-home revenue to be down in fiscal 2028 compared with fiscal 2027, though still performing at levels above fiscal 2026. It's important to note that our customers remain committed to their build-out plans. So we expect this to ultimately result in a higher pace in future periods or an extension of the fiber-to-the-home build cycle, which increases our confidence in the sustainability of that growth over the longer term. Next is BEAD. Many of our customers are preparing for rural fiber passings through the program. We remain well positioned to capitalize on these opportunities and continue to expect construction to start in earnest next year. Continued rapid growth in data consumption, cloud compute, and AI are driving the need to connect data centers across the country. We have spoken in the past about the multiple long-haul and data center interconnect opportunities we have been pursuing as customers broaden their fiber investments, and we continue to make strong progress on this front. Long-haul and data center interconnect builds are tracking ahead of initial expectations and will be the leading growth driver for our Communications segment next year. We got out in front of this demand early, performing several hundred million dollars of work in place over the past two years. Our total contracted backlog to date, including contracts executed after quarter-end, has more than doubled from last quarter and now exceeds $2 billion, giving us a strong early position against the $20 billion opportunity that we identified two years ago. Copper reclamation is also expected to become a meaningful multiyear contributor as programs ramp in fiscal 2028, further diversifying the growth drivers supporting the Communications business. Customers are increasingly focused on retiring legacy copper networks as they migrate subscribers onto fiber. At current copper prices, salvage proceeds offset decommissioning costs, making these programs highly capital efficient for our customers. Our wireless equipment replacement program has performed well and is on track to wrap up next year as expected. From there, we are well positioned for future network modernization and densification opportunities. Lastly, customer consolidation is providing another meaningful tailwind. We continue to expect further consolidation across network operators in the coming years. As our customers scale and integrate acquired footprints, they consolidate their vendor base around national partners with the balance sheet, safety record, and workforce capacity to execute across multiple states, a trend that favors Dycom. We have been deliberate in diversifying our backlog to balance the timing and velocity of each demand driver. Taken together, the program builds provide sustainable growth opportunities well into the next decade. Our early identification of and pursuit across the diverse set of programs is driving the continued growth of the segment, as these new programs more than offset the moderating base of fiber-to-the-home work. Our record backlog, deep customer relationships, and position at the center of both converged broadband and AI infrastructure give us tremendous conviction in strong growth in the years ahead. Shifting to Building Systems. Our strong execution continued this quarter, driven by robust demand for both electrical and structured cabling systems. We delivered solid growth in the quarter while also securing new awards that extend our visibility beyond calendar 2028. In addition, the integration of National Technology Integrators is progressing well, and the business is performing in line with our expectations. Our strategy is clear: differentiate through performance and pursue markets with resolute drivers for growth. Evidence of our success can be seen in our revenue growth and margin performance in the DMV region. It's also visible in our growing structured cabling platform, which has expanded into 19 states as key customers bring us into new geographies to support their build-outs. As we engage with our customers to partner on their builds, we have not observed material changes in underlying customer behavior or plan scope as a result of recent policy and permitting uncertainty. In fact, customer conversations continue to reinforce our confidence in the scale and duration of the data center build cycle. Looking ahead to fiscal 2028, we expect Building Systems to generate total revenue growth in the high teens or better, with adjusted EBITDA margins ranging from the high teens to low 20s. This builds on a year of exceptionally strong performance in fiscal 2027. Because this higher-margin segment is growing faster than Communications, we expect it to drive continued consolidated margin expansion. Demand continues to grow, our focus remains steadfast, and we are well positioned to capitalize on the long runway ahead. Reflecting our outperformance in Q3, we are raising our full-year revenue outlook to a range of $7.66 billion to $7.73 billion. This represents an increase of approximately $125 million at the midpoint compared with our prior guidance range. Moving to our strategic priorities, I'd like to highlight four updates. First, we are pleased with our ongoing progress in talent and workforce development. Remaining an employer of choice and training a best-in-class field workforce are central to our ability to scale across complex programs. Second, expanding our Building Systems segment and further diversifying the enterprise remain key priorities. The addition of our Building Systems segment has been accretive on every metric, increasing consolidated margins and improving cash flow. While we continue to grow our footprint organically, we are selectively looking at M&A in strong markets. Third, margin performance remained solid, with consolidated adjusted EBITDA margin increasing to 15.2%, reinforcing the meaningful earnings uplift we're capturing as we extend our platform and demonstrating our ability to drive compelling shareholder returns as we scale. Fourth, we remain focused on operating cash flow discipline and expect seasonal benefits in Q4. This quarter, operating cash flow was temporarily impacted as we worked with customers who are consolidating businesses. Our DSOs were 112 days, and we expect this to normalize and revert to more recent levels in the coming months. In closing, we are executing our strategy, and our results and record backlog demonstrate both our leadership in digital infrastructure and our ability to deliver certainty on complex, large-scale programs. Significant awards and further diversification in our Communications program builds, combined with the success of our Building Systems segment, position us well for long-term profitable growth. Our people are the core of who we are, and our success is a direct result of their work every day across America. I want to thank our more than 20,000 teammates for delivering safely and at the highest level of quality. With that, I'll turn the call over to Drew for further details on the quarter and our outlook.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Drew DeFerrari",
+   "title": "Chief Financial Officer",
+   "content": "Thanks, Dan, and good morning, everyone. We had a strong quarter, driving double-digit growth in revenue, adjusted EBITDA, and adjusted EPS. We also continue to invest in our future growth and repurchased $100 million of our shares during the quarter. Q3 total contract revenues of $2.06 billion grew 41.6% over Q3 of last year. This reflects the strength of our relationships and continued diversification across our customer base. Consolidated adjusted EBITDA of $311.7 million, or 15.2% as a percentage of total revenue, increased 42% over Q3 '26. Consolidated adjusted net income was $158.1 million, and adjusted diluted EPS of $5.23 per share increased 33% over Q3 '26. Communications revenue of $1.615 billion grew 11.2%, driven by robust fiber-to-the-home programs, increased long-haul and data center interconnect builds, and continued maintenance and operation services. Adjusted EBITDA for Communications of $206.4 million was 12.8% of segment revenue, reflecting continued investments to scale our operations and approximately 50 basis points of cost pressure in the segment from higher fuel prices. During Q3, a rural customer filed for Chapter 11 bankruptcy protection, and another smaller customer experienced significant financial difficulties. As a result, the company reserved for uncollectible accounts receivable totaling $22.7 million, or $17.1 million net of taxes, or $0.57 per diluted share. The majority of the balances was for work performed last year. There was no revenue from these customers in Q3, and we have no backlog of work for either of these customers. Moving on to Building Systems. Revenue was $441.7 million as we continued to experience significant growth in this segment. Adjusted EBITDA was $105.2 million, or 23.8% of segment revenue, as the business performed exceptionally well. Total backlog at the end of Q3 was $12.9 billion, including $11.2 billion of Communications backlog and $1.7 billion of Building Systems backlog. Backlog expected to be completed in the next 12 months is $6.7 billion, including $5.4 billion from Communications and $1.3 billion from Building Systems. Strong cash flows remain a key focus area. The combined DSOs of accounts receivable and contract assets, net, were 112 days, reflecting the timing of work and collections during the quarter and the temporary effects of customer consolidation. We expect DSOs to revert to a normalized level in the coming months. As we look ahead, we expect normal seasonal cash flow trends, and we expect to generate several hundred million dollars of operating cash flow during Q4. During Q3, we prioritized share repurchases and bought back 345,000 shares of our common stock for $100.5 million. This week, our Board of Directors approved a new $200 million authorization for share repurchases through May 2028. This authorization replaces the remaining amount of our prior authorization and further enables us to continue to opportunistically repurchase shares. We ended the quarter with cash and equivalents of $202.8 million, total liquidity of $949 million, and pro forma net leverage of approximately 2.3x adjusted EBITDA, providing us with financial flexibility for continued strategic growth and investment. Based on our outperformance in Q3, we have raised our full-year revenue outlook, and we now expect total contract revenues to range from $7.66 billion to $7.73 billion. This revised outlook is an increase of approximately $125 million at the midpoint compared with our prior range of expectations. For the Communications segment, we now expect full-year contract revenues ranging from $6 billion to $6.04 billion. For Building Systems, we now expect full-year contract revenues ranging from $1.66 billion to $1.69 billion. We are maintaining our fiscal '27 outlook for consolidated adjusted EBITDA margin, which is expected to increase compared with last year, comprised of strong margins in the Building Systems segment, partially offset by a decline in Communications margins from cost pressures to scale the operations and from higher fuel costs. For the fourth quarter, we expect consolidated revenues of $1.63 billion to $1.70 billion, adjusted EBITDA of $204 million to $218 million, and adjusted diluted EPS of $2.48 to $2.78 per share, excluding the impact of intangible amortization. Our outlook for Q4 reflects normal seasonal factors such as fewer available workdays due to the holidays, reduced daylight work hours, and winter weather conditions. As a reminder, Q4 of last year included 14 weeks of operations based on our fiscal calendar, compared with only 13 weeks in Q4 of this year. Our performance this quarter highlights Dycom's position as a leader in digital infrastructure and our backlog and line of sight to customer programs, giving us confidence in our continued growth in the years ahead. Operator, this concludes our prepared remarks. You may now open the call for questions.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our first question will come from Eric Luebchow from Wells Fargo.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Eric Luebchow",
+   "title": "Analyst",
+   "content": "Dan, maybe you could dive a little bit more into what you're seeing in the fiber-to-the-home market, especially the outlook you gave for next year. Are you seeing more of a slowdown from some of the smaller customers? You called out a couple that were having some financial difficulty. Or are some of the larger programs going through a little bit of moderation? Just a little additional color there would be really helpful.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "This is happening earlier than we expected. We thought it was going to be about another year out. But what I was trying to note on the call is that the overbuilders have slowed down. In many cases, the overbuilders have stopped. The pressure that the bigger customers are feeling is just not the same as it was when they were accelerating their plans. So it gave them an opportunity to take another look at what they're facing and take a look at their overall programs. The highlight here is that they're maintaining their overall course and expectations. There are still 40 million to 50 million passings to do across the country. Our customers have not lowered their total expectations. But what they are doing is looking at that year over year. So next year is going to come in below this year for some of our big customers. Overall, we think that's true across the fiber-to-the-home space. I would point out that this is something we've been planning for some time, which is why we've been diversifying the overall demand drivers. To see growth like we have year over year really shows our positioning in the space and the opportunity set in front of us.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Eric Luebchow",
+   "title": "Analyst",
+   "content": "Great. And maybe you mentioned the copper reclamation efforts underway. Maybe you could talk a little bit more about the pacing you're seeing there with your customers. You talked about that becoming a bigger growth driver into next year. And as we look at that segment, does that have any impact longer term on the service and maintenance business as more copper is decommissioned, or do you think it's purely upside from the steady run rate you have today?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "I'll answer those in reverse order. On service and maintenance, you have to think about that more as an installed base. We have to have men and women around the country who, even this Thursday on Thanksgiving, can respond within one or two hours to an event. A lot of that includes driving time to get out to some of these rural spots. So you have to have a certain amount of revenue, manpower, equipment, and resources to do that. We don't think we're going to see a significant impact as we change from fiber to copper, and we haven't seen that to date. On the first part, copper decommissioning is increasing very quickly. You've heard multiple customers talk about it. They've had success getting the ability to start decommissioning those networks, first through regulatory approvals. Second, there's enough fiber in place that they can actually start pulling out a lot of this copper. Dycom has been training for this. This is a different skill set and a different type of equipment. We have our own proprietary piece of equipment that we're using. We've had tremendous success and really see that as a good growth driver in the coming years.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question will come from Manish Somaiya from Cantor Fitzgerald.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Manish Somaiya",
+   "title": "Analyst",
+   "content": "Just going back to fiber-to-the-home. Dan, are you still assuming continued share gains?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "I think that's probably a big highlight for this year, Manish. I would tell you that we have done exceptionally well at expanding our market share this year. These programs are highly complex, and Dycom is differentiated in our ability to respond to our customers when they need expansion of those programs and when they need certainty about what kind of passing they're going to hit in a given quarter. That's gone tremendously well. If you look at the beginning of the year, the overall outlook we gave for Communications is up about $375 million from what we gave for the total-year outlook. A large part of that is from expanding into additional markets. As we look toward next year, Manish, there's still opportunity, and I still think we're well positioned to do it. But with the pace of these programs, it's prudent for us to take in the overall program. Again, we're very pleased that we have the other demand drivers that are going to provide growth.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Manish Somaiya",
+   "title": "Analyst",
+   "content": "So just turning to the long-haul conversion, the backlog went up pretty dramatically quarter over quarter. How should we think about the conversion of that backlog in '28? And then, pertaining to margins, Dan, you said margins should be up year over year in fiscal '28. What's contributing to that? And then, for the overall Communications segment, you've talked about an organic growth rate of 10% to 12% and margins around that 13%-plus or minus range. How should we frame that segment going forward?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "Sure. Starting with long-haul, we're incredibly pleased. We more than doubled our backlog quarter over quarter compared with last quarter, and we're at a great pace against the $20 billion we talked about two years ago and highlighted. That's been a huge part of our strategy. I talked about fiber-to-the-home being complex and how we have really differentiated ourselves in the industry. Long-haul work and data center interconnect are multiple times more complex than fiber-to-the-home. We think we're incredibly well positioned there. Manish, part of that backlog increase this quarter is work that other companies were awarded some time ago and were not able to meet our customers' satisfaction. We're pleased with how we're performing in the space. We're very pleased with the overall outlook, and that backlog has multiple years of build in front of it. Shifting overall to Communications and margin, I think it's a really important point that this year we did a lot of building. We're training our talent for the future, getting ready for growth and expansion, training into these different demand drivers, and responding to our customers' needs. With all of that customer growth on fiber-to-the-home programs, what often happened, and you saw it this quarter as a good example, is that we had a customer within the quarter that wanted to highly accelerate its fiber-to-the-home passings and build\u2014in fact, more than one customer. When that happens, we're ready to answer the call, which means we're sending out hundreds of people, sometimes hundreds of crews, to try to get ahead of that. It's just not the most efficient. That's the margin pressure you saw this quarter. That's part of it and part of the margin pressure you've seen this year. That's what gives us confidence as we look toward next year, Manish, with the mix of work and the maturity of those programs, and continued margin expansion in the Communications segment. We'll provide more on that as we get to next quarter.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Manish Somaiya",
+   "title": "Analyst",
+   "content": "And then, Dan, just on a higher level, the organic growth rate in Communications. How should we think about that beyond, I guess, '28? In the past, you've said 10% to 12% growth and margins around that 13% range. If you can just help us understand how we should think about that segment going forward?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "Yes, I think about it from a growth perspective. We gave an outlook of mid-single-digit growth for Communications next year. Remember, too, this year our Q1 was incredibly weather-favorable\u2014more active like a Q2 or Q3. Obviously, we're not going to bake that into our expectations and outlook for next year. The other part is other programs, including seeing how BEAD comes through, which could provide upside. I also noted in my prepared remarks that we look at fiscal 2029 as additional growth on top of what we expect next year. A lot of things are moving in the right direction. We do maintain an overall longer-term outlook of plus or minus 13%. But specific to next year, we'll give you more insight as we get to next quarter.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question will come from Brent Thielman from Oppenheimer.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Brent Thielman",
+   "title": "Analyst",
+   "content": "Dan, just on the long-haul middle-mile business, obviously it's an important growth driver in this segment going into fiscal '28, especially as it offsets some of the fiber-to-the-home step-down you talked about. Are you actively ramping up on some of these programs today to levels that give you comfort in those accelerating contributions? What else are you seeing and hearing from customers that drives your confidence there?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "It's important to note the dynamics of a long-haul or DCI build compared with fiber-to-the-home. As I was just explaining to Manish, with fiber-to-the-home we can rapidly increase for customers as they need to reach more homes or change how they're thinking about the particular geographies they want to be in. That's very different in long-haul work. It's a linear route, so it's a much more structured, much more regular tempo. We can map those out, and there isn't really a way to go shotgun on those because it's a direct route and direct front. That gives us a lot of confidence, again, thinking about next year and how those programs are coming together. And yes, to answer your question, we're already ramping across multiple customers. These awards are across multiple customers and large swaths of the United States. I really think that Dycom is differentiated. I believe we're one of the only companies out there that could compete across the entire country and have intimate knowledge of the local geographies and geology, work with the different municipalities, and have a lot of experience with people already working there.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Brent Thielman",
+   "title": "Analyst",
+   "content": "Okay. Appreciate that. And then just on Building Systems, maybe the factors driving the outsized margin performance in the quarter, with a couple of really strong quarters in a row. Given the strong demand backdrop, why isn't something in excess of 20% EBITDA margins sustainable going forward?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "It could be sustainable, Brent. We centered on high teens to low 20s to give people a range around 20%, plus or minus. These last couple of quarters have shown that we can obviously outperform that. Every quarter is not always going to be exactly the same, depending on timing, even though we're working on more than a dozen data centers in the power space and even more than that in structured cabling. You still have to look at how they might come together in a given quarter. That's why we have a broader range. We will certainly tighten that up as we get toward next year and give you an outlook. We have a ton of confidence. These are fantastic teams. It really comes back to our strategy of buying strong companies in very robust markets where we have a good idea of what the future is going to look like. All signs point to really strong continued growth and continued profitability.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question will come from Sangita Jain from KeyBanc Capital Markets.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Sangita Jain",
+   "title": "Analyst",
+   "content": "Dan, I don't really want to go back to the mid-single-digit Communications growth comment for next year. Your 12-month backlog in Communications is up low double digits, and if we assume the wireless work shifts to next year and O&M continues to grow low single digits, DCI bookings momentum is strong. I just want to understand why we should think of mid-single digits as a fair target and whether that assumes any BEAD revenue at all.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "It does include upside. There is no doubt about that, Sangita. I think it depends, first, on the fact that we're working with our customers right now to finalize exactly what their fiber-to-the-home build plans look like next year. We wanted to be prudent in how we projected that and what we gave you today. The second part, to your point, is exactly where BEAD is going to come in. We continue to do well in opportunities there. We're looking forward to getting some of that contracted into backlog. As everybody knows, that program has taken quite a while to come through. We do believe there's upside opportunity for next year, but we're not going to know that until we get a little closer and start to see exactly how these timelines play out.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Sangita Jain",
+   "title": "Analyst",
+   "content": "Got it. And then on operating cash flow in Q3, I heard the comments that it's a timing issue. But do we expect it to reverse in Q4, or is it a function of customers being in some type of financial stress and you needing to give them more time to recover your cash?",
+   "sentiment": "-0.1"
+  },
+  {
+   "speaker": "Drew DeFerrari",
+   "title": "Chief Financial Officer",
+   "content": "This is Drew. I'll take that one. When I look at operating cash flow for Q3, we significantly outperformed on the revenue side, and that's going to have an impact. We're going to consume working capital as we perform that work, so that used some working capital. We do expect normal seasonal benefits in operating cash flow. You can see in my prepared remarks that we're targeting several hundred million dollars in Q4. We continue to work with our customers. As we discussed, several have been through mergers in the current year, and that just takes some time to transfer balances and integrate systems. What I would point out is that even with the build and the share repurchases we did this year, net leverage is still in the 2.3 range. We're generating significant cash flows going ahead, and that number will continue to come down.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from Frank Louthan from Raymond James & Associates.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Frank Louthan",
+   "title": "Analyst",
+   "content": "Great. Can you talk to us a little bit more about the fuel cost impact? I think in prior calls you've indicated that would mitigate a bit, or that you mitigated some of that risk. How did that impact margins? You mentioned you're still looking at M&A. I'm curious how you think about that with where your stock is trading versus other uses of cash currently.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "On the margin question, we're pricing that into contracts as those contracts renew. Right now, as Drew mentioned, we don't have insight into where fuel prices are going to be, but we are pricing them into contracts. Over time, that's going to iron out, and we are having conversations with customers as well. On the M&A front, clearly, you saw us prioritize share repurchases this quarter. You also saw the increase in our authorization from our Board. With where the market is today, that's obviously been a good opportunity for us and something we anticipate continuing to lean into. I would also point to the discipline we've had around M&A. Look at the acquisitions and their performance, the multiple on the forward earnings, and the growth they've had. We're going to continue to be highly disciplined. We remain focused on very strong geographies, strong markets, and strong players.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Frank Louthan",
+   "title": "Analyst",
+   "content": "All right. And just to follow up on pricing for the contracts: Are you moving diesel or other fuel pricing to more of a variable component within the contract? Are you passing on increases above a certain level? How are you pricing that in, or is it more about increasing that as a baseline in the contracts going forward?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "Increasing the baseline typically, Frank.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question will come from Adam Thalhimer from Thompson Davis.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Adam Thalhimer",
+   "title": "Analyst",
+   "content": "Can you quantify the long-haul fiber awards in November? And can you also give us some color on what you're seeing on the bidding side for those projects?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "Yes, very roughly, half and half: half within the quarter and half in between, from an award perspective. From a competitive-set perspective, when you have $20 billion of opportunity out there, it continues to be a very active space, with competition no different from what we've seen across the different demand drivers. But as I said earlier, we really think this is where we're well positioned. First, we're really first on the ground; we've been doing a ton of this work. Second, we're getting ahead from a training perspective and from an equipment perspective because of the breadth of opportunities we're engaged in, what we see for that growth, and what we see for that backlog. We believe we're very well positioned, Adam, but it's going to continue to be a competitive space.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Adam Thalhimer",
+   "title": "Analyst",
+   "content": "And then, Dan, how should we think about the margin profile for that work versus fiber-to-the-home?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "Overall, I would put them in a similar range. The difference I mentioned earlier is that with fiber-to-the-home, if you're rapidly expanding\u2014or, quite frankly, if a particular market or geography is slowing down\u2014you're going to have a different kind of margin pressure. But you're going to get a lot more consistency on long-haul and data center network work.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Adam Thalhimer",
+   "title": "Analyst",
+   "content": "And then on the Power Solutions side, have you looked at or are you looking at any opportunities outside of the DMV?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "You can see significant growth. They're tracking for around 40% growth year over year. That's a lot when you're starting at over $1 billion of revenue, and it started with almost 3,000 electricians and is growing. There's significant growth in their space today. That's something we're always looking at. I would point to our structured cabling, where we're now in 19 states, so there's a lot of growth there and an ability to flex and move to where our customers need us. We're looking at all of that collectively within Building Systems, and I think we're well positioned to continue.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question will come from Richard Choe from JPMorgan.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Richard Choe",
+   "title": "Analyst",
+   "content": "Just wanted to follow up a little bit on long-haul and copper reclamation. I think this gives you some better visibility longer term. On the copper side, how long do you expect that work to last, and how should it ramp up over the next few quarters? And then the same with long-haul: maybe just the pacing of how it should contribute to revenue. Then I have a follow-up.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "Yes. Long-haul is a little earlier for us than we talked about going back two years, Richard, just because we've done really well getting that work. We're working on multiple projects across multiple customers. We really see next year as the year when that starts to grow significantly, which is what we had anticipated overall. But obviously, it's going to outpace even some of the fiber-to-the-home change in pace. On copper\u2014excuse me, on the duration of that, when we're talking to those customers and hyperscalers, we're talking about a decade-plus build to get everything they need done. There's a lot of opportunity there. That's going to go on as long as the fiber-to-the-home builds go, because that's when you can start pulling out the copper. So you've still got at least five or six years, and it's going to trail beyond that. There's lots of opportunity to continue pulling out copper. As everybody can imagine, with decades and decades of putting copper in the ground, there's quite a bit to take out nationwide.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Richard Choe",
+   "title": "Analyst",
+   "content": "And with there being a little bit of a shift here with the near-term fiber plans, it seems like you're saying the long-term plans for fiber-to-the-home are still in place. Does it make sense to adjust your cost structure a little bit to account for some kind of pullback here, or do you think that would be too short-sighted?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "We don't look at it that way. Our crews in the Communications segment are highly fungible. We've been training people to move into long-haul and data center interconnect work; we've been working on that for a while. Those investments you saw this year were part of that. With growth, we're going to have headcount growth. That's part of where we're going next year. We're really looking at reallocating those resources.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question will come from Steven Fisher from UBS.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Steven Fisher",
+   "title": "Analyst",
+   "content": "Just wanted to follow up on fiber-to-the-home. I'm really trying to understand the biggest factors causing this decline next year. Is it consumer health? Is it cost of capital? Is it competitive dynamics, including things like Starlink, in terms of the customer process? I'm curious when you get visibility from your customers on what their plans are to spend. I know you told Sangita there could still be upside and it's kind of early, but I'm curious about the biggest drivers of that change and how you see the dialogue and process playing out with your customers.",
+   "sentiment": "-0.1"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "Our customers are reaffirming their overall build programs, Steven. We really believe the economics they continue to see are strong. All the conversations they're having, both publicly and with us, point to them continuing those programs. What's really changed is just the competitive pressure. Before, what all our customers learned was that they really needed to be first with fiber. That became a mantra across the industry. But with overbuilding slowing down and in a much different place today than it was a few years ago, it just gives our customers an opportunity to take another look at it, balance out their CapEx, and again, I think it's really important to note that this is a very recent conversation. Our customers have been talking about this in the last few weeks, not the last few months. As they set their budgets and plans for next year, we're spending time with them to understand how that's going to play out overall. With some customers, you're looking at an elongated cycle, and with some, you're looking at flattening. All in all, there's still a lot of opportunity in this vibrant space.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Steven Fisher",
+   "title": "Analyst",
+   "content": "That's very helpful. And then if you could maybe give a little bit more color on BEAD. I think you've talked in the past about having perhaps $500 million of verbal awards. Is that still the case? Has any of that become backlog? I think you've talked about it being in the Northeast. Is all of that in the Northeast? I'm curious: I know you're expecting it to go into construction next year. What still has to happen, and what are you most confident will move forward?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "Yes, very, very small amounts would be in our backlog today. We're still looking to get that converted. That number has certainly grown over time, and it is highly sourced across the country and across customers, so it's not one play. We just started engineering in the Northeast; that was the comment a quarter ago. I think that was a quarter ago. It really discounted that timing. What the subgrantees, which are our customers, are working toward is getting all their ducks in a row before they get to the starting line, making sure they understand exactly where they're headed and the pace of their builds. There are constraints on the timing, and they want to make sure they've figured out the dollars the right way. So it's taking a little longer overall. We think certainly next quarter or the quarter after, we'll have good updates around that.",
+   "sentiment": "0.4"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from Michael Funk from Bank of America.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Michael Funk",
+   "title": "Analyst",
+   "content": "I want to go back to the fiber-to-the-home build comments and maybe help me better understand some of the pressure points. I thought some of your previous commentary or discussions we had were that aggregate demand for fiber builds far outstripped your capacity, so even if you saw one or more customers slow, that would be made up by others. First, I want to make sure I understand that correctly. Second, what gives you confidence that this is a temporary slowdown beyond customers reaffirming long-term plans, and that it is not, in fact, a pullback because of fewer competitive threats from LEO and/or reprioritization of fixed wireless access build and spending over fiber? I have a follow-up, please.",
+   "sentiment": "-0.1"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "I think it's important to listen to what our customers have said publicly, Michael. As they've talked about it, the competitive pressure is easing, and that's why they're taking another look. They have not talked about changing their overall build program or plan, just the pacing. On the LEO comment, again, I'm listening to what our customers are saying, but you also just don't see consumers switching from fiber to satellite. I think that's obviously a positive for our customers as well. On overall pacing, I'm not sure exactly which comment you're referencing, but we have been able to continue to grow with our customers. One of the things that's differentiated us is that when they have called and wanted to accelerate\u2014and we saw a lot of that this year\u2014we were able to bring them the resources they needed to hit the numbers they wanted to hit. That doesn't mean there was a line waiting out the door. We think we did a really good job of balancing that and making sure our customers are successful. As you see multiple customers now rethinking and reviewing their pacing, that's what we're reflecting in the outlook for next year.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Michael Funk",
+   "title": "Analyst",
+   "content": "That was very helpful. Given the backdrop entering fiscal '28, how should we think about capital allocation? Is there an opportunity to do more acquisitions as some multiples might be coming down? Is it a better opportunity to return capital to shareholders? How should we think about capital allocation and priorities?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "Sure. Again, this quarter you saw share repurchases and an increase in the authorization. That obviously shows our appetite there, and that's a good return given where market dynamics are today. But to be clear, Michael, our acquisition strategy around Building Systems has been playing out exceptionally well. We do believe, and have seen, other businesses out there that are very strong and could be a good complement. But we're going to be very disciplined in how we think about it. We've shown that in the past, and we've shown our ability to integrate, operate, and grow those businesses as well. That's how our investors should think about how we're going to look at the future.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question will come from Michael Dudas from Vertical Research Partners.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Michael Dudas",
+   "title": "Analyst",
+   "content": "Hi, Drew and Dan. Dan, you mentioned vendor consolidation, and I'm looking at it from a new-business perspective and the strong book-to-bill. Are you seeing different customers coming into the fold? Certainly, you seem to be gaining share and mixing with some of your larger names. On the Building Systems front, what are the limitations on the growth opportunities for that business as you're looking into '28 and maybe even beyond? I think you mentioned that you've got business into 2029. Is tightness still the limitation in that market, or is it generally going to continue to lead to more balanced or maybe more accelerated growth in the future, given the demand for compute?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "I'll start with the second one, Mike. If you look at our Building Systems segment and the growth it brought to Dycom this year, I would point to our consolidated margins. Last year, our margins were up 100 basis points year over year. If you look at the midpoint of our guidance this year on a consolidated basis, we're again guiding to be up around 100 basis points. The way that business is operating and how it augments our overall book of work has made it a great contributor. We see that growth continuing and outpacing the overall growth in Communications next year. That gives us confidence in overall margin growth for that business. In terms of the limitations, growing as we've grown significantly, especially on the electrical side this year, takes a lot of headcount to add. That has to come through the union hall. As you grow, you're starting with larger numbers to grow from. That's how we're thinking about the future. We are partnered very closely with the union and continue to look at potential market expansion organically as well. We have a lot of confidence in continued growth, but it's no surprise to anybody that electricians and the management teams to lead those groups are in short supply overall. On vendor consolidation on the Communications side, that's just a huge positive for Dycom. These are relationships we've had for a long time. They're leaning into the scale Dycom brings, the certainty we bring, and the local knowledge Dycom brings. We believe that consolidation is going to continue and that it will continue to benefit us overall.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Michael Dudas",
+   "title": "Analyst",
+   "content": "That should be helpful to your mid-single-digit growth opportunities next year, I'm assuming.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "Yes, exactly right. As they consolidate, there are things you have to work through, as Drew noted this quarter. But overall, it's a huge benefit for us, and we expect that to continue.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question will come from Michael Stratoti from Guggenheim Securities.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Michael Stratoti",
+   "title": "Analyst",
+   "content": "Can you just give us a quick update on the wireless business? I know it's not a huge driver, but can you share roughly what percentage of revenue came in this quarter with that pushout from last quarter? And maybe if we're still looking to see that pushout come back next year?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "Yes. I don't have in front of me what it contributed this quarter, and we haven't been publishing that lately. It's only a few percentage points of our overall revenue for the year, and it's roughly flat year over year. We do expect that program to continue as we originally predicted and finish up next year.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question will come from Liam Burke from B. Riley Securities.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Liam Burke",
+   "title": "Analyst",
+   "content": "Dan, there's a bill winding its way through Congress specifically on permitting reform. If it does pass, how much does that help boost your long-haul business?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "The challenge with permitting is that anything happening at a federal level is only going to apply to federal properties, Liam. There are challenges there, so every bit of help is certainly welcome and will definitely help with building. But as you get into a lot of municipalities, you just have a numbers challenge. They only have so many people working, and there's only so much throughput. At the end of the day, they only want so many people in their towns working at a given point in time. So there isn't just some way to open up the throttle. We do believe permits are always going to be a big consideration in how you plan these projects and the rate and pace at which they can proceed.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Liam Burke",
+   "title": "Analyst",
+   "content": "Great. And on Building Systems and the legacy Communications business, are you seeing any cross-benefit on the craft side of the business?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "It's a great point. We are seeing fungibility between what we're doing in structured cabling inside the data centers and what we can do on our Communications side of the business. We're seeing opportunities to flex people trained to splice fiber, whether indoors or outdoors, across those groups. That's going to help with our future growth opportunity and speaks again to the investments we've made in training and in our people to ensure that we can continue to grow across the enterprise.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Thank you. I am showing no further questions from our phone lines. I'd now like to turn the conference back to Mr. Dan Peyovich for closing remarks.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Daniel Peyovich",
+   "title": "President and Chief Executive Officer",
+   "content": "Yes. First, Happy Thanksgiving to all. I just want to pass along huge thanks to the men and women of Dycom who are out there every day working to deliver for our customers. Thank you all, and we will see you next quarter.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Thank you for participating. This concludes today's program. You may now disconnect. Everyone, have a wonderful day.",
+   "sentiment": "0.0"
+  }
+ ]
+}

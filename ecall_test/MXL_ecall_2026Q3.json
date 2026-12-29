@@ -1,0 +1,414 @@
+{
+ "symbol": "MXL",
+ "quarter": "2026Q3",
+ "transcript": [
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Greetings, and welcome to the MaxLinear Q3 26 Earnings Conference Call. At this time, participants are in a listen-only mode. A question-and-answer session will follow the formal presentation. As a reminder, this conference is being recorded. It is now my pleasure to introduce your host, Leslie Green of Investor Relations.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Leslie Green",
+   "title": "Investor Relations",
+   "content": "Thank you.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "You may begin.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Leslie Green",
+   "title": "Investor Relations",
+   "content": "Thank you, Shimali. Good afternoon, everyone, and thank you for joining today's conference call to discuss MaxLinear's third quarter 26 financial results. Today's call is being hosted by Dr. Kishore Seendripu, CEO, and Steven G. Litchfield, Chief Financial Officer and Chief Corporate Strategy Officer. After our prepared comments, we will take your questions. Our comments today include forward-looking statements within the meaning of applicable securities laws, including statements regarding our guidance for the fourth quarter of 26, including revenue, GAAP and non-GAAP gross margin, GAAP and non-GAAP operating expenses, GAAP and non-GAAP interest and other expense, GAAP and non-GAAP income taxes, and GAAP and non-GAAP diluted share count. In addition, we will make forward-looking statements relating to trends, opportunities, execution of our business plan, and potential growth and uncertainties in various product and geographic markets, including, without limitation, statements concerning future financial and operating results; opportunities for revenue and market share gains across our target markets; new products, including the timing of production and launches of such products; demand for the adoption of certain technologies; and our total addressable market. These forward-looking statements involve substantial risks and uncertainties, including risks outlined in the Risk Factors section of our recent SEC filings, including our most recent annual report on Form 10-K and our Form 10-Q for the quarter ended 09/30/2026, which we filed today. Any forward-looking statements are made as of today, and MaxLinear has no obligation to update or revise any forward-looking statements. The third quarter 26 earnings release is available in the Investor Relations section of our website at maxlinear.com. In addition, we report certain historical financial metrics, including, but not limited to, gross margin, income or loss from operations, operating expenses, interest and other expense, and income tax, on both a GAAP and non-GAAP basis. We encourage investors to review the detailed reconciliation of our GAAP and non-GAAP presentations and the press release available on our website. We do not provide a reconciliation of non-GAAP guidance for future periods because of the inherent uncertainty associated with our ability to project certain future changes, including stock-based compensation and its related tax effects, as well as potential impairments. Non-GAAP financial measures discussed today are not meant to be considered in isolation or as a substitute for comparable GAAP financial measures. We are providing this information because management believes it is useful to investors, as it reflects how management measures our business. Lastly, this call is also being webcast, and the replay will be available on our website for two weeks. And now let me turn the call over to Kishore Seendripu, CEO of MaxLinear. Kishore?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Kishore Seendripu",
+   "title": "CEO",
+   "content": "Thank you, Leslie, and good afternoon, everyone. As the ongoing AI infrastructure build-out momentum continues and AI data center clusters continue to scale to unprecedented size and bandwidth requirements, we believe MaxLinear is emerging as a key enabler of next-generation connectivity technologies. Demand for our optical data center connectivity and infrastructure solutions continues to strengthen, and we believe MaxLinear is in the early innings of a multiyear AI-driven growth cycle. Against this backdrop, our AI data center business continues to outperform our expectations. In Q3, overall revenue grew 72% year on year, driven by accelerating adoption of our optical PAM4 products, expanding customer engagements, and strong execution across our infrastructure portfolio. Infrastructure as a category grew 210% year on year and is now larger than the rest of our revenue categories combined. Reflecting this momentum, we are raising our 2026 optical data center revenue outlook to $250 million to $270 million. With strong visibility in bookings extending beyond 2027, we expect another significant step up in revenue next year. Keystone, our 5-nanometer CMOS 100-gigabit-per-lane PAM4 SerDes family, continues to ramp rapidly in high-volume production across multiple hyperscalers. Its industry-leading power efficiency and performance position MaxLinear at the center of today's 800-gig optical infrastructure deployments. Looking ahead, we are seeing accelerating customer activity around Rushmore-based 200-gigabit-per-lane PAM4 1.6-terabit architectures, where qualification programs are advancing toward production deployments in 2027. Rushmore is building on Keystone's foundational success and is also set to become a major multiyear growth driver. Big Sky, our family of next-generation 400-gigabit-per-lane, 3.2-terabit optical and electrical PAM4 interconnect technologies, will further catalyze growth as data center network speeds continue to accelerate beyond 200 gigabits per lane. Beyond PAM4 SerDes optics, we continue to broaden our AI infrastructure footprint across optical and electrical interconnects, retimers, control-plane connectivity, telemetry, and power management. This strong expansion of content inside the AI data center stack positions MaxLinear to participate across multiple layers of future AI data center architectures. Already, Anapurna, our 1.6-terabit electrical interconnect product family, addresses 1.6-terabit electrical cable and onboard retimer applications for AI scale-up. Washington, our 200-gigabit-per-lane TIA, not only supports PAM4 DSP-based optics, but also non-DSP-based linear pluggables consisting of LRO, LPO, NPO, and CPO solutions. We expect initial Washington and Anapurna revenues in 2027, followed by a stronger volume ramp in 2028. We are also excited about our AI rack Commander portfolio, consisting of USB, PCIe, and UART connectivity bridges used for telemetry, power management, and protection solutions for rack-scale AI infrastructure. Rack Commander expands our role beyond data movement and into the control plane of the AI data center. Customers require advanced telemetry monitoring, connectivity, and power control capabilities to maximize performance and efficiency, which is critical for infrastructure management. We believe this represents a significant long-term growth opportunity while expanding our strategic footprint. Additionally, our XGS-PON hyperscale data center design win, which serves as the control-plane connectivity network across multiple data centers, has completed qualification. Supported by secured backlog, we expect first deployments of this inter-data-center control-plane solution to start in 2027. Separately, Panther, our storage accelerator platform, continues to gain momentum as customers seek more efficient AI infrastructure. By significantly increasing effective storage utilization and unlocking KV cache capacity for agentic AI applications, Panther enables customers to support larger AI inference workloads without increasing storage infrastructure spending. We expect Panther revenue to roughly double this year, with potential for another meaningful increase in 2027. While AI data center remains our primary growth driver, we expect edge AI-driven upgrades to also drive growth in 2027 and 2028 for our wireless infrastructure and broadband access and connectivity solutions. These include our Sierra single-chip 5G RAN remote radio unit solution, our millimeter-wave and microwave backhaul RF and modem SoCs, and XGS-PON fiber broadband home gateways. Both broadband and connectivity categories delivered sequential revenue growth in Q3, driven by large-scale deployments of FiberPON and Wi-Fi 7 gateways at major Tier 1 service providers in North America and Europe. In closing, accelerating hyperscale deployments, increasing optical connectivity content, new product ramps, and broader participation across the AI infrastructure stack give us confidence that MaxLinear is still in the early stages of a significant growth cycle. Our strategy is focused on strengthening our position in high-speed data center connectivity, expanding into adjacent infrastructure markets, and increasing our content share and strategic relevance with hyperscaler customers. With strong customer momentum, great backlog visibility, and a differentiated technology portfolio, we believe MaxLinear is well positioned to deliver sustained growth and long-term shareholder value. With that, let me turn the call over to Steven G. Litchfield, our Chief Financial Officer and Chief Corporate Strategy Officer. Steven?",
+   "sentiment": "0.9"
+  },
+  {
+   "speaker": "Steven G. Litchfield",
+   "title": "CFO and Chief Corporate Strategy Officer",
+   "content": "Thanks, Kishore. Total revenue for the third quarter was $218.1 million, up 29% from $168.8 million in the previous quarter and up 72% from $126.5 million in the third quarter of 25. Infrastructure revenue for the third quarter of 26 grew to approximately $125 million. Broadband revenue grew to approximately $53 million. Connectivity revenue was approximately $25 million. Our industrial and multimarket revenue was approximately $15 million. GAAP and non-GAAP gross margin for the third quarter were 58.7% and 60% of revenue, respectively. The delta between GAAP and non-GAAP gross margin in the third quarter was primarily driven by $2.5 million of acquisition-related intangible asset amortization. Third-quarter GAAP operating expenses were $97.8 million, and non-GAAP operating expenses were $66.5 million. The delta between GAAP and non-GAAP operating expenses was primarily due to stock-based compensation and performance-based equity accruals of $28.8 million combined, and acquisition-related costs and other costs of $2.3 million. With the strong growth in our business, coupled with continued spending discipline, we have delivered significant improvement in our GAAP and non-GAAP operating margin over the past 12 months. GAAP operating margin for Q3 26 was 13.9%, and non-GAAP operating margin in Q3 was 29.5% of net revenue. GAAP and non-GAAP interest and other expense during the quarter was $2.1 million and $2 million, respectively. GAAP diluted EPS for Q3 26 was $0.03 per share. Non-GAAP diluted EPS was $0.62 per share. In Q3, net cash flow used in operating activities was approximately $13.6 million. We exited Q3 26 with approximately $109.9 million in cash, cash equivalents, and restricted cash. This included a substantial prepayment for wafers supporting rising demand for our data center products, for which we have committed order backlog throughout 2027. Our days sales outstanding in Q3 was approximately 31 days versus 28 days in the previous quarter. Our days of inventory was down in the quarter from 123 days to 111 days. Finally, today we announced that we have amended our existing credit agreement to increase the amounts available under the revolving credit facility by $70 million to $200 million. With this facility, our total available liquidity is much improved, giving us additional flexibility to address further customer demand and other growth opportunities. This concludes the discussion of our Q3 financial results. With that, let's turn to our guidance for Q4 26. We currently expect revenue in the fourth quarter of 26 to be between $240 million and $260 million. Looking at Q4 by end market, we expect strong growth in infrastructure driven by data center optical interconnects. We expect broadband and connectivity end markets to be down seasonally, while the industrial multimarket end market is expected to be up. We expect fourth-quarter GAAP gross margin to be approximately 58% to 61%, and non-GAAP gross margin to be in the range of 59% to 62% of revenue. We expect Q4 26 GAAP operating expenses to be in the range of $96 million to $101 million. We expect Q4 26 non-GAAP operating expenses to be in the range of $65 million to $70 million. We expect both our Q4 GAAP and non-GAAP interest and other expense to be in the range of approximately $3.5 million to $4.3 million. We expect a $1.5 million tax benefit on a GAAP basis and a non-GAAP tax provision of approximately $1.5 million. We expect our Q4 GAAP and non-GAAP diluted share count to be approximately 99.7 million each. In summary, our quarterly performance highlights the continued strength of our optical product portfolio and the accelerating momentum across several growth drivers within our infrastructure business. The progress and innovation we have achieved in this area have been transformative, and we believe we remain in the early innings of a multiyear growth cycle marked by expanding revenue and increasing operating leverage. We are excited about the opportunities ahead and remain confident in our ability to deliver sustainable, long-term value for shareholders. With that, I would like to open up the call for questions. Operator?",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Thank you. It may be necessary to pick up the handset before pressing the star keys. One moment, please, while we poll for questions. Our first question comes from the line of Tore Svanberg with Stifel. Please proceed with your question.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Tore Svanberg",
+   "title": "Analyst",
+   "content": "Thank you, Kishore and Steven. Congratulations on the strong results. I guess my first question is on the PAM4 DSP side. You gave a number there for calendar 2026. Based on my rough math, I think that is now running at about a $100 million quarterly run rate. As we think about 2027, is $400 million-plus a good number? And how should we think about the mix next year between 800-gig and 1.6T? Thank you.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Steven G. Litchfield",
+   "title": "CFO and Chief Corporate Strategy Officer",
+   "content": "Hey, Tore. This is Steven. I do not think we are planning to give guidance in the out-year today, but certainly, I do believe you have seen us with some very strong growth coming from our optical DSP business. I think we are actually doing a really great job from a market share standpoint. As you look into 2027, you are starting to see the momentum pick up, and I would expect to see us outgrow the market in 2027.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Tore Svanberg",
+   "title": "Analyst",
+   "content": "Very good. Thank you for that. And then, as far as customer diversification, I noticed you did not have any 10% customers this quarter. I had a question specifically on your optical DSP business. How should we think about the composition there by number of customers, module makers, and geography? Any color you could share with us on how diversified that business is becoming in real time? Thank you.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Kishore Seendripu",
+   "title": "CEO",
+   "content": "Thank you, Tore. I think the first order of diversification for us is really exciting: we are now transitioning from 800-gig, fully established as a growth vehicle with market share gains, and we are in strong qualification cycles on 1.6-terabit Rushmore products. Along with not just optical products, we have a strong qualification cycle on electrical products as well at 1.6-terabit speeds. So that is the first layer of diversification. We expect, in the near term, Rushmore to start picking up revenue in 2027. You can look to 2028 and 2029; it is going to be a massive growth driver for us, in addition to Keystone at 800-gig, which is still growing for us as well. So that is the first order of diversification. The second part is that our revenues are quite broad-based. They are across all the major module makers, and we have a growing set of module makers who are also engaged in 1.6-terabit beyond our 800-gig product lines. The same applies to the data centers as well. Our penetration geographically in Asia and the U.S. is increasing. The momentum on the design cycles is starting to shift toward 1.6-terabit. I think the U.S. is in a more advanced phase of 1.6-terabit deployments. We naturally expect the U.S. to become an increasingly strong driver of our value proposition in the optical module space as well. I will go back in line. Thank you.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Thank you. Our next question comes from the line of Ananda Baruah with Loop Capital Markets. Please proceed with your question.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Ananda Baruah",
+   "title": "Analyst",
+   "content": "Hey. Thanks, guys, for taking the question, and congratulations on the continued good progress. It is cool to see. I have two questions, if I could. Kishore, sticking with the hyperscale diversification, and maybe partly as a clarification: how much have you said in the past that 1.6T production shipments are really a mid-27 dynamic? How much of the business between now and then in 800-gig, if any, is from U.S.-based hyperscalers? Just anecdotally, and then I have a quick follow-up. Thanks.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Kishore Seendripu",
+   "title": "CEO",
+   "content": "So, Ananda, we have never broken down that revenue in that sort of detail, and we never do that. However, it is pretty broad-based. Suffice it to say, as 1.6-terabit revenue starts ramping, the initial revenue is actually in early 2027, with a stronger ramp in the second half. The U.S. data centers will start becoming very important, both on a static snapshot basis and on a trajectory basis, because the U.S. is the one that is going to head off 1.6-terabit much earlier in the cycle than the Chinese counterpart. What we take extreme satisfaction and joy in is that 1.6-terabit traction is quite broad-based. U.S. data centers are just beginning to start ramping 1.6-terabit outside of NVIDIA and Google, in that order. That supply diversity across the various speed nodes across 800-gig and 1.6-terabit on the supply line, including the fabrication process, really puts us in a unique position. We are not competing across product lines for the same technology node. In a sense, we should be able to win this race in terms of making us a major provider of 1.6T.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Ananda Baruah",
+   "title": "Analyst",
+   "content": "That is good context. I appreciate it; that is helpful. And then the quick follow-up: you mentioned NPO and CPO. Is there a useful way for us to think about your SerDes participation in NPO and CPO, even just from a paradigm approach? How involved do you expect to be, and in what ways? The question has been coming up, and it will be relevant 12 months from now. Thanks.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Kishore Seendripu",
+   "title": "CEO",
+   "content": "Okay. If you look forward, you see a future where all the optical form factors will coexist with PAM4 SerDes-based optical pluggables. We have seen that shoreline density and power consumption scenarios will drive a certain volume of the speed connections into what I call optical-based incarnations, be it an NPO or an LRO. If you look at the LRO or DSP, NASH lends itself to full-blown participation. We believe that in the U.S., LRO is a real option at 200 gigabits per lane, and I believe it will be a major option at 400 gigabits per lane as well. That is my particular view. CPO has been delayed because the challenge of the optics in a hybridized co-packaged configuration is a very huge problem. Therefore, I think NPO is what we were thinking about with CPO. NPO has the advantages of maintenance modularity and diversity of suppliers for the product, as opposed to being locked to the ASIC players on the switch side or the GPU side. So I think it is a natural place for the ecosystem to go. NPO will be big. How big? I cannot say, but on a snapshot basis in 2030, you should expect 60% to 70% pluggable, 20% NPO, and 10% in all the various other forms. That is my personal view, not a market view. I think we will be a major player in NPO and LROs, which will be naturally ideally suited for low-power applications versus LPO in the future as speeds increase.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Ananda Baruah",
+   "title": "Analyst",
+   "content": "Okay, that is great context. Thank you.",
+   "sentiment": "0.4"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Thank you. Our next question comes from the line of Cody Acree with StoneX Financial. You may proceed with your question.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Cody Acree",
+   "title": "Analyst",
+   "content": "Hey, guys. Congratulations on the progress. It has been a great performance. Kishore, maybe can you talk about your visibility into 2027? If you are not going to talk yet about the scale of your optical ramp, can you maybe just talk about your bookings or your lead-time visibility for the next few quarters?",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Kishore Seendripu",
+   "title": "CEO",
+   "content": "Steven, do you want to take a shot at it?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Steven G. Litchfield",
+   "title": "CFO and Chief Corporate Strategy Officer",
+   "content": "Sure. Yeah, Cody, look, we have great visibility, as I am sure you have heard from others in the industry. We are booking products throughout 2027 and into 2028. Lead times for optical products are 26 to 28 weeks. Customers are certainly coming in and placing orders much further out than that, given that they want to secure supply. You have seen a lot of the upside that we have delivered. I think you will continue to see more of that growth in 2027.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Cody Acree",
+   "title": "Analyst",
+   "content": "And, Steven, maybe just continue with you. Can you bridge your next gross margin thoughts between mix, pricing, manufacturing costs, and product transition over the next couple of quarters?",
+   "sentiment": "0.4"
+  },
+  {
+   "speaker": "Steven G. Litchfield",
+   "title": "CFO and Chief Corporate Strategy Officer",
+   "content": "Yeah, sure. Gross margin, as you know, we have been making some nice progress, moving up from 58%. We delivered 60% this quarter. Our guidance is at 60.5%. So I think we are really seeing some nice progress, despite some of the cost increases that we are seeing across our entire ecosystem. Some of that we have been able to pass along to the customer, and I think our cost structure is actually just very good. As the mix continues toward more infrastructure products, I think you will see our gross margin continue to trend up.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Cody Acree",
+   "title": "Analyst",
+   "content": "Excellent. Thank you, guys. Congratulations.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Steven G. Litchfield",
+   "title": "CFO and Chief Corporate Strategy Officer",
+   "content": "Thanks, Cody.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Thank you. Our next question comes from the line of Christopher Rolland with Susquehanna. Please proceed with your question.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Christopher Rolland",
+   "title": "Analyst",
+   "content": "Regarding DSP, last cycle, maybe the 400- and 800-gig cycle, DSP was much more widely available. Transceivers had shorter lead times, and people could wait for land, power, and a shell to be built before making what was kind of a last-minute order on optical. Do you view that as different now with longer lead times? Does this perhaps create an effect where people are ordering ahead more significantly, perhaps even over-ordering, because they cannot get their AI data center up without these transceivers? Does this become the golden screw that people are willing to purchase more of than they might need just for the initial deployment?",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Kishore Seendripu",
+   "title": "CEO",
+   "content": "So, Christopher, I do not think so at all. Not at all, actually. You have to keep in mind that, even in the supply chain, nobody is signing real long-term agreements. So there is strict discipline on lead time. There is a lot of manufacturing shortage, so the entire supply chain is naturally organizing itself in a very disciplined way: you will only get what you need now. So I do not think there is any double ordering. And then you get back to our DSP world: we are the only pure-play DSP provider in optical pluggables. Wafer capacities are allocated by companies by the major foundry. If you are in 5-nanometer, for example, you are welcome to choose how you distribute your silicon between switches, pluggables, GPUs, TPUs, and so on. Every company gets to prioritize what is in its best-value interest. I would say that is not the case at all, number one. Number two, even when placing orders, the data center guys are very disciplined about creating pure chains. What I mean by that is the optics and the DSP for a particular qualification in a data center are very unique, so they do not cross-contaminate the supply chain. I think it is golden. It is not a screw, but it is a bolt. There is a bolt there that is really fascinating, cantilevering the bridge quite well here, for those in the San Francisco Bay Area. But, yes, it is looking pretty good.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Christopher Rolland",
+   "title": "Analyst",
+   "content": "Excellent. Maybe a follow-up there and a second question. First of all, obviously, you guys have some unique 4-nanometer DSP that others do not. Can you talk about how you see constraints in the optical market playing out? Is it DSP? Is it other parts, lasers, et cetera? If you could talk about your place there. And then secondly, DSP in the world of CPO: some believe it is less meaningful. I would like your take, Kishore, as a technologist.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Kishore Seendripu",
+   "title": "CEO",
+   "content": "Okay, Christopher, there are a lot of questions you posed here to me. I will take the first one, which is basically related to supply. I think optical supply is easing. We are really constrained by foundries on the DSP supply, and the data center build-out is really accelerating. If you sit here and talk about demand, people talk about TAM units for optical, no matter what flavors, in the order of 120 million units. Now they talk about 2027, 2028, maybe 200 million units. I am not keeping count anymore. However, fab capacity is not coming online. These are huge multiyear efforts. There is really a fab capacity shortage, I would say, so DSP supply is a pretty strong supply constraint. On the CPO opportunity, it really is a scale-up-side greenfield opportunity for us. I do believe NPO is going to be a bigger success driver than CPO. In an NPO scenario, too, as you go to higher speeds longer term, there would be DSP required, just like an LRO configuration with what you call a half DSP. We can all agree now that LPUs are really a very small, frontier-point technology, and they do not have legs for the future. We have a product portfolio that spans TIAs and drivers, and we have also announced products along those various categories. We feel very well positioned whichever way the industry goes, and we will have a full portfolio.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Christopher Rolland",
+   "title": "Analyst",
+   "content": "Awesome. Thank you, Kishore.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Thank you. Our next question comes from the line of Karl Ackerman with BNP Paribas. Please proceed with your question.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Karl Ackerman",
+   "title": "Analyst",
+   "content": "Hi. This is Samuel Feldman on for Karl Ackerman. First, based on your extended visibility into calendar 2027, can you provide any color on how we should think about the growth rate, the relative growth rate between 800-gig and 1.6T? And should we expect 400-gig to grow through calendar 2027?",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Steven G. Litchfield",
+   "title": "CFO and Chief Corporate Strategy Officer",
+   "content": "I will take that. With regard to this year, our optical growth is almost all 800-gig, you know, in the first half. As we have stated, and Kishore mentioned earlier, 1.6T starts in 2027, but it will have a much bigger growth year in 2028. What is the mix in 2028? I think it is substantially 1.6T. Maybe you will see 800-gig kind of trailing off, but potentially it can sustain as well, up until probably 2029. We see significant growth in 2027 as well as 2028 on both of those.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Karl Ackerman",
+   "title": "Analyst",
+   "content": "Got it. Thank you.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Thank you. Our next question comes from the line of Quinn Bolton with Needham and Company. Please proceed with your question.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Quinn Bolton",
+   "title": "Analyst",
+   "content": "Hey, guys. Congratulations on the results and DSP outlook. I guess, Steven, for you, it looks like the prepaid assets on the balance sheet increased by about $50 million in the September quarter. I assume the large majority of that is your prepayments that you talked about. Given that it sounds like you are fairly well booked for calendar 2027 now in the DSP business, do you feel that the prepayments and the wafers you secured support that 2027 backlog? Do you still have more work to do in the fourth quarter in terms of prepayments and securing wafers to meet the demand you are seeing for calendar 2027?",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Steven G. Litchfield",
+   "title": "CFO and Chief Corporate Strategy Officer",
+   "content": "Hey, Quinn. We talked about this a little bit before. Similar to others, the prepayments are mostly on the wafer side. There are lots of other things going on out there. The balance sheet is not just TSMC; there are other things in prepayments as well that we do not break out. As far as visibility in 2027, backlog, as you would imagine, is very, very good in 2027 and into 2028. I expect prepaids to continue to go up from here as our revenue projections continue to go up as well. I think that is part of the reason why we increased the revolver itself, just to make sure that we can capture all of that upside capacity coming from increased market share that we have gained.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Quinn Bolton",
+   "title": "Analyst",
+   "content": "Got it. Thanks. And then a follow-up. Steven, I think at some of the investor conferences over the past few months, you have estimated your DSP share currently maybe in the 5% to 7% range. Do you think you are near the high end of that or potentially above that by the end of 2026, just based on the strong backlog you are seeing and the increase in the DSP forecast this year?",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Kishore Seendripu",
+   "title": "CEO",
+   "content": "Hey, Quinn. This is Kishore. I think it is very hard to estimate share given the demand on units as well. If I am looking backward, then I think we are well above the number. If I am looking forward, maybe we made more progress beyond that share percentage, but I do not know at what level we are. Can I say what we would look like two years from now? Sure. It should be in the teens for sure. I think that is a very backward-looking number on a share-percentage basis, on a backward-looking TAM basis; we should be larger. But on a forward-looking basis, it is very hard to estimate. The numbers are moving all around. Suffice it to say, we are gaining share every day. In a 12- to 24-month window, we could be neck and neck with one of our two competitors. That is the hope, that is the goal, and that is the momentum.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Quinn Bolton",
+   "title": "Analyst",
+   "content": "Excellent. Thank you, Kishore.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Thank you. Our next question comes from the line of Timothy Savageaux with Northland Capital Markets. Please proceed with your question.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Timothy Savageaux",
+   "title": "Analyst",
+   "content": "I will add my congratulations on the results and the outlook. Now I wanted to go to the kind of market-growth, market-share discussion. Steven, you made a comment earlier in the call about outgrowing the market. I think we may have a baseline there. Marvell talked about the AI interconnect unit for them growing, call it, 65% on a CAGR through 2030. It is coincidentally what MaxLinear is growing overall in 2026. As we look at the optical DSP business, is it fair to use something like that as a baseline? When you say you want to outgrow the market, based on your run rate it seems like we should be thinking closer to a double here than anything else for 2027. I just wanted to bounce that reasoning off you.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Steven G. Litchfield",
+   "title": "CFO and Chief Corporate Strategy Officer",
+   "content": "No, Timothy. I feel very confident we are outgrowing the market, which I think is supportive of what you are asking. Yes.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Kishore Seendripu",
+   "title": "CEO",
+   "content": "And we cannot speak for Marvell's numbers.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Timothy Savageaux",
+   "title": "Analyst",
+   "content": "Okay. I will go and ask this one anyway, then. I think your market share is like 6% here. If you take those forecasts out to their conclusion, they are talking about, I do not know, a $15 billion optical DSP market in 2030. If you get into double digits before that, you should have a billion-dollar business on your hands pretty quickly. I want to bounce that one out to you, and then that will be it for me.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Steven G. Litchfield",
+   "title": "CFO and Chief Corporate Strategy Officer",
+   "content": "Timothy, we cannot comment on that. The numbers you are talking about\u2014there is a lot of growth here. Kishore commented earlier about the transceiver growth. People are talking about 200 million units next year, so these numbers make a lot of sense. As Kishore stated, being up in the teens over the next couple of years is very achievable. I think we are doing a great job. I think you have seen that promise in 2026, but I would say it is just getting going. You are going to continue to see that through 2027 and 2028. Thanks very much.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Thank you. Our next question comes from the line of Joe Quatrochi with Wells Fargo. You may proceed with your question.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Joseph Quatrochi",
+   "title": "Analyst",
+   "content": "Hi, guys. This is Travis Pullen on for Joe. Thanks for taking my question. Steven, I just wanted to switch gears to broadband. You spoke of seeing some seasonal softness in Q4 26. I am curious how we should think about this moving forward into the first half of 2027 and the second half of 2027, and just the overall broadband recovery in general. Thanks.",
+   "sentiment": "0.4"
+  },
+  {
+   "speaker": "Steven G. Litchfield",
+   "title": "CFO and Chief Corporate Strategy Officer",
+   "content": "Yeah, thanks, Travis. We actually feel pretty good. We do see some seasonality in Q4, certainly, but as far as 2027 goes, as we had talked about previously with the telco spending, and also our market share gains on the PON side, we do expect to see growth in 2027. So we feel very good about that.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Joseph Quatrochi",
+   "title": "Analyst",
+   "content": "Got it. Thank you. That is it for me.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Thank you. Our next question in queue is from the line of Tore Svanberg with Stifel. Please proceed with your question.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Tore Svanberg",
+   "title": "Analyst",
+   "content": "Yes, thank you. Now that the basic questions are out of the way, I just had a few more specific follow-ups. Kishore, I think you said you expect 1.6T revenue already in the first half of next year. I think last quarter you talked about maybe the middle of the year. What changed there? Is it the market accelerating earlier? Is it based on some new design wins? Any clarification there? And, by the way, does that include DSP and TIA, or is it just DSP?",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Kishore Seendripu",
+   "title": "CEO",
+   "content": "So, Tore, obviously, it is three months, and we do not know where it would be, but I think there is an initial design win that will start shipping in the first half. The exact quantity is not clear, but it is meaningful in the sense that it sets up the second half very nicely. The second part of what you asked is also correct: design qualification momentum is accelerating. We are somewhat bottlenecked by our own ability to support multiple qualifications, and we are all going through resource bottlenecks from that angle. That narrative is also about accelerating qualification windows across the module space and into the data center cycles. We also have a commitment for both DSP and TIA in these design wins, so it is not just our DSP alone. Obviously, we live in a world where we want to attach our own TIA to our own DSP for selfish reasons, beyond just a great performance advantage and cost savings for our customers in terms of power efficiency and total BOM efficiency. I think all three questions you asked get a strong affirmative response.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Tore Svanberg",
+   "title": "Analyst",
+   "content": "Very good. And the last one is on pricing or content. We are hearing that as you go from 800-gig to 1.6T, maybe prices could be two times higher. You are obviously going to be shipping more than the DSP with the TIA. In your case, I guess you could potentially have more than two times the content as the market goes from 800-gig to 1.6T.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Kishore Seendripu",
+   "title": "CEO",
+   "content": "You are absolutely right. If you just take this proverbial two times, historically, we never stopped when you change speeds. But this time, it is ticking. The ASP on the DSP is more or less doubling, and then we have TIA that we did not add before. All in all, we will be growing more than two times on the ASP number. The TIA is not just a TIA. It has smarts that really add what I call trajectory guidance to our NPO strategy, our CPO and LPO strategy, and our LRO strategy. It is an all-in-one deal in the MaxLinear TIA world.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Tore Svanberg",
+   "title": "Analyst",
+   "content": "Great color. Thank you.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Thank you. Our last question comes from the line of Cody Acree with StoneX Financial. Please proceed with your question.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Cody Acree",
+   "title": "Analyst",
+   "content": "Hey, guys. Just a couple of follow-ups as well. Maybe, Kishore, can we go back to that comment you made about constrained ability to support more than one qualification? Is this just wafers out of Samsung that you are talking about, or is there something else? And what is the ability to address that so that you can get qualifications lined up a little faster?",
+   "sentiment": "0.4"
+  },
+  {
+   "speaker": "Kishore Seendripu",
+   "title": "CEO",
+   "content": "The qualifications have nothing to do with wafers. You have to line up, let's say, 10 module makers, and that is not unrealistic, and all 10 want to go simultaneously and get their modules ready to go to data center qualification. We will have to pick and choose, because at the end point multiple module makers are targeting the same data centers as well. That constrains us in terms of how we prioritize our own internal resources to get qualification. That was the constraint I talked about. These are pretty complicated. Even though people simplify it and call it a pluggable, it sounds so trivial, but these are some of the most complex technologies that chip people have ever developed over the last 20 to 30 years. You have to think about this not just in terms of the pluggable alone. You also have to think about interoperability with the switch, the other two vendors of silicon, and the preexisting 800-gig silicon as well, not just 1.6-terabit. It is pretty complicated. We are constrained in how many we can activate at the same time. Of course, you sequence and prioritize them. That is the constraint I was referring to.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Cody Acree",
+   "title": "Analyst",
+   "content": "Got it. Thank you for that clarification. And then lastly, with Washington, can you talk about your expected attach rates to Rushmore and the opportunity for standalone as you get into 2027 and maybe looking into 2028? And then maybe the same thing with your AECs: can you talk about the mix of onboard versus cables for Anapurna?",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Kishore Seendripu",
+   "title": "CEO",
+   "content": "Okay, good question. I would say that if you think about the short-term window versus, let's say, a year-out window, the TIA attach-rate answers will be quite different. In the short term, let's say it is an 80% attach rate, and in a year and a half from now, it will be around 100%, and we hope it to be more than 100%. It is a TIA that works with other DSPs as well. There is only one real TIA vendor that meets the performance benchmark that you need for a 1.6-terabit-type product with the power envelope that you need to meet. That is the truth, despite what anybody can tell you. We hope to be the other guy outside of the one guy, and we have validation to show that. We expect the attach rate to be at least 100% and more a year and a half from now. That is the first answer. The next question you had was related to\u2014could you repeat that for me, please? I just forgot.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Cody Acree",
+   "title": "Analyst",
+   "content": "Sure. Just to clarify, it is an active electrical cable. There is one large leader, which everybody knows is Credo. They are 93%, or maybe 99%, of the entire AEC cable market. But I think the market is diversifying now because the problem is getting a lot more complicated and there are going to be multiple AEC vendors. Our solution will be a pure-silicon play, selling it to a cable maker or somebody who makes what they call the paddle card for the AEC. So our revenues for the AEC will not be as large as selling a whole cable, but they will correspond to what an AEC market would dictate in terms of silicon price inside it. I would think it would be similar pricing to our PAM4 DSP per optical. We do not expect to get a big share, let\u2019s assume, but we are planning around one or two big data centers and a share of those guys, the intermediaries. I think we will be able to get to 20% to 30% in the 1.6-terabit cycle somewhere in the next couple of years, but we will not expand it to multiple data centers. We only want two data centers in the U.S.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Kishore Seendripu",
+   "title": "CEO",
+   "content": "Excellent. Thanks for the help, guys.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Cody Acree",
+   "title": "Analyst",
+   "content": "Thank you.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Thank you. We have reached the end of the question-and-answer session. Therefore, I would like to turn the call back over to Leslie Green for closing remarks.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Leslie Green",
+   "title": "Investor Relations",
+   "content": "Thank you, Shimali. Thank you all for joining. This quarter, we will be presenting at a number of financial conferences and virtual events. Details will be posted on our Investor Relations page. Thank you all for joining today, and we look forward to speaking with you again soon.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Thank you. This concludes today's conference, and you may disconnect your lines at this time. We thank you for your participation.",
+   "sentiment": "0.0"
+  }
+ ]
+}

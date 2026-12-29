@@ -1,0 +1,408 @@
+{
+ "symbol": "LGN",
+ "quarter": "2026Q3",
+ "transcript": [
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Good day, and thank you for standing by. Welcome to the Q3 2026 Legence Earnings Conference Call. Please be advised that today's conference is being recorded. I would now like to hand the conference over to your speaker today, Son Vann, VP of Investor Relations. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Son Vann",
+   "title": "VP of Investor Relations",
+   "content": "Thank you, Daniel, and good morning, everyone. Welcome to Legence's Third Quarter 2026 Earnings Call. With me today are Jeff Sprau, our Chief Executive Officer; Stephen Butz, Chief Financial Officer; and Steve Hansen, Chief Operating Officer. This morning, we issued a press release that covers our third quarter 2026 financial results and posted a slide presentation that accompanies the earnings release. All materials can be found on the Investor Relations section of the company's website, wearelegence.com. Before we begin, I want to remind you that comments made during this call contain certain forward-looking statements and are subject to risks and uncertainties, including those identified in the risk factors contained in our SEC filings. Our actual results could differ materially, and we undertake no obligation to update any such forward-looking statements. During this call, we will refer to certain non-GAAP financial measures, which should not be considered in isolation from or as a substitute for measures prepared in accordance with generally accepted accounting principles. Please refer to our quarterly earnings presentation for reconciliations of these non-GAAP measures to the most comparable GAAP measures. With that, let me turn the call over to Jeff.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Jeffrey Sprau",
+   "title": "CEO",
+   "content": "Thank you, Son, and thanks, everyone, for joining today to discuss our third quarter results and current outlook for Legence. Let me start by thanking our amazing employees for staying focused, working safely, and providing high-quality service to our customers on a daily basis. Your commitment is the reason for our overall success and the driver of our strong financial performance in the latest quarter. This includes record quarterly revenues that grew 85% year-over-year, record backlog and awards that grew by over 90%, and record quarterly adjusted EBITDA that nearly doubled. Just under half of our growth was organic. Strong project execution and continued improvement in fixed-cost leverage also contributed to record adjusted EBITDA margins, which rose by 100 basis points from the prior year. All the more impressive, as this result was delivered despite a mix shift toward I&M. To our external stakeholders and the investment community, let me start by saying that operating conditions and demand signals remain very strong, and we expect that strength to continue in the years ahead. We also expect solid growth in data center activity, including in regions such as Northern Virginia, where certain tighter regulatory conditions have actually been in place starting in early 2026. In fact, since acquiring Bowers at the beginning of the year, its backlog growth has been among the fastest across all of our businesses. Opportunities in the region extend several years out, and that pipeline remains significant. While the DMV is a substantial region for us, we also serve data center clients nationwide, shipping fabricated products across multiple regions and supporting clients wherever they choose to build. Conversations with our data center customers post-election indicate a continuation of their plans to build. Beyond data centers, we expect the semiconductor and memory chip market to be quite robust going forward. Our other end markets, such as life science, education, and state and local government, provide diversification and exposure to other target-rich clients that have historically delivered solid growth. As a leading provider of services for mission-critical building systems, we have both the expertise and customer relationships to serve a wide range of end markets and, of course, we can shift resources to wherever the growth in the economy exists. All in all, we continue to have a positive outlook on the fundamentals of our business, underpinned by our backlog, pipeline of opportunities, and discussions with customers. This outlook is reflected in our guidance, which now extends through 2027 and plays a key role in our decision to authorize a stock buyback program that we announced earlier this morning. The buyback program provides the company with another tool to thoughtfully allocate capital in addition to acquisitions and internal capital investment options. On the topic of acquisitions, we recently completed a really nice tuck-in of a mechanical contractor in Austin, Texas. Several of our clients have asked us to work with them in this region. But to date, our capabilities have been largely limited to professional engineering services and a bit of fabrication. The company we acquired, Central Texas Industrial, or CTI, provides a great launchpad for us to expand our physical labor presence in Central Texas. CTI adds highly skilled unionized craft workers with particular expertise in process piping, and has established itself as a key contractor for the semiconductor sector in the area. The pipeline of opportunity in the region from both our existing client base and CTI is really exciting. I want to welcome CTI to the Legence team and look forward to growing in this market together. Turning to our internal capital investment plans, we continue to invest in our fabrication capabilities to support customer demand and improve productivity across our nationwide operations network through advanced tooling and automation. We currently have approximately 1.6 million square feet of fabrication capacity, and we'll continue to thoughtfully evaluate additional expansion opportunities. Any future expansions would continue to be driven by demand we see in our backlog and pipeline and through ongoing customer conversations. Fabrication is where the market is heading, whether customers are building data centers, semiconductor fabs, or large-scale manufacturing facilities. So, with that, let me turn the call over to Stephen.",
+   "sentiment": "0.9"
+  },
+  {
+   "speaker": "Stephen Butz",
+   "title": "CFO",
+   "content": "Thank you, Jeff, and good morning, everyone. I'll begin with a review of our third quarter 2026 results in comparison to the third quarter of 2025. Following my review of our historical results, I'll provide an update on our current guidance, discuss our balance sheet and liquidity position, and provide a bit more detail on the share buyback authorization and CTI acquisition before turning the call back to Jeff. In the third quarter of 2026, we generated revenue of $1.310 billion, an increase of $603 million, or 85%, from the year-ago quarter. The Bowers Group acquisition contributed approximately $323 million of revenue. Excluding Bowers, our revenue grew by 40% year-over-year. Looking at our latest quarterly revenue at the segment level, starting with Installation & Maintenance, segment revenue increased by 124% year-over-year to $1.110 billion. Excluding the contribution from Bowers, organic revenue growth totaled 59%. The majority of the segment's growth was driven by strong demand for our installation and fabrication services, up 143% year-over-year, reflecting healthy organic growth and a meaningful contribution from Bowers. Data center and technology remains the primary driver of organic growth. Maintenance and Service revenue increased by nearly 36% year-over-year, primarily driven by the contribution from Bowers, as well as growth in the education end market and manufacturing clients within other. Excluding Bowers, the service line delivered organic growth of approximately 11%. Turning to Engineering & Consulting, segment revenue decreased by 6% to $200 million. Most of the decrease came from our program and project management service line, which declined by approximately $10 million year-over-year. Last year included work on several large projects for NBC Studios that generated revenue of approximately $15 million during the third quarter of 2025. Those projects were largely completed early this year, and nothing similar was replicated. We're optimistic about program and project management revenue growth in 2027 based on our backlog and awards for the service line, which have grown by 19% since the beginning of the year. This includes several large projects in the education market, and work schedules for these projects are expected to commence in early 2027. The fourth quarter is also typically a seasonally lower quarter for this service line. Engineering & Design service line revenue saw a modest decline of 1.6% to $109 million, primarily due to softer demand from education clients, largely offset by increased activity in data centers and technology and manufacturing. We expect technology and manufacturing to provide greater contributions to growth in engineering and design services going forward. Turning to gross profit, consolidated gross profit for the third quarter of 2026 increased by 86% year-over-year to approximately $275 million. Similar to prior quarters, reported gross profit includes stock-based and other compensation expense related to legacy profit interest units. However, unlike prior quarters, the legacy profit interest that flows through gross profit was a net benefit of $8.9 million in the third quarter of 2026, compared to an expense of $3.8 million in the year-ago quarter. The benefit was due to the decline in Legence's stock price during the third quarter of this year, which reduced the mark-to-market liability of the settlement of these units. As a reminder, though, the settlement of legacy profit interest units is entirely borne by entities outside of Legence Corp., namely our legacy pre-IPO shareholders, and therefore does not result in the issuance of additional common shares or a cash outlay by Legence Corp. Excluding the impact of the profit interest, adjusted gross profit on a consolidated basis was approximately $267 million, with adjusted gross margin of 20.3% for the third quarter of 2026, compared with approximately $152 million and 21.5% in the prior-year quarter. The decrease in adjusted gross margin was primarily driven by a shift in revenue mix to our Installation & Maintenance segment, reflecting the addition of Bowers and the segment's higher rate of growth. More importantly, looking at margins at the segment level, the Installation & Maintenance segment delivered an adjusted gross margin of 18%, up from 16.6% in the prior-year quarter. The improvement was driven by higher project margins in our installation and fabrication service line, driven in part by a continued mix shift toward fabrication, strong project execution, and greater economies of scale in segment support costs. This was partially offset by a revenue mix shift toward the installation and fabrication service line and lower project margins in Maintenance and Services. Engineering & Consulting adjusted gross margin was 33.3% in the third quarter of 2026, up modestly from 32.8% in the prior-year quarter. The improvement primarily reflected higher project margins in our program and project management service line, as well as a favorable revenue mix shift toward Engineering & Design, which represented approximately 55% of segment revenue compared to 52% in the prior-year quarter. Now turning to SG&A, reported SG&A expense in the third quarter of 2026 of $71 million includes a net benefit from stock-based compensation of approximately $28 million. Stock-based compensation was a benefit rather than an expense because it included legacy profit interest expense, which provided a gain of approximately $33 million. In comparison, reported SG&A expense for the year-ago quarter of $86 million included $15 million of stock-based compensation expense, almost entirely related to the legacy profit interest. Excluding the impact of stock-based compensation expense, as well as acquisition-related expenses and other strategic initiatives, our adjusted SG&A expense was $98 million, compared with $66 million in the prior-year quarter. The increase was largely driven by the addition of Bowers, higher head count to support continued growth across the business, and public company-related costs. Importantly, though, adjusted SG&A as a percent of revenue improved to 7.5%, down from 9.3% in the prior-year quarter, reflecting greater economies of scale as we continue to grow. All in all, we generated adjusted EBITDA of $177 million in the third quarter of 2026, an increase of just under 100% year-over-year. Adjusted EBITDA margin for the third quarter of 2026 improved to 13.5%, or by approximately 100 basis points when compared to the year-ago quarter. We also believe the sequential comparison is particularly relevant given that our second quarter 2026 results included Bowers. On that basis, adjusted EBITDA margin improved by approximately 130 basis points sequentially. Depreciation and amortization totaled $44 million in the third quarter of 2026, up from $27 million in the prior-year quarter, with the increase largely due to incremental depreciation and amortization associated with the Bowers acquisition. Interest expense, net of income, was $14 million for the third quarter of 2026, a decrease of nearly $13 million from a year ago, primarily due to a lower average debt balance and lower average interest rates. Turning to income tax, we recorded an income tax expense of $20 million in the third quarter of 2026. On a reported basis, the effective tax rate for the quarter was approximately 13%, which is below the U.S. federal statutory and state rates, primarily due to nontaxable income related to the gain from legacy profit interest as well as income from pass-through businesses not subject to income tax at the corporate level. Excluding the impact of these items to Legence Corp., the normalized ETR would be closer to the high-20% to low-30% range, which we would expect to gravitate toward over time. Regarding cash taxes, our current estimate is around $50 million of total cash tax for 2026, of which we expect to pay $16 million to $18 million during the fourth quarter. Aside from our cash tax payments, we expect to make a TRA payment of approximately $8 million to $9 million in the first quarter of 2027 related to our 2025 operating activity. Our TRA payment related to estimated 2026 activity is expected to total in the $25 million to low-$30 million range, with the payment expected to occur in early 2028. These TRA payment estimates are essentially unchanged from our prior guidance. As a reminder, to the extent we have additional share exchanges, our cash tax payments would be reduced, while our TRA payments would increase by 85% of those cash tax savings. As a result, Legence would retain 15% of the cash tax savings, reducing our net cash outflow. Now switching gears to backlog, we ended September with consolidated backlog and awards of $5.9 billion, up 92% from year-ago levels. Compared with the second quarter of 2026, backlog and awards increased by approximately 4%, or $229 million, translating to a third quarter book-to-bill ratio of 1.2x. On a last-twelve-month basis, our book-to-bill ratio was 1.3x. In either case, these are solid ratios, particularly when viewed against our strong 2026 quarterly revenue realization. In terms of our recent organic growth in backlog and awards, the data center and technology end market has been the primary driver for the Installation & Maintenance segment, along with education. Our Engineering & Consulting segment experienced solid backlog and awards growth, which, to reiterate an earlier comment, is the reason why we expect revenue growth to improve for this segment in 2027. We have experienced engineering backlog and award growth from almost all our reported end markets except for mixed use. Now to our guidance. We are establishing fourth quarter 2026 guidance for consolidated revenue of between $1.26 billion and $1.3 billion and adjusted EBITDA of between $160 million and $170 million. For full-year 2027, we are establishing our revenue guidance range of $5.3 billion to $5.6 billion. We are also introducing our full-year 2027 EBITDA guidance range of $690 million to $730 million. Our guidance for the fourth quarter and 2027 reflects our growing backlog and awards, current expectations on project timing, and our ability to maintain a certain level of strong execution that we've been able to achieve in recent quarters. Now, just a few additional housekeeping items to support your forecasting efforts. Net interest expense for the fourth quarter of the year is expected to approximate $15 million. Depreciation and amortization for the fourth quarter is expected to come in at levels similar to the third quarter, at $44 million. In terms of CapEx for the fourth quarter of 2026, we expect to spend in the low-$30 million range. Fourth-quarter CapEx will largely be for advanced tooling and other growth-related investments. At this stage, for 2027, we currently expect capital spending to be in the low-$90 million range, or less than 2% of revenue. Outside of CapEx, we expect to make our $50 million deferred payment related to the Bowers acquisition in cash at the end of this year. Payment for the CTI acquisition also resulted in a cash payment of approximately $90 million and the issuance of approximately 260,000 shares, for a total purchase price of approximately $100 million. Now to our balance sheet, liquidity, and leverage. We ended the third quarter with $341 million of cash, up from $292 million at the end of the second quarter. Total liquidity was $510 million at quarter-end, compared with $461 million at the end of the second quarter. Total debt at the end of September was slightly over $1 billion, relatively unchanged from the end of the second quarter. Based on pro forma last-twelve-month EBITDA, which would include pro forma EBITDA for Bowers during the fourth quarter of 2025, our pro forma net leverage ratio is now down to 1.2x, approximately half the level we were at this time last year. Finally, I'd like to spend a moment on capital allocation. Our priorities have remained consistent since going public: maintaining a strong balance sheet, reinvesting in the business, and pursuing strategic acquisitions that strengthen our capabilities and expand our addressable markets and wallet share with our clients. Over the past year, we've made meaningful progress against these priorities. This includes a significant reduction in leverage that I just mentioned, which helped drive our three notches of credit rating upgrades over the past year, all while completing our largest acquisition ever in Bowers, along with three tuck-in acquisitions, and continuing to reinvest in our business, including expanding our fabrication capacity, which has been a major contributor to our growth. As Legence has grown and our cash flow has increased, our Board determined that it was appropriate to add another tool to our capital allocation toolkit by authorizing a share repurchase program. The program provides us with greater flexibility in how we allocate capital, enabling us to opportunistically repurchase shares when we believe doing so represents an attractive use of capital relative to other opportunities. This doesn't change our commitment to a strong balance sheet, nor does it signal a shift in our intention to continue to acquire attractive businesses. In fact, the Board's decision to authorize the buyback program coincides with our acquisition of CTI. Moving forward, we will remain disciplined in our capital deployment approach, weighing our options between acquisitions, organic CapEx, debt reduction, and share repurchases, with the objective of deploying capital where we believe it will generate the most long-term value for our shareholders. And with that, I'll turn the call back to Jeff.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Jeffrey Sprau",
+   "title": "CEO",
+   "content": "Thanks, Stephen. Before we open the call for questions, I just want to reiterate our positive outlook for the business and recognize our amazing people across Legence for their contribution. Our strong operational performance is made possible only through your commitment to delivering exceptional services for our customers. And with that, we'll now open the call up to questions. Operator?",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our first question comes from Adam Bubes with Goldman Sachs.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Adam Bubes",
+   "title": "Analyst",
+   "content": "Following the midterm results and potential for increased state-level moratoriums, can you just talk about what you're hearing from data center customers, whether you're seeing any change in behavior across the pipeline? And do you expect any impact on near-term bookings or timing of revenue?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Jeffrey Sprau",
+   "title": "CEO",
+   "content": "Yes. Thanks, Adam. I'll start, and then I'll hand it over to Steve. The short answer is no. We're seeing no change in terms of demand signals, conversations, requests for proposals, shipment schedules, deployments, or anything like that. And so we continue\u2014in fact, it's probably grown over the last several months. Steve, you're closer to the recent dialogue.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Steve Hansen",
+   "title": "COO",
+   "content": "Yes, you're absolutely right, Jeff. We've had conversations with our customer and client base over the last few days, and their indications are that they see no change to their forecast. Some regulations put in place aren't always a bad thing. They keep the competition levels the same, and they will allow them to continue to build and push forward. So right now, our outlook is still positive in that market.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Adam Bubes",
+   "title": "Analyst",
+   "content": "And then in Virginia specifically, even prior to the midterms, there was a pause in Loudoun County. Is there a way to frame what percent of your data center revenue comes from Virginia and your view of the trajectory of backlog in that market? And can you discuss your ability to pivot craft labor to other geographies?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Steve Hansen",
+   "title": "COO",
+   "content": "Yes. We've got a substantial amount of work there, about 40% in that area, and we have not seen any of the projects that we're doing there pause or delay in any way. The outlook is still strong in that market. And we can very easily shift to adjacent regions and markets around that county if it does start to shift, but we still are very positive on Loudoun County.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Jeffrey Sprau",
+   "title": "CEO",
+   "content": "Yes. I think that's a good example of how it's really the local decision, and we see demand growth in the Richmond area. Our ability to serve that demand is very easy, given our adjacency in Northern Virginia.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Steve Hansen",
+   "title": "COO",
+   "content": "Yes. And I'd just add on a final point here. While we do have quite a bit of activity in Loudoun County, Prince William County, Fairfax County, and Culpeper County, those also represent nice-sized markets for us in the data center market as well.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from Sabahat Khan with RBC Capital Markets.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Sabahat Khan",
+   "title": "Analyst",
+   "content": "Great. I guess one of the things that's evolved in the business is the mix between the engineering side and Installation & Maintenance and the more hands-on work. Taking into account the margin considerations across the two silos, do you have an ideal mix? Is it that there's more demand in the construction and installation side, so you're pursuing that? Maybe just walk us through, with Bowers now in the mix, how you view that mix and how it could evolve over time.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Steve Hansen",
+   "title": "COO",
+   "content": "Yes. I wouldn't say we have an ideal mix. Certainly, activity, as you've seen over the past year, has been extremely strong on the I&M side, where traditionally our business units have had a really strong position in mission-critical facilities, data centers, technology, and life science. Our E&C side has been a little bit more leveraged toward most markets and municipalities, health care. That said, while data center and technology has been a much smaller portion of our E&C segment, it is growing nicely. It's just off of a much smaller base. So it is an increasing focus for us, as we're also getting more business on the education side in the I&M business, just with the cross-pollination across the company.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Jeffrey Sprau",
+   "title": "CEO",
+   "content": "For sure. And I really love the early customer engagement that comes with the E&C business. I also really love the design-build capabilities that we can deliver to clients. Most recently, we were awarded a very large contract with the University of California system to do a campus-wide electrification. The only way we won that is because we had the upfront plan and the upfront design and the ability to implement the changes. That is unique in our capabilities compared to other companies that could only provide part of the solution. Piggybacking on Stephen's comment, I'm less concerned about the size of the pie; I'm more concerned about whether we're serving our customers in the most comprehensive way.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Sabahat Khan",
+   "title": "Analyst",
+   "content": "Great. And then just for my follow-up, regarding the guidance for '27, when we look at where the margins are expected to shake out this year, can you walk through the margins? Is this based on the margin embedded in the guidance, or some underlying margin improvement? Just walk us through the bigger buckets on the margin improvement, the puts and takes for the '27 guidance.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Steve Hansen",
+   "title": "COO",
+   "content": "Sure. Yes. I think in this quarter, again, we had exceptional project execution, which we don't model at that level going forward, but we do model in the mix shifts that we've seen. And again, some really strong performance that we've had all year. You see that reflected in the higher overall year-over-year margin. That reflects the mix shift we've seen toward a higher level of fabrication, as well as I&M taking a bigger piece of the pie.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Jeffrey Sprau",
+   "title": "CEO",
+   "content": "Yes. And we continue to drive performance in the field to make sure that, everywhere we can, we're affecting margin and driving performance. To Stephen's point, that mix of fabrication helps keep that segment strong.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from Julien Dumoulin-Smith with Jefferies.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Julien Dumoulin-Smith",
+   "title": "Analyst",
+   "content": "Look, maybe just to kick it off here, can you talk a little bit about the '27 guidance in light of where you stand on backlog and awarded orders, especially as one seems to trend better than the other? Just some of the discrepancies, the duration of the backlog, any dynamics? Clearly, you guys have a track record here vis-\u00e0-vis guidance, but I wanted to ask explicitly about a little bit of the bifurcation between the two.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Steve Hansen",
+   "title": "COO",
+   "content": "Yes. Thanks, Julien. It's a great question. As our project sizes\u2014our average project sizes\u2014have increased over the last year, there is a bit of elongation in that backlog, and also a little bit longer lead time on some of our E&C backlog in terms of when those jobs are starting. So we forecast these larger individual projects, and that's what goes into the guidance for a little bit lower revenue growth than we've seen in backlog and awards. But, of course, you'll have some of that backlog burning well into 2028 and even some into 2029.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Julien Dumoulin-Smith",
+   "title": "Analyst",
+   "content": "Yes, absolutely. Excellent. And then maybe just a quick follow-up here. You delineated a tuck-in in Texas, talked about using that as a platform to grow in the state, discussed fabrication, and then at the end of the prepared remarks talked about the buyback. Can you talk a little bit about prioritization between those? Obviously, we've seen gyrations in the shares. I'm cognizant of perhaps the decision to introduce the buyback opportunistically, but how should we read that? It seems like you have three very clear potential avenues that you're articulating on the call.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Steve Hansen",
+   "title": "COO",
+   "content": "Yes. Look, I think we've got a lot of good options in front of us. Of course, acquisitions, by their nature, are a bit opportunistic, right? We can't force anyone to sell, and we can't force the multiple that they want to sell at. So it gives us another avenue if the right acquisitions aren't there. Certainly, we like the benefit of adding scale to the business and the operational leverage that can provide. All else equal, we'd expect to continue to allocate capital toward acquisitions. But if the math doesn't work, it gives us another tool where we can look at our own stock.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Jeffrey Sprau",
+   "title": "CEO",
+   "content": "Yes. And specifically, Julien, with respect to CTI, we've wanted to expand our presence in Texas for quite some time. Certainly, data centers get all the press, but there's a tremendous market in semiconductors. There's a tremendous health care market and education market due to the fact that it's a population-growth area. We've always wanted to have a bigger footprint. To date, we've been serving it through fabrication and through our adjacent business in New Mexico. We've always had our eyes out to find a company that checks the boxes for us. Those boxes would be that it has to be a culture fit, and they have to be a safe company, but they also have to have design-build capabilities and skew toward those higher-end projects and capabilities such as process piping. CTI certainly checks those boxes, and it gives us a great labor force. Steve can add to that.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Steve Hansen",
+   "title": "COO",
+   "content": "Yes, Jeff, you're 100% right, and we're really excited about entering that market, continuing to diversify our end market and customer base, and adding the process piping capabilities that come with it. We're excited about the overall capacity for growth in that market. It's a great addition.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from Sherif El-Sabbahy with Bank of America.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Sherif El-Sabbahy",
+   "title": "Analyst",
+   "content": "I just wanted to speak to maybe some of the out-years. As you said, you have backlog coverage for '27 and some burning off in 2028 and 2029. What conversations are you having with customers, or what visibility do you have into that 2028 or '29 time frame?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Steve Hansen",
+   "title": "COO",
+   "content": "Yes. We're constantly in communication with our clients and planning not only for our capital allocation for growth, but also what they're doing, helping them with capital planning and looking at estimates for projects outwards. Jeff mentioned earlier that our pipeline is still really strong in the out-years, and we're not seeing a slowdown in any of those inbound requests. So we feel really good about continuing our growth in not only the data center market, but also precision manufacturing and a lot of the onshoring work that's being planned right now that will take place during that time.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Sherif El-Sabbahy",
+   "title": "Analyst",
+   "content": "And there's obviously been a huge cycle for new builds, particularly in data centers. But as we think about mechanical and some of these other components, they have a shorter useful life than high-voltage components, for example. With all this new-build work, how do you see that transforming into a refurbishment or replacement cycle in the coming years, maybe as that new-build cycle rolls off?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Steve Hansen",
+   "title": "COO",
+   "content": "Yes. The mix of existing-facility work has changed for us from existing to new build with the data center boom. But you hit it right on the head: these buildings run 24/7, and mechanical equipment breaks down and gets old. We have a big focus on staying in contact with our clients long term and looking at those refurbishment opportunities. We're doing them today in data centers, for example. We've been building data centers since the late '90s, and we are refurbishing them today in many of our markets.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Jeffrey Sprau",
+   "title": "CEO",
+   "content": "Yes. And that cycle of helping with the design, doing the installation, then getting a preventative maintenance contract, then getting the break-fix work and being a constant presence puts you in the best position. The incumbency advantage is huge. You're in the best position to get that next piece of work when it's a new wing of a hospital or a new expansion of a school district, because you have the relationship and, more importantly, the technical capabilities and knowledge of those facilities. You're in the best position to win, and then it sort of starts over. So we see that recipe for success, so to speak, continuing.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from Michael Dudas with Vertical Research Partners.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Michael Dudas",
+   "title": "Analyst",
+   "content": "Jeff, maybe you can elaborate. You highlighted very positively the fabrication mix in your business. Maybe you can refresh us on\u2014you mentioned your square footage\u2014whether an increasing amount of new work is for third parties or for your own clients leaning toward fabrication, and what your capacity is there. When you think about expanding, is it around the margins? Are you looking for opportunities to serve the '28, '29, '30 opportunity in the business, given that seems to be a very strong trend within the construction industry?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Jeffrey Sprau",
+   "title": "CEO",
+   "content": "No, you nailed it. I'll start, and Steve can talk a little bit about our planning, which is now becoming real time. It used to be a once-a-year activity to decide how much fab you need; now it's a real-time activity. Certainly, as I said in my prepared remarks, prefabrication is here to stay. Modular construction is here to stay, given labor shortages and the fact that it's a better solution. It's safer, more economical, more predictable, and more sustainable. When we look at square footage, we need it for two reasons. One is that our business in general is growing, so the more prefab work you can do for your existing business, the better. Secondarily, the third-party sales you referenced continue to grow. As facilities get bigger, especially if they're semiconductor fabs, data centers, or advanced manufacturing, those modules, so to speak, are repeatable. You might be shipping 100 or 200 of a given assembly, which calls for doing it in the shop and having automation such as fancy laser-cutting devices and robotic welders. Buildings, as Stephen said, are getting bigger. Our jobs are getting bigger. All those factors are converging on more and more of our deliverables being done in a factory versus on-site, or stick-built, as the industry calls it. Our capacity is 1.6 million square feet today. That's not where we're going to be in the future, in my estimation, and Steve can talk about our planning process.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Steve Hansen",
+   "title": "COO",
+   "content": "Yes. We are currently actively looking at inbound conversations with our clients and backlog that, to Stephen's point, goes out into '28 and '29 for some of this off-site manufacturing. We are and will be expanding our footprint. We'll have more details in the months to follow on what that square footage looks like. Along with the square footage, Jeff hit on automation and technology: staying ahead of that curve to get the most we can out of all of our facilities is a big focus for us as well. The latest automation, whether it's robotic welding, collaborative robotic welding, laser cutters, or all the things we're investing in today, will help us continue to grow and be able to say yes to our clients when they have large projects.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from Chad Dillard with Bernstein.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Chad Dillard",
+   "title": "Analyst",
+   "content": "A question for you on the order book. Maybe you can narrow it down to the data center portion. Can you talk about your mix of customers between hyperscaler, colo, and neocloud developers? And, if you can, how much of the business is in Texas?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Jeffrey Sprau",
+   "title": "CEO",
+   "content": "Yes. I'll start. In terms of our mix between hyperscaler and colo developers, that's a little hard to flesh out because many of the developers are building for the hyperscalers. The one thing I could definitively say is we don't have a lot of neocloud. We have a little bit\u2014I'm sure probably a single-digit percentage of our data center spend, our demand, rather, is neocloud. The rest would be primarily a little bit of enterprise, but primarily hyperscaler and developers. Steve, I don't know if you can add to that.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Steve Hansen",
+   "title": "COO",
+   "content": "Yes. I think if you look across the world of data centers, we touch pretty much every name that you could put in that box. Jeff hit it: the developers build for the hyperscalers, and we do both direct for each. So narrowing it down to a percentage is a little tough for us. On the Texas market, a little less than 10% of our data center work is currently in Texas. Again, it's why we are excited to be able to plant that flag in Austin and continue to grow from our Albuquerque location over into West Texas as well, and take advantage of that market.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Chad Dillard",
+   "title": "Analyst",
+   "content": "Great. That's super helpful. And maybe just sticking with orders during Q3, can you talk about the order momentum or trends by end market? And any thoughts on forward order expectations as we think about the fourth quarter and beyond?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Steve Hansen",
+   "title": "COO",
+   "content": "Yes. In terms of orders by end market, as we mentioned, our revenue for the education end market has been one of the softer ones, but we did have some nice wins, particularly on the program and project management side as well as I&M. Of course, data center and technology, which we've been talking about most of this call, is extremely robust. Life science and health care revenue realization was up versus where we were a year ago, but I think the backlog build is not as strong. We've got some large hospital projects that we've been working through and haven't replaced yet. Those are some of the big things that come to mind.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Jeffrey Sprau",
+   "title": "CEO",
+   "content": "Yes. No, Steve, you nailed it. On health care and life science, those large hospital jobs come in and take some time to roll through. We have some healthy backlog in the out-years on some hospital work that we're working through now in design and development. We continue to see inbound requests in the life science arena, which has been soft since COVID, but we are seeing more and more pipeline coming in for build-outs and whatnot, which is a great signal for us in quarters to come.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from Craig Irwin with ROTH Capital Partners.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Craig Irwin",
+   "title": "Analyst",
+   "content": "First, congratulations on another beat-and-raise quarter here. Jeff, you seem particularly excited about the semiconductor market. You're usually pretty tempered in the way you phrase things, and you've been clear that this is a priority for you. When I look at the acquisition of CTI, I see particularly interesting timing. I know that you do have experience in the semiconductor market, but can you flesh out for everybody on the call the diligence you've done, how long you've worked with them, and what their experience is in the semiconductor market? Many of us are assuming that you have substantial work in Grimes, Texas. This past week, they were very clear\u2014or at least the suppliers from Japan were clear\u2014that one million wafers a month means $300 billion in CapEx by 2032. Interesting timing here, and I know this is not the only mega-fab you're working in. So, any color here?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Jeffrey Sprau",
+   "title": "CEO",
+   "content": "Yes. Thanks, Craig. I'll start and again hand it over to Steve on some specifics. It's interesting: we grew up in the semiconductor space. Our very initial business in San Jose grew up in semiconductors, so I've always had a soft spot in my heart for semiconductors. That trend of reshoring and the need for chips, whether memory or otherwise, really flows exactly into our wheelhouse. Our relationships that really started in Silicon Valley have now traveled across the country, whether it's in Idaho, upstate New York, or the great state of Texas. Whenever we come across somebody who has those technical chops and relationships, you have to have both, and that sort of jumps right to the top of the list. I think we see that in CTI.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Steve Hansen",
+   "title": "COO",
+   "content": "Yes, absolutely. That team down there will help us build that base of work. Jeff hit it: our original business in the Bay Area grew up in the heart of Silicon Valley. We've had some really strong recent wins in that market, where we're seeing our existing client base\u2014we're in their facilities, and as Jeff mentioned earlier, we live in these facilities, doing maintenance and project work for them day in and day out. We've been able to negotiate some new fab work that will be happening there and in other markets that we're excited to be moving into, including Texas. CTI will be a big part of that.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Craig Irwin",
+   "title": "Analyst",
+   "content": "Understood. The second question I want\u2014",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Jeffrey Sprau",
+   "title": "CEO",
+   "content": "Craig, I think your line is coming out.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Craig Irwin",
+   "title": "Analyst",
+   "content": "So sometimes it's best to talk about the elephant in the room, right, as one way to move it off to the side. Your stock is trading at a multiple where there's clearly some skepticism about the backlog. You've had several quarters of beat and raise, nothing but impressive performance, and at least a few hundred million dollars in free cash to use next year for deleveraging, buybacks, or acquisitions. There are questions that none of us really have crystal-clear answers to around data centers and what actually gets completed in the long run. You have diligence with your customers; you will know them far better than we ever will. My question really is: if we take the skeptical view and step back, you have tremendous capacity that you've developed to serve this customer base that's entirely applicable to other markets. Can you talk about the fungibility of your fabrication capacity in other markets? One of your primary competitors has a fabrication business around HVAC for rooftop units, right? You've built it from coming in at the very high end for clean rooms. It seems like it would be more applicable to some of the life sciences opportunities and new pharma opportunities. Could you unpack for us\u2014if you had to move 10% or 20% of your business in the next two years, how applicable is this resource base to actually serve that?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Steve Hansen",
+   "title": "COO",
+   "content": "Yes. That's a great multifaceted question. I think, for starters, if I look at our business mix, we've always wanted to be flexible and opportunistic. We didn't want to focus on one market to the exclusion of another. We always wanted this to be an \u201cand,\u201d not an \u201cor.\u201d We didn't want to have to decide between markets. We wanted to say yes to everything and just respond to those markets that were hot. Data centers are a perfect example. We didn't say no to health care. We didn't say no to education. We didn't say no to aviation. In fact, all of those markets have been growing as well; it's just been overshadowed. I think fungibility is a great word because it certainly applies to our fabrication. It also applies to our people\u2014our technicians, our tradesmen and women, our engineers, and our planners. The reason it's fungible is we're starting at the high end of the market. We're in these very complicated clean rooms, surgical suites, and R&D facilities where you have to know what you're doing. If you need to go to down-market opportunities, so to speak, you can do that, versus the other way around. Certainly, our ability to have a variable workforce and right-size our field labor force based on our backlog helps. The fact that we're a union-based field labor force gives us tremendous flexibility. We can have somebody who works on a semiconductor facility today be in a surgical suite tomorrow because it's the same sort of technical chops you need to deliver. And you hit on it: people are realizing that prefabrication is the way to go. It's better and a better use of scarce labor. In fact, if you went to our facilities, you would see a life science skid, an industrial skid being built, and a hospital skid being built right alongside it.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Jeffrey Sprau",
+   "title": "CEO",
+   "content": "Yes. Steve hit it, and I'll pile on a little bit. We talk a lot about data center off-site manufacturing and everything, but we are much more diverse than that in what we do. From semiconductor to pharma to quantum computing, we've got clients for whom we do a little bit of everything through that prefabrication lens. Your question was right on: we can lift and shift those resources to wherever the market is going. It's historically what we've always done when there's a rise or a fall in any given end market; we can easily shift resources.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Steve Hansen",
+   "title": "COO",
+   "content": "Yes. And just to finish, we can control the controllables, right? We can't control the narrative, sentiment, or stock price, for that matter. What we can control is taking care of our customers. We can control being safe, delivering, developing our employees, and making sure we're doing a nice job and playing the long game. That's what we do every single day, and that's what we'll continue to do.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Craig Irwin",
+   "title": "Analyst",
+   "content": "Great. Well, congrats again on another really strong quarter.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from Derek Soderberg with Cantor Fitzgerald.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Derek Soderberg",
+   "title": "Analyst",
+   "content": "Just one quick one for me. I'm wondering if you can touch on how your capital allocation priorities are evolving across new capacity expansion opportunities, M&A, reducing debt, and now the buyback. I just want your high-level view on the order of priorities as we head into 2027.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Stephen Butz",
+   "title": "CFO",
+   "content": "Sure. Just to reiterate, we do intend to continue to maintain a strong balance sheet. That said, I think we've been able to grow into the debt and not have to use cash to pay down debt. Our balance sheet has strengthened because of the cash flow we're generating and the growth in EBITDA. So I don't necessarily see repayment of debt being a priority in this market, but we intend to still maintain attractive levels of debt to EBITDA. Then you shift to the other categories. As I mentioned, we certainly see significant benefits of scale, right? That also accrues to better credit quality. Scale is an important credit metric, and you can accomplish that through acquisitions, if you find the right opportunities, which will be accretive to shareholder value, as well as internal expansion. Those are going to depend on a case-by-case basis. We've done some meaningful expansion of fab capacity this year. We're continuing to look at opportunities to expand fab further, and likely some of that will continue to be underwritten by orders. So that will be a balance. Those are going to remain significant priorities. And, of course, we now have the opportunity to retire shares at attractive valuations as well. That's how we're thinking about these priorities.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Our next question comes from Chris Senyek with Wolfe Research.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Christopher Senyek",
+   "title": "Analyst",
+   "content": "I just wanted to ask: when you look at your initial '27 guidance, what assumptions do you have the least visibility into today? Where do you think there's the greatest room for change? More particularly, how does it compare to the visibility you had entering '26?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Jeffrey Sprau",
+   "title": "CEO",
+   "content": "Visibility in '27 compared to visibility in prior years?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Steve Hansen",
+   "title": "COO",
+   "content": "Yes, it's actually quite similar to where we were last year at this time. That said, this year and last year are a bit higher than we were historically. We have a little bit better visibility and a little bit more of the revenue covered by backlog going into next year than we had historically, though it's at pretty similar levels to where we were last year.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Christopher Senyek",
+   "title": "Analyst",
+   "content": "Okay. And for my follow-up on CTI, how does that labor model compare to the rest of Legence? As you expand in Texas, do you expect to leverage more of your existing union workforce or build out a more localized one?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Steve Hansen",
+   "title": "COO",
+   "content": "Yes. No, it's a good question. We'll continue to build out a local labor force there. We want to be boots on the ground in the markets we're in. We do have the capacity and capability to pick up labor and move it around the country where we need to. But our goal is always to build a labor force in the geography where we acquire a business. So we will work closely with CTI, the local unions, and the teams down there to help grow that business, much like we've done with all the others that we've acquired.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "This concludes the question-and-answer session. I would now like to turn it back to Son Vann for closing remarks.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Son Vann",
+   "title": "VP of Investor Relations",
+   "content": "Thank you, everyone, for attending our third quarter '26 earnings call. A recording of this call will be available on our website in a few hours. We look forward to talking to you again next quarter. Good afternoon.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "This concludes today's conference call. Thank you for participating. You may now disconnect.",
+   "sentiment": "0.0"
+  }
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "symbol": "BDC",
+ "quarter": "2026Q3",
+ "transcript": [
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Ladies and gentlemen, thank you for standing by. Welcome to this morning's Belden report, third quarter 2026 results. Just a reminder, this call is being recorded. At this time, you are in a listen-only mode. Later, we will conduct a question-and-answer session. If you'd like to ask a question, please press star one on your touch-tone phone. If you are in the question queue and would like to withdraw your question, simply press star two. I would now like to turn the call over to Mr. Aaron Reddington. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Aaron Reddington",
+   "title": "Investor Relations",
+   "content": "Good morning, and thank you for joining us for Belden's Third Quarter 2026 Earnings Conference Call. With me today are Belden's President and CEO, Ashish Chand, and Executive Vice President and CFO, Jeremy Parks. Ashish will provide a strategic overview of the quarter, and then Jeremy will cover our financial results and fourth-quarter outlook, followed by Q&A. We issued our earnings release earlier this morning and have prepared a slide presentation that we will reference on this call. The press release, presentation, and transcript of these prepared remarks are currently available online at investor.belden.com. Turning to slide two. I'd like to remind everyone that today's call will include forward-looking statements, which are subject to risks and uncertainties, as detailed in our press release and most recent Form 10-K. We will also reference certain non-GAAP financial measures. Reconciliations to the most directly comparable GAAP measures can be found in the appendix to our presentation and on our website. I will now turn the call over to our President and CEO, Ashish Chand.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Ashish Chand",
+   "title": "CEO",
+   "content": "Thank you, Aaron, and good morning, everybody. We appreciate you joining us. Please turn to slide four. The third quarter was another record quarter for Belden, and we are well-positioned for what's ahead. Our team delivered record revenue of $966 million, up 38% year-over-year, and adjusted EPS of $2.26, up 15% year-over-year. Both were within the guidance ranges and include RUCKUS Networks, which joined Belden on July 1. Jeremy will cover the financial details here shortly. Customer demand remains robust. We booked record orders of over $1 billion, the first time we exceeded that level in a single quarter. Orders were up 46% year-over-year and up 16% organically, with a book-to-bill ratio of 1.05x. Orders in both Automation and Smart Buildings were up approximately 30% year-over-year, a very encouraging data point. Organic revenue growth was 11% for the quarter, led by Automation and Smart Buildings, which were both up double digits, reflecting continued strength in discrete manufacturing, energy, and our AI data center strategy gaining traction with customers. I want to highlight two things from the quarter. First, our AI data center business continues to broaden and gain momentum. We signed an agreement to supply $100 million of fiber solutions in 2027, expanding the previously announced hyperscale order and scaling fulfillment through distribution. This increases our overall data center business by more than 50% to approximately $275 million in 2027 versus the $175 million annual run rate we announced previously. Please note, our record orders for this quarter do not include this exciting win. We also broadened our gray space business with follow-on orders from existing customers and specification positions with new customers. Second, RUCKUS. Demand is healthy, with orders up 10% year-over-year, and the integration is on track. Customers are responding to our Wi-Fi 7 products and multi-gigabit Power over Ethernet switches, with multiple large wins for the quarter. However, supply is tight across the industry, with lead times extending for certain components. For some RUCKUS products, component supply did not keep up with the strength of demand, which delayed shipments and held revenue back this quarter. The integration is on track. We have taken corrective actions, and we expect improvement into 2027. I will cover that in more detail shortly. Our record performance and continued progress in solutions and AI data centers are the result of the strategic pivot we began a few years ago. We are becoming a more complete networking platform for the AI and Automation era, with higher-value solutions, a stronger financial profile, and a clearer path to long-term growth. Please turn to slide five. Our AI data center business broadened this quarter across customers, products, and regions, and I'm pleased with the progress. On the white space side, last quarter, we shared a $20 million fiber assembly order with a Tier 1 hyperscale customer. We are now expanding that program substantially with a signed contract to supply $100 million of fiber solutions in 2027 in partnership with Wesco, one of our leading channel partners. This is the same fiber product platform as in the previous announcement, but at a significantly larger scale and with fulfillment through a distribution model. The framework expands our capability to support volume deployments and reach new near-cloud and AI data center customers. Further, this agreement increases our overall data center business by more than 50% to approximately $275 million in 2027 compared with the $175 million run rate announced in the second quarter. It also validates the scalability of a standardized fiber assembly platform and our capability to support larger deployments. This is a monumental step forward for our data center business, and I'm proud of our team for delivering such a win. On the gray space side, we continue to expand our business across new customers and geographies. We received more than $5 million of new orders from an existing hyperscale customer we first announced last year. Industrial switch orders on that award are running roughly 50% above our initial estimate, and we were awarded a new specification position for cord sets, which supports future orders and a broader scope for this customer. Further, we won gray space specification positions with two additional customers, one in Europe for security cabling and one in Asia Pacific, supplying network infrastructure for our customer's modular AI data centers. What these wins demonstrate is how quickly our AI data center business is evolving. We are moving from individual product opportunities to a scalable platform spanning white space fiber assemblies and gray space network infrastructure. We can enter through fiber connectivity inside the data hall or through infrastructure and cabling across the broader data center campus. From there, we build credibility through reliable execution and expand the relationship across products, applications, and regions. Our growing data center opportunity reflects a business moving toward larger, repeatable deployments. We are still early, but we now have the customer relationships, platforms, distribution reach, and operating capabilities to support meaningful growth as data center investment continues. Please turn to slide six. Our solutions teams continue to deliver this quarter, with multiple large wins highlighting the traction we are seeing with our strategy. In the Asia Pacific region, we won a $10 million high-speed rail corridor project. We will deliver a redundant network backbone that carries telecom and critical operations data across 14 subsystems, including CCTV, earthquake warning, and SCADA control systems. The award includes services and maintenance. Next, I want to highlight multiple healthcare wins in the Americas with different customers in different countries, which shows our solutions approach winning repeatedly and not just once. The first, in the U.S., is a $9 million flagship hospital new build. Our solutions team displaced an incumbent by working with the customer's engineers from the earliest planning stages. Our solution includes a broad portfolio of cable, connectivity, racks, and cabinets as one integrated package. The second, in Canada, is two greenfield hospital builds worth approximately $20 million combined. Here, too, we have replaced an incumbent through a multi-year solution process, and we provide our customers with a full portfolio of cable, connectivity, racks, and cabinets. What ties these wins together is how we earn them. Customers value the network design expertise our teams bring, and they chose Belden for a complete portfolio and a capability to execute at scale. These are larger, more complex projects where certainty of design and delivery carries a premium. Please turn to slide seven. It has been one quarter since RUCKUS joined Belden, and I want to give you an update on both the business and the integration, starting with the business. Underlying customer demand remains healthy. RUCKUS orders increased 10% year-over-year with a book-to-bill ratio of 1.09x, while sell-through increased 6%. Demand for our multi-gigabit Power over Ethernet switches is up more than 50% this year. During the quarter, RUCKUS also secured significant awards supporting a U.S. federal customer and a major European rail operator, demonstrating continued investment in mission-critical networking. Revenue, however, was $168 million, down 6% year-over-year, as shipments were delayed by component availability and longer supplier lead times. Supply remains tight across the broader networking market, with lead times extending for certain components as AI-driven demand continues to grow. Component orders placed in the first half of the year did not keep pace with the robust demand that subsequently developed here in the third quarter, particularly for our new Wi-Fi 7 solutions. As a result, demand is currently running ahead of what we can ship in some product families, while the backlog remains healthy. We've taken immediate action, including securing alternative sources, combining Belden and RUCKUS purchasing to secure larger allocations, and implementing product substitutions. We made targeted progress, including additional allocations and pull-ins on selected components, but availability remains uneven. Our fourth-quarter outlook reflects the supplier visibility we have today, and we expect a phased improvement headed into 2027. Taking a step back, we view this as a near-term supply issue, not a change in the long-term outlook. Demand for Wi-Fi 7 remains robust. Orders and sell-through both grew this quarter, and we continue to see growth ahead for RUCKUS as supply improves. The longer-term opportunity for a converged Belden and RUCKUS solution is significant, and every action we are taking on supply and integration is aimed at capturing it. On the integration, we are on track, and in several areas, we are moving faster than planned. Our three priorities are shown at the bottom of the slide. First, selling the full stack. Our joint commercial funnel has grown substantially since August, and we've already secured joint customer wins across the Americas, EMEA, and APAC. Alongside those wins, we have joint Belden and RUCKUS pilots underway in warehouse automation and campus environments. These early results demonstrate the commercial opportunity of bringing our portfolios together. Second, our innovation roadmap. Our R&D is focused on the industrial Wi-Fi opportunity. We are building a joint solutions roadmap in our core verticals, and we are evaluating opportunities to integrate our two software platforms, Belden Horizon and RUCKUS One. Third, scaling efficiency. We are integrating procurement to leverage our scale and combining logistics and warehousing to improve efficiency. We also launched manufacturing of certain RUCKUS Ethernet switches at Belden's Pune facility, providing access to new markets and customers. We remain highly confident in this combination. Customer interest is strong. Our teams are executing on supply and integration, and our free cash flow gives us a clear path to reduce leverage. With RUCKUS, Belden is a more complete networking partner for the AI and Automation era, and we are well-positioned to capture the opportunities in physical AI and industrial automation. I will now request Jeremy to provide additional insight into our financial performance.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Jeremy Parks",
+   "title": "CFO",
+   "content": "Thank you, Ashish. My comments today will cover our third-quarter results, a summary of performance across our markets, our balance sheet and deleveraging path, and finally, our fourth-quarter guidance. As a reminder, RUCKUS closed July 1 and is included in our third-quarter results. I will reference adjusted results throughout. Please turn to slide nine. Revenue for the quarter was a record $966 million, up 38% year-over-year, with organic growth of 11%. For the quarter, revenue was within our guidance range of $950 million to $970 million, as strength in our legacy business was partially offset by supply constraints at RUCKUS. As Ashish noted, orders exceeded $1 billion. Our strongest bookings on record were up 46% year-over-year and up 16% organically. Our book-to-bill was 1.05x, reflecting continued robust end demand. Adjusted gross profit was $401 million, up 50%, with adjusted gross margins of 41.5%, up 330 basis points. The increase reflects the addition of RUCKUS and its higher gross margin profile. Adjusted EBITDA was $171 million, up 44%, with EBITDA margins of 17.7%, up 70 basis points. Adjusted EPS was $2.26, up 15% from $1.97 in the prior-year period, and within our guidance range of $2.15 to $2.30. The core business performed well, with incremental EBITDA margins above 25% in the quarter, excluding copper pass-throughs. That is strong performance given the inflationary pressure we absorbed, and it reflects our ability to price for value and hold margins as costs rise. We will continue to manage through these pressures with disciplined pricing and cost control as we head into the fourth quarter. Please turn to slide 10 for a look at performance across our market categories. Automation, our largest category, delivered double-digit organic growth. Orders were up approximately 30% year-over-year, led by discrete manufacturing and energy, both up double digits organically. Smart Buildings also delivered double-digit organic growth, a clear step up for that market. Revenue benefited from white space data center shipments on the fiber order we disclosed last quarter. Orders were up approximately 30%, driven by our solutions wins and continued expansion in data centers. In wireless, which is our RUCKUS business, orders were up 10% with a book-to-bill of 1.09x, driven by strong demand for Wi-Fi 7 and Ethernet switches. As Ashish described earlier, component lead times limited near-term shipments, but orders remained healthy. Despite these supply constraints, RUCKUS delivered adjusted EBITDA margins of approximately 20%, in line with our expectations. Broadband delivered low single-digit organic growth, consistent with the performance we experienced in the first half of the year. Results were in line with our expectations as customers continue to invest in DOCSIS 4.0 and fiber expansions. Overall, our results demonstrate that the combined offering is gaining traction across a broad set of growth markets. Orders remain strong, organic growth is broad-based across regions, and our core verticals continue to show robust demand. With more than 80% of our revenue now supporting network convergence, we are well-positioned as customers build out the network infrastructure required for automation, robotics, distributed compute, and AI-enabled operations. Moving to the balance sheet, please turn to slide 11. We ended the third quarter with $381 million in cash and trailing 12-month free cash flow of $229 million, up from $212 million last quarter. Third-quarter free cash flow was $82 million, up from $65 million in the prior-year period. Free cash flow drives our deleveraging, and we expect to generate approximately $500 million over the first 18 months of owning RUCKUS. With $82 million delivered in the third quarter, we are on pace to meet that target. Net leverage was 3.9x at the end of the quarter, consistent with our expectations, and we expect to reach approximately 3.6x by the end of this year, at or below 2.9x by the end of 2027, and our long-term target of 1.5x by the end of 2029, driven primarily by free cash flow generation. Please turn to slide 12 for our fourth-quarter 2026 outlook. Demand entering the fourth quarter remains strong, and our order book supports that view. At the same time, we are operating in an environment with increasing input costs and a more challenging supply chain, and our teams are managing both actively. Assuming the continuation of current market conditions, revenue for the fourth quarter of 2026 is expected to be between $960 million and $980 million, up 33% to 36% from the prior-year quarter. GAAP EPS is expected to be between $0.24 and $0.39. Adjusted EPS is expected to be between $2.20 and $2.35, an increase of 6% to 13% over the prior-year quarter. Including the first nine months, that implies full-year adjusted EPS growth of 14% to 16% compared to the prior year. For the fourth quarter, you can assume interest expense of approximately $44.3 million, depreciation of $19 million, a tax rate of 17.2%, and a diluted share count of 39.5 million shares. I will now turn the call back to Ashish for closing remarks.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Ashish Chand",
+   "title": "CEO",
+   "content": "Thank you, Jeremy. Before we open the call to questions, I want to close with slide 13. This slide brings together some of what we covered today, and it shows what is different about Belden. Historically, our product categories served different customers and rarely overlapped: Automation on the factory floor, connectivity and infrastructure in buildings, and Broadband in the access network. Today, we are bringing them together. We are selling wireless into industrial environments and at the same time pulling enterprise customers into the conversation. As IT and OT converge, customers want one partner for the whole network, not separate networks from separate vendors. That is the full-stack converged solution our customers increasingly demand, and you will see Belden deliver more of these, from the cable and connector to the switch, the access point, and the software that manages it all. With a broad set of active and passive products across both industrial and enterprise applications, Belden is uniquely positioned to deliver this. While the Broadband market is a bit different in that our customers have the capabilities to build network stacks for their custom requirements, the opportunity for us to differentiate through our offerings is compelling. We are solving some of our customers' most pressing networking challenges through innovative network design expertise and industry-leading product offerings. Our target markets share strong secular drivers, including Automation, the build-out of AI infrastructure, and the move toward physical AI. The wins we reviewed today show our solutions team gaining real traction in each of them. This was a strong quarter with many new records for the business. We booked orders above $1 billion, grew organically 11%, and secured a significant customer agreement for fiber assemblies, increasing our data center business by more than 50% for 2027. Things are moving quickly, and we are moving with them, integrating RUCKUS and putting Belden in front of the biggest networking decisions our customers are making. To close, Belden is a networking technology company built for Automation in the AI era. Our customers are asking us to solve their most pressing networking challenges, and we have the platform, the portfolio, and the team to lead it. That concludes our prepared remarks. Operator, please open the call for questions.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Again, if you would like to ask a question during the Q&A session, please press star one on your touch-tone phone. If you would like to withdraw your question, press star two. The first question is from Chris Dankert of D.A. Davidson.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Chris Dankert",
+   "title": "Analyst",
+   "content": "Hey, morning, guys. Thanks for taking the question. I guess first off, hoping to dive in a little bit here on data center. That is quickly becoming a pretty material business for Belden here. I guess, can you give us a sense for what the opportunity set is\u2014fiber versus networking versus switching? What does the funnel look like? Anything you can flesh out there would be great.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Ashish Chand",
+   "title": "CEO",
+   "content": "Yeah. Good morning, Chris. Thanks a lot for the question. So if you think about our data center strategy, we have always maintained that it is going to be a combination of gray space plus white space. Previously, we had a lot more funnel opportunity in gray space with the network infrastructure that included helping with modular cooling, security, substation management, et cetera. Then more recently, we have been building a larger presence in the white space portion of that business. So if I think of that $275 million run rate that we just talked about, now a larger portion of that, especially with this new order of $100 million, or this new contract, is going to be white space. I think, Chris, it is roughly about two-thirds, one-third in terms of the white space versus the gray space at this point. But this is going to change over time because we are seeing data centers become more integrated campuses. We are also seeing opportunities to bring in our wireless portfolio. We have some opportunities in the funnel that are looking for a full end-to-end network solution. I cannot really predict if it is going to stay two-thirds, one-third, if it is going to become 50/50, but it is directionally a little more white space than gray space at this point.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Chris Dankert",
+   "title": "Analyst",
+   "content": "Got it. That is really helpful. Thank you. I guess just moving to the fourth-quarter guidance here, obviously there are a lot of moving parts, particularly with RUCKUS coming on board. Can you give us any sense for what is baked into that fourth-quarter top-line guidance that relates to Automation versus wireless versus the legacy Smart Building piece of the business here?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Jeremy Parks",
+   "title": "CFO",
+   "content": "Yeah. Hey, Chris. I will take that. So, as you bridge sequentially, I think you should assume that most of the businesses will be roughly flat on a sequential basis. So on a year-over-year basis, I would expect or continue to expect pretty healthy growth in Automation and Smart Buildings. Probably low- to mid-single-digit growth in Broadband. Then, like I said, RUCKUS should be roughly flat on a sequential basis.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Chris Dankert",
+   "title": "Analyst",
+   "content": "Got it. Thanks so much, Jeremy, and I will pass it back here.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Jeremy Parks",
+   "title": "CFO",
+   "content": "Sure.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Ashish Chand",
+   "title": "CEO",
+   "content": "Thank you.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "We'll go next to Rob Jamieson of Needham.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Rob Jamieson",
+   "title": "Analyst",
+   "content": "Hey, good morning, guys. Thanks for taking the questions here. First, sounds like really solid performance from the core Belden business. Jeremy or Ashish, can you talk a little bit more about the industrial businesses, the trends that you're seeing there in discrete and energy? Automation being 50% of mix and orders up 30%, really strong performance across half the portfolio. Can you also touch upon maybe some of the future opportunities that we should be thinking about related to physical AI and future investment in industrial Automation in the U.S.?",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Ashish Chand",
+   "title": "CEO",
+   "content": "Absolutely. We certainly have a lot of momentum in that core business. You've seen the numbers in terms of the orders growth, the revenue growth, all double digit. If I think of that broader area, Rob, and we have slide 13 where we've laid out some of those markets, I think of those markets where our customers are very keen to move from automation to autonomy. First and foremost, you have manufacturing, warehousing, and logistics. That's a market where a lot of customers are now going even beyond pilots in terms of how to use intelligent networks to drive more autonomous operations. We see a little less of that in energy and transportation, which are still more conservative in terms of just embracing. They want to focus more on basic convergence at this point. You see a lot of IT/OT and wired/wireless convergence there. We don't see as much desire to have fully autonomous operations. Then, of course, we see opportunities from a robotics standpoint, which obviously lends itself a lot more to the whole autonomous game. So a very interesting mix of opportunities here for us. I think the good news is that we've built a portfolio here and capabilities from a solution-selling standpoint that cater to all these customers who are at different stages of development in that journey from automation to autonomy. If you look at the wins we had, we've had some particularly strong growth in discrete automation in this quarter. Then we, of course, highlighted a win in mass transit, where there is a large project going on in India where they're building a very high-speed rail corridor. And for the first time, they're actually going to have a fully IT/OT-converged management solution that goes across multiple subsystems. And this is something that it's taken us some time to build up in terms of just the customer engagement and convincing them that it's possible to do on one backbone. But it's something that is really gratifying now because this is going to change the entire landscape, I think, in how the mass transit market thinks. Again, broad opportunity there, lots of momentum. Very good funnel position and growth at this point, and I think we will see many more examples of customers moving to autonomy.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Rob Jamieson",
+   "title": "Analyst",
+   "content": "That's great. Thank you for that. It's very helpful. Then on RUCKUS, just real quick. I think during the quarter you announced that you're making some of your Ethernet switches over in India for RUCKUS. Can you talk about some of the integration efforts and some of the cross-selling opportunities or early pilot programs that you mentioned in the slide deck? Just curious to hear about how that's progressing as well.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Ashish Chand",
+   "title": "CEO",
+   "content": "Yeah. So the good news with the wireless business, or with the RUCKUS business, is that the transition to Wi-Fi 7 is well underway and, in fact, is happening at a pace that is maybe higher than was previously anticipated by that business, which is great. And if you then look at the next level, so if you want to sell a Wi-Fi 7 solution that includes access points, multi-gigabit switches, and the management software, we find that increasingly, the capability we need to build out is on the multi-gigabit switches. So we've looked at that very strategically, and we realized that we need to build more of a base to manufacture those products at scale so that we can complete that solution, which is why the decision to invest in Pune with that particular line. This is also the market where we've had a lot of integration in terms of supply chain efforts because Belden traditionally has had a lot of expertise on switches, as you know, on the industrial Ethernet side. A lot of those capabilities are common in terms of how we design and build the basic platform on which those switch technologies develop. We're bringing that capability together. Obviously, there's a supply chain and logistics aspect of that in terms of procurement, managing inventories, et cetera, that we're combining. There's a lot of focus on the switch category. I think RUCKUS has had a lot of success managing access point technology, and we can bring to them the Belden capability on switches on a combined basis that does provide a very compelling solutions approach. Apart from this, there's been some very encouraging coordination that's taken place on the commercial side. There are a number of pilots ongoing. One that really stands out is in the area of warehouse automation, where we found that a number of our warehouse customers have previously used enterprise-grade wireless solutions that don't really meet their requirements, especially with managing autonomous mobile robotics. That's a big opportunity we are working on. There's also joint selling going on in the campus environment, including, as I mentioned previously, gray space opportunities in data centers.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Rob Jamieson",
+   "title": "Analyst",
+   "content": "Great. Thank you for taking my questions.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Ashish Chand",
+   "title": "CEO",
+   "content": "Thank you.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "We'll go next to Piyush Avasthy with Citi.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Piyush Avasthy",
+   "title": "Analyst",
+   "content": "Good morning, guys. Thanks for taking my questions. Ashish, maybe following up on the last question. I think you mentioned a few wins at data centers driven by your solution strategy, and it seems it's more on the Smart Building side and not just industrial Automation, which is good to see. Maybe touch on the pipeline opportunity that you're seeing on such tens-of-millions-of-dollar projects that could help continue to drive the order momentum. With RUCKUS in the mix, are you getting more traction from customers to at least open a dialogue, or is that still to come?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Ashish Chand",
+   "title": "CEO",
+   "content": "As soon as we announced the acquisition, Piyush, we started seeing a lot of interest with our customers, because keep in mind that our customers across the spectrum were already trying to deploy wireless as part of their broader network. The challenge they had was they were trying to bring together two disparate providers, because typically these wireless solutions came out of more enterprise-grade companies, and they were trying to combine them into a more campus-grade or an industrial-grade wired network. If you think across specialized campus environments like hospitals, hospitality, and even higher ed versus commercial real estate, their requirements are more robust. A number of our customers who were looking at Belden solutions for their basic backbone started engaging with us on the RUCKUS opportunity. I think that part's gone really well in terms of building that funnel. I think that funnel is now in multiple tens of millions of dollars. It's grown pretty quickly from a joint Belden/RUCKUS standpoint. I think the other trend that you noted is also very gratifying. We've had a fair amount of success with solution selling in the core industrial markets. Over the last 12 months or so, we've started seeing success in what we previously thought of as enterprise markets. This is really a result of us bringing together those go-to-market motions and being able to provide one full engineered solution with one software wrapper around it so that people can see all the IT and OT data on a single pane of glass. This has taken some effort to do, but now we see, for example, the hospital builds, which we talked about, and we are seeing similar opportunities across other Smart Buildings, including in hospitality, of course. We see multiple opportunities in our funnel in event venues, stadiums, et cetera. I reckon that over the next 12 months or so, we will see solutions in buildings grow as fast, if not faster, than some of our more traditional industrial solutions. Of course, from a smaller base, but catching up quickly. Then over the next couple of cycles, I think we will see this whole thing blur, where people will just look at a converged IT/OT solution. I think a great example of that will be large corporations with manufacturing, warehousing, and office space all using the same backbone.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Piyush Avasthy",
+   "title": "Analyst",
+   "content": "That's great to hear. Can you elaborate on these memory dynamics, like shipment delays that you mentioned? Do you still expect to capture this revenue at a future time, or is there potential for lost revenue or some demand destruction? I just want to understand: is this changing the competitive dynamics? Is it just RUCKUS at a disadvantage, or are competitors struggling as well, as memory challenges are more widespread?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Jeremy Parks",
+   "title": "CFO",
+   "content": "Hi, Piyush. I'll take that one. This is Jeremy. First of all, just one point of clarification: the issue is not related to memory. I think memory, as we've discussed in the past, we've secured capacity for memory. The problem is more geared toward chipsets that we're using in the switches as part of the Wi-Fi 7 solution. As Wi-Fi 7 demand has increased pretty significantly as we move throughout the year, and the supply chain has been extremely tight, it's been difficult to recalibrate some of our supply chain to accommodate that. So it's more related to chipsets and compute on the switches in Wi-Fi 7 versus memory. Memory, we're good. In terms of the impact, I think our view is this is a transitory phenomenon, that it will last a short period of time, and we'll work our way through it. Obviously, anytime you stumble in a quarter, maybe there are some missed opportunities, but it doesn't change the outlook for this business from our perspective by any means. If anything, the demand has been really healthy, and we've really not even seen any of the cross-selling opportunities yet because we're so early in the process. From our perspective, there are still significant opportunities. We expect this business to grow. We have a temporary situation that we need to work through on the supply chain. But we will resolve that, and this business will continue to grow. So that's our perspective.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Piyush Avasthy",
+   "title": "Analyst",
+   "content": "Well, thanks for clarifying, Jeremy. If I could sneak one more in, can you touch on the underlying incrementals in the business? There is a bit of noise given commodity costs, but at the core level, are incrementals in line with your expectations of that 25% to 30%? With RUCKUS, I think expectations were that that raises your incrementals. Do you still see that, given the challenges we just discussed?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Jeremy Parks",
+   "title": "CFO",
+   "content": "Yeah. Margins were actually pretty good in the third quarter. Adjusting out the copper pass-throughs, as you know, those are just pure pass-throughs. But once you take out the copper pass-throughs, incrementals on a year-over-year basis were over 25%. The guidance for the fourth quarter assumes a similar level. So I think we're in good shape with respect to margins, and incrementals are what we would expect and very healthy. When you look at RUCKUS, again, profitability is relatively good, even with a little bit less revenue than we had hoped for in the quarter. EBITDA margins in that business were around 20%, which again is pretty consistent with our expectations. As that business grows over time, you're right, I think that will probably be toward the higher end of our target range in terms of incrementals, closer to 30% than 25%.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Piyush Avasthy",
+   "title": "Analyst",
+   "content": "I appreciate all the color, guys. Good luck.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Jeremy Parks",
+   "title": "CFO",
+   "content": "Sure. Thank you.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Ashish Chand",
+   "title": "CEO",
+   "content": "Thank you.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "We'll go next to Mark Delaney with Goldman Sachs.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Mark Delaney",
+   "title": "Analyst",
+   "content": "Yes, good morning. Thank you very much for taking the questions. I had some on the data center business, and it's good to see the improved traction that Belden has there and the incremental award. Ashish, you mentioned an expanded pipeline and set of conversations that you're having with industry participants in the data center space. I'm hoping you can help us better contextualize what that might mean about your potential for additional awards, maybe something in this kind of size that you just announced this morning. Do you think more of those are likely as you look out over the next one to two quarters?",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Ashish Chand",
+   "title": "CEO",
+   "content": "We are certainly in talks, Mark, with customers across the spectrum to expand that opportunity. Right now, as you know, there is actually a little more demand than supply. We've been choosy. We want to make sure that when we do sign a contract, we are well set in terms of our own supply base and our capacity to convert those solutions and assemblies at Belden. We've been measured. This $100 million contract we signed is a direct follow-through from the $20 million order we had previously executed on. The customer was very impressed with our differentiation in terms of the architecture of the product, the design, the assembly, and the execution, and they decided to rely on us for a lot more. I think the potential to grow this business maybe could be two or three times more over time. Again, like I said, we just want to be very choosy and methodical in terms of supply side and margin profile. Also, we are working with customers that have a long-term plan with infrastructure that is already shaping up and in place under construction, versus things that are too far away to realize straight away. So there is a mix of things here. I know you'd like me to give you some kind of a number that can indicate the opportunity. I think we are still early in this process. It's still single digits as a percentage of our total revenue, and I think it has the potential to become double digits for us.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Mark Delaney",
+   "title": "Analyst",
+   "content": "Helpful context. Appreciate all those thoughts. My second question was on supply, and you alluded to it around how you're thinking about taking these orders. But given how tight the supply chain is overall, you just saw it with RUCKUS, but especially in data center applications, I think supply chain has just been very tight. How far along is Belden at securing the supply that it needs in order to meet the revenue outlook that you shared for 2027? As you get that supply, does it change the margin expectations? I do not know if there is a lot of extra cost that you need to meet that demand, or do you have the supply at the kinds of price points and profitability you are anticipating? Thanks.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Ashish Chand",
+   "title": "CEO",
+   "content": "Yeah. So just to clarify, I guess you're referring to the $275 million outlook for 2027, right?",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Mark Delaney",
+   "title": "Analyst",
+   "content": "Yeah.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Ashish Chand",
+   "title": "CEO",
+   "content": "Okay. So yeah, I think we're very comfortable here. So we've secured all the raw materials to support that $275 million business for 2027. That includes us having contracts in place to source all the glass we need. As you know, we do not actually make the glass for the fiber assemblies ourselves. Our expertise is more on the connectivity and the solutions that get built on that glass. We have all the capacity we need internally. You might recall we made some large investments in Tucson, Arizona, for our fiber solutions business. We also have supporting capacity in Pune, India, as well as in Mexico to supplement that. So we are very well-positioned for that $275 million. I would actually say, Mark, that we have capacity to do more built into our system right now. Then selectively, we will work with customer opportunities and make sure that we choose the best ones. But the $275 million is well locked in. Belden's very focused on end-to-end reliability from a supply chain standpoint. So, when we work with industrial customers, that's the kind of expectation they have, and we're bringing that same discipline to this market. So no concerns at all about the supply side on our AI data center fiber solutions business.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Mark Delaney",
+   "title": "Analyst",
+   "content": "Thank you.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "We'll go next to Steven Fox with Fox Advisors.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Steven Fox",
+   "title": "Analyst",
+   "content": "Hi, good morning. On the supply chain issues with RUCKUS, my back-of-the-envelope estimate says it looks like you left $10 million or $15 million of high-margin revenue on the table this past quarter. Can you sort of confirm that? And then, Jeremy, you said it was sort of a transitory issue with the supply chain, but you didn't explain why. So can you give a little more color on why you think this doesn't turn into a longer-term problem? And then I had a follow-up.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Jeremy Parks",
+   "title": "CFO",
+   "content": "Yeah. To answer your first question, I think you ballparked it correctly in terms of the impact in the quarter, so I would agree with you. Why we think it's transitory: the situation here is that lead times are long and expanding in the supply chain. The source of the problem is that orders that were placed in the first half of the year for second-half demand were not enough to accommodate the growth in demand in Wi-Fi 7. We've remedied that. New orders are in place. We're expanding buffer stocks. We're working with other procurement sources where available. As Ashish mentioned, we've integrated the purchasing organizations between RUCKUS and Belden. We buy a lot of electronic components in our legacy business because we sell switches and gateways, and we use a lot of the same products. We're leaning on our combined supply chain organization. It's not that the products are not available anywhere; the problem is there's not much slack in the system. It's difficult to correct immediately if demand comes in differently than you had planned. So we've remedied that. We're working through it. What we'll probably see over the next quarter or two is certain product lines recover more quickly and some will take a little bit longer. But we'll work through it, and at the end of the day, there is supply available, but you've got to get your orders in early, and we've been working with our suppliers to make that happen.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Ashish Chand",
+   "title": "CEO",
+   "content": "If I could add to that, Steve. Sorry, I was just going to add to that. So keep in mind that this transition from Wi-Fi 6 to Wi-Fi 7 is actually great for us, right? On the one hand, it causes us a short-term problem, but if we plan for it correctly, then it becomes more of a temporary problem. In the first half of 2026, as RUCKUS was going through the whole sale process under previous management, they were focused a lot on getting very precise forecasts from a procurement standpoint, rather than maybe taking a little bit more of a broader perspective. So they were risk-averse. I think now, under our combined management and with clarity of growth objectives, that posture has become more forward-leaning, and I think we have a great team at RUCKUS who understands the landscape from a supply standpoint. They just needed more support to take the relevant position there. So yeah, we certainly think this is short-term.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Steven Fox",
+   "title": "Analyst",
+   "content": "Understood. That's really helpful, and it kind of leads into my second question, which is, it sounds like Wi-Fi 7 is on an uptake that maybe is quicker, or you sound a little more optimistic about timing-wise than you did when you announced the deal. Can you just talk about where we are on that technology curve today and your expectations?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Ashish Chand",
+   "title": "CEO",
+   "content": "Yeah. So it is actually quicker. Our previous anticipation was that it's going to take the better part of 2028 for the transition to get complete. I think a lot of that transition is happening in 2027, and we expect that by the time we get to the end of the first half of 2028, that transition would be more or less done, with a little bit of tail end left. So it's happening faster, which is great. The good news with Wi-Fi 7 is that we sell not only the access points, but the full stack, so we combine the multi-gigabit switches, which are actually the bottleneck right now, as Jeremy pointed out, in terms of compute components, and then the management software on top of that. So it's higher margin, more attractive in terms of being able to do the full solution sell. But obviously a little more fraught in terms of the component supply issues. I think scale helps. So we are bringing scale to the whole process with our own switch business on the industrial side, combining that whole capability in terms of both engineering and sourcing. Yeah. I think you're right, Steven. The Wi-Fi 7 transition is happening maybe six to nine months faster than we all anticipated, I think, across the industry.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Steven Fox",
+   "title": "Analyst",
+   "content": "Great. That's very helpful. Thank you.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "We'll go next to William Stein of Truist Securities.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "William Stein",
+   "title": "Analyst",
+   "content": "Great. Thanks for taking my questions. First, I know that we've spent some time talking about Wi-Fi 7, but I think one of the major chip suppliers, or some of the major chip suppliers, for that capability are already shipping Wi-Fi 8. Perhaps it's a later introduction for your more industrial end-market focus, but can you talk about your ability to upgrade to Wi-Fi 8 and what the timing of that might be?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Ashish Chand",
+   "title": "CEO",
+   "content": "Absolutely. RUCKUS was the first to come up with a commercial Wi-Fi 7 offering to the market. We certainly aim to be among the first to do Wi-Fi 8. It is correct, Will, that there have been announcements. When you say shipping, this is for testing purposes. We are in that process. We are testing the latest Wi-Fi 8 platforms right now as we speak. And our plan is to certainly complete that, hopefully ahead of many of our competitors, and be in that market in 2028. So we are certainly right on track as we had thought.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "William Stein",
+   "title": "Analyst",
+   "content": "Great, thanks. Then, I'm hoping you could talk a bit about Broadband. I think you cited strength there in the quarter. One of the other, I think, significant players in that market had a pretty meaningful shortfall, and I just wondered if you could provide any more details that would help us understand what's going on in that market. Thank you.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Jeremy Parks",
+   "title": "CFO",
+   "content": "Yeah. This is Jeremy. Will, Broadband had another, I would say, decent quarter. Organic growth in the low single digits, relatively consistent with how we performed in the first half of the year, and I would expect the fourth quarter to be about the same, maybe slightly better on a year-over-year basis. I would say no major change in terms of that business. The customers that we're selling to are continuing to make some investments in their networks. We do expect that at some point we'll see a bit of an inflection in that market. But right now, I would say relatively steady, and we feel pretty good about it.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "William Stein",
+   "title": "Analyst",
+   "content": "Thank you.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Jeremy Parks",
+   "title": "CFO",
+   "content": "Sure.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "If there are additional questions, please press star one on your touch-tone phone. There are no further questions at this time. Please continue, Mr. Reddington.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Aaron Reddington",
+   "title": "Investor Relations",
+   "content": "Yeah. Thank you, operator, and thank you everyone for joining today's call. If you have any questions, please contact the IR team here at Belden. Our email address is investor.relations@belden.com. Thank you very much.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "This does conclude today's conference. We thank you for your participation.",
+   "sentiment": "0.0"
+  }
+ ]
+}

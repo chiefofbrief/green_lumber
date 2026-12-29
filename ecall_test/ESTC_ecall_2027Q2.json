@@ -1,0 +1,468 @@
+{
+ "symbol": "ESTC",
+ "quarter": "2027Q2",
+ "transcript": [
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "Good afternoon, and welcome to the Elastic second quarter fiscal 2027 earnings results conference call. All participants will be in listen-only mode. Should you need assistance, please signal a conference specialist by pressing the star key followed by zero. After today's presentation, there will be an opportunity to ask questions. To ask a question, you may press star then one on your telephone keypad. To withdraw your question, please press star then two. Please note, this event is being recorded. I would now like to turn the conference over to Alex Kurtz, Vice President of Investor Relations. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Alex Kurtz",
+   "title": "Vice President of Investor Relations",
+   "content": "Good afternoon, and thank you for joining us on today's conference call to discuss Elastic's second quarter fiscal 2027 financial results. On the call, we have Ash Kulkarni, Chief Executive Officer, and Navam Welihinda, Chief Financial Officer. Following the prepared remarks, we will take questions. Our press release was issued today after the close of market and is posted on our website. Slides which are supplemental to the call can also be found on Elastic's investor relations website at ir.elastic.co. Our discussion will include forward-looking statements which may include predictions, estimates, or expectations regarding the demand for our products and solutions and our future revenue and other information. These forward-looking statements are based on factors currently known to us, speak only as of the date of this call, and are subject to risks and uncertainties that could cause actual results to differ materially. We disclaim any obligation to update or revise these forward-looking statements unless required by law. Please refer to the risks and uncertainties included in the press release that we issued earlier today, included in the slides posted on the investor relations website, and those more fully described in our filings with the Securities and Exchange Commission. We will also discuss certain non-GAAP financial measures. Disclosures regarding non-GAAP measures, including reconciliations with the most comparable GAAP measures, can be found in the press release and the slides. Unless specifically noted otherwise, all results and comparisons are on a fiscal year-over-year basis. A webcast replay of this call will be available on our company website under the Investor Relations link. Our third quarter fiscal 2027 quiet period begins at the close of business on Friday, January 15, 2027. We will be hosting a virtual public webinar highlighting our new AlertZero AI SOC solution on January 7 at 11 a.m. Pacific Time, which will be made available on our IR website for viewing. With that, I'll turn it over to Ash.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Ashutosh Kulkarni",
+   "title": "CEO",
+   "content": "Thank you, Alex, and good afternoon, everyone. We are pleased to report another solid quarter of sales execution, enabling us to beat across all guided metrics and to deliver on our acceleration path. Q2 total revenue was $496 million, growing 17%. Sales-led subscription revenue grew 19% to $415 million, and we delivered a non-GAAP operating margin of 22.2%, a record for the company. As we previously noted, we entered fiscal 2027 with a plan to accelerate our sales-led subscription revenue growth on a constant currency basis over the course of the year, and our Q2 results demonstrate solid performance against that goal, reaching 19% growth on a constant currency basis. During the quarter, we saw strength in the Americas and global public sector, led by security as well as search, both solutions which are outpacing the company's overall growth rate. In particular, our security business continues to experience significant momentum as we take share in the next-gen SIEM market and beyond. These factors generated strong consumption growth in the quarter, which is a clear demand signal from our customers. While we are seeing FX headwinds in EMEA, which Navam will expand on shortly, this quarter was highlighted by several landmark customer wins and continued strong expansion of million-dollar customers, similar to what we saw during the first quarter. Our market position continues to gain strength, keeping us firmly on track to achieve our midterm growth targets. Finally, we ended Q2 with more than 1,830 customers spending $100,000 or more in ACV. Robust constant currency cRPO and RPO growth of 20% and 24%, respectively, demonstrates that clients are making multi-year platform commitments as enterprise AI transformations take root. I'd like to begin today with our accelerated pace of product innovation, which reinforces our confidence in long-term growth across search, observability, and security. Elasticsearch remains a leading platform for unstructured data at scale. Over the last couple of years, we have made significant investments to make Elasticsearch an exceptional search database that is optimized for all the types of data that our customers care about. Elasticsearch now supports both the document store model that it has always been known for, but also a highly optimized columnar store that is tailor-made for time-series data, including metrics and structured logs. Beyond the database, we have also kept up a steady pace of investment in multilingual and multimodal AI retrieval models, and last month, we released the Jina AI OCR capabilities and rolled out a self-hosting option for on-premise Jina deployment. Built on these foundational capabilities, we announced three new agentic AI offerings at our ElasticON events, which will bring together more than 6,000 partners, developers, and customers. The first is Elastic AlertZero, our AI SOC offering for securing organizations, systems, and data at machine speed. AlertZero is a family of agents we call watches, each designed for different cybersecurity tasks, from detection to protection to investigation and remediation. Each watch has its own autonomy level, so a team chooses where agents act on their own and where humans stay in the loop, and expands autonomy as trust builds. Every action is tracked, and every investigation is a shared space for analysts and agents. With AlertZero, every human SOC analyst can have their own team of silicon agents helping them defend against even the fastest and most complex cyberattacks. Unlike agentic SOC tools that layer AI on top of a disconnected toolset, AlertZero brings agentic automation directly into Elastic Security. That gives it cross-domain context, relevance-driven evidence gathering, and unified workflows for triage, investigation, and response. A second major product release is Elastic Nightshift, our AI SRE offering. Observability data is the messiest data there is. That is why we started with log analytics and why we built a single data store optimized for every signal type, from logs to traces and metrics. Nightshift is our AI SRE, or site reliability engineer. It detects problems your alerts were never set up to find. It investigates them through multiple parallel hypotheses with the full context of your telemetry and a persistent knowledge base, and then helps fix them with your approval. What I'm most proud of is the transparency. You can see the full decision tree, the hypotheses it tested, the ones it rejected, and why it reached its conclusion. Trust is everything when you're operating in a live environment. Under the hood, this reflects the work of the Deductive AI team that joined Elastic, who applied reinforcement learning to automated investigations, so these systems learn your environment and get better over time. Like Elastic AlertZero, Elastic Nightshift has configurable autonomy, so teams decide when it suggests a fix for approval and when it acts on its own. The third product release is Elastic Context Engine, which sharpens our AI capabilities. It builds on our early vector database support and on Agent Builder, which lets customers build their own agents on Elastic. The big shift over the past year is that agents have gone from talking to acting, and when an agent takes action, context matters enormously. What we saw again and again was that agents rebuilt context at query time, working out where the customer data lives, how the tickets join, and what a field actually means. That burns tokens, and the work is thrown away instead of reused. Context Engine flips that model. It computes in advance the relationships, metadata, and risk signals an agent needs, keeps them fresh, and makes them available through a new resource we call an AI Index, with connectors to pull in sources beyond Elastic. Because every agent works from the same vetted context, the result is auditability and predictability, along with agents that are more accurate and significantly more cost-efficient. Put the new storage engine, the query engine, and this context layer together, and you have a solid foundation for building accurate, efficient agents. It's what makes Elasticsearch a context platform for AI. I also want to call out the recent Gartner Magic Quadrant for Enterprise AI Search, where Elastic was named a leader. Releases like Context Engine, advances from the Jina AI team, and deeper ES|QL capabilities position us to build on that momentum in this fast-growing category. These releases show the speed of innovation our engineering teams are delivering and the differentiation it creates in the market. In a single year, we've evolved the Elasticsearch Platform at its core with a new storage engine, a query engine that no longer depends on where data lives, and a context layer built for agents. Each release inherits the speed, scale, and relevance of the platform underneath. That product momentum is translating directly into customer adoption for AI. Forty percent of our over-$100K ACV customers are now using Elastic for AI, which is more than 730 high-value customers, with 60 net additions quarter over quarter in Q2. We also announced the acquisition of HoneyHive today, an emerging leader in agent observability and evaluations. HoneyHive has built a platform that gives teams end-to-end visibility into how LLM applications and agents behave in production. It captures complete agent traces, including prompts, model responses, tool calls, and retrieval steps, and pairs them with automated evaluations, human feedback, and curated data sets to measure quality, catch regressions, and diagnose failures. Teams use these signals to continuously test and improve agents before and after release. This allows developers and SRE teams to significantly reduce the time to detect and resolve problems, such as hallucinations, runaway cost, latency spikes, and unsafe outputs, and to ship AI applications with confidence. By integrating HoneyHive's capabilities into our observability platform, we are extending Elastic Observability to cover the AI application layer itself. Our organic innovations, and now HoneyHive, are strengthening our products across search, observability, and security. In our fiscal second quarter, our continued pace of innovation and our platform differentiation translated directly into competitive wins and expansions. As an example, a leading global investment management company significantly expanded its use of Elastic Security in an eight-figure deal, a three-year renewal that nearly doubled the size of its relationship with Elastic. Serving millions of investors globally, the organization now relies on Elastic as its sole enterprise SIEM to help protect the applications, infrastructure, and systems supporting its core financial operations. Over the past three years, its security data volumes have nearly doubled as the customer expanded its use of Elastic Endpoint, Attack Discovery, AI and machine learning, and observability for critical security infrastructure. The customer views using AI as essential to keeping pace with increasingly sophisticated AI-driven threats and is now looking to AlertZero and Elastic User and Entity Behavior Analytics to give security analysts faster access to relevant data, automate more of the investigative process, and strengthen insider threat detection. In the area of search, a leading healthcare supply chain technology provider expanded its use of Elastic Cloud on AWS to support the search experience at the heart of its customer-facing platform, which manages purchase order and supply chain data exchange between hospitals and suppliers. Elastic enables customers to search across decades of historical transaction data, including purchase orders dating back to the 1990s, while continuing to support a data set that grows with every new customer and every new order. The company originally chose Elastic for faster search performance and has since expanded its use of Elastic to improve resilience through cross-cluster replication and reduce infrastructure costs through architecture optimizations and cloud migration. Looking ahead, the customer is also evaluating searchable snapshots to keep older data readily accessible without maintaining decades of history in its highest-cost storage tier. Finally, in observability, a leading European telecommunications provider expanded its use of Elastic in a seven-figure deal that expands its strategic relationship through 2029 and adds capacity across observability and AI workloads. The customer runs Elastic on its own sovereign cloud platform to support both internal teams and external customers, including banks, insurers, and other organizations that require locally hosted infrastructure. Metrics are becoming an increasingly important part of that observability footprint, and the customer cited Elastic's continued innovation in metrics as an important reason to expand its use of the platform, with plans to move beyond its traditional logging use cases into broader metrics and workflow capabilities. The deal also establishes Elastic as the sole vector database for the company's AI platform, underpinning AI services built on locally hosted NVIDIA infrastructure and further strengthening Elastic's role across the company's sovereign data and AI strategy. We entered this fiscal year with seven consecutive quarters of solid sales execution and continuing momentum for our platform. Our pace of growth in search and AI and security has continued, and with our most recent innovations in the areas of metrics and AI SRE, we are excited about the prospects of our observability business. As AI adoption grows across the enterprise, we expect to continue driving acceleration of our business towards our midterm revenue and profitability targets. I want to thank our customers and partners for their trust, our shareholders for their continued partnership, and our employees for their focus and execution. With that, I will turn the call over to Navam.",
+   "sentiment": "0.9"
+  },
+  {
+   "speaker": "Navam Welihinda",
+   "title": "CFO",
+   "content": "Thank you, Ash. Q2 was a strong quarter for Elastic. Total revenue and sales-led subscription revenue growth both accelerated from Q1 on an as-reported and a constant currency basis. Customer consumption dynamics were very strong in the quarter. Consumption, combined with solid commitment growth in the Americas, Asia Pacific, and global public sector regions, drove the acceleration in the quarter. Our total revenue in the second quarter was $496 million. We grew approximately 17% as reported and on a constant currency basis. Sales-led subscription revenue in the second quarter was $415 million. We grew 19% as reported and on a constant currency basis. Our cRPO in the second quarter was $1.157 billion, representing 19% growth as reported and 20% on a constant currency basis. Our RPO for the second quarter was $1.858 billion, representing 23% growth as reported and 24% on a constant currency basis. We are pleased to announce our acquisition of HoneyHive. HoneyHive is an emerging leader in agent observability and evaluations. While we believe HoneyHive will contribute to revenue growth over the long term, we do not expect material revenue contribution from the acquisition in FY27. Now turning to Q2 margins and profitability, I will discuss all measures on a non-GAAP basis. We delivered subscription gross margins of 82%, total gross margins of 78%, and an operating margin of 22.2%, exceeding our guidance from last quarter. The improvement in margins reflects the operating leverage in our model as revenue scales. We achieved an adjusted free cash flow margin of approximately 9%. As a reminder, our quarterly adjusted free cash flow margin experiences seasonal variation tied to enterprise bookings patterns and the associated collections patterns. We expect Q2 to exhibit the lowest adjusted free cash flow margin within the fiscal year. We continue to expect a 21.5% adjusted free cash flow margin for the year. I'm also pleased to report that Elastic achieved GAAP operating margin profitability this quarter. While we have been profitable on a GAAP basis in the past, this is the first quarter where we transition to sustainable GAAP operating margin profitability moving forward. Sustainable GAAP profitability is a significant milestone for the company, which reflects our ongoing focus on both growth and efficiency. During the second quarter, we returned approximately $55 million to shareholders as part of our continuing share repurchase program. Since the $500 million share repurchase program launched in October 2025, we used $435.3 million and repurchased 5.9 million shares cumulatively as of the end of the last quarter at a weighted average share price of $74.21. As previously discussed, we expect approximately half of our annual free cash flow to be returned to shareholders in the form of buybacks. Since we're at the tail end of our inaugural buyback program, in order to continue with our program of returning capital, I am pleased to announce that the board has authorized another $500 million for share buybacks. The repurchase amount includes the remainder from our existing program. Moving on to the demand environment in Q2. We saw continued momentum with our security and search solutions that delivered robust growth during the second quarter. Both solutions continued to materially outpace our overall corporate growth rate. Our security business continues to capture market share and benefits as enterprises and government organizations accelerate investments in their security portfolios to combat expanding AI-driven threat vectors. From a regional perspective, the Americas, APJ, and global public sector segments grew at solid rates in the quarter, and overall demand trends in these geographies remain strong as expected. However, we saw emerging FX headwinds in Europe, specifically with the weakening of the euro and the British pound compared to the US dollar. During our last guidance, we anticipated FX rates of 1.17 against the euro and 1.36 against the pound. The dollar has substantially strengthened to 1.09 against the euro and 1.31 against the pound. The stronger dollar is expected to create a total headwind of $9.5 million in the back half of the year, split roughly evenly between Q3 and Q4. Now turning to our outlook. Despite the current dynamics, we are raising our FY27 guidance by our Q2 overperformance once adjusted for FX. We've increased our fiscal year midpoint guidance by our very strong $9.5 million overperformance in Q2, while reducing guidance by $9.5 million due to FX impacts. These puts and takes raise our full-year constant currency growth guidance for total revenue from 15.3% we discussed last quarter to 15.9%, and raise our full-year constant currency sales-led subscription revenue guide from 17.5% we discussed last quarter to 18%. I would encourage you to review the guidance bridge in our earnings presentation found on our IR website to better understand our updated fiscal 2027 outlook. Turning to the specifics of our guidance. For the third quarter of fiscal '27, we expect total revenue in the range of $507.5 million to $508.5 million, representing 12.9% growth at the midpoint or 13.9% constant currency growth at the midpoint. The guidance incorporates approximately $4.5 million in FX headwinds to the midpoint. We expect sales-led subscription revenue in the range of $432 million to $433 million, representing 15.1% growth at the midpoint or 16.2% constant currency growth at the midpoint. We adjusted our Q3 sales-led subscription revenue midpoint by $4 million due to FX headwinds. We expect non-GAAP operating margin for the third quarter to be approximately 21%. We expect non-GAAP diluted earnings per share in the range of $0.90 to $0.92, using between 108.5 million and 109.5 million diluted weighted average ordinary shares outstanding. We expect GAAP operating margin to be positive in the third quarter. For FY27, we expect total revenue in the range of $2 billion to $2.008 billion, representing approximately 15.2% growth at the midpoint or 15.9% constant currency growth at the midpoint. This guidance incorporates the $9.5 million FX headwind to the midpoint. We expect sales-led subscription revenue in the range of $1.682 billion to $1.690 billion, representing 17.2% growth at the midpoint or 18% constant currency growth at the midpoint. This guidance incorporates a $9 million FX headwind to the midpoint. We are raising our non-GAAP operating margin guide to approximately 19.5%. We expect non-GAAP diluted earnings per share in the range of $3.35 to $3.41, using between 108 million and 109 million diluted weighted average ordinary shares outstanding. We expect our GAAP operating margin to be positive for the full year. We continue to expect our fiscal '27 adjusted free cash flow margin to be 21.5%. We are growing our revenue efficiently while maintaining disciplined investment and are making progress towards a rule of 40. Finally, to provide additional clarity to our third quarter guidance and what this implies for the fourth quarter in constant currency, our guidance implies total revenue acceleration from 13.9% constant currency growth at the midpoint of the third quarter to 17.4% at the midpoint of the fourth quarter, and sales-led subscription revenue re-acceleration from 16.2% constant currency growth at the midpoint to 19.2% at the midpoint. One renewal timing factor explains much of the shape of the second half. Self-managed renewals recognize a portion of their contract value up front in the quarter they are booked. Last year, these self-managed renewals were split evenly between Q3 and Q4. This year, the renewal base has weighted 20% more towards Q4, which is one of the main reasons for the Q3 and Q4 growth rate dynamics. As discussed previously, we expect the fourth quarter to show the highest year-over-year growth for the year on a constant currency basis. Finally, I'd like to share our upcoming plans to update our revenue disclosures with this new approach starting with our reporting for the first quarter of fiscal year 2028. Last year, we evolved our disclosures with the goal of providing investors with improved insights into what drives our business. Specifically, at the start of fiscal '26, we introduced our sales-led subscription revenue metric, which provides direct insight into the business driven by our sales team. This is a business that represents approximately 90% of our current subscription revenue and will continue to be the predominant driver of our growth. As we have explained over the course of the last several earnings calls, our mission is to deliver solutions that meet our customers' needs and preferences wherever they choose. In today's environment, our product's ability to deploy in an environment of our customers' choosing, be it cloud or self-managed, is an advantage for us when competing and winning business. Therefore, the relative mix of our business that comes from what we define as cloud versus self-managed is less of an indicator of how and why we are winning in the market. With all this as the backdrop, starting in FY 2028, our quarterly revenue disclosures will change to cover three core areas: sales-led subscription revenue, self-serve subscription revenue, which is our monthly cloud business, and professional services revenue. The disaggregation of sales-led subscription revenue showing revenue from annual cloud will be provided once a year as part of our fourth quarter earnings call in order to provide continuity in reporting. For the remaining two quarters of fiscal 2027, our disclosures will continue unchanged. Elastic continues to be the essential platform for enterprises looking to drive value from their data, and we look forward to the opportunities ahead. Thank you for your continued support and for joining us today. With that, I'll open up for Q&A.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "We will now begin the question and answer session. To ask a question, you may press star then 1 on your telephone keypad. If you are using a speakerphone, please pick up your handset before pressing the keys. To withdraw your question, please press star then 2. Our first question today is from Brian Essex with JPMorgan. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Brian Essex",
+   "title": "Analyst",
+   "content": "Hi, good afternoon. Thank you for taking the question, and great to see the acceleration of both total and sales-led subscription revenue. Maybe the first one for Ash. I'd love to get your thoughts on the recent threat environment. We've all been watching the acceleration of threats and vulnerabilities that enterprises need to manage. But on the back of the recent volume of outages and news of network degradation that we've seen, how has that impacted the nature of your customer conversations? What are you seeing across your platform? And how is the velocity that you're seeing across both security as well as observability? And I have a follow-up for Navam.",
+   "sentiment": "0.4"
+  },
+  {
+   "speaker": "Ashutosh Kulkarni",
+   "title": "CEO",
+   "content": "Yeah. Thanks for the question, Brian. So you're absolutely right that there's a lot in the news today and has been in the recent past. And there are really two factors at play here. The first is that because of frameworks like Artex, the ability to use both proprietary as well as open LLMs to launch AI-generated attacks, there's a tremendous amount of increase in both vulnerability discovery and weaponization. And that is creating a tremendous amount of risk and concern for every CISO, for every organization out there. The second thing that we are seeing is, as organizations are rushing to patch their software and their systems, given the discovery of these vulnerabilities, it's putting them in a very uncomfortable position that they've never been in, because they now have to move much faster than they were ever used to. So both of these factors are creating a lot of difficulty, and the most important thing that they care about right now is prioritizing security. So we are seeing a definite increase in the number of conversations that we are having on security. And the most interesting and exciting part for us is when you think about the next-gen SIEM. The next-gen SIEM is almost like the global nervous system of the security infrastructure. It's where telemetry from your endpoints, your network devices, just about everything comes, where you can correlate across all of them. So that is a really great place for us to be. We have tremendous strength there. The new capabilities that we've introduced with AlertZero and so on are giving us big differentiation. So I expect this to be a continued tailwind for our business.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Brian Essex",
+   "title": "Analyst",
+   "content": "Got it. That's super helpful. Maybe to follow up for Navam, could you help us understand what's embedded in your outlook for the second half of the year? I know you gave us a lot of additional detail, and I understand the FX headwinds, and we have additional detail on the deck, but would love the assumptions, maybe what's embedded in your assumptions behind the higher growth rates and any other incremental detail you think is the most important for us to take away. Thank you.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Navam Welihinda",
+   "title": "CFO",
+   "content": "Yeah, absolutely, Brian, and thanks for the question. And first of all, very pleased with the second quarter. The cloud consumption was very strong in the quarter, and you can see that in the revenue number that we just posted. cRPO remained very strong at 20% constant currency. It's been around that for a few quarters now. So generally, given the second quarter performance, we feel good about the acceleration and the ongoing trajectory we have towards the sales-led subscription number ticking up and continuing to make progress on the rule of 40, on the free cash flow side as well. Each given second quarter, there's a couple of factors we've looked at in our second-half outlook. The first is FX, and the second is the pattern of when self-managed renewals are occurring. So first, on the FX side, and I took you through this during the prepared remarks, the euro and the pound have really substantially weakened since what we talked about in the last quarter when we gave you guidance. And this created a $9.5 million headwind for us, roughly split evenly between the two quarters, and that's been factored into the guide. The second thing is essentially the size of the self-managed renewal base in the third and the fourth quarter of this year compared to last year. Last year, the renewal base for self-managed was roughly even between the two quarters, Q3 and Q4. This year, Q4 is about 20% higher than Q3 from a self-managed base perspective. And as you know, when you have self-managed bookings, you have a portion of that revenue come up front, and that's what creates that growth pattern in Q3 and Q4 that we've guided to. So those are the two main factors that we've looked at in the second-half outlook. In addition, given what's going on geopolitically in the Middle East and with FX in Europe, we're just being generally cautious about those regions, and we've taken a little bit of a measured view with those regions. And that's essentially why we passed along our second-quarter overperformance into the guide. But at this time, we just didn't want to lean in anymore.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Brian Essex",
+   "title": "Analyst",
+   "content": "Really helpful context. Thank you.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Alex Kurtz",
+   "title": "Vice President of Investor Relations",
+   "content": "Thanks, Brian. Next question, please.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "The next question is from Matt Hedberg with RBC Capital Markets. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Matthew Hedberg",
+   "title": "Analyst",
+   "content": "Great. Thanks for taking my questions, guys. Ash, for you, HoneyHive looks like a really interesting acquisition when we think about LLM visibility and overall agent observability. I know you said that we shouldn't really expect any contribution to revenue today. How should we think about the medium-term impact for this? And do you think other aspects of your portfolio could benefit from HoneyHive? And then I have a quick one for Navam.",
+   "sentiment": "0.4"
+  },
+  {
+   "speaker": "Ashutosh Kulkarni",
+   "title": "CEO",
+   "content": "Yeah, we are really excited about this acquisition. As you know, we've been leaning in pretty heavily into everything that AI can do, both for observability and security. We made the acquisition of Deductive AI last quarter. What HoneyHive really brings to us is the ability to get deep into the area of agent observability and evaluation. So we can look at everything from the inputs that go to the LLM, the outputs, the full traces. And when it comes to LLM or agent observability, it's a slightly different problem than traditional observability. In agent observability, you have to look for accuracy and correctness. You have to make sure that the responses that you're getting are being evaluated because they're not always deterministic. And you need to understand if the agent is seeing any drift, if there is any problem around alignment, and all of those things need to be understood because it's not just about observing these agents, it's also about potentially guardrailing and protecting those agents from doing something that is not what you want out of that agent. So this is something that we believe is going to give us tremendous visibility into all kinds of telemetry about agents. It will allow us not only to increase the addressable market for observability, but also allow us to do way more in security. And as you know, AI security and AI observability are right now two of the biggest problems, two of the biggest areas that CIOs and CSOs are thinking about. So it's a very strategic acquisition from our perspective. We believe that in the medium term, it is definitely going to really give us some relevance. But obviously, we need some time to integrate the technology, which is why you heard my prepared remarks that we are not expecting immediate revenue contribution in this fiscal year.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Matthew Hedberg",
+   "title": "Analyst",
+   "content": "Got it. And then for Navam, your FX commentary and self-managed renewal commentary for the back half were certainly helpful when we think about the trajectory this quarter. I guess my question is, when you looked at Q2, was linearity different than you expected? And, secondarily, looking beyond even the self-managed deals, how are you thinking about your assumptions on just large deals in the second half? Are you taking a bit more of a conservative approach just given some of the stuff you mentioned in Europe and the overall climate? Thank you.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Navam Welihinda",
+   "title": "CFO",
+   "content": "Yeah. Thanks, Brian. Look, first of all, on the consumption front, the consumption strength's been pretty strong across all the geographies, and we've been pretty happy with that in the second quarter. There hadn't been any linearity between Q1 and Q2 that was unusual, but consumption was a strong point for us, and we don't expect that consumption strength to change given the breadth of that consumption from different customers and across different regions. So the main reason for the linearity is essentially the self-managed renewal base that I talked about between Q3 and Q4, and specifically self-managed renewals, where you've got that upfront revenue recognition component that's got a little bit of linearity there in Q3 and Q4. And that's the main linearity point that we see in the guidance. Looking into the back half, I also mentioned we can't help but see what's happening in terms of the headlines in Europe, and we just took a big hit on FX. So we're just being a little cautious there, and we're taking a prudent view into the guide.",
+   "sentiment": "0.4"
+  },
+  {
+   "speaker": "Matthew Hedberg",
+   "title": "Analyst",
+   "content": "Thank you.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Alex Kurtz",
+   "title": "Vice President of Investor Relations",
+   "content": "All right. Thanks, Matt. Next question, please.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "The next question is from Raimo Lenschow with Barclays. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Raimo Lenschow",
+   "title": "Analyst",
+   "content": "Perfect. Thank you. Ash, one for you, one for Navam. Ash, on observability, your product portfolio broadened quite a bit the last few months with new product releases, et cetera. How does that play out in terms of bidding or being in new opportunities and making that broader? I know you mentioned metrics already on the call, but that seems to be a huge area in focus for everyone at the moment. You can now compete. How does it play out in the customer conversations? And I had one follow-up.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Ashutosh Kulkarni",
+   "title": "CEO",
+   "content": "Yeah. Thanks, Raimo. I think the first thing to keep in mind is the observability market is an incredibly large and fast-growing market, which is the exciting part, right? And like we've said, this is an area where we want to make sure that we are capturing the fastest-growing parts of that market, and metrics is the area that we've talked to you about in the past. I gave some color on some of the early wins that we are getting. The European telco that I mentioned really leaned in because of the work that we've done on metrics. That is very exciting. So these are really good early signs. To your point, we are very focused on making sure that we build differentiation and competitive strength in every part of our portfolio. Our goal is to make sure that we are capturing the full value of the market opportunity that we see in security, observability, and AI. In the medium term, the kinds of acquisitions that we've done, including Deductive, including HoneyHive, and the organic work that we've been doing around metrics and so on, we believe is definitely going to allow us to bring our observability rates back up to the point where that benefits the entire company growth rate and gets us to where we want.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Raimo Lenschow",
+   "title": "Analyst",
+   "content": "Okay. And Navam, as we think about changes to the disclosure, I appreciate that you have prepared us for the sales-led motion against the self-serve motion. Have you also thought about breaking out search, security, and observability differently? What's the thinking there? Because especially as observability at the moment is probably not the highest-growth area, but it can come back. How do we have to think about it, and how much disclosure do we get there? Thank you.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Navam Welihinda",
+   "title": "CFO",
+   "content": "Yeah. Thanks, Raimo. So first of all, just a quick note: we're not removing disclosures at this point. We're continuing current disclosures through the end of the year, and then beyond that, we're focusing on the metrics that really matter quarterly, and we'll continue to give the annual cloud disclosure once a year. So for the folks tracking that, that's always something you can look at once a year. We continue to be a platform company, and that's the main thrust of our business, and you can use it for security, search, and observability. We give you color commentary on how things are going on a relative basis and the tailwinds we're seeing specifically with security more recently and then also, as always, with search. So we'll definitely continue giving you that color commentary to help you understand the relative strengths of the specific solution areas. But at the core, we still remain a platform company for data. I don't know, Ash, if you have anything to add.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Ashutosh Kulkarni",
+   "title": "CEO",
+   "content": "Yeah, I could not agree more, and I think this is an important thing to understand. When we sell our platform to our customers, the unit that they purchase is something that we call Elastic consumption units, or ECUs. That's for cloud. And ERUs, Elastic resource units, when it comes to the self-managed offerings. And when they purchase those, they can use those to use any of the capabilities in the platform. They can consume those ECUs towards our security features, towards our observability features, towards our AI and search features. And having that platform-centric approach really means that the amount of friction involved is much lower as they try out new capabilities and bring more workloads on. So as a company, you have to think of us as a platform-first company, although nobody just buys a platform for the sake of buying a platform, which is why you see the passion when we talk about making sure that we are differentiated in observability, in security, and so on. But really, our selling motion, that platform motion, works very well for us. And so that's the reason why we give you the disclosures that we give you and nothing more than that, because this is the right way to look at the business.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Raimo Lenschow",
+   "title": "Analyst",
+   "content": "Okay. Perfect. Thank you.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Alex Kurtz",
+   "title": "Vice President of Investor Relations",
+   "content": "All right. Thanks, Raimo. Next question, please.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "The next question is from Matt Martino from Goldman Sachs. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Matthew Martino",
+   "title": "Analyst",
+   "content": "Hey, guys. Yeah, thanks for taking the question. Ash, maybe to start with you. The investment management customer nearly doubling its spend and consolidating on Elastic as its sole enterprise SIEM stood out to me. How representative is that of the opportunity within the installed base? And are you seeing more customers consider Elastic as a broader consolidation platform?",
+   "sentiment": "0.4"
+  },
+  {
+   "speaker": "Ashutosh Kulkarni",
+   "title": "CEO",
+   "content": "Yeah. The greatest advantages that Elastic has are when the environment is very complex, and you see that with large organizations, right? When you think about large banks, large telcos, large financial services companies, large manufacturing houses, large retail shops, and so on, they have a very broad environment where they're using technologies from multiple different vendors. And so when you're dealing with a security problem, it becomes really complex to be able to bring in all of that data, normalize it, really understand what the correlations are, and find patterns across all of that data. That is something that very few security vendors are able to do at scale. So when it comes to these large government agencies, these large banks, insurance organizations, and so on, we just have a wonderful advantage, and we can do that both in the cloud and self-managed in their own data centers. So it is something that we lean in on. It is something that we've been getting incredibly good at, and we have been taking share from incumbents, like I've talked about even in the past.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Matthew Martino",
+   "title": "Analyst",
+   "content": "Thanks, Ash. And Navam, just a quick one for you. Just on the decision to pass through the Q2 upside but not raise the back-half outlook: Are you seeing anything in consumption or pipeline that informed that decision, particularly in Europe and the Middle East, or is this primarily a wider risk buffer given the geopolitical environment? Thank you.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Navam Welihinda",
+   "title": "CFO",
+   "content": "Yeah, consumption-wise, we couldn't have been happier with what we saw in the second quarter. It was a very strong consumption quarter, as you saw and as we posted in the numbers. We're not expecting those dynamics to change because it was broad-based and across all geographies. And since we guided, I told you we saw a lot of FX headwinds, and that's impacted our as-reported guide. In addition to FX, there's just a lot going on geopolitically in the Middle East and Europe, and we're just going to be generally cautious about those regions and take a more measured view into those regions, which we incorporated into our guidance. And that's the main reason we just passed along the second-quarter overperformance and didn't want to lean in more at this time on the forecast.",
+   "sentiment": "0.4"
+  },
+  {
+   "speaker": "Matthew Martino",
+   "title": "Analyst",
+   "content": "Okay. Clear. Thank you.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Alex Kurtz",
+   "title": "Vice President of Investor Relations",
+   "content": "All right. Thanks, Matt. Next question, please.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "And the next question is from Tyler Radke with Citi. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Tyler Radke",
+   "title": "Analyst",
+   "content": "Yeah. Thank you very much. A couple questions on consumption. Let me kick off with a product question here, Ash. You've talked about a lot of agent product announcements this quarter. We're hearing things about Nightshift, AlertZero, and agent observability. How do you think about the volume of traffic and consumption on the Elastic platform that is agent-related, and how meaningful could that be over time as it relates to consumption?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Ashutosh Kulkarni",
+   "title": "CEO",
+   "content": "Yeah. Thanks for the question, Tyler. So I think there are two parts of all of the consumption that plays out on our platform. One part of it is compute consumption. The more agents you see, the more observability data that comes in, the more security data that comes in, that drives compute consumption, and obviously, that is the biggest factor of what you're seeing right now today. Apart from that, there is also token consumption, and the more we are building and creating these agentic capabilities, things like Nightshift, things like AlertZero, and the HoneyHive acquisition, which does a lot in that area as well, you are going to see more and more token consumption come through the Elastic platform. The way I would think about it is our direction is to keep growing that as we go out. So when we look out into FY28 and beyond, we believe that is going to be something that we will definitely factor in. But right now, the primary and largest part of consumption is compute consumption. And our leaning in into AI is because our customers want it. They see value in it. It is necessary for solving the kinds of security problems that they're solving. And then for Elastic, that drives an additional kind of consumption on our platform, which is also a pretty exciting thing for us.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Tyler Radke",
+   "title": "Analyst",
+   "content": "Great. And then, Navam, for you, just to follow up: The Q2 Elastic Cloud number was very strong, accelerating three points, and the sequential dollar growth was almost double what we saw a year ago. Can you just talk about whether there were any unique customer dynamics? I know some of the federal deals have been moving more to consumption. And as we think about that consumption run rate, it seems to be in excess of your cRPO; certainly, 23% SaaS growth is ahead of cRPO. Are customers consuming ahead of their commits at this point? And would you expect a catch-up in that cRPO trend going forward? Thank you.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Navam Welihinda",
+   "title": "CFO",
+   "content": "Yeah. Thanks. Look, the consumption numbers actually came from multiple places. They came from many geographies, actually all the geographies, and they came from a wide group of customers. So they were robust. Not relatively, they were very robust. And we're very pleased with how consumption turned out in the second quarter, and that's generally how the strong cloud number came in. So those dynamics, we're not seeing one-time dynamics there. They're just continuing strength in consumption that we expect in the back half as well. In terms of whether it's specific customers, no, I think it came from a wide group of customers in all the regions. So we're pleased with the consumption dynamics. We see commitments that lead to this consumption, and that's sort of the cycle we're in.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Tyler Radke",
+   "title": "Analyst",
+   "content": "Thank you.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Alex Kurtz",
+   "title": "Vice President of Investor Relations",
+   "content": "Okay, Tyler. Thank you. Next question, please.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "The next question is from Ryan MacWilliams with Wells Fargo. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Ryan MacWilliams",
+   "title": "Analyst",
+   "content": "Hey, guys. This is the second question. A pretty high-level one here for Ash, but I'd love to just hear about how you're seeing momentum across the business compared to last quarter. Is it fair to say security is leading the way and that the security business did well, similar to last quarter? And where are you seeing more green shoots of AI demand at this point across your segments? Thanks.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Ashutosh Kulkarni",
+   "title": "CEO",
+   "content": "Yeah. Thanks for the question, Ryan. So security has meaningfully accelerated over the last year, and it was once again the fastest-growing solution in our business. And search, specifically with AI, is very close behind it. Also, I just want to be very clear: there is stability even in our observability growth rates. But like I've been very candid, there's more work to do there for us to meet the aspiration that we have for the business, and you've seen both the organic work that we've done and the acquisitions that we've done recently in the last three months. What excites me the most, to be honest, is the opportunity that AI is creating, right? So today, like we said, the penetration of AI in our $100K cohort has now reached 40%, which is something that we are really excited about. And AI is creating two kinds of tailwinds. On one hand, we are seeing more and more customers build their own harnesses, build their own chat applications, use Elastic as a context platform, bring data into our vector database, use semantic search to build new kinds of applications and new kinds of agents. So one area is where they're using us to drive their AI agenda faster. The second opportunity that AI is creating for us is that AI is also in the hands of adversaries, creating a lot of challenges for CISOs and CIOs. Our opportunity is greater on the security side than ever before to be able to serve those customers and help protect them. Because, like I said earlier, the SIEM, the next-generation SIEM, is really like the central nervous system of any security organization. It's the one place where you can find all the security telemetry that allows you to make faster and better decisions at machine speed and stop adversaries, even if they're agentic adversaries. And so those are the two areas. That's how I see AI really benefiting us. And that's where you see our investment bets from an R&D perspective.",
+   "sentiment": "0.8"
+  },
+  {
+   "speaker": "Ryan MacWilliams",
+   "title": "Analyst",
+   "content": "Excellent. Yeah, that totally makes sense. That's where you have unique data to build agents off. For Navam, I appreciate the early heads-up on the change in the revenue reporting lines for next year. I wish more companies did that. But I'd love to hear maybe just a little more color on why the shifts for next year. Is this just more a function of pointing investors to the key metric that you're actually running the business towards? Any more color there would be helpful. Thanks.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Navam Welihinda",
+   "title": "CFO",
+   "content": "Yeah, that's exactly right. Over the past year, we've evolved our disclosures with the goal of providing investors with better insights on what exactly drives our business. In today's environment, our product's ability to deploy in the environment of our customers' choosing, whether it's cloud or self-managed, is an actual advantage for us when we're competing and winning business. So when I joined, we introduced sales-led subscription revenue as the best metric to track the performance of what we're focused on as a business. That's the main metric that matters to us. The point I want to make is we're not removing disclosures, but we just want to focus on a quarterly basis on the metric that matters, and we'll continue to provide annual cloud once a year. And just as a reminder, I think all current disclosures remain the same until the end of the year.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Alex Kurtz",
+   "title": "Vice President of Investor Relations",
+   "content": "All right. Thanks, Ryan. I think in the interest of time, I know we have a lot of questions left. I think we're just going to ask you to keep it to one question, and then if you have more questions for us, we'll talk to you later tonight. So with that, next question, please.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "The next question is from Itai Kidron with Oppenheimer. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Ittai Kidron",
+   "title": "Analyst",
+   "content": "Thanks, and congratulations on changing the disclosure, guys. Long overdue and well planned. Ash, I want to start with you first. I appreciate all the changes you're making in metrics, and the acquisition of HoneyHive looks super interesting. I guess two questions with respect to this business. Number one, not HoneyHive, but your observability overall. Are you starting, and where are you, in engaging with the AI companies as customers, especially now that you have metrics? In your revamped metrics solution, what are the odds and what progress are you making toward getting those customers on your list, as they are going to be one of the biggest users probably of this platform? Number two, when you still look at your observability, clearly you're filling in a lot of gaps now with metrics and agent observability. What's still missing from your perspective? Is there a chance you'll fill in the APM side? You don't really have much presence there. Why not address that opportunity as well? Help me think about the gaps that you still want to address.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Ashutosh Kulkarni",
+   "title": "CEO",
+   "content": "Yeah. Thanks for the question, Itai. So first of all, just to clarify, when we think about the world in terms of customer cohorts, we do have a lot of AI-native companies that are already customers, and I think we've talked about this in the past, many of them fast-growing AI-native companies. Now, your question, I think you might have meant specifically the frontier model labs.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Ittai Kidron",
+   "title": "Analyst",
+   "content": "Yes.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Ashutosh Kulkarni",
+   "title": "CEO",
+   "content": "And there are really only two of those out there. In a way, anybody who already has something in place, it takes some time to displace that solution. So you need to think about it in terms of being a long play as opposed to something that is going to change overnight. That's number one. The second is in terms of what you called out, in terms of gaps in the portfolio and if we see any gaps. We have made a lot of investments in the past, this is nothing new, in the area of APM. When it comes to OpenTelemetry, we've invested a lot there. Now, there are areas such as RUM, or DEM, as it's often referred to, digital experience management, and even in the area of APM, continuing to expand the capabilities that we have there. That's an ongoing effort. We don't see that as a massive gap today, but it is fair to say that historically we have led primarily with log analytics. What you're seeing now in the market is a desire to look at full-signal or full-stack observability. We are getting pulled more and more into those kinds of discussions. That was hard for us in the past because we didn't have a good metrics solution, but now we are increasingly feeling more and more confident to get into those kinds of discussions. Obviously, this change won't happen overnight. But you are absolutely right that our goal is not to just be a point winner in a part of observability, but to be one of the leaders in the overall observability market. That is absolutely what we are investing in. That is absolutely what we are working towards.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Ittai Kidron",
+   "title": "Analyst",
+   "content": "Thank you.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Alex Kurtz",
+   "title": "Vice President of Investor Relations",
+   "content": "All right. Itai, next question, please.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "The next question is from Howard Ma with Guggenheim. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Howard Ma",
+   "title": "Analyst",
+   "content": "Great. Thanks. Your expectation for the self-managed renewals to be 20% more weighted in Q4, was that always the case or was that a recent change? Because I believe the prior messaging was for acceleration throughout the year. And related, what is the risk of self-managed deal pushouts in Q4?",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Navam Welihinda",
+   "title": "CFO",
+   "content": "Yeah. Thanks, Howard. The comment was about where the self-managed renewals are actually due for renewal, as opposed to any pushouts or pull-ins between the two quarters. Last year, the self-managed renewals were equally weighted between the third and the fourth quarter, and this year the base is 20% higher in Q4 versus Q3. So it's not necessarily a pull-in or a pushout; it's just always the case. Now, the quarters aren't perfect.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Howard Ma",
+   "title": "Analyst",
+   "content": "I'm sorry.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Navam Welihinda",
+   "title": "CFO",
+   "content": "The quarters aren't perfect.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Howard Ma",
+   "title": "Analyst",
+   "content": "I was asking more about when you gave the initial guide, which was for acceleration throughout the year. Did you already know this renewal weighting dynamic?",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Navam Welihinda",
+   "title": "CFO",
+   "content": "Yeah. We don't guide quarter by quarter, so the acceleration trajectory continues to remain across the four quarters, right? If you look at how the fourth quarter, third quarter, second quarter, and first quarter are going, we're seeing a continuously upward-trending constant currency sales-led subscription revenue acceleration with a little bit of deviation quarter over quarter, which is naturally to be expected. And of course, we risk-adjust Q3 and Q4.",
+   "sentiment": "0.3"
+  },
+  {
+   "speaker": "Howard Ma",
+   "title": "Analyst",
+   "content": "Okay. All right. Thank you.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Alex Kurtz",
+   "title": "Vice President of Investor Relations",
+   "content": "All right. Thanks, Howard. Next question, please.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "The next question is from Koji Ikeda with Bank of America. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Koji Ikeda",
+   "title": "Analyst",
+   "content": "Yeah. Thank you. If the RPO growth stays near 20% in constant currency, then what would drive sales-led growth sustainably over 20%? Thank you.",
+   "sentiment": "0.1"
+  },
+  {
+   "speaker": "Navam Welihinda",
+   "title": "CFO",
+   "content": "Yeah, sure. So I think the cRPO is basically the coverage you have over the next year of how much growth is already in the bag. And then on top of that, you have new and expansions and renewals that happen on the tail end. So that's how you should think about the cRPO number. Particularly, the fourth-quarter cRPO number is indicative of how much coverage you have in the year for the number that you are providing. So if you sustainably have a 20% growth cRPO number, your revenue, provided your new and expand continues, kind of trends towards that 20% trajectory. We are targeting greater than 20% in fiscal 2029, which is our midterm target. So I think we're on track, given what we just posted in the second quarter and what our full-year guide is.",
+   "sentiment": "0.5"
+  },
+  {
+   "speaker": "Ashutosh Kulkarni",
+   "title": "CEO",
+   "content": "There's one more thing that I think is important to keep in mind. The way our entire model has been built is we always recommend to customers not to over-commit. And I've mentioned on many earnings calls in the past that typically we tend to see customers consuming ahead of their commitments. So that's also something to keep in mind. And again, it's going to vary by customer, but that's an important dynamic to keep in mind. And all of these factors are what give us confidence in that trajectory, as Navam talked about, definitely going to the midterm FY29.",
+   "sentiment": "0.6"
+  },
+  {
+   "speaker": "Alex Kurtz",
+   "title": "Vice President of Investor Relations",
+   "content": "All right. Thank you. Next question, please.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "The next question is from Sanjit Singh with Morgan Stanley. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Sanjit Singh",
+   "title": "Analyst",
+   "content": "Yeah, thank you for taking the question. Ash, your comments, or your answer on the previous question, kind of perked my ears around driving more token-related consumption. Can you dive into the strategy there, like what products would lead that, and how would that tie into an open-weight model strategy to the extent that you guys have one? Are you guys planning to use services like AI gateways or drive more inference? More details on the token consumption, getting closer to the token flow, would be super interesting.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Ashutosh Kulkarni",
+   "title": "CEO",
+   "content": "Yeah. Thank you for the question, Sanjit. When we look at our overall portfolio, there are parts of the portfolio that are just compute consumption, including our vector database and so on. But then when you look at our Jina models, Jina models run on GPUs. You can access them through our Elastic Inference Service. Also, when you're using Elastic Nightshift, which has all the agentic capabilities for detecting, investigating, and remediating observability incidents, or when you look at Elastic AlertZero, which is the set of functionalities that we have for all the watches, or agents, as you think about it, for doing all the security workflows, all of those capabilities effectively consume tokens. Now, the way you access those tokens is in two ways. One is you can access them through EIS, which is our Elastic Inference Service. The second is, if you have your own internal infrastructure, you can run it on your own GPU infrastructure, which some customers tend to do, but the vast majority will use our inference service. That's the model that we see. Now, what kinds of LLMs do we allow or support? Today, you can go to our website and see all the LLMs that we support. We support a variety of proprietary LLMs, access to them, and we support access to them through a routing intermediate capability that we have. It's not something that we built ourselves, but we have that. But in the future, the goal is also to support open-weight models. And that's the way we intend to monetize. So that flow has already started, Sanjit, but these products are relatively new, the ones that I talked about, AlertZero, Nightshift, et cetera. So you should expect that this will be a continued area of focus for us.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Alex Kurtz",
+   "title": "Vice President of Investor Relations",
+   "content": "Okay. Thanks, Sanjit. I think we have time for one more question. Thanks, Sanjit.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "And that question will come from Radi Sultan with UBS. Please go ahead.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Radi Sultan",
+   "title": "Analyst",
+   "content": "Awesome. Yeah, thanks for taking me in. Just one quick one for me. I want to follow up on the elevated threat environment. How is that impacting consumption trends in the security business specifically? Are you seeing an accelerated cadence of SIEM migrations or faster ramping on security deals because of that elevated threat environment? Thank you.",
+   "sentiment": "0.2"
+  },
+  {
+   "speaker": "Ashutosh Kulkarni",
+   "title": "CEO",
+   "content": "Yeah, maybe let me just touch upon that. So, first of all, typically what we end up seeing is that there are commitments, especially in security. Commitments tend to happen before consumption. So most of the customers that choose us for security will first make a commitment. They're usually a customer of some other incumbent product, and they go through the effort to sort of migrate off of that. Those migrations happen reasonably fast today with all the automation that we've built. Once that's done, then the consumption starts. And this is an area where I'd say that customers are incredibly motivated to go through the process of migrating and starting to use our advanced capabilities as fast as they can because of that threat landscape. So it's definitely a factor. I think it's going to become even more important for customers to move fast towards having the best protections in the future. So this is an area that I think is going to continue to be a tailwind for us.",
+   "sentiment": "0.7"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "This concludes our question and answer session. I would like to turn the conference back over to Ash Kulkarni for any closing remarks.",
+   "sentiment": "0.0"
+  },
+  {
+   "speaker": "Ashutosh Kulkarni",
+   "title": "CEO",
+   "content": "Thank you very much for joining our call today. We are extremely proud of our second quarter results and believe we have the momentum to win across our three core solution areas as we bring continued innovation to the market. Thank you to our employees, our customers, partners, and, of course, our shareholders. Have a great day.",
+   "sentiment": "0.9"
+  },
+  {
+   "speaker": "Operator",
+   "title": "Operator",
+   "content": "The conference is now concluded. Thank you for attending today's presentation. You may now disconnect.",
+   "sentiment": "0.0"
+  }
+ ]
+}
