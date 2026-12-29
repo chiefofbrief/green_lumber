@@ -1,0 +1,7 @@
+# NET: Cloudflare, Inc.
+
+Current growth: well above
+Current growth reason: At 51.3 times trailing sales and over 400 times free cash flow, the highest of the last two years, the price assumes growth keeps accelerating from 39% and stays very high for many years, with the new $8.6B AI computing contract fully delivered and more to follow. The current growth read describes exceptional growth, with sales up 39.2%, remaining obligations up 15% in nine months and a contract worth about 45% of trailing sales a year. Yet adding that contract to another year of 36% growth would still leave today's enterprise value at about 29 times sales. With an undisclosed ramp, rising customer concentration, heavy capex needs and gross margin falling from 76% to 71%, the price assumes far more growth than the read supports, and the gap is wide.
+
+Potential growth: well above
+Potential growth reason: The potential read is strongly positive, seeing Cloudflare well positioned across agent runtime, controls and the web, with sales roughly doubling within three years if the contract ramps fully and core growth stays above 30%. Even then, sales of about $5.5B would leave today's enterprise value at about 26 times sales, above the multiple of December 2024. The price therefore needs growth near that pace well beyond three years, more than the read's strong case. With the hyperscalers' larger compute footprints, a slow contract ramp until 2028 and falling web traffic as risks, the price assumes far more growth than the potential read supports, and the gap is wide.

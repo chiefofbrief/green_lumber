@@ -1,0 +1,7 @@
+# CBRS: Cerebras Systems Inc.
+
+Current growth: above
+Current growth reason: At 31.5 times sales, with losses and a gross margin that has fallen to 14% to 20% in the last two quarters, the price assumes growth speeds up sharply as contracted capacity comes online, in line with management's expectation that 2027 revenue more than triples, and that margins recover. The current growth read shows very large contracted growth, with remaining performance obligations of $26.1 billion and about $8.6 billion expected within 24 months. But on tripled 2027 revenue today's EV would still be about 10 times sales at thin margins, and the read says timing is less certain than size, with OpenAI delays, three customers at 79% of revenue and net cash for about five more quarters. The price assumes somewhat more growth than the read supports, a narrow gap, because it counts on delivery and margin recovery the read cannot yet show.
+
+Potential growth: in line
+Potential growth reason: The price counts on most of the potential the read describes. The potential growth read sees annual sales reaching several billion dollars if the OpenAI capacity is delivered and its further 1.25GW option exercised, with the full impact from 2028 onward. At about $5 billion of sales, today's EV would be about 4.8 times sales, reasonable only if gross margins recover well above today's level. The price roughly matches the growth the potential read supports, with little room if the ramp slips, OpenAI's own chip reduces demand or outside funding falls short.

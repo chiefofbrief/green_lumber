@@ -1,0 +1,7 @@
+# SOUN: SoundHound AI, Inc.
+
+Current growth: in line
+Current growth reason: At 4.3 times trailing sales, about 2.4–2.7 times 2027 guidance and about 12 times trailing gross profit, after a 58% fall since the quarter ended, the price assumes little growth beyond the acquired step-up, continued cash burn and further dilution. The current growth read supports little more than that: trailing growth of 50.7% is mostly acquired, organic growth was about 15% in September, LivePerson could supply most or all of the 2027 guidance, and free cash flow was −$119M against $199M of net cash. Rising remaining obligations, 34% royalty growth and an adjusted EBITDA target for late 2027 are favourable but modest signs. The price roughly matches the growth the read supports.
+
+Potential growth: below
+Potential growth reason: The price pays almost nothing for growth beyond the acquired step-up, while the potential read sees OASYS agents in contact centers and voice ordering in restaurants and cars plausibly doubling or tripling sales over several years. The read gives that upside thin support, since it depends on reversing LivePerson's decline, competing with model providers and big-tech assistants, and waiting through cash burn, with any organic contribution not before 2027 and more likely 2028. So the price assumes somewhat less growth than the potential read supports. The gap is moderate rather than wide, and would look larger only if organic growth from OASYS began to show.

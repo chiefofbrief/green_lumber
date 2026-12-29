@@ -1,0 +1,7 @@
+# GDS: GDS Holdings Limited
+
+Current growth: well below
+Current growth reason: At 3.8x trailing sales, well below its two-year range of 5.7x to 8.9x, the price assumes growth stays around 10% or that the AI bookings add little for shareholders once funding is paid. The current growth read puts underlying growth near 10%, at 13% for the first nine months of 2026, but shows much more contracted than sales reveal: about 1 GW booked in 2026, a 1.15 GW year-end backlog and EBITDA visibility through 2028. Negative free cash flow every year, net debt of about 2.4 times sales, one end user at 29% of sales and export controls justify some discount. Even so, the price sets the growth in hand well below what the bookings indicate, so the gap is wide.
+
+Potential growth: well below
+Potential growth reason: The price gives the AI bookings little credit, while the potential growth read infers they could add half to all of today's 12.55B CNY of sales over several years once built and occupied, a drastic change for a company growing around 10%. GDS is well placed in China, with powered tier-one sites, in-house hyperscale design and close ties to the largest internet and cloud companies, and the growth should show over 2027 and 2028. Export controls, the top three customers taking over 80% of new business, lower earnings per megawatt on wholesale AI leases and funding costs are real limits. Because the equity is a leveraged slice of the business, even part of that growth arriving would matter greatly, so the gap is wide.

@@ -1,0 +1,7 @@
+# FPS: Forgent Power Solutions, Inc.
+
+Current growth: below
+Current growth reason: At 4.3 times sales, below all three quarter-ends since its listing and after a further 36.6% fall since September, the price assumes the backlog converts but growth fades sharply after it. The current growth read supports more, with backlog of about $3.0 billion, up 256% in a year and about 1.9 times trailing sales, customer deposits, mostly built capacity across five new campuses and a raised fiscal 2027 outlook. It also gives reasons for caution, as growth has slowed from 103.4% to 68.9%, sequential growth was only about 4%, the company has little record of converting backlog and one quarter's margin looks unreliable. The gap is moderate, with strong growth backed for one to two years but its conversion less certain than the figures suggest.
+
+Potential growth: well below
+Potential growth reason: The price allows little for the potential growth read's view that AI-linked demand could take sales to two or more times today's level over several years, through filling new capacity, taking share from constrained competitors and growing the grid business. At double trailing sales, today's enterprise value would be about 2.2x sales. The read's limits are real, since data centers are about 59% of revenue and a shift to 800 V DC could shrink demand for the AC equipment Forgent sells. Even so, the price assumes far less growth than the read supports, and the gap is wide.

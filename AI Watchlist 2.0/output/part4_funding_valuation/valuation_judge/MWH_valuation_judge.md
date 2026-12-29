@@ -1,0 +1,7 @@
+# MWH: SOLV Energy, Inc. Class A Common Stock
+
+Current growth: in line
+Current growth reason: At 1.6 times sales and 51.0 times thin earnings, the price assumes growth slows from today's 65% to 80% but stays strong for several years with margins holding. The current growth read finds 71.4% TTM growth and a $9.18 billion backlog, about 2.5 times sales, supporting strong growth into 2027, while also pointing to slowing, with backlog up only about 14% since December and guidance implying about 34% growth in the December quarter. The fall in EV/sales from 2.1x to 1.6x as sales surged fits a market already expecting that slowdown. The price roughly matches the growth the read supports, with a narrow gap, though the thin earnings leave it sensitive to any slip in margins.
+
+Potential growth: above
+Potential growth reason: The price needs either growth beyond the potential read's range or higher margins. The potential growth read sees SOLV plausibly reaching $5 billion to $6 billion of sales, which at today's net margin near 3% would bring roughly $165 million to $200 million of net income and leave today's market value at 30 to 37 times those earnings. The read also warns that the end of solar tax credits and rules on Chinese components could weaken demand after 2027, so its risks run the other way. The price therefore assumes somewhat more growth than the potential read supports, a narrow to moderate gap.

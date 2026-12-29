@@ -1,0 +1,7 @@
+# MSFT: Microsoft Corporation
+
+Current growth: in line
+Current growth reason: At 10.1 times trailing sales and 24.1 times earnings, in the lower half of their two-year ranges, the price assumes growth in the mid to high teens roughly continues, with heavy capex earning a normal return, but not that growth speeds up much. The current growth read supports that, with sales growth of 16.7–18.8% for six quarters, Azure up 48% and $677B of commercial remaining obligations, of which about $203B is due within a year. Its cautions explain why the price has not risen with the backlog: free cash flow fell to $60B, putting the enterprise value near 58 times free cash flow, net debt rose to $69B, the backlog leans on OpenAI and was flat last quarter. The price roughly matches the growth the read supports, if anything assuming slightly less.
+
+Potential growth: in line
+Potential growth reason: The price assumes mid-to-high-teens growth continues, and the potential read sees AI adding $150–250B of annual sales over several years, roughly 7% to 12% a year on top of the rest of the business. That is consistent with growth staying in the mid to high teens, about what the price assumes. The read rates Microsoft about as well positioned as any company, making the upper end plausible, but it depends on OpenAI and Anthropic continuing to pay, capacity built on time and agents adding to Office revenue rather than replacing seats. The price leaves room for those risks without paying for the upper end, so it roughly matches the growth the potential read supports.

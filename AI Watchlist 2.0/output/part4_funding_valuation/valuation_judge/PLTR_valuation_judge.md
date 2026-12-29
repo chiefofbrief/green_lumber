@@ -1,0 +1,7 @@
+# PLTR: Palantir Technologies Inc.
+
+Current growth: well above
+Current growth reason: At 66.8 times sales and 135.6 times earnings, the price assumes very high growth continues for several more years rather than fading from today's 87–96%. The read describes extraordinary growth, 95.9% in the latest quarter with net dollar retention of 165%, but also finds the speed-up easing, bookings up only 6% and a 12-month backlog of about 30% of last year's sales. It concludes growth at today's rate would be hard to sustain if bookings stay weak. Even if sales doubled again the EV would be about 33 times sales, so the price needs years of very high growth the current evidence does not show, and the gap is wide.
+
+Potential growth: in line
+Potential growth reason: The price assumes the full AI case, which the read sees as plausibly adding several times today's sales through an Ontology that already supplies what agents need and is deeply embedded in government and regulated settings. The price roughly matches that outcome, but only at its fullest. The read itself says near-term growth is unlikely to hold near 90%, larger contributions from sovereign AI and wider enterprise adoption would take years, and clouds and model providers could limit Palantir's share. The gap is narrow but runs one way: any slower or smaller version of the opportunity would leave the price above what the read supports.

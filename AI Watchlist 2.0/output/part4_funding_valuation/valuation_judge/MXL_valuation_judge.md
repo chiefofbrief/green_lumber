@@ -1,0 +1,7 @@
+# MXL: MaxLinear, Inc.
+
+Current growth: in line
+Current growth reason: At 6.6 times trailing sales and about 5 times the September quarter's annualized pace, the price assumes the optical ramp keeps sales growing into 2027 and the turn to profit lasts, without paying much for growth beyond that. The read finds trailing sales up 56% and the latest quarter up 72%, with Infrastructure up 210%, orders reportedly into 2028 and 2027 purchase obligations more than tripled. It also stresses a very volatile history, growth resting on one product line, cash burn and widening net debt. Against those risks the price strikes a fair balance, so the gap is narrow and the price roughly matches the growth the read supports.
+
+Potential growth: in line
+Potential growth reason: The price pays for the ramp continuing, and on the read's potential case of total sales toward or past the $1.12 billion prior peak, today's EV would be roughly 4 times sales. The read states the price assumes somewhat less growth than it supports, but it also calls the gap narrow and concludes that its upside does not support paying much more than today's price. That upside is likely time-limited by co-packaged optics, and it rests on a small supplier with only a foothold against much larger DSP rivals landing each generation on time. Weighing the whole section, the gap is too narrow to call below, and the price roughly matches the potential growth the read supports.

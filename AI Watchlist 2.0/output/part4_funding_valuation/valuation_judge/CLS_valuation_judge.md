@@ -1,0 +1,7 @@
+# CLS: Celestica Inc.
+
+Current growth: well below
+Current growth reason: At 23.1x trailing earnings, the bottom of its two-year range, and after a 37% fall since the September quarter, the price assumes growth slows sharply and much of the 2027 outlook is not met. The current growth read describes growth that is extreme and still speeding up, 82.5% in the September quarter with 2026 guidance of about $21B and a 2027 outlook of $40B on awarded programs. On those figures, today's enterprise value would be about 1.2x 2026 sales and about 0.6x 2027 sales. Customer concentration, programs that are not take-or-pay, slipping gross margin and reliance on receivables sales are real risks, but the price discounts far more than they justify, so the gap is wide.
+
+Potential growth: well below
+Potential growth reason: The price assumes growth fades, while the potential growth read sees sales roughly doubling again within a year if the $40B outlook is met, with further growth beyond 2027 from rack-scale and switch programs. The read places Celestica among the best positioned companies in its sub-sectors, with ten 1.6T switch programs, the AMD Helios work and an OpenAI rack program ramping in late 2027. At the trailing 6.8% net margin, $40B of sales would earn about $2.7B, roughly a tenth of today's market cap. Even a cut of several billion dollars from the outlook would leave sales far above what the price assumes, so the gap is wide.

@@ -1,0 +1,7 @@
+# PPL: PPL Corporation
+
+Current growth: below
+Current growth reason: At 19.2 times earnings and the bottom of its two-year EV/sales range, the price assumes PPL grows at no more than a steady utility pace and gives little credit to the last year's faster growth or the larger capital plan. The current growth read finds sales up 7.5% over the TTM and 11.5% in September, a raised $18.2 billion plan and an earnings growth target of 7% to 9% a year, supporting steady growth as investment enters rates. Part of the growth may be pass-through of higher power prices, and the build depends on borrowing, with free cash flow of −$2.09 billion and net debt above twice sales. With the share price flat while sales rose about 14% and earnings about 20%, the price assumes somewhat less growth than the read supports, a moderate gap.
+
+Potential growth: below
+Potential growth reason: At the lowest EV/sales of the last two years, the price gives little credit to the data center build. The potential growth read sees the regulated build lifting sales by roughly 10% to 20% by the end of the decade, with the Invitium joint venture adding well over $1 billion more if it signs hyperscaler contracts, so AI could raise sales by a quarter or more. The regulated build is the firmer part and the price undervalues it by a moderate margin, while Invitium is an option with no reported contract and revenue likely only around the end of the decade. The price therefore assumes somewhat less growth than the potential read supports, a moderate gap rather than a wide one.

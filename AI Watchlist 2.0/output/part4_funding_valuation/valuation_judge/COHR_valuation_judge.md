@@ -1,0 +1,7 @@
+# COHR: Coherent, Inc.
+
+Current growth: in line
+Current growth reason: At 6.6x trailing sales and 51.5x earnings, the price assumes rapid growth for several years, broadly matching management's target of more than 60% growth in fiscal 2027. The current growth read supports that pace: sales grew 49.9% in the September quarter after 33.7% in June, Datacenter and Communications rose 79% on AI transceivers, and an NVIDIA purchase commitment and an indium phosphide shortage back the target. At 60% growth, today's enterprise value would be about 4.6x fiscal 2027 sales. The price roughly matches that growth and the gap is narrow, though it leaves little allowance for negative free cash flow, rising net debt and one customer at 20% of sales.
+
+Potential growth: below
+Potential growth reason: The price appears to pay for management's targets through fiscal 2028 but little for growth after that. The potential growth read sees AI optics taking sales to about $16B a year by fiscal 2028, roughly double today, with a reported $20B customer agreement extending growth beyond 2028 and optics inside the rack as later upside. At $16B of sales, today's enterprise value would be about 3.3x sales, and the read calls Coherent very well positioned because it makes its own indium phosphide lasers. Because these are targets and reported deals that depend on outside funding and customers taking the output, the gap is moderate rather than wide.

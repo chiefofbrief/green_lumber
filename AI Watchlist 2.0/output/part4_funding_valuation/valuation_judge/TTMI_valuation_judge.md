@@ -1,0 +1,7 @@
+# TTMI: TTM Technologies, Inc.
+
+Current growth: well below
+Current growth reason: At 26.9x trailing earnings, the bottom of its two-year range, and after a 45% fall since the September quarter, the price assumes the AI surge fades sharply and margins slip back from their highs. The current growth read describes growth still speeding up: sales rose 59.9% in the September quarter, data center and networking more than doubled, 2027 guidance came in above expectations, and defense backlog reached a record of about $2B. On the September run rate, today's enterprise value would be about 1.7x sales. One large customer, short-term data center orders, an unknown acquired share of growth and thin free cash flow justify caution, but not a discount this large, so the gap is wide.
+
+Potential growth: well below
+Potential growth reason: The price assumes the AI surge fades, while the potential growth read sees AI boards plausibly doubling again over a few years and taking sales to $6B or more from $3.83B. TTM is well placed, with higher-priced N+M boards for AI servers, more than $1.3B of AI board capacity investment and plants that suit customers moving supply away from China. At $6B of sales and about a 7% net margin, today's market cap would be about 17x those earnings. The path depends on continued data center spending and on capacity arriving on time, and debt is rising, but even allowing for that the gap is wide.

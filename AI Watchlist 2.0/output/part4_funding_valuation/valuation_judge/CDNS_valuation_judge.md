@@ -1,0 +1,7 @@
+# CDNS: Cadence Design Systems, Inc.
+
+Current growth: in line
+Current growth reason: At 55.3 times trailing earnings, at the low end of its two-year range after a 15.7% fall since the quarter ended, the price assumes many years of double-digit growth easing from 22% back toward Cadence's older 11–19% range. The current growth read expects organic growth in the high teens to ease toward the mid-to-high teens as the Hexagon contribution and easy comparisons pass, backed by a record $8.2B of remaining obligations. That is close to what the price assumes, so the two roughly match. Any gap is narrow and runs toward the price assuming slightly less, and the read's risks of uneven hardware timing, concentrated design budgets and export limits justify only modest caution.
+
+Potential growth: below
+Potential growth reason: The price assumes growth settling back into Cadence's historical range, while the potential read sees AI chip design and priced design agents holding growth at 15–20% instead of the older low-to-mid teens. That would add roughly $1.5–3B of annual sales over several years on a $6.1B base, somewhat more than the price needs. The read calls a drastic increase unlikely given Cadence's existing share of design budgets, and competition from Synopsys and large customers' leverage limit the upside. So the price assumes somewhat less growth than the potential read supports, with a narrow gap.

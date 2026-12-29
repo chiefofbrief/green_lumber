@@ -1,0 +1,7 @@
+# AAOI: Applied Optoelectronics, Inc.
+
+Current growth: well below
+Current growth reason: At 3.5 times trailing sales and down 68% since September, the price assumes that the company's growth fades or fails to turn into profits per share. The current growth read supports far more: sales grew 77.2% over the trailing year and 127.5% in the latest quarter, backed by about $2.2 billion of minimum hyperscaler purchases and demand exceeding supply into mid-2027. Negative free cash flow of $875 million, likely further dilution, heavy customer concentration and a large CATV receivable explain part of the discount. They do not explain all of it, so the gap between a price assuming fading growth and sales still accelerating on signed contracts is wide.
+
+Potential growth: well below
+Potential growth reason: The price, an enterprise value of about $2.6 billion, assumes far less than a business heading to well over $1.5 billion of annual sales. The potential growth read judges that AI optics could lift sales two to three times as 1.6T shipments ramp over 2027 to 2029, helped by in-house laser chips in Texas and commitments exceeding three years of current sales. If that outcome arrives, the price would be less than twice those sales. The read's caveats about capital needs, dependence on a few hyperscalers and falling unit prices would narrow the gap per share through dilution, but the price still sits far below the read's central case.

@@ -1,0 +1,7 @@
+# TSEM: Tower Semiconductor Ltd.
+
+Current growth: in line
+Current growth reason: At 7.4 times trailing sales and 42.2 times earnings measured at above-normal margins, the price assumes rapid growth continues for several years, carrying sales part of the way toward the company's target. The read finds sales up 33.0% in the latest quarter, accelerating for five quarters, with silicon photonics capacity reserved through 2028 with prepayments, reported backlogs into 2029 and 300mm capacity set to triple by late 2027. It also notes that tool installations have been slowed by conflicts affecting Israel, free cash flow outside the prepayment quarter was negative, margin gains may rest on volatile wafer prices and the reservations are not valued. On balance the price roughly matches the growth the read supports, and the gap is narrow.
+
+Potential growth: below
+Potential growth reason: The price no longer assumes management's 2028 target of $3.6B in full, though that target is almost twice trailing sales and backed by tripled capacity and prepaid reservations. On that target today's EV would be about 3.8 times sales and the market cap about 18 times implied earnings, below the company's own P/E before the AI surge. Tower has not yet shown it can grow this fast for long, the Japan expansion depends on a subsidy and TSMC is entering silicon photonics, which explain part of the discount. The gap is moderate, with the price assuming somewhat less growth than the read supports.

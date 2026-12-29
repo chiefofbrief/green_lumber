@@ -1,0 +1,7 @@
+# ATEYY: Advantest Corporation
+
+Current growth: below
+Current growth reason: At 33.5 times peak-margin earnings, the bottom of its two-year P/E range after a 25% fall since September, the price assumes today's sales and margins hold while growth fades to a more moderate pace. The current growth read shows growth speeding up, to 78.4% in the September quarter after about 41% to 44% in the two before, on a base that had itself grown strongly, with strong free cash flow. The read cannot show how long the pace lasts, given no orders, backlog or guidance, possible acquisition revenue in the jump and a history of bursty tester buying, and margins at a ten-year high would make a pause hit earnings hard. The price assumes somewhat less growth than the read supports for the near term, a modest gap.
+
+Potential growth: in line
+Potential growth reason: The price counts on the potential arriving with margins near their peak. The potential growth read sees AI lifting sales by a further 30% to 60% over two to three years as accelerator and HBM volumes grow and test time per chip rises, while noting much of the increase has already happened. If margins held, that would put today's market value at roughly 21x to 26x those earnings, a moderate multiple for an equipment maker. The price roughly matches the growth the potential read supports, with risk on both sides depending on whether margins fall back or the AI test cycle runs longer.

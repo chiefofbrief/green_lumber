@@ -1,0 +1,7 @@
+# D: Dominion Energy, Inc.
+
+Current growth: in line
+Current growth reason: At 21.8 times earnings, near the top of its own range and a premium to a typical utility, the price assumes earnings keep growing faster than a typical utility's for years on data center load. The current growth read expects the 21.5% sales pace to slow because about half of it was pass-through costs, but finds durable support in about 54 GW of contracted capacity and a $64.7 billion investment plan. It also names real constraints: −$6.28 billion of free cash flow, limits on share issuance, a possible Virginia rate freeze and concentration in a few customers. With those risks set against strong committed load, the price roughly matches the growth the read supports, with no wide gap either way.
+
+Potential growth: in line
+Potential growth reason: The price already credits steady above-utility growth through a premium multiple. The potential growth read finds Dominion about as well placed as any utility and estimates that connecting even 10 GW would add roughly $5 billion to $7 billion of annual revenue by the end of the decade, 25% to 35% of today's sales. That is a steady build rather than a jump, and much of it reaches shareholders only partly because of pass-through costs, regulated returns and new debt and shares. The price roughly matches the growth the potential read supports, with no wide gap either way.

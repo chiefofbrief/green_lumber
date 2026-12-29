@@ -1,0 +1,7 @@
+# RMBS: Rambus Inc.
+
+Current growth: in line
+Current growth reason: At 11.9 times trailing sales, 38.5 times earnings and about 10.8 times the September quarter's annualized pace, the price assumes growth of about 20% a year continues for several years with margins near today's level. The read finds growth steady at a little over 20%, with all three revenue lines contributing, growth every year since 2021, reportedly raised guidance and a hyperscaler design win. Its risks, thin contracted demand, customer concentration and short-term supply constraints, belong to a business that has grown through them. The read supports the pace the price assumes but not a faster one, so the gap is narrow.
+
+Potential growth: in line
+Potential growth reason: The price's assumption of about 20% a year sits near the top of the read's potential range, which sees chip sales doubling and total sales reaching $1.2 to $1.4 billion over three to four years, or roughly 11% to 21% growth a year. On $1.3 billion of sales today's EV would be about 7.3 times sales, below its two-year range, so the price pays for most of the read's case. That leaves little room for slower royalty growth, a cut in memory output or the uncertainty of an extrapolation without a reported AI share, and margins are slightly above their usual range. The read describes the price as somewhat ahead but calls the gap narrow, and weighing the whole section it is too small to call above, so the price roughly matches the potential growth the read supports.

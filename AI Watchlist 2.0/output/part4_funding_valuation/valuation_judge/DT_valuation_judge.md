@@ -1,0 +1,7 @@
+# DT: Dynatrace, Inc.
+
+Current growth: in line
+Current growth reason: At 6.7 times trailing sales and about 25 times free cash flow, the price assumes that the steady high-teens growth of the last two years continues or fades slowly. The current growth read describes exactly that, with sales growing 16.2–19.6% in every quarter for two years and $3.49B of remaining obligations, about 1.6 times trailing sales, behind it. The price may assume slightly less, having stayed flat while sales grew a third, but flat obligations since March 2026, competition from generic LLMs and in-house tools, and the move into net debt after Arize justify that caution. The gap is narrow, so the price roughly matches the growth the read supports.
+
+Potential growth: below
+Potential growth reason: The price assumes steady or fading high-teens growth, while the potential read sees AI lifting growth back into the 20s and adding perhaps a third to a half of today's sales over the rest of the decade. That growth would come from agent observability, Arize's evaluation business and heavier usage by AI customers, more than the price needs. The read calls the gain substantial but not drastic, expects a clear effect only in fiscal 2028 and 2029, and names limits from clouds and model providers building their own controls. So the price assumes somewhat less growth than the potential read supports, with a moderate gap.

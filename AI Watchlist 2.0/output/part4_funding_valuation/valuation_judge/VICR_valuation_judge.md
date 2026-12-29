@@ -1,0 +1,7 @@
+# VICR: Vicor Corporation
+
+Current growth: in line
+Current growth reason: At 9.8x trailing sales and 33.2x earnings, both flattered by record margins and lumpy royalties, the price assumes strong growth continues but not that the new fabs multiply sales. The current growth read supports strong near-term growth, with a 12-month product backlog of $406M, up 166% and about 72% of trailing sales, and product sales up 47% in the September quarter. That growth is capped by today's plant until the new fabs open from mid-2027, backlog rose only 7% last quarter, and the September royalty level may not repeat. On the September run rate, enterprise value would be about 7x sales, a full price for capacity-limited growth but not out of line with the backlog, so the gap is narrow.
+
+Potential growth: well below
+Potential growth reason: The price does not assume the new fabs multiply sales, while the potential growth read sees close to fivefold capacity from mid-2027 lifting product sales to several times today's level, with hyperscaler and rival royalties adding more. In that case AI could add well over $1B a year over several years against $560.7M of sales now, and at $1.5B of sales today's enterprise value would be under 4x sales. Vicor's power-on-package and vertical power designs suit AI accelerators, and $506M of net cash can fund the build. The range is wide, given the size of the fab step, the 31% drop in Advanced Products sales in 2024 and reliance on patent outcomes, but even allowing for that the gap is wide.

@@ -1,0 +1,7 @@
+# NBIS: Nebius Group N.V.
+
+Current growth: well below
+Current growth reason: At 16.7 times trailing sales, the lowest in two years after a 60% fall since the quarter ended, the price assumes steep growth continues but that much of the $12–13B 2027 target is missed or reached only with far more debt and dilution. The current growth read supports far more, with $21.3B of remaining obligations at December 2025, a Meta agreement for about $12B from early 2027, Microsoft's agreement worth up to $17.4B and contracted power above 2 GW against about 170 MW active. On management's target, the enterprise value is about three times 2027 sales. The read's negative free cash flow, unfunded capex and customer concentration explain a discount, but the price still assumes far less growth than contracts already signed support, and the gap is wide.
+
+Potential growth: well below
+Potential growth reason: The price doubts the 2027 target, while the potential read sees annual sales in the tens of billions as plausible within a few years if the buildout is funded and delivered, with managed inference and agent tools adding a higher-margin layer. It treats the next step-up as scheduled rather than speculative, since the Meta capacity starts in early 2027. The read's own conditions, continued access to capital, power and GPUs, are exactly what the price doubts, and growth may come in steps. If funding holds, the price assumes far less growth than the potential read supports, and the gap is wide.

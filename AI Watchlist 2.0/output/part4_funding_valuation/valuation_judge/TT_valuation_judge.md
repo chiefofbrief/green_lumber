@@ -1,0 +1,7 @@
+# TT: Trane Technologies plc
+
+Current growth: below
+Current growth reason: At 3.9x trailing sales and 27.7x earnings, the bottom of both two-year ranges, the price assumes growth settles back toward the 5% to 13% of recent years with little lasting lift from data centers. The current growth read supports faster growth for the next year or so: quarterly growth rose from 5.5% to 17.7% through 2026, Americas equipment grew 27%, and a reported $12.5B backlog, up more than 70%, mostly ships within about a year. Part of the acceleration was acquired and ends after February 2027, gross margin has slipped so earnings grew only about 7.5%, and the read expects growth to return toward recent rates once the surge fades. The price assumes somewhat less growth than the read supports, and the gap is narrow.
+
+Potential growth: below
+Potential growth reason: The price assumes a return toward recent growth rates, while the potential growth read sees data center cooling and service adding $3B to $6B of annual sales over three to four years, lifting growth into the low to mid teens for several years. Trane can sell a full thermal system, from chillers to LiquidStack coolant distribution and Stellar's modular cooling, with a large service network behind it. At $30B to $33B of sales and today's net margin, today's market cap would be about 19x to 21x earnings. Most of sales remain ordinary HVAC and specialists compete in liquid cooling, so the change is not drastic and the gap is moderate.

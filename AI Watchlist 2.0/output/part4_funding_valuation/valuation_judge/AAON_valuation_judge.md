@@ -1,0 +1,7 @@
+# AAON: AAON, Inc.
+
+Current growth: in line
+Current growth reason: At 3.3x trailing sales and 35.9x earnings, near their two-year lows, the price assumes growth slows sharply toward an ordinary equipment maker's pace as the current backlog ships. The current growth read supports strong growth for now, with sales up 71.5% over the trailing year and a $1.85B backlog equal to about 82% of trailing sales, but also a slowdown ahead. Backlog is only 1.4% above December 2025, BASX orders barely lead shipments, and part of AAON-branded growth is a rebound that will not repeat, so growth should slow sharply in 2027 unless orders pick up. The price already assumes that slowdown and roughly matches the growth the read supports, with a narrow gap and some upside if margins recover.
+
+Potential growth: below
+Potential growth reason: The price assumes AAON settles into moderate growth, while the potential growth read sees data center cooling growing 25% to 40% a year for two to three years and adding $1B to $2B, or 45% to 90% of today's sales. BASX has an established position, with CDUs for racks above 100 kW, named hyperscaler customers and new capacity in Memphis. At $3.3B to $4.3B of sales and today's net margin, today's market cap would be about 19x to 24x earnings. Because the path needs new orders to return, a few customers to keep buying and AAON to fix its ramp-ups, the gap is moderate rather than wide.

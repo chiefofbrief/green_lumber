@@ -1,0 +1,7 @@
+# SMCI: Super Micro Computer, Inc.
+
+Current growth: well below
+Current growth reason: At 0.4 times sales and 4.8 times earnings, the lowest of the last two years, the price assumes today's sales and earnings will not last, with large deployments ending or losing margin and the cash drain and dilution continuing. The current growth read supports much more, with fiscal 2027 guidance of $72 billion to $82 billion, 33% to 52% above trailing sales, remaining performance obligations more than doubled and $33.3 billion of purchase commitments. Its risks are real, including one customer at 44.0% of the latest quarter, free cash flow of −$6.50 billion and a 13.0% rise in shares. They do not justify a price that assumes decline, especially as guided sales would put the enterprise value at about 0.3x sales, so the gap is wide.
+
+Potential growth: well below
+Potential growth reason: The price allows for the downside and almost nothing for the upside. The potential growth read sees AI having already changed the size of the company, with guidance adding a further $20 billion to $30 billion of annual sales and more possible from complete data center offerings and each new accelerator generation. It also says the range of outcomes is wide both ways, given the risk of one lost deployment, funding strain, a dominant supplier and past accounting and governance problems. Those risks widen the uncertainty, but the price still assumes far less growth than the read supports.

@@ -1,0 +1,7 @@
+# FSLY: Fastly, Inc.
+
+Current growth: above
+Current growth reason: At 4.6 times trailing sales, well above its 2025 range of 1.8–2.6x and with margins flattered by a gross margin far above its ten-year range, the price assumes growth of high teens to about 20% holds for several years and the higher margins last. The current growth read supports about 20% today but gives reasons it may not hold: remaining obligations slipped from $353.8M to $333.5M, the ten largest customers supply 39% of revenue and nearly three-quarters of the increase, and the same concentration cut growth to 2% in 2024. Dilution of 8% a year also means sales per share grow only about 11%. So the price assumes somewhat more growth than the read supports, with a moderate rather than wide gap.
+
+Potential growth: in line
+Potential growth reason: The price reflects growth much as management's 2029 target of $1.1–1.3B implies, and the potential read takes that same target as its measure, adding 55% to 80% of today's sales with a substantial part possibly from AI traffic and agent security. That is roughly the path the price already reflects, so the gap is narrow. Upside beyond the target would need agents to become the bulk of web traffic with Fastly keeping its share, which the read limits by naming Cloudflare's broader platform, compute that never became large and fragile customer concentration. The price roughly matches the growth the potential read supports.

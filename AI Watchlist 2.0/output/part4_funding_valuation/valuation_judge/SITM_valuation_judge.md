@@ -1,0 +1,7 @@
+# SITM: SiTime Corporation
+
+Current growth: in line
+Current growth reason: At 22.4 times trailing sales, or roughly 13 times the September quarter's annualized pace including Renesas, the price assumes very fast growth continues for several years beyond what the acquisition adds. The read finds organic sales up about 154% in the latest quarter, accelerating for four quarters, with demand appearing to exceed supply, Renesas adding to growth for three more quarters and a reportedly raised fourth-quarter outlook. It also expects a slowdown as comparisons harden in 2027, with wafer shortages, undisclosed commitments and a 49.2% fall in 2023 limiting how far that can be counted on. The price roughly matches the growth the read supports for the next year while leaving little room for that slowdown, so the gap is narrow.
+
+Potential growth: above
+Potential growth reason: The price assumes about as much growth as the top of the read's potential range, and so more than its middle. The read sees total sales of $1.5B to $2B within a few years on an already dominant share of AI data center and optical module timing, at which today's EV would still be about 7.7 to 10 times sales, a full multiple for a chip maker. With share already high, further gains must come from more networking and content per link, supply may set the pace through 2027, the Renesas integration is SiTime's largest yet and free cash flow is thin. The gap is moderate, with the price assuming somewhat more growth than the read supports.

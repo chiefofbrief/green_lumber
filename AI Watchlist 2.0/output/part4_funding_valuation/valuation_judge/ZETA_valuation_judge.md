@@ -1,0 +1,7 @@
+# ZETA: Zeta Global Holdings Corp.
+
+Current growth: above
+Current growth reason: At 5.6 times trailing sales and about 37 times free cash flow, double its multiple of mid-2026, the price assumes Zeta keeps growing fast for several years after the acquired boost fades, with margins rising from today's thin profit. The current growth read shows reported growth of 43–50%, but about a third of it acquired, with organic growth near 30% and reported growth expected to drop toward that rate from early 2027. Management targets 23% annual growth through 2028, and share count growth of 8.6–19.0% a year means growth per share lags sales growth. The price leans on the reported pace more than the slower organic one, so it assumes somewhat more growth than the read supports, with a moderate gap.
+
+Potential growth: in line
+Potential growth reason: The price assumes fast growth for several years, and the potential read's central case is organic growth near 25–30% for several more years, roughly doubling sales by the end of the decade and adding $1.5B or more, plus about $170M from Tealium. A multiple of 5.6 times sales is consistent with that path being met. It leaves little room for the weaker outcomes the read names, privacy limits on bought data, AI campaign tools from Google and Meta or a slowdown once acquired growth fades. It also assumes less than the read's drastic outcome of agents taking spend from agencies, for which there is no evidence yet, so the price roughly matches the growth the potential read supports.

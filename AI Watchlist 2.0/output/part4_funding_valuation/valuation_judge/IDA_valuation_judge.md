@@ -1,0 +1,7 @@
+# IDA: IDACORP, Inc.
+
+Current growth: in line
+Current growth reason: At 21.8 times earnings and 6.4 times sales, high against its own history and at the upper end for a utility, the price assumes earnings keep growing steadily well above recent low single-digit sales growth as heavy capex enters rates. The current growth read shows weak sales, slowing to −0.7% in 2025 and recovering to 4.4% on one strong seasonal quarter, but also capex of 81% of sales and a large 2026 to 2030 plan that should lift earnings with a lag if regulators approve recovery. Negative free cash flow and a 6.5% rise in the share count dilute that growth. The price roughly matches the growth the read supports, with a narrow gap toward assuming slightly more because the sales acceleration is not yet established.
+
+Potential growth: in line
+Potential growth reason: The price, with EV/sales up from 4.7x to 6.4x on nearly flat sales, appears to already reflect some of the Brisbie data center growth. The potential growth read sees Brisbie adding roughly $100 million to $300 million a year, about 5% to 15% of today's sales, mostly in 2027 and 2028. A larger case toward a quarter of revenue rests on customers the sources do not show and would need still more debt and equity. The price roughly matches the growth the read supports for the customer it can name, with only a narrow and uncertain gap against the larger case.

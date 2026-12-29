@@ -1,0 +1,7 @@
+# GEV: GE Vernova Inc.
+
+Current growth: in line
+Current growth reason: At 4.6x trailing sales and about 55x earnings once two one-off quarters are adjusted, the price assumes strong growth for many years at margins at or above today's elevated level. The current growth read gives unusually firm support: remaining performance obligations of $196.7B are about 4.5 times trailing sales, about $49B is due within a year, gas turbine orders run near three times deliveries, and capacity is reported mostly sold out through 2030. The limits are on pace rather than demand, since output sets growth, Prolec stops adding in early 2027, and new capacity could end the pricing that lifted gross margin. The backlog largely supports the years of growth the price assumes, so the price roughly matches it and the gap is narrow.
+
+Potential growth: above
+Potential growth reason: The price assumes strong growth for many years at elevated margins. The potential growth read supports less: sales of $60B to $70B by around 2029, with AI-driven demand adding about $5B to $13B, or 12% to 30% of today's sales, a large dollar addition but not a drastic change for a business limited by output. Even at $70B of sales and a 10% net margin, today's market cap would be about 31x those 2029 earnings, a full multiple for an equipment maker, so the price already pays for the top of the read's range. Nuclear and small reactors are a longer-term route the read cannot measure, and the price assumes somewhat more growth than the read supports by a moderate gap.

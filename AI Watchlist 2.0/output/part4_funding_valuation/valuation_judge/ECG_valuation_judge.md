@@ -1,0 +1,7 @@
+# ECG: Everus Construction Group, Inc.
+
+Current growth: well below
+Current growth reason: At 1.1 times sales and 16.4 times earnings, near the low end of its trading history and 45% below its peak, the price assumes today's rapid growth fades well short of what the backlog implies and that margins may slip. The current growth read supports far more, with backlog up 86% in a year and about 61% organically, $4.43 billion due within twelve months, about 95% of trailing sales before short-cycle work, raised guidance and one analyst modeling 2027 revenue about 24% above trailing sales. Customer concentration, short contracts, a past sales swing, rising debt and margins above their usual range explain part of the caution. Those risks narrow the gap but do not close it given how much work is contracted, so the gap is wide.
+
+Potential growth: well below
+Potential growth reason: The price assumes growth fades, while the potential growth read sees E&M plausibly doubling again over several years, taking total sales toward $7 billion to $9 billion with liquid cooling scope and utility connection work adding to it. At that level today's enterprise value would be near 0.6x to 0.75x sales, at or below the lowest of the last two years. The read sets the ceiling by capacity and concentration, since Everus is a regional contractor that must add crews and reach new areas, and a pause by one or two hyperscalers would cut the gain quickly. If the read's outcome comes through, the price assumes far less growth than it supports.

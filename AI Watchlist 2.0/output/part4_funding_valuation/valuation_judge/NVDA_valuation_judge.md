@@ -1,0 +1,7 @@
+# NVDA: NVIDIA Corporation
+
+Current growth: well below
+Current growth reason: At 9.3 times trailing sales, 15.1 times earnings and about 7.3 times the October quarter's annualized pace, the price assumes growth fades quickly from its current doubling, with sales levelling off not far above today's pace. The read finds sales up 103.2% in the latest quarter and sees growth continuing, backed by $390 billion of supply and capacity commitments with $203 billion in fiscal 2028, demand outpacing supply, Rubin shipping and customer advances more than tripled. Its risks, including reliance on a few buyers, NVIDIA's role in funding demand and the leadership change, are real but do not point to an early stop. Allowing that some earnings may come from gains, a P/E near 13 times the annualized quarter still leaves a wide gap, with the price assuming far less growth than the read supports.
+
+Potential growth: well below
+Potential growth reason: The price pays little for the read's potential case. The read calls NVIDIA the best positioned company in AI hardware and sees sales plausibly reaching $500 to $700 billion a year within two to three years, at which today's EV would be about 4.8 to 6.7 times sales. Its limits, including customers' ability to keep funding purchases, NVIDIA's financing role, exclusion from China, power constraints, custom ASICs and the leadership change, explain some caution. They narrow the gap rather than close it, so the price assumes far less growth than the read supports.

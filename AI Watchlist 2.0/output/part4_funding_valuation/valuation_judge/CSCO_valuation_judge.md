@@ -1,0 +1,7 @@
+# CSCO: Cisco Systems, Inc.
+
+Current growth: above
+Current growth reason: At 34.9 times earnings, the top of its two-year range and after a 24% rise since the quarter ended, the price assumes the acceleration to 24.4% growth lasts well beyond fiscal 2027. The current growth read supports one or two strong years, with the $9 billion hyperscaler AI target adding around 8 points of growth and networking up 43% in the latest quarter. The rest of the company grew only 1% to 8%, remaining performance obligations slipped, gross margin fell and memory shortages could limit deliveries. The gap is moderate: the price assumes strong growth lasts longer than the read supports.
+
+Potential growth: above
+Potential growth reason: The price, well above the multiples Cisco carried when growing high single digits, needs growth closer to drastic over the long run. The potential growth read sees AI networking reaching the mid-teens of billions, about a fifth of sales, which on a $67 billion base is strong rather than drastic growth, and expects agent security and observability to move total sales by only a few percent. It also names hyperscalers building their own equipment and competition from Arista and Nvidia as limits. The gap is moderate to wide, and I place it at somewhat more growth than the read supports rather than far more, since a 35 times multiple for a company with a strong AI networking position is a premium rather than an extreme.

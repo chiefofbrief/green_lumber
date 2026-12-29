@@ -1,0 +1,7 @@
+# META: Meta Platforms, Inc.
+
+Current growth: in line
+Current growth reason: At 7.8x trailing sales and about 22x earnings adjusted for a one-off settlement charge, though about 65x free cash flow, the price assumes advertising growth stays in the 20s for a year or two and then slows. The current growth read supports that pace: sales grew 26.1% in the latest quarter and 27.5% over the trailing year, with AI in ranking and ad tools lifting revenue per person 22.5%. It expects growth in the 20s rather than a further speed-up, and gives reasons the price should not go higher, including short-term ad buying, free cash flow falling and turning negative, a move to net debt and commitments nearly twice trailing sales. The price sits about where that growth puts it, and the gap is narrow.
+
+Potential growth: in line
+Potential growth reason: The price assumes growth in the 20s for two years and slower afterwards. The potential growth read infers AI could add $50 billion to $100 billion of annual advertising sales over three to five years, raising total sales by a third or more, mostly by earning more from the same 3.6 billion daily users, which is consistent with what the price assumes. Newer sources such as Muse, agentic commerce, WhatsApp business agents and AI glasses could add more, but none has reported sales, each faces obstacles, and Meta's record outside advertising is weak. Until those show sales, the price roughly matches the growth the read supports and the gap is narrow.

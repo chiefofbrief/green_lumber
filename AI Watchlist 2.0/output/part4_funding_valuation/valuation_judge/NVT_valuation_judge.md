@@ -1,0 +1,7 @@
+# NVT: nVent Electric plc
+
+Current growth: in line
+Current growth reason: At 3.9 times sales and 28.9 times earnings, near the low end of its two-year range, the price assumes growth slows a good deal from the trailing 48% toward a more ordinary industrial rate. The current growth read supports somewhat more, with an almost entirely organic 44% latest quarter, the Maverick purchase lifting reported sales, a raised 2026 outlook and new plants opening in 2027. It also gives reasons to expect slowing, since remaining obligations cover only about half a year of sales and rose just 11%, sequential growth was only about 3%, margins slipped and one customer reached about 11% of sales. The read shows neither a sharp slowdown nor a secure current pace, so the gap is narrow.
+
+Potential growth: below
+Potential growth reason: The price assumes growth slowing toward an ordinary industrial rate, while the potential growth read sees AI data center demand for liquid cooling, racks and power distribution lifting sales by half or more over a few years, to roughly $8 billion. At that level, today's enterprise value plus about $1.75 billion for Maverick would be near 2.8x sales, below the low end of the last two years. The read limits the upside: backlog covers only half a year, customer concentration is rising, about a quarter of the business depends on general construction, and there is no described 800 V DC product. The gap is moderate, with the price assuming somewhat less growth than the read supports.

@@ -1,0 +1,7 @@
+# GLW: Corning Inc
+
+Current growth: in line
+Current growth reason: At 5.6x trailing sales and 43.0x earnings, the price assumes growth of around 20% continues, carried by optical products. The current growth read supports that pace for the next year or two: sales grew 18.8% over the trailing year and 16% to 21% in each of eight quarters, Optical Communications grew 44% in the September quarter on AI, and contract liabilities, a $1.0B deposit, the AT&T deal and higher capex back the near term. The price roughly matches this growth and the gap is narrow. Its risk is that it relies on the pace lasting longer than the read can show, with two customers at 28% of sales and a history of sharp optical downturns.
+
+Potential growth: above
+Potential growth reason: The price assumes growth of around 20% a year for many years, which would roughly double sales over four years. The potential growth read supports less than that: optical growth of 30% to 40% a year adding $6B to $10B over several years, or 35% to 55% on today's total, with fiber inside the rack unlikely to matter before 2028. Even at the read's upper end of $28B, today's enterprise value would be about 3.5x sales, still above the 2x to 3x the company has usually traded at. The read calls this in line at its upper end, but since the price matches only the top of the range and still carries a premium there, it assumes somewhat more growth than the read supports, and the gap is modest.

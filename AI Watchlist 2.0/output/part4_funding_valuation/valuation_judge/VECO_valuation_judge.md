@@ -1,0 +1,7 @@
+# VECO: Veeco Instruments Inc.
+
+Current growth: below
+Current growth reason: At 2.8 times trailing sales, back at its 2025 multiple and measured at below-normal margins, the price assumes modest growth in line with Veeco's steady record. The read finds sales up 16.5% and 26.2% in the last two quarters, led by AI-linked laser and hard drive head tools, with backlog at about 84% of 2025 sales, long-dated contract obligations up more than tenfold, purchase commitments nearly tripled and management expecting faster growth in 2027. Trailing growth is only 6.6%, orders can be cancelled, one customer is large, the growth lines are small and volatile and gross margin has fallen. Even so, the price gives little credit to an order book that has grown this fast, so the gap is moderate and the price assumes somewhat less growth than the read supports.
+
+Potential growth: below
+Potential growth reason: The price assumes modest growth, while the read sees AI lifting sales by 30% to 60% over two to three years toward $1B or more, at which today's EV would be about 2 times sales. That rests on several AI niches at once, including HBM annealing, EUV mask blank deposition, advanced packaging and indium phosphide laser tools. Each is a niche within larger budgets, several are still in evaluation, demand is cyclical and the pending Axcelis merger could change the company's scale and tie its price to Axcelis. Allowing for these, the gap is moderate, with the price assuming somewhat less growth than the read supports.

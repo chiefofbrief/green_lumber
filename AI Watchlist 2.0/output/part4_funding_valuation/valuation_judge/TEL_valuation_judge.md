@@ -1,0 +1,7 @@
+# TEL: TE Connectivity plc
+
+Current growth: below
+Current growth reason: At 3.4 times trailing sales and 19.9 times steady trailing earnings, the price assumes growth settles at a steady, moderate rate as the fiscal 2026 burst fades. The read finds 15.2% growth in fiscal 2026, the fastest in five years, backlog up 36% to about 42% of annual sales and CEO guidance for about 12% organic growth in fiscal 2027, with capex rising to meet demand. Quarterly growth is easing, the fast-growing AI business is only about 16% of sales and already slowing, most sales go into cyclical markets and gross margin is at a ten-year high. Even so, a P/E under 20 after a year of falling price sets a modest value on guided 12% organic growth, so the price assumes somewhat less growth than the read supports, by a narrow to moderate gap.
+
+Potential growth: in line
+Potential growth reason: The price assumes steady, moderate growth, and the read sees AI adding meaningfully but not drastically. Digital data networks could grow from about $3.2B to $6B to $8B within three to four years, lifting company sales by 15% to 25% over that period and adding several points a year to growth, with TE well placed in copper, power and thermal content inside AI racks. It is weaker in optics, and a faster move to optics inside the rack is the main threat, so AI would remain a minority of a large, diversified company. A price for steady, moderate growth fits that picture, so the gap is narrow.

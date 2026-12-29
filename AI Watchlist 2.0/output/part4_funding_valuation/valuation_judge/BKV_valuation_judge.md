@@ -1,0 +1,7 @@
+# BKV: BKV Corporation
+
+Current growth: below
+Current growth reason: At about 1.7 times the filing's sales run rate, low for its own history and for a gas producer with power assets, and after a fall of about half in three months, the price assumes today's growth fades or reverses. The current growth read supports sales holding up or growing into 2027, with September quarter sales up 37%, production up 24% and the Barnett purchase adding output. It also stresses that much of this support is temporary, since acquisitions and the consolidation boost drop out of the comparison and gas revenue moves with prices, and funding is stretched. The price therefore assumes somewhat less growth than the read supports, a moderate rather than wide gap.
+
+Potential growth: well below
+Potential growth reason: The price gives the power plan almost no value. The potential growth read sees BKV building firm gas power for AI data centers in Texas, with about 1,230 MW of equipment on order, a hyperscaler reimbursing up to $374.1 million and talks with a frontier AI lab, which could add about $0.6 billion to $1.1 billion a year, 40% to 75% of today's sales. That rests on contracts not yet signed, sales unlikely before late 2028 or 2029 and funding still to be raised, though the reimbursement limits part of the risk. The price assumes far less growth than the potential read supports, a wide gap whose width depends on a power purchase agreement being signed.

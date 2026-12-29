@@ -1,0 +1,7 @@
+# SPXC: SPX Technologies, Inc.
+
+Current growth: below
+Current growth reason: At 26.5 times earnings, below every quarter-end of the last two years, the price assumes growth slows from about 20% toward an ordinary industrial pace as acquisitions pass their anniversaries. The current growth read supports more, with HVAC backlog up 69% organically to about 60% of the segment's sales, 83% of it due within a year, data center down payments scheduled for 2026 and 2027, and recent acquisitions barely contributing yet. It also gives reasons for some slowing, since acquired growth will fade, Detection and Measurement shrank 7.7%, margins slipped and debt-funded deals cannot easily be repeated. The gap is moderate, with the price assuming somewhat less growth than the read supports.
+
+Potential growth: below
+Potential growth reason: The price assumes growth fading toward an ordinary pace and allows little for data center cooling. The potential growth read sees that business adding several hundred million to around a billion dollars of annual sales over a few years, against $2.60 billion today, and notes heat rejection is needed whether racks are cooled by air or liquid. Its limits are real: SPX has no position in chip-level liquid cooling, execution strain shows in margins, and the larger step-up depends on new plants in 2027. The gap is moderate, widening only if the upper end of the read's range is reached.

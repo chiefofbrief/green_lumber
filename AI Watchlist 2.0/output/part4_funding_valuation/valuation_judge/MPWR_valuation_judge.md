@@ -1,0 +1,7 @@
+# MPWR: Monolithic Power Systems, Inc.
+
+Current growth: above
+Current growth reason: At 18.7 times trailing sales, 79.3 times earnings and about 14.6 times the September quarter's annualized pace, the price assumes the recent acceleration continues for several years with AI power content compounding beyond 2026. The read supports fast growth into 2027, with trailing sales up 40.5%, the latest quarter up 63.1%, Enterprise Data up 164.6% and purchase commitments rising sharply, on a sound business with a stable 55% margin. It gives no target for 2027, expects harder comparisons after this year, and notes cancellable orders through a few channels and an Enterprise Data decline as recently as 2025. The price needs growth to last beyond what the read can see, so it assumes somewhat more than the read supports, by a moderate gap.
+
+Potential growth: in line
+Potential growth reason: The price pays for most of the read's potential case. The read sees AI-related power sales plausibly reaching $3 to $4 billion within a few years, roughly doubling the company, at which today's EV would be about 9 times sales, below anything in its two-year range. Each accelerator platform must be won against larger rivals, and a lost platform would reverse the gain as in 2025, so the price leaves little room for setbacks. It does not assume more than the read describes, so the gap is narrow and the price roughly matches the potential growth the read supports.

@@ -1,0 +1,7 @@
+# SKHY: SK hynix Inc.
+
+Current growth: well below
+Current growth reason: At 4.1 times trailing sales and 6.2 times earnings, or nearer 9 times after adjusting the suspect June quarter, the price assumes memory prices and margins are near their peak and will fall back soon. The read finds sales up 327.9% in the latest quarter with growth accelerating every quarter, projected DRAM shipment gains, an HBM4 ramp and demand exceeding supply, so holding the September level alone would put sales about 55% above the trailing year. Most of the rise is price rather than volume, quarter-on-quarter growth is easing and 2023 showed how fast margins can collapse, which gives the price some support. With no near-term sign of a fall in the read, the gap for the coming year is wide, with the price assuming far less growth than the read supports.
+
+Potential growth: well below
+Potential growth reason: A price of roughly 6 to 9 times peak-margin earnings treats the read's outlook as unlikely to last. The read calls SK hynix the best placed memory maker for AI, as the leading HBM maker and a primary Nvidia supplier, and sees annual sales above 400T won and possibly toward 500T won, against 269.34T over the trailing year, with management reportedly expecting the upturn to last through 2030. Its own cautions, heavy dependence on memory prices, the 2023 precedent and new supply from Samsung, Micron and Chinese makers, explain part of the discount. The gap remains wide, though it rests on a memory cycle that has turned sharply before.

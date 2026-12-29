@@ -1,0 +1,7 @@
+# WDC: Western Digital Corporation
+
+Current growth: above
+Current growth reason: At 9.2 times sales, with gross margins far above their past range and a P/E inflated by apparent one-off gains, the price assumes today's pricing and margins largely hold and growth continues for several years. The current growth read supports strong growth for now, with sales up 55.5% in the latest quarter, long-term agreements reported into 2029, lengthening lead times and higher margin guidance. It supports less durability, because price supplied over half of Cloud growth, the agreements' price terms are not shown, remaining obligations are not material, and the business is cyclical with rising Toshiba supply and two customers at 27% of sales. The gap is moderate in the near term and wider beyond, leaving the price somewhat ahead of the growth the read supports.
+
+Potential growth: well above
+Potential growth reason: The price assumes that a cyclical hard-drive maker's elevated sales and margins become a lasting base for continued growth. The potential growth read sees AI adding several billion dollars of annual sales within a few years, perhaps a third or more on today's base, but not a multiple, since three makers add supply steadily and much current growth is pricing that could reverse. Even a third more sales would leave the enterprise value at about 6.9x sales, more than double the 1.9x to 2.6x of 2025. The gap is wide, with the price assuming far more growth than the read supports.

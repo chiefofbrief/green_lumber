@@ -1,0 +1,7 @@
+# UCTT: Ultra Clean Holdings, Inc.
+
+Current growth: well below
+Current growth reason: At 0.9 times trailing sales, the same multiple as in December 2024 when sales were flat, the price assumes the current surge is a cyclical peak and that sales will level off or fall back. The read finds sales up 48.8% in the latest quarter, about 50% across three quarters, strong guidance for the December quarter, management expecting historically elevated AI-driven demand and capacity being built to $4B by early 2027. No material backlog, two customers at 61% of sales without commitments, a 26.9% fall in 2023 and negative free cash flow give real grounds for doubt. Even so, the price gives almost no credit to growth already reported and guided, so the gap is wide.
+
+Potential growth: well below
+Potential growth reason: The price assumes the growth fades now, while the read sees sales reaching $3.5B to $4B within a year or two if equipment spending rises toward $200B, 45% to 65% above trailing sales. On those sales today's EV would be about 0.6 times sales. The read is clear that the gain would be cyclical, that Ultra Clean has no AI products of its own, that margins are thin under customer price pressure and that a pause in fab investment would hit sales at once. These justify a low multiple but not one that assumes the growth is already over, so the gap is wide, though narrowed by how little of the gain the company keeps as profit.

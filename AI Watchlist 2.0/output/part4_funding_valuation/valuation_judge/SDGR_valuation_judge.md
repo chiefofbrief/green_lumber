@@ -1,0 +1,7 @@
+# SDGR: Schrödinger, Inc.
+
+Current growth: above
+Current growth reason: At 5.8 times trailing sales for a loss-making business, the price assumes growth recovers from the trailing 5% to double-digit rates led by hosted software and new AI products, and that losses narrow. The current growth read supports less for now: trailing sales grew only 4.8%, the September quarter's 18.7% came entirely from lumpy drug discovery revenue with two customers at 35%, and remaining obligations fell 22%. Software signals are better, with annual contract value up 17% and hosted revenue up 49% as customers move to contracts recognized over time. The price assumes somewhat more growth than the read supports, by a moderate margin, paying for a recovery that reported sales and contracted revenue do not yet show.
+
+Potential growth: in line
+Potential growth reason: The price assumes a return to double-digit growth, and the potential read's favourable case sees AI adding 25% to 50% or more to sales over several years through Bunsen and hosted machine-learning tools, with a single AI-designed drug's milestones possibly worth more than a year's software sales. The price roughly matches that favourable case rather than a cautious one, so it leans toward assuming more, but the gap is narrow. The read calls the outcome far from assured and names AI-native rivals and open structure models as threats, while $262M of net cash gives time for the upside to show. Weighing both, the price roughly matches the growth the potential read supports.

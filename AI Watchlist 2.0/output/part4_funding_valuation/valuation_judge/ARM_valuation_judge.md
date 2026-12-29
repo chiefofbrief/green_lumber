@@ -1,0 +1,7 @@
+# ARM: Arm Holdings plc American Depositary Shares
+
+Current growth: well above
+Current growth reason: At 36.1 times sales and 213.9 times thin earnings, very high even for a licensing business with gross margins above 90%, the price assumes growth of about 25% continues for many years, the AGI CPU adds to it and earnings eventually catch up. The current growth read shows steady, self-funded growth of 21% to 27% a year, not acceleration, with only about $580 million of performance obligations due within 12 months and the AGI CPU figure a management estimate rather than a commitment. Growth is also narrow, with Japan providing 58% of the fiscal 2026 increase, the top five customers 57% of revenue and Qualcomm in litigation. The price assumes far more growth than the read supports, a wide gap.
+
+Potential growth: above
+Potential growth reason: The price counts on the full potential and more. The potential growth read sees AI plausibly doubling Arm's sales over several years through AGI CPU sales and data center royalties, but doubled sales of about $11 billion would still leave today's EV at about 18 times them, high for revenue that would carry chip-like rather than licensing margins. The read places much of the gain beyond the next one to two years and warns of licensee pushback and workloads shifting to accelerators. The price assumes somewhat more growth than the potential read supports, a gap narrower than against current growth.

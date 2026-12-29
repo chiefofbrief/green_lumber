@@ -1,0 +1,7 @@
+# BE: Bloom Energy Corporation
+
+Current growth: well above
+Current growth reason: At 16.6 times sales and 122.2 times earnings, the price assumes that sales multiply several times over the next few years as the reported backlog converts. The current growth read supports another year of very fast growth, with sales up 110.6%, 2026 guidance implying a December quarter 75% to 100% higher, deposits up sharply and the Fremont plant doubling to 2 GW. It does not secure the years after, since firm performance obligations are only about 17% of trailing sales, the backlog above $20 billion comes from news, SpaceX's 4.3 GW is nonbinding and two customers supplied 69% of the latest quarter. The read's firm evidence covers about a year while the price needs several, so the gap is wide.
+
+Potential growth: in line
+Potential growth reason: The price already pays for sales several times today's, which is the outcome the potential growth read sees as plausible if 2 GW and later up to 5 GW of factory capacity is filled on gigawatt-scale deals with NTT, Google, Oracle and AEP. The read calls this a drastic increase and warns that the range of outcomes is wide. It names risks the price leaves little room for: Bloom's speed advantage could narrow as turbine supply recovers, fuel cells cost more per kilowatt, and gas connections, permits and financing pace delivery. The gap is narrow, but the risk runs downward because the price sits near the top of the read's range.

@@ -1,0 +1,7 @@
+# KLIC: Kulicke and Soffa Industries, Inc.
+
+Current growth: well below
+Current growth reason: At 2.1 times trailing sales, 16.4 times earnings and about 1.5 times the annualized latest quarter, the price assumes the current wave fades and sales fall back well below today's rate. The read finds sales up 80.9% in fiscal 2026 and 131.1% in the latest quarter, bookings at 1.4 times sales and twelve-month backlog nearly tripled, so fiscal 2027 sales would be about 39% higher even if quarterly sales only held flat. Short, sharp demand waves, cancellable orders and China-based customer concentration justify a low multiple, but not one that already assumes the reversal has begun. The gap is wide, with the price assuming far less growth than the read supports.
+
+Potential growth: well below
+Potential growth reason: The price treats sales around today's level as unlikely to last, with EV at about 1.4 times a $1.75 billion midpoint. The read judges AI could plausibly help sustain sales around $1.5 to $2 billion, two to three times the fiscal 2025 trough, as packaging capacity expands and thermo-compression bonding gains share. That outcome is uncertain, resting on indirect ball bonder demand that could reverse, on Advanced Solutions growing several-fold with meaningful TCB sales only from 2027 and 2028, and on the threat of hybrid bonding. Even weighting those risks, the price allows little for the outcome the read calls plausible, so the gap is wide, though less certain than against current growth.

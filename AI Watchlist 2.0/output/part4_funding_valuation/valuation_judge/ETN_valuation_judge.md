@@ -1,0 +1,7 @@
+# ETN: Eaton Corporation plc
+
+Current growth: below
+Current growth reason: At 4.7 times sales, near the bottom of its two-year range and after a 21.8% fall since the quarter ended, the price assumes growth slows from about 20% back toward the 6% to 12% of the last five years. The current growth read supports more, with firm backlog of $26.2 billion, about 82% of trailing sales, organic backlog up 33% and 77% in the two Electrical segments, and organic orders running above today's organic growth of nearly 20%. Its caveats are real but narrower, including about 8 points of acquired growth falling away, the Mobility spin-off and debt limiting further deals. The gap is moderate, with organic growth near 20% lined up through 2027 against a price assuming a return to the historical pace.
+
+Potential growth: below
+Potential growth reason: The price assumes a return to Eaton's historical pace, leaving little for the potential growth read's view that AI could add $8 billion to $12 billion of annual sales over several years, a quarter to a third on today's base. With that added, today's enterprise value would be about 3.4x to 3.8x sales, below any quarter-end of the last two years. The read does not see a multiple of today's business, since aerospace, buildings, utilities and industrial markets make up most of the company, and the newest sources depend on DC designs reaching scale probably beyond 2027. The gap is moderate, with the price assuming somewhat less growth than the read supports.

@@ -1,0 +1,7 @@
+# MU: Micron Technology, Inc.
+
+Current growth: below
+Current growth reason: At 4.3 times trailing sales and 6.7 times earnings, near the bottom of both two-year ranges, the price assumes today's earnings are close to a peak and will fall soon as memory prices come down. The read sees growth near its peak, driven mostly by price, but gives strong support for the next year: $172 billion of performance obligations with about $43 billion due within twelve months at minimum prices, about 75% of 2027 output reportedly sold and demand outpacing supply until mid-2027. If sales merely held at December's level, 2027 sales would be about 39% above trailing sales and EV about 3.1 times them. The read's warnings about price-driven growth and past negative margins keep the gap moderate rather than wide, so the price assumes somewhat less growth than the read supports.
+
+Potential growth: in line
+Potential growth reason: The price treats today's level as near a peak, pays for no further large growth and requires sales and profits to stay far above past cycles. The read sees AI holding sales well above any past cycle and adding modestly through volume from 2027, judges a further drastic increase unlikely and warns sales could decline once new industry capacity ends the shortage. Micron's position as one of three HBM makers at scale supports the elevated base the price requires. Both the price and the read leave open how far prices fall when capacity catches up, so the gap is narrow and the price roughly matches the potential growth the read supports.
