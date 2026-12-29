@@ -1,0 +1,15 @@
+# PWR: Quanta Services, Inc.
+
+## How much it reinvests, and whether its own cash pays for it
+
+Quanta's operations generate solid cash for a contractor. Over the last four quarters OCF was 4.07B on sales of 37.29B, a 10.9% margin, and FCF was 3.16B, an 8.5% margin. Capex of 912.60M is 2.4% of sales, within the 2.1% to 3.0% range since FY2021, so equipment spending has grown with sales rather than ahead of it. Capex/D&A of 0.8x is held down by amortization from a long run of acquisitions (2.59B in FY2021, 1.83B in FY2024, 3.10B in FY2025 and 2.32B over the last four quarters), so capex as a share of sales is the better measure, and it shows steady reinvestment; much of the company's growth spending goes into buying businesses. SBC is 246.76M, 0.7% of sales, so FCF − SBC of 2.91B is about 8% below FCF (my calculation).
+
+## How dependable that cash is
+
+FCF margin has risen: 1.5%, 4.1%, 5.5%, 6.2% and 5.7% from FY2021 to FY2025, then 8.5% over the last four quarters, the best of the run. Gross margin of 15% is 2.5pp above its five-year low, and the ten-year history stayed at 13% to 14%, so today's margin, with 16% and 17% in the last two quarters, is modestly above the company's long record. The larger lift comes from billings ahead of the work. Deferred revenue rose from 2.45B in Sep 2025 to 5.54B in Sep 2026, an increase of 3.09B, equal to about 76% of TTM OCF (my calculation), with 1.30B of it in the latest quarter alone. Part may have come with acquired businesses (inference), but advance billings of this size unwind as projects finish, so a large share of today's cash flow is timing rather than a normal level, even though it shows customers committing money ahead of the work.
+
+## What fills the gap, and whether it could hold up in a downturn
+
+Debt, more than stock, has filled the gap for acquisitions. Total debt rose from 4.48B at FY2024 to 6.42B at FY2025 and 7.51B now, while 3.10B and then 2.32B went on deals, so those were largely borrowed. Stock plays a smaller part: no stock was issued for cash, but shares rose 3.2% in FY2025, with a jump from 149.04M to 151.68M in Dec 2025, the quarter of a 1.36B acquisition, which points to part of that deal being paid in shares (inference); over the last year shares rose 1.0%, net of 179.94M of buybacks. In Sep 2026 debt rose a further 0.91B and cash rose from 506.43M to 2.32B with no acquisition, so the company appears to have borrowed ahead of a need (inference).
+
+Debt/OCF of 1.8 years is strong on today's cash flow, but that cash flow is inflated by prepayments. On FY2025's OCF of 2.23B, the same debt would be about 3.4 years (my calculation), in the moderate range. Net debt is 5.20B, and the 2.32B of cash, with no short-term investments, is less than half the 5.54B of deferred revenue. If new work slowed in a downturn, those billings would be worked off without being replaced and operating cash would fall sharply, while debt payments continued. The business has produced positive FCF in every year shown and its capex is modest, so it could likely keep paying its debt, but a downturn would likely end its debt-funded acquisitions (inference).

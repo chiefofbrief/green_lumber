@@ -1,0 +1,15 @@
+# STRL: Sterling Infrastructure, Inc.
+
+## How much it reinvests, and whether its own cash pays for it
+
+Sterling's operations generate healthy cash, though the margin has fallen as sales have surged. Over the last four quarters OCF was 611.74M on sales of 4.31B, a 14.2% margin, and FCF was 469.89M, a 10.9% margin, against OCF margins of 24.3% and 23.5% in FY2023 and FY2024. The quarterly OCF margin fell from 24.4% in Dec 2025 to 6.3% in Sep 2026 while quarterly sales grew 127.0%, which suggests growth is tying up working capital (inference). Capex of 141.85M is 3.3% of sales, in line with 3.1% to 3.8% since FY2021, and Capex/D&A has held at 1.0x to 1.4x, so equipment spending is growing with the business, somewhat beyond replacement, and is covered several times by operating cash. SBC is 32.74M, 0.8% of sales, so FCF − SBC of 437.15M is close to FCF.
+
+## How dependable that cash is
+
+FCF margin ran 7.9%, 8.9%, 21.0%, 19.7% and 14.6% from FY2021 to FY2025, then 10.9% over the last four quarters, so the strong FY2023 and FY2024 years look unusual rather than typical. Part of that peak came from prepayments: deferred revenue, for a contractor largely billings ahead of the work, rose from 239.30M to 444.16M in FY2023, about 43% of that year's OCF (my calculation). It is rising again, from 616.27M in Sep 2025 to 917.42M in Sep 2026, an increase of 301.15M, about half of TTM OCF (my calculation), so a good part of today's cash is timing that will unwind as projects finish. Margins add a second question. Gross margin of 24% is 9.4pp above its five-year low of 14%, and the ten-year history ran 6% to 17% before FY2024, so today's margin sits far above the company's longer record; it may reflect a lasting shift in the work it does, or demand that may not last.
+
+## What fills the gap, and whether it could hold up in a downturn
+
+Sterling has not issued stock for cash, and shares rose only 0.3% over the last year, after buybacks of 132.92M. In FY2022 shares rose 5.6% with no stock issued, which points to an acquisition paid partly in shares (inference). Acquisitions took 482.33M in FY2025, mostly 446.30M in Sep 2025, paid from cash, which fell from 699.37M to 306.39M while debt barely moved. Sales growth of 93.1% over the last four quarters is far larger than those deals would explain on their own, and there was no matching jump in debt or shares, so most of it appears to be organic, unless a deal was paid in a way the figures do not show (inference).
+
+Debt is light and falling. In Sep 2026 total debt fell from 336.81M to 165.81M, which is 0.3 years of TTM OCF, and the company has net cash of 51.13M, all of it cash. The thin part is the cushion: cash of 216.94M is less than a quarter of the 917.42M of deferred revenue (my calculation). If new work slowed in a downturn, those billings would be worked off without being replaced and cash would flow back out, likely tipping the company into net debt. With little debt, steady modest capex and positive FCF in every year shown, it would enter such a period able to service its borrowing, but buybacks and acquisitions would likely have to stop (inference).

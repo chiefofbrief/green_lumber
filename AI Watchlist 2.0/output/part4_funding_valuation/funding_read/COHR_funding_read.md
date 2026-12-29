@@ -1,0 +1,17 @@
+# COHR: Coherent, Inc.
+
+## How much it reinvests, and whether its own cash pays for it
+
+Operations are no longer generating cash. OCF was −59.12M over the last four quarters, a −0.7% margin, against 10.9% to 12.5% in FY2022 to FY2025, and two of the last three quarters were negative. This happened while sales grew 30.8% and gross margin rose, so the figures point to cash being absorbed somewhere between gross profit and operating cash, perhaps working capital built for growth, but they do not show where (an inference). At the same time, reinvestment has surged: capex was 1.77B, 22.4% of sales, against 7.4% to 9.5% in FY2022 to FY2025, and it climbed each quarter after Sep 2025 to 775.55M in Sep 2026, 32.7% of sales. Capex / D&A is 3.7x, well beyond replacement. The Sep 2026 D&A of 77.67M is about half the earlier quarters and looks wrong, which inflates that quarter's 10.0x. FCF was −1.83B, a −23.2% margin. SBC is 216.71M, 2.7% of sales, so FCF − SBC is −2.05B. Because OCF is negative, none of this investment is being paid from the business's own cash.
+
+## How dependable that cash is
+
+Until recently the cash was steady but thin: FCF was positive in FY2022 to FY2025 at 3.0% to 4.2% of sales, before falling to −14.4% in FY2026 and −23.2% over the last four quarters. The quarterly FCF margin has declined in each of the last eight quarters, from 5.7% in Dec 2024 to −36.6% in Sep 2026, so the shortfall is widening rather than a one-off.
+
+TTM gross margin is 38%, 7.2pp above the five-year low of 31% in FY2024. The ten-year history shows 37% to 40% from FY2017 to FY2022, so the FY2024 low looks like the unusual year, and today's margin is a return to the longer norm rather than a temporarily lifted one. Margin, then, is not the source of the cash problem. Deferred revenue was 62.97M to 104.48M in FY2023 to FY2025, small against sales, and is not reported since, so prepayments cannot be checked.
+
+## What fills the gap, and whether it could hold up in a downturn
+
+The gap has been filled with new shares, divestment proceeds and now debt. Stock issued was 2.05B in FY2026, and shares outstanding rose 25.7% over the year, to 196.21M. That is funding by selling shares while cash flow is weak. The quarterly placement looks inconsistent: cash and short-term investments rose by about 1.55B in Mar 2026, when only 21.70M of stock was issued, and fell in Jun 2026, when 2.03B was recorded. Shares also rose from 156.16M to 167.51M in Dec 2025 with no stock issued, which the figures do not explain. Acquisitions show net inflows of 436.99M in FY2026, mainly 400.76M in Sep 2025, which points to the sale of a business. In Sep 2026, debt rose from 3.54B to 4.35B and short-term investments fell from 825.00M to 200.00M while cash rose 390M, so new borrowing and investments sold covered that quarter's −868.23M FCF. The earlier jump in debt and shares in FY2023 came with the 5.49B acquisition, paid with both.
+
+Debt / OCF cannot be calculated, and even in FY2023 to FY2025 it was 6.1 to 7.9 years, weak by the rough guide. Net debt is 2.59B. Cash of 1.55B plus 200.00M of short-term investments gives a runway of 1.0 years at the TTM burn, and only about two quarters at the Sep 2026 rate (1.75B ÷ 868.23M, worked out). The company therefore depends on raising more money or slowing capex. In a downturn, with OCF already negative and debt of 4.35B, that dependence would be harder to meet; the capex is largely discretionary, so cutting it is the main lever.

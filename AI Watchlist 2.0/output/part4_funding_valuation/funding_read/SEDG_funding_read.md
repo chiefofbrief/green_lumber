@@ -1,0 +1,19 @@
+# SEDG: SolarEdge Technologies, Inc.
+
+## How much it reinvests, and whether its own cash pays for it
+
+SolarEdge's operations are generating cash again, though not much. OCF was 108.86M over the last four quarters, an 8.3% margin, after outflows of 180.11M in FY2023 and 313.32M in FY2024. Little goes back into the business: TTM capex was 33.84M, 2.6% of sales, leaving FCF of 75.02M, a 5.7% margin. Capex has fallen from 5.4–7.6% of sales in FY2021–FY2023 to 2.0–2.6% since FY2025, a sharp cut in investment after the losses. Capex / D&A of 1.9x TTM is unreliable: it rests on D&A of only 0.61M in the Dec 2025 quarter against 5.4–7.2M in nearby quarters, and FY2025 D&A of 30.51M does not match the 24.04M sum of that year's quarters. Capex % of sales is the better guide, and it shows spending held well below its earlier level; whether that is a leaner model or underinvestment the figures cannot show.
+
+Stock pay matters. SBC was 92.55M in FY2025, 7.8% of sales, more than FCF of 80.79M, so FCF − SBC was −11.75M; TTM SBC is not available. After stock pay, the business generated nothing for its owners in FY2025.
+
+## How dependable that cash is
+
+The cash is not yet dependable. FCF margin was 3.3% in FY2021, then −4.4%, −11.8% and −46.8% in FY2022–FY2024, before turning to 6.8% in FY2025 and 5.7% TTM. FCF has been positive in seven of the last eight quarters, but it has thinned from 43.34M in the Dec 2025 quarter to 3.13M and 7.82M in the two latest quarters, while sales fell 4.1% year on year in the Sep 2026 quarter.
+
+The +123.6pp gap to the five-year low says little, because that low is FY2024's −97%, a year of very large inventory write-downs (background knowledge). Against the longer history, TTM gross margin of 26% is below the 32–35% of FY2016–FY2021, and the latest quarter's 33% is back in that range, so today's cash flow does not rest on abnormally high margins. Part of the recent margin may come from US manufacturing tax credits, which depend on policy (background knowledge). Deferred revenue rose 55.55M over the year to Sep 2026, from 323.00M to 378.55M, equal to about half of TTM OCF. Much of it likely relates to extended warranties and monitoring rather than order prepayments (background knowledge), but today's cash flow leans on that growth.
+
+## What fills the gap, and whether it could hold up in a downturn
+
+Shares have risen 4.8% in FY2025 and 6.1% TTM with almost no stock issued (3.85M TTM), so the rise reflects stock pay rather than share sales, and buybacks have not offset it since FY2024's 50.19M. The 650.53M of stock issued in FY2022, with shares up 5.5%, looks like a share sale that built the cash cushion before the losses. The −9.15M buyback in the Jun 2026 quarter looks like an FMP error. Acquisitions are small; net inflows of 30.32M in FY2025 suggest businesses sold rather than bought. The large debt change is a repayment: total debt fell from 759.56M to 415.81M in the Sep 2025 quarter, while cash and short-term investments fell from 757.99M to 498.57M, likely the maturity of convertible notes (background knowledge).
+
+Debt now looks manageable. Total debt of 391.86M is 3.6 years of TTM OCF, a moderate level, and cash of 555.08M, with no short-term investments left, covers it, leaving net cash of 163.22M. With FCF positive, runway does not apply. The downturn question is sharper than those figures suggest, because this business has shown how fast its cash can turn: sales fell 69.7% in FY2024, and FCF was −772.12M over FY2023–FY2024 (−350.64M plus −421.48M). At FY2024's outflow, today's cash would last about 1.3 years (555.08M ÷ 421.48M). The net cash cushion protects it in a moderate slowdown, but with thin FCF margins, stock pay above FCF and heavy losses in the last downturn, a severe one would likely force it to cut spending or raise money again.

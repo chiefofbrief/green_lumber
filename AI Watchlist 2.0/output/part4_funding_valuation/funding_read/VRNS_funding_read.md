@@ -1,0 +1,19 @@
+# VRNS: Varonis Systems, Inc.
+
+## How much it reinvests, and whether its own cash pays for it
+
+Varonis's operations generate cash: OCF was 147.43M in FY2025, a 23.6% margin, and 132.98M over the last four quarters, an 18.6% margin. Very little goes back into equipment. TTM capex was 15.75M, 2.2% of sales, so OCF covered it about eight times (132.98M ÷ 15.75M) and left FCF of 117.23M, a 16.4% margin. Capex / D&A of 0.7x TTM looks low, but quarterly D&A rose from 2.4–3.0M through Sep 2025 to 4.3M and then 6.4–7.2M after the acquisitions, which points to amortization of acquired intangibles; capex of 1.0–2.7% of sales in every year points to an asset-light software model rather than underinvestment.
+
+Stock pay changes the picture. SBC was 130.24M in FY2025, 20.9% of sales, nearly equal to FCF of 134.80M, so FCF − SBC was only 4.56M; in FY2024 it was −18.18M. TTM SBC is not available. After stock pay, the business has generated close to nothing for its owners, and the company also spent 115.00M on buybacks in FY2025 and 153.00M TTM, while shares still rose 2.5% in FY2025.
+
+## How dependable that cash is
+
+FCF margin rose from −0.8% in FY2021 and 0.1% in FY2022 to 10.9%, 19.7% and 21.6% in FY2023–FY2025, then eased to 16.4% TTM, so steady positive FCF is a three-year pattern rather than a long record. Quarterly cash is lumpy: the March quarters (47.9% and 28.9% FCF margins) far outrun the others (11.5–18.8%), which suggests annual bills collected early in the year.
+
+Today's cash flow does not rest on unusually high margins. TTM gross margin of 76% is 2.5pp below the five-year low of 79% (FY2025) and the lowest in ten years, down from 90% in FY2016–FY2018, a decline that coincides with Varonis's move to SaaS, which carries hosting costs (background knowledge). Deferred revenue rose from 341.51M to 439.01M over the year to Sep 2026, 28.5%, which for a subscription business is normal advance billing rather than a warning sign. It has been flat since Dec 2025 (442.22M), so prepayments added little to the last three quarters' cash, which may help explain the lower TTM OCF margin. The FY2025 annual figure of 14.41M contradicts the 442.22M quarterly figure for the same date and looks wrong.
+
+## What fills the gap, and whether it could hold up in a downturn
+
+The share count is not funding the company. Shares rose 2.3% in FY2024 and 2.5% in FY2025 while FCF was strong and stock issued was only 14–16M a year, so the rise reflects stock pay; buybacks of 153.00M held it flat (0.0%) over the last year. The 500.03M of stock issued in FY2021, with shares up 11.6% in a year of negative FCF, looks like a share sale. Acquisitions took 123.51M of cash in FY2025 and 113.62M in the March 2026 quarter; neither debt nor shares jumped, so they were paid from cash and short-term investments. With buybacks of 138.00M over the last three quarters, they far exceeded the 96.49M of FCF those quarters produced (the sum of the quarterly figures), and cash and short-term investments fell from 920.96M at Dec 2025 to 631.44M at Sep 2026.
+
+Debt is moderate: total debt of 514.30M is 3.9 years of TTM OCF, down from 6.5 years in FY2024, and is mostly convertible notes (background knowledge). Cash of 270.95M and short-term investments of 360.49M cover it, leaving net cash of 117.14M, down from 349.21M at Dec 2025; more than half of that cushion is short-term investments rather than cash. With FCF positive, runway does not apply. In a downturn the company would not need outside money to keep investing, since OCF covers capex about eight times. The weaker point is that FCF after stock pay was near zero in FY2025, so buybacks to offset dilution and cash acquisitions are paid from the cushion rather than from what the business earns, and the last three quarters show that cushion shrinking quickly.

@@ -1,0 +1,15 @@
+# ECG: Everus Construction Group, Inc.
+
+## How much it reinvests, and whether its own cash pays for it
+
+Everus' operations generate cash at a thin margin, as is usual for a construction contractor. Over the last four quarters OCF was 315.50M on sales of 4.66B, a 6.8% margin, and FCF was 237.35M, a 5.1% margin. The gap, capex of 78.15M, is 1.7% of sales, up from 1.2% to 1.3% in FY2021 to FY2023, so the company is spending somewhat more on equipment as sales grow 33.5%. Capex/D&A of 1.8x, and 2.3x in FY2025, points to investment beyond replacement; D&A rose to 12.02M and 15.00M a quarter after the 2026 acquisitions, which will pull the ratio down, so capex as a share of sales is the steadier measure. That spending is covered by operating cash with room to spare. SBC is small at 9.19M, 0.2% of sales, so FCF − SBC of 228.17M is close to FCF.
+
+## How dependable that cash is
+
+The cash is thin and uneven. FCF margin ran 2.8%, −2.3%, 4.8%, 4.0% and 2.4% from FY2021 to FY2025, and 5.1% over the last four quarters, so today's figure is the best of the run, and OCF was negative in FY2022 at −25.50M. Gross margin of 14% is 3.4pp above its low of 10% in FY2022; the history covers only five years (background knowledge: the company was spun off from MDU Resources in 2024), within which margins held between 10% and 12% until the latest year, so the recent lift is modest but above the record. Deferred revenue, for a contractor largely billings ahead of the work, rose from 269.83M in Sep 2025 to 521.56M in Sep 2026, an increase of 251.73M, close to 80% of TTM OCF (my calculation). Part may have come with the businesses acquired in Jun and Sep 2026 rather than from new prepayments (inference), but even before them it rose 75.13M to Mar 2026. Either way these billings unwind as projects finish, so part of today's cash flow is timing.
+
+## What fills the gap, and whether it could hold up in a downturn
+
+Everus does not use stock to fund itself: the share count has stayed at about 51M, with no stock issued and no buybacks. Debt is the source. The company spent 147.64M on acquisitions in Jun 2026, paid from cash, which fell from 293.36M to 176.67M, and 232.87M in Sep 2026, when total debt jumped from 364.15M to 703.34M and cash rose to 264.19M, so that deal was paid with new borrowing, with some left over held as cash (inference from the movements).
+
+Total debt of 703.34M, including leases, is 2.2 years of TTM OCF, within the strong range, but net debt is 439.15M, and that ratio rests on the best year of cash in the record. On FY2025's OCF of 156.84M the same debt would be about 4.5 years (my calculation), in the moderate range. The cushion is 264.19M of cash with no short-term investments, which is less than the 521.56M of deferred revenue; if new work slowed in a downturn, those billings would be worked off without being replaced and cash would flow out. With an FCF margin of around 5%, one negative year in the record, and borrowing now higher after the latest deal, a downturn would leave the company with less room than its current figures suggest, though debt service should still be covered while OCF stays positive (inference).

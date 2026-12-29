@@ -1,0 +1,15 @@
+# POWL: Powell Industries, Inc.
+
+## How much it reinvests, and whether its own cash pays for it
+
+Powell's operations generate a great deal of cash. Over the last four quarters OCF was 433.69M on sales of 1.26B, a 34.5% margin, and FCF was 415.23M, a 33.1% margin. The gap is small: capex was 18.46M, or 1.5% of sales, so little of the operating cash goes back into equipment and facilities. Capex/D&A of 2.1x points to investment beyond replacement, but on small sums (18.46M against D&A of 8.69M); capex has grown from 2.45M in FY2022, which suggests capacity being added from a low base. Stock pay is minor: SBC was 6.79M, 0.5% of sales, so FCF − SBC of 408.44M is barely below FCF, and almost all of the cash the business reports is cash its owners keep.
+
+## How dependable that cash is
+
+The cash is not steady. FCF margin over the last five fiscal years ran −1.1%, 25.0%, 9.5%, 14.0% and 33.1%, so the latest year is the highest and more than double FY2025. Two things suggest it is flattered. Gross margin of 31% is 15.3pp above its five-year low of 16% (FY2022), and the ten-year history shows 13% to 18% through FY2022, so the last three years sit well above the longer record; that may be a lasting change in the business or strong demand that will not last. Deferred revenue also nearly doubled in FY2026, from 297.95M to 578.72M, a rise of 280.77M equal to about 65% of the year's OCF (my calculation), most of it in the last two quarters, when quarterly OCF reached 100.23M and 238.65M. For an equipment maker these prepayments reverse as orders are delivered, so part of today's cash flow is timing rather than a normal level, though it also shows customers committing before delivery.
+
+## What fills the gap, and whether it could hold up in a downturn
+
+Powell has not needed outside money. Shares outstanding rose 0.6% over the year, in line with modest stock pay, and no stock was issued for cash. Buybacks were 12.25M in FY2025 and nil in FY2026, but the quarterly figures include negative amounts (−12.03M in Sep 2025, −14.49M in Jun 2026) and sum to about zero for FY2025, which does not match the annual 12.25M, so the buyback figures cannot be relied on. The only acquisition was 11.49M in cash in FY2025, small against cash on hand.
+
+Debt is negligible: total debt, which includes lease liabilities, was 2.57M against TTM OCF of 433.69M, a Debt/OCF of 0.0 years. Net cash is 858.26M, all of it cash, since short-term investments fell to zero, so the cushion carries no market risk. That is about two-thirds of a year's sales (my calculation), and at the current capex rate of 18.46M a year it would fund investment for decades even if operating cash dried up. The one year of negative OCF in the record, FY2022 at −3.58M, came with a cash runway of 19.3 years. The main downturn risk is the reverse of what lifted FY2026: if orders slowed, the 578.72M of deferred revenue would be worked off without being replaced, drawing cash out of the business. Even then, net cash exceeds the whole deferred revenue balance, so the company could likely absorb that unwinding without borrowing (inference).

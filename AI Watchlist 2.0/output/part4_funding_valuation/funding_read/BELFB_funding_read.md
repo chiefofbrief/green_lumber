@@ -1,0 +1,17 @@
+# BELFB: Bel Fuse Inc.
+
+## How much it reinvests, and whether its own cash pays for it
+
+Operations generate cash: OCF was 95.52M over the last four quarters, a 12.2% margin, in line with 11.8% to 16.9% in FY2023 to FY2025. Very little goes back into equipment. Capex was 14.46M, 1.8% of sales, and has stayed between 1.3% and 2.6% of sales in every year shown, leaving FCF of 81.06M, a 10.3% margin. Capex / D&A is 0.5x, but D&A jumped from 16.46M in FY2024 to 26.59M in FY2025 after the 320.48M acquisition in Dec 2024, so the ratio is pulled down by amortization of acquired intangibles; capex % of sales is the cleaner measure, and it describes a light-capital business that grows mainly through acquisitions rather than heavy spending on plant. SBC was 3.74M, 0.7% of sales, in FY2024 and is not reported for FY2025 or the last four quarters; on the earlier figures it is too small to change the picture, as FCF − SBC was 56.22M against FCF of 59.96M in FY2024.
+
+## How dependable that cash is
+
+FCF was positive in four of the last five fiscal years: −0.9% of sales in FY2021, then 4.8%, 15.0%, 11.2% and 10.1%, with 10.3% over the last four quarters. FY2021 OCF was only 0.9% of sales, so the cash was weak then, and the steady figures date from FY2023. The quarters vary, from 1.4% FCF margin in Dec 2024 to 14.9% in Dec 2025.
+
+The larger question is gross margin. TTM gross margin is 40%, 15.1pp above the five-year low of 25% in FY2021, and the ten-year history shows 20% to 22% from FY2016 to FY2019. Margin has risen almost every year since, and it held at 38% in FY2024 even when sales fell 16.4%, which points more to a lasting change in the business, such as mix or pricing, than to a passing shortage (an inference). Even so, today's cash flow rests on a margin twice the level of a decade ago. With capex under 2% of sales, the investment itself would stay affordable if margins slipped. Deferred revenue is not reported after FY2023, so customer prepayments cannot be checked.
+
+## What fills the gap, and whether it could hold up in a downturn
+
+There is no operating gap, but the balance sheet has been reshaped twice. The 320.48M acquisition in Dec 2024 (likely Enercon Technologies, background knowledge) was paid with new debt: total debt went from 82.10M at FY2023 to 318.21M at FY2024, and net cash of 44.82M became net debt of 249.01M. Cash flow then paid debt down to 221.40M by Dec 2025. In Jun 2026 the company issued 441.64M of stock. Debt fell from 226.15M to 34.26M in that quarter and cash rose from 59.45M to 306.11M, so roughly 190M of the proceeds repaid debt and the rest is held as cash (worked out from the quarter's changes). Shares outstanding rose 14.9% over the year, to 14.43M, which is that share sale, not stock pay. It was not needed to fund operations, since FCF was positive throughout, so it reads as a choice to clear the acquisition debt and hold cash, perhaps for further deals (an inference). FY2025 annual acquisitions show −7.80M while the quarters add to −0.04M, a gap that suggests one figure is off.
+
+The company is now well placed for a downturn. Debt / OCF is 0.3 years, and cash of 333.12M, all cash with no short-term investments, covers the 32.26M of debt nearly ten times, leaving net cash of 300.86M. Even if margins and cash flow fell back, the debt would not be a burden, and the cash on hand would cover several years of capex at today's 14.46M a year.
