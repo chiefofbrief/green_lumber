@@ -1,0 +1,19 @@
+# LBRT: Liberty Energy Inc.
+
+## What the price reflects
+
+Investors pay 0.8 times TTM sales of $4.44 billion for Liberty, an enterprise value of about $3.6 billion, of which about $1.48 billion is net debt. That is near the bottom of its two-year range of 0.6x to 1.4x and ordinary for oilfield services, which usually trade at around one times sales or less (background knowledge). The P/E of 54.3x is misleading: TTM net income is only $40 million (the four quarters summed), including a $39 million loss in September 2026, against $186 million in the four quarters to September 2025, so thin earnings inflate it. The +17.1pp against the five-year low compares today's 15% with −2% in the 2021 downturn; against the ten-year range of −7% to 21%, 15% is a middling level. The quarterly margins jump between 6% and 21%, which looks inconsistent, so no conclusion should rest on any one of them.
+
+Over two years the price has fallen behind sales. The shares fell from $19.89 to $13.41, about 33%, while TTM sales rose about 3%, from roughly $4.32 billion in 2024 (2025 sales of $4.00 billion divided by their 7.2% decline) to $4.44 billion. In between, the price more than doubled from $12.34 in September 2025 to $28.80 in March 2026, around the data center power agreements, then gave it all back. It has fallen about 26% since September's $18.22, even though news after the quarter reported a 1.2 GW agreement; that suggests the market is weighing something else, such as the funding need the reads describe. The price assumes that Liberty stays a cyclical fracturing company with roughly flat sales and gives little credit to power.
+
+## The price against current growth
+
+The current growth read supports somewhat more growth than the price assumes. Sales rose 26.3% in September 2026 and 13.6% over the TTM, though that is a cyclical rebound from a weak base, still about 6% below 2023's $4.75 billion, and the read doubts it will last. The addition the price largely ignores is power: a firm 400 MW reservation from Vantage for delivery in 2027 and a 330 MW Texas reservation. Using the potential read's rough $0.5 billion to $1 billion a year per gigawatt, 400 MW alone would be $200 million to $400 million a year, about 5% to 9% of today's sales.
+
+The gap is modest. The read gives no dollar values or backlog, final end-user contracts are unsigned, and the build is funded with debt: free cash flow was −$652 million over the TTM and net debt more than doubled to $1.48 billion, with about $2.1 billion of equipment contracted. That debt is already in the EV, while the sales it should bring are not yet in the TTM, which explains much of why the price assumes less than the read supports.
+
+## The price against potential growth
+
+The potential growth read supports much more growth than the price assumes. It finds Liberty building directly into on-site gas power for data centers, with gigawatt-scale agreements, the Forte, Tempo and Chorus platform, and field skills in running gas-fired equipment and moving gas that carry over. If it delivers 1.5 to 2.5 GW, power could add about $1 billion to $2.5 billion a year by 2028 to 2031, roughly 25% to 55% of today's sales, and make sales steadier. A price near the bottom of an oilfield-services range credits almost none of that.
+
+The gap is wide, though it rests on a sizing the read itself calls uncertain, since the sources give no rates or targets. The read also names real risks: power for hyperscale data centers is closer to building a second company than extending the first, Liberty has no record of running utility-scale power, more outside money will likely be needed, and equipment, permits and gas supply could delay the ramp. The price assumes much less growth than the potential read supports, with the width depending on whether the agreements become contracted, delivered revenue.
