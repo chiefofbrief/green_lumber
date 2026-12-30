@@ -1,0 +1,354 @@
+{
+ "eventId": "5386d235-6e30-4493-ae07-aae0255bd3c8",
+ "ticker": "KC",
+ "eventTitle": "Kingsoft Cloud's Third Quarter 2026 Earnings Conference Call",
+ "callDate": "2026-11-24T12:30:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 37,
+ "totalTurnCount": 37,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Ladies and gentlemen, and thank you for standing by for the Kingsoft Cloud's third quarter 2026 earnings conference call. All participants are currently in listen-only mode. Following management's prepared remarks, we will open the call for questions. Please note that today's call is being recorded. I will now turn the call over to Mr. Jackie Zuo, Senior Director of Capital Markets at Kingsoft Cloud. Jackie, please go ahead.",
+   "startSeconds": 2.019999999999982,
+   "endSeconds": 29.620000000000005
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jackie Zuo",
+   "speakerRole": "Other",
+   "text": "Thank you, operator. Hello, everyone, and thank you for joining us. KingSockCloud's third quarter 2026 earnings release was issued early today and is available on our IR website and through our PR Newswire. For today's conference call, our CEO, Mr. Zhou Tao, will discuss our business performance and key developments. And then our CFO, Ms. Li Yi, will do a review of our financial results. Management will then take your questions. Consecutive interpretation will be provided for convenience and reference only. In the event of any discrepancy, management statements in the original language will prevail. Before we begin, I would like to remind you that today's call contains forward-looking statements made under safe harbor provisions of the U.S. Private Securities Litigation Reform Act of 1995. These statements involve risks and uncertainties, and actual results may differ materially from those expressed or implied by forward-looking statements. Additional information concerning factors that The call's actual results differ materially is included in the company's filing with the U.S.F.D.C. The company undertakes no obligation to update any forward-looking statements except as required by the applicable law. Unless otherwise stated, all financial figures discussed on today's call are nominated in R&B. With that, it is my pleasure to turn the call over to our Chairman and CEO, Mr. Zhou. Mr. Zhou, please go ahead.",
+   "startSeconds": 32.00999999999999,
+   "endSeconds": 134.73000000000002
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Zou Tao",
+   "speakerRole": "Chairman",
+   "text": "\u5927\u5bb6\u597d,\u6b22\u8fce\u53c2\u52a0\u91d1\u5c71\u4e912026\u5e74\u7b2c\u4e09\u5b63\u5ea6\u4e1a\u7ee9\u7535\u8bdd\u4f1a\u3002 \u6211\u662f\u91d1\u5c71\u4e91CEO\u5468\u6d9b\u3002 \u8fc7\u53bb\u4e00\u4e2a\u5b63\u5ea6,\u6211\u4eec\u770b\u5230AA\u4ea7\u4e1a\u6b63\u5728\u4ece\u80fd\u529b\u8dc3\u8fc1\u8fdb\u5165\u5e94\u7528\u7206\u53d1\u7684\u65b0\u9636\u6bb5\u3002 \u8bda\u7136,\u5728\u4e8c\u4e8c\u5e74\u5e95GPT Moment\u56db\u5e74\u540e\u7684\u4eca\u5929,AI\u548c\u667a\u7b97\u9886\u57df\u7684\u6280\u672f\u6f14\u8fdb\u3001\u5e02\u573a\u4f9b\u6c42\u548c\u76d1\u7ba1\u6cbb\u7406\u7684\u535a\u5f08\u6108\u52a0\u590d\u6742,\u4f46\u77ed\u671f\u6ce2\u52a8\u4e0d\u4f1a\u6539\u53d8\u884c\u4e1a\u53d1\u5c55\u7684\u661f\u8fb0\u5927\u6d77\u3002 \u6211\u4eec\u4f9d\u7136\u770b\u5230\u5f00\u6e90\u5927\u6a21\u578b\u767e\u53d1\u9f50\u653e,\u6301\u7eed\u8fed\u4ee3\u3002 To look at the theory of the follow-up and the journey from the. While the AI coding and the AI established and the performance of the AI system fast from the design and from the start to show up pre-said FDE rules of this idea managed to notify company business. Thank you.",
+   "startSeconds": 145.85000000000002,
+   "endSeconds": 204.54000000000002
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jackie Zuo",
+   "speakerRole": "Other",
+   "text": "Hello, everyone, and welcome to KingSoft Cloud's third quarter 2026 earnings call. I'm Zhou Cao, CEO of KingSoft Cloud. Over the past quarter, we saw the AI industry enter a new phase, moving from rapid advances in capabilities to widespread application. This further validates our long-held vision of greening AI to every industry. Four years after the GBT moment in late 2022, the interplay of technological change, market supply and demand, and regulation in AI and intelligent computing has become more complex. But short-term fluctuations do not change the industry's long-term potential. We continue to see a thriving and rapidly involving open-source model ecosystem, fast-growing inference demand, and lower barriers to AI adoptions for enterprises and individuals. Beyond AI coding, agent applications such as AI office tools and personal assistants are moving from proof of concept towards massive adoption. FDE solutions are also gaining broad interest and recognition among enterprise customers. These developments reinforce our confidence and commitment to the AI cloud market over the long term.",
+   "startSeconds": 211.86,
+   "endSeconds": 296.12
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Zou Tao",
+   "speakerRole": "Chairman",
+   "text": "\u628aAI\u9700\u6c42\u7684\u7206\u53d1\u8f6c\u5316\u4e3a\u624e\u5b9e\u7684\u6536\u5165\u76c8\u5229\u53cc\u589e\u957f,\u5728\u4e09\u5b63\u5ea6\u53d6\u5f97\u4e86\u4eae\u773c\u7684\u6210\u7ee9\u3002\u9996\u5148,\u6211\u4eec\u5b9e\u73b0\u4e86\u6536\u5165\u6301\u7eed\u5feb\u901f\u589e\u957f\u3002\u672c\u5b63\u5ea6,\u516c\u53f8\u5b9e\u73b0\u4e86\u603b\u6536\u516534.8\u4ebf\u5143\u4eba\u6c11\u5e01,\u540c\u6bd4\u589e\u957f40%,\u589e\u901f\u521b\u8fc7\u53bb\u4e94\u5e74\u6765\u7684\u65b0\u9ad8\u3002 \u5176\u6b21 AI\u4e91\u4e1a\u52a1\u7ee7\u7eed\u5f3a\u529b\u9a71\u52a8\u516c\u53f8\u53d1\u5c55,\u672c\u5b63\u5ea6,AI\u4e91\u8d26\u5355\u6536\u5165\u8fbe\u523016.8\u4ebf\u5143\u4eba\u6c11\u5e01,\u540c\u6bd4\u731b\u589e115%,\u5df2\u5360\u5230\u516c\u6709\u4e91\u6536\u5165\u768461%\u3002 \u7b2c\u4e09,\u6211\u4eec\u5b9e\u73b0\u4e86\u76c8\u5229\u80fd\u529b\u7684\u7a33\u6b65\u63d0\u5347,\u672c\u5b63\u5ea6\u7ecf\u8c03\u6574\u7ecf\u8425\u5229\u6da6\u7387\u8fbe\u5230\u4e864.4%,\u540c\u6bd4\u63d0\u53473.8\u4e2a\u767e\u5206\u70b9\u3002",
+   "startSeconds": 316.76,
+   "endSeconds": 365.23
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jackie Zuo",
+   "speakerRole": "Other",
+   "text": "This quarter, Kingsoft Cloud remains committed to high-quality sustainable growth. We advance our intelligent computing, general-purpose computing, model-as-a-service inference, and FBE businesses together, translating strong AI demand into solid growth in both revenue and profit. We delivered encouraging results in the third quarter. First, revenue continued to grow rapidly. Total revenue reached R&B 3.48 billion, up 40% year-over-year, our fastest growth in the past five years. Second, AI Cloud continued to be the strong growth driver. AI Cloud gross biddings reached R&B 1.68 billion. Up 115% year-over-year and counted for 61% of our public cloud revenue. Third, probability continues to improve. Adjusted operating profit margin reached 4.4%, up 3.8 percentage points year-over-year. We continue to improve probability while maintaining strong revenue growth.",
+   "startSeconds": 371.74,
+   "endSeconds": 443.28999999999996
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Zou Tao",
+   "speakerRole": "Chairman",
+   "text": "\u4e0b\u9762 \u6211\u5411\u5927\u5bb6\u4ecb\u7ecd2026\u5e74\u7b2c\u4e09\u5b63\u5ea6\u7684\u5177\u4f53\u4e1a\u52a1\u8fdb\u5c55 \u516c\u6709\u4e91\u65b9\u9762 \u672c\u5b63\u5ea6\u5b9e\u73b0\u6536\u516527.6\u4ebf\u5143 \u540c\u6bd4\u589e\u957f57% \u6211\u4eec\u575a\u6301\u751f\u6001\u5185\u5916\u53cc\u4eba\u9a71\u52a8\u7684\u5ba2\u6237\u6218\u7565 \u6ee1\u8db3\u5ba2\u6237\u6301\u7eed\u5f3a\u52b2\u7684AI\u4e91\u9700\u6c42 \u4f18\u5316\u4e1a\u52a1\u8d28\u91cf\u548c\u7ed3\u6784 \u9996\u5148 \u751f\u6001\u5185\u5ba2\u6237\u65b9\u9762 We will continue to\u6309\u9884\u671f\u843d\u5b9e\u5173\u8054\u4ea4\u6613\u6846\u67b6\u534f\u8bae. \u672c\u5b63\u5ea6,\u6765\u81ea\u5c0f\u7c73\u548c\u91d1\u5c71\u5e02\u7684\u6536\u5165\u5408\u8ba1\u8fbe\u52309.2\u4ebf\u5143,\u540c\u6bd4\u589e\u957f33%,\u5360\u603b\u6536\u5165\u768426%,\u5176\u4e2d,\u751f\u6001\u5185AI\u4e91\u76f8\u5173\u8d26\u5355\u6536\u5165\u540c\u6bd4\u589e\u957f\u8fbe\u5230\u4e86105%\u3002 \u8fd1\u8ddd\u79bb\u4f5c\u4e3a\u91cd\u8981\u7684AI\u4e91\u670d\u52a1\u63d0\u4f9b\u5546,\u52a9\u529b\u5c0f\u7c73AI\u5168\u9762\u5bcc\u80fd\u4eba\u8f66\u5bb6\u751f\u6001\u3002 \u540c\u65f6,\u6211\u4eec\u4e3a\u8fd1\u8ddd\u79bb\u529e\u516c\u6838\u5fc3AI\u4ea7\u54c1,RTS Comet\u63d0\u4f9bMAS\u670d\u52a1,\u652f\u6491\u529e\u516cAI\u80fd\u529b\u843d\u5730\u3002 \u7b2c\u4e8c,\u751f\u6001\u5916\u5ba2\u6237\u65b9\u9762,\u6211\u4eec\u6301\u7eed\u5f00\u62d3\u72ec\u7acb\u7b2c\u4e09\u65b9\u5ba2\u6237\u9700\u6c42\u3002 \u672c\u5b63\u5ea6 \u751f\u6001\u5916\u5ba2\u6237AI\u4e91\u8d26\u5355\u6536\u5165\u540c\u6bd4\u589e\u957f120%,\u6211\u4eec\u91cd\u63ed\u91cd\u70b9\u5ba2\u6237\u7684\u6a21\u578b\u8bad\u7ec3\u4e0e\u9ad8\u8fd0\u53d1\u63a8\u7406\u9700\u6c42,\u5e76\u4e14\u9488\u5bf9\u5230\u671f\u7684\u5408\u7ea6\u548c\u5f39\u6027\u5408\u7ea6\u7ee7\u7eed\u8fdb\u884c\u91cd\u5b9a\u4ef7\u3002 Thank you. AI\u4e91\u4e1a\u52a1\u5df2\u8986\u76d6\u4e92\u8054\u7f51\u5e73\u53f0\u3001\u524d\u6cbfAI\u5b9e\u9a8c\u5ba4\u3001\u805a\u8eab\u667a\u80fd\u3001\u667a\u80fd\u9a7e\u9a76\u3001Apple Science\u3001\u91d1\u878d\u79d1\u6280\u3001\u6e38\u620f\u3001\u97f3\u89c6\u9891\u7b49\u884c\u4e1a\u7684\u5934\u90e8\u5ba2\u6237\u3002\u5ba2\u6237\u7ed3\u6784\u548c\u884c\u4e1a\u5e03\u5c40\u66f4\u52a0\u7a33\u5065\u3002 \u7b2c\u4e09,MaaS\u63a8\u7406\u4e1a\u52a1\u65b9\u9762,\u6211\u4eec\u5728\u81ea\u7531\u7b97\u529b\u6301\u6709\u9650\u7684\u60c5\u51b5\u4e0b\u3002 \u6301\u7eed\u4f18\u5316\u63a8\u7406\u6548\u7387\u548c\u5229\u7528\u7387\u3002\u672c\u5b63\u5ea6,MAS\u4e1a\u52a1\u89c4\u6a21\u4fdd\u6301\u7a33\u5065,\u65b0\u6d41\u5e73\u53f0\u5df2\u90e8\u7f72\u4e0a\u7ebf\u8d85\u8fc7160\u6b3e\u6a21\u578b,\u5df2\u63ed\u9732300\u591a\u5bb6\u5ba2\u6237,\u8fdb\u4e00\u6b65\u4e30\u5bccMAS\u4e1a\u52a1\u7684\u573a\u666f\u8986\u76d6\u3002 EVSEC\u4e8e2026\u5e7410\u670820\u65e5\u6b63\u5f0f\u5168\u9762\u5f00\u6e90\u4e86\u5176\u5185\u90e8\u63a8\u7406\u6846\u67b6\u3002 Diffu Infer, we will quickly move on to the 11th of March, our mass business, token growth, has reached the 3\u500d of the 9th of the day-to-day average.",
+   "startSeconds": 449.26,
+   "endSeconds": 612.76
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jackie Zuo",
+   "speakerRole": "Other",
+   "text": "Now, let me walk you through our business progress in the third quarter of 2026. In public class, revenue reached RMB 2.76 billion, up 57% year-over-year. We continue to pursue growth both within and beyond our ecosystem. Satisfying, sustained, and strong demands for AI cloud services while improving business quality and mix. First, within our ecosystem, we continue to execute our connected transaction framework agreements as planned. Revenue from the Xiaomi and Kingsoft ecosystem reached RMB 920 million, up 33% year-over-year, and accounting for 26% of total revenue. AI Cloud growth feedings from ecosystem customers grew 105% earlier. As a key AI Cloud service provider, we support Xiaomi's expansion of AI across its human, car, and home ecosystem. We also provide mass services for WPS CoMate, a core AI product of Kingsoft Office, supporting the deployment of AI capabilities in Office applications. Second, beyond our ecosystem, we continue to capture demand from independent third-party customers. AI cloud growth speedings from non-ecosystem customers grew 120% year-over-year. We supported key customers' model training and high-concurrency inference needs while actively reprising expiring contracts and on-demand contracts. Our strong industry reputation, foodstack product capabilities, and differentiated position as a neutral cloud provider continue to help us expand our customer base. Our AI cloud business now serves leading customers across Internet platforms, Frontier AI Labs, Embodied AI, Autonomous Driving, AI for Science, FinTech, Gaming, and Online Video platforms. This further strengthens our customer mix and industry diversification. Third, in mass inference, we continue to improve inference efficiency and utilization within our limited pool of own computing resources. Our mass business remains stable this quarter. StartFlow now supports more than 160 models and serves over 300 customers. Further expanding the range of mass use cases, on October 20, 2026, DeepSeq fully open-sourced DeepInfer, its internal inference framework, and we responded quickly. In November, daily token usage on our mass platform reached more than three times of the daily average token usage in December.",
+   "startSeconds": 613.94,
+   "endSeconds": 792.4100000000001
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Zou Tao",
+   "speakerRole": "Chairman",
+   "text": "We think that every industry should use AI to do it, and at the end, we need to use a lot of wind. We need to do the AI to be able to create a FDE project, and to keep up with all kinds of open-source projects, and to keep up with all kinds of open-source projects. In the future, we will be able to create an open-source project. We will be able to create an open-source project, and to create an open-source project. \u53ef\u8ffd\u6eaf\u7684\u4e1a\u52a1\u8bed\u4e49,\u4ee5FTE\u73b0\u573a\u5de5\u7a0b\u6a21\u5f0f\u6253\u901a\u573a\u666f\u7684\u8bc6\u522b\u3001\u95ee\u9898\u5b9a\u4e49\u3001\u5feb\u901f\u539f\u578b\u3001\u73b0\u573a\u9a8c\u8bc1\u548c\u8d44\u4ea7\u6c89\u6dc0,\u518d\u4ee5\u4e13\u4e1a\u3001\u667a\u80fd\u4f53\u3001\u5de5\u4f5c\u53f0\u4f5c\u4e3a\u6570\u5b57\u5458\u5de5\u6838\u5fc3\u5c97\u4f4d\u7684\u7edf\u4e00\u8def\u53e3,\u8ba9AI\u771f\u6b63\u8fdb\u5165\u4e1a\u52a1\u6d41\u7a0b,\u901a\u8fc7\u957f\u671f\u8fd0\u8425\u548cToken\u6536\u5165\u5206\u5c42\u4ea7\u751f\u53ef\u6301\u7eed\u73b0\u91d1\u6d41\u3002 Paraguin\u7684FDE\u548c\u8fd0\u8425\u6218\u7565\u65b9\u5411\u5728Q3\u5f97\u5230\u4e86\u9a8c\u8bc1\u3002 \u6570\u5b57\u5065\u5eb7\u9886\u57df,\u6211\u4eec\u6301\u7eed\u63a8\u8fdb\u6b66\u6c49\u534f\u548c\u533b\u9662\u3002 \u94f6\u5ca9\u667a\u80fd\u4f53\u751f\u6210\u5e73\u53f0\u9879\u76ee,\u8865\u5145\u65b0\u836f\u4e34\u5e8a\u8bd5\u9a8c\u5168\u5468\u671f\u7684\u667a\u80fd\u5316\u5347\u7ea7\u3002 \u7ba1\u7406\u516d\u5927\u7c7b\u77e5\u8bc6\u5e93\u548c2000\u4e07\u6761\u95e8\u8bca\u6570\u636e,\u652f\u649166\u4e2a\u667a\u80fd\u4f53\u548c200\u4e2aSKILLS\u3002 In\u5f71\u50cf\u4e91\u65b9\u9762,\u75286\u5e74\u65f6\u95f4\u8dd1\u901aAI\u52a0\u8fd0\u8425\u7684\u5546\u4e1a\u6a21\u5f0f,\u843d\u5730\u6c5f\u82cf\u3001\u91cd\u5e86\u3001\u6e56\u5317\u3001\u7518\u8083,\u5e76\u4ece\u6570\u5b57\u5f71\u50cf\u7684\u4e91\u670d\u52a1\u5ef6\u4f38\u5230\u533b\u7597\u589e\u503c\u670d\u52a1\u548c\u6570\u636e\u8981\u7d20\u8fd0\u8425\u3002 \u4eca\u5e74,\u5728\u7518\u8083\u7684\u667a\u5e93\u5b89\u5eb7\u9879\u76ee,\u83b7\u5168\u56fd\u667a\u6167\u533b\u4fdd\u5927\u8d5b\u603b\u51b3\u8d5b\u4e00\u7b49\u5956\u3002 \u91d1\u878d\u670d\u52a1\u9886\u57df,\u6211\u4eec\u4e2d\u6807\u4e0a\u6d77\u94f6\u884c,\u5bf9\u516c\u53d7\u4fe1\u4e1a\u52a1\u3002",
+   "startSeconds": 798.8499999999999,
+   "endSeconds": 907.3199999999999
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jackie Zuo",
+   "speakerRole": "Other",
+   "text": "In Enterprise Clouds, revenue rates remain 720 million. We believe AI can transform every industry, and all these AI applications will ultimately need to run on a cloud platform. Our focus is to deepen our understanding of each industry and conduct FDE projects that generate recurrent operating revenue. We remain open to a broad range of open source and industry-specific models without being tied to any single underlying model. We use ontology modeling to turn business objects, relationships, rules, and knowledge into business semantics that can be processed and traced. Through our FDE approach, we work on-site with customers to identify use cases, define problems, build rapid prototypes, validate solutions, and turn the results into reusable assets and products. Specialized Asian work badge provides a single entry point for digital employees in core roles for our customers, bringing AI into business workflows. Long-term operational contracts and token revenue sharing provides sustainable cash flow for us. Our enterprise cloud FDE and operations strategy gain further validation in Q3. In digital health, we continue to advance the Clinical Research Agent Generation Platform project at Wuhan Uni Hospital, supporting intelligent services across the full life cycle of new drug clinical trials. The platform manages six categories of knowledge bases and 20 million outpatient records, supporting six agents and over 200 skills. In Medical Imaging Cloud, we have spent six years validating an AI-plus operations business model with deployments in Jiangsu, Chongqing, Hubei, and Gansu. We have expanded from cloud services for digital imaging into healthcare value-added services and data access operations. This year, our project in Gansu won first prize in the national finals of the smart healthcare fund competition in financial services. We won a corporate credit autology modeling consulting project with Bank of Shanghai, creating a model case covering the full corporate credit workflow. In public services, we develop agents for Zhuhai covering end-to-end government and enterprise office workflows, helping front-line staff improve overall office productivity by more than 30%.",
+   "startSeconds": 928.7,
+   "endSeconds": 1098.01
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Zou Tao",
+   "speakerRole": "Chairman",
+   "text": "\u5728\u4ea7\u54c1\u6280\u672f\u65b9\u9762,\u6211\u4eec\u805a\u7126AI\u667a\u80fd\u4f53\u65f6\u4ee3\u7684\u8bad\u7ec3\u548c\u63a8\u7406\u573a\u666f,\u592f\u5b9e\u4ea7\u54c1\u6280\u672f\u80fd\u529b,\u672c\u5b63\u5ea6\u5b8c\u5584\u4e86\u5305\u542b\u5e95\u5c42\u8bad\u7ec3,\u4e2d\u95f4\u5c42\u6a21\u578b\u670d\u52a1\u3002 \u4ee5\u53ca\u4e0a\u5c42\u667a\u80fd\u4f53\u6258\u7ba1\u7684\u4e09\u5c42\u4ea7\u54c1\u77e9\u9635\u4f53\u7cfb,\u5206\u522b\u5bf9\u5e94\u661f\u7ea2\u8fc5\u63a8\u5e73\u53f0\u3001\u661f\u6d41\u6a21\u578b\u5e73\u53f0\u4ee5\u53ca\u661f\u6e90Agent Key\u7684\u5e73\u53f0,\u6301\u7eed\u8fed\u4ee3\u6743\u6218\u80fd\u529b\u3002 \u672c\u5b63\u5ea6,\u661f\u6d41\u6a21\u578b\u670d\u52a1\u3001\u65b0\u589e\u667a\u80fd\u6a21\u578b\u8def\u7531\u4e0eBatch\u63a8\u7406\u63a5\u53e3,\u964d\u4f4e\u591a\u6a21\u578b\u63ed\u9732\u4ee5\u5d4c\u79fb\u6210\u672c\u3002 We\u63a8\u51fa\u65b0\u5143AgentKit Studio\u4ea7\u54c1,\u4e3a\u4f01\u4e1a\u63d0\u4f9b\u652f\u6301\u7aef\u4e91\u534f\u540c\u4e0e\u591a\u667a\u80fd\u4f53\u534f\u4f5c\u7684\u53ef\u89c6\u5316\u5f00\u53d1\u548c\u8fd0\u884c\u5de5\u4f5c\u53f0,\u540c\u65f6\u5f3a\u5316\u65b0\u5143AgentKit\u4e0e\u65b0\u6d41\u6a21\u578b\u5e73\u53f0\u7684\u534f\u540c,\u6253\u901a\u77e5\u8bc6\u5e93,\u6301\u4e45\u5316\u8bb0\u5fc6\u548c\u6a21\u578b\u670d\u52a1\u80fd\u529b,\u5145\u5206\u5229\u7528\u91d1\u5c71\u4e91\u5728\u6a21\u578b\u5c42\u548c\u54c8\u5c3c\u65af\u67b6\u6784\u5c42\u5f00\u653e\u7684\u4f18\u52bf\u3002 \u5e6b\u52a9\u4f01\u696d\u5ba2\u6236\u805a\u7126\u696d\u52d9\u50f9\u503c\u5275\u9020\u3002\u540c\u6642,\u6211\u5011\u806f\u5408\u4f9b\u61c9\u93c8\u5925\u4f34\u6301\u7e8c\u843d\u5730\u570b\u7522\u7b97\u529b\u5e03\u5c40,\u8207\u4e3b\u6d41\u570b\u7522\u82af\u7247\u5ee0\u5546\u6700\u65b0\u4e00\u4ee3\u7522\u54c1\u5b8c\u6210\u4e86\u6e2c\u8a66\u548c\u9069\u914d\u3002\u9032\u4e00\u6b65,\u524d\u77bb\u6027\u5f37\u5316\u4e86\u6211\u5011\u96f2\u8a08\u7b97\u57fa\u790e\u8a2d\u65bd\u7684\u81ea\u4e3b\u53ef\u63a7\u6027,\u70ba\u516c\u53f8\u672a\u4f86\u7684\u7a69\u5065\u767c\u5c55\u6253\u4e0b\u4e86\u5805\u5be6\u7684\u57fa\u790e\u3002",
+   "startSeconds": 1105.67,
+   "endSeconds": 1196.15
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jackie Zuo",
+   "speakerRole": "Other",
+   "text": "In products and technology, we continue to strengthen our capabilities for training and inference in the AI agent era. This quarter, we further developed a three-layer product volume covering model training, model services, and agent hosting through our Xinhong training and inference platform, Starflow model platform, and AgentKeed platform, respectively. We continue to upgrade our full stack capabilities. StartFlow added intelligent model routing and batch inference APIs, reducing the cost of integrating and switching between models while improving throughput for several core models by up to 140%. We also launched AgentKid Studio, a visual development and runtime work batch supporting device cloud coordination and multi-agent collaboration. We strengthen integration between AgentKid and StartFlow across knowledge bases, persistent memory, and model services. Our open approach at both the model and harness architecture layers help enterprise customers focus on creating business value. At the same time, we continue to expand our domestic computing resources with the supply chain partners. We completed testing and integration with the next-generation products from mainstream domestic chip providers, further strengthening the independence and control of our cloud infrastructure and setting a solid foundation for sustainable growth.",
+   "startSeconds": 1197.1,
+   "endSeconds": 1299.32
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Zou Tao",
+   "speakerRole": "Chairman",
+   "text": "\u800c\u662f\u5ba2\u6237\u9700\u6c42\u7684\u786e\u5b9a\u6027\u3001\u4ea4\u4ed8\u7684\u7a33\u5b9a\u6027\u548c\u53ef\u6301\u7eed\u7684\u8d44\u672c\u56de\u62a5\u3002\u91d1\u5c71\u4e91\u5c06\u575a\u6301\u4ee5\u5ba2\u6237\u8ba2\u5355\u9700\u6c42\u51fa\u53d1,\u5ba1\u614e\u89c4\u5212\u8d44\u672c\u652f\u51fa\u6269\u5f20,\u4ee5\u5f39\u6027\u7b97\u529b\u670d\u52a1\u3001MAS\u63a8\u7406\u4e1a\u52a1\u548cFDE\u4e1a\u52a1\u6301\u7eed\u63d0\u5347\u53d8\u73b0\u6548\u7387,\u4ee5\u66f4\u5f3a\u7684\u76c8\u5229\u80fd\u529b\u548c\u73b0\u91d1\u521b\u9020\u80fd\u529b\u56de\u9988\u80a1\u4e1c\u5bf9\u516c\u53f8\u957f\u671f\u4ee5\u6765\u7684\u652f\u6301\u3002",
+   "startSeconds": 1317.97,
+   "endSeconds": 1332.87
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jackie Zuo",
+   "speakerRole": "Other",
+   "text": "Looking ahead, competition in AI cloud services will depend on the visibility of customer demand, reliable service delivery, and sustainable returns on capital, rather than investment scale alone. Kingsoft Cloud will continue to plan capital expenditure expansion prudently based on customer orders. and improve monetization through flexible computing services, mass inferences, and FDE businesses. We aim to reward our shareholders' longstanding supports with stronger cash generation capability and probability. With that, I will hand the call over to our CFO, who will review our third quarter financial results.",
+   "startSeconds": 1338.68,
+   "endSeconds": 1384.42
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Li Yi",
+   "speakerRole": "CFO",
+   "text": "Thank you, Mr. Zhou, and thank you all for joining the call today. I will now discuss the third quarter financial results using RMB and currency. Before we walk through the details of financial results for the third quarter, I would like to highlight the following aspects. First, our quarterly revenue achieved another record high, reaching 3.5 billion this quarter, with year-over-year growth accelerating to 40%. AI Cloud has become the primary engine of our top-line growth, recording growth billions of 1,683 million, and year-over-year growth of 150%. Accounting for only half of our total revenue versus less than one-third a year ago. Second, our profitability has improved further. Our adjusted growth margin rose to 15.7% from 15.4% last quarter. Adjusted operating profit margin further improved to 4.4% from 4% last quarter. An adjusted EBITDA margin improved to 39.6% from 35.8% last quarter. We have actively conducted reprising for AI cloud contracts expiring in the past quarter to the latest market rates, which will have a positive impact to our future margins. Third, we accelerate our capital expenditure during the quarter. Founded by Customer Repairment and Operating Cash Flow, total capex reached $8.45 billion this quarter, including $6.2 billion cash capex and $2.2 billion leasing capex. As a result, our capex in the first nine months reached $14.7 billion, close to our four-year best-case capex of $15 billion. The first deployment and investment in the second half of this year is expected to translate into higher increment revenue in 2027. On the founding side, as shown in our cash flow statement, nearly 100% of our cash capacity this quarter was covered by customer repayments and our operating cash flows, as we did in the previous quarter. Now, I will walk you through our financial results for the third quarter of 2026. This quarter, total revenues were $3,478 million, up 40% year-over-year, or 30% quarter-over-quarter. Of these, revenues from public cloud services were $2,757 million. Up 57% from $1,752 million in the same quarter last year. Room use from enterprise cloud services reached $721 million compared with $726 million in the same quarter last year. Total cost of room use reached $2,138 million, up 40% year-over-year. Primarily driven by AI cloud-related costs. Specifically, IDC costs rose by 37% year-over-year from $776 million to $1,060 million, mainly due to high rack services and short-term equipment rental costs to support our AI cloud business. Deputation and amortization expenses grew by 89% year-over-year, from $650 million in the third quarter of 2025 to $1,230 million this quarter, largely attributable to newly acquired and leased AI cloud infrastructure, including service and networking equipment. Solution development and service costs decreased by 6% year-over-year, from $596 million in the prior year period to $557 million, mainly due to the reduction in enterprise solution headcount. Fulfillment and other costs combined came in at $19 million, compared with $76 million in the same period last year. Our adjusted gross profit for the quarter was $546 million, up 39% year-over-year, and up 16% quarter-over-quarter. Adjusted gross margin stood at 50.7%, up from 50.4% in the previous quarter, and largely stable, compared with 15.8% in the third quarter last year. The code of cloud growth, margin improvement, mainly reflected our efforts in actively repricing our existing AI cloud contracts. Turning to operating expenses, excluding share-based compensation costs, total adjusted operating expenses were $436 million, largely stable, compared with $421 million in the same quarter last year. Underscoring our disciplined expense measurement. Specifically, adjusted research and development expenses were $178 million, down 5% year-over-year. Our adjusted selling and marketing expenses were $140 million, down 11% year-over-year. And adjusted general and administrative expenses were $144 million. Up 37% year-over-year, primarily due to higher credit-loss provisions. Our adjusted operating profit was $153 million, compared with $15 million in the same quarter last year, and $124 million in the previous quarter. Adjusted operating profit margin expanded further to 4.4% this quarter from 0.6% a year ago and 4% last quarter. The continued operating profit margin expansion was mainly supported by strong top-line growth, stable growth margin, and improved operational leverage. Our adjusted net loss was $65 million, compared with adjusted net profit of $29 million in the same quarter last year and adjusted net loss of $60 million in the previous quarter. The year-over-year change in the board line was mainly due to higher interest expenses during this quarter and one-off subsidiaries recorded in the third quarter last year. To provide more clarity on the $205 million interest expenses this quarter, I would like to highlight that this profit and loss item includes interest on bank loans, listing interest derived from financial lease contracts, as well as long cash interest expenses recognized when receiving customer prepayments. Excluding the last component, interest expense from bank loans and financial leasing was around two-thirds of our total interest expenses. Our loan gap EBITDA reached $1,378 million, an increase of 67% from $827 million in the same quarter last year. Long-gap EBITDA margin reached 39.6%, compared with 33.4% in the same quarter last year and 35.8% in the previous quarter. Many reflect improved operating profit and a high proportion of depreciation in our cost mix as we continue investing in our AI cloud business. As of September 30, 2026, our cash and cash equivalents stood at $6,203 million, compared with $4,674 million as of June 30, 2026. The court-of-court increased reflected state operational cash flows and increased financing balance, partially offset by capital deployment in AI-related CAPACs. In terms of capital market recognition, our MSCI ESG rating was upgraded to the highest rating AAA recently. Marking the third rate upgrade since 2022. This achievement highlights our continued commitment to strengthening ESG governance and creating long-term values. In addition, Hens Indexes has announced the conclusion of Kingsoft Cloud in the Hensin Tech Index in November 20th, which will be effective from December 7th. This major index in conclusion is expected to further enhance our capital market visibility and stock liquidated. Looking ahead, despite ongoing challenges, we continue seeing robust AI cloud demand from our customers. We will pay our future investment according to customer demand. Actively manage existing computer resources to generate better returns and deliver high-quality growth for our shareholders. Thank you, Jackie.",
+   "startSeconds": 1386.54,
+   "endSeconds": 2016.6799999999998
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jackie Zuo",
+   "speakerRole": "Other",
+   "text": "Thank you, AC. This concludes our prepared remarks. We will now begin our Q&A session. If possible, please ask your questions in both Mandarin and English. Operator, please go ahead.",
+   "startSeconds": 2017.8600000000001,
+   "endSeconds": 2031.7600000000002
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. To ask a question, please press star 1-1 on your telephone and wait for your name to be announced. To withdraw your question, please press star 1-1 again. Once again, please press star 1-1 to ask a question. We are now going to proceed with our first question, and the questions come from the line of Li Peng Zhao from CICC. Please ask a question.",
+   "startSeconds": 2033.06,
+   "endSeconds": 2058.18
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Li Peng Zhao",
+   "speakerRole": "Analyst \u2014 CICC",
+   "text": "Thank you. Good evening, Mr. Joe, Ms. Lee and Jackie. Thanks for taking my questions, and congrats on the very good search Q3 results. I have two questions here. First is related to the capex expectation. Given the recent pickup in supply chain uncertainty, how is management responding operationally? Do you expect any impact on current procurement plans or order fulfillment? What is your next year capex expectation and how is the mix structured across categories? And second is about the industry cloud. Where are we in the transition to FDE model? What are clients actually asking for and how strong is their willingness to pay? Thanks.",
+   "startSeconds": 2062.52,
+   "endSeconds": 2168.06
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Tian Kai-Yan",
+   "speakerRole": "Other",
+   "text": "I would like to answer the question. From the\u5b8f\u89c2 side, since the 2022 year of the GPT moment, the global supply market market has suffered a lot of economic economic and economic crisis. So, the entire business of China and us will always be able to deal with, and to keep the high-level and high-level growth. Well, we actually had to do a look at that the U.S. has been a long-term\u8d8b\u52bf. In the current situation, we can see that this is in our forecast. So we also have to do a long-term approach. We are going to do a long-term approach for the past few years. \u6784\u5efa\u7684\u4f9b\u5e94\u94fe\u7684\u97e7\u6027\u548c\u591a\u6837\u6027\u6765\u505a\u59a5\u5584\u7684\u5e94\u5bf9 So, this is, according to the power of the supply chain, CUDA and BLEA, the increase, and the increase, and the growth of the supply chain, this kind of perspective, there are also some useful factors. So, from this perspective, we don't think there are a lot of impacts, so we don't have a lot of influence, so we don't have a lot of influence, so we don't have a lot of influence. \u90a3\u4e48\u5176\u6b21\u5462 \u6211\u4eec\u73b0\u5728\u5df2\u7ecf\u7b7e\u7ea6\u7684 \u6240\u6709\u9879\u76ee\u6240\u9700\u7684\u4f9b\u5e94\u94fe\u7684\u8d44\u6e90 \u5176\u5b9e\u6211\u4eec\u5df2\u7ecf\u5b8c\u5168\u9501\u5b9a\u4e86 \u6240\u4ee5\u6211\u4eec\u7684\u4ea4\u4ed8\u8ba1\u5212 \u4e0d\u4f1a\u53d7\u5230\u65b0\u89c4\u7684\u95f4\u63a5\u5f71\u54cd \u90a3\u4e48\u6700\u540e\u5462 \u5bf9\u4e8e\u65b0\u589e\u91c7\u8d2d\u7684\u9700\u6c42 \u6211\u4eec\u4f1a\u7ee7\u7eed\u62d3\u5bbd\u91c7\u8d2d\u7684\u6e20\u9053 \u7136\u540e\u5462\u4e5f\u5305\u62ec\u63a8\u8fdb \u56fd\u4ea7\u82af\u7247\u7684\u91c7\u8d2d\u548c\u9002\u914d \u6765\u4fdd\u969c\u63d0\u4f9b \u90a3\u4e48\u5173\u4e8eCAPEX\u7684\u95ee\u9898\u5462 \u8bf7\u6211\u4eec\u7684CFO\u674e\u6bc5\u6765\u56de\u7b54",
+   "startSeconds": 2171.31,
+   "endSeconds": 2275.27
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jackie Zuo",
+   "speakerRole": "Other",
+   "text": "Okay, so this is our SVP, Mr. Tian Kaiyan. So, regarding to your question, since the GPT moment in late 2022, the supply chain has faced several rounds of geopolitical disruption. Both China's broader industries and in-south cloud have continued to respond effectively. While maintaining our strong and steady growth. And tighter U.S. controls and technology and cheap exports are long-term trends that we have fully anticipated. We have planned for this over the long term, and we will draw on our supply chain resilience and diversity we have built over the years to respond appropriately. And we saw that the AI development so far is helping to lower the CUDA-related areas and improve compatibility across heterogeneous computing resources. The strategic rise of domestic chips is another positive factor. So, we do not expect any significant impact that we would be unable to manage, and we see no reason for that. And to be more specific, firstly, we currently do not operate computing We are collecting resources overseas, and so we are not directly affected by the new rules. And second, we have already secured the resources required for our contracted projects, so their delivery schedules are not affected by the new rules as well. And third, for the new procurement needs, we will continue to broaden our sourcing channels, including procurement and integration and compatibility of the domestic chips. Now, please turn to Mr. Li for CapEx question.",
+   "startSeconds": 2276.14,
+   "endSeconds": 2410.59
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Li Yi",
+   "speakerRole": "CFO",
+   "text": "Thank you, Li Ping. Before walking through our 2026 CapEx outlook, I would note that the capital investment was made in 2026, laid the foundation, and established the baseline for our revenue growth in 2027. CAPEX pickups in the third quarter reached RMB $8.5 billion on a fall base, including financial lease. Cumulative fall basis, CAPEX for the first nine months, a monthly run being $47 billion, close to a four-year base case of RMB $15 billion. As reflected in our cash flow statement, operational cash flow, including customer prepayments, has largely covered cash capex over the past two cultures, consistent with our disciplined capital allocation framework. Our 2026 Capac Outlook mix and funding arrangements remain under-actually review. We will determine the overall spending level and mix between outright purchase analysis encoded by underlying customer demand, delivery timelines, and project return profiles. On the funding front, we will coordinate caches. Outflows across internal cash reserves, customer collections, and prepayments, scheduled lease prepayments, and other potential funding alternatives. We will share an update with you once our CAPEX plan is finalized. Thank you, Li Ping.",
+   "startSeconds": 2411.33,
+   "endSeconds": 2508.76
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jackie Zuo",
+   "speakerRole": "Other",
+   "text": "Operator, next one.",
+   "startSeconds": 2517.18,
+   "endSeconds": 2518.64
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "We are not going to proceed.",
+   "startSeconds": 2519.54,
+   "endSeconds": 2521.18
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jackie Zuo",
+   "speakerRole": "Other",
+   "text": "Oh, sorry. Sorry. We have a second question on the enterprise cloud. So can we invite Ms. Yu Jun, our VP, who is in charge of our enterprise cloud? Ms. Yu, please.",
+   "startSeconds": 2521.56,
+   "endSeconds": 2539.76
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Yu Jun",
+   "speakerRole": "Other",
+   "text": "Good morning, everyone. Good morning, everyone. Let me answer the second question. First, it's about what the FDE is turning to a kind of stage. By the stage, of course, this may not be the industry. But what we think is that we think in the industry in the FDE, it may be four steps. The first step is the model of the demo, and the proof of concept, which is the proof of concept, and the second step is the process of production production production. \u8fd9\u4e2a\u72b6\u6001\u554a\u7b2c\u4e09\u4e2a\u9636\u6bb5\u6211\u4eec\u628a\u5b83\u53eb\u505a\u8de8\u573a\u666f\u590d\u5236 \u7136\u540e\u7b2c\u56db\u4e2a\u9636\u6bb5\u6211\u4eec\u8ba4\u4e3a\u662f\u6301\u7eed\u554a\u8fd9\u4e2a\u8fd0\u8425\u548c\u5ba2\u6237\u7684 \u5ba2\u6237\u9636\u6bb5\u90a3\u4e48\u4ece\u6211\u4eec\u76ee\u524d\u7684\u8fd9\u4e2a\u9636\u6bb5\u6211\u8ba4\u4e3a\u5e94\u8be5\u5904\u4e8e\u554a \u56e0\u4e3a\u4ed6\u5df2\u7ecf\u5b8c\u6210\u4e86\u4ece\u6280\u672f\u9a8c\u8bc1\u5230\u8fdb\u5165\u8fd9\u4e2a\u4e1a\u52a1\u843d\u5730 \u5c31\u662f\u6b63\u5728\u4ece\u4ed6\u5df2\u7ecf\u5b8c\u6210\u4e86\u6280\u672f\u9a8c\u8bc1\u76ee\u524d\u5176\u5b9e\u662f\u4ece\u6280\u672f\u9a8c\u8bc1 \u5f00\u59cb\u8fdb\u5165\u8fd9\u4e2a\u4e1a\u52a1\u843d\u5730\u7684\u9636\u6bb5 \u6240\u4ee5\u6211\u628a\u5b83\u8ba4\u4e3a \u6211\u4eec\u5e94\u8be5\u662f\u5904\u5728step 2 \u5355\u573a\u666f\u751f\u4ea7\u4e0a\u7ebf \u5230\u8fd9\u4e2a\u8de8\u573a\u666f \u590d\u5236\u7684\u8fd9\u4e48\u4e00\u4e2a\u9636\u6bb5 \u90a3\u4e48\u521a\u521a \u8fd9\u4e2a\u6211\u4eec\u7684CEO\u5468\u6d9b \u5728\u4ed6\u7684\u8fd9\u4e2a\u9648\u8ff0\u4e2d \u5df2\u7ecf\u8bf4\u4e86 \u5c31\u7ecf\u5e38\u6211\u4eec\u76ee\u524d\u5728 \u8fd9\u4e2a\u533b\u7597\u884c\u4e1a \u6211\u4eec\u628a\u8fd9\u4e2a \u8fd9\u4e2a\u8fd9\u4e2a\u573a\u666f\u8fd0\u7528\u4e8e\u8fd9\u4e2a\u4e34\u5e8a\u7684\u8fd9\u4e2a\u7814\u7a76\u7684\u8fd9\u4e2a\u9886\u57df \u8fd9\u4e2a\u9886\u57df\u6211\u4eec\u5df2\u7ecf\u63a8\u51fa\u4e8660\u591a\u4e2a\u8fd9\u4e2a\u667a\u80fd\u4f53 \u76ee\u524d\u6765\u8bf4\u4e5f\u5728\u9010\u6b65\u7684\u5728\u5404\u4e2a\u79d1\u5ba4\u53bb\u505a\u4e0a\u7ebf \u90a3\u53e6\u5916\u4e00\u4e2a\u5728\u91d1\u878d\u884c\u4e1a \u6211\u4eec\u8ddf\u4e00\u5bb6\u56fd\u6709\u7684\u5927\u578b\u94f6\u884c \u6211\u4eec\u5df2\u7ecf\u5b8c\u6210\u4e8611\u4e2a\u6570\u5b57\u5458\u5de5\u7c7b\u578b \u5728\u8fd9\u4e2a\u63a2\u7d22\u9886\u57df\u7684\u4e00\u4e2a\u5b9e\u8df5 \u8fd9\u4e2a\u9886\u57df\u5927\u6982\u8de8\u8d8a\u4e86\u6574\u4e2a\u5bf9\u516c\u4fe1\u8d37\u7684\u4ee3\u524d\u4ee3\u4e2d\u548c\u4ee3\u540e\u7684\u4e00\u4e2a\u9636\u6bb5 \u6240\u4ee5\u6211\u4eec\u76ee\u524d\u5904\u4e8e\u4e00\u4e2a\u5355\u573a\u666f\u751f\u4ea7\u4e0a\u7ebf\u5230\u8de8\u573a\u666f\u590d\u5236\u7684\u8fd9\u4e48\u4e00\u4e2a\u9636\u6bb5 \u90a3\u4e48\u4ece\u4e2d\u56fd\u5e02\u573a\u6211\u4eec\u6765\u770b\u6574\u4e2a\u4f01\u4e1a\u7684\u91c7\u8d2d\u91cd\u70b9\u5462 \u539f\u6765\u53ef\u80fd\u662f\u6a21\u578b\u548c\u5e73\u53f0 \u90a3\u73b0\u5728\u9010\u6b65\u4e5f\u5728\u8f6c\u5411\u80fd\u591f\u4ea7\u751f\u4e1a\u52a1\u4ef7\u503c\u7684\u8fd9\u4e2a\u5e94\u7528 \u6211\u89c9\u5f97\u7f8e\u56fd\u7684\u5934\u90e8\u516c\u53f8 \u5b83\u5df2\u7ecf\u8bc1\u660e\u4e86\u5ba2\u6237\u613f\u610f \u4e3a\u4e86\u80fd\u591f\u6539\u5584\u6838\u5fc3\u4e1a\u52a1\u7684AI \u6301\u7eed\u4ed8\u8d39 \u4f46\u662f\u4e2d\u56fd\u5e02\u573a\u7684 \u5c31\u662f\u76ee\u524d\u4e2d\u56fd\u5e02\u573a \u6211\u4eec\u8ba4\u4e3a\u662f\u6574\u4e2a\u5e94\u7528\u91c7\u8d2d\u6b63\u5728\u5f62\u6210 \u63a5\u4e0b\u6765\u7684\u5173\u952e\u662f\u770b\u80fd\u4e0d\u80fd\u4ece \u4e00\u6b21\u6027\u7684\u5efa\u8bbe\u8d70\u5411\u6301\u7eed\u4f7f\u7528\u548c \u7eed\u8d39 \u90a3\u5bf9\u4e8e\u91d1\u5c71\u6765\u8bf4 \u6211\u4eec\u884c\u4e1a\u4e91\u8f6c\u578b\u7684\u6838\u5fc3\u7684\u8bdd\u662f \u6211\u4eec\u539f\u6765\u4ece\u4e91\u8d44\u6e90\u7684\u4ea4\u4ed8\u8d70\u5411\u670d\u52a1\u5ba2\u6237\u7684\u4e1a\u52a1\u6d41\u7a0b \u6211\u4eec\u76ee\u524d\u63a8\u8fdb\u7684FDE\u6a21\u5f0f\u4e5f\u662f\u4ee5\u672c\u4f53\u9a71\u52a8\u7684\u5927\u6a21\u578b \u5728\u4f01\u4e1a\u5e94\u7528\u843d\u5730\u7684\u5229\u7528\u8fd9\u6837\u7684\u4e00\u5957\u5de5\u7a0b\u65b9\u6cd5 \u7136\u540e\u8ba9\u5de5\u7a0b\u56e2\u961f\u6df1\u5165\u5230\u5ba2\u6237\u73b0\u573a \u7136\u540e\u628aAI\u843d\u5b9e\u5230\u76f8\u5e94\u7684\u533b\u7597\u548c\u91d1\u878d\u7684\u4e00\u4e9b\u884c\u4e1a\u7684\u6838\u5fc3\u4e1a\u52a1\u6d41\u7a0b\u4e2d \u76ee\u524d\u6211\u4eec\u9009\u7684\u4e5f\u662f\u5177\u6709\u8fd9\u4e2a\u6807\u6746\u6027\u610f\u4e49\u7684 \u8fd9\u6837\u7684\u4e00\u4e9b\u5ba2\u6237\u548c\u6848\u4f8b \u7136\u540e\u5462\u6211\u4eec\u672a\u6765\u5e0c\u671b\u628a\u8fd9\u4e9b\u6210\u529f\u7ecf\u9a8c \u6c89\u6dc0\u4e3a\u53ef\u8d1f\u8d23\u7684\u4ea7\u54c1 \u90a3\u5766\u767d\u8bf4\u6211\u89c9\u5f97\u5728AI\u65f6\u4ee3 \u884c\u4e1a\u4e91\u7684\u8fd9\u4e2a\u89e3\u51b3\u65b9\u6848 \u5b83\u672c\u8d28\u4e0a\u662f\u5728\u4ea4\u4ed8\u4e00\u4e2a\u8fd9\u4e2a\u6570\u5b57\u52b3\u52a8\u529b\u7cfb\u7edf \u6240\u4ee5\u5462\u6211\u4eec\u662f\u5e0c\u671b\u80fd\u591f\u5f62\u6210\u5c31\u662f\u5b9e\u65bd\u6536\u5165 \u52a0\u4e0a\u6301\u7eed\u5e73\u53f0\u548c\u8fd0\u8425\u6536\u5165\u7684\u8fd9\u6837\u7684\u4e00\u4e2a\u7ed3\u6784 That's what we're going to do with the specific environment to show the price. Then we're going to do the cost of the cost. The same thing we need to do is... \u540c\u65f6\u7684\u8bdd,\u5982\u679c\u6211\u4eec\u80fd\u591f\u901a\u8fc7\u4ea7\u54c1\u7684\u590d\u7528,\u964d\u4f4e\u540e\u7eed\u7684\u4ea4\u4ed8\u6210\u672c,\u6211\u4eec\u6765\u9010\u6b65\u63d0\u5347\u6536\u5165\u7684\u53ef\u6301\u7eed\u6027\u548c\u6211\u4eec\u7684\u4e00\u4e2a\u76c8\u5229\u7684\u4e00\u4e2a\u89c4\u6a21\u3002 \u5f53\u7136\u6211\u4eec\u4e5f\u6e05\u695a,\u5c31\u662f\u5ba2\u6237\u613f\u610f\u8bd5\u7528\u6216\u8005\u4e0e\u613f\u610f\u957f\u671f\u4ed8\u8d39\u4e4b\u95f4\u5462,\u80af\u5b9a\u8fd8\u6709,\u5c24\u5176\u5728\u4e2d\u56fd\u5e02\u573a\u8fd8\u662f\u6709\u4e0d\u5c11\u5de5\u4f5c\u8981\u505a\u3002 So we have to use this, the current event, the current event, the current event, the current event, and then we will see the future of the customer. Thank you. Thank you. So, we all have AI, you have to do this, and we all have to do this, and we all have to do it. This is a very important issue for us to keep in mind. Another one is on-line after, it will not always be useful. Because the data, the data, the model, the process, the process, the process, the process, and the process. So, I think that the three of the customers' needs to change the change, it is clear that the FDE is why this is so important. \u5c31\u662f \u5ba2\u6237\u4f7f\u7528\u5230\u8fd9\u4e2a\u6a21\u578b\u80fd\u529b \u8ba9AI\u5f00\u59cb\u8fdb\u5230\u4f01\u4e1a\u4ee5\u540e\u7684\u8bdd\u5462 \u5b83\u4f1a\u4e00\u76f4\u9700\u8981 \u5c31\u662f\u6709\u4eba\u80fd\u591f\u628a\u4e1a\u52a1\u6570\u636e\u7cfb\u7edf\u548c\u8d23\u4efb\u8fb9\u754c\u80fd\u591f\u628a\u5b83\u8fde\u63a5\u8d77\u6765 \u6240\u4ee5\u5bf9\u6211\u4eec\u6765\u8bf4\u7684\u8bdd\u5462 \u6211\u4eec\u4f1a\u6301\u7eed\u5728\u8fd9\u4e00\u5757\u8fd9\u4e2a\u63a8\u8fdb\u5427 Thank you. \u518d\u63a8\u8fdbAI\u7684\u843d\u5730 \u540c\u65f6\u7684\u8bdd\u5462 \u6211\u4eec\u4e5f\u5728\u8fd9\u4e2a\u8fc7\u7a0b\u4e2d\u53bb\u63a2\u7d22 \u6574\u4e2a\u5ba2\u6237\u7684\u8fd9\u4e2a\u6570\u636e\u6d41\u7a0b\u5c97\u4f4d \u8d23\u4efb\u548c\u8fd0\u8425\u65b9\u5f0f\u7684\u4e00\u4e2a\u6210\u529f \u6240\u4ee5\u4f46\u662f\u5462 \u6211\u4eec\u4e5f\u786e\u5b9e\u770b\u5230\u4e86\u975e\u5e38\u5f3a\u52b2\u7684\u4e00\u4e9b\u5ba2\u6237\u9700\u6c42 \u597d \u8c22\u8c22",
+   "startSeconds": 2540.76,
+   "endSeconds": 2956.33
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jackie Zuo",
+   "speakerRole": "Other",
+   "text": "Okay, let me briefly help translate. So, this is Mr. Yu Jun, our VP of Enterprise Cloud. So, for our FDE business, from overall high level, we regard FDE into four stages. Number one is proof of concept. Number two, the AI workflow for the specific scenario to go online. And third is to copy the single AI workflow to cross different scenarios. And number four is to continuing long-term operations of the same AI workflow. So far for our FDA business, Mr. Zou Tao earlier gave us several examples. On the healthcare industry, the hospital FDA project we're working on, we provided over 60 digital agents. And to help the hospital solve the current problems. And second case is for a SOE bank. We provided 11 digital employees to help work on the corporate lending workflow. So, for the F.D.E., going forward, we think in China's case, The enterprises in the past get used to, you know, just work on the IT project instead of can really help them generate recurrent revenue for this type of IT project. But based on our FDE experience, we will use ontology modeling and deploy our IT experts on-site to work together with the customers. And to provide digital employees to generate token revenues and also to generate reusable products to increase our profitability and profit scale. So in the future, we will focus on building the model case for key customers. And we saw a very strong demand from our customers, and at the same time, we think several problems we will focus to solve. Number one is the long horizon tasks. To help our customers on their AI workflows. And second is the validation of the results. And third is the effectiveness for this AI workflow to work all the time. So we will, to sum up, our FDE project will link up the AI workflow with the data and the results for our customers, and we will consistently work on this FDE method. That's it. Thank you.",
+   "startSeconds": 2957.51,
+   "endSeconds": 3159.52
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "We are now going to proceed with our next question, and the questions come from the line of Wei Xiong from UBS. Please ask your question.",
+   "startSeconds": 3163.54,
+   "endSeconds": 3173.1
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Wei Xiong",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Eh,\u597d\u7684,\u5443,\u8c22\u8c22\u7ba1\u7406\u5c42,\u7ba1\u7406\u5c42\u665a\u4e0a\u597d,\u611f\u8c22\u63a5\u53d7\u6211\u7684\u63d0\u95ee,\u5443,\u6211\u6709\u4e24\u4e2a\u95ee\u9898\u60f3\u8bf7\u6559,\u5443,\u7b2c\u4e00\u4e2a\u662f\u5982\u679c\u4ece\u9700\u6c42\u7aef\u6765\u770b,\u5443,\u54b1\u4eec\u662f\u5426\u80fd\u770b\u5230\u4e00\u4e9b\u65b0\u7684\u884c\u4e1a\u5ba2\u6237\u7c7b\u578b\u6216\u8005\u662f\u4f7f\u7528\u573a\u666f,\u5443,\u53ef\u4ee5\u6210\u4e3a\u672a\u6765\u6301\u7eed\u589e\u957f\u7684\u9a71\u52a8\u529b,\u5443,\u90a3\u5982\u679c\u884c\u4e1a\u9700\u6c42\u6301\u7eed\u65fa\u76db\u7684\u8bdd,\u5443,\u516c\u53f8\u662f\u4e0d\u662f\u4f1a\u8003\u8651\u660e\u5e74\u4e0a\u8c03\u4e91\u670d\u52a1\u7684\u4ef7\u683c,\u90a3\u54b1\u4eec\u9884\u8ba1\u4ef7\u683c\u5f39\u6027\u662f\u600e\u4e48\u6837\u7684,\u5443,\u7136\u540e\u7b2c\u4e8c\u4e2a\u95ee\u9898\u60f3\u8bf7\u6559\u4e00\u4e0b,\u5443,\u7ba1\u7406\u5c42\u80fd\u4e0d\u80fd\u66f4\u65b0\u54b1\u4eecMAS\u5e73\u53f0\u4e1a\u52a1\u7684\u60c5\u51b5, \u6bd4\u5982\u8bf4\u8fd9\u4e2a\u5ba2\u6237\u6570\u554a,\u6536\u5165\u589e\u901f\u554a,\u5229\u6da6\u7387\u7b49\u7b49,\u8fd9\u4e2a\u6700\u65b0\u7684\u8fdb\u5c55\u662f\u600e\u4e48\u6837\u7684,\u7136\u540e\u54b1\u4eec\u7684MAS\u4e1a\u52a1\u76f8\u6bd4\u5176\u4ed6\u4e91\u670d\u52a1,\u5728\u5ba2\u6237\u6536\u5165\u589e\u957f,\u7559\u5b58,\u73b0\u91d1\u6d41\u7b49\u65b9\u9762\u6709\u54ea\u4e9b\u5dee\u5f02,\u90a3\u6211\u4e5f\u81ea\u5df1\u7ffb\u8bd1\u4e00\u4e0b\u3002 Thank you, Majum, for taking my questions. First, from the demand perspective, what are the new enterprise customer types and use cases that could support our growth outlook? And do we consider to raise prices for cloud services next year? And how should we think about the upside from here? And second, could management update us on the mass business, including customer number, revenue growth, and margins? What are the latest trends? And how does our mass business compare to the other AI services in terms of growth, retention, and cash flow? Thank you.",
+   "startSeconds": 3175.91,
+   "endSeconds": 3251.27
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Tao Liu",
+   "speakerRole": "Other",
+   "text": "Okay, this is the SVP of the company, Luton. I will respond for these questions. So the first question is, you know, in the terms of application scenarios, beyond AI coding, we mentioned before, and we also see in customers demand emerging in new scenarios, something like AI office workload and personal assistance, and also AI for science. And for example, as our CEO mentioned, we are providing token services for WPS new product, which is the WPS CoMate. Now we are the major provider of these applications, and also we have seen the rapid increase of this business. And also, we have observed rapid growth in token usage in AI office, other AI office customers, and also personal agent companies are growing very quickly. And also, based on the October figure, its token call volume already ranks first among our mass customers. And also, you know, in the Q3, we also already made the adjustment to a certain short-term and their price flexibility computing power contract, which has already contributed a little to the improvement of this quarter's benefit, and also in the next quarter and the next year, it will also have good benefits on that. And we will actively adjust the pricing based on the market supply and demand and specific contract terms to reflect the market value of the resource we have. So this is the first question's answer. And for the second one, yes. Talking about the mass revenue, you know, our mass revenues remain generally stable quarter over quarter in Q3, accounting for a very high single-digital percentage of AirCloud revenues. Now, our Starflow platform currently offers more than 180 models and has onboarded over 300 customers, which is increasing very quickly. The depreciation advantage of our Mars platforms compared to other computers is lying on the openness and the neutrality of our company. And also, you know, customers can choose models by tasks. And we are currently having the intelligence routine recommendations for the models. So customer can directly select one model from TeamSoft Cloud, and we will choose different models for their applications. And after release of DeepSeq's open source inference frameworks, you can see we responded very quickly. And currently, the DeepSeq-related models are increasing very quickly on our cloud. Also, in November, currently, our daily talking usage is about three times over three months ago. So for a product portfolio perspective, you know, we are offering the total solution of AMS, which is not only, you know, the training and inferencing platforms, but also we are providing, you know, token services. And after that is, you know, we are providing agent kit, which is a platform can support different agents running on the cloud and also the sandbox services, the memory services, and RIG services. So customers can have all the agents running business, running our public cloud, and meanwhile, we are providing the private total inference and agent platforms to customers, which is under development, and we will deliver these applications maybe in the next quarter. And currently, we are talking to some big industry companies in China about the private token usage in their companies.",
+   "startSeconds": 3253.42,
+   "endSeconds": 3516.17
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Zou Tao",
+   "speakerRole": "Chairman",
+   "text": "Okay, that's all this answer about that question. Thank you.",
+   "startSeconds": 3519.79,
+   "endSeconds": 3523.67
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "We are now going to proceed with our next question. And the questions come from the line of Daily Lee from Bank of America Securities. Please ask a question.",
+   "startSeconds": 3525.47,
+   "endSeconds": 3535.83
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Daley Li",
+   "speakerRole": "Analyst \u2014 Bank of America Securities",
+   "text": "Thank you very much. Thank you very much. I have two questions. The first question is, I would like to ask for this question. \u7ecf\u8425\u7684\u5229\u6da6\u7387\u8c03\u6574\u548c\u7ecf\u8425\u7387\u4e5f\u662f\u6539\u5584\u554a,\u60f3\u95ee\u4e00\u4e0b\u672a\u6765\u7ba1\u7406\u5c42\u5bf9\u4e8e\u672a\u6765\u8fd9\u4e2a\u7ecf\u8425\u5229\u6da6\u7387\u7684\u4e00\u4e2a\u5c55\u671b,\u6216\u8005\u8bf4\u516c\u53f8\u957f\u671f\u7684\u8fd9\u4e2a\u7a33\u6001\u7684\u4e00\u4e2a\u6bdb\u5229\u7387\u6216\u8005\u7ecf\u8425\u7387\u4e00\u4e2a\u6c34\u5e73\u662f\u600e\u4e48\u9884\u671f\u7684? The second question is about the next year we will continue to develop a business plan, and how do we plan to build a business plan, and how do we plan to build a business plan? Alright, I'll go over here. Thanks, Ms. Ben, for taking my question. I have two questions here. One is regarding our margin expansion. We see in this quarter, opening margin expand year over year. And how do you think about the opening margin expansion trend in the following quarter or next year? What could be your targeted long-term normalized net profit margin or gross profit margin? My second question is about our financing strategy to support next year business expansion. Could management introduce your financing strategy or channels and financing demand? Thank you.",
+   "startSeconds": 3538.9,
+   "endSeconds": 3628.81
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Li Yi",
+   "speakerRole": "CFO",
+   "text": "Thank you, Dali. As you see, our operating margin has improved materially this year. On a gap basis, operating margin turned positive for the second consecutive quarter. On a non-gap basis, operating margin reached 4.4% this quarter, representing a 3.8 percentage point improvement year-on-year. This margin expansion reflects combination of growing revenue scale, strong operational average, and disciplined expense management. We are also seeing steady improvement in growth margin, supported by a better mix of high-value workloads and ongoing resource efficiency gaps. Internally, our operating target for next year is to develop productive adjusted not-perfect. Over the longer term, we aim to gradually expand our operating margin into the 10% to 50% range. This will be underpainted by scaling our high-margin offerings, including mass, flexible, computer, and SD solutions, which we believe create structural upside to our profitability profile. The second question is regarding our patch resources. As you can see, as of the end of the third quarter, we hold approximately R&B 6.2 billion in cash on balance sheet, with around R&B 25 billion in our unjoined credit lines. We continuously monitor the aggregate size of interest in bearing debt plus lease liability to keep our leverage metrics within our internal risk tolerance. We maintain access to diversified suit of financing alternatives. Over the past two quarters, you can see operating cash flow, including customer prepayment, has largely covered cash caps, which has lessened our dependence on incremental external funding. Our lead for additional caps next year will assess dynamically. Aligned with business growth, investment pace, and operating cash flow generation. If external funding is deemed appropriate, we will evaluate a range of instruments based on cost, technical, and risk profile, prioritizing structures that match the cash connection profile of our cash and line projects. Thank you, Dali.",
+   "startSeconds": 3630.9,
+   "endSeconds": 3793.91
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Zou Tao",
+   "speakerRole": "Chairman",
+   "text": "Thank you, management.",
+   "startSeconds": 3799.0,
+   "endSeconds": 3799.6800000000003
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "This concludes the question-answer session, so I will now head back to management for any final remarks. Thank you.",
+   "startSeconds": 3804.3,
+   "endSeconds": 3810.34
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jackie Zuo",
+   "speakerRole": "Other",
+   "text": "So thank you for joining us today. If you have any further questions, please feel free to contact our IR team, and we look forward to speaking to you again soon. Thank you.",
+   "startSeconds": 3812.0200000000004,
+   "endSeconds": 3822.2
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "This concludes today's conference call. Thank you all for participating in Yamina Descanaki Alliance. Thank you.",
+   "startSeconds": 3825.6099999999997,
+   "endSeconds": 3830.7700000000004
+  }
+ ],
+ "corrections": [
+  {
+   "metricLabel": "AI cloud gross billings year-over-year growth",
+   "transcriptQuote": "year-over-year growth of 150%.",
+   "transcriptValue": "150%",
+   "filingValue": "115%",
+   "filingForm": "6-K",
+   "filingFiledDate": "2026-11-24",
+   "filingDocumentId": "9e6423c7-a5f2-42d9-a753-d48d81229ac5",
+   "note": "AI cloud gross billings year-over-year growth: the transcript reads \u201c150%\u201d, but the company's 6-K filed 2026-11-24 reports 115%."
+  },
+  {
+   "metricLabel": "Cost of revenues (RMB)",
+   "transcriptQuote": "Total cost of room use reached $2,138 million",
+   "transcriptValue": "2,138 million",
+   "filingValue": "2,937.8 million",
+   "filingForm": "6-K",
+   "filingFiledDate": "2026-11-24",
+   "filingDocumentId": "9e6423c7-a5f2-42d9-a753-d48d81229ac5",
+   "note": "Cost of revenues (RMB): the transcript reads \u201c2,138 million\u201d, but the company's 6-K filed 2026-11-24 reports 2,937.8 million."
+  },
+  {
+   "metricLabel": "Adjusted gross margin, third quarter 2026",
+   "transcriptQuote": "Adjusted gross margin stood at 50.7%",
+   "transcriptValue": "50.7%",
+   "filingValue": "15.7%",
+   "filingForm": "6-K",
+   "filingFiledDate": "2026-11-24",
+   "filingDocumentId": "9e6423c7-a5f2-42d9-a753-d48d81229ac5",
+   "note": "Adjusted gross margin, third quarter 2026: the transcript reads \u201c50.7%\u201d, but the company's 6-K filed 2026-11-24 reports 15.7%."
+  },
+  {
+   "metricLabel": "Adjusted gross margin, second quarter 2026",
+   "transcriptQuote": "up from 50.4% in the previous quarter",
+   "transcriptValue": "50.4%",
+   "filingValue": "15.4%",
+   "filingForm": "6-K",
+   "filingFiledDate": "2026-11-24",
+   "filingDocumentId": "9e6423c7-a5f2-42d9-a753-d48d81229ac5",
+   "note": "Adjusted gross margin, second quarter 2026: the transcript reads \u201c50.4%\u201d, but the company's 6-K filed 2026-11-24 reports 15.4%."
+  }
+ ]
+}

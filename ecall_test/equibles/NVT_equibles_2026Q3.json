@@ -1,0 +1,801 @@
+{
+ "eventId": "b9ba3d02-935e-4c45-a1c6-6fdf1f99b054",
+ "ticker": "NVT",
+ "eventTitle": "nVent Electric plc Q3 FY2026 Earnings Call",
+ "callDate": "2026-10-30T13:00:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 98,
+ "totalTurnCount": 98,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 11,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Good day, and welcome to the nVent Electric Third Quarter 2026 Earnings Conference Call. All participants will be in listen-only mode. Should you need assistance, please signal a conference specialist by pressing the star key following. After today's presentation, there will be an opportunity to ask questions. To ask a question, you may press star then 1 on your telephone keypad. To withdraw your question, please press star then 2. Please note this event is being recorded. I would now like to turn the conference over to Tony Riter, Vice President of Investor Relations. Please go ahead.",
+   "startSeconds": 2.22,
+   "endSeconds": 38.4
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Tony Riter",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, and welcome to nVent's third quarter 2026 earnings call. On the call with me are Beth Wozniak, our Chair and Chief Executive Officer, and Gary Corona, our Chief Financial Officer. Today we'll provide details on our third quarter performance, an outlook for the fourth quarter, and an update to our full year outlook. All results referenced throughout this presentation are on a continuing operation basis unless otherwise stated. Before we begin, let me remind you that any statements made about the company's anticipated financial results are forward-looking statements subject to future risks and uncertainties, such as the risks outlined in today's press release and events' filings with these forward-looking statements are made as of today, and the company undertakes no obligation to update publicly such statements to reflect subsequent events or Our actual results could differ materially from anticipated results. Today's webcast is accompanied by a presentation, which you can find in the Investor section of nVent's website. References to non-GAAP financials will reconcile the appendix of the presentation. We'll have time for questions after our prepared remarks. With that, please turn to slide three, and I will now turn the call over to Beth.",
+   "startSeconds": 41.08,
+   "endSeconds": 114.15
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Good morning, everyone. I'm pleased to share with you our outstanding third quarter results and cover some key business highlights. We had another tremendous quarter with record sales, orders, and earnings well ahead of our guidance. The better than expected sales were broad based with double digit growth across all verticals and geographies. In Q3 for Total nVent, we continued to have strong orders and backlog. Organic orders grew low double digits on top of 65% growth a year ago. In addition, backlog remained healthy and grew sequentially to $2.6 billion. We also closed on the Maverick Power Acquisition on October 1st. Maverick brings to invent a new power distribution platform and increases our offerings in data centers. We are raising our full year sales and EPS guidance to reflect our outstanding third quarter performance and continued broad-based growth led by data centers. Our guidance also incorporates the Maverick Power Acquisition. Now, on to slide four, for a summary of our third quarter performance. Sales were up 44%, both on a reported and organic basis, led by the infrastructure vertical. New products contributed approximately 30 points to our sales growth, and we launched 24 new products in the quarter. Adjusted operating income grew 57% year-over-year, with return on sales up 190 basis points. Adjusted EPS grew 67%, and we had robust free cash flow. Sales grew double digits across all verticals. Infrastructure led the way, with organic sales up over 70%, primarily driven by outstanding growth in data centers. Industrial grew in the high teens, and commercial resi grew mid-teens, turning to organic sales by geography. All geographies grew double digits, led by the Americas, growing approximately 50%. Europe was up low double digits, and Asia Pacific grew double digits. Infrastructure represents our largest long-term growth opportunity, driven by the powerful secular trends of electrification, sustainability, and digitalization. We expect the infrastructure vertical to deliver record double-digit organic growth this year with data center expansion and the need for power. We also forecast continued strong growth in 2027. We have been investing in new capacity for liquid cooling, engineered building solutions, power connections, and cable management. This week, we announced a new 400,000-square-foot facility in Arizona for engineered buildings that will expand our capacity to support growing demand in data centers and power utilities. With production expected to begin in mid-2027. In our high-growth areas within infrastructure, our suppliers are working to keep pace with our growth and are also investing in capacity expansions. It is a lot of work to increase volumes with the velocity required. We are partnering closely with our suppliers to help ensure we are scaling rapidly together. Turning to industrial and commercial resi, we expect each to grow organic sales high single digits for the year versus mid single digits previously. We see industrial growth as broad-based and see improving demand trends across our short cycle portfolio. I want to thank our nVent team for focusing on our customers and achieving record performance levels. This wraps up my opening remarks. I will now turn the call over to Gary for further details on our third quarter results, as well as our updated outlook. Gary, please go ahead.",
+   "startSeconds": 114.15,
+   "endSeconds": 385.85
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Gary L. Corona",
+   "speakerRole": "CFO",
+   "text": "Thank you, Beth. We had another excellent quarter, exceeding our guidance with record sales and adjusted EPS. Let's turn to slide 5 to review our results. Sales of $1,515,000,000 were up 44%, both on a reported and organic basis as compared to last year. This was well ahead of our guidance, driven by broad-based growth, led by very strong data center sales. Adjusted operating income was $335 million, up 57%. Return on sales came in ahead of expectations at 22.1%, up 190 basis points versus last year. Price plus productivity offset inflation of nearly $60 million, including approximately $20 million in tariff impact. We also continued to make investments for growth in data centers and power utilities. We had record adjusted earnings well ahead of the high end of our guidance driven by exceptional sales growth and execution by the team. Adjusted EPS grew 67% year-over-year to $1.52. We generated robust free cash flow of $268 million. Now, please turn to slide six for a discussion on the third quarter segment performance. Starting with systems protection, sales of $1,098,000,000 increased 53%. Organic sales grew 54%. Sales growth was broad-based, with double-digit increases across all verticals and geographies. Infrastructure led the way, growing approximately 90%, driven by continued strength in data centers. Industrial and commercial resi each grew in the teens. Geographically, the Americas delivered very strong double-digit growth, while Europe grew low double digits. Asia Pacific also delivered double-digit growth in the quarter. Third quarter segment income was $253 million, up 73%. Return on sales of 23% increased 260 basis points year over year on strong volume, price, and productivity. Moving on to electoral connections, growth exceeded expectations, reflecting continued momentum on our growth initiatives in infrastructure and industrial, and stronger demand in commercial resi. Sales of $417 million increased 23% on both a reported and organic basis. Growth was broad-based across all verticals and geographies, all growing double digits. From a vertical perspective, infrastructure and industrial each grew strong double digits. Commercial resi was up high teens. Geographically, America's grew strong double digits while Europe was up mid-teens. Asia Pacific also grew double digits in the quarter. Segment income was $118 million, up 16% versus last year. Return on sales of 28.2% was down 180 basis points year over year. The margin performance was impacted by inflation and investments for growth, partially offset by strong volume, price, and productivity. Importantly, margins improved sequentially as expected. Turning to the balance sheet and cash flow on slide 7, in addition to our strong free cash flow in the quarter, we issued $800 million of 10-year senior notes near quarter end to help fund the Maverick Power acquisition. As a result, we ended the quarter with more than $1.1 billion in cash on hand and total debt of $2.2 billion. We also had $600 million available on our revolver. Including the Maverick Power acquisition, we expect our leverage to be well within our target range of two to two and a half times by the end of the year. Our healthy balance sheet and strong liquidity provide financial flexibility to support our disciplined capital allocation strategy. Turning to slide eight on capital allocation, where we outline how we deploy capital to drive growth and sustain financial outperformance. Our framework has been consistent and is centered on disciplined growth investments and rigorous execution of our M&A strategy. While maintaining the balance sheet flexibility to consistently return capital to shareholders. Our capital allocation priority is growth. This starts with reinvesting in the business by funding capacity expansion, innovation, and the capabilities required to win in high-growth verticals. This year, we expect to invest approximately $140 million in CapEx, up 50%, inclusive of the Maverick Power acquisition. We have spent $95 million year-to-date. Most of this increased investment is for new capacity to support growth in data centers, power utilities, and supply chain resiliency. Year-to-date, we return $202 million to shareholders, including share repurchases of $100 million, and we have increased our quarterly dividend by 5% compared to last year. Overall, our disciplined capital allocation approach positions us to prioritize growth and create long-term shareholder value. Moving to slide nine, as Beth shared earlier, we are significantly raising our full-year sales and EPS guidance again due to our strong performance in Q3, momentum across our portfolio, and the addition of Maverick Power. We now forecast reported sales growth of 48% to 49%, up from 37% to 39% previously. We are increasing our organic sales growth guidance. We now expect to grow 38% to 39% versus our prior guidance of 32% to 34%. We are raising our full-year adjusted EPS range to 536% to 539% versus our prior guidance of $5 to 510. At the midpoint, adjusted EPS is expected to grow 60% versus last year. A few updated assumptions for modeling purposes. Acquisitions are expected to add approximately 10 points to sales growth, now including Maverick Power. Please note, Maverick Power will be reported as part of our systems protection segment. Tariff impact is expected to be approximately $105 million, up from $100 million previously. Corporate costs are expected to be approximately $145 million, compared to $140 million previously. And adjusted net interest is now expected to be approximately $88 million for the year. Looking at our fourth-quarter outlook on slide 10, we forecast reported sales growth of 45% to 48%, with Maverick Power contributing approximately 19 points to sales growth and foreign exchange roughly flat. Organic sales growth is expected to be up 26% to 29%. We continue to see very strong demand, particularly in data centers and power utilities. As Beth mentioned, we are working closely with our suppliers to support the pace of growth and have reflected the current environment in our guidance. Price and productivity are expected to offset the impact of inflation, including tariffs, and we continue to invest for growth, particularly in data centers and power utilities. We expect Maverick to contribute a few cents to adjusted EPS in the quarter, inclusive of the higher interest expense associated with the financing of the acquisition. For the fourth quarter, we forecast net interest expense of approximately $39 million. We expect adjusted EPS to be between $1.30 and $1.33, which at the midpoint reflects more than 45% growth versus last year. Overall, we expect a strong finish. I will now turn the call back over to Ben.",
+   "startSeconds": 387.11,
+   "endSeconds": 937.84
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Thank you, Gary. Please turn to slide 11. Our portfolio transformation to become a more focused, higher growth electrical connection and protection company is showing up in our results. We have intentionally increased our exposure to the high growth infrastructure vertical through both organic investments and M&A. Infrastructure made up 12% of sales at spin, expanded to 45% last year, and is nearly 60% year-to-date. Including Maverick Power, our 2026 sales are expected to be approximately three times what they were at spin, and nearly 50% higher than last year. Overall, our total opportunity is now over $150 billion. Turning to slide 12 in an overview of Maverick Power. Maverick Power is a leading manufacturer of engineered power distribution and infrastructure solutions for data centers. The acquisition broadens our exposure to the high-growth infrastructure vertical and adds a new power distribution platform that is highly complementary to our existing data center offerings. Maverick's portfolio includes low- and medium-voltage switchgear and switchboards, integrated modular solutions and services. Maverick also brings significant scale and capabilities to invent, with more than 1,000 employees, with key sites in Texas and Arizona, and approximately 1.5 million square feet of manufacturing footprint. Looking ahead, Maverick's strong engineering capabilities expand our offerings into new power architectures and strengthens our ability to provide more system-level solutions and services for data center customers. We plan to show Maverick's new 800-volt DC power rack at supercomputing next month. Positioned alongside the IT rack, it integrates power conversion, protection, and controls to convert existing AC power to 800 volt DC, supporting high-density AI computing without a facility-wide power redesign. And importantly, Maverick meaningfully expands our offerings in data centers. With Maverick, we estimate nVent's total data center opportunity expands to approximately $2 million per megawatt. We believe a combination of our complementary portfolios, engineering capabilities, and customer relationships create significant opportunities to grow together and deliver even more value for our data center customers. Wrapping up on slide 13, we had another tremendous quarter with record sales, orders, and adjusted EPS. We continue to deliver broad-based growth with infrastructure leading the way, and expect another record year, having significantly raised our full-year sales and adjusted EPS guidance. We remain very well positioned for the powerful trends of electrification, sustainability, and digitalization, and are excited about the significant growth opportunities ahead. Our future is bright. With that, I will now turn the call over to the operator to start Q&A.",
+   "startSeconds": 939.59,
+   "endSeconds": 1166.74
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. We will now begin the question and answer session. To ask a question, you may press star then 1 on your telephone keypad. If you are using a speakerphone, please pick up your handset before pressing the keys. If at any time your question has been addressed and you would like to withdraw your question, please press star then 2. Please limit yourself to one question and one follow-up. At this time, we will pause momentarily to assemble our roster. The first question today comes from Julian Mitchell with J.P. Morgan. Please go ahead.",
+   "startSeconds": 1167.98,
+   "endSeconds": 1202.83
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Julian Mitchell",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Hi, good morning. Good morning. Maybe, good morning. Just wanted to start off on the top-line outlook. Maybe just give us a little bit of context around the planning behind the latest capacity edition you've announced and when you might sort of open up the order book for that. And when you're thinking about orders, you know, as a good result of a very difficult comp, is it natural to assume that that rate accelerates given the demand backdrop?",
+   "startSeconds": 1204.67,
+   "endSeconds": 1238.67
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Well, Julian, thank you for the question. So, to start, we just announced a new facility in Arizona, which will start to begin production, as I said in my prepared remarks, midway through 2027. You know, we also announced Blaine 2, which is another site for liquid cooling and data center solutions. And so, again, that also will be into production going into mid, you know, first half 2027. So we're looking ahead as we see order rates and some of our backlog as to where we need capacity. And with respect to orders, we are absolutely had a difficult comp that we had to overlap in Q3. But I will say this, starting off Q4, orders are very, you know, in October, orders are very strong. Got it.",
+   "startSeconds": 1241.66,
+   "endSeconds": 1296.7
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Julian Mitchell",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "That's helpful. Thank you. And then just my second question would be around the operating margins. So it looks like they're pegged at about 20% in the fourth quarter in the guidance. So sort of flattish year on year. Maybe just unpack that a little bit. You know, you're seeing maybe bigger cost headwinds. Is it something to do with the margin that Maverick powers coming in at off about $200 million in revenue? Any thoughts around that?",
+   "startSeconds": 1296.78,
+   "endSeconds": 1328.82
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Gary L. Corona",
+   "speakerRole": "CFO",
+   "text": "Yeah, sure. Julian, this is Gary. You know, I'll start by saying we were pleased with the margin performance in the third quarter. You know, margin up, you know, almost 200 basis points, incrementals, you know, well into the mid-20s. You know, in the fourth quarter, we do expect margins to be up year on year, approximately 60 basis points at the midpoint. And, you know, you put your finger on a bit of a headwind in the fourth quarter. Excluding Maverick, we'll have incrementals, you know, well in the mid-20s, which is our target. But Q4 will be an investment quarter for Maverick as we prepare to grow strongly in 2027, and that'll put margin incrementals more into the low 20. So, you know, approximately 60 points of margin growth, basis points of margin growth in the fourth quarter, and the core business has nice incrementals.",
+   "startSeconds": 1331.18,
+   "endSeconds": 1384.52
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Julian Mitchell",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Great. Thank you.",
+   "startSeconds": 1386.32,
+   "endSeconds": 1387.28
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question comes from Nigel Coe with Wolf Research. Please go ahead.",
+   "startSeconds": 1389.42,
+   "endSeconds": 1394.0
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Nigel Coe",
+   "speakerRole": "Analyst \u2014 Wolfe Research",
+   "text": "Thanks. Good morning, everyone.",
+   "startSeconds": 1395.16,
+   "endSeconds": 1396.14
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Good morning.",
+   "startSeconds": 1397.14,
+   "endSeconds": 1397.98
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Nigel Coe",
+   "speakerRole": "Analyst \u2014 Wolfe Research",
+   "text": "Good morning. So Maverick, stick with Maverick. So the Arizona expansion, is that more Maverick products than Core nVent? And then maybe if you could just give a few more details on Maverick, can you disclose the backlog acquired with Maverick and this investment spending? How does that profile look through 2027?",
+   "startSeconds": 1398.44,
+   "endSeconds": 1422.76
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Okay, so to start with, the new Arizona facility is actually for our engineered building solutions. So recall, that is the combination of Trachte and Avail EPG. So this is to create those solutions that support both utilities and data centers and a lot of integration work. So that's what that facility is about. With respect to Maverick, we have not included a backlog yet. That is something that we will do, but I will say this. It is a very healthy backlog, and some of the investments that are being made is we mentioned that they have 1.5 million square feet, and so they are fitting that out currently as they start to see this nice trajectory as we go into 2027 of growth. And then",
+   "startSeconds": 1422.76,
+   "endSeconds": 1482.68
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Nigel Coe",
+   "speakerRole": "Analyst \u2014 Wolfe Research",
+   "text": "Maverick, if you look at some of their competitors, the growth profile is, in many cases, 50% plus, and in some cases, as high as 100% for 2027. Is that the kind of growth profile you expect to see for Maverick next year?",
+   "startSeconds": 1482.68,
+   "endSeconds": 1498.36
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Well, we're not \u2013 we're focused on, you know, our current integration. I'll just remind you, it's only been 30 days, but we do expect strong double-digit growth in Maverick as we go forward.",
+   "startSeconds": 1499.84,
+   "endSeconds": 1512.58
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Nigel Coe",
+   "speakerRole": "Analyst \u2014 Wolfe Research",
+   "text": "Okay. Thanks, Beth.",
+   "startSeconds": 1514.18,
+   "endSeconds": 1515.1
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question comes from Steve Tusa with Wells Fargo. Please go ahead.",
+   "startSeconds": 1517.46,
+   "endSeconds": 1522.02
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Steve Tusa",
+   "speakerRole": "Analyst \u2014 Wells Fargo",
+   "text": "Hi. Good morning. Good morning, Steve. Steve? Just to put a finer point on that, I guess when you say well into the mid-20s, incrementals, I know we're talking about like tens of basis points here sometimes, but that would suggest Maverick kind of in the mid-teens from a margin perspective, like an operating margin perspective.",
+   "startSeconds": 1524.09,
+   "endSeconds": 1545.27
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Gary L. Corona",
+   "speakerRole": "CFO",
+   "text": "That's exactly right, Steve. That's what we're expecting in the fourth quarter.",
+   "startSeconds": 1546.69,
+   "endSeconds": 1549.71
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Steve Tusa",
+   "speakerRole": "Analyst \u2014 Wells Fargo",
+   "text": "And then just into next year, I know there's a bit of inflation out there, to say the least. How are you looking at what do you expect price to be for this year? And then how do you think about more actions? Do you need more actions to drive price costs next year?",
+   "startSeconds": 1552.02,
+   "endSeconds": 1573.18
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Gary L. Corona",
+   "speakerRole": "CFO",
+   "text": "Yeah. So, Steve, in the third quarter, pricing productivity more than offset the $60 million inflation that we saw, and price nearly covered it on its own. Our investments behind capacity and capability were significant. Again, we've had a long track record of leveraging price to offset inflation as well as productivity and the teams are working diligently to ensure that we forecast that's the case for Q4 and next year.",
+   "startSeconds": 1574.58,
+   "endSeconds": 1607.5
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question comes from Jeff Hammond with KeyBank Capital Markets. Please go ahead.",
+   "startSeconds": 1611.58,
+   "endSeconds": 1616.62
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Jeffrey Hammond",
+   "speakerRole": "Analyst \u2014 KeyBanc Capital Markets",
+   "text": "Hey, good morning, everyone.",
+   "startSeconds": 1617.9,
+   "endSeconds": 1619.16
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Morning.",
+   "startSeconds": 1620.5,
+   "endSeconds": 1621.04
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Jeffrey Hammond",
+   "speakerRole": "Analyst \u2014 KeyBanc Capital Markets",
+   "text": "Hey, so I know we've had a lot of questions on this new modular liquid cooling product, but there seems to be some confusion on, you know, when you start taking orders, did you start taking orders in the third quarter, or what's the timing around that, and then just kind of the uptake in interest? I know, you know, maybe it was initially for distribution, but, you know, the initial interest seems to be broader than that.",
+   "startSeconds": 1622.28,
+   "endSeconds": 1649.58
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Yes. So, we have been taking orders for our new modular cooling products and platform. We'll also be showcasing that at SuperCompute. There is a lot of interest in this product, and we have said before we wanted to make it modular because it allows us to configure it to various types of customers and sell-through distribution. But certainly, there is significant interest in this product from all types of data center companies. So, it really is a broad-based platform with a lot of flexibility, and we're very excited that it gets to launch here in the back half of the year.",
+   "startSeconds": 1651.72,
+   "endSeconds": 1693.38
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Jeffrey Hammond",
+   "speakerRole": "Analyst \u2014 KeyBanc Capital Markets",
+   "text": "Okay, great. And then you mentioned the Maverick 800-volt DC, and I guess we keep hearing, one, next-end chips needing more liquid cooling intensity, but also 800-volt DC having a lot more liquid cooling intensity. So I'm just wondering, you know, kind of your approach and what you're seeing from early ops, both with maybe incorporating your liquid cooling into Maverick and other customers around 800 volt DC, and just give us some parameters around, you know, that opportunity.",
+   "startSeconds": 1693.38,
+   "endSeconds": 1729.01
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Okay. So as we know, the chips require more power. More power means more heat. More heat means more cooling. So as we think about the future, the demand for liquid cooling is only going to increase. And as we think about these higher voltages, we're positioned well to think about our modular platform, how we can convert it and meet those needs. Similarly, on the power side, now having Maverick in our portfolio, they have an 800 volt DC offering. We're going to showcase that at Supercompute. I think as we think about cooling and power now, having that in our portfolio, it gives us more opportunities to provide system solutions and different architectures. So we're excited. We're going to showcase some of this, like I said, at SuperCompute, and, you know, we'll be working on the roadmaps, and, you know, we'll have more to share in the future.",
+   "startSeconds": 1730.19,
+   "endSeconds": 1784.41
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Jeffrey Hammond",
+   "speakerRole": "Analyst \u2014 KeyBanc Capital Markets",
+   "text": "Great. Look forward to seeing you there.",
+   "startSeconds": 1786.23,
+   "endSeconds": 1787.65
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question comes from Jacob Levinson with Milius. Please go ahead.",
+   "startSeconds": 1790.36,
+   "endSeconds": 1794.94
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Jacob Levinson",
+   "speakerRole": "Analyst \u2014 Melius Research",
+   "text": "Good morning, everyone.",
+   "startSeconds": 1796.99,
+   "endSeconds": 1798.11
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Gary L. Corona",
+   "speakerRole": "CFO",
+   "text": "Hey, Jake.",
+   "startSeconds": 1799.37,
+   "endSeconds": 1800.11
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Jacob Levinson",
+   "speakerRole": "Analyst \u2014 Melius Research",
+   "text": "Maverick seems like a nice ad for you folks, but can you give us a sense of, are there other assets out there of that scale, or maybe set a different way? Are there gaps in the portfolio that you're still looking to fill through M&A?",
+   "startSeconds": 1802.41,
+   "endSeconds": 1818.21
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Well, we have, and we've always said this, we have a very healthy M&A pipeline, and we have a flywheel that we've had in place for a while because we're very disappointed about this, and it is very strategic. I never say we have gaps in the portfolio, but more so we have opportunities to extend what we do. And if you think about our portfolio transformation, we have intentionally focused on infrastructure. So you've seen us do deals in the last little while in the data center space, in power utilities, and I think there are opportunities out there. We're also very disciplined in how we think about that value creation because we buy companies that we can invest in to grow and scale and then want to ensure that we can get good returns. So, you know, I feel we have lots of opportunity there, and we certainly at our investor day earlier in the year said we're going to see acquisitions contribute several points to our growth year over year, and I'd expect us, you know, to do some deals, you know, every year, and we have a good integration playbook.",
+   "startSeconds": 1818.21,
+   "endSeconds": 1889.43
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Gary L. Corona",
+   "speakerRole": "CFO",
+   "text": "Jake, and I would just add, as I mentioned in my prepared remarks, the balance sheet's healthy, and we expect to end the year within our targeted leverage range.",
+   "startSeconds": 1890.05,
+   "endSeconds": 1899.41
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Jacob Levinson",
+   "speakerRole": "Analyst \u2014 Melius Research",
+   "text": "Okay, that's helpful. And just on a different topic, it seems like there's been a notable pickup overseas. How much of that is just the data center build out starting to really come through in Europe and Asia, or is that your more traditional industrial commercial markets recovering from depressed levels?",
+   "startSeconds": 1900.91,
+   "endSeconds": 1922.97
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Well, when we look at Europe and Asia, actually, our growth is very broad-based. Certainly, we see the data center space growing, and those opportunities are increasing there, but we're very pleased to say that industrial and our commercial resi and infrastructure power utilities, we just saw nice, broad-based growth.",
+   "startSeconds": 1922.97,
+   "endSeconds": 1948.05
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Jacob Levinson",
+   "speakerRole": "Analyst \u2014 Melius Research",
+   "text": "All right. That's helpful, caller. Thank you. I'll pass it on.",
+   "startSeconds": 1950.63,
+   "endSeconds": 1953.11
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question comes from Joe Odia with Vertical Research. Please go ahead.",
+   "startSeconds": 1953.11,
+   "endSeconds": 1960.14
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Odia",
+   "speakerRole": "Analyst \u2014 Vertical Research",
+   "text": "Hi, good morning. Could you just add a little bit of perspective on the capacity ramps, talking about the timing of the production volume ramp at lane one and two, as well as kind of Arizona and what you'll see through the first half of next year. Really looking for any detail on the timeline to reach scale efficiency, you know, and then ultimately what it means for revenue capacity versus your current footprint.",
+   "startSeconds": 1961.66,
+   "endSeconds": 1993.14
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Okay, so lane one, we're in production, and it's been ramping up, and we're actually very pleased, and earlier in the year, we said even, you know, it was 100 days from when we, business days, to get that factory up and going, and I think that was, like, a record for us, and so it's off to a great start and improving and improving efficiency. Blaine, too, will not come online until about midway through next year. And similarly, this new Arizona site for engineering building solutions, that also is mid-2027. And, you know, then we expect those take time to ramp up. But when we look at our backlog and opportunity, we plan those investments to allow us to start meeting the capacity demand in 2027.",
+   "startSeconds": 1993.5,
+   "endSeconds": 2045.21
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Odia",
+   "speakerRole": "Analyst \u2014 Vertical Research",
+   "text": "And then just on the product launches that you highlighted in the prepared remarks, any common denominators around kind of capabilities or solutions that you're adding in terms of serving particular kind of customer needs?",
+   "startSeconds": 2047.61,
+   "endSeconds": 2064.31
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Well, when we look at our product opportunities, we actually prioritize all of our new products in those high-growth verticals. So it's an array of things from our systems protection group where we're developing new solutions in power and cooling, for example. It's also in our electrical connections group where we look at some of our power connections and some of our other products aligned to our data centers. You know, we always think about how do we differentiate, how do we innovate, because new products not only drive growth, but they're always margin accretive as well.",
+   "startSeconds": 2064.31,
+   "endSeconds": 2108.18
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Odia",
+   "speakerRole": "Analyst \u2014 Vertical Research",
+   "text": "Thank you.",
+   "startSeconds": 2110.31,
+   "endSeconds": 2111.13
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question comes from Vladimir Bystricky with Citi. Please go ahead.",
+   "startSeconds": 2114.03,
+   "endSeconds": 2118.55
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Vladimir Bystricky",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Hey, good morning. Thanks for taking my call.",
+   "startSeconds": 2118.55,
+   "endSeconds": 2123.46
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Gary L. Corona",
+   "speakerRole": "CFO",
+   "text": "Morning, Vlad.",
+   "startSeconds": 2123.72,
+   "endSeconds": 2124.3
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Vladimir Bystricky",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Hey. So just speaking with Maverick for a second and maybe a little more broadly, you mentioned that Maverick, you know, in addition to their product portfolio, brings some service capabilities. So, can you talk about your overall service offering for data center customers today and how that's evolving and sort of where you see the service opportunities going in 27 and beyond?",
+   "startSeconds": 2125.52,
+   "endSeconds": 2152.22
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Yes. So, Maverick does have a service capability to support their offerings. We also have been building a service capability around our liquid cooling portfolio. And as we launch our new modular platform, we believe because that will serve a wide array of customers, that ability to help install, help in commission, help provide regular support is critical. So we have this opportunity, as I said, that this now expands our service opportunity with Maverick. Between what we do in liquid cooling and what we have in Maverick, I think we're going to be able to provide further solutions for our data center customers. So we're building out a strong service capability, and I think it's important, especially with more new products and with the breadth of the portfolio.",
+   "startSeconds": 2154.36,
+   "endSeconds": 2206.36
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Vladimir Bystricky",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "That's helpful. Appreciate that, Beth. And then just on the capacity side, I know you talked about Blaine in Arizona. You mentioned that Maverick was still sort of outfitting or building out their million and a half square feet of capacity. So can you just talk about sort of the timeline to Maverick's capacity ramp and, you know, when you see that coming more available?",
+   "startSeconds": 2208.82,
+   "endSeconds": 2243.44
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Well, they've opened a lot of facilities over the last little while, and I would say much like we have with these new facilities, you know, it's ramping and it's going to provide capacity that is needed in 2027. So, I think that continues to ramp through the first half of next year.",
+   "startSeconds": 2246.58,
+   "endSeconds": 2268.04
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Vladimir Bystricky",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Yeah, that's helpful. Thanks, Beth. I'll get back in the queue.",
+   "startSeconds": 2271.61,
+   "endSeconds": 2274.01
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question comes from Alexander Virgo with Evercore ISI. Please go ahead.",
+   "startSeconds": 2275.8,
+   "endSeconds": 2281.28
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Alexander Virgo",
+   "speakerRole": "Analyst \u2014 Evercore ISI",
+   "text": "Yeah, thanks, Fran. Talk a little bit to the new product introductions. Contribution of growth in the quarter was 30% or so. I guess we're lapping tougher comps as we go into Q4, but just wondering if you could give us a sense of that cadence into the end of the year, and then I guess thinking about what that does as it wraps around into 2027. I appreciate you haven't given us any guidance for 27 yet, but obviously starting to think about the order momentum, the backlog, and that new product, those new product dynamics sort of building into the model in the 27 numbers. Thank you.",
+   "startSeconds": 2283.08,
+   "endSeconds": 2325.03
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "One of the things that we said at our investor day is that we wanted to have our new product vitality at around 30%, and we're effectively at that level. And to be able to do that, it means you have to innovate faster, you have to come up with new things, and certainly as we focus our portfolio onto these high-growth verticals, we see that ability to do so. And certainly with data center growth, a lot of our new products are focused there. And so that's where we're seeing that tremendous uplift. And that's what will be our continued focus as we go into 2027. And it's important. New products have been a key driver of our growth as we think about our strategy. It's high growth verticals. It's new products. It's growing globally. And then it's growth through M&A. So I think we've got a good pipeline of what we're working on, some good innovation, and, you know, we expect it to be a significant tributer to our overall performance of our portfolio.",
+   "startSeconds": 2325.03,
+   "endSeconds": 2386.32
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Alexander Virgo",
+   "speakerRole": "Analyst \u2014 Evercore ISI",
+   "text": "Okay, thank you.",
+   "startSeconds": 2390.12,
+   "endSeconds": 2391.02
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question comes from Neal Burk with UBS. Please go ahead.",
+   "startSeconds": 2393.67,
+   "endSeconds": 2397.61
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Neal Burk",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Hey, good morning, everyone. Thanks for the question. Good morning. So another question about Maverick. Um, so just trying to think about the implications of Maverick doubling your content and data centers to 2 million per megawatt. I mean, this is probably simplistic, but does that mean that over time your data center revenues could double from what they were before the acquisition? Uh, you know, Maverick revenue started around $700 million, so clearly that isn't the impact right out of the gate, but just trying to think about the growth opportunity over time.",
+   "startSeconds": 2398.99,
+   "endSeconds": 2430.85
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Well, it certainly allows us, as we bid on new projects or new data center opportunities, we have more content and more capability. And not to mention, as I said previously, the ability for us to think about cooling and power and everything that we bring together. We certainly have greater opportunity. And I think it really, for us, is about just ensuring that as we see into the future, about 800-volt DC and other needed solutions, having power and cooling, we think, is very complementary.",
+   "startSeconds": 2430.85,
+   "endSeconds": 2469.98
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Neal Burk",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "And one follow-up on orders. You clearly had a really tough 3Q comp of last year. Orders were very strong. Are those now fully recognized in revenue at this point? I mean, I ask because you've had, you know, two quarters now organic sales grew, you know, well above orders, which are sort of low double digits. So I'm just trying to understand, like, conceptually, you know, I know you don't like to talk about future orders, but just conceptually, can we continue to see the sort of 30 to 40 plus top line growth that we've been seeing when orders are sort of growing well below that? Or would you expect these to sort of converge over time?",
+   "startSeconds": 2472.88,
+   "endSeconds": 2509.86
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Gary L. Corona",
+   "speakerRole": "CFO",
+   "text": "So this is Gary. I'll take that. And, you know, what I, what's important to remember is that we've talked about orders being, you know, being lumpy and the timing of those orders being lumpy, you know, but I'll look at, you know, look at the two-year stack of orders for us just this quarter, and it's very strong. And you look at what Beth's comments were about October, you know, as our, you know, business continues to evolve to, you know, more, you know, more long cycle, you know, we expect, you know, that backlog to build, especially as, you know, especially as Maverick Power comes in to our portfolio and we report them, you know, with the broader business.",
+   "startSeconds": 2512.9,
+   "endSeconds": 2557.78
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question comes from Varun Gobindaraj from Bernstein. Please go ahead.",
+   "startSeconds": 2563.28,
+   "endSeconds": 2568.68
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Varun Govindaraj",
+   "speakerRole": "Analyst \u2014 Bernstein",
+   "text": "Good morning, everyone. Thanks for the question. I wanted to understand how you think about opening new facilities and what you sort of look for before making that decision. Is it more just broader demand trends, or do you need to see some level of customer commitment before breaking ground?",
+   "startSeconds": 2569.82,
+   "endSeconds": 2584.9
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Well, it's a combination of many things. When we look at a new facility, we look at, In some cases, the orders that we have on hand or orders that we can't fulfill, so to speak, we look at just what we see our customers telling us. And it's multiple factors there that we then decide to make that investment. So it's very prudent. We have a good sense of direction of where the market's headed, what our customers are saying, what the opportunities are. And then we are very disciplined, as you can expect, in terms of how we think about those returns. And I think Gary always likes to say those returns are very good every time that we've invested in new capacity expansion.",
+   "startSeconds": 2587.07,
+   "endSeconds": 2627.91
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Gary L. Corona",
+   "speakerRole": "CFO",
+   "text": "Yeah, just to build on the discipline, you know, we go back and take a look at our significant investments and ensure that they're delivering the returns that we expected. And many times, you know, they have over-delivered our initial expectations from an ROI perspective.",
+   "startSeconds": 2628.47,
+   "endSeconds": 2645.41
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Varun Govindaraj",
+   "speakerRole": "Analyst \u2014 Bernstein",
+   "text": "No, absolutely. Thank you for the color. And then just as a quick follow-up, can you talk about any of the actions you're taking right now on supply chain resilience? Obviously, at this level of growth, your suppliers are probably stretched as well. So anything you can share there would be helpful.",
+   "startSeconds": 2646.79,
+   "endSeconds": 2660.43
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Yeah, certainly. You know, as we see this growth rate and the velocity and the demand and the ability to respond, you know, I mentioned it, you know, 100 days for us, you know, many of our suppliers, they too are having to add capacity. Sometimes that is new lines. Sometimes that's new facilities. So we're trying to work hand-in-hand with them to ensure that they understand our forecasts, that we're working through bringing new capacity online together, because we're only going to be successful if they're successful with us. So it's a lot of work. We always say that. We try to be very prudent when we give our guidance, given that there's a lot going on from our own capacity expansion to our suppliers as well.",
+   "startSeconds": 2662.74,
+   "endSeconds": 2704.54
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Varun Govindaraj",
+   "speakerRole": "Analyst \u2014 Bernstein",
+   "text": "Thank you so much. I'll pass it on.",
+   "startSeconds": 2705.8,
+   "endSeconds": 2707.18
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question comes from Nicole DeBlase from Deutsche Bank. Please go ahead.",
+   "startSeconds": 2709.4,
+   "endSeconds": 2714.28
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Nicole DeBlase",
+   "speakerRole": "Analyst \u2014 Deutsche Bank",
+   "text": "Yeah, thanks. Good morning, Beth and Gary.",
+   "startSeconds": 2715.76,
+   "endSeconds": 2716.96
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Gary L. Corona",
+   "speakerRole": "CFO",
+   "text": "Good morning. Good morning, Nicole.",
+   "startSeconds": 2718.52,
+   "endSeconds": 2719.5
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Nicole DeBlase",
+   "speakerRole": "Analyst \u2014 Deutsche Bank",
+   "text": "Just wanted to ask one on 4Q. Gary, the revenue guidance kind of implies flattish total revenue sequentially, which is a bit of a head-squatch scratcher just because, like, Maverick is coming into the mix, and, you know, we've obviously seen how strong the backlog and order growth is, plus you guys continue to work to add capacity. So just curious if that's like prudence and conservatism, which we've come to expect from nVent, or if there's any other reasons we should be thinking about.",
+   "startSeconds": 2720.52,
+   "endSeconds": 2745.46
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Gary L. Corona",
+   "speakerRole": "CFO",
+   "text": "Yeah, thanks, Nicole. You know, our Q4 organic guide is still, you know, quite healthy, and the two-year stack is still, you know, over 50%. So great growth for us. It is a tick down. You know, some of that is seasonality in our business that we normally see a bit of a step back. And look, you know, in Q4, we could maybe have delivered more, but as Beth talked about, you know, we're navigating, you know, and being prudent with how we manage the supply chain. And, you know, that's something that is incorporated into our guidance. You know, I will say we're really pleased with the year. You know, we're going to grow almost $2 billion year over year on the revenue basis and, you know, $2 of additional EPS. So we feel really good about the growth that we're delivering in 26.",
+   "startSeconds": 2747.79,
+   "endSeconds": 2804.57
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Nicole DeBlase",
+   "speakerRole": "Analyst \u2014 Deutsche Bank",
+   "text": "Understood. Thanks, Gary. And then just coming back on Maverick, I think you said in response to a prior question that it's like mid-team margins in the fourth quarter. Does that incorporate some of the growth investments that you're making? And I guess the question is, like, as you look out over the next several years and integrate Maverick, do you think it has the potential to get to, you know, systems protection or invent average margins?",
+   "startSeconds": 2806.09,
+   "endSeconds": 2826.55
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Gary L. Corona",
+   "speakerRole": "CFO",
+   "text": "Yeah, Nicole, exactly. You know, significant ramp happening in Maverick, and we've incorporated those investments into our guide. You know, we expect those margins to improve, you know, both from the growth and the, you know, fully utilizing those facilities that Beth talked about. You know, it's only 30 days, so I'm not ready to strike the exact expectations for Maverick margins, but we do expect them to certainly improve as we get into 27 and beyond.",
+   "startSeconds": 2828.8,
+   "endSeconds": 2860.54
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Nicole DeBlase",
+   "speakerRole": "Analyst \u2014 Deutsche Bank",
+   "text": "Thanks, Gary. I'll pass it on.",
+   "startSeconds": 2861.58,
+   "endSeconds": 2863.04
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question comes from Luke Junk with Baird. Please go ahead.",
+   "startSeconds": 2865.64,
+   "endSeconds": 2869.54
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Luke Junk",
+   "speakerRole": "Analyst \u2014 Baird",
+   "text": "Good morning. Thanks for taking questions. Beth, I'll say another Maverick question, but I want to take it in a little different direction In terms of a strategic question, just be curious to get your color on initial engagement with customers, either after announcing the deal or now they've owned it for about a month here, just in terms of walking them into your current relationships and starting to lay the groundwork for selling thermal and power as a system model solution. Thank you.",
+   "startSeconds": 2870.76,
+   "endSeconds": 2898.0
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Well, certainly, we had very favorable reaction to the acquisition, you know, both from our event customers and from Mavericks customers, because they know that just the capabilities that each company has, you know, there's more that we can bring together. And, you know, as we think about the opportunity, certainly there, you know, as in anything, you know, we look at these synergies around growth about if you think about, you know, we have developed over the last several years a very strong commercial organization, which we believe with Maverick's offering, we're going to have the opportunity to, you know, drive their reach beyond what they had today. So, overall, I think it's a great new platform for us and very complementary to what we do, and it kind of follows our flywheel of we find companies that have great products that we can invest in and scale to grow.",
+   "startSeconds": 2899.25,
+   "endSeconds": 2957.11
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Luke Junk",
+   "speakerRole": "Analyst \u2014 Baird",
+   "text": "Got it. And then for my follow-up, I'll ask on electrical connections. Not sure if we kind of questioned Q&A yet. I'm just curious, were you surprised to see the growth accelerate sequentially there? I think it's maybe a bit better than expectations and kind of unpacking that, any of the upside drivers on that low 20s plus kind of growth range.",
+   "startSeconds": 2959.7,
+   "endSeconds": 2977.22
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Tony Riter",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Hey, Luke, you were cutting in and out. We could not understand that question. Not sure if it's on your end or.",
+   "startSeconds": 2979.98,
+   "endSeconds": 2984.96
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Luke Junk",
+   "speakerRole": "Analyst \u2014 Baird",
+   "text": "Yeah, let me try it again here. Yeah, let's go. Much better. Much better. Yeah, growth accelerating there. I think that was a bit better than your expectations in the low 20-plus range here, just kind of can you unpack what was better than expected there in any particular drivers that we should be focused on? Thank you.",
+   "startSeconds": 2986.68,
+   "endSeconds": 3004.88
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "And, sir, you meant the growth rate compared to what? Electrical connections.",
+   "startSeconds": 3009.06,
+   "endSeconds": 3013.72
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Luke Junk",
+   "speakerRole": "Analyst \u2014 Baird",
+   "text": "Yeah, just electrical connections versus expectations and accelerating sequentially.",
+   "startSeconds": 3014.04,
+   "endSeconds": 3018.34
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Yes, we had another great quarter for electrical connections, and I think it speaks to our focus on our growth initiatives. So, as you know, you know, that has always been a very strong segment focused on commercial, and we've, you know, had the product portfolio there. We've focused it on infrastructure and industrial as well as some of our commercial actions. So, we've seen significant growth opportunities. New products are contributing to this, and I would also say one of the things, and this is not just electrical connections, But the nVent portfolio, we are seeing very strong growth through our distribution channel, and that speaks to the broad-based growth that we're seeing across industrial, infrastructure, and commercial, for that matter.",
+   "startSeconds": 3019.76,
+   "endSeconds": 3067.32
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Luke Junk",
+   "speakerRole": "Analyst \u2014 Baird",
+   "text": "I'll leave it there. Thank you.",
+   "startSeconds": 3072.2,
+   "endSeconds": 3073.36
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. The next question comes from Scott Graham with Seaport Research Partners. Please go ahead.",
+   "startSeconds": 3074.38,
+   "endSeconds": 3081.64
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Scott Graham",
+   "speakerRole": "Analyst \u2014 Seaport Research Partners",
+   "text": "Hi. Good morning, Beth, Gary, and Tony. I wanted to first ask about just 40,000 feet data centers. You know, you see what's going on out there with, you know, there's pockets of suppliers saying a little slower, a little pause, and what have you. Obviously, you're not seeing that, but I'm just wondering, in your customer conversations, I know it's, you know, kind of two-step, but nevertheless, you get good visibility on sales there, reading through to the OEM. I'm just wondering, are you seeing any less urgency in that market? I know for a while they're just really having trouble keeping up with things and you're adding capacity. I get all of that, but is there a tenor of maybe less urgency for orders in that market?",
+   "startSeconds": 3082.74,
+   "endSeconds": 3132.66
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "So, Scott, I will say that we also have direct relationships with those end customers, so we get a lot of feedback that way as well. And, no, I would say there's a sense of urgency in terms of, are we able to do more? I mean, that's more, you know, can we have, you know, more output? Can we respond faster? You know, bring in lead times? So, we're not saying that slow at all. If anything, it's just, you know, I talked earlier in my prepared remarks about the pace of growth and the velocity needed. It's a lot of hard work, and that's continuing.",
+   "startSeconds": 3134.93,
+   "endSeconds": 3170.95
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Scott Graham",
+   "speakerRole": "Analyst \u2014 Seaport Research Partners",
+   "text": "I appreciate that. Thank you. I just wanted to maybe ask a follow-up question about the electrical connections margin, which has been declining for some time. And historically, I remember, you know, with Pentair and even in the early days with you, a spin out that pricing was always, you know, one of the strengths of this business. And I'm just wondering, I know acquisitions were a factor last year, but the continued decline in that segment's margins, can you kind of give us some color on, you know, where that's coming from? You know, again, another 40,000-footer in that way. Thanks.",
+   "startSeconds": 3172.11,
+   "endSeconds": 3212.03
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Gary L. Corona",
+   "speakerRole": "CFO",
+   "text": "Yeah, yeah, Scott. It's Gary, and I appreciate the question. And I'll start with, you know, what we're focused on in electrical connections right now, which is growth. And, you know, to deliver a couple quarters in a row around 20%, it is breakthrough growth for that business. And a lot of it has to do with the strategy change, with focus more on industrial and infrastructure, repositioning the portfolio. And that's really driving that nice growth. With that repositioning, we have some mix that is impacting the portfolio. But I will say the team's done a nice job to price away the inflation, and we've been very consistent in kind of what we expected from that business, which is sequential improvement in margins. And I'll take that high 20s margin with approximately 20% growth. So it's been a nice acceleration for that business this year, and a bit different than what we had seen in the past.",
+   "startSeconds": 3213.13,
+   "endSeconds": 3275.45
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Scott Graham",
+   "speakerRole": "Analyst \u2014 Seaport Research Partners",
+   "text": "Thank you.",
+   "startSeconds": 3277.37,
+   "endSeconds": 3278.39
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "This concludes our question-and-answer session. I would like to turn the conference back over to Beth Wozniak for any closing remarks.",
+   "startSeconds": 3280.67,
+   "endSeconds": 3287.83
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Beth A. Wozniak",
+   "speakerRole": "CEO",
+   "text": "Thank you for joining us today. We are confident in our strategy and our ability to execute. We have significant growth opportunities ahead and multiple levers to drive continued margin expansion. I'm very proud of our outstanding performance in the third quarter and the continued progress we're making across nVent. We remain focused on delivering for our customers, employees, and shareholders. nVent is a top-tier, high-performance electrical company well-positioned to win with the powerful trends of electrification, sustainability, and digitalization. We're excited about the opportunities ahead. Thank you again for joining us today. This concludes our call.",
+   "startSeconds": 3290.13,
+   "endSeconds": 3331.71
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The conference has now concluded. Thank you for attending today's presentation. You may now disconnect.",
+   "startSeconds": 3333.48,
+   "endSeconds": 3339.18
+  }
+ ],
+ "corrections": []
+}

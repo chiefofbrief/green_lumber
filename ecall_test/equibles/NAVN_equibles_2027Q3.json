@@ -1,0 +1,601 @@
+{
+ "eventId": "894eb5f3-8db5-4668-8594-6f0c09c5bc9f",
+ "ticker": "NAVN",
+ "eventTitle": "Navan Third Quarter Fiscal 2027 Financial Results",
+ "callDate": "2026-12-08T22:00:00+00:00",
+ "fiscalYear": 2027,
+ "fiscalQuarter": 3,
+ "turnCount": 73,
+ "totalTurnCount": 73,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 5,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Hello and welcome to Navan Inc. third quarter fiscal 2027 earnings call. At this time, all participants are in a listen-only mode. After the speaker's presentation, there will be a question and answer session. To ask the question during the session, you will need to press star 11 on your telephone. You will then hear an automated message advising your hand is raised. If you join using device audio, click the raise hand button on your screen. To withdraw your question, please press star 1-1 again or click the lower hand button. I would now like to turn the call over to Erin Rhea. You may begin.",
+   "startSeconds": 0.0,
+   "endSeconds": 38.36
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Erin",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you. Good afternoon, everyone, and welcome to Navan's third quarter fiscal 2027 earnings poll. With me on the call today are Ariel Cohen, our chief executive officer and co-founder, Aurelian Knowles, our CFO, and Michael Sendevich, our president. As a reminder, we publish detailed prepared remarks on our IR website. During the course of today's call, we may make forward-looking statements within the meaning of federal security law. These forward-looking statements are subject to risk and uncertainty that can cause actual results to defer materially, including the risks and uncertainties described in our earnings press release, our annual report in our Form 10-K filed to the SEC on April 2, 2026, and other filings to the SEC. In addition, on today's call, we'll refer to non-GAAP growth margin, non-GAAP operating margin, non-GAAP income and loss from operations, and free cash flow, which are non-GAAP financial measures that provide useful information for investors. Reconciliation of these non-GAAP financial measures to the corresponding GAAP financial measure, to the extent that it's reasonably available, can be found on our earnings materials on our IR website. And with that, it's my pleasure to turn the call over to Navan's CEO and co-founder, Ariel Cohen.",
+   "startSeconds": 41.36,
+   "endSeconds": 109.32
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Ariel Cohen",
+   "speakerRole": "CEO",
+   "text": "Hey, everyone. Thank you for joining us. Just over a year ago, we went public. We told investors we are building something different, a platform that makes corporate travel and expense easier while driving durable growth and profitability at scale. We are delivering on that vision. Q3 was a really, really good quarter. We are winning more business than ever, and we are delivering for customers with CSAT of 96. NPS of 45, and Havan Edge earning an amazing NPS of 76. We are delivering a better experience. We are raising our outlook for FY27, and the momentum across our businesses gives us the confidence to share an early look at next year, fiscal 28, when we expect revenue in the mid-30s range alongside further margin expansion. Before we dive deeper into the quarter, let me share a story about what we do best, helping travelers move forward when their plans fall apart. This is exactly when Navan shines. After the quarter ended, the FAA ordered a nationwide ground stop. At that moment, nearly 7,000 Navan travelers were already in the air, and almost 11,000 more were scheduled to depart. Thousands of people were counting on us to help them to get where they needed to go. Our people and technology got to work. During the initial surge, our app traffic doubled, and hotel bookings rose by 60%. By Sunday morning, Ava had handled more than 12,000 chats, resolving about 60% without human intervention and earning approximately 90% customer satisfaction. Our human agents work alongside AVA on complex cases. One traveler told us, I would give them 10 stars if the system allowed me. With severe weather, geopolitical disruptions, and FAA ground stocks, travelers have faced plenty of challenges this year. Our people and technology have stepped up when it matters the most, delivering higher AVA resolution rates and customer satisfaction through major disruptions. That is Navan. This is what we've been building for the past decade. It's not a chatbot. It's a travel agency built on a relationship earned over years of partnerships and powered by incredible people and incredible technology. We built Navan to bring the best humanity and technology together. Navan Cognition, our agentic platform, enables our AI and human agents to work together seamlessly so we can respond at scale while bringing expertise, empathy, and care when they are needed. Navan is an AI company who believes in humanity, people working together alongside AI and using AI to generate better experiences for our customers. I could not be more proud of how our team showed up. To a challenging economic, geopolitical, and travel environment, we are winning, and we see a lot more opportunity ahead. Aurelien will cover the details. Let me share some color beyond our growth. We make travel better for people and their companies, and that turns us the opportunity to do more payments, expense management, VIP travel, and meetings and events. Look at this quarter. One of the world's largest food and beverage companies chose Navan to manage its global travel program. This is our biggest customer to date. United Airlines chose a third van to manage its own business travel for their employees. Think about it. One of the biggest airlines in the world chose a van as its travel agency. It is a further validation of a strong relationship across the industry built on direct connectivity and authorized access. I think that's pretty amazing endorsements of what we've built. And Netflix, which has used Navan for travel for years, expanded into expense management and travel payment cards with Navan. Q3 was our strongest enterprise quarter yet. We added six S&P 500 customers, and approximately half of our sales-led customers now use three or more products. Our product-led growth business approximately doubled year over year. Our first year as a public company has been incredible, and the momentum across Navan gives us even more reason to be excited about what comes next. Thank you to our customers, our team, and our shareholders for helping us to get there. We are just getting started, and we intend to keep raising the bar and having fun along the way. With that, I'll turn it over to Oliad.",
+   "startSeconds": 110.03,
+   "endSeconds": 403.0
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Orl\u00e9ans Noh",
+   "speakerRole": "CFO",
+   "text": "Thank you, Ariel. This was a really exciting quarter for us, and what I'm particularly pleased with is not just the strength of the individual financial metrics, but the fact that they are all moving in the right direction together. We are growing faster, we are becoming more profitable, and our visibility into future growth continues to improve. In Q3, revenue was $273 million, up 40% year-over-year. And growth bookings volume grew 46% to $3.8 billion, while payment volume grew 43% to $1.6 billion. Non-GAAP growth margin expanded to 78% from 74% supported by our ability to scale service with AI. Ava most recently handled approximately 64% of customer interactions. Helping us support higher volumes without a proportional increase in support costs. Our go-to-market strategy is delivering improving returns and building the foundation for future works. Let me connect that to our growth algorithm. Over the last 12 months, we signed $4.4 billion of new signed GBV through our sales-led motion, up 72% your year. And much of this benefit is still ahead as customers launch and ramp. As new customers ramp, existing customers expand and adopt more products. Each cohort builds on the last, supporting durable growth. Product-like growth adds another engine. Customers can get started and generate revenue faster with very efficient acquisitions and attractive growth margins. Across both motions, we measure sales and marketing payback against incremental gross profits. Non-GAAP operating margins expanded to 19% from 13% a year ago. And I'm very proud of a great milestone this quarter. We achieved positive GAAP operating income for the first time. Now turning to our outlook, for Q4, we expect revenue of $237 to $239 million. Or 34% growth at the midpoint. And non-GAAP operating income of $7.5 to $8.5 million, a 3% margin at the midpoint, up from 0.4% a year ago. We are again raising our fiscal 2027 outlook to revenue of $963 to $965 million, or 37% growth at the midpoint. We now expect non-GAAP operating income of $100 to $101 million, representing a 10% margin at the midpoint, up from 5% a year ago. So just to put our performance this year into perspective, back in March, we expected to grow revenue by 24% and deliver $60 million of non-GAAP operating income. Today, we now expect to grow revenue by 37% at the midpoint and to deliver more than $100 million of non-GAAP operating funds for the year. That puts our non-GAAP operating margin at the midpoint at approximately double what it was last year, reinforcing the leverage in our operating model. We've been able to significantly increase both our growth and profitability expectations while continuing to invest in the future of this business. And I'm really pleased with the execution from the Navan team, the thank you team. And now looking beyond this year, we're very excited about the momentum we are seeing in recent periods as we head into fiscal 2028. This includes the customers we've already signed and their onboarding and ramp momentum, along with opportunities for continued expansion of our existing customer base and ongoing customer acquisition. Based on this, we believe we will grow revenue in the mid-30s range year-over-year again next year, with seasonality broadly consistent with fiscal 2027, while continuing to extend non-GAAP operating margins. And with that, I.L., Michael, and I are ready to take your questions.",
+   "startSeconds": 403.62,
+   "endSeconds": 665.88
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Ladies and gentlemen, as a reminder to ask the question, you will need to press star 1-1 on your telephone. Or if you have joined via device audio, click the raise hand button and then wait for your name to be announced. To withdraw your question, please press start on one again or click the lower hand button. Please stand by while we compile the Q&A roster. Our first question comes from the line of Chris Quintero with Morgan Stanley. Your line is open.",
+   "startSeconds": 667.94,
+   "endSeconds": 700.88
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Chris Quintero",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Hey, Ariel, Aurelien, Michael, congrats on an excellent quarter here. I wanted to ask about that biggest customer win that you had in the quarter. We've seen some industry data that you have about, call it one, maybe two customers out of the top 100 biggest corporate travel budgets that are out there. And so curious what your take is in terms of winning this big customer, and do you think that's an inflection point for your further penetration into that mega enterprise going forward?",
+   "startSeconds": 703.08,
+   "endSeconds": 732.8
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Michael Sindicich",
+   "speakerRole": "Other",
+   "text": "Yeah, thanks for the question, Michael here, and thanks for the compliments. We are really excited to continue to move more and more upmarket. Navan has spent, you know, the last 11 years building its infrastructure and company and going global and building our operations. And so we think that now we are more than ready to continue to move further and further upmarket. We've specifically not gone after the top largest, largest in the space because we want to make sure that we ease our way into it and we have. It's a maniacal focus on NPS and CSAT. And so the way that we're approaching the space is going to the next customer and the next customer and the next customer that wants to innovate and go on this journey with us while we continue to scale the lower enterprise, the middle enterprise, and then the mid-market commercial and PLG. So for us, we're really excited. We're being laser focused on which opportunities we go after in what I would call the megas. And this one that we recently closed, we feel very, very good that they're going to become a landmark customer for us, a super referenceable customer. And we know that we're going to deliver an amazing travel experience for them globally. So that's, yeah, that's what I can share a little bit of color about our expansion upmarket.",
+   "startSeconds": 734.64,
+   "endSeconds": 807.76
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Orl\u00e9ans Noh",
+   "speakerRole": "CFO",
+   "text": "So maybe a little bit on top of that, what's super exciting is the Q3 performance with a revenue growth of 40%. It's mostly coming from the customers that Michael and his team have been signing in fiscal 2026. And so we've been spending a lot of time explaining the ramp, the time we need to ramp our customers, and how that's conflicting to revenue over performance. And so that customer that we've been referencing, we're very, very proud of this win, but just know it's not yet anywhere in our financial statements. So that's future growth, along with all the other customers that are making up the $4.4 billion of new signed GDP we signed over the last one month.",
+   "startSeconds": 807.76,
+   "endSeconds": 852.4
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Chris Quintero",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Got it. Very helpful. And then maybe the quick follow-up, you're great to see the operating margin performance in the quarter and the gap profitability. Curious, maybe Aurelien, what do you think about the sustainability of that type of margin profile going forward? Were there any one-time items we should think about in the quarter?",
+   "startSeconds": 854.39,
+   "endSeconds": 869.71
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Orl\u00e9ans Noh",
+   "speakerRole": "CFO",
+   "text": "Yeah, we are included in our 19% non-GAAP operating margin for the quarter. It's a $4.6 million one-time item. You know, excluding that on non-GAAP operating profit will be very, very strong still, 17%. But beyond the number and the specific Q3 profitability, what I'm really excited about is the trajectory. And we just raised our guidance to 10% of revenue for fiscal 2027. What really excites me is the fact that it's twice as much as the profitability from last year. And so you see us being laser-focused on growth and gaining share, but also making sure we do that in a profitable way. And so that's what you can see in the margin expansion we are delivering.",
+   "startSeconds": 871.28,
+   "endSeconds": 924.4
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Chris Quintero",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Excellent. Thanks, Eileen.",
+   "startSeconds": 926.42,
+   "endSeconds": 927.5
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question comes from the line of Patrick Walravens with Citizens. Your line is open.",
+   "startSeconds": 929.0,
+   "endSeconds": 936.02
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Patrick Walravens",
+   "speakerRole": "Analyst \u2014 Citizens",
+   "text": "Oh, great. Thank you. And let me add my congratulations, too. Aurelien, when we had you on the road, this was the big discussion, which was you felt like investors didn't understand how much visibility you have into the next year based on how the model works. So can you just take a second and walk through why you have confidence in that mid-30s number for next year and how the visibility into it works?",
+   "startSeconds": 938.98,
+   "endSeconds": 966.34
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Orl\u00e9ans Noh",
+   "speakerRole": "CFO",
+   "text": "Yeah, you know, our visibility keeps improving. That's why, you know, we're confident sharing about where we think the business is going to trend next year. You know, when I think about visibility, there's a couple of things that are coming to mind. First of all, we have a very strong base of existing customers that keep expanding, their business keep growing. We see companies leaning more and more into business travel to generate revenue, and so they are sending their team members on the road, and so obviously that benefits our platform significantly. What we don't talk a lot about as well is there's barely any turn in our business, right? Last year, we reported 98% growth revenue retention rate, which was already very strong, and that keeps trending in a positive way. So, that brings me to the last item that gives me visibility and comfort is the $4.4 billion new sign GVD. As we've discussed, that's only partially reflected in our actios today as our customers keep ramping. And so a lot of the work to achieve growth next year is already done, and that's what informs our confidence. So overall, it's not just one item, but I think the existing base, the retention, and our ability to keep bringing more and more new customers to our customer roster is really what informs our outcome next year.",
+   "startSeconds": 968.27,
+   "endSeconds": 1064.46
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Patrick Walravens",
+   "speakerRole": "Analyst \u2014 Citizens",
+   "text": "Thank you.",
+   "startSeconds": 1066.9,
+   "endSeconds": 1067.7
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question comes from the line of Gabriela Borges with Goldman Sachs. Your line is open.",
+   "startSeconds": 1069.42,
+   "endSeconds": 1077.28
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Gabriela Borges",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Hey, good afternoon. Thank you. I wanted to ask about, Ariel, one of the comments you made early on in the PED remarks, which was acknowledging just the incredible momentum that you all have built as a company in your first year as a public company. And what I want to understand is how do you comp the comp? So if I think about, for example, the month of November, which would have been comping what I imagine was a really nice step function up in November 2025, give us a little bit of color on how you can essentially repeat or continue the momentum that you built in year one as a public company in year two as a public company.",
+   "startSeconds": 1078.65,
+   "endSeconds": 1115.81
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Ariel Cohen",
+   "speakerRole": "CEO",
+   "text": "Yeah, really good question. First of all, it all gets back to winning. There is basically in the market today our model and the legacy model. People are moving to that model. People want to see the same type of things that they see in their personal life. So I've mentioned the Navan Edge NPS. This is a great example of us demonstrating that when you meet people where they are, when you know what they want, when you can chat with them, when you can service them extremely fast, more and more of them will come. But also the customers, the customers that are using us know that if something will happen, let's take the FAA Groundstop as an example, we will be there for their employees. We'll find hotels for them. We'll find flights for them. And you do that because we have the direct connections and relationships with airlines, with hotels, with everybody. But we also have the technology to do it really fast, to have the ability where every other call center in the industry actually collapsed. We had the technology to combine travel agents, real people that will call our partners and solve issues, And then have the ability to combine it with AI agents so we can solve your problem. Now, I want to talk a little bit about the complexity. This is no customer of ours. We have really big customers, and we also have small customers. All of them want to make sure that on one side we can support their employees, but on the other side we are doing it responsibly. So when you have a ground stop like this, you actually need to make sure that you're going to use the credit of the previous flight, the credit from the hotel, that they're going to get their money back from the trip that is no longer relevant while they are booking something new. You cannot do something like this if you're running an old model and you have a lot of travel agents that need to pick up the phone, or if you have some cute boss that is doing some browser plug-in thing and trying to actually access the airline's website. You can only do it. We are actually the only ones that can do it because we have the relationship, we have the connections, we have the travel agents, but we have the AI agents. So when you take all of this together, and you asked me about our future growth and comparison to last year, I think we are the only game in town on this level. We are the only ones that are winning, and you can see the market share that we are taking. You can see our confidence on guiding up for next year, and you can see it in the years to come.",
+   "startSeconds": 1117.62,
+   "endSeconds": 1279.6
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Gabriela Borges",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "That all makes sense. And my follow-up here is actually a technology question. Ariel, I wanted to pick your brain on some of the advancements that we're seeing. It's mostly in the consumer space around personal agents. Maybe give us a sense, what are your leading customers, especially the tech-forward ones, doing as it pertains to agentic intersection with your platform and agentic travel bookings? And maybe just give us a little bit of a hint on what are you excited about in the roadmap that can perhaps open that up as a real opportunity for Navan. Thank you.",
+   "startSeconds": 1280.96,
+   "endSeconds": 1311.68
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Ariel Cohen",
+   "speakerRole": "CEO",
+   "text": "Yeah, first of all, you know, go and download Navan Edge. You'll see the cutting edge AI technology in the tablet space. You know, I'm using Navan Edge all the time. Obviously, I'm booking everything through it, and the cool part is that it knows everything about me. The memory component there is super, super strong. Then I'm landing in the airport, and the bondage knows me, and it will tell me where is the lounge, which restaurant I'm likely to want to buy the sandwich for the next flight, and something will happen. It will actually handle everything automatically, but it will also book the restaurant or the event that I want to go to in the evening with customers or without customers. And I think that's what you see in the market today with the various agentic solutions that are out there. I just think that if you think about the vertical, how vertically integrated we are to the travel industry, when you want to do these things in something that is professional, something that represents a real business trip that starts here, continues in New York. I want to go to Paris. I want to do it in the most efficient way possible. I want to save company money. And if something happens, I want to get supported. What we have compared to what the market has, you know, what you're seeing from a technology perspective, it's still night and day. We are really leading this. And again, download the finance and you'll see what I'm talking about.",
+   "startSeconds": 1313.26,
+   "endSeconds": 1401.22
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Gabriela Borges",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Thank you for the call.",
+   "startSeconds": 1403.46,
+   "endSeconds": 1404.32
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question comes from the line of Scott Berg with Needham. Your line is open.",
+   "startSeconds": 1407.15,
+   "endSeconds": 1411.01
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Scott Berg",
+   "speakerRole": "Analyst \u2014 Needham",
+   "text": "Hi, everyone. Really nice quarter. I wanted to focus on the payments business. It's probably an area that some of us maybe don't give enough love, but, you know, the growth rate of that has accelerated effectively every quarter since the IPO, and I think we know some of the general mechanics on what you're doing with the balance sheet and warehouse facilities to drive that, but how do we think about that impacting the growth algorithm next year? Because I think where we were level set a year ago, you've exceeded all of our expectations with that line item. Thanks.",
+   "startSeconds": 1413.23,
+   "endSeconds": 1441.47
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Orl\u00e9ans Noh",
+   "speakerRole": "CFO",
+   "text": "Yeah, we are very, very good question. We're very excited about the payment business. It keeps accelerating. The payment volume was 43% every year in the quarter to 1.6 billion. So it's a business at scale. And, you know, we've been discussing most of the growth is coming from customers that adopted Navan payments in fiscal 26, right? And so more to come in terms of growth there, given the strength of our go-to-market motion. What I really like about that business is, obviously, I really love the financial impact, right? And the margins and the interchange revenue. But we also really like it because it helps us deliver better expense for our customers by facilitating the integration between the payment, the reconciliation, the accounting processes, And make our customers' life easier. If you're a frequent traveler and using our car on the way, it's really kind of a magical experience and really makes the van really sticky and a great customer experience. So, again, a lot of financial impact. We are really bullish about what this brings to the customer experience. And then I'm sure you noticed that we added one more warehouse line of credit to expand and get more flexibility for this business. We've been able to get even better financing terms from that deal. And so you're going to see us leaning into this business because, again, of the impact on our financials and the impact on our customer expense.",
+   "startSeconds": 1443.6,
+   "endSeconds": 1544.76
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Scott Berg",
+   "speakerRole": "Analyst \u2014 Needham",
+   "text": "Very helpful. Thank you. And then maybe this is a question for Michael, is when you think about your competitive wins up market, obviously you're seeing much larger deals come in, and it's great to see the success over the last year. But how much of that do you think is coming from? I don't know, angst or maybe an unsettling feeling from some of your customers that might have been on a couple of the legacy platforms that we've seen get acquired and get consolidated in the space? Or is the recent win in attractions there, is it really more just kind of the organic moving up in the market? Just seeing if you're benefiting from any of that impact yet. Thanks.",
+   "startSeconds": 1547.33,
+   "endSeconds": 1583.86
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Michael Sindicich",
+   "speakerRole": "Other",
+   "text": "Yeah, I mean, I think Ariel put it rightly when he said there's Navan and then there's everybody else, which is legacy. So the space has always been for the last, by the way, like 11 years, it's always been, I would say, interesting. There's different acquisitions, there's GoPublic, there's StatePrivates, there's mergers, and we see competition in various different spaces and all around the globe. So when I think about, you know, the upmarket and SLG space, especially in the enterprise, every single one of those is and has always been a rip and replace. And it's always a rip and replace of a legacy solution. So what we're selling is complete transformation. We're talking a lot about how it's going to drive AI efficiencies, how people are going to book in seven minutes compared to 45, how we're going to answer the phones faster when people need support, and ultimately how you're going to save, you know, upwards of 14 or 15% on your phone. Your overall travel volume. And so when you put all those things together, we think it becomes more and more of a no brainer. And maybe there's some tailwinds from recent acquisitions or take privates. But for us, you know, our value proposition has always been the leader of why we're winning and taking more market share.",
+   "startSeconds": 1585.77,
+   "endSeconds": 1656.43
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Scott Berg",
+   "speakerRole": "Analyst \u2014 Needham",
+   "text": "Super helpful. Nice quarter again. Thank you.",
+   "startSeconds": 1659.66,
+   "endSeconds": 1663.4
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Please stand by for our next question. Our next question comes from the line of Steve Enders with Citi. Your line is open.",
+   "startSeconds": 1664.86,
+   "endSeconds": 1677.14
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Steve Enders",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Okay, great. Thanks for taking the questions here. Maybe just to start on, I guess, like pipeline momentum and top of funnel activity, just, I guess, what are you seeing from the RFP, you know, market at this time? And I guess as we're kind of thinking through the initial view for next year, just, I guess, how much of of that view right now is kind of, you know, already been booked versus you're still kind of relying on, you know, RFP activity to kind of come through and make the math work for next year.",
+   "startSeconds": 1678.66,
+   "endSeconds": 1713.18
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Michael Sindicich",
+   "speakerRole": "Other",
+   "text": "Yeah, great question. You know, we were sharing the RFP number in the past. And by the way, it's still up over, you know, triple digits percent year to date, year over year. So it's a good metric. It's something that we look at. But we also look at win rates. We look at, you know, opportunities. We look at companies who have come back after they looked at us years ago and came back. We look at pilots, right? It's a lot of different metrics that go into how we see our leading indicators. And ultimately, RFP kind of falls into the bucket of open opportunities that are in the pipeline for the sales team. I think that was a good metric to share in the past before we shared our wins and the amount of GBV that we closed. And so to Aurelian's point earlier, $4.4 billion in sales-led growth up 70-something percent year-over-year. That's a really, really interesting metric and kind of cuts the noise of leading indicators. So hopefully that's helpful that we're providing that number. But to answer your question, very, very excited about the upcoming pipeline, the number of RFPs and our increasing ASPs and our increasing win rates as we continue to scale and, you know, just become more and more known and formidable in the space.",
+   "startSeconds": 1715.26,
+   "endSeconds": 1786.5
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Steve Enders",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Okay, that's great to hear. Maybe to follow up, just in terms of the number you're giving for next year, the mid-30s kind of growth range. As you think about how that kind of number comes together, I guess, is there any kind of change in, you know, the methodology for, you know, how you're constructing that number versus how you, you know, would typically come out with an annual guide or, you know, is it closer to the pin than maybe you typically, you know, think about it? Just, yeah, any color around that would be helpful.",
+   "startSeconds": 1787.99,
+   "endSeconds": 1820.62
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Orl\u00e9ans Noh",
+   "speakerRole": "CFO",
+   "text": "Hi, this is Orl\u00e9ans. So there's not much to be said there. I mean, I would say it's early days. We're sharing a range, you know, mid-30, so that's obviously a range. We feel good about it based on everything we know today. And again, laser focused on executing as a business and growing the existing cohort, making sure we keep our product, be the best product available so we keep seeing no children in our business, and then having Michael and his team on the road and signing new deals. So I would say there's nothing more to this. We have good visibility and wanted to share what we see right now. That's great. Thanks for taking the question.",
+   "startSeconds": 1823.59,
+   "endSeconds": 1873.24
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Of course. Thank you. Please stand by for our next question. Our next question comes from the line of Samad Samana with Jeffries. Your line is open.",
+   "startSeconds": 1874.82,
+   "endSeconds": 1884.02
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Samad Samana",
+   "speakerRole": "Analyst \u2014 Jefferies",
+   "text": "Hi, good evening, and thanks for taking my questions. I guess maybe another technology question. I know Gabriella mentioned that there's a lot of change happening, and it's more on the consumer side and asked about the pipeline, but I want to ask a slightly different way, which is, is all of the disruption that's happening, and it was in the journal about United Airlines and how they're thinking about agents. I'm curious how suppliers are thinking about their relationship with Navan and what you're doing on maybe the supplier side from a technology perspective and maybe what revenue opportunities there are, both with your existing supplier partners and if it's changing how new supplier partners might want to work with you, and then I have one follow-up.",
+   "startSeconds": 1884.9,
+   "endSeconds": 1925.34
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Ariel Cohen",
+   "speakerRole": "CEO",
+   "text": "Yeah, it's a really good question. You know, when we started Navan and we thought about how we're going to change the market, we talked from day one. I'm talking about when we raised our speed round. We talked about creating win, win, win. And one win was for the actual customer. The second win was for the travelers, right, the people that are on the road. And the third one was for the partners, for the airlines, for hotels, palentals, aggregators, and it was the concept that we came up with early, because we saw that if you create this win-win, it's a big industry, everybody will have their share in the pie, and everybody will be happy. This team created the strength of Navan. This is why we have very direct relationships, not so aggregators, but direct relationships with every airline that is out there, with every hotel chain, car rentals. This is actually why they like working with us, not just with a commercial term, but even learning the technology from each other, like connecting two airlines directly. That's unique to Navan because we are working with them to do that. Same with agent connectivity. We are doing it in the main part, directly with the suppliers. So that concept, I think, was always one of the strong points of Navan. But now in the agentic era, I think it is critical because we are not hacking into an airline website. We have relationship with them. When something happens, we have the ability to pick up the phone, to get refunds, to get access, to put our customers first on the next flight. So in this business, relationship and making sure that your partners are winning with you is something that Navan actually brought to the table. It's unique for Navan, and I think it gives us a huge edge in the market, but it also gives us a huge edge when you're thinking about the future, When you're thinking how to bring an agentic platform like Navan, the product like Navan Edge, to book a restaurant while... They didn't even appear to us to hack somebody's website. We went and did a partnership with OpenTagos. That's kind of the Navan way, and this gives us a huge advantage, and we're going to continue to do that.",
+   "startSeconds": 1926.95,
+   "endSeconds": 2074.3
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Samad Samana",
+   "speakerRole": "Analyst \u2014 Jefferies",
+   "text": "Very helpful. And then maybe just one follow-up, Aurelian, for you on the usage yield side. I know that the pressure there is largely due to the Reed and Mackay business. I guess just as I think about maybe one, anything worth calling out on usage yield in F3Q that we need to note for our models? And just what are you thinking about that specifically as we think about FY28? And then maybe just how is the Reed and Mackay transition to Navan Pro going? Thank you so much for taking my questions, and I'll echo the congrats on the great quarter.",
+   "startSeconds": 2075.71,
+   "endSeconds": 2104.81
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Orl\u00e9ans Noh",
+   "speakerRole": "CFO",
+   "text": "Thank you, Sanad. Yeah, no, nothing has changed when it comes to the relationship between revenue and GBV growth. It's still the same output of our business. It's a very dynamic number, as we've been discussing in the past. And, you know, it's not the right way to think about the business, in my opinion, and certainly not what we are focusing on. And the reason is, again, this is the output of the different things that our customers are doing, the different channels, and who we are serving. Just add. Just to give you a couple of examples of what's composed that mix, we've discussed a lot about the hyper growth of our enterprise segment that, you know, brings a lot of volume and revenue opportunities. You just mentioned the migration of the recent Macai customers and the pace of that migration impacting this ratio. The PFG business is, again, doubling revenue into three, but doesn't charge trippy. So it's, again, a different model. So all in all, I don't view this as an interesting metric, and I'd rather focus on two things. How fast are we growing our business? And, you know, we just raised our guidance to 37% for the year. And how fast can we expand the past ability? And we just guided to 10% non-gap operating funds. When I put the two together, or, you know, what some people are calling root of 40 is 47 for the full year. And that's how we measure our progress, you know, ability to capture more of the opportunity, grow the revenue while we extend our margins. So that's the way, I hope that's helpful, but that's more the way we focus on the business.",
+   "startSeconds": 2106.1,
+   "endSeconds": 2212.61
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Please stand by for our next question. Our next question comes from the line of Jed Kelly with Oppenheimer & Company. Your line is open.",
+   "startSeconds": 2217.36,
+   "endSeconds": 2227.34
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Jed Kelly",
+   "speakerRole": "Analyst \u2014 Oppenheimer & Company Inc.",
+   "text": "Hey, great. Thanks for taking my question. Appreciate all the color. Just as we think about next year, can you kind of talk about where you see the biggest opportunities for growth, whether it be in group travel, events? Or international. Can you just give us an update on what you're seeing there? Thank you.",
+   "startSeconds": 2228.86,
+   "endSeconds": 2247.17
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Ariel Cohen",
+   "speakerRole": "CEO",
+   "text": "Maybe I'll start. So, you know, I think a different way to look at what we are seeing here, we have closed a chasm, right? We have more and more and more main paths like customers that are deciding to switch to the Navan platform. And you can see it with our new GBV. You can see it with doubling PLG and pretty much with all of the metrics that we are talking about. So the first thing is that we're going to continue to grow the business, what we're calling transient travel. You're traveling from point A to point B, and that's something that we've been doing successfully for years. You can see the acceleration there, but you can also see that now. When you have the means to do that, are payments and expense products, I would say, is the most mature product in the market if you want to move from the old thing, right? And we all know what the old thing is. Nobody likes to use it. And if you want to move to that thing, Navan is the only platform that is doing it on an enterprise level. So that's something that you see, for example, with Netflix, obviously a big company, signing with us for payments and expense after they've been using us for travel for quite some time. And they are not the only ones. So in a way, we are the only game in town when it comes to enterprise, if you don't want to use the old thing from the 90s. Then, you know, you mentioned Riden McKay. We need to remember, we've acquired Riden McKay actually during COVID, as we saw that we are getting more and more into the enterprise space. And when you sign a company that is pretty big, they will have their C-levels that need to use VIP. This is kind of an old-school process that you have to offer to VIPs, and that was the main reason that we acquired Riden McKay. So we actually see that part of our growth within our install base. When we are signing a new customer, they always want to know what you're going to do with their executive team. And this is where our VIP, when Avant Pro comes into end. And the last thing, and we talked about it a lot last call, and now we are in full operations, integrated. The integrated product is out there. We are actually selling. Probably next year we'll start to report more about that. But this is meeting an event, right? This is once we want the customer and we've got the trust and they're using us for travel, they're using us for payments and expense. And now more and more of them are actually signing with us for their next year's events. You know, there is all of the sales keep-offs that are showing up usually in February. There are team meetings. There are so many things. And now we are positioned to get that kind of share. So all of these things, you know, when you think about it from a growth algorithm, we are going and accelerating in what we've always done because more and more customers are moving to us. We are expanding to more products. We are doing it globally, and we are doing it in every segment. That's pretty much how we are going.",
+   "startSeconds": 2249.08,
+   "endSeconds": 2435.75
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Michael Sindicich",
+   "speakerRole": "Other",
+   "text": "Yeah, and maybe a couple of stats I'll add. When we think about last quarter, 80% of the wins on the sales and growth side did not come from technology companies. So to Ariel's point around crossing the chasm, we're going into a bunch of different verticals and different types of segments and geos. And the verticals are like transient travel, but they have some nuances. Like I might need to send healthcare practitioners to a hospital for a certain amount of time, but not sure how long they'll stay. Or I need to do energy and marine and send crews out to an oil rig. And so these are all different things that we're continuing to expand to. And to the point around meetings and events, like we've been previewing this with our customers. They are so excited to finally have a solution that's fully integrated and removes that burden of securing room blocks and dealing with spreadsheets and invites and room management and list management and reconciliation and paying for the event. And so we think that that's going to be a really exciting opportunity for us. And we shared last time, but we believe it's about 30 percent of all business travel is actually related to meetings and events. So we see it as a big opportunity on top of everything else that we talked about.",
+   "startSeconds": 2436.25,
+   "endSeconds": 2505.83
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Jed Kelly",
+   "speakerRole": "Analyst \u2014 Oppenheimer & Company Inc.",
+   "text": "And just a quick follow-up question, as you, you know, integrate more direct connections with airlines and the one with Hilton, do your models, your AI models get more efficient with the more direct connections you can form? Thank you.",
+   "startSeconds": 2507.25,
+   "endSeconds": 2524.65
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Ariel Cohen",
+   "speakerRole": "CEO",
+   "text": "Yeah, 100%. You know, the big reason to connect directly to airlines is actually data, and that's generally, you know, how we are viewing our advantage. We reported this week that 80% of our model is now based on our own trained data. Data is, you know, a user's behavior on the system. It's company behavior on the system. It's companies that are similar to you, but it's also really having the most... up-to-dated, real-time inventory from the airlines, from hotel chains. It's to know how the seat looks like on an airplane, how the room looks like. There is no way to do it if you use some third parties, which we are connected to every third party that is out there. But when you connect directly to an airline, when you connect directly to a hotel chain, the prices will always be very, very, very accurate, basically, in real time. The description, the promotion, everything will be there. And all of this is being fed to our model to make sure that eventually, you know, we are creating a match. You go to Navan or Navan Edge, and we know you, you know, we know, you know, you can ask Navan Edge today, what do you know about me? So it will be a combination of what you mean, but also in the context of all of the inventory, all of the content that is coming from, for example, from airlines and direct to net. So all of these data sources are feeding into our model, and every minute that people are doing stuff on our platform, our model becomes stronger and stronger. Thank you.",
+   "startSeconds": 2526.37,
+   "endSeconds": 2628.07
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question comes from the line of City Panagrahi with Mahuhu. Your line is open.",
+   "startSeconds": 2630.21,
+   "endSeconds": 2637.17
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Chitrapal Panigrahi",
+   "speakerRole": "Analyst \u2014 Mizuho",
+   "text": "Great. Thank you. This is Chad, TV Ball, on here for Citi. Just in the context, you know, the new sign GBV growth and preliminary outlook for next year point to really strong customer demand and pipeline. So in the context of your outlook for margin expansion next year, how are you now thinking about hiring and go-to-market investments needed to meet those targets?",
+   "startSeconds": 2638.47,
+   "endSeconds": 2659.09
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Michael Sindicich",
+   "speakerRole": "Other",
+   "text": "Yeah, maybe I'll start and Aurelien can answer. So, you know, we're looking at all of the metrics that you should look at if you want to build a healthy go-to-market engine. We've shared in the past, you know, our PLG revenue is doubling, super efficient business. And then our SLG payback is less than two years. And so if we think that we can continue to take market share, we watch the efficiency metrics, we make sure that we're ramping up sales reps in a productive way. We continue to invest in our sales and marketing engine. And at the same time, we want to make sure that we're also continuing to get more and more efficient. So one of the things that we talked about a couple quarters ago, I think, at our Navigate was that our sales productivity per head was up more than 50% year over year. And if we make productivity more and more productive per rep, and we continue to see a payback of less than two years, we think it's a responsible thing to do to continue to take market share while continuing to drive gains in payback and productivity. I don't know if Arillion has something to add.",
+   "startSeconds": 2662.6,
+   "endSeconds": 2724.62
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Orl\u00e9ans Noh",
+   "speakerRole": "CFO",
+   "text": "Yeah, what I would add to that is, remember, because of the way our business model works, and I invite all of you to look at our supplemental slides because we added some draft to illustrate the way the cohorts of customers are taking up on top of each other. Most of the work in terms of selling to new customers to get to next year's growth has already been done. And so what we're going to do next year and where Michael is going to invest is actually future growth beyond Cisco 2028. On top of that, what I would add is our sales and marketing line on our P&L, although it's one line, is made of a lot of different things. We also spend money on customer support, customer success. There's marketing, brand marketing. We're also investing in our marketing for edge. So there's a lot of different components to our marketing and self-budget. But again, what I would really like to stress is everything we're going to do and invest next year from a sales perspective is mostly going to fuel the growth for C++29 in the end.",
+   "startSeconds": 2724.62,
+   "endSeconds": 2794.16
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Please stand by for our next question. Our next question comes from the line of Daniel Jester with BMO Capital Markets. Your line is open.",
+   "startSeconds": 2798.88,
+   "endSeconds": 2809.62
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Daniel Jester",
+   "speakerRole": "Analyst \u2014 BMO Capital Markets",
+   "text": "Hey, great, and thank you for taking my question. Maybe on Navan Anywhere, I know it's still relatively early, but great to see sort of further expansion there in terms of the channels this quarter. Maybe you can share sort of how is customer usage of that functionality trending relative to your expectations, and are there any behavioral differences in terms of Customers that adopt it, do they maybe ramp more quickly because there's more opportunities to book travel besides just directly with you? Thank you.",
+   "startSeconds": 2810.54,
+   "endSeconds": 2848.74
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Ariel Cohen",
+   "speakerRole": "CEO",
+   "text": "Yeah, thank you. Navan, anywhere, and basically our entire agentic technology, it's all about meeting people where they are. So, it basically allows us to take the same goodness of our agentic platform and provide it in different contexts. So, Navan Edge is an example for this context. Navan, what we call internally Navan, which is basically what most of our customers are using, you actually, when you go to it, you see almost two UIs. You see kind of the very traditional booking UI, but you can also start and chat with us, And you're going to get a very similar experience to what you get in the PanEdge. But you can go to Slack and get the same functionality. We actually have it right now also as a beta, closed beta, inside the WhatsApp and iMessage. You can go to frontier models platforms like Google, OpenAI, and basically communicate with us from there. By the way, you can even get all of your travel program analytics, like hands, how to save money, where your employees are, all of the back office. You can get it from Claude. You can get it from ChatGPT. You can basically get it, the name is very accurate, from anywhere. So Navan Anywhere is really a concept to take our agency platform, our model, and introduce it wherever people are. And the functionality is actually the same across the board. But the cool thing, you know, it knows who I am, no matter how I access it. And this is kind of my choice. And I sometimes I like to go to our app and do something in the app. Sometimes I'm just getting a WhatsApp message. Sometimes I'm actually seeing it inside Slack, so it's very much of what is my mood at this moment, but it are people that are using it through email. People that like to book stuff through email are actually using Navan anywhere to book their stuff through email. So it's basically really everywhere, and it's really about showing our energetic platform capability to where people want to consume us from.",
+   "startSeconds": 2850.34,
+   "endSeconds": 2981.6
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question comes from the line of Nafeesa Gupta with Bank of America Securities. Your line is open.",
+   "startSeconds": 2983.92,
+   "endSeconds": 2992.02
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Nafeesa Gupta",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Hi, thanks, and congrats on a solid quarter and outlook. Two questions from me, first on margins. How much incremental gross margin opportunity do you see from here? And for 2028, where do you see the biggest opportunities for operating leverage? And then I have another one on Navan Edge. So you've talked about this strong early customer feedback and adoption. Can you also help us understand how you're thinking about the revenue opportunity from Edge? Is there a way to drive higher engagement and retention? And is that a meaningful revenue contributor over time?",
+   "startSeconds": 2993.6,
+   "endSeconds": 3029.39
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Orl\u00e9ans Noh",
+   "speakerRole": "CFO",
+   "text": "Thanks. Yeah, thank you. Those are two great questions. First, on operating leverage, first of all, I think more of the same is what I would say. So you're seeing us executing very well with gross margin expansion. It was 78% this quarter from 74 a year ago. So a lot of progress there, and we're obviously not done, and we keep expanding the gross margin going forward. We're very focused on fixed costs and have, you know, very focused on where we invest in terms of G&A and R&D. So we see a lot of leverage potentially there. And then sales and marketing, we're going to keep investing because of the payback. I think Michael mentioned the way we think about the gross margin that is brought by any new dollar we invest in our sales and marketing engine. And right now, the payback is really attractive. So you should expect us to keep investing there. But all in all, we just today committed to a gross margin expansion, operating margin expansion next year, because of all those different levers that we have in the business. And then moving on to your question about Edge, you know, I think Ariel was very clear about our excitement. It's an awesome product, really something very different. So it's really hard to beat right now. So we really like the engagements we are seeing on the product. Not yet the revenue play, because, I mean, we've been very clear from the get-go that there would not be any significant contribution to fiscal 27, but what we are really focused on as a management team right now is engagement. Back, what is triggering what behavior? And we are starting to learn about the mechanics. And I think we have something very special there. So we are very, very excited.",
+   "startSeconds": 3031.09,
+   "endSeconds": 3150.83
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Ariel Cohen",
+   "speakerRole": "CEO",
+   "text": "I would add something about edge. You know, at the end of the day, I'm looking at this very much as a product person, and that's why you see me getting so excited. You know, NPS at 76 for travel, you know, travel, your flight is getting canceled, your hotel is not what you wanted to have, the restaurant doesn't have, you know, cannot sign you up. Travel is something very, very, very hard, and to be at 76 MPS, this is \u2013 I've never seen something like that. I never thought that we at Navan would be able to create a product, that that's what it does. But also engagement. Engagement, we basically measure it as you came to the system once, you did something with it. Usually, it will be some information-related stuff, right? Then you come again. Then eventually, you book something. Obviously, we make money on that file. But more importantly, you come again. You come again to book your second trip, your third trip. We are not sharing the metrics yet, but they are consumer-grade metrics. Like, you've got to use us once, and you're going to come and use us again, and use us again, and again, and again. And usage, eventually, from a business model perspective, is when you book something, and people are using Navan to book stuff. It's actually our bestest growing product ever from a revenue and booking perspective. But more importantly, they come again and again and again to do something, to know how the airport looks like, what are the events in the city, you know, that they are visiting, booking the actual event, and so many things. So for me, NPS and engagement right now are the most important metrics. Although this product is our fastest growing product from a revenue perspective, but it's really not the focus right now.",
+   "startSeconds": 3151.28,
+   "endSeconds": 3263.06
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Nafeesa Gupta",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Got it. Thank you so much.",
+   "startSeconds": 3265.14,
+   "endSeconds": 3266.42
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Due to the interest of time, our final questioner will come from the line of Jared Levine with TD Cohen. Your line is open.",
+   "startSeconds": 3267.7,
+   "endSeconds": 3275.64
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Jared Levine",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Thank you. I was hoping you can provide us an update in terms of what you're seeing in terms of travel cost inflation, including how that impacted 3Q GBV growth here.",
+   "startSeconds": 3276.46,
+   "endSeconds": 3284.54
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Orl\u00e9ans Noh",
+   "speakerRole": "CFO",
+   "text": "Yeah, absolutely. I mean, what we saw is exactly what we discussed on the last call, which is steady prices. So as a reminder, we saw an elevated inflation into one when the middle is crisis. And from there, it's been kind of a straight line in terms of, you know, stable, elevated prices. So we keep seeing airlines, the cost of flying being significantly higher than it was last year. It's less on the hotel perspective. But, yeah, steady and consistent, exactly the way we expected, which is also what we assume for the fourth quarter in August.",
+   "startSeconds": 3287.09,
+   "endSeconds": 3334.1
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Jared Levine",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Got it. And then for my follow-up here, as you build out more direct connections, is that potentially a tailwind to your usage yield here versus, you know, historically with, you know, your integrations with the GDSs?",
+   "startSeconds": 3335.7,
+   "endSeconds": 3346.76
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Ariel Cohen",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think Oleanne was talking about it earlier. Usage yield is an output. It's an output that is related to our go-to market. If we grow faster than what we planned in enterprise or in PLG, you're going to actually see our revenue going up and our yield going down. Pair segment and pair market is actually the same, and it's very, very stable throughout the years. But if you grow faster with bigger enterprises, again, the revenue will be bigger, so we get more volume, but it's just mathematics. The yield will go way down. The business is pretty much the same. Direct connection is actually better partnership with suppliers, but it's way more related to data and information and the ability to provide to our customers the best prices that are out there, and it's much less related to economics. It is really about creating engagement. Now, of course, if your customers are more engaged, if they believe that that platform is better to them than any other alternative, we're going to make more money, which, again, is more revenue, not necessarily a yield, which is basically a percentage of something. It's an output. It's not an input to the system. Got it.",
+   "startSeconds": 3349.17,
+   "endSeconds": 3433.17
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Jared Levine",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Thank you.",
+   "startSeconds": 3433.25,
+   "endSeconds": 3433.53
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. At this time, I would like to turn the call back over to management.",
+   "startSeconds": 3435.11,
+   "endSeconds": 3439.15
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Orl\u00e9ans Noh",
+   "speakerRole": "CFO",
+   "text": "Yeah, so great. Thank you. Thank you all. Just like the previous quarter, we also have a couple of questions here that we've been gathering from our individual shareholders, so I'm very happy to be able to answer those questions.",
+   "startSeconds": 3442.64,
+   "endSeconds": 3456.4
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Erin",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Great. Thanks, Trillian. We've got three. We've got one for each. Michael, we're going to start with you. After plus 35% revenue growth this year, how does Navan sustain that momentum at scale?",
+   "startSeconds": 3457.4,
+   "endSeconds": 3468.9
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Michael Sindicich",
+   "speakerRole": "Other",
+   "text": "Yeah, so look, the day may come one day when we can call ourselves scales, but that day is not today. We have a lot of room to grow. And, you know, you could have said we were scaled when we IPO'd. A year ago at Q3, we grew 29% year over year. And the reality is today we're growing at 40% year over year in revenue. And we're scaled a whole nother year since the IPO. So for us, the way we think about it is there's a massive camp. We will continue to keep scaling as fast as we can. We need to continue to grow on the PLG segment, which doubled year over year. We're going to keep scaling in SLG into all different verticals and geos and continue to scale for new customers. But to your point in the question, we have a lot of runway to go to upsell customers on different products. And the example of Netflix is a great one. We deliver a great service and product to them for years. And that buys us the right to continue to build more products and sell more products into our customers to deliver more value for them. So that's how we think about continuing to scale over the years.",
+   "startSeconds": 3469.96,
+   "endSeconds": 3531.92
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Erin",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Beautiful. Ariel, we've got one for you. Can you discuss the competitive landscape and how are you going to keep gaining market share and improving your product?",
+   "startSeconds": 3532.38,
+   "endSeconds": 3540.88
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Ariel Cohen",
+   "speakerRole": "CEO",
+   "text": "Yeah, I kind of mentioned it earlier. Today, there is Navan and there is everybody else. So, I think it's most hours to take versus competing. The customers of the legacy players are actually ready to move on. You can see it with our numbers. You can see it with our enterprise segments. You can actually see it across the board. So we view the competitive landscape as more about us and less about them. This is us having an extremely differentiated product, an extremely differentiated product for our travelers, for the companies that are using us. It actually saves them money, making sure that the employees are well supported. And as we are demonstrating, it's more and more and more. You're going to see us taking more and more market share.",
+   "startSeconds": 3541.24,
+   "endSeconds": 3588.86
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Erin",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Great. Thanks. Aurelien, the last question is from you. Do you expect to be profitable next year?",
+   "startSeconds": 3589.28,
+   "endSeconds": 3593.86
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Orl\u00e9ans Noh",
+   "speakerRole": "CFO",
+   "text": "Short answer is yes. We just get it to non-GAAP operating margin expansion next year. I think we've done a lot of progress in fiscal 27. We doubled the margin rate on a non-GAAP basis this year, and we're going to further expand next year. So more to come, but we're very excited about all the levers we have in this business.",
+   "startSeconds": 3594.44,
+   "endSeconds": 3614.14
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Erin",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Wonderful.",
+   "startSeconds": 3614.68,
+   "endSeconds": 3615.16
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Orl\u00e9ans Noh",
+   "speakerRole": "CFO",
+   "text": "Thank you so much. Thanks, everybody, for your time and interest in this wonderful company. We're very excited to talk to you soon. Thank you.",
+   "startSeconds": 3616.88,
+   "endSeconds": 3626.94
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Ariel Cohen",
+   "speakerRole": "CEO",
+   "text": "Thank you.",
+   "startSeconds": 3627.1,
+   "endSeconds": 3627.58
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Ladies and gentlemen, that concludes today's conference call. Thank you for your participation. You may now disconnect.",
+   "startSeconds": 3628.58,
+   "endSeconds": 3633.8
+  }
+ ],
+ "corrections": []
+}

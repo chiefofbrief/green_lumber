@@ -1,0 +1,521 @@
+{
+ "eventId": "f760704f-7d53-4385-a2bc-474460c14775",
+ "ticker": "CAMT",
+ "eventTitle": "Q3 FY2026 Earnings conference call (announced in 6-K)",
+ "callDate": "2026-11-04T14:00:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 63,
+ "totalTurnCount": 63,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 12,
+   "speakerName": "Kenny Green",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Ladies and gentlemen, thank you for standing by. I would like to welcome all of you to Camtek's Results Zoom webinar. My name is Kenny Green, and I'm part of the Investor Relations team at Camtek. All participants, other than the presenters, are currently muted. Following the formal presentation, I will provide some instructions for participating in the live question and answer session. I would like to remind everyone that this conference call is being recorded, and the recording will be available from the link in the earnings press release and on Camtek's website from tomorrow. You should have all received by now the company's press release. If not, please view it on the company's website. With me today on the call, we have Mr. Rafi Amit, CEO, Mr. Moshe Eisenberg, CFO, and Mr. Ramy Langer, COO. Before we begin, I'd like to remind you that the statements made by management on this call will contain forward-looking statements within the meaning of the federal securities laws. Those statements are subject to a range of changes, risks, and uncertainties that can cause actual results to vary materially. For more information regarding the risk factors that may impact Camtek's results, please review Camtek's earnings release and SEC filings, and specifically the forward-looking statements and risk factors identified in the results press release issued earlier today and such other factors discussed in Camtek's most recent annual report on SEC Form 20F. Camtek does not undertake the obligation to update these forward-looking statements in light of new information or future events. Today's discussion of the financial results will be presented on a non-GAAP financial basis unless otherwise specified. As a reminder, a detailed reconciliation between GAAP and non-GAAP financial results can be found in today's earnings release. And now I'd like to hand the call over to Mr. Rafi Amit, Camtek CEO. Rafi, please go ahead.",
+   "startSeconds": 0.0,
+   "endSeconds": 112.14
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Rafi Amit",
+   "speakerRole": "CEO",
+   "text": "Hello, everyone, and thank you for joining us today. Just three weeks ago, many of you joined us at our Investors and Analysts Breakfast event at Semicon West, where we shared our growth strategy, technology roadmap, and new financial targets. With that in mind, I will keep my remarks brief today. I will start with a review of our third quarter results, followed by a brief recap of the key messages from that event. The third quarter marked another record quarter for Camtek, with revenue reaching $161.3 million, exceeding our guidance and... Representing 28% year-over-year growth and 21% sequential growth. Operating income also reached a record $47.5 million, with operating margin expanding to 29.5%, compared with 27% in second quarter. These results highlight the strong operating leverage of our business model as robust revenue growth translated into even greater growth in operating profitability. Approximately 80% of our revenue was generated from advanced packaging applications, the majority of which were driven by AI-related demands. Our new generation platform, the Eagle G5 and AUK, accounted for approximately 57% of our system's revenue, and we expect their contribution to continue growing as customer adoption expands. Order momentum remains exceptionally strong. As we shared at our recent investor and analyst breakfast event less than a month ago, we had received more than $800 million in order since the beginning of the year until that day. And the strong order momentum has continued since then. Approximately 80% of this order were related to advanced packaging applications, nearly all of which are high-end applications driven by AI demand. OSATs accounted for slightly more than 50% of total orders, reflecting their increasingly important role in the advanced packaging ecosystem. Importantly, for the past several months, many of our customers have been securing delivery slots through 2027, providing us with strong visibility into sustained demand and continued growth. We have seen this trend in all territories, including China, and we expect this strength in all regions to continue in 2027. For the first time in Camtek history, we have visibility extending approximately one year ahead. This gives us greater confidence in our growth outlook. Looking ahead, we expect fourth quarter revenue of approximately $180 million, bringing our full year 2026 revenue to approximately $595 million. For 2027, We expect revenue to exceed $800 million, supported by our strong order backlog and sales pipeline. Moshe will provide more details on our financial outlook in a few minutes. Let us briefly recap the key messages from our investor and analyst today. First, we operate in an exceptionally strong growth market. Advanced packaging, which is our core business, this market is growing faster than the overall semiconductor industry, while I and advanced packaging for AI application is growing at an even faster pace. Second, increasing complexity creates new opportunities for conflict. As advanced packaging becomes more complex, it requires more inspection and metrology steps, as well as new tools with more advanced capabilities. Third, we have clear competitive advantages. Our advanced technology, combined with an install base of approximately 4,000 systems and strong longstanding relationships with all leading customers, put us in an excellent position to continue gaining market share. Looking ahead to 2027, we plan to introduce new AI-based software products, creating an additional revenue stream for Camtek and further strengthening our competitive advantages. Fourth, we are ready to scale. Together with our manufacturing partner who are already expanding their production capacity, we have strengthened our operational infrastructure to support significantly higher revenue levels. In the near term, like the rest of the industry, we are experiencing certain supply chain challenges involving a limit number of suppliers. We are working closely with this supplier to address the challenges and expect to meet. Our customer delivery schedule. All of these support our new long-term target to double our 2026 revenue in reach $1.2 billion in annual revenue within approximately three years. Importantly, this target is based on organic growth without factoring in new potential contribution from substantial M&A. We recognize that this is an ambition target, but we believe we have the right strategy, strong market opportunities, and the capability to achieve it, assuming the continued trend of our industry. We are fully committed to this goal and are working hard to turn it into reality. And now, Moshe will review the financial results. Moshe?",
+   "startSeconds": 112.91,
+   "endSeconds": 511.73
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Moshe Eisenberg",
+   "speakerRole": "CFO",
+   "text": "Thanks, Rafi. In my financial summary, I will provide the results on a non-gap basis. The reconciliation between the gap results and the non-gap results appear in the table at the end of the press release issued earlier today. Third quarter revenues came in at a record level of $161.3 million, a 28% increase year over year, and 21% increase compared with the second quarter of 2026. The geographic revenue split for the quarter was as follows. Asia accounted for 95% and the rest of the world 5%. Gross profit for the quarter was $82.3 million. The gross margin for the quarter was 51.1%, similar to the 51.4% in the previous quarter. Gross margin came in a bit lower than our expectations. As Rafi mentioned, there is an industry-wide supply chain demand, which has not only created operational challenges, but also resulted in price pressure on parts, components, and materials used in our system affecting our cogs. We have already started to increase our ASPs, and we expect this to positively impact our gross margin already in 2027. Further improvement is expected by higher share of our more advanced offering and by offering new software products. Operating expenses in the quarter were $34.8 million, compared with $32.5 million in the previous quarter. Most of the increase in operating expenses was in selling and marketing in line with the higher revenue level. Our operating profit in the quarter reached a record $47.5 million, compared with $36 million in the second quarter, and $37.6 million in the third quarter of last year. Operating margin was 29.5%, up from 27% in the second quarter, reflecting the leverage we have in our model. Financial income for the quarter was $7.1 million, compared with $7 million in the previous quarter. Net income for the third quarter of 2026 was a record $50.3 million, or $0.99 per diluted share. This is compared with net income of $39.4 million, or $0.78 per diluted share in the previous quarter. The total diluted number of shares as of the end of the third quarter was $51.5 million. Turning to some high-level balance sheet and cash flow metrics, cash and cash equivalents, including short- and long-term deposits and marketable securities, as of September 30, 2026, were $877.1 million. We generated $71.1 million in cash from operations in the quarter. Accounts receivable increased to $166.2 million, compared to $153.9 million in the previous quarter. TSO remained at similar levels of around 90 days. Now to the outlook. For the fourth quarter of 2026, we expect revenues of approximately $180 million, up 40% year-over-year. This will bring our full-year 2026 revenues to approximately $595 million. Representing growth of about 20% over 2025. For 2027, based on our backlog pipeline and strong order momentum, our initial revenue outlook is more than $800 million. Let me briefly remind you of our new target model. We are targeting $1.2 billion of revenues within about three years, substantially organic, with operating margins of 34% to 36%. And with that, Rafi, Ramy, and I will be open to take your questions. Kenny?",
+   "startSeconds": 512.78,
+   "endSeconds": 762.86
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Kenny Green",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, Moshe. We'll now open the line for question and answers. If you have a question, please raise your hand on the platform. And we will take our first question from Matt Prisco of Cancer Fitzgerald. Matt, please go ahead.",
+   "startSeconds": 766.99,
+   "endSeconds": 786.05
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Matt Prisco",
+   "speakerRole": "Analyst \u2014 Canaccord Fitzgerald",
+   "text": "Hey, guys. Thanks for taking the question. I guess first on gross margins, we'd just love to hear where we're tracking in 4Q. And then as we move into 27, can you perhaps walk us through the levers as we just think about those cost increases, the pricing increases, the new product mix, higher volumes, a lot of moving parts there. So can you help us just kind of walk through those?",
+   "startSeconds": 786.87,
+   "endSeconds": 807.13
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Moshe Eisenberg",
+   "speakerRole": "CFO",
+   "text": "Absolutely, Matt. So first of all, indeed, we were a bit disappointed by the gross margin level, although we did implement cost reduction initiatives during the quarter, which will benefit us in the future as well. On the same time, the product mix is also working in our benefits and our favor, and this will continue to favor us in the future as well. What happened this quarter was slightly higher parts and material costs that offset some of these benefits that will remain with us in the future. Now, our plan is obviously, and this is already in motion, is to increase overall ASPs in the market, and together with the software offering that brings to the table, we plan to improve the growth margin already in 2027. Ah. Also, over the last few quarters, the exchange rate also was not benefiting our business activities. The shekel got much stronger against the U.S. dollars, which was slightly an overhang on the COGS cost structure overall, and also in the COGS level. So, that's... This is not something that, you know, this is definitely beyond our control, and we hope that next year this will balance out. Did I answer your question, Matt?",
+   "startSeconds": 808.88,
+   "endSeconds": 912.84
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Matt Prisco",
+   "speakerRole": "Analyst \u2014 Canaccord Fitzgerald",
+   "text": "That's perfect. And then as a follow-up, just can you give us an update on where orders stand today, any particular areas of strength across markets or systems that you would highlight? And then as we think about that 27 outlook, how much of that is supported by backlog today, and how much upside is there given supply and component issues and all those things? Thank you.",
+   "startSeconds": 913.32,
+   "endSeconds": 935.8
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ramy Langer",
+   "speakerRole": "COO",
+   "text": "So, Matt, this is Raman. So, first of all, we are talking about an initial outlook of over 800 million, and definitely I think we cannot give more information at this stage. We said in our prepared notes and when we met in October that the backlog is significant, and I think this is as far as we can go. From the color, to give you some color on the backlog and what we see in those 800 million, definitely we see a very strong, and we said over 50% came from the OSATs, an area that we have a very strong position. About 80% is coming from advanced packaging, so all in all, our main segment is healthy, and we maintain a good market position, and I think all in all, all the trajectories are up, and we feel very comfortable with the business.",
+   "startSeconds": 936.48,
+   "endSeconds": 999.71
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Kenny Green",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Okay, Matt, thanks a lot. Our next question will be from Brian Chin of Stiefel. Brian, please go ahead.",
+   "startSeconds": 1005.01,
+   "endSeconds": 1014.69
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Brian Chin",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Hi there, good afternoon. Can you hear me okay?",
+   "startSeconds": 1015.87,
+   "endSeconds": 1018.05
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ramy Langer",
+   "speakerRole": "COO",
+   "text": "Yes, we hear you very well.",
+   "startSeconds": 1018.81,
+   "endSeconds": 1020.13
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Brian Chin",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Great, thank you. Thanks for the opportunity to ask a few questions. Maybe first, just a follow-up on the ORR commentary. I guess one, to clarify, based on that last comment from Ramy, a little bit more of a skew towards AI logic relative to HBM in terms of the booking. And also, as you book, you know, into Q4 and really in the second half, based on sort of where lead times are for equipment, are you booking more towards maybe kind of mid-year next year, maybe even second half, 27?",
+   "startSeconds": 1020.73,
+   "endSeconds": 1054.74
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ramy Langer",
+   "speakerRole": "COO",
+   "text": "So, first of all, we are booking already the second half, and as we said, we have a very good visibility one year ahead of us. So, this is indeed the case, and I would say as a follow-up from where our discussion, definitely the business is strong across the different regions, including China.",
+   "startSeconds": 1056.37,
+   "endSeconds": 1081.81
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Brian Chin",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Okay, great. I have a question about software. I know that was one of the interesting topics from the analyst day a few weeks ago. I believe you mentioned this revenue stream could increase from sort of tens of millions per year to well over $100 million in that kind of three-year target model. A few questions there. When you think about your 35% initial revenue growth outlook for 27%, Do you attribute maybe a few percentage points of that growth to software in terms of some of these new products? And then just kind of thinking forward, is the idea here that you envision some of this AI-related and defect classification software to be effectively bundled with future shipments of Hawk or Gen 5 Eagles?",
+   "startSeconds": 1084.2,
+   "endSeconds": 1133.19
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ramy Langer",
+   "speakerRole": "COO",
+   "text": "So, let me first of all correct you. When we talked about the figure, it included software and service. Service is growing very fast, a rate of about 35% a year, and has been growing in this respect, at this rate. For the past few years, and we see it continuing to grow as a result of the much larger installed base, and our customers requiring more and more support as the machines are becoming more and more produced. And this is one leg of the growth. The second growth will come from software, and I think we have said in the past. And the acquisition of Visual Layer, which brought us a lot of capabilities on AI, but in parallel, it is a platform to develop products that we expect to start to sell in 27. And I hope that even we'll see initial revenues in the first quarter of 27. So definitely combination. But the software and the service is going to start to be significant already in 27, and we expect to reach the numbers, as we said, in the three-year time.",
+   "startSeconds": 1134.88,
+   "endSeconds": 1208.87
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Brian Chin",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Great. Thank you.",
+   "startSeconds": 1211.25,
+   "endSeconds": 1212.89
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Kenny Green",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thanks, Brian. Our next question will be from Charles Shi of Needham. Charles, please go ahead.",
+   "startSeconds": 1214.93,
+   "endSeconds": 1222.39
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Charles Shi",
+   "speakerRole": "Analyst \u2014 Needham",
+   "text": "Hey, thanks for taking my question. I want to follow up on the supply chain challenges. It obviously have seen some of that impact in the reported quarter gross margin, but can you provide a little bit of background on what specific components are in shortage, and is it something more specific to Let's say your tools, optics, light sources, or maybe it's just some simple things like, you know, PCBs or even memory components, et cetera. So I want to get some thoughts on what exactly is in short right now, and for us to get some sense on how, for how long do you think the shortage situation will last and when the supply can catch up and no longer being an issue going forward?",
+   "startSeconds": 1223.01,
+   "endSeconds": 1278.42
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ramy Langer",
+   "speakerRole": "COO",
+   "text": "So, thank you, Charles. So, let me try and elaborate a little bit more. So, first of all, these are not specific parts that are made for content. These are general wide industry components. I think you mentioned memories and CPUs. That's definitely today in shortage, and the prices are higher. This is not something new to anybody. And there are other general purpose components that are in shortage, mainly on the handling part of the machine. And we're working, one, with our vendors. In most cases, we have dual sources. So this is really a question how to balance between the different sources, make the first source less, say, and bring in the second source. These are things that are in motion. And I expect these topics to be resolved. I would say within three to six months, I think it will balance off. But this is really my feeling. We're not sure about it. But I think we said in the prepared notes that we will not miss any delivery of schedules. We are doing every effort and working very closely with the vendors to keep our planning in place.",
+   "startSeconds": 1280.91,
+   "endSeconds": 1357.34
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Charles Shi",
+   "speakerRole": "Analyst \u2014 Needham",
+   "text": "Got it. Thanks. Maybe a second question, maybe more on the advanced packaging, especially AI-related advanced packaging outlook between 2.5D and HBM. We know there are some unique situation on the 2.5D side, maybe just a 27 issue, maybe going to 28, not really an issue. But on the HBM side, what are you seeing today? Because since the Semicon West event, a few of the packaging, especially the founder companies reported, at least there's one thermal compression bonding company saying they are seeing some TCB delays for HBM packaging build out. I'm wondering what you're seeing there. Maybe you're seeing some offsetting factor. Maybe that's not a good read-through to Camtek, but I wonder if you can address those issues that has been discussed for a couple of weeks among the investment community.",
+   "startSeconds": 1360.02,
+   "endSeconds": 1431.68
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ramy Langer",
+   "speakerRole": "COO",
+   "text": "So, you know, I'm trying to think about your question, but we do not see any change to our plans or predictions. I think we're on track with all the customers in the HBM area, so I cannot bring you any more information or anything new based on your question.",
+   "startSeconds": 1433.52,
+   "endSeconds": 1454.96
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Charles Shi",
+   "speakerRole": "Analyst \u2014 Needham",
+   "text": "Thank you, Ramy.",
+   "startSeconds": 1458.32,
+   "endSeconds": 1459.16
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Kenny Green",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thanks, Charles. Our next question will come from Michael Manny from Bank of America. Michael, please go ahead.",
+   "startSeconds": 1460.52,
+   "endSeconds": 1468.1
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Michael Manny",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Hi, thanks so much for taking my question. To start, nice to see that Hawk and Eagle G5 are more than 55% of sales at this point of the year. If you were to kind of reflect back on the last couple of quarters, were there any areas where maybe your share gain or traction in those new categories progressed faster or better than expected? And what does that tell you about your confidence level and where you can potentially gain share next year in 2027 to deliver upside to that $800 million full view that you gave a couple weeks ago?",
+   "startSeconds": 1470.48,
+   "endSeconds": 1507.92
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ramy Langer",
+   "speakerRole": "COO",
+   "text": "So, first of all, indeed, you know, the position in the market continues to be strong. Talking about share in 27, gaining share, it's a little bit too early. As I said previously, it's really an initial outlook when we talk about 27. And I think it's too early to talk about gains. I think that we are performing very well at our customers as we see. I think we will definitely maintain position. I also hope that we will gain share, but it's too early to say in which areas.",
+   "startSeconds": 1509.9,
+   "endSeconds": 1545.08
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Michael Manny",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Got it. Thank you. And for my follow up, I just wanted to ask about the OSAP market. I know this has come up repeatedly, but in the last few months, we've heard your peers become more vocal about being able to enter the space. Obviously, Camp Tech has had a very established position there for a long time and has seemed to defend that for the most part pretty well. But when you were to look at each of the different players that are participating now, whether it is the local Chinese suppliers who are looking to displace Western incumbents to take share, whether it's the smaller process control peers in your ecosystem, whether it's KLA, what do you think is the Camtek value prop against each of those different competitors? Like, why do you think your moat is intact from each of those players? And, you know, when you think about why more competition is coming to the space, do you think it's more of a fact that, you know, that your customers are looking for multi-sourcing away from Camtek? Or is it more just to cure a very sort of temporary shortage situation in that market because there simply isn't enough capacity out there to address all the demand?",
+   "startSeconds": 1547.93,
+   "endSeconds": 1621.43
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ramy Langer",
+   "speakerRole": "COO",
+   "text": "All right, so let me first of all address the competitive situation of many Chinese players. We do not see any competitive threat from those small competitors in China. We maintain a very strong position, and we expect if we talk about share gain, we definitely think that China is a place that we can continue. So this, I would say, is about the lower end of competition. And I think when you talk about from the other side that you see the bigger players that are trying to enter the market. And I think this is something that we have seen. I think the market is becoming lucrative and growing. So definitely people are thinking of maybe we can get some share. This is natural. We never expected it will be different. But I think when I look at our products, the competitiveness, our responsiveness as a company. The products were designed for customization for the dynamic advanced packaging market. That is very, very important. We hold a dominant position at the OSOT market, and I think will be very difficult for the larger players to enter. And I think what is very important is that we have a proven portfolio with dedicated solutions for the advanced packaging. You know, this includes metrology, where we have a phenomenal market share, includes things like flexible handling, fluorescence inspection, and we can continue and talk about it. And when you think about it, the larger players... We do not necessarily have all of these capabilities, and it takes a lot of time to develop it while we are developing other capabilities that are required. And all in all, you know, when you talk about the larger players, I think we discussed it in previous meeting, they are bigger than us. But in the specific market that we play, we are significantly larger.",
+   "startSeconds": 1622.86,
+   "endSeconds": 1744.29
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Moshe Eisenberg",
+   "speakerRole": "CFO",
+   "text": "I just want to add one point, Michael, regarding the Chinese market and the potential domestic competition. I would say that in the last, you know, few months, we received, we enjoyed, you know, a nice order momentum across the board, and specifically in China. When I look today in our backlog for 27, China will represent a meaningful piece of our business, at least as high as this year. So I think that the competition in China does not play a major role in our business at the moment.",
+   "startSeconds": 1746.96,
+   "endSeconds": 1784.28
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Michael Manny",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Great. Thank you so much.",
+   "startSeconds": 1786.69,
+   "endSeconds": 1787.89
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Kenny Green",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thanks, Michael. Our next question will be from Jim Schneider of Goldman Sachs. Jim, please go ahead.",
+   "startSeconds": 1788.31,
+   "endSeconds": 1794.49
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Jim Schneider",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Good afternoon. Thanks for taking my question. I was wondering if you could maybe, as we think about 2027, help us with how you see the linearity of 2027 playing out. Obviously, you have much better visibility into the first half than the second, as you mentioned. But should we think about sort of like sequential step up in revenue in the first couple quarters of the first half and then flattening out into the back half? Maybe any help on that would be helpful. Thank you.",
+   "startSeconds": 1796.28,
+   "endSeconds": 1822.34
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ramy Langer",
+   "speakerRole": "COO",
+   "text": "So, you know, trying to look, and as I said, it's really an initial outlook. I think the business will be stable. We're starting to fill the shipments, the capacity as we speak, and as I said, we're already booking a lot of orders for the second half of 27. So, at least when I look at it, I think it will be stable. But, you know, it's initially, I would say, balanced capacity growth over the fourth quarter, but definitely we are in a very good situation, which we're actually feeling already slots in the second half.",
+   "startSeconds": 1824.37,
+   "endSeconds": 1862.48
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Jim Schneider",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Thank you. And then can you maybe talk about the gross margin profile? I mean, obviously, you have mix in your favor. At the same time, you talked about the input cost headwinds. So can gross margins start to improve further as we get into the back half, or is it too early to call on that?",
+   "startSeconds": 1865.26,
+   "endSeconds": 1882.86
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Moshe Eisenberg",
+   "speakerRole": "CFO",
+   "text": "Yeah, so the expectation is that a gross margin will gradually improve starting from the first quarter of 2017. And again, as I said before, it's a combination of the cost reduction initiatives that are already in place, the favorable product mix that we have, as you saw, already 55%, over 55%. of our revenues are related to the high end products, which carry higher gross margin. And I believe that, you know, this short term supply chain constraints will be balanced out of So, starting from Q1, we will see a gradual improvement, together, by the way, with the contribution of the software and the service business that is starting to pick up, and Ramy mentioned that we are already looking to see some initial software business in the first quarter. So, gross margin, you know, bottom line is... We're expected to gradually improve, starting from Q1 to Q27.",
+   "startSeconds": 1883.76,
+   "endSeconds": 1957.92
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Kenny Green",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you. Thanks, Jim. Our next question is from Ed Yang of Oppenheimer. Ed, please go ahead.",
+   "startSeconds": 1958.96,
+   "endSeconds": 1967.49
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Ed Yang",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "Hi, guys. Thanks for taking my question. The first one is, you know, can you size the ASP increase you're contemplating and, you know, maybe talk about the initial customer receptivity to that? And was that always embedded in your $800 million revenue view, or is that incremental?",
+   "startSeconds": 1968.31,
+   "endSeconds": 1985.47
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ramy Langer",
+   "speakerRole": "COO",
+   "text": "Hello. You know, I don't think we can say now whether it will be incremental or included. It's really too early. But let me talk about, you know, raising prices. So there are two aspects here. First of all, we understand, and I think our customers understand that due to the increase in prices of components, there will be some increase in the ASPs. So I think this is understood, and this is starting, we're starting to implement it, and this will, I think, will gain momentum in the next one. Second aspect is implementing new capabilities into our machines. And definitely, this is the area where we can explain to our customers and our customers are receptive to pay more for more capabilities on our machines. So we are working on both fronts. Raising some due to the increase in prices, our own prices, but I think on a greater scale. Getting the new capabilities, the new developments that we are implementing in our machines, a reason for additional price increase, and these are the two things that we are going to do during. in 2027 and actually we've already started it this year and it will gain momentum in 2027 and whether this will be in the 800 initial outlook or not, it's too early to say. I do hope that there is some upside to these numbers as we will go more into next year but this is something that still has yet to be seen.",
+   "startSeconds": 1986.97,
+   "endSeconds": 2089.98
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Ed Yang",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "Okay, thank you, Ramy. And for my follow-up, you know, we're starting to see some demand headwinds in consumer and non-AI electronics. And could you just remind us, you know, do you have any exposure there? I know in the advanced packaging bucket of your business, there is a piece, primarily mobile, I think, that's not high-performance computing related. But are you seeing any similar softness in that line item?",
+   "startSeconds": 2091.47,
+   "endSeconds": 2120.01
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ramy Langer",
+   "speakerRole": "COO",
+   "text": "No, we do not see any softening. Yes, there is some pace when we talk about the conventional advanced packaging, which is anywhere in the range of, I would say, 15% in average per quarter. But no, no, we don't see any headwinds, not at this stage.",
+   "startSeconds": 2120.86,
+   "endSeconds": 2138.88
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Ed Yang",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "Thank you.",
+   "startSeconds": 2139.66,
+   "endSeconds": 2140.36
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Kenny Green",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thanks, Ed. Our next question will be from Craig Ellis of B-Reilly. Craig, please go ahead.",
+   "startSeconds": 2142.9,
+   "endSeconds": 2150.58
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Craig Ellis",
+   "speakerRole": "Analyst \u2014 B. Riley",
+   "text": "Yeah, thanks for taking that question, and good afternoon, team. I wanted to ask a few to better understand what we're seeing in our calendar year. Look, I know at our analyst breakfast at Semicon West, we talked a lot about hybrid bonding. The question is hybrid bonding material in that $800 million outlook for 27, or is it really an opportunity that the company sees filling in three years down the road when we're looking for $1.2 billion?",
+   "startSeconds": 2151.48,
+   "endSeconds": 2189.65
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ramy Langer",
+   "speakerRole": "COO",
+   "text": "So, the hybrid bonding, there is a lot of development today being done. So, yes, we are seeing some business, but really on a low magnitude at this stage. I believe that this is business that will start to materialize more in the 28th and onwards. I think in 27th, I don't expect to see any substantial business coming from hybrid bonding. But as we said in the previous meeting, definitely we have a roadmap to address this market, and we believe that this is an opportunity for us.",
+   "startSeconds": 2190.96,
+   "endSeconds": 2224.85
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Craig Ellis",
+   "speakerRole": "Analyst \u2014 B. Riley",
+   "text": "Got it. And sticking with what's potentially in 27 and where there's additional opportunity beyond the orders that you have in hand now, if we were to categorize. Potential incremental business as either A, custom ASICs or XPUs, B, Work from semiconductor companies with specific GPU and similar programs or 3HVM. Where do you think there's the most opportunity from what you have in hand today to add to orders for next year?",
+   "startSeconds": 2225.74,
+   "endSeconds": 2275.95
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ramy Langer",
+   "speakerRole": "COO",
+   "text": "I think the main opportunity for us is to gain market share in 2D for additional steps. So this is not really specific that I can tell you whether it's a GPU or HBM or it's very hard for me from the top of my head to try and assess it. But definitely, I think, and we discussed it, we have a strong portfolio for 2D inspection, but still I think there is a lot more business that we can gain there, and we are putting a lot of focus in this area, and I believe if there is upside potential, it will probably come from this area.",
+   "startSeconds": 2277.92,
+   "endSeconds": 2316.82
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Craig Ellis",
+   "speakerRole": "Analyst \u2014 B. Riley",
+   "text": "And when do you think you might be able to convert that pipeline activity to orders? Is that something that you see progressing through the fourth quarter? Are these longer-term engagements that might convert one-half or mid-year next year?",
+   "startSeconds": 2317.42,
+   "endSeconds": 2334.26
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ramy Langer",
+   "speakerRole": "COO",
+   "text": "So, first of all, I think we said in the prepared notes, and Moshe also mentioned, that the order momentum continues. So, at this stage, what we're seeing from our customers are ordering and really securing deliveries next year. And I think this is, if I would try to put some color on the kind of business that we are, it's really getting and securing slots in 2027. And I think this we will see until the end of this year. And I think new upsides, if there will be, I think this we will see in the first and second half of 2027.",
+   "startSeconds": 2334.82,
+   "endSeconds": 2371.12
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Craig Ellis",
+   "speakerRole": "Analyst \u2014 B. Riley",
+   "text": "Very helpful. Thanks, Tim.",
+   "startSeconds": 2372.62,
+   "endSeconds": 2373.98
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Kenny Green",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thanks, Craig. Our next question will be from Shane Brett of Morgan Stanley. Shane, please go ahead.",
+   "startSeconds": 2376.44,
+   "endSeconds": 2382.44
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Shane Brett",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Great. Thank you for letting me ask the question. My first question is on services, and I want to ask Brian's early question on software in a different way. If I think about the bridge from your service revenue this year of about $40 million to your $140 million target in three years, just how much new software revenue are we adding into the model? And apologies if you've mentioned this previously, but how much software revenue did we have this year? Thank you.",
+   "startSeconds": 2382.98,
+   "endSeconds": 2405.06
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Moshe Eisenberg",
+   "speakerRole": "CFO",
+   "text": "Let me start there, Ramy. So our service business, as you indicated, is around $40 million this year. It's growing at a rate of 35 to 40% annually. So within three years, we will be able to reach around $100 million of service revenues from the existing business, together with, obviously, with the install base that will get bigger. Additional $14 million was assumed with new software offering. At this point, we have pretty much zero software offerings. This will start in next year, in 2027, already in the first quarter, and should gain momentum. We believe that there is potential upside to the $14 million that we've mentioned.",
+   "startSeconds": 2407.22,
+   "endSeconds": 2459.74
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ramy Langer",
+   "speakerRole": "COO",
+   "text": "And I would like to add that we see the software business is going to already be significant next year. I'm expecting double-digit revenues in 2027, and this business has the potential to grow. We have the platform, the capabilities. We already have some products in the pipeline that we started to introduce to customers, And I expect to gain momentum in this area starting the first quarter of 2027.",
+   "startSeconds": 2460.88,
+   "endSeconds": 2488.16
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Shane Brett",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Got it. That's really encouraging to hear. For my follow-up, so your comments on your 3D bump metrology inspection, 3D bump metrology portfolio for HBM from your investor breakfast was very convincing. But just could you help us quantify how much of your HPC revenue will be coming from HBM this year? And is that mix within HBM mix within HPC going to go higher or lower for you next year? Thank you.",
+   "startSeconds": 2489.33,
+   "endSeconds": 2518.23
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ramy Langer",
+   "speakerRole": "COO",
+   "text": "I'm telling you what the last numbers that we mentioned. I think at the time when we mentioned, and it was two quarters ago, that we said that we received $600 million in order since the beginning of the year, and we said that the HBM was over 20%. So it's going to be significant, and we didn't continue to add it because, you know, the order flow on what we call the high-performance computing, OAS and COAS-related applications, they don't come together. It's different streams of orders. I expect that the HDM business, both for inspection and through the metrology, will be significant in 2027. I cannot comment at this stage on exactly the magnitude.",
+   "startSeconds": 2521.82,
+   "endSeconds": 2575.59
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Shane Brett",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Got it. Thank you very much.",
+   "startSeconds": 2576.71,
+   "endSeconds": 2578.29
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Kenny Green",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thanks, Shane. Our next question will be from Vedvati Shrotre of Evercore. Vedvati, please go ahead.",
+   "startSeconds": 2578.97,
+   "endSeconds": 2586.71
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Vedvati Shrotre",
+   "speakerRole": "Analyst \u2014 Evercore",
+   "text": "Hi, thanks for taking my question. So the first one I had was, as we go into 2027, you're seeing the order momentum, but at the same time, you're seeing some of the components, supply chain constraints creeping. Can you talk about the lead times and how the lead times for your tools have changed? Have they started to stretch now versus last quarter?",
+   "startSeconds": 2587.44,
+   "endSeconds": 2613.94
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ramy Langer",
+   "speakerRole": "COO",
+   "text": "I think these are two separate issues. First of all, the components issue, it's more, I would say, of a tactical issue that some of our vendors are just, they don't have enough capacity, and we need to use second sources and to overcome, and this is a short term. I expect that this will be for one or two quarters. Maybe it will be longer, but I'm expecting us to resolve this situation specifically, and I think Rafi said it in his prepared notes. And I think in general, because of the level of orders intake, definitely our lead times are increasing, and typically there are three to six months, but in some cases, customers are willing to give us today orders a year ahead, and this is not that they necessarily need the machines today, they just want to secure capacity on our floor. For the time that there are clean rooms or whatever they need, they want to secure this capacity, and that's the reason that they are already placing all this today.",
+   "startSeconds": 2615.66,
+   "endSeconds": 2685.18
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Vedvati Shrotre",
+   "speakerRole": "Analyst \u2014 Evercore",
+   "text": "Understand. And then for my second question, you mentioned Eagle and Hawk is more than 55% of revenues this year. What happens next year? Does that become a majority? Is that 80% and up? Is that a good estimate on the contribution from these tools next year?",
+   "startSeconds": 2687.58,
+   "endSeconds": 2708.54
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ramy Langer",
+   "speakerRole": "COO",
+   "text": "So, definitely, this will be more than 55 next year. And whether it will reach 80%, it's a question that's very hard to answer. And the reason for that is that certain customers do not want to change the machine in production if they have a very quick ramp and they don't want to qualify a new machine. So, this is really something that is also related to customers. I do expect. There will be an increase in the percentage of these products, but I don't know if they will get to 80%. Eventually they will, but I'm not sure that it will happen in 27.",
+   "startSeconds": 2708.99,
+   "endSeconds": 2743.35
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Vedvati Shrotre",
+   "speakerRole": "Analyst \u2014 Evercore",
+   "text": "I understand. Thank you.",
+   "startSeconds": 2745.03,
+   "endSeconds": 2746.23
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Kenny Green",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thanks, Vati. That brings us to the end of our question and answer session. I just would like to remind everybody that a recording of this call will be available from Pantex Investor Relations website in the coming hours. Also, the Zoom link will also have a link. Can I hand back to Rafi for his closing statement?",
+   "startSeconds": 2747.38,
+   "endSeconds": 2767.92
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Rafi Amit",
+   "speakerRole": "CEO",
+   "text": "I want to express my gratitude to all of you for your ongoing interest in our business. I look forward to our next conversation in the upcoming quarter. Thank you, and goodbye.",
+   "startSeconds": 2768.96,
+   "endSeconds": 2781.75
+  }
+ ],
+ "corrections": []
+}

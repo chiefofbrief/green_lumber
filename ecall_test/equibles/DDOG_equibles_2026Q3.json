@@ -1,0 +1,617 @@
+{
+ "eventId": "a99b8c4a-94af-46f4-adde-f274ee7e1ba6",
+ "ticker": "DDOG",
+ "eventTitle": "Q3 2026 Datadog Earnings Conference Call",
+ "callDate": "2026-11-04T13:00:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 75,
+ "totalTurnCount": 75,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Good day, and thank you for standing by. Welcome to the third quarter, 2026 Datadog Earnings Conference call. At this time, our participants are in a listen-only mode. After the speaker's presentation, we'll open up for questions. To ask a question during the session, you will need to press star 11 on your telephone. You then hear an unadmitted message advising your hand is raised. To withdraw your question, please press star 11 again. Please be advised that today's call is being recorded. I want to hand it over to our first speaker, AJ Ljubich. Senior Vice President, Strategic Finance and Investor Relations. Please go ahead.",
+   "startSeconds": 0.69,
+   "endSeconds": 34.43
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "AJ Ljubich",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, Victor. Good morning, and thank you for joining us to review Datadog's third quarter 2026 financial results, which we announced in our press release issued this morning. Joining me on the call today are Olivier Pomel, Datadog's co-founder and CEO, and David Obstler, Datadog's CFO. First, I'd like to thank Yuka Broderick for her excellent work leading our IR function over the last five and a half years as she takes on a new role within Datadog. I'm excited to step back into the IR function after having worked with many of you through the company's 2019 IPO. During this call, we will make forward-looking statements, including statements related to our future financial performance, our outlook for the fourth quarter and for the fiscal year of 2026, and related notes and assumptions, our product capabilities, and our ability to capitalize on market opportunities. The words anticipate, believe, continue, estimate, expect, intend, will, and similar expressions are intended to identify forward-looking statements or similar indications of future expectations. These statements reflect our views as of today and are subject to a variety of risks and uncertainties that could cause actual results to differ materially. For discussion of the material risks and other important factors that could affect our actual results, please refer to our Form 10-Q for the quarter ended June 30th, 2026. Additional information will be made available in our upcoming Form 10-Q for the fiscal quarter ended September 30th, 2026, and other filings with the SEC. This information is also available on the investor relations section of our website, along with a replay of this call. We will discuss non-GAAP financial measures, which are reconciled for the most directly comparable GAAP financial measures in our earnings release, which are available at investors.datadoghq.com. With that, I'd like to turn the call over to Olivier.",
+   "startSeconds": 36.08,
+   "endSeconds": 134.28
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "Thanks, AJ, and thank you all for joining us today to go over our Q3 results. Let me begin with this quarter's business driver. I am pleased to say that we executed a strong Q3. We saw strength across our business, including across our product lines and across our diverse customer base. Revenue growth from our non-AI customers accelerated for the fifth straight quarter and was in the high 20% year-over-year, up about one percentage point from last quarter and up from about 20% in the year-ago quarter. Additionally, our AI customer cohort remains a strong growth driver. This cohort continues to grow and diversify both in the number of customers we serve and in the scale of those customers. Overall, we continue to see healthy demand as customers from the most step forward startups to the largest enterprises in the world are building with AI and with modern technologies, which we believe is feeling expanded adoption of the cloud and of the data platform. Regarding our Q3 financial performance and key metrics, revenue was $1.2 billion, an increase of 35% year over year and above the high end of our guidance range. We ended Q3 with about 33,500 customers, that's from about 32,000 a year ago. We also ended with about 4,860 customers with an ARR of $100,000 or more, that's from about 4,060 a year ago. These customers generated about 91% of our ARR. And we generated free cash flow of $251 million with a free cash flow margin of 21%. Turning to product adoption. Our platform strategy continues to resonate in the market. 61% of our customers now use four or more products, up from 54% a year ago. 41% of our customers use six or more products, up from 31% a year ago. And 16% of our customers use 10 or more products, up from 8% a year ago. So we're lending more customers and delivering value across more products through our unified platform. One milestone we're very proud of, our infrastructure monitoring suite of products now exceeds $2 billion in AR, growing in the mid-30s percent year-over-year. Infrastructure monitoring was the first product we brought to market more than 10 years ago. Today, our customers rely on data dock for visibility across our environments, including cloud infrastructure, on-prem servers, containers, serverless applications, and GPU fleets. And while we're thrilled to reach this milestone, we still feel that we're just getting started. According to industry analysts, we are the market share leader in global observability, but with a percentage market share still in the teens. Moving on to R&D. As AI changes how our customers build and run software, we've been investing and executing on two fronts, AI for Datadog and Datadog for AI. First, AI for Datadog. These are AI products and capabilities that make the Datadog platform more useful and increasingly automated for our customers. First off, our flagship agent, Bits AI, is off to a very strong start. Since we launched Bits, it has become the fastest adopted product in our history. And in October, BITS testing became generally available. With a single click, it discovers the critical user flows in an application and generates tests to cover them. Meanwhile, our AI research team is hard at work pushing the boundaries of what BITS and our platform can do. Last month, we introduced SCOUT, our own reasoning model specifically optimized for SRA tasks. CART was built using our in-house distributed reinforcement learning infrastructure, and now powers our BITS investigations. This is exciting for two reasons. First, it performs on par or even better than frontier models on alert investigations at a fraction of the inference cost. This is valuable, as it allows BITS to investigate many more alerts, start earlier, and go deeper on incidents, as an always-on first responder for our customers. Second, this is also exciting as a demonstration of what we can achieve when we train models with our own production data, critical user workflows, and internal tooling. SCALP is only the beginning. With the Adaptive ML team, which joined us in June, we are broadly accelerating our work on reinforcement learning and model post-training. Over time, we expect our research efforts to drive a step change in capabilities across our platform and move us closer to our goal of autonomous operations. Moving on next to Datadog for AI. These are the products that deliver end-to-end observability and security across the new AI stack. As AI moves from experimentation into production, customers today need to answer three key questions. How is it performing? Is it secure? And what's the ROI, or is it worth a spend? And because AI doesn't run in isolation, they want these answers on the same platform as the rest of their tech stack. On performance, we covered a whole AI stack, from compute all the way to agents. GPU monitoring now goes beyond hardware reliability, with new capabilities that help customers maximize fleet utilization, increase training throughput, and save inference at a lower cost per request. The number of GPU devices monitored is up by a factor of eight so far this year, and some of our Frontier Lab customers are working with us as design partners on these capabilities. Going up the stack, agent observability helps teams monitor and evaluate their agents in production, including the quality of their responses, latency, and token usage. The number of spans sent to agent observability is now up by a factor of 90 this year. We've also made agent observability available in the Anthropic Marketplace, and we're a launch partner to OpenAI's new enterprise marketplace as well. So now, customers can buy our product directly through the Frontier Labs they already work with. On the security side, our AI Guard product discovers the custom agents running across an organization and protects them at runtime against prompt injection and data exfiltration, going on the same real-time data we collect to observe them. And on the cost side, companies everywhere are grappling with a very fast growth in token and AI spend. Beyond the three major clouds, AI providers are now the largest category of spend on customers' monitor in Datadog Cloud Cost Management, or CCM. Now, with AI costs in CCM, customers can see which teams, models, and agents drive their AI spend, can govern that spend with budgets, forecasts, and anomaly alerts. More than a third of our CCM customers now track AI costs. The number of customers doing so is up more than 11 times. Moving up the stack again, our agent console adds to our CCM data and shows exactly which agents are actually used, by whom, for what tasks, at what cost, and most importantly, with world.com. As we continue to innovate across AI for Datadog and Datadog for AI, Independent research is taking note. Forrester named Datadog a leader in its 2026 Forrester wave for AIOps platform. And Gartner's August 2026 AI vendor race report called Datadog, the company to beat for observability platform. We believe this validates our leadership in observability, as well as our ability to have customers manage complexity in the edge of AI. Let's move on to sales and marketing and look at a few of the deals our go-to-market teams have closed in what has been a very strong quarter. First, we signed a seven-figure Analyze expansion with a leading software company, more than doubling their annual commitment. This customer is moving AI agents into production and will replace a standalone commercial tool with Datadog agent observability to monitor their costs and quality. And by using FlexLogs, they can gather and correlate larger log volumes at a lower cost. In total, they will consolidate three tools onto Datadog and grow to 20 Datadog products, including Encore and Bit.ai. Next, we landed a five-year, seven-figure annualized deal with the U.S. Federal Defense Agency. This customer runs thousands of cloud accounts across hundreds of mission owners. And as they've modernized, their manual tooling left them with fragmented visibility and security blind spots. They chose Datadog as their enterprise observability and security platform, and we'll start with nine products, including infrastructure monitoring and cloud security. I want to congratulate our public sector team on this milestone win, which was a direct result of our investment in government and the federal high certification we secured earlier in the year. And we're actively expanding our government platform to support workloads up to Impact Level 5, or IL-5, the highest level of accreditation for unclassified data, which is part of our long-term investment in the U.S. public sector. Next, we landed a 17-year annualized deal with a leading home healthcare software company. As this customer has grown, fragmented tools have slowed incident response and hurt customer experience. They will consolidate four tools into Datadog, replacing their legacy log and security vendor with FlexLogs and CloudSeam, and relying on our sensitive data scanner to help them stay HIPAA compliant. This customer will start with nine Datadog products, including incident management and deep AI for faster resolution. Next, we signed a seven-figure Analyze Expansion with a leading online entertainment company. This customer is seeing a surge in traffic with their peak season and is scaling effectively with Datadog.",
+   "startSeconds": 135.4,
+   "endSeconds": 765.64
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Matt Hedberg",
+   "speakerRole": "Analyst \u2014 RBC",
+   "text": "Very easy.",
+   "startSeconds": 765.78,
+   "endSeconds": 766.24
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "Their own AI agents already use our MCP server, and today, they are also adding Bits AI. This customer will grow to 23 Datadog products, including agent observability and cloud cost management. Next, we landed a seven-figure analyzed deal with two of Japan's most important banks. As they modernize their core financial systems, both banks are standardizing on Datadog for unified visibility across cloud and on-prem environments. Both customers are adopting the full Datadog platform, including all three pillars, digital experience, security, software delivery, service management, and BitsAI as they move towards AI-driven operations. Next, we landed a six-figure annualized deal with a top European AI lab. These customers, developers, were losing valuable time to slow builds and flaky tests, which delayed releases in a highly competitive market. They chose Datadog CI visibility and test optimization, replacing a commercial tool and freeing their own engineers to focus on shipping products. Their engineers also used Bits AI to quickly build monitors and custom analytics. Next. We signed a seven-figure Analyze expansion for an eight-figure Analyze deal with a leading AI coding company. This customer is growing rapidly and renewed early to keep pace with their expanding footprint. With this expansion, they will adopt flex logs and our new infinite cardinality metrics to scale costs effectively with volume. And they are also one of the largest users of our MCP server. This customer will grow to 13 Datadog products. Finally, we signed an eight-figure annualized expansion with the AI division of one of the world's largest technology companies, which nearly tripled their annual commitment. Just two quarters after we landed them, they are scaling Datadog across a large number of AI training workloads. They are also adopting APM and BitsAI to further reduce engineering friction. Alongside these wins, on the other side of the customer spectrum, We are leaning into the large number of new innovative companies we see create every day by investing in our Datadog for Startups program. We are broadening its reach to a larger number of startups that are earlier in their life cycle and offering deeper engineering collaboration with the ones that are seeing explosive growth. This is a truly exciting time to partner with startups. Now, before I turn it over to David for a financial review, I'd like to say a few words on a longer-term outlook. There is no change to our overall view that digital transformation and cloud migration are long-term growth drivers for our business. And AI is another large growth driver for us today, as AI workloads move into production to drive more cloud consumption and more usage of the digital platform. And we see that today across our business. All 15 of the top 15 AI leaders are our customers. And more broadly, we now serve over 850 AI customers, up from about 750 last quarter. And across our broader customer base, we also see AI activity growing substantially. About a third of our customers now use one or more of our AI products, including three-quarters of our $100,000-plus customers, with many of these customers still just getting started with these products, leaving a large opportunity for future expansion. And we continue to see rapid growth in agentic activity, with the number of MCP tool calls up by a factor of 50 so far this year. We are tremendously excited about where this is going. As AI writes and runs more of our customer's software, they're shipping more code faster across a growing mix of models, agents, and infrastructure. Of course, this generates complexity that is very quickly outpacing what even the best engineering teams can track on their own. And that's exactly the problem we're investing to solve. AI for Datadog takes on more of that work for them. Datadog for AI helps them run their AI with confidence. And our AI research turns our data into models that will deliver more autonomy over time. Because of that, now more than ever, we feel ideally positioned to have customers of every size and every industry, as well as every type of user, whether humans or AI agents. So they can transform, innovate, and drive value through AI and cloud adoption. And with that, I will turn it over to our CFO, David.",
+   "startSeconds": 767.06,
+   "endSeconds": 1046.62
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "David Obstler",
+   "speakerRole": "CFO",
+   "text": "Thanks, Olivier, and good morning to everybody. Our Q3 revenue was $1.197 billion, up 35% year over year. We continue to see robust usage growth from existing customers, as well as a strong ramp in our new customers. Revenue growth accelerated within our broad base of customers, excluding AI customers, to the high 20s percent year-over-year, up about one percentage point from last quarter, and up from about 20 percent in the year-ago quarter. And we saw robust growth with broad-based strength across customer segments, spending bans, and industries. And excluding our largest customer, revenue growth accelerated again. As we communicated in August, our largest customer reduced their usage in the third quarter, while their usage remained above their minimum commitment. Meanwhile, our AI customer's growth continues to significantly outpace the rest of the business. This over 850-strong group Continues to diversify and grow, including 39 customers spending more than $1 million annually with us. And we continue to land larger and grow faster with new logos, contributing more to revenue growth. The portion of our year-over-year revenue growth that relates to new customers was about 30% in Q3, up from 25% in the year-ago quarter. And now regarding our retention metrics, our trailing 12-month net revenue retention percentage was in the low 120s percent, similar to last quarter, and CHRM remains low, with gross retention stable, gross revenue retention stable in the mid to high 90s. We believe this metric highlights the mission-critical nature of our platform for our customers. And now moving on to our financial results. Billings in the quarter were $1.16 billion, up 30% year-over-year. Remaining performance obligations, or RPO, was $3.85 billion, up 38% year-over-year. And current RPO grew in the mid-30s percent year-over-year. RPO duration increased slightly year-over-year. As a reminder, we continue to believe revenue is a better indication of our business trends than billings or RPO. Let's review some of the key income statement results. Unless otherwise noted, all metrics are non-GAAP. We have provided a reconciliation of GAAP to non-GAAP financials in our earnings release. For Q3, our gross profit was $972 million, and the gross margin was 81.2%. This compares to a gross margin of 79.6 last quarter and 81.2 in the year-ago quarter. Q3 OPEX grew 25% year-over-year versus 26% last quarter and 32% in the year-ago quarter. And Q3 operating income was $334 million, or a 28% operating margin, compared to 23% last quarter and 23% in the year-ago quarter. And now turning to the balance sheet and cash flow statements, we ended the quarter with $5.2 billion in cash, cash equivalents, and marketable securities. Cash flow from operations was $290 million in the quarter. After taking into consideration capital expenditures and capitalized software, free cash flow was $251 million, with a free cash flow margin of 21%. Quarterly, the timing of collections and payments vary, and on a trailing 12-month basis, pre-cash flow margin was 26%. And now for our outlook for the fourth quarter and for fiscal year 2026. First, our guidance philosophy overall remains unchanged. As a reminder, we base our guidance on trends observed in recent months and imply conservatism on these growth trends. Regarding our largest customer, our Q4 guidance contemplates their revenue at their minimum commitment. Now, for the fourth quarter, we expect revenue to be in the range of $1.19 to $1.2 billion, which represents a 25% to 26% year-over-year growth. Excluding our largest customer, Q4 revenue growth implied in our guidance is in the low-to-mid 30s percent range. Non-GAAP operating income is expected to be in the range of $280 to $290 million, which implies an operating margin of 24%. The fourth quarter includes large marketing investments, including AWS reInvent. Our non-GAAP net income per share is expected to be in the $0.69 to $0.71 per share range, based on approximately $379 million weighted average diluted shares outstanding. For the fiscal year 2026, we expect revenue to be in the range of $4.515 to $4.525 billion, which represents approximately 32% year-over-year growth. And non-gap operating income is expected to be in the range of $1.095 to $1.105 billion, which implies an operating margin of 24%. Finally, non-GAAP net income per share is expected to be in the range of $2.73 to $2.75 per share, based on approximately $375 million weighted average diluted shares outstanding. Now, some additional notes on our guidance. We expect net interest and other income for the fiscal year 2026 to be approximately $200 million. We expect cash taxes to be about $30 million to $40 million, and we continue to apply a 21% non-GAAP tax rate for 2026 and going forward. And finally, we expect capital expenditures and capitalized software together to be in the 3% to 4% of revenue range in fiscal year 2026. To summarize, we are pleased with our execution in Q3. Which combines strong growth with strong profitability. We continue to invest to capture our long-term opportunity in the cloud and in AI. And I want to thank Datadogs worldwide for their efforts. Now, with that, we will open the call for questions. Operator, let's begin the Q&A.",
+   "startSeconds": 1047.86,
+   "endSeconds": 1489.48
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. To ask a question, you will need to press star 1-1 on your telephone and wait for your name to be announced. To withdraw your question, please press star 1-1 again. Please stand by. We'll compile the Q&A roster. One moment for our first question. Our first question will come from the line of Sanjit Singh from Morgan Stanley. Your line is open.",
+   "startSeconds": 1490.79,
+   "endSeconds": 1512.53
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Sanjit Singh",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Yeah, thank you for taking the question, and congrats on the strong results on Q3. David, I want to start with the Q4 guide. If you rewind back on 90 days ago, have anything changed with respect to your underlying assumptions between the different cohorts, so between the core business and the sort of largest customer versus 90 days ago, or is this? Outlook, just sort of a reflection of that sort of minimum commitment methodology that you're applying in Q4. Just kind of a sense of, has anything changed with respect to the outlook?",
+   "startSeconds": 1514.48,
+   "endSeconds": 1551.8
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "David Obstler",
+   "speakerRole": "CFO",
+   "text": "Yeah, there are a couple, there are a couple. Yeah, thank you, San. There are a couple of things to talk about. First of all, I think we said versus our largest customer that they renewed and they were spending above the minimum commit, and that happened in Q3. We said that in our guidance, we were going to only include the minimum commit, despite the fact that in Q3, they were spending above the minimum commit. As we talked about, we've accelerated in Q3, excluding the largest customer. So I would say the only thing that has changed was in sort of Q3, we did some renewals extensions with some large and large AI customers, where as normal, we essentially extend and increase the commit, but do better pricing for that. And that happened in a number of large customers. It's our normal behavior, and that's really the only thing that changed since our last communication. Ali, do you want to add anything?",
+   "startSeconds": 1552.12,
+   "endSeconds": 1621.77
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "Yeah, there's a few we discussed on the call that would bring up a few of those large customers. We saw renewals way earlier than we thought we would. There's another one that happened in October that we're not discussing. So these are all good news, but, you know, these do create, like, headwind into the short term into the revenue, and that's one change from last quarter. Other than that, like, everything else played out pretty much the way we were expecting, with some happy surprises, including in particular the continued acceleration of the non-AI customer, which has been very good at all.",
+   "startSeconds": 1622.01,
+   "endSeconds": 1655.52
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Sanjit Singh",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Understood. And if we think about the ex-AI native customer growth, that's been on an accelerating trend for several quarters now. As we think about this, you know, this core non-AI native business, you obviously have a lot of tailwinds on the AI portfolio. It seems like the 100K customer quarter is definitely more of the AI product. Do you feel that that can continue to drive or sustain the trajectory? Or are we, after multiple courses of acceleration, do you sort of see a leveling off in that XAI data cohort?",
+   "startSeconds": 1657.26,
+   "endSeconds": 1690.12
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "I mean, look, all of these customers are adopting AI, and they're consuming more cloud, and they're building more software, and they're changing the way they work. So we expect a long period of growth for these customers. Now, what the overall growth rate is, does it keep going up a lot? Does it stay stable? It's a very high growth rate already, and we feel pretty good about it. It's hard to tell where it's going to go, but we're very confident in the broader trend that is underpinning that.",
+   "startSeconds": 1692.28,
+   "endSeconds": 1720.58
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "All right, thank you. One moment for our next question. Next question, we'll come from Gabriela Borges from Goldman Sachs. Your line is open.",
+   "startSeconds": 1728.18,
+   "endSeconds": 1736.58
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Gabriela Borges",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Hi, good morning.",
+   "startSeconds": 1738.15,
+   "endSeconds": 1739.37
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Lionel Ramo Lenchow",
+   "speakerRole": "Analyst \u2014 Barclays",
+   "text": "Thank you for taking the question.",
+   "startSeconds": 1739.51,
+   "endSeconds": 1740.55
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Gabriela Borges",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "David, I want to stay on this point on the AI native cohort, because I think you've been very transparent in how you talk about your largest customers versus the rest of the cohort. And my question for you is, you have these funky sequentials, because you have had this incredible growth rate in this cohort over the last 12 months. And now you've got this renewal dynamic with your largest customer. You're also talking about the renewal dynamics on the early renewals. My question for you is, what can you tell us about how to think about modeling the sequentials in this business? Is it that we get through the next, call it two quarters, and then we're back to steady state? Is it that maybe we see another step function down every year in the sequential because you have this early renewal dynamic, which, again, is a really good place to be because you're getting really large deals that the only way you get better pricing is because the dollar volume is going up. So maybe just to put some takes to how we think about the sequentials for the AI Native Cohort and when we'll be back to something that looks like normal, which I get is a tricky definition of the word normal anyway.",
+   "startSeconds": 1740.85,
+   "endSeconds": 1805.41
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "David Obstler",
+   "speakerRole": "CFO",
+   "text": "Yeah, so good question. So in terms of the largest customer, I think, as we said, the customer renewed. The customer, we decided to put only the commitment, the minimum commitment. So the customer in Q3 spent substantially above the minimum commitment. So one thing that is very important in the sequentials is what happens there. We don't control that. The customer can't go below the minimum commitment, but can be various degrees above the minimum commitment. So that is one factor that we \u2013 so essentially, one thing that will create less of a sequential guidance. Or actual would be that that number stabilizes and isn't running above the minimum commitment. So that's one.",
+   "startSeconds": 1806.27,
+   "endSeconds": 1863.21
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "I would say, and I would broaden it.",
+   "startSeconds": 1863.55,
+   "endSeconds": 1864.55
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "David Obstler",
+   "speakerRole": "CFO",
+   "text": "I mean, the point here is.",
+   "startSeconds": 1864.65,
+   "endSeconds": 1866.97
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "There's one part that is very usual, which is that we have all these customers that are lending, and they're growing, and they're renewing, and then when they renew, they get a better deal, and they also adjust their traffic over time with an underpinning of growth, which is what we've seen since the beginning of the company. There's something that is new that we have some of these companies that are scaling incredibly fast to a level that we've never seen in the industry or any industry really before, which creates new dynamics. You know, this is why we can be a bit surprised when we see a customer, you know, only just a few quarters into their, you know, starting to add up the product. Thank you. Well, in general, though, we're getting a larger number of these customers, like the AI native cohort is broadening. We have many more customers, many more large customers into that cohort. We called out a few wins that we landed in another AI lab, for example, this quarter that's in the notes. So the long term, this is going to broaden. This is going to represent the most larger fraction of our customer base. And as a result, there will be more stability over time. I still don't think it's a very unstable business. I mean, we're talking about the chance of a few percentage, you know, quarter to quarter in terms of where we end up versus where we think we're going to be. But, you know, we think at the end of the day, this is a usage-based model, and we get more visibility into the mid to long term than we do into the very short term.",
+   "startSeconds": 1867.49,
+   "endSeconds": 1945.64
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "David Obstler",
+   "speakerRole": "CFO",
+   "text": "I do want to remind everybody that all things being equal, the sequential between Q3 and Q4 tends to be less because of the late December effect when our usage-based products and vacations, and some code freezes. So that can be transparent based on the other factors, or it might be underneath of that. But we do have that effect in Q4, which we don't have in the other quarters.",
+   "startSeconds": 1945.64,
+   "endSeconds": 1972.88
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Gabriela Borges",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "These are really helpful comments. Thank you.",
+   "startSeconds": 1974.39,
+   "endSeconds": 1976.19
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Yeah, thank you. Thank you. Our next question will come from Lionel, Ramo Lenchow from Barclays. Your line is open.",
+   "startSeconds": 1976.57,
+   "endSeconds": 1984.15
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Lionel Ramo Lenchow",
+   "speakerRole": "Analyst \u2014 Barclays",
+   "text": "Thanks. Can I stay on one last time, one last question on this one? So if I think about the... The customers renewed early, so they get better pricing, but obviously the volume is kind of going crazy there, but it kind of creates a short-term headwind because the same volume is now on a lower price, but then the volume grows, and from then on, you know, in a couple of quarters, we should see, like, the normal progression. Is that kind of the right thing to think about? I think we had that in the past, but I just wanted to clarify that and add one follow-up.",
+   "startSeconds": 1986.85,
+   "endSeconds": 2022.1
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "Yeah, that's probably what happened. There's a few other things that typically happen in those situations, you know, which is they try to understand what it is they're going to need, you know, so they look at what they're using and they think, okay, this part, maybe we don't need that much of, this part we're probably more of, or maybe in some situations we tell them, hey, maybe you should use this different tier of retention for this type of data because of the way you're using it, you know, so there's a bit of account optimization there when we work with them. But this is on the background of growth. These customers are growing and they're deploying much larger workloads, and they're looking at doubling, tripling, decoupling their footprint with us over time, and this is basically what we're working on with them.",
+   "startSeconds": 2023.26,
+   "endSeconds": 2061.28
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Lionel Ramo Lenchow",
+   "speakerRole": "Analyst \u2014 Barclays",
+   "text": "Okay, perfect. And then the main question for me was, on the ex-AI part, like historically, we would think about that growth coming from cloud migration, people modernize and doing more stuff. You mentioned another aspect, which is kind of because of AI, et cetera, we can code more. There's more application modernization and all this stuff happening. So is this kind of changing in the way it's kind of evolving for you from, you know, classically with people modernizing, you have to go to Datadog, thank you very much, while now actually the companies are working differently, and that's also starting to drive the X.AI business? Can you speak to that, please?",
+   "startSeconds": 2061.66,
+   "endSeconds": 2099.64
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "Yeah, I mean, well, there's one thing I didn't mention on the call, but that's always true. We also do more things for our customers. You know, we are consolidating a lot of what they were using. We have more products to cover more of the surface area. As it comes to customers building more with AI, it also brings some of our other products more into the front and center. So an example is customers are building a lot more software. They're putting a lot more pressure on their CI and deployment and testing. And so they're starting also to adopt more of our CI products. I think we've covered a few wins around that too in the book. So, that opens the door for more products beyond core observability for us.",
+   "startSeconds": 2101.21,
+   "endSeconds": 2143.55
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Lionel Ramo Lenchow",
+   "speakerRole": "Analyst \u2014 Barclays",
+   "text": "Yeah. Okay. Perfect. Thank you. Well done.",
+   "startSeconds": 2143.85,
+   "endSeconds": 2145.81
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question will come from the line of Samik Chatterjee from J.P. Morgan. Your line is open.",
+   "startSeconds": 2148.17,
+   "endSeconds": 2154.55
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Samik Chatterjee",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Hi. Thanks for taking my questions and had a couple. Maybe for the first one, I know you mentioned your largest customer did spend above their commit in Q3. Is there any way to tell us how much of the beat relative to your guidance in Q3 was because of the large customer spending of the commit relative to the rest of the business rate, depending on how you forecasted them in Q3? And I have a quick follow-up.",
+   "startSeconds": 2156.17,
+   "endSeconds": 2180.57
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "David Obstler",
+   "speakerRole": "CFO",
+   "text": "Yeah, we're not answering, we're not being specific, but it is true. It is true that if you're basically guiding, like below there, we said we'd be conservative. In Q3, we said conservative relative to what they were spending, and in Q4, we've been explicit and said minimum commitment. It is true that if they spend more than that, that would be implicit B, mathematically.",
+   "startSeconds": 2180.57,
+   "endSeconds": 2207.55
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "Yeah, we didn't change the assumption there over time. We kept everything unchanged. I think the one difference we brought up earlier, the one difference since the last quarter is some positive trends on the overall customer growth, but also some early renewals of larger customers, which include some other AI customers. That's the one thing we had. You should remember as being the difference.",
+   "startSeconds": 2207.55,
+   "endSeconds": 2231.1
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Samik Chatterjee",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Yeah, sure. And for my follow-up, I mean, the contribution of revenue from new customers continues to ramp up steadily. Can you just talk about sort of what is the average land size that you're seeing now with new customers and how that's changed and what sort of behavior you're seeing on that front? How are you thinking about it as you sort of move into next year in terms of how much new customers contribute to your overall growth? Thank you.",
+   "startSeconds": 2232.42,
+   "endSeconds": 2257.22
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "David Obstler",
+   "speakerRole": "CFO",
+   "text": "We haven't provided guidance on what we said over time. We've seen an increase of average land size due to the increase of the platform, and as we give the metrics on the adoption of products, the adoption of more parts of the platform. Ali, do you want to?",
+   "startSeconds": 2258.29,
+   "endSeconds": 2274.65
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think, look, this is something we see in the customers that we see that one is With the new and the innovative companies, some of them start with more scale earlier. We discussed it before, but we see companies scaling faster than the news too, so they represent more of the revenue faster. But we also are developing new segments and lending large customers from day one. So we called out a few on the script today. We mentioned, I think, a defense agency in the U.S. government. We mentioned Japanese banks, like two of the three largest Japanese banks in the same quarters. Those are all sizable low-land deals. And if you compare the business to what it was, say, five years ago, like this is definitely a new side of the business that we didn't necessarily have before. And by the way, those wins I mentioned, they don't even register into the revenue yet because these are lands, but these are not customers that are ramped users yet. Thank you.",
+   "startSeconds": 2274.65,
+   "endSeconds": 2336.22
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question comes from Matt Hedberg from RBC. Your line is open.",
+   "startSeconds": 2338.62,
+   "endSeconds": 2344.8
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Matt Hedberg",
+   "speakerRole": "Analyst \u2014 RBC",
+   "text": "Great. Thanks for taking my questions, guys. Appreciate it. I wanted to start with training. You noted in your script you had an eight-figure, I think, annualized expansion with an AI division of a large software company. So I think they're using you guys for AI training workloads. I guess this is, to us, it seems like a really interesting growth opportunity. Can you step back and kind of talk about what that training opportunity is and what could it mean for your growth?",
+   "startSeconds": 2345.98,
+   "endSeconds": 2371.2
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "It's been evolving positively. If you look a year or two years ago, particularly nobody was doing training. It was only a few frontier labs who were doing their own training, and And nobody else was. Now we see An order of magnitude more large-ish labs or neo labs that are doing training at a large scale. And then there's another whole category of companies below that that are starting to do their own, you know, including us. You know, we started doing training at a pretty decent scale, and, you know, we showed some of the results. We used to get some of the results on the call as well. So I think there's some interesting potential development there where training becomes a part of everybody's business and everybody's customizing model and building their own. And so we're investing. I would say it's still early to call it as a mass market. You know, right now we see some interesting indications of it. We also see that we can be extremely useful to some very large customers. But I think we still have to invest, we still have to build, we still have to see all that market develops.",
+   "startSeconds": 2372.8,
+   "endSeconds": 2438.34
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Matt Hedberg",
+   "speakerRole": "Analyst \u2014 RBC",
+   "text": "Got it. And actually, David, if I can just have one more follow-up. On your largest customer, you used the word substantially above their minimums, which I find interesting. And I know you're assuming only the minimums for 4Q, but philosophically, looking at this customer and their recent consumption patterns, does this perhaps change your opinion about how they might use Datadog longer term, maybe new use cases above and beyond what they're using today that could make that growth opportunity really interesting for this customer?",
+   "startSeconds": 2439.89,
+   "endSeconds": 2468.19
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "David Obstler",
+   "speakerRole": "CFO",
+   "text": "I think that's true for any customer that there are many different use cases. For that in particular, as we said all along for many quarters, we don't control. We have the contract, the renewal, and we're not in the business of projecting that. But it is true from across our customer base that there are many use cases in a company, whether it be division and end user, et cetera. I'll leave you in.",
+   "startSeconds": 2469.14,
+   "endSeconds": 2499.47
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Sanjit Singh",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "All right, thank you.",
+   "startSeconds": 2504.85,
+   "endSeconds": 2505.85
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question will come from the line of Karl Keirstead from UBS. The line is open.",
+   "startSeconds": 2505.99,
+   "endSeconds": 2511.21
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Karl Keirstead",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Okay, great. Thank you. Maybe, Olivier, for you, you mentioned in your comments that... A lot of customers are grappling with higher token costs, higher AI spend, and are trying to get it under control. I'm just wondering, based on all your customer interactions, how enterprise spending behavior is changing in light of the fact that they're trying to get their token costs under control? And to the extent that any of the customers that early renewed to try to get price discounts were not AI natives, they were traditional enterprises, do you think that might be because they're trying to grapple with budget pressure? Thanks so much.",
+   "startSeconds": 2511.83,
+   "endSeconds": 2554.65
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "Yes, I think, look, this is a very widespread problem. I think what we've seen is there's been an explosion of adoption of AI, in particular of coding agents, and that was not planned, largely. Like, you know, a year ago, nobody had the amount they spend in their budget. So everybody has to try and figure out what that works and what part of that they actually need and what they get from that. So there's a strong need for tooling, which is something we provide. It's a great opportunity for us, and we see great growth and adoption of our cloud cost management products on that, or agent console, that these are all products that ... Now, in terms of the early renewal dynamics we've seen, they're not directly related to that. I think they come from large customers that are either AI labs or that are focused on tech companies in general, I would say, and that doesn't really have anything to do with their own token consumption. It has more to do with their own growth as a business. Thank you.",
+   "startSeconds": 2556.32,
+   "endSeconds": 2615.88
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Question will come from the line of Fatima Bulani from Citi.",
+   "startSeconds": 2619.5,
+   "endSeconds": 2623.44
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Joel",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Your line is open. Hi, good morning, everyone. This is Joel on for Fatima. I'll maybe just ask two real quick. So first thing, just on margins and operating and gross income leverage, maybe for you, David, you know, strong results this quarter, at least relative to our expectations. But, you know, we do know there's also certain areas that you are investing fairly heavily in. So, just curious what some of the drivers of the performance were, specifically this quarter, and then what your updated or what your latest investment posture is. And then just the quick second question, I'll just throw it in now, is any data points on BITS AI penetration specifically in the customer base? Thank you.",
+   "startSeconds": 2623.68,
+   "endSeconds": 2670.37
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "Yeah, I'll go margins first.",
+   "startSeconds": 2672.53,
+   "endSeconds": 2674.01
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "David Obstler",
+   "speakerRole": "CFO",
+   "text": "Yeah, it's very similar to what we said. We are investing aggressively in the go-to-market. We continue to have white space uncovered, both from a geographical or an end market, for instance, Fed, and we are continuing to be successful in scaling our quoted capacity, and you see that in the growth. In addition, we're continuing to invest in R&D. In this case, it's a combination of AI, of investments, in a combination of AI and people. We see lots of opportunities. I think Ali will now go talk about the products, but we continue to see a lot of opportunity for us to get market share, get platform penetration, and increase our feet on the street or on a global basis. Want to go over that?",
+   "startSeconds": 2674.41,
+   "endSeconds": 2735.5
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "Yeah, and on this, I mean, we've mentioned on the call, we see amazing adoption of it. Like this is when you look at the number of individual customers or users that are using it, this has been the strongest launch we've ever had as a product. So we feel very good about it. We've also reinvented the way we package it over the past quarter. So, you know, we used to charge. Specifically for investigations, now we have a model of AI credits that cover a whole different set of use cases that involve BIT as our agent, and we've seen great results thanks to that. So it's super encouraging. I would say still early because there's still so much that we work building into BIT, so many things our customers want us to do for them, so many opportunities to automate their Thank you. But we feel very, very good about the current status.",
+   "startSeconds": 2735.8,
+   "endSeconds": 2788.77
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "David Obstler",
+   "speakerRole": "CFO",
+   "text": "Let me just circle back on one thing I think I neglected to go over gross margin, as you mentioned. I think it's very similar to what we said before, that through a combination of the penetration of our platform as well as our engineering, we have been plus or minus in this 80% range. I think you see in this quarter, we ended up around 81, and so this is common practice for us. We invest, optimize, do engineering projects, and what was communicating gross margin indicates stability there, which we've evidenced in previous quarters.",
+   "startSeconds": 2789.26,
+   "endSeconds": 2832.5
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. One moment for our next question. Our next question will come from the line of Kirk Materne from Evercore ISI. Your line is open.",
+   "startSeconds": 2837.84,
+   "endSeconds": 2845.4
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Kirk Materne",
+   "speakerRole": "Analyst \u2014 Evercore ISI",
+   "text": "Yeah, thanks very much for taking the question. I guess, David, or Ali, on this native AI cohort that's renewing a little bit early, obviously, they're coming back because they're spending so much with you all and obviously want to get better economics. I'm just curious, what's the sort of attach rate on some of those newer renewals? When they come back and renew early, do you still have time to sort of cross-sell them some of the other products? I guess, what are you seeing in that dynamic? I realize it creates some near-term headwinds from a revenue perspective, but it would also, I think, open up the opportunity to have a discussion about you expanding their usage across multiple products. Thanks.",
+   "startSeconds": 2846.06,
+   "endSeconds": 2881.14
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "Yeah, I mean, look, if you look at these cohorts, and if you compare them in particular to the cloud native cohorts we might have had like five or six years ago, like these are adopting many more products, you know, so we've seen much broader products adoption and platform adoption with those customers than, you know, we saw like five, six years ago. So that's definitely something that is happening. Sometimes happening at renewal times, sometimes just happening organically, you know, as new needs emerge and always spread to more teams, you know, inside those companies.",
+   "startSeconds": 2882.36,
+   "endSeconds": 2913.84
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "David Obstler",
+   "speakerRole": "CFO",
+   "text": "But I think it's important to clarify, these are renewals, but they are at higher levels than their previous commit, which is how they're getting the volume discounts. But we are renewing these customers at higher commits.",
+   "startSeconds": 2914.48,
+   "endSeconds": 2931.3
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Kirk Materne",
+   "speakerRole": "Analyst \u2014 Evercore ISI",
+   "text": "Okay. And David, I guess just for you, I mean, this would seem this cohort coming up for renewal earlier, it's all good over the long term. I'd imagine just visibility is a little bit harder from a sequential perspective. Is that sort of, you know, to Ali's comments on the long term, I'd imagine it's all good from a longer term perspective, but it just creates a little bit more volatility for you on a sort of quarter out guidance perspective. Is that fair?",
+   "startSeconds": 2932.76,
+   "endSeconds": 2955.08
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "David Obstler",
+   "speakerRole": "CFO",
+   "text": "I would say it has a small, you know, small amount of variation in the timing of the revenue path of these customers. The sequential here was really three things. It was really, one, that factor. Two, I think we mentioned the largest customer in the guide, which, you know, we're not predicting what they're going to do. And three is we know about the small amount of seasonality. So it's one of the factors. We try to get a good sense of that. But of course, as our RPO and as our contract, as we extend, it does create some volatility around the edges in the sequential nature.",
+   "startSeconds": 2956.4,
+   "endSeconds": 3004.2
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "But again, it's all good news. Look, we are using HPS model, and when we did it with fast growth customers, these customers themselves don't know exactly how they're going to grow over the next few months and what part of their business and how their conception is going to change. So we happily work with them and make sure that we support their growth and we do everything that's right. The only time we think about it in difficult terms is when we prepare for a new call, we have to figure out, okay, so what part can we communicate? What part do we know? What part do we not know? But overall, these are all great news, great customers, great growth, great adoption, amazing trends that are underpinning the industry as a whole, so we feel very good about it.",
+   "startSeconds": 3004.2,
+   "endSeconds": 3049.2
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "David Obstler",
+   "speakerRole": "CFO",
+   "text": "And this is similar to what we've in the company's existence that you talked about. I mean, our motion is to increase the commitment of customers, broaden the platform, and extend the contract. So that's what we do all the time. It has some variability, but is very similar to what we've been doing, you know, in the company, you know, throughout its history. And it's a good thing.",
+   "startSeconds": 3049.2,
+   "endSeconds": 3071.16
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Kirk Materne",
+   "speakerRole": "Analyst \u2014 Evercore ISI",
+   "text": "Super. Thanks very much.",
+   "startSeconds": 3071.7,
+   "endSeconds": 3072.84
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. And our next question will come from the line of Peter Weed from Bannerstein Research. Your line is open.",
+   "startSeconds": 3074.9,
+   "endSeconds": 3082.02
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Peter Weed",
+   "speakerRole": "Analyst \u2014 Bernstein Research",
+   "text": "Thank you so much. We talked about it a little bit, but, you know, it's really exciting to hear about the release of the Bits.ai Scout and the strong early adoption. Could you help numerate that a little bit and maybe remind us how the pricing works there? Is it kind of directly monetized, or does it really drive the adoption or use of Bits.ai overall? It would be really exciting to kind of appreciate how broad Bits AI adoption is now and how it might move the needle on overall growth and perhaps become another major pillar for the business.",
+   "startSeconds": 3084.44,
+   "endSeconds": 3117.28
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "Yeah, so it's actually a bit of both, you know. So, look, it normally sits on all of the data we acquire and the way we can process it and all the various products we have, you know, so that's the core. But we also have a model where we charge for AI credit specifically for what this does on top of that. And the model we've chosen is a model where we stay fairly close to inference costs there so that we can pass on the savings, you know, as the models become more efficient to our customers and so we can run many more investigations. And the reason we've done that is the field is changing so fast and we're improving the efficiency of those models so fast. That, you know, it's not very productive to have a fixed price on the strategic thing you do as, you know, you expect the volume of things you do to increase by orders of magnitude while the price goes down by orders of magnitude as well. And so we see already on that mode for that, which works really well. So long term. We expect both to monetize this directly, as we do today, and to drive broader adoption of the platform and deliver more value to our customers. In terms of what becomes the dominant monetization, it's hard to tell, and we don't really care. Again, we're fully usage-based, you know, so as long as we get more usage, deliver more value, we'll be fine.",
+   "startSeconds": 3118.25,
+   "endSeconds": 3202.58
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Thank you. Our next question will come to the line of Koji Ikeda from Bank of America. Your line is open.",
+   "startSeconds": 3205.62,
+   "endSeconds": 3214.6
+  },
+  {
+   "speakerIndex": 17,
+   "speakerName": "Koji Ikeda",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Yeah, hey, thanks, guys. I wanted to ask a question on infrastructure monitoring. So you guys disclosed it's now exceeding $2 billion in ARR and growing in the mid-30s. Could you quantify how different that growth rate is from when you last disclosed the scale of this business at $1.5 billion earlier this year? How much of that growth is coming from AI infrastructure, and how sustainable is that growth rate as GPU efficiency improves? Thank you.",
+   "startSeconds": 3216.44,
+   "endSeconds": 3241.67
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "So, I mean, look, we've seen acceleration of the business in general, and... Not just thanks to AI and ACs, but also thanks to the rest of the customer base, so you mentioned that, and that applies to infrastructure monitoring also. Today, that growth is not actually related directly to GPUs. GPUs are still largely on\u2014we see them for our customers on training. We have products there, but we don't monetize those products widely yet. And so for us, that's an opportunity we have in front of us. That's not something that's baked into the current growth and the current numbers.",
+   "startSeconds": 3244.85,
+   "endSeconds": 3285.53
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. And our next question will come from the line of Patrick Colville from Scotiabank. Your line is open.",
+   "startSeconds": 3291.66,
+   "endSeconds": 3298.52
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Patrick Colville",
+   "speakerRole": "Analyst \u2014 Scotiabank",
+   "text": "Thank you so much for having me on. To me, one of the most interesting points in the prepared remarks was about data dog training, your own frontier models. And then, Olivia, your comments around, you know, this. Behaviour is not mass market, but seeing how the market develops. I guess I want to ask you, because, you know, you're at the forefront of, you know, how things are changing. How does this affect Datadog's use of proprietary tokens internally or for customers versus open-weight tokens? And then I guess, David, if this... The shift that, you know, Olivier is describing picks up steam. What might that mean for Datadog profitability, that it mostly increases quarter, but is there potential that this might help the bottom line as well? Thank you.",
+   "startSeconds": 3300.76,
+   "endSeconds": 3350.38
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "So, look, what we see internally and what we see with customers is it's a mix of models that are being used. So, you know... I can say we and include both customers and us into that collective we because the behaviors are fairly similar. We're big consumers of the top labs, top models, but we also consume open-way models. A growing amount of open-wide models, and we train our own and post-train our own. And I think it's probably representative of where the industry as a whole is going. We do that because there are certain things you can only get from the top-of-the-line models that are being generally trained by others, and there are a number of things that are good enough and very cost-efficient with open-wide models you can just pick up and run. And finally, a number of other things that you can make way more efficient with your own data, your own workflow, and your own post-training, which is what we've done with some of the models we've announced. So I expect that mix to remain, you know, about the same. In terms of the impact on margin, look at, you know, today you get some control on what you spend your money on. If it's very proprietary to you and you can deliver superior economies, you should absolutely do so. If not, like if it's very undifferentiated and applies, you know, broadly in some parts of your business that are the same to, you know, millions of other businesses, then it's fine probably to use off-the-shelf model and keep continuing those. We're still clear. Thank you.",
+   "startSeconds": 3353.1,
+   "endSeconds": 3454.82
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question will come from the line of Alex Zukin from Wolf Research. Your line is open.",
+   "startSeconds": 3455.98,
+   "endSeconds": 3463.22
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Alex Zukin",
+   "speakerRole": "Analyst \u2014 Wolfe Research",
+   "text": "Hey, guys. Thanks for getting me in. Ali, maybe a quick one for you and David to follow up. Just to what extent are you seeing the demand for agent observability from both AI natives and the core driving demand for offerings like your traces product? And what has changed here longer term, just given the kind of elevated adoption levels and maybe also any comments on cybersecurity and the plans there?",
+   "startSeconds": 3465.16,
+   "endSeconds": 3489.44
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "Yeah, so we see growing demand for agent observability. And so there was always interesting demand from the AI NAT, et cetera. But what's most interesting here is the non-AI NATs are consuming more and more. And because they're getting deeper into AI, we see real demand, real volume, and really exciting pipeline for these products, actually. So we, we, we think that this is. Like, crossing the chasm, so to speak, and that's exciting for this product, even though we didn't mention any hard numbers today on that. On cybersecurity, look, there's so many new opportunities with AI. We're very happy to see that we can land the full platform with large customers. We mentioned that for a defense agency. We mentioned that also for, I think, a couple of other wins when we landed not just observability but our security platform at the same time. So we feel good about the market fit there, and we feel good about the way the whole retooling and rebuild that is taking place with AI is playing in our favor.",
+   "startSeconds": 3490.47,
+   "endSeconds": 3562.99
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Alex Zukin",
+   "speakerRole": "Analyst \u2014 Wolfe Research",
+   "text": "Perfect. And then, David, maybe for you, just a clarification. If we think about, first of all, it's great to hear about the renewal with your largest customer. I think we totally understand the guiding for the minimum for Q4. Any pearls of wisdom on how to think about modeling that for 27? Because presumably, that's a one-year contract. And is that something we should think about kind of maintaining at some level? Is that something that you guys are going to take out of the model? And then if I think about how you're guiding with respect to some of those other early renewals for the AI natives that renewed, are those also at the minimum commitment level? Are those slightly above? Just any help on those two items I think would be helpful.",
+   "startSeconds": 3565.41,
+   "endSeconds": 3605.43
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "David Obstler",
+   "speakerRole": "CFO",
+   "text": "Yeah, reminding everybody. Yeah, sorry. We'll give guidance for 2027 on our year-end call. I think we've said in the last couple quarters that we're guiding at whatever the contractual minimums, and we've repeated that this quarter. We'll give some more flavor on that when we do 27. And in terms of the rest of the business, what we do is, and we've said this over the many years, is we take the growth rate of those customers and we discount that. So that would be how we apply it across the customer base in taking the most recent organic growth and then discount it. And we would certainly be doing that for both the early renewal customers and our broader customer base.",
+   "startSeconds": 3605.43,
+   "endSeconds": 3659.03
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Olivier Pomel",
+   "speakerRole": "CEO",
+   "text": "Thank you, guys. All right. And I think that's it for our questions today. So thank you all for listening. I also want to thank everybody at Datadog for a great Q3. I know we are right in the middle of an even greater Q4. We're all very, very busy. We're meeting. I'm going to meet a lot of our customers at the largest WordPress conference in a few weeks. Um, and, uh... You know, we hope to have many more, you know, exciting product announcements to share soon. So, thank you very much all, and see you next quarter.",
+   "startSeconds": 3661.44,
+   "endSeconds": 3695.05
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you for your participation in today's conference. This does conclude the program. You may now disconnect. Everyone have a great day.",
+   "startSeconds": 3696.41,
+   "endSeconds": 3702.81
+  }
+ ],
+ "corrections": []
+}

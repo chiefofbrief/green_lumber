@@ -1,0 +1,577 @@
+{
+ "eventId": "80e0217c-43af-44e0-a356-1d6d04a715d6",
+ "ticker": "BELFA",
+ "eventTitle": "Bel Fuse, Inc. Third Quarter 2026 Results Conference Call",
+ "callDate": "2026-10-29T12:30:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 70,
+ "totalTurnCount": 70,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Good morning, and welcome to the Bel Fuse, Inc. third quarter, 2026 earnings call. As a reminder, this call is being recorded. If you'd like to ask a question, please press star 1 on your telephone keypad. I would like to now turn the call over to Jean Marie Young with Three Part Advisors. Please go ahead, Jean.",
+   "startSeconds": 0.0,
+   "endSeconds": 25.7
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Jean Marie Young",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, and good morning, everyone. Before we begin, I'd like to remind everyone that During today's conference call, we will make statements relating to our business that will be considered forward-looking statements under federal securities laws, such as statements regarding the company's expected operating and financial performance for future periods, including guidance for future periods in 2026. These statements are based on the company's current expectations and reflect the company's views only as of today and should not be considered representative of the company's views as of any subsequent date. The company disclaims any obligation to update any forward-looking statements or outlook. Actual results for future periods may differ materially than those projected by these forward-looking statements due to a number of risks, uncertainties, and other factors. These material risks are summarized in the press release that we issued after market close yesterday. Additional information about the material risks and other important factors that could potentially impact our financial performance and cause actual results to differ materially from our expectations is discussed in our filings with the Securities and Exchange Commission, including our most recent annual report on Form 10-K and our quarterly reports and other documents that we have filed or may file with the FCC from time to time. We may also discuss non-GAAP results during this call, and reconciliations of our GAAP results to non-GAAP results have been included in our press release. Our press release and our FCC filings are available in the IRS section of our website. Joining me on the call today is Farouq Tuweiq, President and CEO, and Lynn Hutkin, CFO. With that, I'd like to turn the call over to Farouq.",
+   "startSeconds": 27.1,
+   "endSeconds": 135.32
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "Thank you, Gene. Good morning, everyone. We appreciate you joining our call today. We are pleased to have delivered another strong quarter, led by continued momentum in our data solutions and industrial end markets. We also saw increased demand through our distribution partners, which contributed positively to our performance during the quarter. It was a nice quarter to see the team deliver these results with lost productivity in certain operations due to summer vacations and holidays in places like Israel. We are very proud of the performance of our global team and the quality of its execution in a heightened demand environment. Our factories did an outstanding job securing materials, increasing manufacturing capacity, and strengthening business resiliency. The operational discipline enabled us to deliver growth despite continued variability and uncertainty in global markets. We're also moving faster and operating with a more entrepreneurial mindset. We're making decisions closer to the customers, responding more quickly to changing market conditions, and acting decisively on opportunities. Growth was led by our data solutions business, including the broadening AI ecosystem, as well as our industrial applications. This performance demonstrates the strength of our global operating platform, the resilience of our business, and the ability of our people to execute at a high level. As previously discussed, and as some of you know, Bel is now organized under two-end market-based segments, and we are entering an important period as we plan under the new organizational structure. We will be holding our second global leadership offsite in November, bringing together our global leadership teams for the first time since establishing the two new segments. The session will focus on further defining our operating model and strategic priorities, as well as continuing to identify segment issues that unlock the full value of our structure. I'm excited about this one, as we have had some new teammates at the executive level and among our key leaders at the VP level. On another note, we continue to see strong bookings across the business with record all-time high bookings, again, exceeding our level of sales during the quarter. This provides us with continued confidence in the momentum across the markets we serve. Based on the information available today, we expect fourth quarter net sales to be in the range of $220 million to $240 million, with gross margin between 40% and 42%. This outlook reflects continued momentum across our key markets, including data solutions, industrials, and defense, as well as ongoing demand through our distribution partners. Overall, we're excited about our performance this year and how the year is shaping up. I am proud of our global team's focus on execution, their commitment to advancing the organization, and their continued efforts to deliver another remarkable quarter for our shareholders. And with that, I'll turn the call over to Lynn for the financial review. Lynn?",
+   "startSeconds": 136.92,
+   "endSeconds": 326.9
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Lynn Hutkin",
+   "speakerRole": "CFO",
+   "text": "Thank you, Farouq. From a financial perspective, we've delivered a strong third quarter With double-digit year-over-year revenue growth across both segments, improved gross margin, and higher adjusted EBITDA margin. Third quarter sales were $220.5 million, up 23.2% compared with the prior year quarter. Growth was strong across multiple end markets, led by data solutions and industrials. We also saw an uptick in activity through our distribution channel, with strong end-customer demand coming from both segments. Gross margin was 40.9% of 120 basis points year-over-year. The increase was driven primarily by operating leverage from higher volumes, pricing, and stronger execution. These benefits were partially offset by higher material costs and unfavorable foreign exchange impacts. Adjusted EBITDA was $52.5 million compared to $39.2 million a year ago, an increase of approximately 34%. Adjusted EBITDA margin increased to 23.8% from 21.9%, reflecting strong conversion of revenue growth into operating profit. From a segment perspective, ADRS revenue was 106.6 million, up 10.3 million, or 10.7 percent, compared to Q325. Growth was led by sales into industrial applications, largely through the distribution channel, followed by defense. These areas of growth were partially offset by a decline in commercial airspace due to the timing of shipments into this market. ADRS gross margin was 39.6% compared to 41.1% last year. The decrease was largely attributable to market and channel mix in addition to unfavorable FX movements related to the Israeli shekel and Mexican peso. Turning to IPDS, revenue for the segment was $113.9 million, up $31.2 million, Or 37.8% year-over-year. Growth was led by the data solution to end market, which was up $27 million, or approximately 61%, compared to Q3 25. We continue to see strong growth with our AI-focused customers, where Q3 revenue totaled approximately $12.4 million. As a reminder, this amount is what we refer to as our AI floor, as we have additional exposures to AI that leaves visibility within our general data solutions customers. This is an increase of $9.2 million from Q3-25. Also, the DataMay acquisition in March 2026 contributed $4.9 million to data solutions revenue during the quarter. Strength across these end markets was partially offset by a decline in transportation revenue during the quarter. ITDS gross margin was 42.7%, up from 38% last year, an improvement of 470 basis points. The increase was primarily driven by higher volumes, improved utilization, and pricing actions. These benefits were partially offset by foreign exchange R&D expense was $8.8 million, up $1.3 million year-over-year. The increase was primarily attributable to higher personnel costs. SG&A expense was $39.4 million, up $6.6 million from last year. The increase was primarily driven by higher compensation and benefits, including stock compensation, an increase in legal and professional fees, higher costs in USD as a result of FX movements, and the inclusion of Datamate's SG&A expenses in the 2026 period. We expect SG&A to run at a similar level to the third quarter going forward. Cash flow and liquidity. We ended the quarter with $333.1 million of cash and securities, compared with $57.8 million at December 31st. The increase was largely the result of the equity raise completed during the second quarter of this year. We continue to be in a strong cash position to fund growth, manage volatility, and pursue strategic opportunities. From a working capital perspective, We continue to invest in working capital to support our growth through the first nine months of 2026. Accounts receivable increased by $33 million, reflecting higher sales volumes in Q326 compared to Q425. Inventories increased by $56 million due to investments made in raw materials to accommodate an increase in orders and timing of shipments. Accounts payable increased The capital expenditures were $11 million during the first nine months of 2026 as we continue to invest in efficiency initiatives and capacity requirements. We continue to focus on improving the cash conversion cycle through better receivables management and payables planning. We do, however, expect inventory turns to remain challenged in the near term as we build inventory levels to support our growth projections. With that, I'll turn the call back over to the operator to open the line for questions.",
+   "startSeconds": 327.3,
+   "endSeconds": 691.84
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. We will now be conducting a question and answer session. If you'd like to ask a question, please press star 1 on your telephone keypad. A confirmation tone will indicate your line is in the question queue. You may press star 2 if you'd like to remove your question from the queue. For participants using speaker equipment, it may be necessary to pick up your handset before pressing the star keys. One moment, please, while we pull for questions. Our first question is from Bobby Brooks with Northland Capital Markets. Please proceed with your question.",
+   "startSeconds": 694.32,
+   "endSeconds": 725.16
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Bobby Brooks",
+   "speakerRole": "Analyst \u2014 Northland Capital Markets",
+   "text": "Hey, good morning, team, and thank you for taking my question. I'm really impressed by the 4Q outlook, and I think it's more impressive when you add the context of how that really Bucks of seasonality, historical trend, the business used to see. So on that note, I just wanted to give you the floor to add that context for folks who might be newer to the story, and also to expand on what factors you feel are helping drive that sequential step up.",
+   "startSeconds": 726.62,
+   "endSeconds": 752.54
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "Thanks, Bobby. Good morning. Thank you for the question. So you are correct, historically, you know, I'd say most of the time Q4 generally is a step down from Q2 slash Q3. And partially that's attributed to the productivity or their lack of that happens in Q4, whether we're thinking around, you know, end of December holidays, you know, Thanksgiving, our nature tends to be Golden Week, and also when we look at last year, I think the Jewish holidays were in October. So when we look at Q4 this year, I'd say we have a little bit more productivity, given that some of those holidays shifted into September. But there is still the fundamental reality that demand is very strong into Q4. And that demand is really cutting across the entirety, or I should say, majority of the business as we're thinking Q over Q, whether it be the A&D markets, data solutions markets, distribution. So there is definitely a demand uptick in drivers that's helping carry momentum into Q4. So that's kind of really what resulted in the upper guide. Strong demand, strong bookings, as we said, all-time high, record for us, more than sales in the quarter, coupled with more productivity days in Q4.",
+   "startSeconds": 754.61,
+   "endSeconds": 838.77
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Bobby Brooks",
+   "speakerRole": "Analyst \u2014 Northland Capital Markets",
+   "text": "That's very helpful. Thank you. And it also just feels like, piggybacking on that, it just feels like the growth initiatives launched the last year or two are really starting to shine through, whether that be the new sales head, revamped sales comp, aligned better with KPIs. or the reshape go to market strategy for tier two customers. So my first question is, is that fair logic? And can there even be more benefits from those? And then secondly, more recently enacted growth initiatives this year, such as the resegmentation to go to customers by end market and be a solution provider rather than approaching by product. Are those benefits from those initiatives enacted this year kind of still developing and not reflected in today's results in the 4Q guide?",
+   "startSeconds": 841.36,
+   "endSeconds": 887.08
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "Yeah, I would say I think we've launched a fair amount of initiatives, right, including a lot of the stuff that you just talked about here, Bobby. But I would say we are seeing the benefits of a lot of those initiatives. Obviously, our business, given the nature of our design cycles, you know, it's hard to say, you know, week over week, but if we zoom out and look at the first nine months, I would say all initiatives have bared some kind of fruit. I would also say, if you remember where we launched kind of Q4 last year, and we talked about it around key accounts and business development efforts to kind of drive further customer intimacy, I think that was a very crucial play for us, and we're seeing the data intimacy translate into more shots on goal. But to your point around really driving all of our portfolio to the extent that we can to our customers, I think has been very helpful. Also, I would say some of these longer-term relationships that we've been growing up with over time, if you will, that used to be tier two or maybe smaller, that we have grown together and they're hitting their strides as well. So allocating some bets on some customers, I think, is also paying off for us. In terms of the call it system approach sale, that we always knew would be a little bit of a longer one because it's a retraining of the market perception of kind of where we are and who we are. But we're definitely seeing some glimmers of, you know, we can do this and we can do this as well type approaches, which is nice to see. Also, you know, let's not also kind of forget our, let's call it our Slovakia slash European efforts have also continued to bear fruit. So really, it's, you know, kind of across the board. The other thing I would say that we did this time as well is that we are, I alluded to earlier here, around pushing down the sales closer to the segment so that it's a little bit more entrepreneurial ownership mindset for faster reaction and better read on the market. So I feel like we're picking up speed, we're seeing more, and we're kind of bear-hugging the customers. So I would say all around, we like a lot of our initiatives. We have better systems. If you remember, we also invested in systems. We still would like to optimize a little bit more, but we're seeing the fruits of that. I can't say we have, quote-unquote, arrived, but we're definitely becoming dangerous to see more and also really drive accountability down the organization, I would say.",
+   "startSeconds": 888.66,
+   "endSeconds": 1053.82
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Bobby Brooks",
+   "speakerRole": "Analyst \u2014 Northland Capital Markets",
+   "text": "That's excellent to hear. And just last question for me, kind of piggybacking on the Slovakia-UK, EU efforts. I know, just any new program wins for A&D? I think last quarter you were up to like 10-year-to-date, and a lot of those were kind of cross-sales where there's an Enercon plugging in with the cinch or the reverse. Just wanted to hear any color there.",
+   "startSeconds": 1055.46,
+   "endSeconds": 1080.46
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "Yep. So the good news is really more of the same, right, in terms of program wins. We've definitely seen them come through in the third quarter. You know, over time, obviously, as we've talked about previously, these wins, specifically Andy, kind of start off small over time to grow up. So we'll see where that goes. I think we're also, you know, I think recently, maybe into the fourth quarter here, we had our, you know, what we think is our first win as we think about using Slovakia as a little bit of the storefront for our connectivity business, which is kind of an interesting, you know, play for us here because as we talked about the impact of Brexit and, you know, where our facilities today sit in the UK. Okay. So I'd say it's more of the same, which is the good news. But, you know, I think we, you know, we, you know, roughly the same program wins we had in the second quarter, which I think was 12 is what we called out last time, Bobby. So the good news is, it's really more of the same. And if we think about starting out this year at zero, and to get at where we are today, I would say it's gone very nice.",
+   "startSeconds": 1080.46,
+   "endSeconds": 1150.8
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Bobby Brooks",
+   "speakerRole": "Analyst \u2014 Northland Capital Markets",
+   "text": "I would definitely agree with that. Congrats on the strong quarter.",
+   "startSeconds": 1150.8,
+   "endSeconds": 1155.13
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "I'll turn to the queue.",
+   "startSeconds": 1155.29,
+   "endSeconds": 1155.87
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question is from Tomo Sano with J.P. Morgan. Please proceed with your question.",
+   "startSeconds": 1161.2,
+   "endSeconds": 1167.56
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Brendan",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Hi, this is Brendan on for Tomo. Thanks for taking my questions. First, I'd just like to ask on the revenue mix shift. So, you know, you've mentioned the revenue rotation into higher growth, better margin business. Is that simply a factor of markets growing faster and therefore becoming a larger percentage of your mix? Or does that represent more of a strategic shift where you're making a more concerted effort to adjust your revenue mix?",
+   "startSeconds": 1168.82,
+   "endSeconds": 1195.28
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "I'll maybe just start out with a disclaimer on this one, right? As we think about end markets or our two BUs, they all have their own separate commercial efforts, sales organizations, largely factories, go-to-market, right? So it's not like we're We're allocating decision between the BUs. What we're focused on is inside the BU, where are we better aligned from a technology, customer intimacy, and better alignment, and that's where we want to focus on, where we can get more returns. And as we've doubled down on the, let's call it customer intimacy, and going deeper from a commercial effort and standpoint, we're seeing things that we'd like to maybe focus on more than others. I would say that's nothing unusual for really any business or industry. I think that's a little bit of a new muscle for us. Over the past few years, as we've built up the funnel, we can have a little bit of the luxury of saying, you know, we're going to go here a little bit more versus here. So, it makes it sound, I think, a little bit more than what it really is, but I think the good news is we are having the luxury of choice nowadays, and we want to make sure we're making the right choices, both in allocating our work hours and our work dollars.",
+   "startSeconds": 1197.64,
+   "endSeconds": 1269.28
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Brendan",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Got it. Thank you. And then, touching on thoughts on M&A, so last quarter you mentioned the market was showing aggressiveness and irrationality, some peers doing acquisitions that weren't for you, particularly now that you have a net cash position. Just kind of curious how M&A ranks within capital allocation versus organic capex, buybacks, et cetera. And has your view on valuations within your pipeline changed at all over the past quarter?",
+   "startSeconds": 1271.45,
+   "endSeconds": 1297.13
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "As a long cycle design business, we kind of need to think things out a little bit in longer term perspectives. And from that perspective, our M&A strategy hasn't shifted or changed. We're just as hungry for M&A. We are pursuing multiple avenues of it. The market dynamics remain the same, elevated competitive sets, and sometimes the feeling that people are just buying for the sake of buying. But as a long-cycle design business, we will be disciplined. We don't want to be overly conservative. We also don't want to be overly aggressive. So finding that balance is where we want to focus on. Today, when we look at the M&A pipeline, I'd say it's a range from kind of smaller assets to medium-sized assets, I think is kind of where we're looking at it. So it always feels like we have something under, you know, LOI and NDA, but when we have something at the appropriate time, we'll share with the team. But, you know, I would say we had hoped to have done an acquisition in Q3 and Q2, but also we're going to be disciplined in our approach. So, we like the pipeline. You know, it's like anything else in life. We'd like to be a little bit more better at pipeline, but also we are going to be disciplined in our approach.",
+   "startSeconds": 1298.45,
+   "endSeconds": 1373.31
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Brendan",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Great. Thank you.",
+   "startSeconds": 1374.79,
+   "endSeconds": 1375.63
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question is from David Williams with Needham & Co. Please proceed with your question.",
+   "startSeconds": 1380.56,
+   "endSeconds": 1386.44
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "David Williams",
+   "speakerRole": "Analyst \u2014 Needham and Co",
+   "text": "Hey, good morning, and congrats on the really solid results and guidance here.",
+   "startSeconds": 1387.7,
+   "endSeconds": 1390.96
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "Thank you.",
+   "startSeconds": 1392.12,
+   "endSeconds": 1392.68
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "David Williams",
+   "speakerRole": "Analyst \u2014 Needham and Co",
+   "text": "Maybe first, I just want to ask, in the script, you had talked about some uncertainty in the global markets and maybe some volatility there. Just curious if you could maybe walk us through what you're seeing and what maybe specifically you were pointing to, and is that more global or any region specific that you're seeing any of that volatility?",
+   "startSeconds": 1393.66,
+   "endSeconds": 1411.08
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "I think the short answer is yes. You know, as a global business, right, operations in Asia, Europe, North America, there's definitely always something seemingly going on. And I would say when we think about what are these headwinds, it's hard to not think about inflationary pressures on seemingly all materials, to be honest with you. So when we look at all raw materials, inputs, that seems to be obviously trending in the wrong direction. When we think about shipping and logistics, just getting things around globally to our customers or to our own factories is definitely a tightrope. The team is doing a great job walking through effects. Largely, as we've said in the past, we're exposed to our MNB, Peso, and Sheikol against the US dollar also kind of trending in the wrong direction. And geopolitical tensions also are not helpful or additive as we all read the news out in the world. I'll also say, you know, we've had even kind of more interesting situations where a company gets added to the no trade list, if you will, that keeps getting updated seemingly in a regular cadence where it really prevents our opportunity to just plan easier. So we had a situation like that in Q3 where one of our sub-suppliers got placed on a list, and all of a sudden now you're scrambling to find alternatives. So it feels that the team is constantly in some kind of scramble mode, and it's amazing to me how to see the team pull together. I know these things seem a little bit maybe insignificant from the outside looking in because I think the team does a good job making it look easy. But on the inside, there's a lot of people working really hard in all sorts of ways that they historically maybe haven't had to. So the challenges really are everywhere, political effects, raw material, and also, obviously, wages as well.",
+   "startSeconds": 1412.24,
+   "endSeconds": 1530.14
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "David Williams",
+   "speakerRole": "Analyst \u2014 Needham and Co",
+   "text": "For the color there, and maybe secondly, just on the AI-focused customers that you had kind of talked about in the script, really solid growth there, but just wondering if you could provide maybe a little color on the types of programs you're seeing and maybe the design win activity pipeline and how that's coming together and then maybe where that could ultimately go in terms of revenue topside. Is there any limiter or threshold that's preventing growth longer term there? Thanks.",
+   "startSeconds": 1530.38,
+   "endSeconds": 1559.15
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think the gist of it, as we think about our data solutions business, right, while we talk about this concept of floor AI, we know AI is obviously impacting the business. Now, when we also look specifically at our AI play, right, it is continuing strength to strength. And we've seen that quarter over quarter this year. We're seeing that into Q4. We're seeing that heading into next year. So the order book specifically, whether it be explicitly or implicitly driven by AI, is definitely trending in a very positive direction for us. We talk about, you know, server storage networking, but we are also very mindful around, you know, just given our size disclosure of programs and the like, but I would say we are, you know, kind of what you would think about the ecosystem. As a reminder, we're not directly interacting with and exposed to the hyperscalers, just to kind of differentiate a little bit, but obviously a lot of our customers do spend some time there. But in terms of where it can go, like I said, we're not going to provide guidance on that. It is a fast-moving market, but we like what we're seeing out of that market for sure. And I get that AI is kind of a big focus for everyone. I think we're also seeing some really nice things, our A&D business and the growth that we're seeing there. So I'll leave it at that for now.",
+   "startSeconds": 1560.15,
+   "endSeconds": 1638.51
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you.",
+   "startSeconds": 1644.12,
+   "endSeconds": 1644.64
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question is from Theodore O'Neill with Litchfield Hills Research. Please proceed with your question.",
+   "startSeconds": 1648.49,
+   "endSeconds": 1654.91
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Theodore O'Neill",
+   "speakerRole": "Analyst \u2014 Litchfield Hills Research",
+   "text": "Thank you, and congratulations on the good quarter. The question for you is, what are you seeing for defense industry demand in Europe, and are there any issues around getting the proper certifications for your factories?",
+   "startSeconds": 1655.93,
+   "endSeconds": 1669.47
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "Are you talking about our A&D exposure in Europe and certifying them for the European business? Yes, please. Yeah, so I think that as an issue is largely behind us. The plumbing is in place, and I define plumbing as factory certification, right? So there's certain standards from an industry perspective. There's customer audits. There's regulatory approvals. So as we think about the plumbing and opening up the store to selling, we're in good position there. And ahead of schedule, I may have done when maybe we initially thought it was going to play out. So today, that's not really an impediment. Obviously, in the A&D world where we play, there's always regulatory and check-ins that we have to do and transferring, but that's for us regular way maintenance. But the hardest part was getting all the critical certificates, and I would say that's largely behind us now. It is entirely behind us, I would say, actually.",
+   "startSeconds": 1671.45,
+   "endSeconds": 1731.71
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Theodore O'Neill",
+   "speakerRole": "Analyst \u2014 Litchfield Hills Research",
+   "text": "Okay, great.",
+   "startSeconds": 1731.71,
+   "endSeconds": 1733.01
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thanks.",
+   "startSeconds": 1733.31,
+   "endSeconds": 1733.77
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Next question is from Greg Palm with the Craig Holland Capital Group. Please proceed with your question.",
+   "startSeconds": 1739.64,
+   "endSeconds": 1746.34
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Jackson Trader",
+   "speakerRole": "Analyst \u2014 Craig Howland Capital Group",
+   "text": "Thanks. Good morning. This is Jackson Trader on for Greg Palm. Congrats on the results. I wanted to start out with just pricing initiative that no one enacted earlier in the year that eventually we're going to start seeing Q3, Q4. It looks like we did see them, I mean, obviously, benefiting gross margins. I was curious if you could talk a little bit on how much revenue growth is driven by that pricing versus just higher volume. And then secondarily to that, if you could touch on gross margin and ADRS kind of taking a small step down while ITBS, I mean, put a big step up. How should we be thinking about ADRS gross margin going forward, and if there's any potential future increases in pricing that you can enact to kind of offset some of those inflationary pressures that you just mentioned?",
+   "startSeconds": 1747.9,
+   "endSeconds": 1795.54
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "Good. I appreciate the question. I'll let Lynn comment on the gross margin in a little more detail here. I just want to get it. We appreciate that when we report quarterly, that's a static picture of the business. But underneath that, there's a life that happens daily. So we did do price increases, as you talked about, in February and March. I would say that was kind of, you know, a big one because we saw everything in the world moving and we did all of that. Okay. But the reality of the matter is the pricing book, the backlog, the cost materials are moving daily, I would argue, and if not daily, probably every other day. So there are conscious decisions and actions that are purposeful to trying to pass these things on. So since then, we've done obviously various and numerous other price increases. Why? Because the raw materials continue to go up. And we've seen our suppliers give us price increases almost seemingly monthly in some situations. So when that happens, obviously, we've got to downstream. Where our balancing act needs to come in is really what do you do in relation to backlog, right? Do you reprice it? Do you slightly modify it? Do you wait for the next order to come in? That is the relationship discussion that needs to be had because sometimes we may trade off kicking the can down the road from a timing perspective for the sake of a longer-term gain. So pricing is definitely part of the mix for sure. Operational leverage is part of the mix here as well. But it is a hand-to-hand combat, right? Everything we're reading constantly is going up. So I just want to make sure it's not a static discussion that we're talking about. And I'll turn it over to Lynn on the gross margin side.",
+   "startSeconds": 1796.92,
+   "endSeconds": 1899.44
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Lynn Hutkin",
+   "speakerRole": "CFO",
+   "text": "Yeah, so on the question around the ADRS gross margin and the step down from prior year, a lot of that had to do with the mix of revenue that we saw in the quarter. So as we mentioned on the call, a lot of the growth that we saw was through industrials and through the distribution channel. Due to timing of shipments, commercial air was actually down year over year. And defense was through a bit, but not as much as distribution and industrials this quarter. I would say the other thing to keep in mind if we're looking year over year is the FX environment. So if you look at the Mexican peso or the Israeli shekel, we're definitely in a different environment right now than where we were in Q3 last year. So, I think those are the large factors driving the margins in ADRS. You know, I think as we're looking ahead, the FX environment has stabilized and has started to improve a bit on both the shekel and the peso. So, we don't, you know, if we're talking sequentially, we don't expect FX to be a further negative, that that should provide some uptick. And then on the timing of defense and con air, we do expect that to shift to be a little more favorable heading into Q4.",
+   "startSeconds": 1899.44,
+   "endSeconds": 1998.0
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "And one of the other things I would say is we think, you know, and we talked about this a little bit as well, but as we, you know, end of life and shift away from some lower margin business volumes, that should also have a positive impact on the business. So that obviously happens and spurts, and there's a smart way to do that. But I'd say it's really an allogamation of things that's reflective of our global business and customer base.",
+   "startSeconds": 1998.5,
+   "endSeconds": 2019.16
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Jackson Trader",
+   "speakerRole": "Analyst \u2014 Craig Howland Capital Group",
+   "text": "Perfect. That's helpful. And then kind of just high-level, talking about defense, you know, I feel like everyone has this, it's well-known, you know, increased spending and some of these primes getting some big, like, munitions for punishment long-term contracts versus, you know, we're offering a continuing resolution right now, and it seems like there's some uncertainty. Can you just talk about what you're seeing from customers within the fence, both kind of like having long-term, very clear, high demand versus some near-term uncertainty?",
+   "startSeconds": 2020.98,
+   "endSeconds": 2049.0
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think that's a good way of characterizing it. When we talk to the primes, and also caveat, our prime discussion is really in three separate regions, like the U.S., the Europeans, which that is multiple regions as well, but, you know, it's a different, you know, let's call it environment, and then obviously Israel. On the U.S. side of the business, where the language, the chatter in the channel, our customer relationships very clearly indicates that there is a strong need and unmet demand, whether we're talking about the readiness in terms of stockpiles or the like, I think the demand is not really debatable, and the need for replenishment and investing in new emerging technologies is not debatable. The body language that we're getting downstream, obviously, we are down the channel here, very strong, positive momentum in discussions. So it gives us confidence in that the need and demand is there. And we are seeing increased booking across all of our customers and programs, right? So we're seeing it translate, especially when we look at, I think, our backlog in A&D, this go-around was also an all-time record. So we're seeing it. It's still not enough, I think, to meet the demands. So I think there'll be a question for the funding that comes out of the programs there. On the Europeans, we're seeing the spending. We're seeing the growth. It's reflected in our Slovakians. I think they're moving a little bit quicker, just given the realities on the ground and for potentially years of underinvestment. On the Israeli side, again, given different dynamics, they tend to move quicker. And also the need is there as well. So we know the need is globally there. It's just really how questions does it translate down the channel into operations. But all in all, I think the demand drivers are all there, which is good for our business. And we see that in our backlog and our discussions around new wins and new discussions with our customers.",
+   "startSeconds": 2050.66,
+   "endSeconds": 2176.54
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Jackson Trader",
+   "speakerRole": "Analyst \u2014 Craig Howland Capital Group",
+   "text": "Perfect. I'll leave it there. Thank you.",
+   "startSeconds": 2178.48,
+   "endSeconds": 2179.78
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question is from Wamsi Mohan with Bank of America. Please proceed with your question.",
+   "startSeconds": 2186.08,
+   "endSeconds": 2191.88
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Wamsi Mohan",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Yes, thank you. As you think about channel inventory levels, it seems like at least there's been very strong demand and momentum that's continuing and restocking channel inventory. How would you characterize the levels of channel inventory, given that we're coming from a pretty de-stock state to where we are now, and how much more of a potential positive could it be as we look beyond next quarter?",
+   "startSeconds": 2193.06,
+   "endSeconds": 2223.54
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "Yeah, no, that's a fair question. I think, right, there's always, maybe to extend on your question there a little bit, there's always a view on double ordering, channel stuffing, you know, all that kind of things that we all think about. I would say that does not seem to be the case on average in the industry and the channel. The need and demand is real, so we don't see that double booking channel stuffing side of the business. We do think of it as being more demand. I would say, as we just kind of canvass the industry, I would say that generally view holds, especially in the passives where we play. As we think about booking and backlog, there is life and there's vibrancy there, which is obviously good to see. As we look out and extended beyond fourth quarter, I think the body language, the discussion around the need through the channel also holds. I would also say that this story, quote-unquote, through the channel is not just North America. We're seeing that also in EMEA and APAC, which to me indicates the demand at a global level is positive momentum. So we like what we're seeing, and we think it's positive overall. Okay, thanks for that, Farouq.",
+   "startSeconds": 2225.62,
+   "endSeconds": 2320.12
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Wamsi Mohan",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "And maybe just to follow up, it might be a little bit of a harder hypothetical question to answer, but if you were to look at the demand levels, which obviously are quite strong over here, if you were to say, let's say, raise pricing 5% across the board, across everything that you can, how much of that do you think would stick? Like, I'm trying to search in, like, what is the appetite for increased prizing within your SKUs at your customers?",
+   "startSeconds": 2320.5,
+   "endSeconds": 2350.22
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "I mean, let's be realistic, similar to personal levels. I don't think anybody wakes up and says, I would love a price increase to, you know, anything that we're doing, right? So I don't think anybody's waking up and giving me hugs. I've yet to discover that customer. But the way we are seeing is inflationary environment is everywhere. And similar to our raw material customers are passing costs on to us, we're passing them on. I think we may sometimes make strategic decisions. Maybe we're not going to do that for a very purposeful reason. But most of the time, we're passing them on. We are, you know, and as we've done that, like I said earlier, we're seeing the increased bookings across all our customers and programs. So the pricing side of it, we have to be made net neutral. So, if we waked up and arbitrarily did a 5% increase, you know, given where kind of coal was and everything else was coming in, you know, it's \u2013 obviously, we're also in a comparative world, right? If we just wake up and do it and nobody else is doing it because they're not seeing inflationary pressures, that's a problem. But assuming we are in this environment, everybody's doing it, you know, we probably would be pretty okay here. And, you know, as a reminder, we've been reacting quickly, right, as this happens. So I'd say we're doing a good job staying on top of it. We need to continue to stay on top of it. But if we just arbitrarily set a 5%, my guess is probably would be okay in this hypothetical that we're going through. Right.",
+   "startSeconds": 2351.56,
+   "endSeconds": 2456.72
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Wamsi Mohan",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Okay, well, thank you, and thanks for noting that. Look, I guess the last thing for me is, clearly, to the first question you answered is a much better than seasonal guide for Q4. So, as we look beyond Q4 into Q1, I mean, should we be thinking, given what we know today, and I know you're not guiding Q1 explicitly, but should we be thinking of trends to be seasonal or sub-seasonal as we look out to Q1? Thank you.",
+   "startSeconds": 2457.0,
+   "endSeconds": 2485.38
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "So I would say it's probably going to buck the historical trend to the extent of how much and all that kind of good stuff we'll bring in and see. Like we kind of said before, there is loss of productivity in the first quarter. Also, people come back from New Year's, starting the business and turning on the factories, coupled with Chinese New Year. So you do have some loss of productivity there. But I do think that this will be maybe not a typical Q1 for us.",
+   "startSeconds": 2485.38,
+   "endSeconds": 2519.53
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Lynn Hutkin",
+   "speakerRole": "CFO",
+   "text": "Yeah, and I think just to add to that, I mean, you know, about half of our business today is aerospace and defense, which does not have that typical Q1 seasonality tied to it. So that's part of why we're looking to buck the trend here. And then also, as we've talked about, you know, on the data solution side, you know, we are in a bit of a ramp environment there. So that's also something that will likely buck that trend.",
+   "startSeconds": 2519.73,
+   "endSeconds": 2554.41
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "And I also said earlier, right, we're seeing, you know, record backlog, so we'll kind of frame that a little bit more as time goes on, but we definitely, you know, knock on wood, all things being equal, we appreciate how the year will probably close out, and we kind of are excited about 27th. Okay, that's great.",
+   "startSeconds": 2555.55,
+   "endSeconds": 2572.25
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thanks, Len.",
+   "startSeconds": 2572.39,
+   "endSeconds": 2572.71
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question is from Hendi Susanto with Gabelli Funds. Please proceed with your question.",
+   "startSeconds": 2577.96,
+   "endSeconds": 2583.96
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hendi Susanto",
+   "speakerRole": "Analyst \u2014 Gabelli Funds",
+   "text": "Good morning, Farouq and Lane. Good morning, Andy. Well, I have a question about the decline in commercial airspace due to the timing of shipment into this market. Should we expect some type of recovery in Q4 or in early 2027?",
+   "startSeconds": 2584.92,
+   "endSeconds": 2604.92
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Lynn Hutkin",
+   "speakerRole": "CFO",
+   "text": "Yeah, so I think on the commercial air side, you know, our shipping patterns do not entirely correlate to the underlying demand there, right? We are a very small component into their larger production cycle. So the ordering and shipping patterns, you know, as dictated by the customer there, tends to be choppy, I'll say. So, you know, last quarter and this quarter, you know, we certainly had lower shipments going out, but that's not indicative of the underlying demand. So, you know, do we expect to see that coming back, you know, in future quarters? You know, that answer would be yes.",
+   "startSeconds": 2607.12,
+   "endSeconds": 2660.3
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hendi Susanto",
+   "speakerRole": "Analyst \u2014 Gabelli Funds",
+   "text": "Thank you, Lynn. And then, Farouq, I would like to follow up on Wamsi's questions on price increase. I would like to ask on the other side, like the inventories and then lead times. Some companies discuss extended lead times and then how some customers are willing to secure supplies way ahead. Others have been building inventory to better capture upside in a stronger demand environment, meaning many companies are pointing to next year. I did see that your inventories increased sequentially. I'm wondering whether that is reflective of this type of dynamic. How are you thinking about those dynamics, the puts and takes for Bellevue's?",
+   "startSeconds": 2662.68,
+   "endSeconds": 2706.12
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "Yeah, no, I think that's a great question, Hindi, right? We are, in addition to an inflationary environment, it's a pretty robust demand environment globally. And as we think about that and our downstream suppliers have increased their lead times, we're, you know, back in close contact with our customers to ensure that we're building to forecast. So in some more common components, we are definitely doing some advanced buys or security buys to get it. So I would say our increase is largely in the raw material side of the business. The demand is there. The orders are there. And just as a reminder, Hendy, that the vast majority of our businesses we're building to an order book. We're not really in the business of making things and sitting on it and hope for demand. So these conversations and backlog orders of our customers are real-time. And as these conversations are happening, we're securing materials and getting in line at some of our suppliers. The worst thing we can do is not ship in a hot demand environment across the business, right? That's one way to really drop customer satisfaction and impact negatively new wins and new designs, right? It kind of poisons the well in terms of the discussions. So back to kind of Lynn was saying, we are putting money in an inventory. We have to meet customer demand, and that's kind of part of what we do. It's not unusual in these cycles when you have growth and demand coming. So do we like it from a financial working capital perspective? No, but at the same time, we are here to satisfy customer demands.",
+   "startSeconds": 2707.62,
+   "endSeconds": 2816.14
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Next question is from Christopher Glynn with Oppenheimer & Co. Please proceed with your question.",
+   "startSeconds": 2818.98,
+   "endSeconds": 2831.53
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Christopher Glynn",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "Thank you. Good morning, Brooke, Glenn, Gene. Building off that last topic, you're just curious. You've done a lot of rooftop consolidation optimization over the years, I think, with automation investment. You've also talked about increasing net throughput despite all that, but now with backlogs and revenue really ramping and projecting the next couple of quarters to exceed normal seasonality, just wondering if you could highlight what kind of resourcefulness and success you're seeing in the system for throughput other than supply chain, which you already just covered.",
+   "startSeconds": 2832.79,
+   "endSeconds": 2870.99
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "Yeah, you know, I think the work that we've done in the last few years to get the factories ready, more leaning into lean, we've spent a lot of capex, a lot of great automation programs, even at a systems level across the company. This has allowed us to be more efficient with production and fashion. So one of the things that we're not talking about here, right, to your point, Chris, is, you know, we're not talking about capacity constraints, as an example, right, because I think we've done a pretty good job at managing it, so we feel good about it. I'll give you another example of this. As we have opened the storefront in Slovakia, this example, it gives operational leverage to our intercom facilities in India and in Israel, right? So we're learning to kind of make sure we're moving things around. Same thing with China and India production. We are moving some things across geographic lines to meet customer demands and or requirements. And that investment and collaboration between these two factories, as an example, is another good one. Obviously, we invested a lot, as we said, in manufacturing execution systems, and we're doing some interesting things on AI and automation. So it really is an all-hands-on effort. The, I'd say the bigger maybe discussion with our customers is around where do they want things manufactured, right? So we'll, obviously, we talked about Slovakia as the European, you know, storefront and, you know, in China and India. So it's an interesting time where I'd say location manufacturing is potentially becoming a bigger topic. So we'll need to stay close to these things. Depending on where the customer's desires and wishes land, that may take us down different outcomes. But we do know things are moving around, and dexterity and flexibility between the factories is going to be pretty key going forward.",
+   "startSeconds": 2872.57,
+   "endSeconds": 2995.69
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Christopher Glynn",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "Cool. Thanks for that. And then just a follow-up one, just at a high-level headline even, since time's tight here, Global Leadership Confab coming up, second one. What's your top priority or two in terms of just cultivating the enterprise group?",
+   "startSeconds": 2997.27,
+   "endSeconds": 3016.39
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "Yeah, you know, I think I'm very excited about this one. Last year when we did it, we walked away with certain tasks and strategic priorities, and I think we've done a pretty good job at executing against that, and we've seen some of the benefits of that, including some of the systems discussion we've had in the past. I would also say that we've done a fair amount of, you know, obviously You're re-segmenting the business was part of those priorities. As we look, since we did it last year, roughly 12 months ago, we've had some new teammates join across our leadership team, and they've hit the ground running rates. So now we get to show up again with new teammates, our existing teammates, and making sure that we're all rowing in the same direction. Obviously, we want to think big. We want to think measurable impact, and we want to continue to play to win. We like what we saw, and we wouldn't mind a little bit more. So we want to see leadership. We want to see growth mindset. We want to see operation. We want to see supply chain. There are some big topics and discussions that we need to have, but I'm definitely excited to get into the room with the team there to think big and continue to drive impact because I think the last 12 months have benefited our shareholders tremendously, and we're seeing there across the business. So, we've got more room to go, but we like what we see, but hopefully we can get to the stuff that we haven't gotten to yet as well. Sounds great. Have fun.",
+   "startSeconds": 3017.99,
+   "endSeconds": 3102.91
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you.",
+   "startSeconds": 3103.93,
+   "endSeconds": 3104.47
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question is from Luke Junk with Baird. Please proceed with your question.",
+   "startSeconds": 3108.47,
+   "endSeconds": 3113.87
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Luke Junk",
+   "speakerRole": "Analyst \u2014 Baird",
+   "text": "Good morning. Thanks for taking the question. I know we've covered a lot of ground, so maybe just one question from you, Farouq. I'd love to get your perspective on scaling the business in ITDS. In other words, driving operating leverage sayers, these AI programs come online, both in a bigger picture, multi-year sense, sort of the art of what could be possible there, as well as maybe more specifically in the near term, in terms of what's animating the gross margin upside, both on the 3Q print and kind of what you're implying in the 4Q guidance, which seems to be strong as well. Thank you.",
+   "startSeconds": 3115.27,
+   "endSeconds": 3144.49
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "Yeah, no, thank you for the question. It's, you know, it's an interesting time to see where we go. So maybe I'll answer it backwards. In terms of the future, right, I mean, I think it would be a great high-class problem if we continue to see the robustness and the growth and investment in the business and the future, and there's interesting technologies emerging. But also keeping in mind in the future, you know, hopefully we have M&A, right, that allows us to leverage some of that capacity. So the future, we'll see where it goes, but we kind of like where it's heading. Obviously, growth brings its own set of challenges, but we'll happily take that on. In terms of the business today, I think the team has done a very good job at leveraging really across the business, whether it be the R&D capabilities, commercial efforts, procurement efforts, moving production from one facility to the other facility, or in process of moving more from one place to the other. We have some specific customers that have big opinions about where they want things manufactured for various reasons, and we're happy to oblige. So one of our focus that we've spent on the last few years is can we do it quicker and faster, keeping in mind that in our business you can't just pick up a move, right? There's audits that have to happen, customer visits, customer sign-offs. So moving something in our world in general is not an easy, you know, few-quarter thing. It takes a while, but the question is how do we build some speed and dexterity into it, also with some proactive thinkingness. So we do have to get to that. We can move a little bit quicker, and we're seeing some of the benefits of that. So I think the team on the ITDS specifically, it's nice to see. Capacity, like I said earlier, is really not a bottleneck for us, so we're okay there. It's really the footprint adjustments, and we'll see where that goes, right, because I think the geopolitical landscape seems to be changing by the minute, and what's maybe good today on this call will give you a different impression on it. And on the February call, so we need to just make sure we're ready for a range of outcomes and scenarios and that we can move quicker. That's going to relieve our focus areas. Well, thank you.",
+   "startSeconds": 3145.53,
+   "endSeconds": 3283.27
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our last question is from Asiya Merchant with Citigroup. Please proceed with your question.",
+   "startSeconds": 3288.46,
+   "endSeconds": 3294.3
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Asiya Merchant",
+   "speakerRole": "Analyst \u2014 Citigroup",
+   "text": "Hey, great. Thanks for squeezing me in here. And actually, my question was kind of related to the last one that was just asked, you know, CapEx here, still a small percentage of your revenues, and I get it, like you guys are investing here for the solid demand. But anything, you know, as you think about the demand that you're shaping out for 27 and beyond, how we should be thinking about CapEx intensity. And often investors will always ask about, you know, how flexible that capacity is, in the sense that could you divert some of that to Let's see, other programs that perhaps could not be, that perhaps are not as impacted if there is any kind of economic downturn here. Thank you.",
+   "startSeconds": 3295.14,
+   "endSeconds": 3339.5
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "Yeah, no, I appreciate that. It's an interesting question, right? But if we look at our manufacturing footprint today, right, so putting M&A aside, or I don't know, we have so much growth, we need a new factory, right, putting that aside, but we look at our footprint today, capacity is not an issue. And the capex, and I think this is one of the unique and strengths of Bel Fuse, is we're generally a low-volume, medium-volume, high-mix, medium-mix business. And a lot of our business doesn't necessarily lend itself for over-automation where you hit a button, it comes out on the other end, right? So we want to work with our customers on designing, on modifying, on customizing, really trying to drive complexity. We definitely have some commodity stuff, right, for sure, because we think maybe about some of the Fuse business. But generally, most of our business is kind of what's called in the modified standard or customized type approach. So because of that, you will hit a limitation, and you will not give the ROI on a certain level of automations. And I think our team, I would suggest, is probably one of the best at trying to find automation for the environments that we operate in. And this is really kind of true, especially on the power side of the business. So given the nature of our business, I think that's a fair comment there. If you look at our CapEx, maybe there's a percentage of revenue, and I can see where there's just that question, but our revenue is also different, and therefore, I think, not sure that's a very valid metric. I will tell you, we don't have a problem spending on CapEx, especially as we're seeing growth coming in, and where there's opportunity, we'll do it. We just are not going to artificially do it for the sake of automation, and also, customers are a key part of that, right? So as we think about what the customers need and do they want that or not want that, and I think just as a reminder for everybody, when we look at our power business, as an example, right, across the portfolio, which is over 50% of the business today, the materials are the biggest cost in that bill of materials, right? So the thing about overhead and labor, it's really the procurement is the key. So today we like our capex. Sure, there's always things you can spend money on, but we're not holding back money on investment, that's for sure. The other thing, keeping in mind kind of to what I just said earlier, which is what you're talking about, is resource allocation. I think our factories are generally designated to make something. So our power factories largely are making power components. Connector factories are making connectors, right? Right? Or magnetic factories are making the magnetics. So, when we think about factory resource allocation, we're thinking within that factory, where do we spend our time and energy? So, it's not, you know, let's move power from one facility to the other, right? It's a very different product set and complicated one. So, we think about efficiency, productivity, quality over automation, right? That's what we're selling. So I think we're at a good level in terms of CapEx, and I think we've stepped it up in the last few years for sure.",
+   "startSeconds": 3340.7,
+   "endSeconds": 3528.36
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Great. Thank you.",
+   "startSeconds": 3530.66,
+   "endSeconds": 3531.32
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "We have reached the end of the question and answer session. I would like to turn the floor back over to Farouq Tuweiq for closing comments.",
+   "startSeconds": 3531.52,
+   "endSeconds": 3547.95
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Farouq Tuweiq",
+   "speakerRole": "CEO",
+   "text": "Again, thank you, Rupert, for joining our call. We're very excited to have delivered these results to our shareholders, excited about the fourth quarter. So thank you again for joining our call, and we'll look to speak to you in the next quarter. Thanks, everyone.",
+   "startSeconds": 3549.96,
+   "endSeconds": 3563.98
+  }
+ ],
+ "corrections": []
+}

@@ -1,0 +1,417 @@
+{
+ "eventId": "332ffaf0-4281-41ab-b169-fcd39adced04",
+ "ticker": "AVGO",
+ "eventTitle": "Broadcom Inc. Q4 FY2026 Earnings Call",
+ "callDate": "2026-12-09T22:00:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 4,
+ "turnCount": 50,
+ "totalTurnCount": 50,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Broadcom, Inc., 4th Quarter and Fiscal Year 2026 Financial Results Conference Call. At this time, for opening remarks and introductions, I would like to turn the call over to GU, Head of Investor Relations of Broadcom, Inc. Please go ahead.",
+   "startSeconds": 2.3899999999999864,
+   "endSeconds": 18.110000000000014
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Gu",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, Operator, and good afternoon, everyone. Joining me on today's call are Hawk 10, President and CEO. Amie Thuener, Chief Financial Officer, Charlie Kawwas, President Semiconductor Solutions Group, and Ram Balaga, President Infrastructure Software Group. Broadcom distributed a press release and financial tables after the close of the U.S. trading session, describing our financial performance for the fourth quarter and fiscal year 2026. If you did not receive a copy, you may obtain the information from the Investor Section of Broadcom's website at Broadcom.com. This conference call is being webcast live, and an audio replay of the call can be accessed for one year through the Investor Section of Broadcom's website. During the prepared comments, Hawk and Amy will be providing details of our fourth quarter and fiscal year 2026 results. Guidance for our first quarter of fiscal year 2027, as well as commentary regarding the business environment. We'll take questions after the end of our prepared comments. Please refer to our press release today and our recent filings with the SEC for information on risk factors that could cause our actual results to differ materially from the forward-looking statements made on this call. In addition to U.S. GAAP reporting, Broadcom reports certain financial measures on a non-GAAP basis. A reconciliation between GAAP and non-GAAP measures, to the extent possible, is included in the tables attached to today's press release. Comments made during today's call will primarily refer to our non-GAAP financial results. I'll now turn the call over to Hawk.",
+   "startSeconds": 19.20999999999998,
+   "endSeconds": 129.98000000000002
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Hock Tan",
+   "speakerRole": "CEO",
+   "text": "Thank you, G. And thank you, everyone, for joining us today. Well, we delivered our fourth quarter 2026 results with record revenue, operating income, and earnings per share. Driving all this was AI semiconductor revenue, which grew 245% year on year. And software revenue, which was up 28% year-on-year. This brought our consolidated revenue to $35.4 billion, up 97% year-on-year, and above our guidance of $34.8 billion. Q4 operating income grew 98% year-on-year. And earnings per share increased 100% year-on-year, reflecting discipline spending and great operating leverage. Let me give you more color. During Q4, semiconductor revenue reached $26.5 billion, up 140% year-on-year. And growth was driven by AI, which was up 245% year-on-year to $22.3 billion. Simply put, the fundamentals of our AI business continue to be very strong. XPU demand has been accelerating, which also drives the growth of our AI networking solutions. In Q4, in fact, XPU revenue grew 270% year over year and represented approximately 75% of our AI revenue. The results we are delivering today reflect the execution of the focus strategy in AI we put in place several years ago. I outlined this strategy to you all in December 2024, when I talked about Broadcom's approach to custom AI accelerators, or SPUs. At that time, I shared that frontier model builders would want to control their own compute destiny, and each had begun. Their respective journey to develop their own XPUs. For each of them, this is a multi-year journey of transitioning their workloads from merchant GPUs to XPUs, with a new generation of XPUs each year. Today, there are just five Frontier Model Builders. We've top-tier, state-of-the-art LLMs. They're all in the United States. They drive more than 80% of AI workloads, and we, Broadcom, are engaged with all five of them. Let me walk you through how this multi-year journey to achieve high-volume production of XPUs across our multiple customers. has played out for us. In 2024, we were shipping one XPU at high volume production for one Frontier Model customer. In 2025, we were shipping two XPUs at high volume production for two customers. And in 2026, this fiscal year, we shipped three XPUs in high-volume production for three customers. So from fiscal 2024 to 26, our XPU revenue grew five times. And looking ahead, in 2027, fiscal 27, we expect to be shipping four different XPUs in high-volume production to four of our Frontier model customers, and for 28, we are very well positioned. To scale high-volume production of at least five next-generation XPUs to four customers. And we are working with all five of these frontier model builders on their XPU roadmap for deployment in 29 and beyond. To state the very obvious, Among our five Frontier Model customers, XPUs are rapidly gaining share from merchant GPUs. With each successive generation, even as volume scales, the complexity of each XPU increases significantly, leading to higher ASPs. And for us, an accelerating revenue trajectory. As our customers progress to each new generation of frontier models, they do require more training and much more inference. And to address this, connectivity across this experience requires increased ratings and bandwidth, which will drive innovation as it has and tremendous opportunities in networking. We have, as you know, established Ethernet as the de facto standard for AI compute clusters, starting with scale across, which is data center to data center, scale out, which is rack to rack, and now scale up within each rack. As you know, we are the technology and market leader. In all these three domains. Today, Tomahawk 6 industry's first 100 terabit switch remains the only switch in its class, shipping in volume and deployed in large-scale data centers. In 2027, we're extending our technology leadership with Tomahawk 7, our next generation 200 terabit switch. For both XP use and networking, demand for AI compute among our Frontier Model customers continues to exceed our ability to supply, and to ensure our supply continues to be allocated effectively, we have tight collaboration with our customers and continually perform due diligence to assure readiness of the multiple LPS, as we call land power shell sites. For fiscal 27, full year, the LPS bills are all well underway and will be ready to support our outlook. For 2028, there are more than enough LPS sites To support the robust growth in XPU and networking demand from our customers. So to sum it up in numbers, in Q1 2027, we expect our AI revenue to be $26 billion, up 209% year-on-year. And for full fiscal year 2027, we are raising our AI Revenue Guidance to $125 billion, up from our prior guidance of $115 billion. In 2028, we expect this strong momentum to continue. In line with what we had provided. Now, turning to non-AI semiconductors, Q4 revenue of $4.3 billion was up 3% sequentially. By end markets, server storage and enterprise networking were up year-on-year, offset by a decline in wireless and broadband. And in Q1, we forecast non-AI semiconductor revenue to be flat year-on-year at $4.1 billion. So, for total semiconductor revenue in Q1, we forecast revenue of $30.1 billion, up 140% year-on-year. Let me now talk about infrastructure software. Q4 revenue of $8.9 billion was up 28% year-on-year. Above our guidance of $8.7 billion. ARR, otherwise known as annualized recurring revenue in Q4, continue to grow double-digit percent year-on-year. Our software portfolio, I should add, is well-positioned for AI adoption in enterprises. VMware Cloud Foundation provides a software fabric for distributed private AI, bringing AI to enterprise data in existing data centers without a major infrastructure overhaul. By integrating AI workloads over virtualized compute storage and networking, we enable customers to start small. And scale one GPU at a server at a time. Now, in addition, our approach to security spans the infrastructure, the software supply chain, and the applications themselves. We integrate AI thread blocking into our software stack. To protect the hypervisor, the workloads, and APIs. For Q1, we forecast infrastructure software revenue to be $8.6 billion, up 27% year-on-year. So, to sum it up, for Q1-2027. We expect consolidated revenue to grow to $38.7 billion, up 100% year-on-year. We expect consolidated operating margin to be 66% of revenue. And with that, let me turn the call over to Amy, who will give you more details on Q4 and recap our fiscal 2026.",
+   "startSeconds": 131.02999999999997,
+   "endSeconds": 898.9100000000001
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Amie Thuener",
+   "speakerRole": "CFO",
+   "text": "Thank you, Hawk. Let me now provide additional detail on our Q4 and fiscal year 2026 financial performance. Consolidated revenue was a record $35.4 billion for the quarter, up 97% year-on-year. And gross margin was 73% of revenue in the quarter, in line with our guidance. Q4 operating income was a record $23.6 billion, up 98% from a year ago. And even with the year-on-year decline in gross margin due to the higher mix of AI semiconductor revenue, operating margin increased 20 basis points year-on-year to 66.4%, demonstrating leverage from strong revenue growth and cost discipline. Aligned with this, Q4 non-GAAP EPS of $3.91 was up 100% year-on-year. Now a review of the P&L for our two segments, starting with semiconductors. Revenue for our semiconductor solution segment was $26.5 billion, up 140% year-on-year, and represented 75% of total revenue. AI Semiconductor Revenue of $22.3 billion represented 63% of total revenue. Gross margin for our Semiconductor Solutions segment was approximately 65%. Operating expense grew 13% year-on-year to $1.2 billion, reflecting our investment in R&D. Operating margin of 61% was up 210 basis points year-on-year as revenue growth significantly outpaced growth in operating expenses. Now moving on to infrastructure software. Revenue of $8.9 billion was up 28% year-on-year and represented 25% of total revenue. Gross margin for infrastructure software was 94%. And software operating margin was 83% of revenue. Moving on to the balance sheet. We ended the fourth quarter with $28.6 billion of cash, compared to $24 billion in the prior quarter, representing a $4.6 billion increase sequentially. And we ended Q4 with inventory of $5.7 billion. Up $1.2 billion sequentially, supporting strong AI semiconductor demand. Days of inventory in the fourth quarter were 57 days, down from 59 days in the prior quarter. Now moving on to cash flow. Free cash flows in the quarter was $13.3 billion and represented 38% of revenue. We spent $945 million on capital expenditures. And in Q4, we repaid $2.3 billion of debt that matured during the quarter. The weighted average coupon rate and years to maturity of our remaining principal fixed-rate debt of $58.8 billion is 4% and 7.3 years, respectively. In Q4, we paid stockholders $3.1 billion in cash dividends. Based on a quarterly common stock cash dividend of $0.65 per share. And during the quarter, we spent $1.8 billion to repurchase 5.8 million shares. Now, let me recap our financial performance for the full fiscal year, 2026. Consolidated revenue hit a record $106.5 billion, with growth accelerating to 67% year-on-year. Semiconductor revenue was $75 billion, up 103% year-over-year, driven by AI growth of 188% to $58 billion. Infrastructure software revenue was approximately $32 billion, up 17% year-on-year. Fiscal Year 2026 Non-GAAP Operating Income was $71.4 billion. And represented 67% of revenue. Non-GAAP EPS of $11.72 grew 72% year-on-year, well above revenue growth of 67%, demonstrating our tremendous operating leverage. Free cash flow grew 68% year-on-year to $45.3 billion. For fiscal year 2026, we returned $22.7 billion of cash to shareholders in the form of $12.4 billion of dividends and $10.3 billion in share repurchases. During the year, we paid down $8.3 billion in debt. Now, given we're at the end of the fiscal year 2026, let me provide more detail about Broadcom's approach to capital allocation and our investments. With the incredible growth in our AI semiconductor revenue, we expect our free cash flow to continue to increase materially, building a significant cash position. In order to secure supply, including wafers and memory needed to support the growth in our semiconductor business in 2027 and 28, we expect to make supply prepayments. These cash outflows will be largely offset by the deposits we're receiving from our customers. As discussed in prior quarters, we have, in a focused and prudent manner, extended vendor financing to two customers in the form of residual value guarantees, as well as limited direct loans and leasing arrangements. Now, regarding residual value guarantees, let me be clear that Broadcom is neither a lender nor a borrower in these transactions. Our exposure is purely contingent, and there are multiple layers of protection ahead of when the residual value support could be triggered. These include our customers' financial standing and the value of the underlying assets given fungibility of the technology. We believe that the residual value support agreement would be triggered only in unlikely circumstances, with the expected requirement for Broadcom to step in being de minimis. To date, we have signed two agreements with residual value guarantees. These guarantees take effect as compute capacity is deployed and decline over the underlying five-year lease term. As new guarantees are added, existing guarantees are already declining. Our exposure was $1.5 billion at November 1, 2026, and is expected to be approximately $50 billion at the end of fiscal 2027. All of these dynamics result in the need to look holistically at our capital allocation and plan for the next several years, including dividends, share repurchases, and debt paydown as it comes due in 28, 29, and beyond. Our plan provides Broadcom flexibility to maintain higher cash and investment balances, provide disciplined and selective vendor financing, and return more of our cash to shareholders through buybacks. We remain committed to return capital to our shareholders through both dividends and stock repurchases. Today, we are announcing an increase in our quarterly common stock cash dividend to 72% per share, an increase of 11% from the prior quarter. We intend to maintain this target quarterly dividend throughout Fiscal 27, subject to quarterly board approval. This implies our fiscal 2027 annual common stock dividend to be a record $2.88 per share. This represents the 16th consecutive increase in annual dividends since we initiated dividends in fiscal 2011. The Board also authorized up to $20 billion in share repurchases through the end of 27. With the expected dividends of approximately $14 billion, we are positioned to return approximately $34 billion to shareholders in 2027. Now, moving on to guidance. Our guidance for Q1 is for consolidated revenue of $38.7 billion, up 100% year-on-year. We forecast semiconductor revenue of approximately $30.1 billion, up 140% year-on-year. Within this, we expect Q1 AI semiconductor revenue of $26 billion, up 209% year-on-year. We expect Q1 infrastructure software revenue of approximately $8.6 billion, up 27% year-on-year. Now moving on to margins. As the proportion of AI revenue continues to grow, we expect our Q1 consolidated gross margin to be approximately 71%. As we've discussed previously, this reflects the increasing mix of XTUs with their increasing memory content. Even with the impact of revenue mix on gross We expect Q1 operating margin to be approximately 66%. Both flat from a year ago and sequentially as our strong revenue growth and disciplined spending continue to drive operating leverage. We expect the non-GAAP tax rate for both Q1 And fiscal year 2027 to remain at 16% consistent with last year. We expect the Q1 non-GAAP diluted share count to be approximately 4.93 billion shares, excluding the impact of potential share repurchases. In Q1, we expect capital expenditures of 1.4 billion as we invest in capacity for semiconductors. That includes my prepared remarks. Operator, please open up the call for questions.",
+   "startSeconds": 900.1500000000001,
+   "endSeconds": 1550.72
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. As a reminder, to ask a question, you will need to press star 11 on your telephone. To withdraw your question, press star 11 again. Due to time restraints, we ask that you please limit yourself to one question. Please stand by while we compile the Q&A roster. And our first question will come from the line of Blayne Curtis with Jefferies. Your line is open.",
+   "startSeconds": 1551.34,
+   "endSeconds": 1575.5
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Blayne Curtis",
+   "speakerRole": "Analyst \u2014 Jefferies",
+   "text": "Hey, guys. Thanks for letting me ask the question and great results. I want to ask Hawk, just I don't want to be done. You said five X views over four Frontier customers. I just want to make sure you're implying that all four will be doing their own chip versus buying someone else's chip. And then maybe you just talk about that multi-generational journey. You have now a few customers doing their own ASICs. Can you just talk about how you see that folding in next year?",
+   "startSeconds": 1576.66,
+   "endSeconds": 1598.36
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Hock Tan",
+   "speakerRole": "CEO",
+   "text": "Great. Thank you, Blaine. And that's a very good question. Give me an opportunity to expand a little more my remarks. Yes, we've always said if you have a frontier model that's state-of-the-art, the only way to continue to preserve that position and keep progressing or improving those frontier models is that if you're a model builder, You eventually, sooner or later, want to have your own AI compute accelerator. Other than just to control your destiny, you want to design and deploy those compute accelerators that are optimized to run those workloads, whether it's training or inference workloads. To be most effective, efficient for your model. And each model, and the model changes, as we all know, almost one every year. And they change fairly dramatically. I mean, we're talking about exponential improvement with each generation of Frontier models that each of our customers have. And we can improve the chips. Two, three times with each generation. So they need more clusters as well as better chips. And we started 24 with, as I said, with one production at high volume custom accelerator or XPU with one large customer. And progressively over the last... Three years, I might say, to today, we are positioned with four working XPUs used by four of our Frontier Model customers at high volume. And we didn't get there overnight. It took... Multiple, a few years, as I indicated, and with each addition of an XPU, comes a customer that's able to deploy at high volume. And that's pretty much what we're seeing. And that's not ending where we are, because we're seeing 27, as I mentioned, where we now have four working XPUs. To be deployed or already deployed among four customers, and we are working with all our frontier model customers to be able to scale even more XPUs with all of them, eventually all five of them by 28, 29 timeframe.",
+   "startSeconds": 1599.58,
+   "endSeconds": 1784.67
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. One moment for our next question. That will come from the line of Joseph Moore with Morgan Stanley. Your line is open.",
+   "startSeconds": 1789.08,
+   "endSeconds": 1797.6399999999999
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Joseph Moore",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Great. Thank you. I wonder if you could speak to your confidence in 2028. I think when we all look at, you know, we know there's a fair amount of strength, but there are political risks, there are financing risks, land power, shell risks. What gives you the confidence to continue to give us growth forecasts that far out? Why do you think it's so durable? Thank you.",
+   "startSeconds": 1799.1799999999998,
+   "endSeconds": 1819.6999999999998
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Hock Tan",
+   "speakerRole": "CEO",
+   "text": "Well, I think for 27, pretty much, as I said before, a lot of these sites, what you call LPS sites for data centers. Are pretty much, very much locked in. Some delays, but still not in a massive manner. And we do this very closely. We have a team of people who work very closely with each of our customers to know precisely where the progress of each site. Simply because supply wafers, memory, substrates. All been so tight and precious, we do not want to waste precious material. We track it, and we require our customers to tell us exactly where it is, and as you heard Amy say, we even require customers to make prepayments towards it. So we keep tracking, do our own due diligence. Independent of the customer on progress of each site, and that's, we're not talking about a few sites, to be honest. If we look at 28, we're talking about, my estimate is about 40 sites, 4-0 sites. To be deployed, and we look at all of them, and we don't expect all 40 sites to be deployed in 28. We judge it that a large, a majority, to be precise, maybe 60% is how we judge it to be deployed. So, When we give you our sense of demand and what we can deliver, we are doing it on a very, very thoughtful and careful basis.",
+   "startSeconds": 1819.7800000000002,
+   "endSeconds": 1940.1799999999998
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. One moment for our next question. And that will come from the line of Ben Reitzes with Mellius Research. Your line is open.",
+   "startSeconds": 1944.4699999999998,
+   "endSeconds": 1954.31
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Ben Reitzes",
+   "speakerRole": "Analyst \u2014 Melius Research",
+   "text": "Yeah, hey, thanks a lot. I appreciate it. Hawk, I wanted to talk about gross margin versus op margin. You go into 71% in the next quarter due to the AI mix, but you're able to keep op margin at 66%. Do you, you know, the trajectory should be that this mix gets worse and memory stays pretty tight. So, or worse meaning, you know, for the margin, not for the revenue. So, I was just wondering, do you see the 71% kind of, you know, trending down after the next quarter? And then, do you think you have the ability to keep the op margin at 66, even if margins go down a little more? Or are there other offsets that we're not thinking of that stabilize the margins, perhaps? Thank you.",
+   "startSeconds": 1955.79,
+   "endSeconds": 2009.62
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Hock Tan",
+   "speakerRole": "CEO",
+   "text": "Thank you. And, you know, if we do simple math... You're probably doing ratioing between more and more AI revenue, which, as you know, is just growing very strongly, compared to the other revenue that you're talking about, and that the architecture of some of these XPUs, particularly, puts in increasing amount of memory. Hold it. May turn to be the case, but you have to remember that this is a dynamic situation. Okay, as I said before, each give you a sense as an example. The chip we are developing for deployment next year, say late next year from a year from now from where we are, will be a chip that will be Substantially more complex, give you a sense. We have to, as I indicated, to increase performance functionality of each of these chips. Yes, we are starting, we have been putting multiple silicon dies into one package, and we call it an XPU chip. Very different, non-dissimilar from GPU to HEP, except that when we do XPU, we may get carried away in the sense that we have customers who think through how their workloads run from pre-fill, decoding, reasoning, and on. They are trying to create optimized for their frontier models for their workloads. You know what it's creating? It's creating customization. It's creating a lot of value. The value of the chips we are creating is increasing fairly dramatically. As I indicated in my prepared amount, the ASP is growing up, and it is offsetting the fact that it's not as that a commoditized memory just sticks on the chip. The call chip, the packaging is very customized, has a lot of increasing value added and that we deliver to the customer. So from that viewpoint, don't assume the gross margin will be static. It won't be. To answer your question more directly, that's the guidance I'm giving you. But right now, Amy and I are only giving it to you, Q1, because it will change in subsequent quarters, in subsequent years, as a new generation of XPUs show up and the connectivity of those XPUs change. It's pretty dramatic. We're talking about key flops that goes from 10,000 to 20,000 to 30,000, all in the space of two years. You don't think we are the value and the airspace of the ship will change pretty dramatically? Believe me, it will.",
+   "startSeconds": 2010.3400000000001,
+   "endSeconds": 2197.7
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Ben Reitzes",
+   "speakerRole": "Analyst \u2014 Melius Research",
+   "text": "Okay. Got the point. Thanks, Hawk.",
+   "startSeconds": 2199.44,
+   "endSeconds": 2201.04
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. One moment for our next question. And that will come from the line of Harlan Sur with J.P. Morgan. Your line is open.",
+   "startSeconds": 2203.0,
+   "endSeconds": 2210.3
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Harlan Sur",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Good afternoon and congratulations on the strong results and execution. Hawk on networking. As you mentioned, you know, we continue to hear of the strong demand profile for your new Tomahawk 6102T family of products. I think it's the fastest ramp in the history. of the Tomahawk family. You also talked about using Tomahawk 6 and Tomahawk Ultra to enable Ethernet-based scale-up architectures as well. I think this is actually a significant content uplift per rack when you sell both your scale-out and new scale-up switching solutions. So, the question is, how many of your XPU accelerator programs are also adopting Broadcom Ethernet scale-up? How much of, and how much does this increase Broadcom's dollar per rack, dollar per rack opportunity for the team? And then just as sort of an update, like you taped out your two nanometer Tomahawk 7 next generation, 400 gig per lane product last quarter. Have you got there in Silicon back? What does the performance look like?",
+   "startSeconds": 2212.28,
+   "endSeconds": 2279.32
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Hock Tan",
+   "speakerRole": "CEO",
+   "text": "Okay. Wow. That's a lot of questions. Networking. I will try very hard to give you answers on each one. Maybe not in the order you ask, but we'll get it. Let's start with scaling out, which is where we're seeing a lot of networking revenue now, by the way, which is scaling out and scaling across. Scaling out is very much the tomahawk switches. And scaling across, which is data center to data center, as I indicated in my revamps, we're using this product we have called Jericho to cut it. These are most of all the switching routing revenues we are gaining in AI data centers now. And if you think that Tomahawk 6. At 100 terabit per second switch, it's ramping faster than you've ever seen. I can assure you Tomahawk 7, the next generation with launches late next year, will likely scale even faster, will surpass Tomahawk 6 because the demand for larger and larger clusters, particularly not just for training. For inference, it's just going up fairly exponentially as we see it. And that's pretty, for us, that's why we're pushing out. We've been pushed to come out with timeout 7 as quickly as we can. And we'll be the first one and probably the only one for the next couple of years in doing that. So that'll be great demand. And that scaling out, scaling across will match then. But what you say, the second part is the interesting part, which is what about scaling up within the RECs, within the data center, within the RECs, for computing functions. We just think, we think very little beginning, we're just at an early stage of that scaling up. And it's still very much in copper, but they increase. In connecting XPUs to XPUs, accelerator to accelerator, the rating, so to speak, is increasing so much that you need a switch. So, you're right. We will expect to see this new generation of Tomahawk. We have, we call it TU2, TU3, which is meant for scaling up because it has special features that regular Ethernet may lack, which is lossless and super low latency. We will start to see that deployed more and more in 2027. Now, we see the beginning of it. We'll see more of it as this product matures and it keeps going up. And the nice thing you said is it's not just another domain for using networking components that we have within AI data centers. It's just simply the methodology. When we do scale up, which is what we're doing now, we have one Tomahawk 6 switch to support 15 to 20. GPU or XPUs. When you go scaling up within the rack for every Tomahawk, TU, whatever we call it, TU2 or 3, you'll be supporting 5 to 10 XPUs. So with that kind of ratio, yeah, scale up will be a phenomenon for further growth. But no, you're not going to see that yet coming in until my sense. Middle October, second half of 27, but definitely in 28.",
+   "startSeconds": 2280.0,
+   "endSeconds": 2519.53
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Harlan Sur",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Thank you, Halk.",
+   "startSeconds": 2521.21,
+   "endSeconds": 2522.15
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. One moment for our next question. And that will come from the line of Vivek Arya with Bank of America. Your line is open.",
+   "startSeconds": 2523.51,
+   "endSeconds": 2531.45
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Vivek Arya",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Thanks for taking my question. Hawk, I just wanted to clarify if you're still comfortable with the $230 billion in fiscal 28 AI sales and the $30 in earnings, any change to that? And then my question, Hawk, is that for the next few years, you will have growing exposure to the two frontier model labs. How sensitive do you think is their CapEx commitment, you know, based on their token pricing and their ARR metrics, which are very volatile? So let's say for whatever reason, if their token pricing or ARR slow down or if they have to give up share-to-open-way models, how do you think they will deal with the build-out of their infrastructure and, right, how much of that is kind of factored into your plans or just your visibility around it?",
+   "startSeconds": 2532.92,
+   "endSeconds": 2578.78
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Hock Tan",
+   "speakerRole": "CEO",
+   "text": "Thank you. Okay. Well, to start with, I should end. I'll answer your question in reverse. How's that sound? Okay. To start with, I mean, we have only two customers that, as Amy very correctly put out, that we have been thoughtful, careful, and prudent before we step up to backstop partially through RVS their compute demand. That they need. That they need. And that's because they're relatively still early stage. The fact that one of them, Anthropic, is now IPO. I can assure you, and will help even more as we fully expect them to grow, which you've seen grow very fast and very substantially. We expect them to be independent of the crutches we are providing as they grow bigger and bigger. And that's how we would approach it. We'll be very thoughtful about what it is, because the rest of our customers... Given how much capacity in supply we have, are people who are also investing a lot in AI data centers, and we would obviously love to support the rest of customers who are paying for themselves. So that's an element. And then your final question is, what do you think about really open source versus closed source models? And I put it in a nutshell, in a simple question. If you are a company, even any size company, and you want to hire someone to be, say, your head of operations, you look for the best person. You don't hire someone not as good just because that someone is willing to take a pay cut of 20% to you. So that's my answer as far as The best state-of-the-art closed source versus a lot of distilled open source models. That's it. As far as our 2028 numbers, the momentum is strong, as I said.",
+   "startSeconds": 2578.9,
+   "endSeconds": 2729.12
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. One moment for our next question. And that will come from the line of Stacy Rasgon with Bernstein. Your line is open.",
+   "startSeconds": 2736.34,
+   "endSeconds": 2744.04
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Stacy Rasgon",
+   "speakerRole": "Analyst \u2014 Bernstein",
+   "text": "Hi, guys. Thanks for taking my questions. Amy and Hawk, I understand the gross margin drivers here, and actually, if I look at this... I think since the peak, I think your gross margins peaked in Q2 25, they were like 79, so you're down almost like 700 basis points then. Your operating margins are actually like flat to maybe even, they're even up like 100 bps since it even has gross margins and fall down. And I know you're kind of biting them flat, it's not 66, but as gross margins continue to come down due to mix, and I understand, are you still thinking about... Holding operating margins or even growing them in this range as the revenue grows. And I mean, I know to that, you know, like the implied optics guidance, for example, in the Q1 seems to be down about 10% sequentially, I guess, to keep the margins there. But how are we supposed to think about operating margins from here as the gross margins come down, particularly given the trend that we've seen over the last couple of years as you very well offset that gross margin compression?",
+   "startSeconds": 2745.86,
+   "endSeconds": 2806.11
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Hock Tan",
+   "speakerRole": "CEO",
+   "text": "I answered an earlier question on that earlier. I don't mean to interrupt, but Amy is welcome to answer that too. But I put in broader perspective from a businessman. We are a dynamic business organization. Nothing is static here, except maybe the math. And what I'm trying to tell you is every new generation of XPUs. Dramatically, for want of a better word, two, three acts more high performing than the preceding generation. It requires a heck of a lot more technology. We do not deliver our technology for free. Keep that in mind. And secondly, networking and other parts, all the components of networking, you understand, right? We not only are The number one player in switching the Tomahawks in scaling up, scaling out, and Jericho in scaling across. We are also probably the number one or one of the leaders in providing the interconnects, the connectivity, the active connectivity solutions to transfer data at... Very, very high bandwidth at very, very high and long distances within racks, racks to racks, data center to data center. That content will also increase. So there are a lot of moving parts, not least of which is the value that we keep delivering that is scaling up dramatically. So if you ask for a trajectory. I think at this stage, not a good time. Amy, I'd like you to take a moment.",
+   "startSeconds": 2807.67,
+   "endSeconds": 2922.13
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Amie Thuener",
+   "speakerRole": "CFO",
+   "text": "I think the only other thing I would add is that this company has historically done a tremendous job of getting operating leverage and scaling with OPEX remaining fairly stable. And, you know, we have continued to do that over the last year, and we plan to continue to do it going forward.",
+   "startSeconds": 2922.19,
+   "endSeconds": 2938.53
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Stacy Rasgon",
+   "speakerRole": "Analyst \u2014 Bernstein",
+   "text": "I mean, that is my question. I understand the gross margin trends. Like, that's fine. But my question is the operating leverage and the operating margin as those gross margins come down to the mix. It sounds like you still feel pretty good about operating margin trends.",
+   "startSeconds": 2939.52,
+   "endSeconds": 2951.28
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Hock Tan",
+   "speakerRole": "CEO",
+   "text": "We feel good about maintaining operating margin.",
+   "startSeconds": 2951.46,
+   "endSeconds": 2954.86
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Stacy Rasgon",
+   "speakerRole": "Analyst \u2014 Bernstein",
+   "text": "Got it. That's helpful. Thank you so much, guys.",
+   "startSeconds": 2956.52,
+   "endSeconds": 2959.0
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. One moment for our next question. And that will come from the line of Karl Ackerman with BNP Paribas. Your line is open.",
+   "startSeconds": 2960.42,
+   "endSeconds": 2969.3
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Karl Ackerman",
+   "speakerRole": "Analyst \u2014 BNP Paribas",
+   "text": "Yes, thank you. Amir Hawk, is your fiscal 28 revenue outlook fully supported by projects already financed with approved permitting? And if not, does Broadcom intend to increase direct financing support? I guess is the delta to achieve 100% of the 40 sites being stood up financing-driven? And as you address that, could you discuss whether you have the ability to secure additional capacity for substrates and wafers to support potential upside to your growth forecast? Thank you.",
+   "startSeconds": 2970.56,
+   "endSeconds": 3001.77
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Hock Tan",
+   "speakerRole": "CEO",
+   "text": "You know, all of the foregoing, I know, keep in mind. We provide financing in a very careful, judicious manner. So this will change. And sites, I throw out, yeah, these are rail sites that we are tracking because we have commitments from customers and we have mutual two-way commitments where we have to supply, and we want to make sure those... Products we do get started and go to places where someone is actually going to run it. So all of the foregoing, and we come to a point where there's a judgment in where we think we are, and we feel very, very comfortable with where these things are headed, both from a combination of supply chain from our side. Combination of the customers we have who are deploying those chips we are creating for them, and their ability to deploy based on LPS, as you call it, or status center sites, which are in various stages of development, construction, and readiness, as I took you guys through. And based on that, we make a judgment, a haircut, call it, to bring down to a level that we feel is more realistic and achievable.",
+   "startSeconds": 3003.15,
+   "endSeconds": 3084.41
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Karl Ackerman",
+   "speakerRole": "Analyst \u2014 BNP Paribas",
+   "text": "Very clear. Thank you.",
+   "startSeconds": 3086.39,
+   "endSeconds": 3087.49
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. And our next question will come from the line of Joshua Buchalter with T.D. Cowan. Your line is open.",
+   "startSeconds": 3088.77,
+   "endSeconds": 3096.01
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Joshua Buchalter",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Hey, guys. Thank you for taking my question, and congrats on the results. I apologize for a bit of a nitpicky question, but I might try again with Viveks. I think in your prepared remark, you mentioned you're confident in your momentum heading into 2028 that you outlined on the prior earnings call. Was that meant to reiterate the $230 billion and the gigawatt numbers that you outlined on that last call, or have those forecasts moved up and you're doubling off this higher base? Thank you.",
+   "startSeconds": 3097.3,
+   "endSeconds": 3124.46
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Hock Tan",
+   "speakerRole": "CEO",
+   "text": "I'm not answering that question. I said what I said in many ways. How many ways do you want me to say it? You're really nitpicking. Thank you.",
+   "startSeconds": 3125.91,
+   "endSeconds": 3134.35
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Joshua Buchalter",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Can't urge to try. Thank you, Hawk.",
+   "startSeconds": 3136.31,
+   "endSeconds": 3137.71
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Hock Tan",
+   "speakerRole": "CEO",
+   "text": "Thank you for trying.",
+   "startSeconds": 3138.11,
+   "endSeconds": 3139.07
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. And our next question, that will come from the line of Will Stein with Truist Securities. Your line is open.",
+   "startSeconds": 3139.99,
+   "endSeconds": 3146.23
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Will Stein",
+   "speakerRole": "Analyst \u2014 Truist Securities",
+   "text": "Great. Thanks so much. Amy, I think you gave us somewhat of a proactive answer on this, But it appears that the The method of calculating and assigning a dividend or payout ratio seems to have changed. I know in the past, the company has talked about 50% of trailing free cash flow. And while it's a nice increase you're announcing today, it is much lower than the growth in cash flow. So can you talk about what led to that decision and what we should expect going forward for how the dividend is set? Thank you.",
+   "startSeconds": 3147.99,
+   "endSeconds": 3183.78
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Amie Thuener",
+   "speakerRole": "CFO",
+   "text": "I think we set the dividend annually, and this year, you know, we looked at the tremendous growth that we have and worked with the board to set a, you know, a solid increase, I think, year on year, reflecting our momentum, and determined that the best way to return the rest of the capital to our shareholders was through share buybacks, which is what you're seeing reflected in the $20 billion authorization for share buybacks.",
+   "startSeconds": 3185.11,
+   "endSeconds": 3211.63
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Hock Tan",
+   "speakerRole": "CEO",
+   "text": "That's it. I mean, we determined that it's not just dividends as the only way we return capital to shareholders, and you guys deserve to get to basically benefit from the improvement in our financial position and our cash flow. So we really increase our return to shareholders, you're right, maybe not 100%, but over 50%.",
+   "startSeconds": 3213.46,
+   "endSeconds": 3238.56
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Thank you. And our next question will come from the line of Harsh Kumar with BMO. Your line is open.",
+   "startSeconds": 3242.2,
+   "endSeconds": 3249.92
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Harsh Kumar",
+   "speakerRole": "Analyst \u2014 BMO",
+   "text": "Yeah. Hey, guys. First of all, congratulations on very good numbers and guiding up, and thanks for all the color on LPS 27 and 28 color. Hawk, I know that you said earlier in your commentary that model builders need to have their own XPUs, and we take it for granted, but I wanted to see if you could explain to us why that is. Why do they have to have their own XPUs? Is it just the number of tokens, the amount of tokens that is generated, that the economics work better? And then if I can ask a second-part question, XPUs drive networking for you and vice versa. But does your software business also benefit when somebody adopts your XP? In other words, at a company-to-company relationship. So I was curious, out of the four or five top customers, how many of those are VMware users?",
+   "startSeconds": 3250.46,
+   "endSeconds": 3298.12
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Hock Tan",
+   "speakerRole": "CEO",
+   "text": "Okay, that's a very good question. Answer that last part on enterprises deploying AI on-prem within it. You know, as you know, most enterprises, if you don't, forgive me for answering the last question first, because rarely do I get that question. I'm all excited, by the way. We are seeing a lot of large enterprises very seriously trying to run. Frontier models, basically trying to run their AI workloads on-prem. Most of us, as you know, run our enterprises now, including Broadcom, run our AI workloads, SaaS, in the cloud. Even if it's first-party delivery from Anthropic or OpenAI, ChatGPT, they run data centers and they manage it and they deliver it through APIs, agents now, and we bring it into the company through a harness and run it. So now, the bottom line to it is we're seeing a lot of our larger customers trying to run it. On-prem, and what VMware, which provides the virtualization of your data center does, it does this very well for these companies. Because you may be aware, VMware hypervisor will virtualize not just CPUs for traditional enterprise workloads, it will also virtualize GPUs. And it's the same software stack that cut seamlessly across the entire data center. So when you have workloads that run, and it has a scheduler that deploys traditional enterprise workloads to CPUs, or if it's AI workloads, modern workloads and containers, deploy to GPUs to run it all on that software virtual hypervisor. And that will be one of the best ways for enterprises who want to run AI on-prem to deploy VMware. Now, this is still early stage. Companies are still trying to figure out how best to do it. SAS, running AI on SAS is still very much out there, but will keep you informed as time progresses. Ram, anything you want to add? Nothing more to I-Doc. We covered it. But we got that. So that's my question. I'm so busy talking and replying today, I forgot. What's your first question?",
+   "startSeconds": 3299.9,
+   "endSeconds": 3474.49
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Harsh Kumar",
+   "speakerRole": "Analyst \u2014 BMO",
+   "text": "Why did the Frontier guys have to have their own experience?",
+   "startSeconds": 3476.15,
+   "endSeconds": 3480.31
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Hock Tan",
+   "speakerRole": "CEO",
+   "text": "Yeah, multiple reasons. I can give you plenty of examples. Each of the model builders, frankly, are very great scientists. Mathematicians writing very great algorithms on whiteboards in order to basically train models, among other things. Most important thing is training. And of course, when you want to distribute it out as products through an inference. But there are more than one ways to train, depending on what kind of models you are driving. You're driving for code assistance. As some model builders do, you tune, you basically pivot your model towards coding, very good coding. You do it for engineering sciences, it's another way. And so workloads coming from these model builders are different. You can use one-size-fits-all, which is what a GPU does, or... You can create customized hardware that will be able to run these workloads much more efficiently. One extreme example we're all very familiar with is when we decide to train models in an abbreviated manner on specialized areas of intelligence or knowledge through mid-share of expert models, training methods. What that means in training is you put in a lot of matrix multiplication, a lot of multipliers, which is translated on the chip hardware by putting in sheer physical multipliers in the transistors to do this grinding of a lot of data. If you do make sure of experts, a lot of these matrix multipliers will have zeros. Why do you bother to multiply zeros? But you take the time, but it takes energy. It takes time to do it. So what you do is you design the chip to have what we hear called sparse cores. They're not multiplayer cores. Sparse cores are communication shortcuts. When it's a zero, you bypass it. Now, when you do a general purpose GPU, you can't. You have to do it in software. Kernels. You create software kernels to bypass zeros. But you do, in hardware, you hard-code it in your transistor to bypass. So you can imagine how much time, power, and cost you would eliminate. Just an example. Think it through many times. SRAMs. For improving KV cache, you put in more, but you can't do one-size-fits-all in a GPU, how much XRAM you want to put in. It varies depending on the kind of model, how much KV cache you want to stick around. So XPUs or customization on hardware is almost like matching your models and the kind of workloads your models is driving in inference, not just training, to the hardware. And that's why it makes a lot of sense for state-of-the-art model builders to quickly realize they can do it more effectively, more efficiently by creating customization. Now, most of them are doing one per generation, not all, one XP per generation. I believe, my guess, my expectation that as they get more, as these model makers get more familiar, more comfortable on... Driving hardware in terms of on their XPU models to try to create down the stack to transistors that run each workload differently. They will start creating more than one XPU in each generation. Maybe one for training, one for inference, and even then for inference, it might be different. One for different from decoding to reasoning. All together. But we see that happening as we progress over the next few years. So, to me, the trend to XPU is actually going to accelerate and proliferate rather than stop.",
+   "startSeconds": 3481.19,
+   "endSeconds": 3763.5200000000004
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Harsh Kumar",
+   "speakerRole": "Analyst \u2014 BMO",
+   "text": "Fair enough, Park. Thank you so much. Thanks very much.",
+   "startSeconds": 3765.0,
+   "endSeconds": 3767.76
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Ladies and gentlemen, that is all the time we have for our question and answer session. I would now like to turn the call over to GU for any closing remarks.",
+   "startSeconds": 3769.1800000000003,
+   "endSeconds": 3777.2200000000003
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Gu",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, Cherie. This quarter, Broadcom will be presenting at the Barclays 24th Annual Global Technology Conference on Thursday, December 10th. Broadcom currently plans to report its earnings for the first quarter of fiscal year 2027 after the close of the U.S. trading session on Wednesday, March 3rd, 2027. A public webcast of Broadcom's earnings call will follow at 2 p.m. Pacific. That will conclude our earnings call today. Thank you all for joining, and Cherie, you may end the call.",
+   "startSeconds": 3777.8199999999997,
+   "endSeconds": 3810.09
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you for participating. This concludes today's program. You may now disconnect.",
+   "startSeconds": 3810.6499999999996,
+   "endSeconds": 3815.5699999999997
+  }
+ ],
+ "corrections": []
+}

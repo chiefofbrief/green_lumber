@@ -1,0 +1,561 @@
+{
+ "eventId": "70cd3f2a-883d-4d7e-a5fb-72c4d5f2112d",
+ "ticker": "KEYS",
+ "eventTitle": "Keysight Technologies, Inc. Q4 FY2026 Earnings Call",
+ "callDate": "2026-11-19T21:30:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 4,
+ "turnCount": 68,
+ "totalTurnCount": 68,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Good day, ladies and gentlemen, and welcome to Keysight Technologies Fiscal Fourth Quarter 2026 Earnings Conference Call. My name is Hillary, and I will be your lead operator today. If at any time during the conference you need to reach an operator, please press star zero to raise your hand. Please press star one. This call is being recorded today, Thursday, November 19th, 2026, at 1.30 Pacific Time. I would now like to hand the call over to Liz Morali, Vice President of Investor Relations. Please go ahead, Ms. Morali.",
+   "startSeconds": 2.37,
+   "endSeconds": 42.42
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Liz Morali",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Good afternoon, and thank you for joining us for Keysight's fourth quarter earnings conference call for fiscal year 2026. Joining me on today's call are Satish Dhanasekaran, President and CEO, Neil Dougherty, Executive Vice President and CFO, Kailash Narayanan, President of the Communication Solutions Group, Jason Kary, President of the Electronic Industrial Solutions Group, and Steve Yoon, Senior Vice President of Global Sales. Following the prepared remarks from Satish and Neil, we will conduct a question and answer session. The press release and information to supplement today's discussion can be found on our Investor Relations website, investor.keysite.com. During today's discussion, we will make forward-looking statements about the financial performance of the company. Actual results may differ materially from those mentioned in these forward-looking statements as a result of risks and uncertainties. Information about these risks and uncertainties can be found in our most recent Forms 10-K and 10-Q filings with the SEC. We do not intend to update any forward-looking statements. In addition, we will refer to non-GAAP financial measures and reference core growth, which excludes the impact of acquisitions or divestitures completed within the last 12 months and currency movements. The most directly comparable GAAP financial metrics and reconciliations can be found on our Investor Relations website, and all comparisons are on a year-over-year basis unless otherwise noted. I will now turn the call over to Satish.",
+   "startSeconds": 43.56,
+   "endSeconds": 143.65
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Satish Dhanasekaran",
+   "speakerRole": "CEO",
+   "text": "Thank you, Liz. Good afternoon, everyone, and thank you for joining us today. Fiscal 2026 was the strongest year in Keysight's history. We delivered a record fourth quarter, exceeding the high end of our guidance, with orders up 53% and revenue up 41%. For the full year, orders surpassed $8 billion and revenue exceeded $7 billion, with broad-based growth across all our end markets. Earnings per share grew 64% to $11.72, nearly twice our revenue growth. We enter fiscal 2027 with a record backlog and a robust pipeline of opportunities. These results validate our strategy, our operating model, and reaffirm our long-term track record of executing and delivering on our commitments. Businesses today are facing increasingly demanding engineering challenges as new technologies reshape industries and raise performance expectations. Our customers rely on Keysight as a trusted innovation partner. We uniquely provide design, emulation, and test solutions that enable engineers to advance new technologies from design and development through launch. And with the pace of innovation accelerating, our opportunity is only expanding. Keysight's disciplined early investments are enabling us to capture that opportunity and deliver first-to-market solutions. Over the past several years, we have invested in portfolio differentiation and long-term growth, made acquisitions that allow us to offer customers more complete solutions and strengthen our operations end-to-end. This year, we launched the largest refresh of our core high-performance measurement tools and deepened our collaborations with industry-leading companies on next-generation technologies. The strength of these customer relationships and the pipeline of new products will sustain our momentum for years to come. Customer demand continues to build, with fourth quarter orders setting a new record. As we shared earlier this year, we took a long-term view of supply and initiated strategic actions to scale our operations to meet increasing demand. These include broadening our supply base, Building longer-term partnerships and adding manufacturing capacity. As a result, we grew revenue sequentially every quarter, and we began the new year well-positioned for continued value creation. Now on to business segments. Communication solutions delivered a record year with full year orders up strong double digits. Fourth quarter orders grew for the 10th consecutive quarter to a new record and revenue grew 51%. In commercial communications, the rapid development of AI infrastructure technologies continue to drive our wireline business. Wireline delivered record orders again this quarter, with strong growth in both R&D and manufacturing for electrical and optical applications. Demand was broad-based across the ecosystem, including chip and silicon designers, interconnect and switch makers, transceiver and module manufacturers, and hyperscalers themselves. As I discussed last quarter, AI infrastructure is evolving into a broader, more heterogeneous environment. AI compute spans the wide range of performance and power points from the most advanced GPUs to purpose-built inference processors. Racks and clusters are designed in modular ways with components and interconnects from a diverse supply chain. More protocols are being adopted at every layer of the stack, and agentic and inference workloads are adding new requirements. That widens our opportunity across the full AI lifecycle from silicon design through system emulation into high-value manufacturing. Let me share a few examples from this quarter. First, chip and silicon designers used our high-speed digital and protocol solutions to validate next-generation switching and accelerator silicon, including the first PCIe 7.0 designs, so they can prove interoperability before tape out. Second, interconnect and switch makers used our analyzers and newly introduced backplane test solutions to characterize 1.6T copper and optical links, so they can ship with confidence in signal integrity and yield. Third, transceiver and module manufacturers scaled production of 800 gig and 1.6T modules on our digital communication analyzers, so they can ramp volume without sacrificing quality. And fourth, hyperscalers used our workload emulators to validate scale-up, scale-out, and scale-across fabrics before deployment. We also advanced our collaboration with industry leaders, including Cisco on scale-across networks, and Broadcom on industry's first multi-vendor Ethernet scale-up interoperability demonstration at OCP. Looking ahead, we continue to see four key pillars of opportunity over the long term, AI infrastructure scaling, speed transitions, optical and photonics technologies, and system level emulation. Today, the industry is in early innings of 1.6 T RAM with 3.2 T already in active R&D. Co-packaged and near-packaged optics add an incremental opportunity on top of those transitions with meaningful revenue already realized and significant growth opportunities ahead. And as the new AI architectures emerge, demand for system-level emulation will continue to rise. Our first-to-market solutions, deep customer collaborations, and continued investment across all four pillars give Keysight a strong position to capture this growth. Turning to wireless, orders grew double digits this quarter driven by early 6G development, non-terrestrial networks, and demand from wireless supply chain as it supports AI infrastructure scaling. First in 6G, the standardization timeline remains on track with 3GPP Release 21 expected in 2029. Leading chipset and network equipment manufacturers are expanding from research into funded development. Investments in AI RAN and integrated sensing and communication continues to grow. Keysight joined the Verizon 6G forum as its independent design, emulation, and test partner as we enable 6G over-the-air research at UC Berkeley. Second, non-terrestrial networks are becoming a new architectural layer ahead of 6G as LEO constellation scale and direct-to-cell services near launch. We have built our leadership in this ecosystem from early 5G, end-to-end NTN connection with Qualcomm and MediaTek to industry's first NRNTN multi-orbit handover with KTSat. With Samsung, we validated satellite-to-satellite mobility on modem silicon and tested NRNTN devices aligned with planned direct-to-cell deployments, including Starlink. Building on that work, this quarter, Korea Testing Laboratory selected our solutions to certify satellite-enabled devices. Third, chipset makers, interconnect suppliers, and contract manufacturers across the wireless ecosystem are adding capabilities to serve the AI infrastructure build-out. We're enabling them through our high-speed interconnect, AI server board, and optical interconnect silicon test solutions. As the engineering complexity of wireless networks grow, so does the opportunity for our solutions. In aerospace and defense and government, orders grew strong double digits with growth across all regions as record defense budgets translated into new programs and production. In the U.S., long-term contracts are enabling the primes to move new programs into production and add test capacity. In Europe, governments are investing in sovereign capabilities, including space and satellite, as well as electromagnetic spectrum operations and radar. And a new generation of venture-backed defense companies is bringing commercial speed to autonomous systems, satellites, and counter-UAV defense technologies. Our electromagnetic spectrum operations business was the highlight of the year. This quarter, a leading U.S. prime contractor selected our threat emulation platform for a major program and U.S. Navy broadened its use of the platform to validate next-generation systems. In radar, counter-UAV detection and antenna characterization drove demand for our radar scene emulation and over-the-air test systems. We also joined Lockheed Martin, Verizon, and NVIDIA to demonstrate AI-enabled airspace protection against UAVs over commercial 5G spectrum. Beyond defense, the FAA will deploy our handheld analyzers at more than 100 sites nationwide to modernize its radar infrastructure, and our positioning, navigation, and timing portfolio from Spirent grew strongly this year as customers design systems that stay resilient to GPS jamming and spoofing. As programs move into production and modernization continues, we see a long runway of growth ahead. Moving to Electronic Industrial Solutions Group, we also delivered a record year with full-year orders up strong double digits. Fourth quarter orders grew for the sixth consecutive quarter and were up significantly in each of our three markets, while revenue grew 16%. In general electronics, orders grew double digits, led once again by AI-related investments across the electronic supply chain. The impact of AI on this business is broadening. PCB manufacturers adding high-frequency test capacity for higher speeds drove growth this year, and that demand continued. Alongside it, the component test demand we noted last quarter gained traction, led by multi-layer ceramic capacitors and photodiodes for near-packaged optics. Looking further out, customers are engaging us early on their roadmaps for interposers that will enable co-packaged optics. In education, demand for our semiconductor workforce development solutions grew as funded programs expanded and our university engagements extended into next-generation wireless research as the industry moves from 5G to 6G. Heading to fiscal 2027, the diversity of this business is growing as AI drives architectural upgrades across the stack. In semiconductor, orders grew double digits driven by capacity expansion for advanced nodes, high bandwidth memory, and silicon photonics as the industry races to scale through 2030. Leading foundry and memory makers in Asia, the United States, and Europe expanded wafer test capacity with Keysight throughout the year. The most important development is in silicon photonics. As optical interconnects move into data center at scale, leading foundries are taking silicon photonics into commercial production and engaging us earlier on their long-term roadmaps for neopackaged and copackaged optics. These programs require optical validation alongside electrical parametric tests we already provide. Early engagement keeps us lockstep with our customers' capacity plans. Finally, in automotive and energy, orders grew double digits with growth across software-defined vehicle, electric vehicles, and manufacturing applications. In software-defined vehicles, semiconductor and OEM customers expanded their use of design and development solutions, and makers of automotive chipsets are adopting high-speed digital tests as vehicle architectures move to higher data rates. Electric vehicle and energy grew as OEMs and utilities invested in charging, grid, and power tests, including the new requirements of megawatt charging. An independent UL Solutions report confirmed that our automated grid interconnection test matches the traditional method while cutting test time from weeks to under a day. Looking ahead, the trends associated with software-defined vehicle and energy infrastructure investments remain strong. As we look into fiscal 2027, the growth initiatives we've invested in over the past few years are meeting the inflecting market opportunities. Every step up in frequency, bandwidth, data rates, and protocols creates more complexity for customers and more demand for Keysight. We have a clear set of priorities for the year ahead. First, deliver growth and outperform our markets. Second, invest to realize long-term opportunities for differentiation from AI infrastructure today to 6G in defense in the years ahead. And third, remain disciplined in how we allocate capital, delivering strong incremental margins and compounding long-term value for shareholders. Based on our visibility into demand and supply through the first half of the year, our base case for fiscal 2027 is 20% revenue growth. Our backlog and funnel are at record levels, and we're adding operational and supply chain capacity to meet this robust demand. Before I close, I want to recognize Neil Dougherty. Over 13 years as Keysight CFO, Neil has made exceptional contributions to the company, helping build a strong financial model and organization that have supported our growth and evolution. I have always valued his perspective and partnership, and we will continue to build on this strong foundation. One of the key strengths of our culture is developing leaders and preparing them to take on new roles as our business evolves. Next month, Jason Kary will succeed Neil as Keysight CFO. Many of you know Jason from his decade of leading our investor relation and treasury functions. Most recently, he has led our electronic industrial solutions group and played an important role in driving Keysight's growth. I look forward to partnering with Jason as we execute on our strategy and create long-term value for our shareholders. Lastly, I want to thank the entire Keysight team for an exceptional year and for their ongoing commitment to our customers. We enter fiscal 2027 with a differentiated portfolio, deep customer partnerships, significant opportunities across our end markets, and strong momentum. I'm confident in what this team can accomplish together in the years ahead. With that, I'll pass the call over to Neil. Neil?",
+   "startSeconds": 145.57,
+   "endSeconds": 1091.49
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Neil Dougherty",
+   "speakerRole": "CFO",
+   "text": "Thank you, Satish. It's been an honor to serve as Keysight CFO, and I'm looking forward to supporting Jason and the leadership team during the transition. Moving on to our results. Keysight delivered outstanding results in fiscal 2026, fueled by focused execution and significant momentum across all business areas. This combination enabled us to outperform our expectations throughout the year, achieving record orders, revenue, gross profit, operating profit, cash flow, and earnings per share. We delivered these strong results while continuing to invest nearly $1.2 billion in R&D and repurchasing $667 million of Keysight stock. For the full fiscal year, orders were $8,126,000,000, up 49%, and revenue was $7,157,000, up 33% on a reported basis, or 26% on a core basis. Revenue growth was driven by commercial communications growth of 51%, aerospace defense and government growth of 15%, and electronic industrial solutions growth of 19%. Bolstered by our market-leading portfolio of solutions, we expanded gross margin to 69.3% and operating margin to 32.7%, while continuing to prioritize investments consistent with our first-to-market technology strategy. Given the robust top-line growth and strong profit leverage, we delivered earnings per share of $11.72 for fiscal year 2026, up 64%. Moving to the specifics for Q4. Orders of $2,339,000,000 were up 53% on a reported basis, or up 49% on a core basis. Revenue of $1,994,000,000 was up 41% on a reported basis, or up 36% on a core basis. Gross margin was 69%, and operating expenses were $662,000,000. Operating margin was 35.8%, up 950 basis points year over year. We delivered net income of $623 million and earnings per share of $3.61. From a segment perspective, the Communications Solutions Group generated revenue of $1,496 million, up 51% on a reported basis and up 45% on a core basis. CSG gross margin was 70.6% and operating margin was 37.1%. Within CSG, the commercial communications business generated revenue of $1,145,000,000, up 73%, led by triple-digit growth in wire line and robust double-digit growth in wire lists. Aerospace Defense and Government achieved revenue of $351,000,000, an increase of 7%. The Electronic Industrial Solutions Group generated $498 million in revenue, an increase of 16%. EISG gross margin was 64.2%, and operating margin was 32%. Software and services grew double digits, representing 33% of Keysight revenue, while annual recurring revenue was 25% of the total mix. Moving to the balance sheet and cash flow, we ended the quarter with $2,916,000,000 in cash and cash equivalents, generating cash flow from operations of $507,000,000 and free cash flow of $465,000,000. This quarter, we repurchased approximately 450,000 shares of Keysight stock at an average price of approximately $332 per share for a total consideration of $150,000,000. There are $833,000,000 remaining on our current share repurchase authorization. Before I turn to our outlook, I will provide a brief update on our acquisitions and related cost synergy attainment. From a revenue perspective, the acquisitions delivered revenue of $370,000,000 compared to our initial expectation of $375,000,000 for fiscal 2026. Our integration efforts continue to proceed ahead of schedule, and on a run rate basis, we have now realized the full $100 million of cost synergies and other operational efficiencies that we targeted. As a result of these efforts and strong operational execution, these businesses progressed from a collective operating margin of 11% in the first quarter to 32% by the fourth quarter. We are pleased with this progress and expect to realize incremental margin improvement for these businesses in fiscal 2027. Now turning to our outlook. For the first quarter of fiscal 2027, we expect revenue in the range of $2,040,000,000 to $2,060,000,000, representing 28% year-over-year growth at the midpoint. We expect Q1 earnings per share to be in the range of $3.63 to $3.69, representing approximately 68% year-over-year growth at the midpoint. This guidance is based on a weighted diluted share count of approximately 172 million shares. As we think about the full fiscal year, we expect to see many of the same end-market drivers supporting growth, and as Satish said, our base case assumption for fiscal 2027 is revenue growth of 20%. From a gross margin perspective, we expect continued stability, We expect capital expenditures to be approximately $275 million, and we are modeling a 14% non-GAAP effective tax rate. In closing, I am incredibly proud of all that we accomplished. I am confident that Keysight has the right leadership team, outstanding people, culture, and technology differentiation to capture the significant opportunities ahead. Thank you to Satish for his leadership of the company over the last four years, and to my Keysight colleagues who supported me throughout my career. With that, I will turn the call over to Liz to begin the Q&A session.",
+   "startSeconds": 1093.54,
+   "endSeconds": 1472.85
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Liz Morali",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, Neil. Hilary, will you please provide the instructions for the Q&A session?",
+   "startSeconds": 1475.19,
+   "endSeconds": 1478.85
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Ladies and gentlemen, if you would like to ask a question, please press star 1. We ask that you limit yourself to one question and one follow-up. To withdraw your question, please press star 1 again. We ask that you pick up your handset when asking a question to allow for optimum sound quality. And if you are muted locally, please remember to unmute your device. Please stand by while we compile the Q&A roster. Your first question comes from the line of Mark Delaney from Goldman Sachs. Your line is open. Please go ahead.",
+   "startSeconds": 1480.27,
+   "endSeconds": 1517.74
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Mark Delaney",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Good afternoon. Thank you for taking the question. And let me start by thanking Neil and giving my congratulations to Jason on the pending change in his job role. I wanted to start with a question on the revenue outlook. The company guided for above seasonal growth and fiscal 1Q, and Satish, you talked about 20% for the full year, but you also commented on having good visibility into the first half in particular. So maybe talk a little bit more on your confidence in that full year outlook. It sounds like maybe the second half is a little bit more uncertain and what you're seeing is giving you the confidence to guide to that 20% number as a base case.",
+   "startSeconds": 1519.32,
+   "endSeconds": 1556.14
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Satish Dhanasekaran",
+   "speakerRole": "CEO",
+   "text": "Thank you, Mark. So first, I'm going to build on something I said in Q3, right? We talked about the strong setup for 2027. So building on that. 20% base case reflects the current assessment that we have of sort of three different factors. First, improved visibility, robust backlog entering the year, the pipeline of opportunities remains strong. Second, the momentum in demand that we see. And usually, as we have said before, our pipeline visibility tends to be the strongest for about six months. So that's what we reference from that demand momentum we see that we for the first half and then the third one is sort of the steady progress on the supply chain where our execution continues to be as you've seen us perform as the year has gone by in fiscal 26. So these are the three factors. And so I would just say we remain confident in our ability to deliver and outperform in 27.",
+   "startSeconds": 1557.14,
+   "endSeconds": 1622.0
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Mark Delaney",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Understood. Thanks for that, Satish. And my follow-up question was on the supply chain ramp. I think the company said last quarter that it was unable to meet all of the demand. You're talking today about continuing to bring on more supply. Where are you on that trajectory of bringing up enough supply to meet demand, and when do you expect to close that cap? Thanks.",
+   "startSeconds": 1625.09,
+   "endSeconds": 1642.71
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Satish Dhanasekaran",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think it's quite similar to what we were three months ago, Mark. I think I mentioned to you, you know, we've done an exceptional job of delivering about $1.8 billion now of revenue growth as the year progressed. And, you know, that needs to be put in context of this robust demand environment for Keysight's differentiated solutions. And our supply chain team is taking an 18-month view of supply, and we continue to make steady progress, and we expect to continue to make steady progress as we go through 2027.",
+   "startSeconds": 1643.35,
+   "endSeconds": 1677.01
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Liz Morali",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thanks. We'll take our next question.",
+   "startSeconds": 1683.23,
+   "endSeconds": 1684.57
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Your next question comes from the line of Tim Long from Barclays. Your line is open. Please go ahead.",
+   "startSeconds": 1685.07,
+   "endSeconds": 1692.65
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Tim Long",
+   "speakerRole": "Analyst \u2014 Barclays",
+   "text": "Thank you. Yeah, two, if I could. First, on the AI wireline business, obviously, another triple-digit growth quarter. I think last quarter was similar, and that saw acceleration from the prior few. So just talk a little bit about kind of what's driving the acceleration and growth there. Is it kind of, you know, newer use cases or applications or customers' products and kind of how that would play into next year? And then the follow-up for Neil. Neil, congrats, and Jason, congrats as well. So the follow-up for whoever would like to take it. Curious on your thoughts on the incremental margin. I know the base case has been 40% operating. We've been above that. Obviously, revenue growth is higher. It's been moving parts around the M&A and component costs. So just curious how we should think about that going forward into another above normal growth year and changing complexion of the business. Thank you.",
+   "startSeconds": 1694.15,
+   "endSeconds": 1761.37
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Satish Dhanasekaran",
+   "speakerRole": "CEO",
+   "text": "Thank you, Tim. Let me take the AI question. Clearly, a very strong order, a very strong gap. If I look at the entire year, our bookings in the AI business has been roughly two and a half times what it was the previous year, and that represents the breadth of our portfolio and an expanding marketplace, which is becoming more and more heterogeneous all the way from physical layer to protocol that is being deployed. And we continue to expect that heterogeneous nature to play out as we get into fiscal 27 and beyond. And, you know, we participate in it with a broad set of customers from hyperscalers to those designing chips and silicon. Interconnect and switching and transceiver and modules, and that strength and the diversity of our business is showcased there. In terms of the number of customers that are presented our business, it's also worth mentioning that we have nearly doubled the amount of customers that constitute this business as well. So quite pleased with the momentum we're seeing, the traction for our products and solutions, and really the position we find ourselves as a company today around the The most relevant and important technology transitions around the world.",
+   "startSeconds": 1762.7,
+   "endSeconds": 1845.79
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Neil Dougherty",
+   "speakerRole": "CFO",
+   "text": "And Tim, your second question was about operating leverage for 2027. I'll start by putting that in the context of what we achieved in 2026 in our long-term model, which, as you know, kind of thinks about operating leverage from a 40% baseline. In 2026, if you adjusted for the acquisitions and the one-time favorable impact of the Aiva tariff refunds, the business generated operating leverage of approximately 50%, excuse me, 5-0% on the 33% revenue growth that we put up in 2026. So as we look forward to 2027 and a base case of 20% revenue growth, I think, you know, we do expect to outperform the 40% long-term target. And if you were somewhere in the mid to upper 40s, you'd be aligned with how we're thinking about leverage for 27.",
+   "startSeconds": 1847.48,
+   "endSeconds": 1896.96
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Tim Long",
+   "speakerRole": "Analyst \u2014 Barclays",
+   "text": "Okay, thank you, Neil.",
+   "startSeconds": 1899.05,
+   "endSeconds": 1900.01
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Neil Dougherty",
+   "speakerRole": "CFO",
+   "text": "Thank you, Tess.",
+   "startSeconds": 1901.53,
+   "endSeconds": 1902.49
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Meta Marshall from Morgan Stanley. Your line is open. Please go ahead.",
+   "startSeconds": 1903.93,
+   "endSeconds": 1911.71
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Meta Marshall",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Great, thanks. Maybe a couple questions for me as well. Just in terms of kind of the order versus revenue gap is growing. Even before supply chain kind of comes into equilibrium, you know, do you imagine that narrowing, just trying to get a sense of, you know, are people trying to get in orders for new products, just given some of the supply chain tightening and how you see that kind of playing out throughout the year? or why you think that that gap is so widening. And then maybe just as a second question. You know, we're now kind of a couple quarters into you seeing pretty strong traction on the wireless side as well. Just, you know, any kind of reflections on how kind of early days of 6G are playing out kind of versus 5G? Thanks.",
+   "startSeconds": 1913.42,
+   "endSeconds": 1965.02
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Satish Dhanasekaran",
+   "speakerRole": "CEO",
+   "text": "Thank you, Mehta. You know, look, I think the breadth of Keysight's solutions portfolio, the end market exposure that we have, the growth initiatives we've had. The new product introductions that have just come out, and we continue to have a healthy pipeline, along with solid execution from our sales teams. I mean, you put these things in a blender, and you kind of start to have the kind of year you're having, because as even in the recent quarter, our aerospace defense business has had the strongest quarter in the history of the business from a bookings point of view, along with the AI being a big driver, along with some early 6G traction that That's enabling commercial comms. And then you start to see some of the second order effects of AI in our general electronics business, silicon photonics investments that we made in 2023, starting to scale in our semi business. And coupled with the surprise we've had, which is our automotive business returning to growth for the year. So you pull all of this together. And so it's no surprise that we're outperforming our markets. And so you start to see that in terms of order versus revenue. We're working very hard to enable our customers and supply to them. And I'm confident that in our guide and we can continue to execute as we get into 2027. Kailash, you may want to take the 6G question.",
+   "startSeconds": 1966.04,
+   "endSeconds": 2055.14
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Kailash Narayanan",
+   "speakerRole": "Other",
+   "text": "6G is gaining traction. Our 6G business doubled year over year, and with the standardization timeline confirmed, as you heard from our prepared remarks, the ecosystem is gearing up for LA Olympics 2028 technology showcasing and moving some of their early research work into development. We're seeing multiple use cases gaining traction, non-terrestrial networks, terrestrial networks, and non-terrestrial networks interoperability. That is moving more from a proprietary standpoint to standardization, so we're seeing business there. The application of AI in the RAN infrastructure is also gaining traction. We've had some showcasing with key customers, as we touched on in our prepared remarks. Complexity of OTA, over-the-air test, is expanding. The number of constellations from the non-terrestrial networks is expanding. All of this is driving our business. The other use case that is gaining traction is integrated communications and sensing. This is a new 6G use case that couples communications and sensing technologies. We're seeing a lot of traction in that use case as well from our solutions. We did launch a broad set of NPIs in summer of this year, targeted at these new use cases, and all of that is setting us up nicely. And the other thing that's going on in the wireless ecosystem is all of the device makers and their supply chains are gearing up for edge AI applications. So we're seeing some AI business in our wireless supply chain as well.",
+   "startSeconds": 2055.76,
+   "endSeconds": 2160.44
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Andrew Spinola from UBS. Your line is open. Please go ahead.",
+   "startSeconds": 2164.16,
+   "endSeconds": 2172.76
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Andrew Spinola",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Thank you. Can you drill down a little bit on the seasonality in Q1? How do you expect it versus traditional, historical quarters, anything we should be paying attention to?",
+   "startSeconds": 2175.97,
+   "endSeconds": 2186.39
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Neil Dougherty",
+   "speakerRole": "CFO",
+   "text": "Yeah, I mean, I think right now, I think your question primarily focuses on order, so I'll make a brief revenue comment, even though we've guided that. I think from an order perspective, I think the people that have followed the company for a long time know that the way our compensation programs are structured, as well as the government fiscal year end, which tends to happen at the end of the year, we tend to finish with a flurry, get off to a bit of a slow start in the beginning of November, and that's, in fact, the way that we continue to model the business. So again, our base case is kind of mid-single-digit sequential decline, Q4 to Q1, which is not a reflection of really any change in demand. It's just a function of the way our specific business and internal processes operate. On the revenue perspective, just pointing back to Satish's comments, we've made now four consecutive quarters of capacity increases and continue to ramp revenue. And as you can see from our guide, we expect that to continue in the Q1.",
+   "startSeconds": 2187.59,
+   "endSeconds": 2245.91
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Andrew Spinola",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Got it. I just wanted to ask sort of specific on the supply question. I think you had said previously you expect to be able to deconstrain the supply constraints in one to two quarters or a couple quarters. I don't remember exactly the right phrase, but has the timing in your outlook for how long that's going to take changed in any way in 90 days?",
+   "startSeconds": 2248.33,
+   "endSeconds": 2269.37
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Satish Dhanasekaran",
+   "speakerRole": "CEO",
+   "text": "Yeah, Andrew, that's a great question. So I'll just point you to what's called the commercial communications growth this quarter from a revenue point of view. And you see the strength of that. That's a function of the work we did starting late last year to beginning this fiscal year. And when I say this fiscal year, I mean fiscal 26. And that effort that we put in working with our customers and our suppliers has enabled us to ramp that business. So we remain confident that as we prioritize deconstraining, it's not a one-size-fits-all, but it is a moving target a bit, given the demand dynamics of our business, which are very strong. And we remain confident in our ability to focus and continue to work with our customers and our supply base. And the plan that the team is working on gives me confidence in the base case that we put out for the fiscal year. Thank you. Thank you.",
+   "startSeconds": 2270.44,
+   "endSeconds": 2333.04
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Atif Malik from Citi. Your line is open. Please go ahead.",
+   "startSeconds": 2334.3,
+   "endSeconds": 2341.32
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Adrian Colby",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Hi, it's Adrian Colby for Autriff. Thank you for the question. I was hoping you could comment on the opportunity you see with defense tech startups. What investments do you need to make to intercept the opportunities that you're seeing there in terms of either product or sales organization standpoint?",
+   "startSeconds": 2344.23,
+   "endSeconds": 2359.83
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Satish Dhanasekaran",
+   "speakerRole": "CEO",
+   "text": "Oh, thank you. You know, we have The solutions that we have today around the teams that are relevant for these customers around spectrum operations, space and satellite, and some of the simulation technology that we have are highly relevant to the different startups as well. And we already have sales teams in place and application teams to support them. And what we observed through the year is a scaling of some of the business that we got from this customer base, which is incremental to what we have traditionally done with the ecosystem that exists in the U.S. and in Europe.",
+   "startSeconds": 2361.43,
+   "endSeconds": 2405.55
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Adrian Colby",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Great. And if I could just sneak in one more. Are there plans for making a leadership announcement for the EISG group?",
+   "startSeconds": 2409.67,
+   "endSeconds": 2416.73
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Satish Dhanasekaran",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think we spoke about this in our announcement. The EISG business will operate as a separately report segment, and we'll report to Kailash, who runs our communication solutions group.",
+   "startSeconds": 2418.01,
+   "endSeconds": 2432.63
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you.",
+   "startSeconds": 2435.46,
+   "endSeconds": 2436.12
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Satish Dhanasekaran",
+   "speakerRole": "CEO",
+   "text": "Thank you.",
+   "startSeconds": 2436.88,
+   "endSeconds": 2437.62
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Joseph Cardoso from J.P. Morgan. Your line is open. Please go ahead.",
+   "startSeconds": 2439.3,
+   "endSeconds": 2447.14
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Joseph Cardoso",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "All right. Good afternoon, and thanks for the question, too. Maybe first, if I could, you know, it seems like demand is now continues to run ahead of supply, and you obviously have some major new products and refreshes ahead, with increasing complexity.",
+   "startSeconds": 2449.5,
+   "endSeconds": 2463.46
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Satish Dhanasekaran",
+   "speakerRole": "CEO",
+   "text": "Joe? Yes, can you hear me? You're speaking too close to the mic. Could you repeat, please?",
+   "startSeconds": 2464.34,
+   "endSeconds": 2471.28
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Joseph Cardoso",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Sorry, can you hear me now? Is this better? Yes. Much better.",
+   "startSeconds": 2473.9,
+   "endSeconds": 2476.46
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Satish Dhanasekaran",
+   "speakerRole": "CEO",
+   "text": "Thank you.",
+   "startSeconds": 2476.58,
+   "endSeconds": 2477.0
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Joseph Cardoso",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Apologies over that. Yeah, sorry, I'll try to keep it a little bit tighter here. Just was curious if you can just touch on maybe the opportunity to take price or charge a premium on some of these next generation products, just given kind of the industry dynamics you're seeing that seems to be very favorable, and whether any of that is factored in the outlook that you provided for 2020, for next fiscal year, sorry.",
+   "startSeconds": 2478.64,
+   "endSeconds": 2500.6
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Satish Dhanasekaran",
+   "speakerRole": "CEO",
+   "text": "Yeah, I mean, when we look at When we look at the pricing and the value capture part of the equation, it's always proportional to the value delivered to customers. It's been our philosophy, and we maintain longstanding trusted relationships with customers. And as you can see, we also exist this year with record gross margins representing the value we deliver to customers, even accounting for Over the 100 BIPs or so impact from tariffs, our gross margins are about 68%. So we feel good We'll talk a little bit about that, and we'll continue to... Work to enhance the value and capture the value. It's part of our business model.",
+   "startSeconds": 2503.46,
+   "endSeconds": 2549.16
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Joseph Cardoso",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "No, and maybe just as a follow-up, I just wanted to double-click on the wireline business, particularly as it relates to the optical opportunity in 2027. I was just hoping if you can help, you know, decompose how you're thinking about the largest contributions through the year, just given how many irons are in the fire there. And then maybe more specifically, if you could just touch on any change in how you're thinking about CPO and MPO timing and sizing as it relates to 2027 or even kind of longer term into 2028, just given that some of the concerns that our investors have in the industry around some of the moving pieces there. Thank you.",
+   "startSeconds": 2551.76,
+   "endSeconds": 2586.58
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Satish Dhanasekaran",
+   "speakerRole": "CEO",
+   "text": "Thank you. No, as I mentioned before, one of the exciting parts of what's happening in the AI ecosystem is this and optical and electrical open standards, closed standards, sort of this heterogeneous environment we find ourselves in. And Keysight, with the breadth of portfolio we have, we're able to address a multitude of these opportunities and provide our customers a time-to-market advantage. So we feel really good about our position. As we referenced a few key wins in our prepared remarks, you will note that we're starting to get more business around the components associated with the optical transition that's underway. In some way, we think it's a medium to long-term transition that will occur, especially as optics makes its way into the scale-up parts of the network, or scale-up parts of the AI infrastructure, and we view this as an incremental opportunity for us with our historical portfolio that we've had around laser sources and wavelength parameters and polarizers, etc. We're well positioned to capitalize on it. With regard to NPO and CPO, we view this transition as well underway, and we think it's largely a bigger inflection in 28, but some meaningful movements in this direction to occur in 2027.",
+   "startSeconds": 2587.82,
+   "endSeconds": 2677.17
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Joseph Cardoso",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Got it. Thank you.",
+   "startSeconds": 2680.55,
+   "endSeconds": 2681.61
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Satish Dhanasekaran",
+   "speakerRole": "CEO",
+   "text": "Thank you.",
+   "startSeconds": 2682.09,
+   "endSeconds": 2682.85
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Matthew Niknam from Truist Securities. Your line is open. Please go ahead.",
+   "startSeconds": 2684.43,
+   "endSeconds": 2692.91
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Matthew Niknam",
+   "speakerRole": "Analyst \u2014 Truist Securities",
+   "text": "Thanks so much for taking the question. One question and one follow-up. So the question is more around fiscal 27. If I take absolute, if I take the 20%, I get to absolute dollar, revenue dollar growth of about one and a half billion. But the backlog also grew by about a billion dollars. This past fiscal year. So I guess what I'm trying to figure out is what does the guide implicitly assume as it relates to the backlog normalizing? And could there be upside to the number, just assuming that order behavior remains firm into fiscal 27? And then the follow up is just on AI. So if you can just maybe quantify Where you're at in terms of AI revenue. I think you had said bookings were up two and a half times versus last fiscal year. Just wondering if there's an absolute dollar or percentage of total you can provide. Thanks.",
+   "startSeconds": 2694.89,
+   "endSeconds": 2744.8
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Neil Dougherty",
+   "speakerRole": "CFO",
+   "text": "Yeah, Matt, let me take the first question and then just address the backlog growth. And I just point out that we exited last year shipping $1.4 billion per quarter. We exit this year shipping $2 billion per quarter. So just with that amount of growth alone, you would expect a natural growth in the backlog of over 30%. When we look at backlog, hardware backlog, specifically on a month's of supply basis, we've seen a little less than two weeks, actually, of an extension in the backlog. And so you're talking about $200 million to $300 million of extension of backlog over and above what the growth would imply. And I think that's directly linked to the supply chain constraints that we're currently facing. So, you know, again, we'll continue to ramp capacity, supply, or excuse me, at this point, demand continues to stay ahead of our ability to ship, and we'll continue to work through that dynamic.",
+   "startSeconds": 2745.58,
+   "endSeconds": 2799.5
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Satish Dhanasekaran",
+   "speakerRole": "CEO",
+   "text": "And with regard to the AI, I mean, I would just say, you know, with the lag AI bookings and revenue, you can treat them on par. I think it's easier for us to quantify the AI orders or bookings, and that's what we've done. And it's also worth noting, if you were to go back and look at the scaling that I referenced in our business, it sort of correlates with the scaling that you would have seen with the AI infrastructure capex spending that's occurred. So it's a backwards looking correlation. But if you start to think about the next year and start to project that forward, that also correlates with some of the pipeline activity that we see in the business. So we are well positioned to capitalize on the growth opportunities there.",
+   "startSeconds": 2801.19,
+   "endSeconds": 2848.77
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Matthew Niknam",
+   "speakerRole": "Analyst \u2014 Truist Securities",
+   "text": "Thank you.",
+   "startSeconds": 2850.41,
+   "endSeconds": 2851.11
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Satish Dhanasekaran",
+   "speakerRole": "CEO",
+   "text": "Thank you.",
+   "startSeconds": 2851.65,
+   "endSeconds": 2852.51
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of David Ridley Lane from Bank of America. Your line is open. Please go ahead.",
+   "startSeconds": 2854.85,
+   "endSeconds": 2862.95
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "David Ridley-Lane",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Thank you very much. I'm just doing some math here, which is always dangerous, but it looks like the non-AI revenue for you grew about 20%. Is that roughly in the ballpark? Can you parse that out?",
+   "startSeconds": 2865.61,
+   "endSeconds": 2881.19
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Neil Dougherty",
+   "speakerRole": "CFO",
+   "text": "I haven't done that math. I need to sit down and do it. Fair enough.",
+   "startSeconds": 2881.79,
+   "endSeconds": 2887.76
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "David Ridley-Lane",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "And then my other question is, look, there's been an election. There's been some well-reported news about other constraints to AI development. Any change in order patterns, any change in your pipeline, let's say, I know this is super recent, but the last two weeks or so.",
+   "startSeconds": 2888.32,
+   "endSeconds": 2908.3
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Satish Dhanasekaran",
+   "speakerRole": "CEO",
+   "text": "Thank you. No, no, none that we discern. At this point, we're continuing to execute well, and we're quite busy engaging with customers. Thank you very much.",
+   "startSeconds": 2908.94,
+   "endSeconds": 2923.02
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Quinn Fredrickson from Baird. Your line is open. Please go ahead.",
+   "startSeconds": 2925.2,
+   "endSeconds": 2932.64
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Quinn Fredrickson",
+   "speakerRole": "Analyst \u2014 Baird",
+   "text": "Hey, good afternoon, and congrats, Neil and Jason. Neil, that $200 to $300 million figure that you were mentioning due to supply chain issues, is that analogous to the $100 million figure that you were previously talking about? And is that a function of demand outpacing supply in those same components that were previously constrained, or has there been any broadening out of issues beyond broader electronics, capacitors, transistors, and PC boards?",
+   "startSeconds": 2934.45,
+   "endSeconds": 2961.17
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Neil Dougherty",
+   "speakerRole": "CFO",
+   "text": "Yeah, I think the two things are related, but a bit different, but both are related to demand outpacing supply. So specifically, the $100 million that I was talking about previously was, you know, our estimate for backlog that was pushing out beyond our six-month order acceptance window because of supply issues. I actually think the number is smaller than that currently, but that puts you in the ballpark. The two to 300 million could be an extension of lead times within the six months, but resulting in higher backlogs, if that makes sense.",
+   "startSeconds": 2961.74,
+   "endSeconds": 2996.48
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Quinn Fredrickson",
+   "speakerRole": "Analyst \u2014 Baird",
+   "text": "Okay, and did it broaden out beyond those components that you were previously constrained on?",
+   "startSeconds": 2998.7,
+   "endSeconds": 3004.76
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Neil Dougherty",
+   "speakerRole": "CFO",
+   "text": "No, I still think it's heavily concentrated within a dozen to two dozen SKUs that are highly directly pointed at the AI marketplace.",
+   "startSeconds": 3004.9,
+   "endSeconds": 3015.18
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Quinn Fredrickson",
+   "speakerRole": "Analyst \u2014 Baird",
+   "text": "Okay. And then just as a follow-up, clearly a big part of your growth this past year has been share gains. How do you think about your ability to take share versus the underlying test and measurement market looking out into 27, perhaps relative to that preliminary 20% growth expectation?",
+   "startSeconds": 3017.05,
+   "endSeconds": 3033.35
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Satish Dhanasekaran",
+   "speakerRole": "CEO",
+   "text": "We're very confident that the portfolio that we have assembled really appeals to the big technological teams. The solution orientation of our entire strategic focus, if you think of it, really gives us more opportunities than the traditional test-only markets that we play in and enables us to work on a diverse set of applications where our customers are challenged around The next generation technology. So we feel really good about our portfolio position. As I referenced before, our pipeline of new product introductions is just getting started. We had a healthy pipeline in 26. We expect that to continue, in fact, accelerate into 27 and 28. So we feel really good about that. Steve, maybe you can make a comment on the pipeline and how you view it.",
+   "startSeconds": 3035.26,
+   "endSeconds": 3089.3
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Steve Yunes",
+   "speakerRole": "Other",
+   "text": "Thanks, Ashish. Yeah, despite these recorded order results that you mentioned here, our pipeline has continued to grow throughout the year and, as a matter of fact, now stands at an all-time high. We're entering Q1, FY27, with a follow-up significantly from same time this year, last And not only that, I think I'm really encouraged by not just by the size of the funnel, but by the quality and the velocity of the funnel. Customers are moving from quotations to PO faster, and as a result, we're seeing more opportunities progress to the later stages of the funnel.",
+   "startSeconds": 3089.3,
+   "endSeconds": 3128.79
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Satish Dhanasekaran",
+   "speakerRole": "CEO",
+   "text": "Yeah, we have a team that's always striving to outperform our markets, and we would expect to do so. Thank you.",
+   "startSeconds": 3130.41,
+   "endSeconds": 3138.57
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Quinn Fredrickson",
+   "speakerRole": "Analyst \u2014 Baird",
+   "text": "Thank you both, Vicar.",
+   "startSeconds": 3140.55,
+   "endSeconds": 3141.55
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "This concludes our question and answer session for today. I would now like to turn the call back to Liz Morali for any closing comments.",
+   "startSeconds": 3144.16,
+   "endSeconds": 3152.0
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Liz Morali",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, Hillary, and thank you all for joining us today. A replay of today's call will be available on the Investor Relations website later today. We appreciate your interest in GISAID.",
+   "startSeconds": 3153.12,
+   "endSeconds": 3162.46
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you, ladies and gentlemen, for your participation in today's conference. This concludes today's call. You may now disconnect. Have a wonderful day.",
+   "startSeconds": 3164.2,
+   "endSeconds": 3172.92
+  }
+ ],
+ "corrections": []
+}

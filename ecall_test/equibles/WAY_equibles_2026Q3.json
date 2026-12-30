@@ -1,0 +1,513 @@
+{
+ "eventId": "4e3bdfc3-a087-42db-a900-e6536a3c05c2",
+ "ticker": "WAY",
+ "eventTitle": "Waystar Third Quarter 2026 Earnings Conference Call",
+ "callDate": "2026-11-02T21:30:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 62,
+ "totalTurnCount": 62,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 11,
+   "speakerName": "Edward",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, Operator. Good afternoon, everyone, and thank you for joining Waystar's third quarter 2026 earnings call. Joining me today are Matt Hawkins, Waystar's Chief Executive Officer, and Alpana Wegner, Waystar's Chief Financial Officer. This afternoon, we issued a press release announcing our financial results and published an accompanying presentation deck. You can find these materials at investors.waystar.com. Before we begin, I would like to remind you that this call contains forward-looking statements, which are predictions or beliefs about future events or Thank you. We will also discuss certain non-GAAP financial measures. These measures are intended to provide additional insight into our performance and should not be considered in isolation or as a substitute for financial information prepared in accordance with GAAP. We have provided reconciliations of the non-GAAP financial measures included in our remarks in the most directly comparable GAAP measures, together with explanations of these measures in the appendix of the presentation slide deck and our earnings release. With that, I'd like to turn the call over to Matt.",
+   "startSeconds": 0.91,
+   "endSeconds": 83.33
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Matthew J. Hawkins",
+   "speakerRole": "CEO",
+   "text": "Thanks, Edward, and good afternoon, everyone. Thank you for joining our third quarter earnings call. Waystar delivered another strong quarter. Revenue grew 21% year-over-year and 10% organically. Adjusted EBITDA grew 24% with an adjusted EBITDA margin of 43%, and we generated $115 million in unlevered free cash flow. We ended the quarter with 1,488 clients generating more than $100,000 of trailing 12-month revenue, up 14% year-over-year. Commercial activity reflected healthy demand and robust bookings across the business. We are establishing larger, broader client relationships as large healthcare organizations increasingly look to WaySTAR to support more of the revenue cycle through a single, connected platform. We made meaningful progress across our product roadmap, including new AI-powered and agented capabilities that advance our vision of creating the industry's first autonomous revenue cycle. This quarter reflects strong progress against our three execution priorities, driving broader adoption of the Waystar platform, extending our reach through partners and integrations, and advancing AI and innovation. First, driving broader adoption of the Waystar platform. We're expanding our relationships with existing clients and moving further upmarket with new clients. Our connected, end-to-end platform gives us the opportunity to support the entire revenue cycle. Within our large client cohort, which we define as clients generating more than $100,000 in LTM revenue, the average client now uses approximately five Waystar product modules. With more than 30 modules across six product families, we see significant opportunity to continue driving broader platform adoption within these relationships. Second, extending our reach. We're expanding our distribution through strategic partners and deeper integrations that bring Waystar into more provider workflows. Across our ecosystem of more than 200 channel partners, we have added more than 20 new integrations this year that expand our reach and create new opportunities for growth. Third, advancing AI and innovation. We're advancing our product roadmap across the Waystar platform, including expanding our position in the mid-cycle and bringing new altitude AI-powered and agentic innovations to market. Our near-term roadmap includes more than 20 planned AI capabilities, accelerating the autonomous revenue cycle vision to reduce manual work, automate increasingly complex tasks, and improve financial and operational outcomes for our clients. We delivered another quarter of strong commercial momentum. Year-to-date bookings grew 25% year-over-year, demonstrating continued demand and solid execution across the business. Let me bring that momentum to life with a few examples of what we're seeing in the market. This quarter, we secured the largest new client win in Waystar's history. In a competitive process, a major East Coast help system representing approximately $7 billion in annual net patient revenue selected Waystar's full platform across patient access, mid-cycle, and back-end revenue cycle operations. The organization plans to replace more than 20 separate vendors with Waystar as it simplifies its technology infrastructure and streamlines operations. We're also seeing strong momentum within our existing client base, which accounted for approximately 60% of our year-to-date bookings. One example is a large Texas-based help system that selected our pre-bill anomaly detection solution, expanding its relationship with Waystar and displacing two incumbent vendors. This organization already uses Waystar across claims management, patient access, and clinical documentation integrity, demonstrating our ability to broaden strategic relationships across the revenue cycle. This is also a great example of the opportunity we saw in bringing Waystar and Iodine together. By combining Waystar's financial data, workflows, and connectivity with Iodine's clinical intelligence, we're creating differentiated capabilities that allow us to solve more complex problems for our clients and expand our relationships over time. We're seeing that strategy translate into strong commercial results. Iodine bookings exceeded our year-to-date plan by 74%. A key driver has been our go-to-market strategy of bringing together clinical documentation integrity, known as CDI, and pre-bill anomaly detection to address a broader set of mid-cycle needs. Across these two solutions, we generated nearly $30 million of year-to-date bookings, including approximately $15 million in the third quarter alone, with a combined pipeline of more than $100 million. We're also seeing encouraging cross-sell momentum. Existing WaySTAR clients adopting iodine capabilities contributed approximately $9 million of bookings in Q3, up 50% sequentially. Taken together, these results demonstrate the opportunity we have to bring more of WaySTAR's capabilities to our installed base, expand our strategic client relationships, and drive durable growth across the platform. We're also extending our reach through strategic channel relationships, particularly across the ambulatory market. During the quarter, we expanded our partnership with a leading physical therapy practice management system, giving Waystar distribution into an additional segment of its client base. This expansion displaces three incumbent revenue cycle vendors and extends Waystar's reach to nearly 4,000 providers across more than 2,500 sites. Representing approximately 17 million claims annually. Decisions like these reflect the trust we've built with channel partners, the breadth of our platform, and our ability to deliver real ROI. These wins demonstrate how our platform strategy is translating into competitive success. We are winning large new clients, replacing fragmented incumbent solutions, and expanding relationships as clients and channel partners select WasteStar. to tackle more of their revenue cycle challenges. Our trusted, connected, and independent platform is built on four structural foundations we've discussed before. Mission-critical infrastructure, proprietary data, an extensively deployed network, and deep domain expertise. Together, these strengths enable us to connect providers, payers, and patients across the revenue cycle. Our network continues to grow in both scale and depth. Waystar now processes more than 8.5 billion transactions annually, representing more than $3 trillion in gross claims. We connect approximately 1.5 million providers, and our clinical intelligence spans approximately one-third of U.S. hospital We continue to deepen our payer connectivity. In 2026, we've added more than 100 direct connections to health plans, supporting nearly 50 million transactions annually. These deeper integrations increase the value of our network for clients and further strengthen Waystar's role as the connected financial operating layer for healthcare. And we believe these advantages become even more valuable as AI accelerates across healthcare. We're moving beyond AI that identifies opportunities and recommends actions toward AI agents that can execute increasingly complex work on behalf of our clients. We continue to make meaningful progress advancing AI and innovation across the Waystar platform. As AI accelerates across healthcare, we believe the value of a trusted, connected, and independent platform becomes even greater. The revenue cycle doesn't operate within a single application. It spans providers, payers, patients, and thousands of financial workflows. Waystar is the system of action that sits at the intersection of those workflows. One example is the industry's first autonomous claim resubmission capability, which we launched this quarter and is now in production as part of our premium claims management offering. Powered by AltitudeAI, the capability interprets payer responses, applies payer-specific intelligence to determine the next action, and autonomously resubmits eligible rejected claims with minimal human intervention. Based on early adopter results and the initial claim types supported, we estimate this capability could autonomously resubmit up to $5 billion in previously rejected claims annually, with the potential to eliminate more than 400,000 hours of manual work each year. For clients, that means lower administrative costs, faster reimbursement, and improved financial performance. For Waystar, we believe it creates opportunities to expand adoption of our premium offerings and drive additional transaction volume across the platform. We're putting AI to work in new ways across the Waystar platform. More than 100 clients are participating in early access for conversational AI within our premium analytics offering. Clients can quickly analyze complex revenue cycle data by simply asking questions in natural language. Early adopters have reported up to a 75% reduction in time spent on data analysis. MidCycle is a strategic part of how we're expanding the WayStar platform. We're combining WayStar's financial data, payer intelligence, workflows, and connectivity with Iodine's clinical intelligence to bring greater automation earlier in the revenue cycle. As quality becomes an increasingly important component of reimbursement, we'll extend our pre-built anomaly detection capabilities into quality-related workflows, further connecting clinical and financial performance. We're seeing this innovation translate into commercial momentum. Altitude AI-powered offerings represented approximately 43% of third-quarter bookings. More than 130 clients have joined our early adopter program, helping us test and refine new capabilities as we bring them to market. We also saw a strong client engagement at our recent Waystar True North Conference, where a majority of surveyed attendees said they were more likely to expand the number of Waystar products their organizations use following the event. Taken together, these proof points reinforce our long-term opportunity ahead as we bring AI more deeply into the revenue cycle. To help lead this next phase, we recently welcomed Amit Khanna as our Chief Product and Technology Officer. Amit brings more than 25 years of enterprise technology experience, most recently leading healthcare at Salesforce, where he helped bring agent force for health to market. His experience strengthens our ability to accelerate AI innovation and execute against our long-term vision. We're pleased with the progress we're making across our platform, product roadmap, and commercial execution. A key part of our strategy is signing larger, broader platform relationships, and we're seeing strong success here. As we sign more of these larger deals, we are seeing implementation and revenue ramp periods that are longer than we originally anticipated. These relationships represent significant long-term revenue opportunities, with revenue building as clients implement and adopt more of the WaySTAR platform. Other factors are also affecting our near-term revenue outlook, which Alpana will discuss. We are confident in the underlying business and focused on translating our commercial momentum into low double-digit revenue growth while continuing to invest in the WaySTAR platform, Operate with discipline and deliver adjusted EBITDA margins of 40% or greater. Alpana will walk through our updated outlook, the near-term revenue dynamics, and how we're thinking about the business from here. Alpana, over to you.",
+   "startSeconds": 84.41,
+   "endSeconds": 942.09
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Alpana Wegner",
+   "speakerRole": "CFO",
+   "text": "Thank you, Matt, and good afternoon, everyone. It's great to be here for my first earnings call as Waystar CFO. Since joining Waystar, I've been impressed by the depth of the team, the strength of the Waystar platform, And the opportunity ahead. I'll start with our third quarter results and then cover our updated outlook. Revenue was $326 million, an increase of 21% year-over-year. Organic revenue grew 10%, and as anticipated, reflects the approximately one point of pressure from three large client implementations that ramped unusually quickly in the prior year period. Subscription revenue was $181 million, an increase of 34% year-over-year. On an organic basis, subscription revenue grew 12%, reflecting continued strength in the core Waystar business. Volume-based revenue was $143 million, an increase of 8% year-over-year. Volume-based revenue improved from the second quarter and was in line with our expectations. Provider revenue was $243 million, an increase of 28% year-over-year. On an organic basis, provider revenue grew 11%. Patient payments revenue was $82 million, an increase of 5% year-over-year, reflecting the shift from print to digital statements we have discussed throughout the year. Net revenue retention was 108%, consistent with our historical range, demonstrating continued expansion with our existing client base. As we execute our strategy to drive broader Waystar platform adoption, our large client relationships are becoming an increasingly important driver of our business. These relationships now represent approximately 75% of revenue, compared with We are seeing momentum across three indicators. Growth in the number of clients, strong bookings, and expansion in our implementation backlog. Specifically, clients generating more than $100,000 of trailing 12-month revenue increased to $1,488 during the third quarter, up 2% sequentially and 14% year-over-year. Year-to-date bookings from opportunities greater than 100,000 grew more than 30% year-over-year. An implementation backlog associated with these larger opportunities increased more than 50% year-over-year and have grown at a mid-30% two-year CAGR. These trends are important because they provide visibility into the commercial activity that will contribute to future revenue growth. Larger, broader platform implementations naturally have longer revenue conversion times, which can extend to 12 to 18 months. As we move through our planning process, we are focused on providing investors with greater insight into how the commercial momentum translates to recognized revenue. We expect to provide additional contacts with our formal outlook Next quarter. Adjusted EBITDA was $139 million, an increase of 24% year-over-year, and adjusted EBITDA margin was 43%. Adjusted EBITDA performance reflects continued operating leverage in our business, disciplined expense management, and gross merchant expansion from efficiencies across the Waystar platform, and favorable revenue mix, inclusive of the shift away from lower margin revenue. Gap net income was $31 million, or $0.16 per diluted share. Non-gap net income was $87.1 million, and diluted non-gap net income per share was $0.44. Turning to the cash flow statement and balance sheet, our business continues to generate strong, high-quality cash flow. Cash flow from operations We continue to invest meaningfully in our platform, AI, and automation capabilities as we advance our vision for the autonomous revenue cycle while maintaining strong profitability and disciplined investment across the business. For modeling purposes, we currently expect capital expenditures for fiscal year 2026 to be $55 million to $60 million. As a reminder, we can have variability in capital expenditures from one quarter to the next, primarily due to timing of investments in our platform infrastructure. We ended the quarter with approximately $277 million of cash and short-term investments. Our net leverage ratio was 2.2 times at quarter end, representing more than one full turn of leverage reduction over the past 12 months and ahead of the commitment we made. Our capital allocation priorities remain unchanged. During the quarter, we repurchased approximately $21 million of Waystar stock, bringing aggregate repurchases under our $200 million authorization to approximately $33 million through September 30th. We continue to be focused on investing organically in the business, complemented by selective M&A, maintaining a disciplined balance sheet through debt reduction, and returning capital shareholders through our share repurchase program. Turning to our outlook, we now expect full-year revenue of $1.277 billion to $1.287 billion, with a midpoint of $1.282 billion. This implies fourth quarter revenue of approximately $323 million and revenue growth of approximately 6%. I want to walk you through the three dynamics that are informing and shaping our expectations for Q4. First, the impact of the transition from printed patient statements to digital delivery within our patient payment business has increased from our expectations earlier in the year. We continue to view the shift towards digital as the right long-term direction for providers, patients, and Waystar. Digital delivery offers a better patient experience and more attractive unit economics. Second, the mix of commercial activity for Iodine has shifted towards pre-bill anomaly detection, where implementation and the performance-based revenue model create a longer period between booking and recognized revenue. As a result, we are seeing lower levels of revenue from iodine than previously anticipated in full year 2026. Importantly, our view of the strategic opportunity and our expectations for the accretion in fiscal year 2027 are unchanged. Given the strong commercial momentum we're seeing in iodine bookings and increasing demand for pre-built anomaly detection. Third, our fourth The fourth quarter gross comparison reflects three large client implementations that ramped unusually quickly in the prior year period. Taken together, these three factors will impact our expected revenue growth rate for the fourth quarter by approximately four points. Without these three factors, our normalized fourth quarter gross rate would be approximately 10%. On a full year basis, our guidance at the midpoint implies normalized organic revenue growth rate. We have a new growth of approximately 11%, consistent with our low double-digit long-term growth target. Importantly, many of the comparison dynamics we've discussed throughout 2026 will roll off as we exit the year, providing a cleaner underlying comparison going forward. As a reminder, consistent with prior years, we typically see seasonally lower patient payment volumes in the fourth quarter compared with the third quarter as patients meet their high-deductible health plans. Turning to profitability, we are raising our full-year adjusted EBITDA outlook to $543 million to $549 million, with a midpoint of $546 million, an increase of $6 million from our prior midpoint. This implies fourth-quarter adjusted EBITDA of approximately $135 million, representing a margin of approximately 42%, and full-year EBITDA margin of approximately 42.5% at the midpoint. Our margin reflects the scalable nature of our platform and disciplined cost management, balanced against planned, ongoing investments in advancing AI and innovation. In closing, we delivered strong third-quarter results and executed across our strategic priorities. The commercial traction we're seeing reinforces the strength of our competitive position, our underlying business, and the opportunity ahead. The revenue dynamics we discussed are largely driven by timing and year-over-year comparisons, rather than changes in underlying demand. We believe this distinction is important in understanding our near-term performance. Looking ahead, our focus remains on converting strong bookings and expanding backlog into durable revenue growth while maintaining our financial discipline and profitability. We are confident in our long-term opportunity and strength of our financial model. With that, operator, we're ready to take your questions.",
+   "startSeconds": 943.25,
+   "endSeconds": 1514.55
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "As a reminder, if you'd like to ask a question at this time, please press star 11 on your touchtone phone and wait for your name to be announced. To withdraw your question, please press star 11 again. Our first question comes from Brian Peterson with Raymond James.",
+   "startSeconds": 1516.42,
+   "endSeconds": 1534.38
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Matthew J. Hawkins",
+   "speakerRole": "CEO",
+   "text": "Hey, guys, thanks for taking the question. So I maybe just wanted to start on some of these really strong bookings numbers that you gave. Matt, those are well above your normalized growth rates that you've called out or that are in the low double digits. Can you kind of just walk us through the disconnect between the bookings and the revenue growth? I know there's going to be some variability on implementations, but bookings is the best leading indicator, so I just kind of want to understand how that's going to translate into the revenue growth going forward. You bet. Yeah, thanks, Brian. We're really pleased with the year-to-date bookings growth. As we highlighted in the prepared remarks, 25% year-over-year growth, including the largest new client win in our company history. We're seeing really nice install-based growth, so we're growing with existing clients. We're pleased with that, and that is, as you said, that is leading to large client implementation backlog of 50% year-over-year growth. So the The front portion of that, the bookings converting to backlog, contracted backlog, now looking ahead to converting that to revenue, gives us confidence in our long-term low double-digit revenue growth rate. I would just say qualitatively, and then I'll turn it to Alpana for perhaps a comment. We are seeing strong demand. We're not seeing a change in the competitive environment or our win rates, and we're pleased with that. What our focus is on is converting these larger bookings, which as we've highlighted, tend to have longer implementation ramp time. This is in part because a client who's joining us, especially if they're larger, they may have their own planning cycles, so they're selecting a vendor well in advance of when they're actually going to implement software. We can implement very rapidly, and we have a dedicated team of people focused on ramping that implementation to realize revenue as quickly as possible, but that's the phenomenon that we're experiencing. So I just would summarize by saying a lot of confidence and a sense of momentum as we convert sales activity to strong bookings results, and now as we move that through the system, we're excited about the long-term double-digit opportunity. to drive revenue. Great. Thanks, Matt. Maybe just to follow up, Alpana, did you size the impact of the shift from print to digital? And I appreciate that's a better way to address value for customers. But any help on what that change in mix could potentially be going forward? Is this something that we should expect to continue into 27 and beyond? Thanks, guys.",
+   "startSeconds": 1536.68,
+   "endSeconds": 1704.02
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Alpana Wegner",
+   "speakerRole": "CFO",
+   "text": "Yeah, thanks, Brian, for the question. From a sizing perspective, you know, what I can share with you is, as I mentioned, we see a couple of dynamics in Q4, largely timing and year-over-year comp. One of them is this print-to-digital shift that we're seeing, and I would say that from a long-term perspective, we see our customer base continuing to use both print and digital, so we see this as a A quarter of volume variability that we're seeing in the near term. But from a longer term perspective, I would say that what we've been talking to you about all year has not changed, which is we continue to see a mix there taking place. And we've got solutions in the market that are there to meet the demand from a digital perspective as well. And I think as you know, we also see this as being very margin friendly to us in terms of that shift being in the near term, contributing And I",
+   "startSeconds": 1705.28,
+   "endSeconds": 1768.42
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Matthew J. Hawkins",
+   "speakerRole": "CEO",
+   "text": "would add that we view this as a multi-year transition. This isn't something that is more sudden than that. We've viewed it over several years, and we have solutions that address both. The important thing is the value of keeping the provider connected to the patient in the way they want to be communicated to in order for that provider to help the patient understand financial responsibility and secure payment from that patient.",
+   "startSeconds": 1768.42,
+   "endSeconds": 1800.8
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question comes from Ryan Daniels with William Blair.",
+   "startSeconds": 1807.68,
+   "endSeconds": 1811.4
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Matthew J. Hawkins",
+   "speakerRole": "CEO",
+   "text": "Yeah, congrats on the strong bookings performance, and thanks for taking the questions. Appreciate the new metrics as well. So I don't know if that's Alpine or Ed, but really appreciate that. So I guess one of the questions is going to be in regards to the booking strength. I'm curious if you're seeing customers buying more modules at once, and that's driving this uptick in larger bookings, or are you seeing kind of larger clients with higher net patient revenue, like the example you gave of the $7 billion client coming into the funnel and converting to bookings? Which of those two is kind of more impactful for the growth algorithm? Thanks, Ryan. We see it as both, actually. We see we're focused on offering more of our platform at the outset. As you'll recall, we have a robust sales discovery process where we really try to understand what the needs of the prospect or the client are. And increasingly, we're promoting or showing more of the Waystar platform at the outset. That's often leading to more solutions packaged together. It's great that we have solutions across the front, middle, and back, and as we showcase the strong ROI we're able to deliver, we're excited about the phenomenon of having clients or prospects select us and then replace the print solutions that they have been using with a single-platform approach. So, that's one thing. The other thing is we're calling on larger accounts, and because we do, and because of our robust discovery process, we go into these accounts, we understand what their current operating metrics look like, and then we're able to call those accounts. Certainly, we're promoting more of the WayStar platform and packaging those solutions, but it's still often the case that just because the account is larger, they may be working across multiple facilities, And that's often contributing to the stronger and higher average sales size.",
+   "startSeconds": 1812.98,
+   "endSeconds": 1941.66
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Alpana Wegner",
+   "speakerRole": "CFO",
+   "text": "Yeah, and Ryan, Alpana here, I would just share a couple other points there. You know, just to underscore the opportunity from a cross-sell, we did share that the larger customers who we do see as having both strategic value from a long-term retention perspective as well as expansion opportunities, What we see today in that client base of the larger clients that are over 100K is on average five products, which against a portfolio of 25-plus products across six categories, we see as having, you know, meaningful cross-sell opportunity as well. So just to connect back, and I will take credit for the metrics over Edward over here, but just to connect it back to a few of the metrics that we shared with you today.",
+   "startSeconds": 1941.82,
+   "endSeconds": 1988.28
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Ryan Daniels",
+   "speakerRole": "Analyst \u2014 William Blair",
+   "text": "All right. Well, we do appreciate it. Look forward to some other new ones when we get the guidance. I'll hop back in the queue in the interest of time. Thanks.",
+   "startSeconds": 1989.06,
+   "endSeconds": 1995.26
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question comes from Stan Berenshteyn with Wells Fargo Securities.",
+   "startSeconds": 1997.98,
+   "endSeconds": 2002.28
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Stan Berenshteyn",
+   "speakerRole": "Analyst \u2014 Wells Fargo Securities",
+   "text": "Hi, thanks for taking the questions. Maybe stepping back a bit from the quarter's results, I'm wondering how are providers approaching large outsourcing contracts now that AI can do more of the work? And when you are competing against those vendors, are you seeing any of your wins replacing outsourced labor?",
+   "startSeconds": 2004.16,
+   "endSeconds": 2023.58
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Matthew J. Hawkins",
+   "speakerRole": "CEO",
+   "text": "Stan, we \u2013 what I'd say is we think that the outsourced portion of the market is somewhere between 15% and 20% of the total market today. And then the insourced part of the market tends to be the remainder. Included in the in-source part of the market is technology and labor spend, as you know, and so what we would see, we don't necessarily see those outsourced vendors showing up in the in-source side. We have relationships with several of them, so as they attempt to grow, we would grow with them, which we're grateful for. What we are seeing is that AI definitely expands the Waystar opportunity, and when you think about how we view the market ahead of us, we believe that the big unlock is that AI can replace more and more labor, and so that expands the addressable market for us, and as you look over the longer term, you know, that's what is causing most of our excitement. So, we can grow with the outsourcers as they use our solutions internally in their organizations. We don't necessarily see a competitive dynamic shift in the market that we're pursuing today, and we see longer term the opportunity for us, even on the in-source side, to displace labor that is resident inside these provider organizations with intelligent AI-powered Got it.",
+   "startSeconds": 2027.3,
+   "endSeconds": 2140.96
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Stan Berenshteyn",
+   "speakerRole": "Analyst \u2014 Wells Fargo Securities",
+   "text": "And just as a quick follow-up, just in terms of bookings, obviously, strong performance that you called out, but can you maybe share how much of your bookings came from Channel Partners versus maybe more of the internal sales efforts? Thank you.",
+   "startSeconds": 2141.1,
+   "endSeconds": 2154.12
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Matthew J. Hawkins",
+   "speakerRole": "CEO",
+   "text": "I don't necessarily disclose the portion that comes from channel partners. Stan, what I would highlight is most of our channel partner relationships tend to be on the ambulatory side of the market versus the acute side of the market. We feel like part of our addressable market is reachable because of the really strong channel partner relationships that we do have. I would characterize, without disclosing specifically, I would characterize that we do have strong channel partner relationships, and a fair amount of the ambulatory-oriented sales bookings come through a trusted channel partner relationship.",
+   "startSeconds": 2154.12,
+   "endSeconds": 2197.17
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Stan Berenshteyn",
+   "speakerRole": "Analyst \u2014 Wells Fargo Securities",
+   "text": "Got it. Thanks so much.",
+   "startSeconds": 2199.4,
+   "endSeconds": 2200.46
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question comes from George Hill with Deutsche Bank. Yeah. Good morning, guys.",
+   "startSeconds": 2203.36,
+   "endSeconds": 2210.02
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "George Hill",
+   "speakerRole": "Analyst \u2014 Deutsche Bank",
+   "text": "I'm sorry. Good afternoon, guys, and thanks for taking the question. And then I'll say, Alpana, I will echo my thanks on the new metrics, especially the product density metrics, which I know me and a lot of investors have been looking for. My question is, given the bookings and backlog growth that you guys discussed, and at this distance, is there any reason why 2027 growth shouldn't be at least in line with the company's long-term growth algorithm, if not faster, given kind of the step down in Q4 expected growth?",
+   "startSeconds": 2210.2,
+   "endSeconds": 2235.9
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Alpana Wegner",
+   "speakerRole": "CFO",
+   "text": "Yeah, thanks for the question, George. And, you know, how I would think about 2027 is, as we've shared in my comments, we are still in the planning process and we're still reviewing our overall view of 2027. I am happy to just anniversary my first 90 days. And I'm, as you can imagine, spending a lot of time on 2027. And the things that are shaping our thinking around 2027 are exactly what you've commented You know, what do we have in contracted backlog? What do we have in bookings momentum and the pipeline and the demand? I did share we see iodine being accreted in 2027, and so that is also shaping our thinking, as well as what we're seeing from a shift mix in print to digital. That all to be said, right now our focus is finishing Q4 strong and making sure we deliver against our commitments and execute well against the business priorities. And I'm very much looking forward to next quarter coming back with a view of 2027 with some better or more complete context and color around the growth drivers.",
+   "startSeconds": 2238.63,
+   "endSeconds": 2306.99
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question comes from Michael Cherny with Learink Partners.",
+   "startSeconds": 2310.1,
+   "endSeconds": 2318.2
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Michael Cherny",
+   "speakerRole": "Analyst \u2014 Leerink Partners",
+   "text": "Good afternoon. Thank you for taking the question. And, you know, maybe if we can just dive in a little bit on the growth dynamics, you know, Iodine, I hear you on some of the components related to the timing and elongation of revenue recognition. How do you get visibility into that getting better? And if you could dive a little bit more into the why behind it, that would be great.",
+   "startSeconds": 2321.2,
+   "endSeconds": 2343.48
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Alpana Wegner",
+   "speakerRole": "CFO",
+   "text": "Yeah, I'll maybe start, and then, Matt, please do add on. In terms of what gives us confidence and visibility into iodine, I'd share with you a couple of data points. One is we see strong bookings and demand. That demand is through the pipeline. So as we shared, 30 million of bookings through the first nine months of the year is exceeding our expectations. That is 74% above plan. So having the contracts booked and sitting in backlog give us a reasonable amount of visibility into our thinking around iodine and, in particular, around 2027. And as Matt shared, we also see the demand continuing with 100 million of pipelines, and we've got several strategic go-to-market motions underway to optimize against that demand. And that is really the, you know, the question of the why. The why is we are viewing this as a long-term strategy and execution. We view it as there is packaging and opportunity right now, particularly as we see mid-cycle demand, to combine CDI and our pre-built anomaly detection offering. The combination of those two are naturally elongating a bit of the cycle time from bookings to revenue. But we continue to be confident around 2027 in the accretive value and the underlying thesis of the iodine acquisition.",
+   "startSeconds": 2346.2,
+   "endSeconds": 2436.74
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Matthew J. Hawkins",
+   "speakerRole": "CEO",
+   "text": "We're really starting to see the cross-cell motion pick up. That was another key part of our original thesis, as Alpana was alluding. And so that $100 million of go-forward pipeline of opportunity, that's the behavior that we've wanted to see that we believe was possible As we identified a tremendous bilateral cross-cell, iodine solutions into WayStar clients and WayStar solutions into iodine clients. We highlighted an example of that in our prepared remarks. So I feel good about the position of iodine and now the way that it unites our whole platform.",
+   "startSeconds": 2437.04,
+   "endSeconds": 2476.84
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question comes from Elizabeth Anderson with Evercore ISI.",
+   "startSeconds": 2483.9,
+   "endSeconds": 2487.88
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Elizabeth Anderson",
+   "speakerRole": "Analyst \u2014 Evercore ISI",
+   "text": "Hi, guys. Good afternoon, and thanks so much for the question. Can you talk to us a little bit more about the margin strength? I know you've talked about some timing elements and some of the cost savings running ahead of some of the planned reinvestments, but that seems to be consistently the case. So I guess can you help us think about how you think about those as a jump-off point and if there's any sort of triggers that might change that in terms of investment spend?",
+   "startSeconds": 2488.9,
+   "endSeconds": 2515.48
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Alpana Wegner",
+   "speakerRole": "CFO",
+   "text": "It's good to talk to you, Elizabeth. And margins is definitely a place in which we want to continue to be very intentional and disciplined around how we think about the profitability profile as we continue to invest in growth. And so what I would say is our long-term targets of EBITDA margin of 40% plus continue to be our targets that we are investing from a position of strength today in terms of how we see the profile of business. And those investments are very intentional in terms of our priority around organic growth. So the places that we are investing right now really are in product, in AI, and in innovation. As Matt talked about, we've got several new features, functionalities, and capabilities in market, and that's evidence of where we have been prioritizing the spend. And I do see a continued opportunity to see efficiencies in optimizing our operating costs, and so we'll continue down that path. But right now, we see the current profile being healthy, strong, and in line with our overall long-term targets. Thank you.",
+   "startSeconds": 2520.06,
+   "endSeconds": 2597.86
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question comes from Alexei Gogolev with J.P. Morgan.",
+   "startSeconds": 2602.21,
+   "endSeconds": 2606.13
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Alexei Gogolev",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Hello, everyone. John, I wanted to ask about the NRR. It remained at 1.08 this quarter. What are the biggest factors keeping NRR at this level today, and what do you see as the clearest path to moving it back towards the higher end of your historical range?",
+   "startSeconds": 2608.35,
+   "endSeconds": 2627.65
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Alpana Wegner",
+   "speakerRole": "CFO",
+   "text": "Yeah, Alexi, thanks for the question. We do view the 108% this quarter as being healthy in terms of where within our range we would want NRR to be. We shared that our longer-term range is that 108 to 110%. Underpinning that continues to be strong. GRR of 97%. And as I mentioned earlier in the call, you know, we see extensive and a very significant expansion opportunity. So as I think about your question of where do we see the opportunity of getting, you know, from where we are today, 108% to something higher, we see it in particular around expansion. And as I shared earlier, that large customer cohort of ours that is over $100,000 in revenue, today on average has about five products per customer. When we look forward and we see the amount of backlog and bookings momentum in that cohort, we see a mix of both new business as well as expansion opportunity and would expect that to impact and influence the 108% NRR consistent with our broader growth algorithm that we've shared longer term.",
+   "startSeconds": 2627.65,
+   "endSeconds": 2702.48
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Alexei Gogolev",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Thank you, Obama.",
+   "startSeconds": 2704.36,
+   "endSeconds": 2705.32
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question comes from Brian Tanquilut with Jeffries.",
+   "startSeconds": 2709.86,
+   "endSeconds": 2713.62
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Brian Tanquilut",
+   "speakerRole": "Analyst \u2014 Jefferies",
+   "text": "Hey, good afternoon. Thank you. And welcome to the call. It's Anna. Nice to meet you. Maybe, Matt, when you talk about the near-term roadmap, having 20 planned AI capabilities, does that translate to new SKUs? Or maybe said differently, how should we think about ways AI capabilities contributing to revenue growth? Is that just upselling new SKUs, or is that allowing you to just price the additional value?",
+   "startSeconds": 2715.64,
+   "endSeconds": 2738.92
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Matthew J. Hawkins",
+   "speakerRole": "CEO",
+   "text": "Thanks, Brian. It's both. So we are offering and have launched a few brand new SKUs, including our recruitment product, our pre-bill anomaly detection solution, and we have other exciting SKUs in our mix, and we look forward to launching those. Those create new revenue moments for us that can be cross-sold into our install base. It's one of the advantages of having the scale that we do is we have a massive distribution engine that we can create something new and take it, new AI capability, take it to our install base of clients. I just would add a quick comment. AI, it needs a place, it needs somewhere to act. And so, you know, when we talk about Waystar's platform being the financial As we deliver new SKUs that are AI-powered, we can turn them on our platform and distribute those rapidly. So we're excited about that. We also have a premium approach. So in addition to new SKUs, we'll take current modules of ours and supercharge them with AI capability, and then we'll charge a premium for those solutions. And AltitudeAI has several examples of that as well in our claims management suite, in our prior authorization capability, in our eligibility automation capabilities. Those are all our denial and appeal management solutions. Those would be examples of modules of ours that we've supercharged with AI that we've created a premium offering for that AI-powered solution. And so, when we think about monetization overall, it is a function of new SKUs, it's a function of premium versions of software capability, and then it's also things that drive retention and elongate a relationship with the client and allow us to price to value. I'd say the last thing that I would highlight is an example of a volume-oriented AI-powered solution, our pre-built anomaly detection product. That's a solution that identifies anomalies and in a cohort of 10,000 Discharges, we find millions of dollars of anomalies that the AI corrects and identifies and delivers to the client. That's an example of a volume-based relationship, a performance-based relationship that's focused on the outcome, and so we have that capability within the AI-powered solutions that we're delivering to market. Awesome. Thank you.",
+   "startSeconds": 2738.92,
+   "endSeconds": 2916.56
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question comes from Richard Close with Canogord Genuity.",
+   "startSeconds": 2916.56,
+   "endSeconds": 2926.34
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Richard Close",
+   "speakerRole": "Analyst \u2014 Cantor Fitzgerald",
+   "text": "Yeah, thanks for the questions, and congratulations. Just maybe to dive in deeper in terms of the anomaly you were just discussing, Matt, but just with respect to the iodine impact that you cited for the fourth quarter, I just want to better understand exactly what is going on there. Is that a different revenue model than you previously, you know, thought about on CDI, or",
+   "startSeconds": 2928.22,
+   "endSeconds": 2963.26
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Matthew J. Hawkins",
+   "speakerRole": "CEO",
+   "text": "just specifically what has changed and maybe what the expectations were before would be helpful? Sure. So, Richard, we price the CDI offering on a subscription basis in the vast majority of the clients that we serve there. As we were uniting the business, it's been a very fast and important year for us to integrate I-9 with Waystar. And one of our core initiatives that we were excited about was Iodine had been working on a pre-built anomaly detection solution and initially had planned to launch that last Q4 of 2025. We made a tough decision at the time but we made the decision to pause the launch of that pre-built solution so that we could add We had financial and administrative and payer-related insights to the clinical data that was comprised to drive the value in the pre-bill anomaly detection solution, so we really strengthened that offering, and we also made the decision, in learning about the market and what the market expected, to instead of pricing pre-bill as a subscription, we would price it on a performance basis, so we would price it based on the outcomes That it generates and the solution, the found revenue dollars or found changes that could be made to improve the accuracy of a claim. So we've made the decision to price our pre-bill anomaly detection solution on that basis because we see some competing offerings in the market that are also priced on an outcomes or a performance basis as well. I feel like we have a very strong product offering and so the The thing that we highlighted in our Q4 commentary is that we're very pleased with the robust bookings that we're driving, we're pleased with the pipeline of opportunity that we have, as you've heard us say. As we implement this solution, we're finding that because it is a performance-oriented revenue model, it's taking us slightly longer to actually convert that implementation to revenue. Is there anything you'd add to that, Pam?",
+   "startSeconds": 2963.26,
+   "endSeconds": 3109.06
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Alpana Wegner",
+   "speakerRole": "CFO",
+   "text": "Yeah, the only thing, Richard, I would add is just in terms of Q4 itself, what changed or what has shaped our view as it relates to Q4 specifically. It's really, as Matt just mentioned, the momentum we're seeing in pre-bill and extending that to CDI, we in the quarter made a strategic go-to-market decision and executed on it based on the demand we're seeing to package those together. And so the combination of those two in the near term is creating just a slight incremental shift in timing. But again, this is really about timing just in the near term in Q4 because we continue to see iodine on a combined basis accretive in 2027.",
+   "startSeconds": 3109.26,
+   "endSeconds": 3154.02
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Matthew J. Hawkins",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think it was really important for us to share with you the demand environment and the momentum that we're seeing there so you could get the same sense as we do. And now we have a dedicated team of people focused on implementing that and ramping these solutions to revenue realization through the performance criteria.",
+   "startSeconds": 3154.3,
+   "endSeconds": 3171.54
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Richard Close",
+   "speakerRole": "Analyst \u2014 Cantor Fitzgerald",
+   "text": "If I could ask a follow-up on that, have you tested the performance-based portion of this in terms of, you know, against any, you know, past claims that you feel extremely confident you're going to be able to achieve, Do you believe the performance metrics in order to recognize that revenue?",
+   "startSeconds": 3172.62,
+   "endSeconds": 3197.34
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Alpana Wegner",
+   "speakerRole": "CFO",
+   "text": "The short answer to that, Richard, is yes. We've got some early adopters that have already begun to start transacting with us. We are seeing the outcomes in line with our initial estimates as it related to those early adopters, which is giving us further confidence on the longer-term outlook.",
+   "startSeconds": 3199.84,
+   "endSeconds": 3219.9
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Matthew J. Hawkins",
+   "speakerRole": "CEO",
+   "text": "And I would say, as we expand the cohort of clients that we're bringing live on the solution, it actually strengthens the product. So we're finding more and more, because of the data that we're able to use and the data science associated with it, the AI associated with it, we're finding more revenue dollars for the client and more anomalies avoided, and that bolsters the product. So, yes, we have conviction that we have a strong product offering.",
+   "startSeconds": 3219.9,
+   "endSeconds": 3249.48
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question comes from Ryan Halstead with RBC Capital Markets.",
+   "startSeconds": 3254.56,
+   "endSeconds": 3259.38
+  },
+  {
+   "speakerIndex": 17,
+   "speakerName": "Ryan Halstead",
+   "speakerRole": "Analyst \u2014 RBC Capital Markets",
+   "text": "Good afternoon. Thanks for taking the question. Maybe just sticking with this topic, should we be assuming that most of the iodine bookings is going to be priced on this basis, and should we be thinking about the timing, you know, the ramp time to be following in the same cadence as you're describing for the previous year? Rebill anomaly detection or are various models being priced differently? And if so, would love to get a little bit of more color as to your visibility in ramp time for the rest of the iodine offerings. I appreciate the clarification.",
+   "startSeconds": 3261.15,
+   "endSeconds": 3302.33
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Alpana Wegner",
+   "speakerRole": "CFO",
+   "text": "Yeah, not a problem. So from a clarification perspective, I'd say we do have multiple models in market as an offering, but the model in which Matt just articulated in terms of outcome base is the one that we are seeing certainly in the bookings as well as in the pipeline, getting the greater traction and getting stronger momentum. So I would say that we are, in the directional sense, I'd say that the majority is in the outcomes-based pricing model. In terms of what gives us, then, confidence and conviction around, you know, how are we going to see this translate? Like I just mentioned, we've got some early adopters that we've got some positive signals off of, as well as we do continue to see the models getting smarter and continuing to give us returns in terms of indicators on performance that would underpin our continued confidence in it.",
+   "startSeconds": 3303.91,
+   "endSeconds": 3364.05
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Matthew J. Hawkins",
+   "speakerRole": "CEO",
+   "text": "Other products, utilization management and CDI tend to be subscription type products. Preview anomaly detection is a performance outcome-oriented product.",
+   "startSeconds": 3364.35,
+   "endSeconds": 3378.83
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Ryan Halstead",
+   "speakerRole": "Analyst \u2014 RBC Capital Markets",
+   "text": "Got it.",
+   "startSeconds": 3383.46,
+   "endSeconds": 3384.08
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Okay, Our next question comes from Charles Rhyee with T.D. Cowan.",
+   "startSeconds": 3384.24,
+   "endSeconds": 3391.48
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Charles Rhyee",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Yeah, thanks for taking the question. If I could maybe ask the question a little bit differently, which is, if we are having this outcome-based pricing and you have signals for next year, is that fair to think that we should have maybe more outsized growth related to iodine next year as the revenues are starting to get recognized for the implementation that we already have. And then secondly, are we carrying costs related to deploying these solutions such that, because when I look at the EBITDA guide for the rest of the year, it looks like the implied 4Q range is a little bit lower consensus and is down sequentially. Just curious if that is what's kind of driving Thank you, Charles.",
+   "startSeconds": 3393.32,
+   "endSeconds": 3444.06
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Alpana Wegner",
+   "speakerRole": "CFO",
+   "text": "I'll tackle both of those. So on iodine, the way that I would think about it is, you know, we're not giving formal guidance on 2027. We're going to wait until our normal cadence to do that. But in terms of the contribution, we do see iodine being accretive. And I say, you know, as I just mentioned, pre-bill anomalies, And I think that the only detection is where we are seeing tremendous amount of demand, strength, and bookings coming from, and that is on this outcomes base. And so in terms of outsize, you know, hard to say in terms of how you think about what is right size versus outsize, but what I would say is we are\u2014we see a path and have line of sight to iodine being creative in 2027. As it relates to EBITDA margins, I would say we do not, and look at this from a, we're not optimizing QA's particular quarter, and so what you're seeing in Q4 is the timing related to iodine. You're also seeing a bit of timing related to natural spend that comes towards the end of the year. We feel confident in the 43% EBITDA margin on a full-year basis, and that's how I would think about the EBITDA margin profile.",
+   "startSeconds": 3444.32,
+   "endSeconds": 3524.98
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Charles Rhyee",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Great, thanks. If I could just have one follow-up. You mentioned, right, some of the factors impacting revenue. One was the lapping of three large, you know, faster than expected montations than 25. Does any of that carry into the first part of next year? I'm just trying to recall if some of that impacted 1QF26 such that we would have a tough comp in 1QF next year. Thanks.",
+   "startSeconds": 3526.64,
+   "endSeconds": 3550.64
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Alpana Wegner",
+   "speakerRole": "CFO",
+   "text": "Yeah, as I look forward to 2027, I see much of the year-over-year comp-related challenges that we've had in 2026 that we've spoken to throughout the year being behind us, and we look forward to sharing maybe a bit of a cleaner, simpler view as we go into 2027.",
+   "startSeconds": 3551.0,
+   "endSeconds": 3567.58
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Charles Rhyee",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Great. Thank you. Helpful.",
+   "startSeconds": 3569.14,
+   "endSeconds": 3570.6
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question comes from Jailendra Singh with Truist Securities.",
+   "startSeconds": 3573.65,
+   "endSeconds": 3577.63
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Jailendra Singh",
+   "speakerRole": "Analyst \u2014 Truist Securities",
+   "text": "Thank you, and thanks for taking my questions. You've given a lot of detail on the headwinds affecting the fourth quarter revenue outlook. On the flip side, what are the potential upside drivers you think could happen in Q4? Could faster implementation activity, like stronger transaction volumes, or maybe better conversion of the existing backlog? And which of these drivers do you have the greatest visibility to today?",
+   "startSeconds": 3579.49,
+   "endSeconds": 3603.25
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Matthew J. Hawkins",
+   "speakerRole": "CEO",
+   "text": "Hi, Jalindra. Yeah, we'd say we're always focused on converting the strong demand and strong bookings and continued expansion within existing clients and larger platforms that we see to revenue. So we have dedicated teams focused on finding incremental opportunities to perform better than what we're communicating and to create upside to our plan. I just would reinforce what we've highlighted is mostly a timing and a mix issue in Q4 that we're always looking to do better than, but we want to kind of call it like we see it, we're focused on performing in Q4, and setting ourselves up for a strong 27 and a go-forward plan. Okay, thanks a lot. Thank you.",
+   "startSeconds": 3606.05,
+   "endSeconds": 3659.47
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question comes from Steven Valiquette with Mizuho Securities.",
+   "startSeconds": 3659.47,
+   "endSeconds": 3665.36
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Steven Valiquette",
+   "speakerRole": "Analyst \u2014 Mizuho Securities",
+   "text": "Thanks. Sorry for my raspy voice, a little bit under the weather here. But just another quick question on EBITDA. I wanted to focus just a bit more on the EBITDA dollars as opposed to EBITDA margin. I think the last four years in a row, you had a sequential increase in EBITDA dollars in the calendar fourth quarter each year versus the calendar third quarter. Obviously, for 2026, you're guiding for EBITDA, you know, dollars to be down sequentially. I think you just talked about the reasons why in one of the questions a couple of minutes ago. But I guess the question is really, is that the normal, you know, seasonal pattern? Should we expect that, you know, when years going forward that, you know, 4Q will go back up? And also, what is the single biggest factor driving that lower sequential EBITDA among all the things you mentioned?",
+   "startSeconds": 3667.8,
+   "endSeconds": 3711.44
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Alpana Wegner",
+   "speakerRole": "CFO",
+   "text": "Yeah, thanks for the question. I'd say a couple things there in terms of how we're thinking about Q4 EBITDA. The answer to the question on the single largest factor, I would say, is the top line near-term variability that we're seeing. You know, the printed digital certainly is a lesser impact to the margin than, for example, the iodine timing, as it is a much higher margin. So I'd say the mix of products there is being reflected in the EBITDA line. And the other thing I would say is, you know, all year we've been looking to continue to invest from an AI and product perspective. We are not necessarily, you know, optimizing for one quarter is how I think about it. I look at it more on a full year and on an annualized basis, and being at the 43% at the midpoint of our guidance, I think would be reflective of how we think about EBITDA margins going forward.",
+   "startSeconds": 3713.92,
+   "endSeconds": 3777.34
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "That concludes today's question-and-answer session. I'd like to turn the call back to Matt Hawkins for closing remarks.",
+   "startSeconds": 3785.75,
+   "endSeconds": 3791.47
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Matthew J. Hawkins",
+   "speakerRole": "CEO",
+   "text": "Well, thank you all for joining us today. We're pleased with the results in Q3, a testament to a strong and robust business with a good demand environment that we're converting to commercial momentum. And we're very appreciative of our team for working so hard to taking care of our clients, And we look forward to being in touch with you all. Thank you for your time today.",
+   "startSeconds": 3793.7,
+   "endSeconds": 3816.52
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "This concludes today's conference call. Thank you for participating. You may now disconnect.",
+   "startSeconds": 3818.58,
+   "endSeconds": 3823.7
+  }
+ ],
+ "corrections": []
+}

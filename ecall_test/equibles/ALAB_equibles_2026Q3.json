@@ -1,0 +1,465 @@
+{
+ "eventId": "1eef4841-3a58-4abf-8a6a-80eb9784abd8",
+ "ticker": "ALAB",
+ "eventTitle": "Astera Labs Third Quarter 2026 Earnings Call",
+ "callDate": "2026-11-03T21:30:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 56,
+ "totalTurnCount": 56,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Good afternoon. My name is Connor Meek and I will be your conference operator today. At this time, I would like to welcome everyone to the Astera Labs Q3 2026 earnings conference call. All lines have been placed on mute to prevent any background noise. After management remarks, there will be a question and answer session. If you would like to ask a question during this time, simply press star followed by the number one on your telephone keypad. If you would like to withdraw your question, press star one again. Thank you. I will now turn the call over to Leslie Green, Investor Relations for Astera Labs. Leslie, you may begin.",
+   "startSeconds": 0.53,
+   "endSeconds": 34.74
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Leslie Green",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, Connor, and good afternoon, everyone, and welcome to the Astera Labs third quarter 2026 earnings call. Joining us on the call today are Jitendra Mohan, Chief Executive Officer and Co-Founder, Sanjay Gajendra, President and Chief Operating Officer and Co-Founder, and Desmond Lynch, Chief Financial Officer. Before we get started, I would like to remind everyone that certain comments made in this call today may include forward-looking statements Regarding, among other things, expected future financial results, strategies and plans, future operations, and the markets in which we operate. These forward-looking statements reflect management's current beliefs, expectations, and assumptions about future events, which are inherently subject to risks and uncertainties that are discussed in detail in today's earnings release, And the periodic reports and filings we file from time to time with the SEC, including the risks set forth in our most recent annual report on Form 10-K. It is not possible for the company's management to predict all risks and uncertainties that could have an impact on these forward-looking statements or the extent to which any factor or combination of factors may cause actual results to differ materially from those contained in our forward-looking statements. In light of these risks, uncertainties, and assumptions, the results, events, or circumstances reflected in the forward-looking statements discussed during this call may or may not occur, and actual results could differ materially from those anticipated or implied. All of our statements are made based on information available to management as of today, and the company undertakes no obligation to upstate such statements after the date of this call, except as required by law. Also during this call, we will refer to certain non-GAAP financial measures, which we consider to be important measures of the company's performance. For example, the overview of our Q3 financial results and Q4 financial guidance refer to various non-GAAP financial measures. These non-GAAP financial measures are provided in addition to and not as a substitute for financial results prepared in accordance with U.S. GAAP. A discussion of why we use non-GAAP financial measures and reconciliations between our GAAP and non-GAAP financial measures in Outlook are available in the earnings release we issue today, which can be accessed through the investor relations portion of our website. With that, I would like to turn the call over to Jitendra Mohan, CEO of Astera Labs.",
+   "startSeconds": 35.92,
+   "endSeconds": 186.01
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Jitendra Mohan",
+   "speakerRole": "CEO",
+   "text": "Thank you, Leslie. Good afternoon, everyone, and thanks for joining our third quarter 2026 conference call. Today, I'll cover our Q3 results, market trends, and traction across our AI fabrics and signal conditioning portfolios. I'll then turn the call over to Sanjay to discuss our long-term growth profile, and that will cover our Q3 financial results and Q4 guidance. Astera Labs delivered outstanding results in Q3, with record revenue of $584.9 million, up 49% sequentially, and up 154% year-over-year. Operational execution was strong during that quarter, as we've broadened our customer base with new design wins and expanded our intelligent connectivity platform with the launch of multiple new products. Q3 revenue growth was broad-based, led by the high-volume ramp of Scorpio X-Series for scale-up networks. Scorpio was our largest product family in Q3, with Scorpio X series revenue crossing over our P series. Together, Scorpio represented over $1 billion in annualized revenues. This is an important milestone in our journey to be a critical rack-scale AI infrastructure solutions provider. Since our last earnings call, we have meaningfully expanded our portfolio with a record number of product launches. This includes the launch of ARIS-7, the industry's first PCIe Gen 7 copper and optical connectivity solutions. Leo2 and Leo X-series smart memory controllers for AI and general-purpose use cases. And Orion, our new compute-agnostic rack-scale architecture targeting enterprise AI and inference applications. Together, these innovations broaden the markets and applications we serve, creating greater value for our hyperscaler and enterprise customers, while supporting a diversified, long-term revenue growth profile. Our design and activities picked up significantly in Q3 at both new and existing customers. Scorpio is increasingly establishing itself as a diversified AI fabric platform, with momentum extending across both X-Series and P-Series portfolios. In Q3, X-Series shipped to two customers across multiple platforms, and we expect to deliver pre-production volumes to additional new customers during the current quarter. The P-Series similarly broadened its footprint across multiple platforms, including two U.S. hyperscalers in Q3. Beyond AI Fabrics, we see additional vectors for diversification. Taurus 800-Gig solutions are qualified in shipping in volume to our lead customer and are currently sampling across several additional customers. Leo Momentum continues with qualifications completed across several customers, including two hyperscalers, and we expect to ramp volume shipments in mid-2027. Our custom solutions business is also seeing a substantial increase in design activity as the number of opportunities have broadened over the course of the year with over 10 active engagements. Finally, our platform business, anchored by our Orion reference architecture, is generating strong early customer interest with initial shipments expected to begin in 2027. AI infrastructure demand continues to strengthen, with our hyperscaler customers reporting strong revenue growth from AI services, yet the physical inputs, wafer capacity, grid power, and memory supply remain tightly constrained. That combination puts a premium on utilization. At the same time, the workload mix is shifting to inference, where continuous reasoning loops multiply the traffic crossing the fabric. Operators now optimize for two things, latency to deliver faster time to first token, and accelerator utilization to drive dollars per token. A Scorpio AI fabric is purpose-built for exactly these metrics. As token economics become increasingly important to our customers, let me highlight the differentiated capability driving Astera's success in AI fabrics. First, Radix. Our portfolio of Scorpio X devices, including the industry's largest 320-lane configuration, enables large cluster sizes for PCI-like scale-up AI fabrics. Scorpio X high lane count helps to maximize scale-up domain sizes while enabling an all-to-all flat topology to allow AI accelerators to communicate at full bandwidth with low latency. This is particularly important for AI inferencing as fewer hops reduce collective communication latency, allowing resources to be spent on compute rather than moving data between switches. Increased utilization results in higher tokens per second and ultimately greater monetization from the same accelerator investment. Second, intelligence. Conventional switches just move packets. Scorpio X series is AI workload aware and participates in collective communication and computation. Hardware accelerated hypercast and in-network compute offload AI operations such as all reduce and broadcast from the accelerators directly into our fabric. Delivering up to a 2x improvement in collective performance. Similarly, Fabric-attached LEO memory controllers for KVCache offload deliver significant improvement in time-to-first token and tokens per second. By utilizing advanced AI-aware capabilities enabled by Scorpio and LEO products, customers can improve token economics and increase token output with the same number of accelerators. Third, software. Cosmos is a software layer that transforms our AI fabric and smart connectivity solutions into infrastructure that our customers can deploy, manage, and operate efficiently at scale. Cosmos software spans our entire portfolio, is broadly adopted across the AI ecosystem, and extends from device-level diagnostics to fabric and rack management. Cosmos speeds rack deployment by resolving connectivity issues in software instead of costly hardware spins. Then keeps RAC online with fabric-wide telemetry and predictive fault detection. It also configures and manages hypercast and in-network compute. So our software directly participates in the AI workload running on XPUs, in addition to managing the connectivity infrastructure. Faster time to revenue and higher utilization of AI infrastructure are the reasons why Cosmos is driving new design wins across our product portfolio. These differentiated capabilities are optimizing performance and increasing XPU utilization, which is rapidly expanding our opportunity funnel and accelerating design win conversion. As a result, we expect to deliver strong diversified growth with our AI fabric portfolio through increasing value to our customers and continued expansion of our dollar content per AI accelerator. Today, our content per XPU across fabric switches and copper signal conditioning can exceed $1,000 per XPU. We expect our next-generation AI fabric products alone to contribute well beyond $1,000 per XPU. Over time, we aim to address the entire scale-up switching temp, expanding from PCI Express and NVLink Fusion-based platforms today to systems based on UALink and other protocols. With the addition of memory controller and optical connectivity products, increasing AI fabric attach rates driven by next generation scale of protocols, including UALink, larger cluster sizes, and higher ASPs associated with each data rate transition, we see a path to doubling our total silicon dollar content per XPU with each new generation of AI platforms. In summary, Q3 marks another important step in Astera Labs' evolution. Record results were led by the high volume ramp of Scorpio X series and continued growth across our signal conditioning portfolio. We also saw a strong design win momentum across new and existing customers and launched a record number of products during the quarter. Looking ahead, we see significant opportunities across optical connectivity, custom silicon, memory solutions, and rack scale infrastructure that build on our core franchises, expand our addressable market, and position us for long-term growth. With that, let me turn the call over to our President and COO, Sanjay Gajendra.",
+   "startSeconds": 187.38,
+   "endSeconds": 688.6
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Sanjay Gajendra",
+   "speakerRole": "COO",
+   "text": "Thanks, Jitendra, and good afternoon, everyone. This quarter was an important inflection point for Astera Labs. We have evolved from a component-level supplier into a rack-scale infrastructure platform provider. We are now bringing together silicon, hardware, and software to solve connectivity challenges across the AI rack and ports over both copper and optical interconnects to improve XPU utilization and higher ROI. As we broaden our Intelligent Connectivity portfolio, we are increasing our silicon dollar content to thousands of dollars per accelerator across AI and cloud infrastructure while expanding our addressable market opportunity. Our foundation today comprises of two core revenue-generating franchises, AI Fabrics and Signal Conditioning. And it's rapidly expanding across four additive market vectors, including optical connectivity, custom silicon, memory solutions, and our rack steel infrastructure platforms. As AI systems scale, the challenge is no longer simply connecting more accelerators inside a server. As Jitendra mentioned, customers are building larger scale-up domains that need more bandwidth, lower latency, and smarter ways to move data to improve token economics. Our real-world experience deploying scale-up networks in production volume is helping us define workload-specific high-value feature sets. Based on these factors and increased attach ratios, we believe we can more than double the dollar content per XPU in each subsequent generation. Signal conditioning remains the critical problem to solve as data rates double and AI clusters scale. As a result, we expect ASPs and attach rates for our new PCIe Gen 7 portfolio across optical and copper to expand versus the prior generation. In addition, our Aries, Gearbox, and Redriver solutions are expected to address new sockets within AI platforms. Taurus for 800-gig applications began shipping in volume during Q3, and we anticipate solid growth within scale-out Ethernet AECs heading into 2027, driven by higher ASPs and new program ramps. We are also sampling 3.2T retimers to multiple customers. Looking ahead, we are adding four growth drivers that materially expand our addressable market, starting with Optico. We continue to make great progress on our fiber connectivity business. At OCP last month, We introduced our first optical products, including smart optical drivers and TIAs optimized for scale-up PCIe Gen 7 topologies, addressing near-packaged and linear-plugable optics applications. We also demonstrated integration of our optical technology with our Scorpio X-Series fabric switches. Our smart TIAs and laser drivers will begin sampling this quarter to select hyperscaler and OEM partners for NPO applications, and we are actively working with multiple customers to extend PCIe fabrics beyond the rack to the pod level. With near-packaged optics for scale-up application, we see our TIAs and drivers unlocking additional content opportunity per XPU, and we expect these optical products to begin initial revenue contribution in late 2027. Longer term, we are fully... We are developing fully integrated optical engines with the goal of building an optically-enabled Scorpio X-series fabric switch. In 2030, we estimate the scale-up optics interconnect opportunity to be a $40 billion market, which we will service through our high-density fiber-attack solutions and optical engines for NPO and CPU applications. Moving to custom solutions, the AI accelerator landscape continues to broaden and diversify, driving demand for purpose-built, intelligent connectivity. Interest and activity for our custom offerings have accelerated in 2026, and we are engaged with 10-plus opportunities now. We are developing custom fabric solutions, custom memory controllers for specialized inference applications, and IO chiplets for next-generation accelerator platforms. We expect initial shipments of these solutions to commence in late 2027 and ramp to volume in 2028. We are being selective and focusing on high-value custom programs looking to leverage our deep portfolio of connectivity IP, robust supply chain partnerships, and system-level expertise. Next is our memory solutions business, where we recently expanded our Leo smart memory controller family to address new applications and use cases. Leo X-Series is our new fabric-attached memory controller that pays with our Scorpio X-Series AI fabric to create a dedicated memory tier for KV caches and agent contacts. We also introduced LEO 2 E-Series and P-Series, which double memory bandwidth and capacity versus the prior generation and support both DDR4 and DDR5 BIMs. As memory constraints intensify, LEO lets customers expand memory capacity, pull standard memory across a rack, and reliably reuse. Previously deployed DDR4 alongside new DDR5 DIMMs. Engagement and design activity remains strong across a broadening set of hyperscaler and inference cloud customers. I'm happy to report that Leo2 products are now shipping in pre-production volume with high-volume RAM projected in mid-2027. Turning to platform solutions. We recently announced Orion, our compute-agnostic rack-scale reference architecture built to enable turnkey AI infrastructure solutions for inference cloud and enterprise customers. Orion spans six production-ready reference designs. Scales from 8 to 160 accelerators per cluster and integrates with Cosmos, our software management platform that is now enhanced to include Rack and Fabric Manager functionality. These reference designs leverage our portfolio of intelligent connectivity solutions, including AI Fabric, Smart signal conditioners, advanced memory solutions, and Cosmos to provide a tightly integrated, highly-performing platform. We are already seeing substantial interest from GPU and XPU suppliers, and Orion is on track to enter the market through our ODM and OEM partners in 2027. Fully loaded Orion RackScale designs contain greater than $100,000 in SRL apps content, creating another large additive market opportunity. In conclusion, we remain focused on execution and delivering substantial value toward AI and cloud infrastructure customers across silicon, hardware, and software. Design activity accelerated with wins across a broad set of programs and applications at multiple customers. Finally, a record number of product launches is broadening our portfolio, creating deeper synergies across our solutions, and expanding both our market opportunity and silicon dollar content per AI platform. With that, let me turn the call over to Desk.",
+   "startSeconds": 690.06,
+   "endSeconds": 1242.16
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Desmond Lynch",
+   "speakerRole": "CFO",
+   "text": "Thank you, Sanjay, and good afternoon, everyone. Today, I will review our Q3 financial results and then discuss our Q4 guidance, both presented on a non-GAAP basis. We delivered outstanding third quarter results with record revenue of $584.9 million, up 49% sequentially and 154% year-over-year. Growth was broad-based across our AI fabric and signal conditioning portfolios, led by the volume ramp of Scorpio X-Series. Revenue also diversified across a broader base of customers and platforms during the quarter. Scorpio became our largest product family by revenue in Q3, also with X-Series revenue surpassing P-Series. X-series revenue increased significantly as shipments expanded across multiple platforms and RADIX configurations, while P-series also grew sequentially as existing deployments expanded and new programs entered production. Within signal conditioning, ARIES growth was led by strong PCIe Gen 6 adoption across scale-up and scale-out applications. Well, Taurus also gained momentum as our 400 gig and 800 gig solutions ramped across scale-out applications. Non-gap gross margins for the third quarter was 72.4%, above our guidance of 72%. Non-GAAP operating expenses for the third quarter were $162 million, up 19% sequentially, reflecting continued R&D investment to expand an addressable market across our core franchises and emerging growth sectors. Non-GAAP operating margin for the third quarter was 44.7%, up from 39.1% in the prior quarter, an increase of 560 basis points, reflecting significant operating leverage as revenue scaled. Interest in other income was $13 million, and our non-GAAP tax rate was 11.4%. Non-GAAP net income was $243.4 million, resulting in non-GAAP diluted earnings per share of $1.32, up $0.52 or 65% sequentially from Q2. We ended the quarter with $1.38 billion in cash, cash equivalents and marketable securities, an increase of $125.3 million from Q2. The increase was primarily driven by record cash from operations of $179.2 million. Now, turning to our outlook for the fourth quarter, we expect revenue to be in the range of $730 to $750 million. At the midpoint, this represents 27% sequential growth. Growth is expected to be driven by the continued expansion of Scorpio X-series and P-series across both customers and platforms. Signal conditioning growth is expected to be led by PCIe Gen 6 retimer adoption in Aries and the ramp of Taurus 800 gig solutions. We expect fourth quarter non-GAAP gross margin to be approximately 72%. We expect fourth quarter non-GAAP operating expenses to be between $194 and $200 million, reflecting continued investment in our core AI fabric and signal conditioning portfolios, as well as additional investments in the growth opportunities outlined by Sanjay. We expect non-GAAP operating margin to be approximately 45%. Interest in other income is expected to be approximately $13 million, and we expect a non-GAAP tax rate to be approximately 12%. We expect a Q4 share count to be 187 million diluted shares outstanding. Overall, we expect non-GAAP fully diluted earnings per share to be between $1.62 and $1.66. In closing, Q3 was an exceptional quarter marked by record revenue, significant operating leverage, and the strategic milestone of Scorpio becoming our largest product family by revenue. Looking ahead, our growth drivers continue to broaden. Scorpio X-Series and P-Series are scaling across new and existing customers and platforms. In signal conditioning, Aries and Taurus are benefiting from growing adoption of next-generation connectivity standards. Beyond our core franchise, opportunities are emerging across optical, custom memory and platform solutions, reflecting the strategic R&D investment we have made to expand our portfolio and address full market. We will continue to invest across our portfolio, execute with discipline, maintain strong profitability, and deliver long-term value for our stockholders. This concludes our prepared remarks. I will now turn the call back to our operator to begin Q&A. Operator?",
+   "startSeconds": 1242.93,
+   "endSeconds": 1582.7
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "We will now begin the question and answer session. Please limit yourself to one question. At this time, I would like to remind everyone, in order to ask a question, press star, then one on your telephone keypad. We'll pause for just a moment to compile the Q&A roster. Your first question is from the line of Harlan Sur of J.P. Morgan. Your line is open. Please go ahead.",
+   "startSeconds": 1585.51,
+   "endSeconds": 1612.81
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Harlan Sur",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Good afternoon. Thanks for taking my question. And as always, great execution by the team. On the new Orion Rapscale reference architecture, you know, as large corporations like ours start to evaluate open source, open way models on premise. For lower token inferencing cost, control on things like model fine-tuning, and just more importantly, like internal data security, these customers are looking for compute platforms that can fit into their private data center architectures, like air-cooled, compact cluster sizes, flexibility on XPUs, CPU-supported. Orion seems to be that sort of perfect solution. So, what's been the interest level? Have you engaged with large enterprises? And what's the asteridollar content capture across the different configurations you offer?",
+   "startSeconds": 1614.35,
+   "endSeconds": 1661.16
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Sanjay Gajendra",
+   "speakerRole": "COO",
+   "text": "Great question, Harlan. Thank you so much. We are very excited with Orion. Like you correctly pointed out, enterprise AI is something that is a significant market. It's a very fragmented market with different workloads, and all of them need compute in a form factor that is readily available, but more importantly, it is workload specific. So what we have developed with Orion is that it's a GPU agnostic rack, meaning you can bring any GPU that you want that suits your workload or based on availability and things like that. The rest of the infrastructure is all defined, meaning the connectivity is all defined as part of the reference design, the power, the cooling, and other components that are essential. What Astera is providing are three main things. We are providing the entire reference architecture, whether it's at a box level or rack level. We're providing base ports that utilize our silicon that combines the fabric solutions, the memory solutions, the signal conditioning, and other components that are required in a well-optimized, fully tuned, and fully validated way. And then we're providing the software, which we're excited about because Cosmos has now gone from being a device-level software to being a rack-level and fabric-level. So it manages all the fabric, it manages the rack-level diagnostic, and other aspects that are involved in orchestrating the GPU performance. So overall, Orion is quietly addressing use cases like you outlined, and the Orion family will have multiple generations of it, which will obviously have higher and higher content. But the initial platform that we call Orion 1.0 that's based on PCI scale-up, we estimate about $100,000 of SDR content that will be monetized through components, through boards, and software.",
+   "startSeconds": 1663.28,
+   "endSeconds": 1789.88
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Harlan Sur",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Thanks, Anjay.",
+   "startSeconds": 1791.7,
+   "endSeconds": 1792.54
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question is from the line of Joe Moore of Morgan Stanley. Your line is open. Please go ahead.",
+   "startSeconds": 1795.44,
+   "endSeconds": 1802.62
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Joe Moore",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Great. Thank you, and congratulations. Can you talk about Scorpio X? You know, you hit the billion-dollar threshold. It's been such a steep ramp. Do you anticipate that there could be kind of a plateau as the products that ScorpioX is in that sort of matures before you get to UA-Link, or just help us out a little bit with what that progression may look like? And, you know, it seems like you're anticipating a sort of long tail for PCI Express, but also this transition to other protocols. Can you just talk about that dynamic?",
+   "startSeconds": 1804.42,
+   "endSeconds": 1835.23
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Desmond Lynch",
+   "speakerRole": "CFO",
+   "text": "Hi, Joe. It's Des here. Thanks for the question. We've been really pleased with our sort of execution throughout 2026, which really has shown broad-based strength across the portfolio. If you look at our growth in the second half of the year, this has really been led by scale-up deployments in the production volume ramp of Scorpio X series, which started in Q3 and will continue into Q4. This led to us being able to deliver almost 50% revenue growth in Q3, and using the midpoint of our guidance for Q4, we do expect to see a further 27% sequential growth. If I look further ahead, what I would say is that the initial Scorpio X platforms have completed much of their initial deployment ramps, and they'll be contributing at scale going forward. We expect Scorpio X to continue to grow, driven by new platforms and also additional customers layering into the model throughout 2027. And then if I look further ahead, given our experience with high-scale deployments, advanced feature sets, and our strong relationships with our customers, we are very well positioned for the next generation platform growth. And certainly beyond Scorpio, we're excited about the growth opportunities as we outlined in the call earlier. We continue to see growth in the new product areas of 87, LEO, and Optical products, which will all start layering into the model in 2027 and offer future growth opportunities. So overall, we're very pleased with our performance and overall momentum that we have across our portfolio.",
+   "startSeconds": 1837.58,
+   "endSeconds": 1934.26
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Great. Thank you.",
+   "startSeconds": 1936.62,
+   "endSeconds": 1937.54
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Desmond Lynch",
+   "speakerRole": "CFO",
+   "text": "Thanks.",
+   "startSeconds": 1938.76,
+   "endSeconds": 1939.24
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question is from the line of Blayne Curtis with Jeffries. Your line is open. Please go ahead.",
+   "startSeconds": 1940.76,
+   "endSeconds": 1946.64
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Blayne Curtis",
+   "speakerRole": "Analyst \u2014 Jefferies",
+   "text": "Hey, guys. Thanks for taking my question and nice results here. I wanted to ask on MPO, you mentioned some design progress there. You had some new parts at OCP on the analog side. Can you just maybe walk us through, you know, how would you think about all these different components layering in? And, you know, is there designs that you're working on for the full MPO solution now or is that a bit later?",
+   "startSeconds": 1947.38,
+   "endSeconds": 1971.96
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Sanjay Gajendra",
+   "speakerRole": "COO",
+   "text": "Absolutely now. So we, as we noted in the prepared remarks, we are planning to start sampling our NPO products to lead customers this quarter. We do expect roughly about six months of qualification and system level integration and all that. We do expect that revenue will start contributing towards the second half of 2027 from NPO deployments. And these are, again, components that we're servicing for going inside the NPO module, the TIAs and laser drivers and so on. So we do expect, you know, hundreds of dollars to come in per accelerator with the NPO type of products and solutions that we're building. Going forward, NPO, we do expect to continue to drive the growth beyond 2027, with CPO volumes coming in probably mostly in the 28-29 timeframe. Thanks, Roger.",
+   "startSeconds": 1974.35,
+   "endSeconds": 2035.36
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question is from the line of Papacilia of Citi. My apologies. The next question is from the line of Tore Svanberg of Stiffel. Your line is open. Please go ahead.",
+   "startSeconds": 2038.06,
+   "endSeconds": 2054.06
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Tore Svanberg",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Yes, thank you, and congrats on another record quarter. So you've got these four new big growth engines, and I agree, these are, you know, huge towns. You also stepped up the, or you're going to step up the OPEX quite a bit here in the December quarter. I'm just curious, you know, should we think of, you know, a lot of the OPEX for these four new business opportunities, you know, you know, is that still in the come? Or, you know, have you already made a lot of heavy lifting, you know, to target those foreign opportunities? Thank you.",
+   "startSeconds": 2055.58,
+   "endSeconds": 2087.46
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Desmond Lynch",
+   "speakerRole": "CFO",
+   "text": "Hi, Tor. It's Des here. We continue to invest in the business at the right level to support the high growth opportunities ahead of us. You are correct. We did see the OPEX step up to about $162 million in Q3. We expect it to continue to grow into Q4. But what I would point out is that our OPEX is growing slower than our revenue growth. So you're seeing a significant leverage within the model. So I would say that our OPEX growth is really driven by sort of three factors in the second half of the year. We continue to grow our headcount to support our customer programmes. Our headcount has doubled year over year from here. Secondly, I would say that we've seen additional variable R&D expenses in the form of waivers, masks, and IP expenses. And then lastly, as we continue to outperform our P&L model, we are seeing some higher variable comp from there. But again, what I would really reiterate is that we are seeing the significant leverage within the model. I think going forward, the right way to think about OPEX in the longer term is around 30% of revenue, and we're certainly underperforming that today, given the high revenue growth that we're seeing.",
+   "startSeconds": 2089.36,
+   "endSeconds": 2162.76
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Tore Svanberg",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Thank you.",
+   "startSeconds": 2164.34,
+   "endSeconds": 2165.12
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Desmond Lynch",
+   "speakerRole": "CFO",
+   "text": "Thanks.",
+   "startSeconds": 2166.42,
+   "endSeconds": 2166.9
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question is from the line of Ananda Baruah of Loop Capital. Your line is open. Please go ahead.",
+   "startSeconds": 2168.22,
+   "endSeconds": 2174.24
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Ananda Baruah",
+   "speakerRole": "Analyst \u2014 Loop Capital",
+   "text": "Yeah, good afternoon, guys. Congrats on the progress, and thanks for taking the question. Yeah, I guess, question clarification, you guys mentioned a couple times. of doubling the content for XPU with each new generation of platform. And I guess the question clarification is, is it each new generation of XPU, or is it each new generation of a sterile lab, like, you know, Gen 7, Gen 8, or is it something else? We'd just love to get context around that, how to think about that. Thanks.",
+   "startSeconds": 2176.28,
+   "endSeconds": 2213.02
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Jitendra Mohan",
+   "speakerRole": "CEO",
+   "text": "And a great question. This is Jitendra. So if you look at the content that we have in some of the highly loaded systems today, it already exceeds $1,000 of content on a per XPU basis across our fabric switches and signal conditioning products. As we go to the next generation of our products, we aim to add, you know, $1,000 plus content just from switching opportunity on a per XPU basis. So that kind of gets you to the first, you know, doubling as we speak. Then beyond that, as we go to the next generation of AI platforms or the next generation of XPU, we bring in additional content to bear on these platforms, which includes, for example, optical networking components that Sanjay just talked about, Leo memory controllers for KVCache offload and so on, as well as growing cluster sizes that drive higher ASP on a per-product basis, as well as higher data arrays that also drive higher ASP on a per-product basis. So if we model all of this out, we expect to get double the content on a per XPU basis on each successive generation of XPU.",
+   "startSeconds": 2214.48,
+   "endSeconds": 2280.02
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Ananda Baruah",
+   "speakerRole": "Analyst \u2014 Loop Capital",
+   "text": "Oh, boy. That sounds like a lot of content, Jitendra. I appreciate it, guys. Thanks a lot.",
+   "startSeconds": 2282.33,
+   "endSeconds": 2288.23
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Jitendra Mohan",
+   "speakerRole": "CEO",
+   "text": "Yeah, yeah. Our customers continue to build larger and larger cluster sizes, and as these cluster sizes go bigger, we get a higher attach rate. Thank you.",
+   "startSeconds": 2288.39,
+   "endSeconds": 2297.67
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question is from the line of Papasila of Citi. Your line is now open. Please go ahead.",
+   "startSeconds": 2300.77,
+   "endSeconds": 2306.73
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Papasila",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Thank you for taking my question, and congrats on the very strong riddles. So, maybe Jikandra or Sanjay, I just wanted to double-click a little bit on the prior 10-plus Scorpio X engagement you previously talked about. Any color on how many of those you expect to be meaningful ramps in the first half of 27? And maybe tied to that, how are you still thinking about UA-Link timeline? Do you still kind of see more of a kind of second half 27 story? And if that's the case, is it reasonable to assume that some of your current Scorpio X engagement will kind of turn into UA-Link engagement or opportunity?",
+   "startSeconds": 2308.82,
+   "endSeconds": 2351.0
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Sanjay Gajendra",
+   "speakerRole": "COO",
+   "text": "Yeah, thanks for the question. So, what we had guided was that there are more than 10 customers who are engaged on Scorpio X, so that those engagements continue to make progress in a very positive way. What we noted was that we, of course, have our lead hyperscaler platform that's now in production that's reflected in the Q3 numbers and also on the guide that we provided for Q4. What we also noted is in Q3, we started shipping the X-series Scorpio to an additional hyperscaler. So that's now in pre-production. So that should help us generate revenue in 2027. We do have backlog from multiple additional customers in Q4 for Scorpio X. So these are parts that will get shipped out this quarter, and then it'll go through its development and qualification phases in the first half of 27 and contributing revenue in the second half. Now, what is also happening is that because of all the results and performance that we are able to deliver to our customers with Scorpio X, with many of the unique features that we highlighted in our prepared remarks, the customers that have designed in are now adding new platforms or essentially using Scorpio X on new platforms. So not only are we growing the number of customers that are adopting Scorpio X, we're also seeing customers rapidly expanding the use of Scorpio X in multiple platforms that they're developing. So overall, I want to say the Scorpio X has taken off very well, reflected both in the pipeline opportunities as well as the revenue that we highlighted with Scorpio family exceeding a billion dollars of annualized run rate in Q3.",
+   "startSeconds": 2353.17,
+   "endSeconds": 2469.27
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Jitendra Mohan",
+   "speakerRole": "CEO",
+   "text": "Let me take the UALink question. So we continue to see the UALink ecosystem strengthened. There is more IP available. There are more vendors that are coming in with products for UALink. So overall, there's not a lot of change in the UALink from a customer standpoint. The customers who had focused on memory semantic-based protocols, such as PCI Express, continue to stay in that swim lane and will, as you said, over time convert to UALink. Our development of UA-Link products also continues. We introduced our Taurus family earlier this year, and we continue to work on the anchor sockets, on switching, and so on. In order to intercept them with the release of the UALink XPUs from our customers, so not much has changed. Those who are in the UALink swim lane continue there. Those who are in the Ethernet swim lane will continue in that swim lane. Overall, our strategy is to address the entire scale-up switching time. We have started with PCI Express, gone on to the NVLink Fusion, and actively working on UALink. And as we start to see more customer interest, we will address other protocols for scale-up as well.",
+   "startSeconds": 2470.2,
+   "endSeconds": 2536.4
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Papasila",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Got it. That's very helpful. Thank you.",
+   "startSeconds": 2539.14,
+   "endSeconds": 2540.94
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question is from the line of Sebastien Naji of William Blair. Your line is open. Please go ahead.",
+   "startSeconds": 2544.01,
+   "endSeconds": 2549.91
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Sebastien Cyrus Naji",
+   "speakerRole": "Analyst \u2014 William Blair",
+   "text": "Thanks, and good afternoon. Thanks for taking the question. I want to stay on the theme of Scorpio in particular, but maybe ask a little bit about the P Series. So Scorpio X Series revenue crossed P Series in the quarter. Can you maybe just comment on how we should think about the growth in P Series in Q4 and in 2027? It seems like X-Series has maybe more significant content but is more concentrated, while P-Series is perhaps lower content but has a broader set of customers. So just how should we think about the mix between those two products going forward?",
+   "startSeconds": 2552.76,
+   "endSeconds": 2583.76
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Desmond Lynch",
+   "speakerRole": "CFO",
+   "text": "Hey, Sebastian, it's Des here. We've been really pleased with our performance in the Scorpio P Series. In the third quarter, it grew a double-digit sort of growth, and I expect it to continue in Q4 at a similar sort of rate going forward. As we continue to look further ahead into next year, what we continue to see is the hyperscalers continuing to grow. We talked about having two hyperscalers growing in revenue in the second half of this year, so that'll continue to grow into next year. We continue to see a variety of engagements across different customers that continue to ramp. So we've seen this continue to be a meaningful part of the overall Scorpio ramp. Obviously, Scorpio X series, given the higher ASPs, that's going to be the dominant growth driver going into next year. But P series continues to perform really well.",
+   "startSeconds": 2585.68,
+   "endSeconds": 2642.88
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you.",
+   "startSeconds": 2646.29,
+   "endSeconds": 2646.87
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Sebastien Cyrus Naji",
+   "speakerRole": "Analyst \u2014 William Blair",
+   "text": "Thanks.",
+   "startSeconds": 2648.09,
+   "endSeconds": 2648.53
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question is from the line of Quinn Bolton of Needham. Your line is open. Please go ahead.",
+   "startSeconds": 2650.33,
+   "endSeconds": 2655.53
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Quinn Bolton",
+   "speakerRole": "Analyst \u2014 Needham",
+   "text": "I guess let me add my congratulations on the outlook. I just wanted to ask a longer term question. You gave us sort of four new product categories on the call, optical, custom, the memory controller expansion, and then the Orion rack level platforms. And I won't hold you to it, but of those four, would you say one is more likely than the others to hit 10% of revenue at some point over the next couple of years? Or how should we think about the relative growth rates of those four new opportunities?",
+   "startSeconds": 2657.78,
+   "endSeconds": 2685.9
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Sanjay Gajendra",
+   "speakerRole": "COO",
+   "text": "Yeah, so what I would start off by saying is that all the four are significant TANs, as you can imagine, with optical or the memory inferencing use cases. Custom is a huge opportunity out there, both for XPU Attach and some of the other XPU-like opportunities. So for us, and of course, the RAC is going into several enterprise and inference applications, the value proposition and form factor there is very different. So I would say if you start off, these are all big markets for us. So now it comes down to how are we able to develop the right product, make sure that we execute and deliver, and it's a matter of timing is what I would say. In other words, the most near-term opportunity that we're expecting in second half is all the optical RAM that we're expecting, specifically on the NPO side. So that is something that will have the most immediate effect from a revenue contribution standpoint. Custom silicon, that one is a muzzle that we have been building and making a lot of progress. Like we noted, we have over 10 engagements right now for doing custom fabrics, custom memory controllers, and so on. So this one, I would say, is going to be a significant opportunity for us, but I would say probably more in the 2028 timeframe. And the last one, Orion, to be a candidate, has been a fantastic reception since we announced it at OCP. A lot of folks are coming to us, especially enterprise folks and folks that are building XPUs and other accelerators. So that one, we will start launching the product, of course, through ODM and OEM partners that are building the system for us. So that will start contributing revenue in 27. We're yet to sort of get a full handle on exactly what that numbers would look like for the Orion platform. So we expect to provide more concrete data on that in our next quarterly call. But in general, the key message here is that all of these are substantial market opportunities. They all require innovation and execution that we have proven ourselves to be able to deliver as a company. So we are looking forward to playing in all this market and contributing additional growth engines to go along with the signal conditioning franchise we have and the fabric franchise that we have. So overall, if you can have six engines that are all pumping out great growth, I think we will have achieved the goal of being a great iconic company. Thank you, Simon.",
+   "startSeconds": 2688.56,
+   "endSeconds": 2853.11
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question is from the line of Carl Ackerman of BNP Peribus. Your line is open. Please go ahead.",
+   "startSeconds": 2856.88,
+   "endSeconds": 2863.52
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Sam Feldman",
+   "speakerRole": "Analyst \u2014 BNP Paribas",
+   "text": "Hi, this is Sam Feldman. I'm for Carl Ackerman. Thanks for taking the question. So you're seeing strong growth with Aries. Can you delineate this growth between content uplift from the transition to PCIe Gen 6 versus unit growth? And more generally, how do you think about your retimer content for XPU as optics moves closer to compute?",
+   "startSeconds": 2865.78,
+   "endSeconds": 2885.28
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Jitendra Mohan",
+   "speakerRole": "CEO",
+   "text": "Yeah, that's a great question. We had a record quarter for ARIES, and ARIES family continues to grow. We started the company, actually, with the ARIES PCI Express Gen 4, and now we are going to Gen 5, Gen 6, and at OCP, we launched our Gen 7 portfolio. And as you correctly pointed out, there are two factors that are causing the ASP to go up. One is just the increase in data rate. So every time we double the data rate, we can expect to get a 20, 25, 30 percent increase in ASP from generation to generation. The other factor is that we also ship these devices in multiple form factors. So you have the chip down opportunity where the chip is directly sold around the board, but we also have the smart cable modules. Where the chip is sold in the form of a PC board that gets then built into an active electrical cable. And there we get a higher ASP. And just as importantly, we have these active electrical cables attaching into the scale-up part of the network. And therefore, we get a higher attach rate and overall growth in revenue. At the high level, I would say that we've been very happy with the growth of the Aries family. It continues to grow. It's grown from 24 to 25 to 26, and we expect it to grow in 27 as well. So the last point that you made is, you know, some of these links that were previously served with copper will get served with optics as we go into the next generation. And there is an opportunity for us to have even higher content because the dollars that we can get on a per link basis on optical links is much more than what we get on copper. In addition to that, there were several links that previously did not require any kind of retimers at all, which will now require both copper as well as optical content, and that's a great opportunity for us to continue growing the Aries portfolio.",
+   "startSeconds": 2888.34,
+   "endSeconds": 2991.75
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question is from the line of Simon Leopold of Raymond James. Your line is now open. Please go ahead.",
+   "startSeconds": 2997.58,
+   "endSeconds": 3004.02
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Jeff Koche",
+   "speakerRole": "Analyst \u2014 Raymond James",
+   "text": "Yeah, thanks. Jeff Koche in for Simon. Just wanted to ask you a quick question on the Marvell-Lomentum merger. Obviously, trying to bring silicon and photonics closer together, potentially enabling, you know, tighter co-design and improved power. I just want to get your take on this strategy. Do you think that this can provide a competitive advantage? And, you know, does it change how you are viewing, you know, how you're going to vertically integrate? Thanks.",
+   "startSeconds": 3005.97,
+   "endSeconds": 3039.12
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Jitendra Mohan",
+   "speakerRole": "CEO",
+   "text": "So Marvell and Lumentum are both great companies. We have good respect for both of them. So I'm sure they've thought through the strategy before getting into this combination discussion. So I'll let them comment kind of what they think about it. But I'm happy to talk about, you know, our own strategy for optical. So our strategy for optical is more grounded in scale up, right? Unlike the other companies, we are not yet focused on scale up or scale out or scale across. Our focus on scale-up, which is not a big TAM today, but as we talked about during the prepared remarks, we expect that to be a $40 billion TAM going forward. And all of the components that we need to address that TAM, we are building ourselves, starting with the electrical ICs, laser drivers, and TIAs for the NPO generation, and more complex EICs for the CPO generation. At OCP, we also showed our silicon photonics that goes into some of These NPO modules as well as the connectors that allow us to build full optical engines for NPO as well as CPO. These optical engines will then get deployed with our hyperscalers, and hyperscalers will continue to source laser components just like they do today with their existing vendors.",
+   "startSeconds": 3041.26,
+   "endSeconds": 3108.18
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Jeff Koche",
+   "speakerRole": "Analyst \u2014 Raymond James",
+   "text": "Great. Thanks a lot, guys.",
+   "startSeconds": 3111.77,
+   "endSeconds": 3112.57
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question is from the line of Tom O'Malley of Barclays. Your line is open. Please go ahead.",
+   "startSeconds": 3115.42,
+   "endSeconds": 3120.6
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Trip Smith",
+   "speakerRole": "Analyst \u2014 Barclays",
+   "text": "Hi, Tim. This is Trip Smith on for Tom O'Malley. Nice results, and thank you for the question. I was just curious if you could talk about the cadence of revenue growth into calendar year 27. I think there's some expectations that your lead customers' current generation builds are kind of peeking out in the 1Q timeframe, and then the next gen is not really expected to ramp until kind of closer to calendar year 28. So any color there would be super helpful. Thank you.",
+   "startSeconds": 3122.08,
+   "endSeconds": 3144.88
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Desmond Lynch",
+   "speakerRole": "CFO",
+   "text": "Hey, it's Des here. Thanks for the question. Obviously, we will not comment upon our end customers, you know, volume sort of ramp. I think I addressed some of this sort of earlier in the sort of Q&A, where I talked about our sort of, you know, the large scale that we've been able to generate on the sort of Scorpio X sort of platforms. The initial deployment has taken place, and they'll continue contributing in scale, sort of going forward. And we'll continue to see new platforms plus additional customers leaning into the model on a sort of go forward basis. I think it's important, you know, just that we also remember the scale that we've been able to generate in terms of our, you know, Scorpio X sort of family. I think Jitendra talked about, you know, a $1 billion sort of run rate been achieved in sort of Q3, and we're optimistic about our sort of growth prospects sort of going forward as we go into sort of next generation platforms as well.",
+   "startSeconds": 3146.67,
+   "endSeconds": 3202.23
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The next question is from the line of Bastien Falcon of Susquehanna. Your line is open. Please go ahead.",
+   "startSeconds": 3210.29,
+   "endSeconds": 3215.97
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Bastien Falcon",
+   "speakerRole": "Analyst \u2014 Susquehanna",
+   "text": "Thank you for taking my question. I'm filling in for Mehdi Hosseini. I guess I wanted to come back to your comment about the content that you're capturing by Orion RackScale designs. You mentioned that you capture about $100,000 of content per rack. You know, in your press release, you highlighted that those pods have from eight accelerators to 160. So I wanted to know a little bit more about how to think about that $100,000. You know, how many GPUs or accelerators are you taking into consideration for that estimate? And then my follow-up would be, you know, how should we think about the gross margin profile of the rack scale solutions relative to your long-term gross margin targets of 70 percent? Thank you.",
+   "startSeconds": 3218.35,
+   "endSeconds": 3273.91
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Sanjay Gajendra",
+   "speakerRole": "COO",
+   "text": "Yeah, so let me try to break it down for you. Thank you. So the Orion rack is designed to support up to 10 compute trees. Each computer can have up to eight GPUs or accelerators that are plugged in. So our content, which includes the fabric, the switches, and so on, they reside at the compute tray level to interconnect the GPU. So we do have content there. Now, some customers, rather than operating the 10 compute trays individually, they want to create a larger cluster, meaning operate the 80 GPUs as one unit. For that, they need a scale-up switch and a tray as well. So in those situations, there is additional hardware that is required. And, of course, when you think of 160 GPUs, we're talking about two racks that are talking to each other with connectivity going from the east to west type of topologies. So, in general, if you think about that kind of system, then the components that we are able to integrate in that includes, of course, all of our fabric and switch products, both at the computery level and at the rack level. It includes all of our signal conditioning products, retimers and such that would be required, including AECs, right? And then we are also, for the first time, monetizing our Cosmos software. So, Cosmos software, like I noted, has upgraded from. Being a component-level solution to a rack-level solution, a fabric manager, and so on. So that provides additional monetization points that adds to the $100,000 that I noted. And then the last point I would make is that, again, we are providing this as production-ready reference design. So, obviously, there is a certain amount of royalty that we get from our OEM and ODM partners that are taking that and providing it to their end customers, enterprise AI and inference cloud guys. So, all in all, there are three monetization points. It's the base ports that we sell, it's the software that we sell, and royalty that we get for the reference design. So, that's the way to think about how the monetization happens. When we said 100K, we're just talking about one rack, meaning 80 GPUs, even though the reference design itself can support up to 160, the 100,000 refers to a single rack. So that's the other point I want to emphasize. And overall, like I noted, this is just the beginning of the Orion story, meaning we'll have additional versions that brings in UVA link and liquid cooling and all that stuff. So in general, we do expect that we'll be able to add more value by doing a vertical integration of the components and software. And in terms of the margin itself, we do expect this to be accretive, just given the business model that I noted, where we are not only providing silicon, but we're providing software. And there is additional revenue coming in through the royalty approach that we're taking. So overall, it's meant to bring in top line, it's meant to be accretive to the margin that we have. But I will also like to call out and say this is early days for this platform. The interest has been great. We will, of course, keep updating you guys on how the business is growing. And I think in Q1, we'll be able to provide a lot more details on the impact for our overall P&L.",
+   "startSeconds": 3275.71,
+   "endSeconds": 3504.24
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you very much. There are no further questions at this time. I will now turn the call back over to Leslie Green for closing remarks.",
+   "startSeconds": 3506.91,
+   "endSeconds": 3516.26
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Leslie Green",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, everyone, for your participation and questions, and please refer to our Investor Relations website for information regarding upcoming financial conferences and events. Thank you so much.",
+   "startSeconds": 3517.4,
+   "endSeconds": 3527.74
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "This concludes today's conference call. You may now disconnect.",
+   "startSeconds": 3530.67,
+   "endSeconds": 3533.77
+  }
+ ],
+ "corrections": []
+}

@@ -1,0 +1,428 @@
+{
+ "eventId": "23937a10-b154-47aa-b8ff-7cba545e3310",
+ "ticker": "XMTR",
+ "eventTitle": "Xometry, Inc. Q3 2026 Earnings Call",
+ "callDate": "2026-11-03T13:30:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 50,
+ "totalTurnCount": 50,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 1,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Good day, and thank you for standing by. Welcome to Xometry's third quarter 2026 conference call. At this time, all participants are in a listen-only mode. After the speaker's presentation, there will be a question and answer session. As a reminder, to ask a question, please press star 11 on your telephone and wait for your name to be called. To withdraw your question, please press star 11 again. Please be advised that today's conference call is being recorded. I would now like to hand the conference over to your first speaker today, Shawn Milne.",
+   "startSeconds": 0.0,
+   "endSeconds": 30.66
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Shawn Milne",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Good morning, and thank you for joining us on Xometry's Q3 2026 earnings call. Joining me are Sanjeev Singh Sani, our Chief Executive Officer, and James Miln, our Chief Financial Officer. During today's call, we will review our financial results for the third quarter 2026 and discuss our guidance for the fourth quarter and full year 2026. During today's call, we will make forward-looking statements, including statements related to the expected performance of our business, future financial results, strategy, long-term growth, and overall future prospects. Such statements may be identified by terms such as believe, expect, intend, and may. These statements are subject to risks and uncertainties, which could cause them to differ materially from actual results. Information concerning those risks is available in our earnings press release distributed before the market opened today and in our filings with the U.S. Securities and Exchange Commission, including our Form 10-Q for the quarter ended September 30, 2026. We caution you to not place undue reliance on forward-looking statements and undertake no duty or obligation to update any forward-looking statements as a result of new information, future events, or changes in our expectations. We'd also like to point out that on today's call, we will report GAAP and non-GAAP results. We use these non-GAAP financial measures internally for financial and operating decision-making purposes and as a means to evaluate period-to-period comparisons. Non-GAAP financial measures are presented in addition to and not as a substitute or superior to measures of financial performance prepared in accordance with U.S. GAAP. To see the reconciliation of these non-GAAP measures, please refer to our earnings press release distributed today and our investor presentation, both of which are available on the Investors section of our website at investors.xometry.com. A replay of today's call will also be posted on our website. With that, I'd like to turn the call over to Sanjeev.",
+   "startSeconds": 33.48,
+   "endSeconds": 161.28
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Sanjeev Singh Sahni",
+   "speakerRole": "CEO",
+   "text": "Thanks, Sean. Good morning, and thank you for joining our Q3 earnings call. Our continued robust growth and stellar Q3 results demonstrate the expanding strength of our AI-native marketplace. Q3 was a record quarter for Xometry across many fronts, including revenue, cross-profit, marketplace cross-margin, and adjusted EBITDA. Q3 also marks several major A $1 billion plus revenue run rate, our highest ever marketplace gross margin, and our first quarter of GAAP profitability. Q3 revenue increased 40% year-over-year to a record $252 million, our second consecutive quarter of at least 40% growth. Marketplace revenue increased 43%, driven by broad-based strength across many verticals and increasing buyer adoption. We drove strong structural enterprise growth as we expanded wallet share with large existing accounts. Our proprietary AI models are effectively optimizing conversion, buyer growth, and market share gains. The strength we saw in Q3 has continued in Q4. We're off to a strong start in the quarter and are once again raising our outlook for the year. We expect strong compounding growth and operating leverage to continue for years to come. I will start by reiterating the fundamental thesis of our long-term growth. We have penetrated less than 1% of our massive $275 billion custom manufacturing TAM. This is a market that remains largely offline today, still run on email quotes and multi-day turnarounds. The majority of it is still sourced within 30 to 50 mile radius of the factory floor. To me, the gap is the opportunity. We are in the opening innings of a digital transformation, and our ability to capture the massive untapped opportunity gives us strong confidence in our long-term growth trajectory. Our marketplace is well-positioned to capture this demand. The three consecutive quarters of 40-plus percent growth in our marketplace are direct evidence that the product-led strategy put in place last year is working. We are defining the e-commerce playbook in custom manufacturing and raising the experience bar for buyers and suppliers everywhere. I will now spend a few minutes providing updates to our key focus areas. First, I will talk about establishing Xometry as the digital infrastructure for custom manufacturing. Our confidence in driving the next S-curve of our growth stems from our ability to apply our core AI models to a decade plus of proprietary data. The intelligence we derive from our data gives our customers the confidence in manufacturability of their part, the instant pricing options we present, and Xometry's ability to source the part optimally. The depth of our data and intelligence is unrivaled in custom manufacturing. That same intelligence is now extending beyond our marketplace, embedding natively into partnership environments like Siemens Design Center, proof that intelligence itself, Not just the marketplace around it, is the infrastructure other platforms want to build on. More broadly, we see this as geometry becoming the connective layer between design intent and actual physical production. Siemens is the first, but not the only place we expect to integrate our intelligence. Deep technical integration is a critical pillar of our product-led growth strategy, establishing seamless AI-native digital threads that remove friction from the custom manufacturing workflows will be an ongoing focus. We are making excellent progress on the Siemens collaboration, working as integrated teams across multiple products, regions, and departments. We are building native integrations to Siemens Design Center, bringing Xometry's manufacturability and pricing insight directly into the platform. We expect the beta launch in Q1, 2027, followed by a gradual ramp of customers to the various versions of Design Center throughout the year. In addition to the work within Design Center, there's also active collaboration between Siemens Supply Frame and Thomas, extending the value both teams can bring to their customers. We will share more as we hit milestones, and we expect Siemens' partnership to positively impact our 2027 operating results. Our second focus area is improving our AI native marketplace experiences. Our customer and supplier online journeys are rapidly defining the e-commerce playbook in custom manufacturing. As I have shared before, one of our core beliefs is that the B2B buying experience should be every bit as good as what people experience in their personal lives. The days of clunky B2B software, multi-step checkout processes, and waiting days for an email quote are simply over. What we are seeing is a generational shift in who is making manufacturing purchasing decisions. The engineers, procurement buyers, and supply chain lead roles are now full of dynamic, digitally native individuals. They expect the same frictionless experience at work that they have in their personal lives. When they find that Xometry can deliver, they become Xometry champions inside their organizations. On our Q2 call, we discussed enhancing our AI model capabilities in costing, sourcing, and process recommendations, a new generation of high-capacity, interconnected models that span the entire manufacturing journey. We are training these models on much larger data sets and retraining them more frequently, so every quote, order, and supplier outcome sharpens the outcomes for the next one. Hence, the smarter the platform gets, the faster we turn complex engineering inputs into comprehensive manufacturing and supply chain decisions. In Q3, we put that foundation to work. You can see the result in our financials. Q3 marketplace cross-margin was a record 36.0%, up 130 basis points from Q2. In Q3, we made further marketplace enhancements to reduce friction and improve buyer experience. We moved the majority of our buyer traffic onto our new e-commerce platform, which is faster, increasingly mobile optimized, and rebuilt from the ground up to be AI native. We are seeing that the platform is attracting more and more digitally native engineers. The new architecture is changing how fast we can launch product updates. We now deliver core buyer workflows at a fraction of the time that they would have taken a year ago. In Q3, these included a redesigned buyer dashboard with one-click reordering to drive conversion and repeat orders, and a shift to arise-by dates in place of lead and transit times to simplify supply chain decisions. Additionally, we added more than 100 custom materials to our instant-coating engine to expand marketplace selection. For our suppliers, in Q3, we launched the next generation of WorkCenter experience. The new homepage brings together job discovery, performance scores, and payout visibility, and it is now live for all U.S. suppliers. The enhanced job board adds filters, an on-screen 3D viewer, and drawing review. Since launch, suppliers are accepting work faster, and more jobs are matched to the right partner on the first offer. Suppliers can now find and win work that fits their capabilities more easily. I will now share advances we made in our third focus area, expanding our buyer and supplier networks. Our focus is on becoming the most expansive custom manufacturing e-commerce platform for our buyers and suppliers. We delivered strong active buyer growth during the quarter, with active buyers increasing 20% year-over-year to over 93,000. Our marketing Supporting teams have strengthened our MarTech and personalization capabilities, helping drive a record number of net buyer ads. Their efforts, combined with our AI model optimizations, are driving conversion rate improvements and continued robust buyer growth with improving marketplace unit economics. There are still millions of potential buyers to convert. Our partnership with Siemens and our other initiatives to become the infrastructure layer in custom manufacturing will further add momentum to these trends. We are ever more focused on expanding our global supplier network and improving our supplier experience. Our global network of over 5,000 active suppliers across the world remains a significant strategic advantage, giving buyers unmatched speed, capacity, and resilience. In Q3, we expanded certified capacity and ITAR sponsorships, strengthening U.S. manufacturing by helping suppliers win higher-value work. Additionally, in our domestic supplier network, suppliers are benefiting from Xometry's rapidly growing demand, enabling them to acquire new machines and create net new capacity. Our 2027 manufacturing outlook highlights that smaller manufacturers offer a key advantage as 44% of businesses under $50 million operate below 70% capacity, compared with just 16% of manufacturers above $100 million. As an asset-light marketplace, we are laser-focused on applying our AI investments, connecting these suppliers to demand at scale. Let me share an example of success one such supplier has found on our platform, a U.S. machine shop that joined the Xometry network in Q1 of 2025. In its first full quarter, they did about $140,000 of work, ramping rapidly to nearly seven-fold to $1 million in Q3 of 2025. As they grew with Xometry, they added ITAR and ISO certifications, opening up new job demand from aerospace, defense, and medical device industries. Over the last 12 months, they earned over $2.3 million through Xometry, enabling investments in new CNC machining centers, lathes, and laser engraving capability. This is the Scriveel in action. Xometry brings increasing job flow, partners invest in capacity and capabilities, and we deliver against customer demand. Our fourth focus area is deepening enterprise engagement. We continue to deliver robust enterprise growth. Our Q3 revenue from our largest customers increased by over 40%. At the top of our enterprise funnel, we delivered accelerating 26% year-over-year In Q3, we expanded our partnership with TradeCentric to add purchase order automation and invoice automation to our punch-out connection with customers' e-procurement systems. The integration works with more than 220 e-procurement solutions, including Coupa, SAP Ariba, and Microsoft Dynamics, and is available now to U.S. customers. Invoice-to-PO matching is now automatic before an electronic invoice is sent, which removes several manual steps between an order and payment. As geometry becomes more embedded in our customers' workflows, we are seeing continued wallet share gains and more predictable spend. We ended 2025 with four accounts spending at least $10 million annually. We expect more accounts to cross that threshold in 2026. This is driven by multi-year production programs across key end markets. For example, this deeper integration is exactly what we saw with a major defense prime facing demanding program timelines. The customer initially projected a six-month manufacturing and assembly lead time. However, by leveraging 15 suppliers in our network and our rapid DFM capabilities, the customer was able to shrink, design to Thank you. per year enterprise marker. The final focus area I will share is leveraging services opportunities. Our services offerings under Thomas helps us engage with suppliers who aren't yet in the marketplace ecosystem. Thomas has built the largest industrial manufacturing-focused digital sourcing network in North America, providing buyers access to over 500,000 suppliers. We are focused on improving our monetization on the Thomas platform and leveraging the vast network to supplement geometry's supplier capacity. We made strong progress on our Thomas platform in Q3. We are building on this momentum and recently enabled faster marketing services execution by integrating specialized AI workflows into Thomas marketing services. Additionally, we will soon launch We will launch our first collaboration with Supplyframe and Thomas, driving incremental high-quality buyer traffic to Thomas. We will build upon this launch momentum to enhance our services business with additional e-commerce offerings. In conclusion, our momentum remains strong in Q4. We are raising our 2026 revenue growth outlook given robust demand on our marketplace and the strong execution of our teams. We expect strong compounding growth to continue in 2027 and coming years, driven by our initiatives as we rapidly scale beyond $1 billion. I'm very excited about the road ahead, and before I hand it over, I want to thank our entire team. The $1 billion plus run rate milestone we are reporting today is the outcome of a lot of hard work across all our teams worldwide. I am proud of the pace at which teams continue to execute our product-led growth strategy. I will now turn the call over to James for a more detailed review of Q3 Financials and our business outlook.",
+   "startSeconds": 162.66,
+   "endSeconds": 1145.7
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "James Miln",
+   "speakerRole": "CFO",
+   "text": "Thanks, Sanjeev, and good morning, everyone. Our record-setting Q3 performance demonstrates the compounding growth and operational efficiency of our marketplace, delivering both strong revenue expansion and margin improvement. Top-line performance was fueled by widespread adoption of our platform as we steadily gained market share. This robust growth was accompanied by further expansion in adjusted EBITDA margins, as well as our inaugural quarter of positive GAAP net income. These results highlight how Xometry is establishing itself as vital digital infrastructure within a historically offline and fragmented sector. Building on these outstanding Q3 results and positive Q4 momentum, we are lifting our full-year revenue and adjusted EBITDA guidance. Q3 revenue grew 40% year-over-year to $252 million. Q3 marketplace revenue was $238 million, and services revenue was $14.4 million. Q3 marketplace revenue grew 43% year-over-year, absorbing a 500 basis point tougher comparison relative to Q2 to deliver sustained strong growth. Q3 active buyers increased 20% year-over-year to 93,812, with a record net addition of 4,255 active buyers. These record net additions were driven by our product-led growth strategy, AI model optimization, and efficient marketing, including personalized pricing initiatives. Q3 Marketplace Revenue per Active Buyer increased a robust 19% year-over-year, Primarily due to increasing wallet share. We view accounts with at least $50,000 spend as the top of the enterprise funnel. In Q3, the number of accounts with last 12 months spend of at least $50,000 on our platform increased 26% year-over-year to 2,172, with 133 quarterly net ads. Enterprise investments continue to show strong returns, with accounts with at least $500,000 spend, again growing revenue over 40% year-over-year. Our enterprise strategy focuses on our largest accounts, each of which we believe have $10 million plus in potential annual account revenue. Services revenue grew approximately 2% year-over-year, with a gross margin of approximately 90%. We have focused on improving engagement and monetization on the platform, which remains a leader in industrial sourcing, supplier selection, and digital marketing solutions. Q3 gross profit was $98.7 million, an increase of 37% year-over-year, driven by a robust 44% year-over-year growth in marketplace gross profit. Q3 Marketplace Gross Margin was a record 36.0%, up 130 basis points, quarter over quarter. We are focused on driving Marketplace Gross Profit Dollar Growth through the combination of top-line growth and gross margin expansion. Our AI models are effectively optimizing conversion, buyer growth, and market share gains. In Q3, this led to record active buyer net ads, record marketplace gross margins, and increased leverage on marketplace advertising spent. We continue to expect marketplace gross margins to be higher in the second half of the year than the first half of the year. Over the long term, we expect to expand further into our target range of 35 to 40 percent. Our commitment to strong discipline and rigor in capital and resource allocation across all teams, while continuing to invest in growth initiatives, is reflected in our Q3 operating costs. Total non-GAAP operating expenses for the third quarter were $77.4 million, a 17% increase year-over-year, which is less than half the growth rate of our revenue. Q3 operating costs as a percentage of revenue improved 590 basis points year-over-year. In Q3, this was driven primarily by G&A and sales and marketing, which decreased 250 basis points and 330 basis points year-over-year, respectively. This reflects improving enterprise sales execution, efficiency of AI models, as well as strengthened MarTech and personalization capabilities. Marketplace advertising spend was a record low, 3.0% of marketplace revenue, down 200 basis points year-over-year, reflecting our optimization efforts, driving improved marketplace unit economics. We continue to invest behind our product-led growth strategy and our focus on driving increased automation with AI",
+   "startSeconds": 1146.76,
+   "endSeconds": 1473.23
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "James Miln",
+   "speakerRole": "CFO",
+   "text": "across operations and support.",
+   "startSeconds": 1473.23,
+   "endSeconds": 1475.33
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "James Miln",
+   "speakerRole": "CFO",
+   "text": "In Q3, Xometry reported its first quarter of GAAP net income, $1.9 million, compared to a GAAP loss of $11.6 million in Q3 2025, driven by our improving operational performance and asset-light model. Q3 adjusted EBITDA was $21.4 million, a record 8.5% margin, compared with 3.4% a year ago. Q3 incremental adjusted EBITDA margin was 21% year-over-year, driven by strong revenue growth, gross margin, and operating efficiencies. Our U.S. segment continues to show scaling profitability, with adjusted EBITDA margin of 10.3%, while our international segment, adjusted EBITDA, shows significant improvement year-over-year. At the end of the third quarter, cash and cash equivalents and marketable securities were $505 million. We generated $25.6 million in operating cash flow year-to-date through Q3, driven by strong operating leverage and working capital efficiency. In the third quarter, we invested approximately $15 million in cash capex, almost entirely software-related, reflecting our technology investments in the platform and accelerating product rollouts. We are focused on improving cash flow conversion given our asset-like model and limited capital spending. Our disciplined execution has led to strong revenue and gross profit growth in our AI-native marketplace, coupled with significant operating leverage and increased operating cash flow generation. We are focused on strategically balancing future investment with a relentless pursuit of operating leverage, given the vast market opportunity and our low penetration rates. As we rapidly expand beyond the $1 billion run rate, we have a clear trajectory for improving adjusted EBITDA margins while sustaining our investment in growth. Now, moving on to guidance. We are again raising our outlook for 2026, which includes higher revenue and profitability for the full year. For the fourth quarter, we expect revenue in the range of $254 million to $256 million, or 32% to 33% growth year-over-year. We expect Q4 marketplace growth to be approximately 35% to 36% year-over-year, driven by ongoing momentum from our growth initiatives. We expect Q4 services revenue to be flat to slightly up year-over-year. In Q4, we expect adjusted EBITDA of $22 to $22.5 million, compared to $8.4 million in Q4 2025. For the full year, 2026, we are raising our revenue growth outlook to approximately 37%, from 33% to 34%, driven by approximately 41% marketplace growth. For the full year 2026, we expect adjusted EBITDA in the range of $68 to $68.5 million, approximately $7 million higher than prior guidance, and approximately 20% incremental adjusted EBITDA margin. As we look further ahead, we believe that we are in the opening innings of a digital transformation with a very long-term growth trajectory. We expect strong, durable growth to continue to compound in the coming years, given the large, fragmented market opportunity and our strategic growth initiatives. We continue to target at least 20% incremental adjusted EBITDA on a full-year basis, above the $1 billion revenue run rate. We look forward to updating you on our Q4 call and providing a detailed outlook for 2027 at that time. Prior to taking your questions, I would like to extend my gratitude to our entire team. Today's strong performance is a direct result of their relentless execution, and I'm thrilled about the opportunities it unlocks for our future. With robust momentum, a large addressable market, and a proven team, we remain committed to fostering a values-driven culture where top talent thrives. Together, these factors give us immense confidence in what lies ahead. With that, Operator, can you please open up the call for questions?",
+   "startSeconds": 1476.58,
+   "endSeconds": 1752.7
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you very much. At this time, we will conduct the question and answer session. As a reminder to ask a question, you will need to press star 11 on your telephone and wait for your name to be announced. To withdraw your question, please press star 11 again. Please stand by while we compile the Q&A roster. Our first call comes from the line of Andrew Boone of Citizens. Andrew, your line is open.",
+   "startSeconds": 1753.68,
+   "endSeconds": 1778.5
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Andrew Boone",
+   "speakerRole": "Analyst \u2014 Citizens",
+   "text": "Thanks so much for taking the questions. I would love to get an update on Siemens. As we think about the progress you guys are making with the partnership, can you guys highlight any key milestones that we should be looking out for ahead? And then are there any additional details that we should be expecting as we start to flow this through in terms of expectations for 2027? And then for my second question, I'd love to talk about the growth of larger accounts, 40% revenue growth of accounts of half a million dollars. Can you guys just talk about the drivers of moving up market and the penetration of larger spenders on the platform? What does that imply for us looking from the outside in? Is that the move into larger orders? What does that do for revenue visibility? Can you just flesh out what exactly is driving that and the benefits for the platform? Thank you so much.",
+   "startSeconds": 1779.92,
+   "endSeconds": 1833.8
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Sanjeev Singh Sahni",
+   "speakerRole": "CEO",
+   "text": "Thanks, Andrew. This is Sanjeev. I'll take the question first. Happy to have James join in after. On CES, I think we are very, very happy with the progress we are making. The collaboration is truly global with integrated teams from multiple products, regions, and departments working on the effort. As we go through 27, like I mentioned on the prepared remarks, we'll start with a beta launch in Q1 27. And then Siemens has various different versions of Design Center. It's called an NX cloud and installed on the site. You will see, as we launch each one of these, we will actually come up with formal launch events together with Siemens that you will be made aware of. So you will start to see those happen throughout the year as customers are able to sign up freely and are able to actually use those. Lots of exciting action will happen on that front throughout the beginning, right, and you want.",
+   "startSeconds": 1836.56,
+   "endSeconds": 1897.04
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "James Miln",
+   "speakerRole": "CFO",
+   "text": "And, Andrew, I'll just kick off an enterprise incentive we'll be able to add in. I think, you know, what you've seen is sustained, durable enterprise growth as we really become more structural and embedded in the workflows, and that's getting increasing program volume with our largest customers. You know, we've talked about we ended 25 with four customers over $10 million. And we do expect more as the year goes on. And we ended last week over 140 accounts with more than half a million dollars spent. And we really, you know, continue to see great growth there. And the enterprise playbook is really driven by both technology and improving our sales efforts, driving increasingly adopting our enterprise tools, including TeamSpace, and the ability for us to punch out into ERP integrations, which further embeds solitary in the customer workflow. So we feel we're really becoming a strategic supply partner, which is giving us greater visibility and confidence in terms of the trends that we're seeing and the growth ahead.",
+   "startSeconds": 1898.98,
+   "endSeconds": 1964.9
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Sanjeev Singh Sahni",
+   "speakerRole": "CEO",
+   "text": "Absolutely. And I think to me, the other trend to marry that with is a growing number of greater than 500k accounts. While we continue to expand our margin, you saw a 36% margin that we reported, gross margin of the marketplace that we reported this quarter. It's the highest ever. So even as we continue to scale up our presence and integrations with the enterprise customers, some of the largest in the world, we continue to drive our gross margin higher, which truly is a testament to the product-led growth strategy that we've been talking about for the last year.",
+   "startSeconds": 1965.62,
+   "endSeconds": 1998.44
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you very much. Our next question comes from the line of Brian Drab of William Blair. Brian, your line is open.",
+   "startSeconds": 2001.95,
+   "endSeconds": 2009.17
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Brian Drab",
+   "speakerRole": "Analyst \u2014 William Blair",
+   "text": "Hi, good morning. Congrats on a great set of results here. First, on the record net ads, can you talk about what levers you're pulling there at this point in the company's life cycle that you're still adding that many customers in the quarter? And are you seeing more success at the larger enterprise customers or smaller businesses, you know, any insight into the breakdown?",
+   "startSeconds": 2010.51,
+   "endSeconds": 2041.53
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Sanjeev Singh Sahni",
+   "speakerRole": "CEO",
+   "text": "Thanks for the question. I would say the growth has been truly broad-based across categories, customer types, and products that we offer. To me, the growth is a testament to continued application of our product-led growth strategy. As you remember, we've been talking about as adoption continues to happen in large enterprises, buyers, once they get used to the truly exceptional e-commerce experience that we provide on our marketplace, they help us actually become not only proponents and champions for Xometry within their organization, but that actually kicks off an engine that helps us bring more buyers into the funnel. So therefore, I still believe we are at a very early stage of a very, very large pool of millions of buyers that are out there that we continue to go after. And with the partnerships like Siemens, that's also going to further accelerate as that comes on. But right now, our focus is on truly delivering on our five-part strategy, including pillars on that, which include exceptional experience on our marketplace and continuing to drive the volumes of active buyers and suppliers.",
+   "startSeconds": 2045.54,
+   "endSeconds": 2121.14
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Brian Drab",
+   "speakerRole": "Analyst \u2014 William Blair",
+   "text": "And I get that. I think that the team are executing well here through improvements we've had through product-led strategy and some martech and personalization efforts. And those are an important driver of us sustaining this over 40% marketplace growth, 43% growth in the quarter. I think we are seeing that our brand awareness investments are paying off. We're getting greater direct traffic, just as also I think the team are making a lot of progress in how we deploy our paid media spend across multiple channels, both owned and those that we're paying. So seeing, you know, great execution across and both from, you know, brand new buyers and new accounts as well as continuing to penetrate more deeply in existing large accounts with new buyers, which is great to see.",
+   "startSeconds": 2121.82,
+   "endSeconds": 2171.56
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Shawn Milne",
+   "speakerRole": "Head of Investor Relations",
+   "text": "And Brian and Sean, I just, you know, add on to what Sanjeev and James were saying, you know, with the corporate marketing initiatives and seeing good growth there and the MarTech improvements, what you see is improving marketplace unit economics overall. Our gross margin is up. Marketplace gross margin is up year over year. And our ad spend, you can see in our deck, is down to 3.0%, an all-time low. So, improving marketplace here in economics as well.",
+   "startSeconds": 2171.56,
+   "endSeconds": 2201.6
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question comes from the line of Nick Jones of BNP Parabas. Nick, your line is open.",
+   "startSeconds": 2205.91,
+   "endSeconds": 2214.37
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Nick Jones",
+   "speakerRole": "Analyst \u2014 BNP Paribas",
+   "text": "Great. Thank you for taking the questions. I have two. I guess as we think about kind of the active buyer growth algorithm from here, maybe into 27 and beyond, I think you said there's millions out there. How should we think about kind of one, kind of the right level of your ability to acquire new buyers as you kind of improve sequential and year-over-year nominal active buyers and of kind of the millions you see, you know, what is the mix that you think could maybe spend at least $50,000? And then I guess maybe kind of what ties into this is how should we think about kind of level of investment in international as the growth there continues to improve?",
+   "startSeconds": 2216.07,
+   "endSeconds": 2257.41
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Sanjeev Singh Sahni",
+   "speakerRole": "CEO",
+   "text": "Thank you. Let me start. I think the important thing to think about is we are at 1% of the penetration of the dam. At $275 billion, this is very, very early innings of a transition from offline to online for a custom manufacturing setup, which is truly, even today, really executed in a small radius of 30 to 50 mile radius from a factory. You couple that with the trends we have all seen in aerospace, defense, and physical AI, we are very, very encouraged that the movement offline to online is only going to accelerate, and that will continue to bring more buyers to look for best-in-class platforms like ourselves, which can continue to apply AI and our models to actually serve up the best experiences at the best price at the speed the customer reaches. And I think, to me, for an asset-like market base like ours, that really becomes a true advantage and brings the funnel of price selection speed that we've been talking about for a while to really drive the five-bar strategy.",
+   "startSeconds": 2257.41,
+   "endSeconds": 2334.02
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "James Miln",
+   "speakerRole": "CFO",
+   "text": "And I think in terms of that, international plays an important role in, like, we're seeing very strong performance there, similar unit economics, similar use cases for our buyers and suppliers. I'm excited about the opportunity of taking the playbook of enterprise and product-driven growth to international and to continue to see strong scaling there. We're very pleased in the quarter to see some good improvement on profitability there. This will remain an area of investment, but I think it's a key driver of both buyers and marketplace revenue growth over time.",
+   "startSeconds": 2336.02,
+   "endSeconds": 2379.28
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you very much. Our next question comes from the line of Brian Smilek of J.P. Morgan. Brian, your line is open.",
+   "startSeconds": 2381.78,
+   "endSeconds": 2388.54
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Andrew Boone",
+   "speakerRole": "Analyst \u2014 Citizens",
+   "text": "Hey, it's Andrew. I'm for Brian. Thanks for taking the question. Just wanted to follow up again on Enterprise Accounts, and if you could maybe talk about some of the gaining factors or remaining friction points that you might be seeing that may limit further wallet share expansion with existing Enterprise Accounts, and you'll be on there. Thank you.",
+   "startSeconds": 2390.88,
+   "endSeconds": 2410.16
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Sanjeev Singh Sahni",
+   "speakerRole": "CEO",
+   "text": "Thanks, Andrew, for the question. I think on the enterprise accounts, we are very, very focused on truly serving up our insights in the place where the customers continue to work. As you can imagine, our first pillar of strategy is to become the digital infrastructure for customer manufacturing. And the way the enterprise motions work is most enterprises prefer to have their employees stay within their current setup, right? So whatever platforms they use. And to that, integrations with TradeCentric and all of the procurement platforms are an example. The punch-out capability is an example. And then continuing to work on the Siemens platform with DesignCenter and scaling that is going to be important. So for us, we continue to double down on making it easy for our enterprise customers to work with us, whether that's working through our sales teams, working through our integrations. We are super happy in what we are seeing. You've seen the growth that we've given on TeamSpace. I mean, now at this point, we have 17,000-plus TeamSpace users globally. The punch-out integrations continue to scale. I mean, we ended the last year at, you know, four customers over $10 million, and expect that in 2026, you'll have, you know, that number go up as well. So the friction is not necessarily one that we are not solving. The friction is actually something we are extremely focused on removing, and structurally, that is helping us spin more and more.",
+   "startSeconds": 2412.95,
+   "endSeconds": 2503.33
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "One moment for our next question. Our next question comes from the line of Ron Josey of Citi. Ron, your line is open.",
+   "startSeconds": 2507.91,
+   "endSeconds": 2514.77
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Ron Josey",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Great. Thanks for taking the question. Sanjeev, I want to ask a little bit more about the new e-commerce architecture. You talked about just faster product updates and increasing conversion rates as a result. Help us understand a little bit more just on the product cadence and what we can expect going forward with the new architecture. And then, James, I want to ask a little bit more about capital allocation and plans here, given the strength of the balance sheet. Thank you.",
+   "startSeconds": 2515.97,
+   "endSeconds": 2539.19
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Sanjeev Singh Sahni",
+   "speakerRole": "CEO",
+   "text": "Thanks for the excellent question, Brian. Really appreciate it. Our efforts in the last year and a half with our product-led strategy has been truly making sure that the second pillar of our strategy, which is around improving the experiences for our buyers and suppliers Online stays true. I mean, like I mentioned on the prepared remarks, we've completely revamped the e-commerce platform. It is all internally now API-focused, so it is also very, very future-looking in terms of agenting workflows and how we integrate with those. We continue to actually focus on the most used journeys by our customers, whether they are pre-ordered as they shop. You heard about the process recommendation engine and what that's done for us, including pre-order, extension into post-order, so things like repeat, and how customers are able to repeat order quickly in one click. I think that's been the other big focus, things that I would expect from a truly world-class e-commerce platform. In fact, I take this opportunity to also talk a little bit about agent e-commerce, right, which is a true differentiation and strategic advantage for us. I will say our platform now with the API structure is already ready to leverage the AI architecture we've just pulled out and the supplier networks of the physical manufacturing of the products. That is a true advantage for us. Our marketplace is now focused on truly solving the complex order-to-part journey In fact, what we've already done, and it's some of the benefit we are starting to see in Q3, is agents today can already interact with our site, learning about selection, categories, and capabilities, and taking it back to the foundation models. In fact, internally, we are using agents to drive world streams that focus on our customer interactions. We are actually very, very focused on continuing to look at the trends around generative CAD and agent-like purchasing, which we think will further accelerate the digital transformation in customer manufacturing. And as you know, driving the offline to online is a core part of our strategy, and surfacing our insights into \u2013 as an infrastructure there for custom manufacturing is key to us. So you will see us continue to actually lean into the tailwind that we see from agent e-commerce as demand increases, and we continue to monitor that very, very closely.",
+   "startSeconds": 2541.9,
+   "endSeconds": 2697.26
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Shawn Milne",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Ron, it's Sean. I'm just \u2013 take a look at the investor overview that was posted this morning. There's a couple of new slides that talks about our AI architectural changes that we've made recently and the e-commerce playbook and changes to the marketplace that Sanjeev was talking about.",
+   "startSeconds": 2698.22,
+   "endSeconds": 2714.34
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "James Miln",
+   "speakerRole": "CFO",
+   "text": "And Rob, this is James. So on Capital Advocation, as you can see in here from Sanjeev, we've got a lot of exciting opportunities ahead of us that we're keen to continue to invest in in a disciplined manner as we grow strongly here and grow profitability and cash flow. As a reminder, we ended Q3 with $505 million in cash. That's after strengthening our balance sheet this year with a $50 million investment from Siemens, as well as approximately $250 million follow-on. This puts us in a strong position where, you know, we can focus on our strategy, investing in organic growth, focused on driving sustainable growth over the long term, as we continue to increase our profitability, and that follows through to cash flow. So we are looking at areas of inorganic growth as well, where we could, through specific tuck-in acquisitions in a disciplined way, expand our offerings and geographies to help augment our technology and talent and continue to drive into the large growth ahead. But overall, we want to maintain our balance sheet and flexibility. We have an asset-like model, and we're focused on investing for product network.",
+   "startSeconds": 2715.84,
+   "endSeconds": 2803.06
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "One moment for our next question. Our next question comes from the line of Scott Devitt of Rosenblatt. Scott, your line is open.",
+   "startSeconds": 2806.04,
+   "endSeconds": 2813.98
+  },
+  {
+   "speakerIndex": 17,
+   "speakerName": "Scott Devitt",
+   "speakerRole": "Analyst \u2014 Rosenblatt",
+   "text": "Thanks, and a great quarter and 4Q guide. I'm curious, as investors start thinking more about 27, 28, can you just talk through the long-term model build for the marketplace business? Should investors be focused on sequential growth based on historical trend and tested by two-year stack growth? Is it going to be simply growth in buyers and revenue per buyer? We'd like to better understand just how to think about, you know, the next few years. And then secondly, I'd love to hear your thoughts on, you know, implications of the Schneider Electric PTC deal, you know, how it fits into your view of the future of the industry.",
+   "startSeconds": 2815.22,
+   "endSeconds": 2856.56
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "James Miln",
+   "speakerRole": "CFO",
+   "text": "Hey, Scott, it's James. So, yeah, as we talked about on the call, you know, we're very excited about being at the opening in this area of this digital transformation. We see a very long-term growth trajectory. I think, as we've mentioned on the call already, you know, we see a lot of opportunity in continuing to grow out the buyers and buyer demand over time, both domestically and internationally. I think there's a lot of items and opportunities there to continue to see very sustained buyer growth. And then from a revenue provider perspective as well, the growth that we've seen as we capture more enterprise continues, I think, to have a lot of opportunity ahead. And, you know, I think as we, you know, get into the next year and give guidance what we'll be able to do there, give a little bit more color on the mix between international and domestic and our various other growth initiatives that give sort of balance between bio growth and retro bio growth.",
+   "startSeconds": 2859.0,
+   "endSeconds": 2927.52
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Shawn Milne",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Scott, the one thing I would just add on, you know, you can see in our slides and presentations, you know, we've said over the billion-dollar run rate, you know, we'll continue to deliver at least 20 percent incremental adjusted EBITDA margin. So if you're looking at EBITDA growth, keep that in mind.",
+   "startSeconds": 2928.54,
+   "endSeconds": 2945.82
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Sanjeev Singh Sahni",
+   "speakerRole": "CEO",
+   "text": "And to your question on the trends in the industry with this kind of BTC deal, actually, I think We are very, very excited about opportunities like that, where investments in the CAD space, together with manufacturing changes, is actually going to further accelerate the tailwind that we want to drive so hard, which is continue to focus on offline to online conversion. The more such collaborations happen, the more people will look for new solutions that are cutting edge and are best in class. And with the platform that we build, with the intelligence that we are actually servicing in other platforms, I think we continue to actually benefit from the changes that you're seeing with things like that. So very, very welcome and look forward to lots more.",
+   "startSeconds": 2947.1,
+   "endSeconds": 2994.24
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "One moment for our next question. Our next question comes from the line of Greg Palm of Craig Halem. Greg, your line is open.",
+   "startSeconds": 2996.69,
+   "endSeconds": 3004.05
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Greg Palm",
+   "speakerRole": "Analyst \u2014 Craig Halen",
+   "text": "Yeah, thanks. Good morning. I wanted to ask maybe a follow-up on the net buyer additions because that's what kind of really stood out to us. I mean, you're seeing this acceleration. Apart from like improved end market demand, are supply chain conditions worsening? Like is labor availability becoming a bigger risk? I don't know. It'd be helpful to get a little bit perspective on kind of some of these structural tailwinds that maybe you're experiencing. And then I guess as a follow-up in light of this, you've got Siemens ramping up next year. I know we've got to wait another quarter for formal guidance, but any way to sort of frame up, Sanjeev? I think you've said strong compounding growth expectations, just not exactly sure what that means.",
+   "startSeconds": 3005.49,
+   "endSeconds": 3046.69
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Sanjeev Singh Sahni",
+   "speakerRole": "CEO",
+   "text": "First and foremost, your question, I think I would say the challenges in the market, truly we are not seeing those at all. So, as you can see, when you're an asset-like marketplace, you are not tied down with a specific set of assets that continue to drag down any challenges that may happen in a specific segment or a part of the industry. For us, as an asset-like marketplace, which has truly applied AI in the field where we're looking at costing, sourcing, DFM at a very, very mining level, we're able to actually find capacity that is actually waiting for demand. And use that capacity to actually surface the, you know, opportunities that supply needs, but also continuing to make sure that in the process, our margin numbers continue to improve. You've seen us accelerate our margin, GM going up to 76%, while we've continued to scale. Again, that happens mainly because we apply that AI to find unused pockets of supply that the demand is really requiring. So I think these are the times when asset-like marketplaces always shine. At the end, we've seen that come true in other categories as well. So we are very positive on continuing to actually use that to our advantage and actually take market share from everybody who may be tied down by assets that they own. To your point on compounding growth. Yes, there is not a number in there that we can plug into a model just yet. Of course, we'll give you 27 guidelines in the next quarter. But to be very specific, like just the beginning of the innings that we are at, you've seen us drive significant growth in this market just in the last year and a half. And you can see we continue to, you know, target profitability and just to give it our growth. I think all of those pieces continue to come together as the asset-light model continues to find capacity that needs to run.",
+   "startSeconds": 3050.18,
+   "endSeconds": 3172.46
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "James Miln",
+   "speakerRole": "CFO",
+   "text": "Yeah, I think we're always balancing growth and profitability, but still very excited about that long-term opportunity that's ahead of us.",
+   "startSeconds": 3172.72,
+   "endSeconds": 3181.64
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "One moment for our next question. Our next question comes from the line of Eric Sheridan of Goldman Sachs. Eric, your line is open.",
+   "startSeconds": 3185.05,
+   "endSeconds": 3193.69
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Eric Sheridan",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Thanks so much for taking the questions. Maybe following on this theme and attacking it from a qualitative perspective of your philosophy around margins relative to growth. So given the growth momentum you have in the business now, how should we be thinking about sort of anchoring around the 20% of at least 20% or elements where your priorities might shift between optimizing for margin or optimizing for growth as we think about the long term and what that balance might look like? And the second part of the question would be, how should we be thinking about the scaling of margins internationally as the business builds in terms of the revenue base? Thanks so much.",
+   "startSeconds": 3195.94,
+   "endSeconds": 3239.56
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "James Miln",
+   "speakerRole": "CFO",
+   "text": "Thanks, Eric. It's James. I'll keep off and maybe have to essentially talk a little bit about our gross margin algorithms. I think it's two parts for it, really, because there's the gross margin that we talked about, and that's half to 35% to 40%. And within that, what we've seen this year is, as we've rolled out these improving algorithms, it's given us the ability to respond and those to respond to what we see in the marketplace, whether that's leading into market share driving or margin. So I think while the continued journey is into that long-term range, I think our marketplace responds to the demand signals that it's seeing, and we'll see that play out. On the operating expense side, I think, you know, there's just a very relentless pursuit of leverage here and focus and discipline across our teams, as well as utilizing automation and AI tools to help us continue to see improvements there. You've seen that in marketing over the last year, as well as in sales and G&A. And I think we'll continue to invest in product, which will also be able to improve operations and support over time as well. So I think that, you know, those are the algorithms that we're looking at. And with the large opportunity ahead, I think we've given you, you know, that framework of at least 20%, such that if we see the opportunity to drive to the, between market share gain and growth versus margin, we have that ability.",
+   "startSeconds": 3242.38,
+   "endSeconds": 3348.64
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Sanjeev Singh Sahni",
+   "speakerRole": "CEO",
+   "text": "And again, I think over the long term, we expect to expand further into our target range of 35% to 40% loss margin as well, which would actually continue our six-year trend of year-over-year growth in market risk-cost margins. So that commitment you have from us, the main drivers there for this continued expansion are, again, back to our five-part strategy that we spoke about and the continued delivery that you've seen on those elements already.",
+   "startSeconds": 3349.98,
+   "endSeconds": 3377.24
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "James Miln",
+   "speakerRole": "CFO",
+   "text": "And then on international, we saw some good progress this quarter, which I think we'll see in the second half here. And I think we'll continue to be focused on that improving. We've already, you know, when we look at the segment that you'll see in the queue, while third wall margins are eight and a half, the U.S. is at 10, so making really good progress towards the long-term target on marketplace to just leave the dollar margin. And, again, international remains a huge opportunity for us that we're excited about investing in.",
+   "startSeconds": 3378.34,
+   "endSeconds": 3415.32
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "One moment for our next question. Our next question comes from the line of Troy Jensen of Cantor Fitzgerald. Troy, your line is open.",
+   "startSeconds": 3417.93,
+   "endSeconds": 3425.93
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Troy Jensen",
+   "speakerRole": "Analyst \u2014 Cantor Fitzgerald",
+   "text": "Hey, gentlemen. Congrats on this nice stretch about great results. James, question for you, you kind of just hit on it a little bit. It was the international adjusted EBITDA. It was almost a break-even this quarter. I guess I was curious if there's more incremental flow through on kind of margins in international sales than the U.S., given just kind of where it is right now. And also, if I could throw in just a second question here, is the flow through margin for the Siemens channel also going to be greater than 20% incremental? Thank you.",
+   "startSeconds": 3427.23,
+   "endSeconds": 3458.15
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "James Miln",
+   "speakerRole": "CFO",
+   "text": "Thanks, Troy. Great. So, yeah, I think in international in the quarter, there was some expense favorability that I think is a little bit of a one-off. So, I think the flow through we had this quarter was particularly strong. I think that will balance out in Q4. Overall, I'd say, you know, the gross margin is pretty similar, and I think we can see us achieve the same, you know, Similar types of flow through as we're targeting overall when it comes, you know, as we get to 27 and over a long period. And to your question on Siemens, yes, exactly right. Without the sales and marketing associated with, you know, with having to acquire those buyers, when they do flow through, they should be flowing through at a higher incremental margin.",
+   "startSeconds": 3460.67,
+   "endSeconds": 3510.07
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Sanjeev Singh Sahni",
+   "speakerRole": "CEO",
+   "text": "I think, to me, the international opportunity truly is about growth. As we've said before, we've now created a playbook that you've started to see work in the U.S. We hired a new GM to meet Europe, and you'll see that same playbook being rolled out in international over the next few quarters, and that should actually truly be very exciting, given Europe historically has always been faster This is another trajectory for us, just growing even, you know, this quarter, revenue grew 32 percent, up from 29 percent even in June 2. So, even through this period, we are continuing to accelerate internationally, but there's lots more opportunity that's still untapped there.",
+   "startSeconds": 3510.07,
+   "endSeconds": 3557.81
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "One moment for our next question. Our next question comes from the line of Matt Swanson of RBC. Matt, your line is open.",
+   "startSeconds": 3560.91,
+   "endSeconds": 3568.49
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Matthew Swanson",
+   "speakerRole": "Analyst \u2014 RBC",
+   "text": "Great. Thank you guys so much for taking my questions. It feels like the last few quarters or the last year has kind of been the most rapid innovation cycle that we've seen from the company in terms of both product and updates. And then we're also seeing more and more, you know, partnerships, obviously Siemens, and then now with Tradecentric. Eric, could you just talk a little bit more about kind of how you think about your internal development cycle versus where you want to partner and then where you might want to kind of develop in parallel with partnerships?",
+   "startSeconds": 3570.11,
+   "endSeconds": 3598.73
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Sanjeev Singh Sahni",
+   "speakerRole": "CEO",
+   "text": "That's a very, very interesting question. I will say we have actually been always AI first as a company. The company started off with Instant Coding Engine IQE, which was built on a data science model. That data science model now we've converted into an interconnected set of models that span the entire order-to-part journey. As part of these integrations, as you very well called out, the true insight that we generate on the part through our DFM or the potential pricing that will hold in the real world and somebody will be ready to produce for, we want to surface that in other places. So to your point, when we actually surface with our first pillar of strategy, that intelligence in other marketplaces, that in other software tools and partners, that will not just be us. It will be actually joint development for those outcomes as well. In fact, I mentioned a little bit in my comment around Agentic that in Agentic, we are actually super excited about what we are seeing in, you know, generative CAD and the Agentic purchasing there. And in fact, those spaces are some of the hottest spaces for conversations that we continue to have in various players.",
+   "startSeconds": 3603.16,
+   "endSeconds": 3680.7
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. This concludes our question and answer session. Thank you for your participation at today's conference. This does conclude the program. You may now disconnect.",
+   "startSeconds": 3684.75,
+   "endSeconds": 3693.79
+  }
+ ],
+ "corrections": [
+  {
+   "metricLabel": "Total gross margin",
+   "transcriptQuote": "GM going up to 76%",
+   "transcriptValue": "76%",
+   "filingValue": "39.1%",
+   "filingForm": "8-K",
+   "filingFiledDate": "2026-11-03",
+   "filingDocumentId": "c31a9af4-e10b-434b-9a09-249dda28df5c",
+   "note": "Total gross margin: the transcript reads \u201c76%\u201d, but the company's 8-K filed 2026-11-03 reports 39.1%."
+  }
+ ]
+}

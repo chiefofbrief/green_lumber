@@ -1,0 +1,241 @@
+{
+ "eventId": "9f7f6cc8-d8c2-4f36-8289-a1beb15bb4cc",
+ "ticker": "GDS",
+ "eventTitle": "Q3 FY2026 Earnings conference call (announced in 6-K)",
+ "callDate": "2026-11-25T12:00:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 28,
+ "totalTurnCount": 28,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Ladies and gentlemen, thank you for standing by for GDS Holdings Limited's third quarter 2026 earnings conference call. At this time, all participants are in listen-only mode. After management's prepared marks, there will be a question and answer session. Today's conference call is being recorded. I will now turn the call over to your host, Ms. Laura Chen, Head of Investor Relations for the company. Please go ahead, Laura.",
+   "startSeconds": 2.539999999999992,
+   "endSeconds": 30.28
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Laura Chen",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you. Hello, everyone. Welcome to the third quarter 2026 earnings conference call of GDS Holdings Limited. The company's results were issued via Newswire Services earlier today and are posted online. A summary presentation, which we'll refer to during this call, can be viewed and downloaded from our IR website at InvestorGDSServices.com. Leading today's call is Mr. William Huang, founder, chairman, and CEO. We'll cover the business, demand, our bookings, and our capacity position. Mr. Dan Newman, our CFO, will then review the financial results. Before we continue, please note that today's discussion will contain forward-looking statements made under the safe harbor provisions of the U.S. Private Securities Litigation Reform Act of 1995. Forward-looking statements involve interior risks and uncertainties. As such, the company's actual results may be maturely different from the views expressed today. Further information regarding these risks and uncertainties is included in the company's filings with the U.S. SEC. The company does not assume any obligation to update any forward-looking statements except as required under applicable law. Please also note that GDS earnings press release and this conference call include discussions of unaudited gap financial information, as well as unaudited non-gap financial measures. The press release contains a reconciliation of the unaudited non-gap measures to the most directly comparable gap measures. I'll now turn the call over to Mr. William Huang. Please go ahead, William.",
+   "startSeconds": 31.819999999999993,
+   "endSeconds": 134.87
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "William Huang",
+   "speakerRole": "Chairman",
+   "text": "Thank you. Hello, everyone. This is William. Thank you for joining us. Let's start from the demand side. GDS is 100% focused on providing data center services in the China market. AI in China is developing at a fast pace. Demand for AI infrastructures is robust. At the beginning of this year, we made the decision to step up our bookings. After the first nine months of 2026, our bookings totaled 686 megawatts. Sales momentum continues, and we expect to achieve our full-year target of around 1 gigawatt. Over 80% of our... 80% of our new business is with the top three internet and the cloud customers in the China market. These are the highest quality customers who we have been serving for many years. We have been selective about new business. We only target others which rely on domestic technologies. All of our conscience. Our take-or-pay, with moving periods averaging 12 months. There's no material risk to our disclosed bookings. Our new projects are located in a few national hubs where land and power are available. There's a strong local and central government support for these markets. The approvals process keeps supply and demand in balance. Approvals are given based on proven demand, track record, and financing capability. We are consistently successful in obtaining approvals for new projects. We do not face any supply chain bottlenecks. As a result, Our certainty of delivery is high. We incur CAPEX based on customer moving schedules. We work closely with our customers to face our CAPEX in sync with their deployments. The economics of our business are stable in terms of pricing, development costs, and the yields. At the current pricing level, we are able to generate reasonable risk-adjusted returns. We have a strong balance sheet. Our 1GbW bookings this year is fully funded with our current financial resources. We can access all the debt we need from the domestic banking market at low interest rates. We can also access the domestic equity markets through our asset monetization strategy. Looking ahead, we see plenty of opportunity in the market. However, we will remain selective about committing to new business. We will continue to take a high-disciplined approach. With that, let me hand over to Dan for more financial discussion.",
+   "startSeconds": 134.87,
+   "endSeconds": 371.27
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Dan Newman",
+   "speakerRole": "CFO",
+   "text": "Thank you, William. Our objective is to create value to media shelves by pursuing the following strategies. One, selectively target new business that satisfies all our criteria. Two, invest at low risk on the basis of take or pay contracts. Three, generate steady growth. Four, monetize assets to recycle capital, and lastly, maintain a sound balance sheet. GDS is making good progress towards achieving all of these objectives. We've stepped up our bookings, taking on high-quality, low-risk business, which will feed through to higher billings. As we cycle through next year and into 2028. We established one of only two data center REITs listed on the Shanghai Stock Exchange. We're now at an advanced stage of seeking regulatory approval for the first post-IPO acid injection, which we expect to complete early next year. Step by step. We will build up our C-REIT so that we can continuously recycle capital on highly accreted terms. We are in the final phase of repricing legacy contracts when they renew. The process will be largely done within the next 18 months. While we are progressing, we already have high visibility. So, how the business will look over the next couple of years. It starts with the growth of our backlog. As shown on slide 9, at the beginning of this year, our total backlog stood at 450 megawatts. Assuming we achieved 950 megawatts of new bookings this year, And deliver 250 megawatts of new billings. We will end the year with a backlog of 1.15 gigawatts. Now let's look at the delivery of this backlog. As shown on slide 10, at the end of the current year, we expect to have total billings of 1.4 gigawatts. Allowing for construction and ramp-up periods, the 1.15 gigawatt backlog will be fully billable within two years. After adjusting for churn and asset monetization, we project that total billings at the end of 2028 will be over 2.4 gigawatts. This number is derived entirely. From what is contracted by the end of 2026. It does not take account of any future new business. On slide 11, we convert the billings numbers into EBITDA contribution. In line with our guidance, in 4Q26, we can generate around 5.5 billion RMB. We have adjusted EBITDA on an annualized basis. We add 2.5 billion RMB of incremental contracted EBITDA from the year-end 26 backlog. This assumes 2.2 million RMB of EBITDA per megawatt on average for backlog contracts. We then adjust for churn, asset monetization, and price reset, which we have quantified in terms of EBITDA impact. Taking all of this into account, we project annualized adjusted EBITDA in 4Q28 of 6.7 billion RMB, an increase of 21% over 4Q26. Thanks. Once again. This projection does not take account of any future new business beyond year-end 26. Turning to slide 11, let's look at how we will finance the delivery of this backlog. We expect to end the current year with 32 billion RMB of net debt. We add 16 billion RMB. For the cost to complete the capacity needed to deliver the year N26 backlog. This will be incurred over the next two years. We then deduct operating cash flow and cash proceeds of asset monetization. Taking all of this into account, we project that we will end 2028 with around 38 billion RMB of net debt. We consistently finance our new investment with 60% debt and 40% equity. The debt comes mostly from onshore project term loans. The equity comes from our existing cash resources, which are currently around 19 billion RMB, positive operating cash flows, and cash proceeds of asset monetization. We are fully funded to deliver the backlog. The conclusion of this analysis is that we have total contracted EBITDA of 6.7 billion RMB. Our net debt, after delivering the entire backlog, will be around 38 billion RMB, and we have the funds to do it. Back to the results on slide 14. On a pro forma basis, which adjusts for asset monetization and one-time items, revenue grew by 11.9% year-on-year, and adjusted EBITDA by 6.2% in 3Q26. We are on track to achieve our revised guidance for 2026 revenue and adjusted EBITDA. Turning to slide 16, organic CAPEX for the first nine months was $4.3 billion RMB. For the full year, we have revised our CAPEX guidance down from $10 billion RMB to $8.5 billion RMB. The reduction reflects a small adjustment to the timing of CAPEX payments. CAPEX incurred during 2026. We'll be around 12 billion RMB. Operating cash flow was 2 billion RMB for the first nine months, excluding one-time items. Turning to slides 18 and 19, at the end of pre-Q26, net debt to last quarter annualized adjusted EBITDA was 5.1 times. We have cash plus time deposits of around 19 billion RMB. We have specified 4 billion RMB in anticipation of redeeming a CV early next year. We are maintaining FY26 revenue and adjusted EBITDA guidance unchanged. As I mentioned, we are revising our CAPEX guidance to 8.5 billion from 10 billion previously. We'd now like to open the call to questions. Operator?",
+   "startSeconds": 373.0,
+   "endSeconds": 878.4100000000001
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. As a reminder, to ask a question, you will need to press star 1 and 1 on your telephone and wait for your name to be announced. To withdraw your question, please press star 1 and 1 again. For the benefit of all participants on today's call, please limit yourself to one question. If you have more questions, please re-enter the queue. Please stand by while we compile the Q&A queue. And our first question comes from the line of Yang Liu from Morgan Stanley. Please go ahead. Your line is open.",
+   "startSeconds": 879.8499999999999,
+   "endSeconds": 921.8199999999999
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Yang Liu",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Thanks for the opportunity. I have one question regarding the capex change. Is it just due to GDS can delay some of the cash payment to the suppliers, or it is also combined with customers' indication of a slow delivery schedule or pull forward, sorry, delay some of the A project under construction progress. Yeah, that's my question on the CapEx side. Thank you.",
+   "startSeconds": 924.05,
+   "endSeconds": 961.9200000000001
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Dan Newman",
+   "speakerRole": "CFO",
+   "text": "It's the first reason you gave. It's a small adjustment to the timing of payments to our CapEx suppliers. As I mentioned, the CapEx incurred over the course of 2026 will be around 12 billion RMB. The CapEx guidance is for the CapEx that we pay, investment cash flow. That number will be 8.5 billion, and the difference will be CapEx payables.",
+   "startSeconds": 963.1199999999999,
+   "endSeconds": 991.6400000000001
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Yang Liu",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Got it. But even with current moving schedule or the current domestic chipset production schedule, customers yet to see any indication of delay project delivery, right?",
+   "startSeconds": 994.0899999999999,
+   "endSeconds": 1007.9100000000001
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Dan Newman",
+   "speakerRole": "CFO",
+   "text": "No change at all to any of our plans or ongoing execution.",
+   "startSeconds": 1009.05,
+   "endSeconds": 1015.47
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Yang Liu",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Got it. Thank you.",
+   "startSeconds": 1017.53,
+   "endSeconds": 1019.1500000000001
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. We'll now move on to our next question. And our next question comes from the line of Sara Wang from UBS. Please go ahead. Your line is open.",
+   "startSeconds": 1020.3299999999999,
+   "endSeconds": 1034.16
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Sara Wang",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Thank you for the opportunity to ask a question. I also have one question. So we have seen a really steady improvement in utilization rate over the past few quarters. So I understand there will be more capacity coming online for the next two years. Could management give us some color on what's the expected range of utilization rate in the next two years? Thank you.",
+   "startSeconds": 1035.94,
+   "endSeconds": 1059.72
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Dan Newman",
+   "speakerRole": "CFO",
+   "text": "Thank you for highlighting our utilization rate, I think, is actually at the highest level it's ever been. If you look at our disclosures, you'll see that the capacity which we have under construction has increased significantly as a result of the higher level of bookings. Inevitably, as that comes into service. The utilization rate will dip down back into the 70s, but pretty much everything we're building is 100% committed, so it's only a transitional dip, and then utilization rate will come back up again and keep trending up into the mid to high 80s.",
+   "startSeconds": 1062.4,
+   "endSeconds": 1107.25
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Sara Wang",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "I see. Just a quick follow-up. So does that mean customer moving cadence or the speed of customer ramp-up after the new product delivered is similar with what I've seen before?",
+   "startSeconds": 1110.54,
+   "endSeconds": 1123.54
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Dan Newman",
+   "speakerRole": "CFO",
+   "text": "Yeah. We calculate our KPIs based on bringing into service the entire capacity which relates to a contract. But the... Contracts, on average, allow for a move-in over 12 months. So 100% of the capacity is when it takes 12 months for the customer to reach the stage where, at least based on the contract terms, it's pretty billable. So we have not made any change to our assumptions about customer move-in.",
+   "startSeconds": 1125.36,
+   "endSeconds": 1161.78
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Sara Wang",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "I see. Very clear.",
+   "startSeconds": 1163.9,
+   "endSeconds": 1165.4
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Thank you. Once again, to ask a question, you will need to press star 1 and 1 on your telephone and wait for your name to be announced. To withdraw your question, please press star 1 and 1 again. For the benefit of all participants on today's call, please limit yourself to one question. If you have more questions, please re-enter the queue. We'll now move on to our next question. And our next question comes from the line of Ellie Yang from Macquarie. Please go ahead. Your line is open.",
+   "startSeconds": 1165.6,
+   "endSeconds": 1197.06
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ellie Yang",
+   "speakerRole": "Analyst \u2014 Macquarie",
+   "text": "Thank you, management, for taking my question. I just have one question on your outlook for next year's supply. Just now you were talking about you see next year's supply chain bottleneck actually having limited impact. Can you elaborate a bit more? What are the key drivers behind your assumption? Is it mainly because you see that the current hyperscaler customers still having a sort of rich inventory existing, or do you feel like there will be an increasing amount of domestic chips contributing? Thank you.",
+   "startSeconds": 1198.89,
+   "endSeconds": 1236.39
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Dan Newman",
+   "speakerRole": "CFO",
+   "text": "The question relates to the customer supply chain in terms of accessing chips more rather than our supply chain. Our supply chain in the P.",
+   "startSeconds": 1239.02,
+   "endSeconds": 1250.18
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "William Huang",
+   "speakerRole": "Chairman",
+   "text": "Yeah, do you mean, let me clarify your question, you talk about our customer supply chain or our GDS supply chain?",
+   "startSeconds": 1250.66,
+   "endSeconds": 1260.34
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ellie Yang",
+   "speakerRole": "Analyst \u2014 Macquarie",
+   "text": "Well, because just now, William, you were talking about you don't see any supply chain bottleneck next year, so I just wanted to clarify whether your confidence is mainly because customers have shown to know your existing inventory.",
+   "startSeconds": 1261.84,
+   "endSeconds": 1277.92
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "William Huang",
+   "speakerRole": "Chairman",
+   "text": "Yeah, in terms of our supply chain, there's very confidence that not any bottleneck for us. So I think that's one of the advantages in China, right? So I think this is, we are very confident on that.",
+   "startSeconds": 1278.84,
+   "endSeconds": 1298.69
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ellie Yang",
+   "speakerRole": "Analyst \u2014 Macquarie",
+   "text": "And sorry, if I may follow up. So, in terms of our customer side, do you have the feedback from the hyperscalers that despite with the external volatilities that they are still having enough or rich enough inventory to sort of continue the current moving pace?",
+   "startSeconds": 1302.92,
+   "endSeconds": 1322.28
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "William Huang",
+   "speakerRole": "Chairman",
+   "text": "Yeah, I think we are, our assumption is very, very careful, right? So based on, we are very close communicating with our customer, our tracking, even we tracking their supply chain as well. So I think now, as I just mentioned, Or our assumption, our current number, our backlog, I think the delivery schedule will not change. We are confident on that. And as I mentioned, we are all relying on this, our bookings are fully relying on domestic technologies. So I think there's a key bottleneck that has not existed for us.",
+   "startSeconds": 1323.26,
+   "endSeconds": 1366.01
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ellie Yang",
+   "speakerRole": "Analyst \u2014 Macquarie",
+   "text": "All right, very clear. Thank you.",
+   "startSeconds": 1369.64,
+   "endSeconds": 1370.82
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Due to the time limit of today's call, I would now like to turn the call back over to the company for any closing remarks.",
+   "startSeconds": 1374.79,
+   "endSeconds": 1382.51
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Laura Chen",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Well, thanks all for joining us today, and we'll see you in the next five months.",
+   "startSeconds": 1384.03,
+   "endSeconds": 1390.05
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. This concludes this conference call. You may now disconnect your line. Thank you.",
+   "startSeconds": 1390.59,
+   "endSeconds": 1398.69
+  }
+ ],
+ "corrections": []
+}

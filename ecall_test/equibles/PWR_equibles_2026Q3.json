@@ -1,0 +1,641 @@
+{
+ "eventId": "dbc2f9ce-554f-4630-a626-e254ee0cfd42",
+ "ticker": "PWR",
+ "eventTitle": "THIRD QUARTER 2026 EARNINGS CONFERENCE CALL",
+ "callDate": "2026-10-29T13:00:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 78,
+ "totalTurnCount": 78,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Good morning, and welcome to the Quanta Services Third Quarter 2026 Earnings Call. At this time, all participants are in a listen-only mode. A question-and-answer session will follow management's prepared remarks, and we ask that you please hold all questions until that time. I will then provide instructions for the question-and-answer session. As a reminder, this conference is being recorded. If you have any objections, please disconnect at this time. I will now turn the call over to Kit Rupp, Vice President, Investor Relations, for introductory remarks.",
+   "startSeconds": 2.16,
+   "endSeconds": 36.64
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Kip Rupp",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, and welcome, everyone, to the Quanta Services Third Quarter 2026 Earnings Conference Call. This morning, we issued a press release announcing our Third Quarter 2026 results, which can be found in the Investor Relations section of our website at quantaservices.com. This morning, we also posted our third quarter 2026 Operational and Financial Commentary and our 2026 Outlook Expectations Summary on Quanta Investor Relations website. While management will make brief introductory remarks during this morning's call, the operational and financial commentary is intended to largely replace management's prepared remarks, allowing additional time for questions from the institutional investment community. Please remember that information reported on this call speaks only as of today, October 29, 2026, and therefore you are advised that any time-sensitive information may no longer be accurate as of any replay of this call. This call would include forward-working statements intended to qualify under the State Harbor from Liability, established by the Private Securities Litigation Reform Act of 1995, including statements reflecting expectations, intentions, assumptions, or beliefs about future events or financial performance. You should not place undue reliance on these statements as they involve certain risks, uncertainties, and assumptions that are difficult to predict or beyond Qantas' control, and actual results may differ materially from those expressed or implied. We will also present certain historical and forecasted non-GAAP financial measures. Reconciliations of these financial measures to their most directly comparable GAAP financial measures are included in our earnings release and operational financial commentary. Please refer to these documents for additional information regarding our forward-looking statements and non-GAAP financial measures. Lastly, please sign up for email alerts through the Investor Relations section of QuantasServices.com to receive notifications of news releases and other information, and follow Quanta IR and Quantas Services on the social media channels listed on our website. With that, I will now turn the call over to Mr. Duke Austin, Quantas President and CEO. Duke?",
+   "startSeconds": 38.46,
+   "endSeconds": 162.98
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "Thanks, Kip. Good morning, everyone, and welcome to Quanta Services' third quarter 2026 earnings conference call. I want to begin by thanking our approximately 95,000 employees. Their commitment to safety, to our culture of absolute performance, and to the certainty we deliver for our customers makes everything we will discuss this morning possible. This morning, we reported third-quarter results that meaningfully exceeded expectations with robust double-digit growth in revenues, adjusted EBITDA, and adjusted earnings per share, healthy cash flow, and record backlog of $64 billion. These results reflect broad-based strength across our segments, service lines, and in markets, and also the successful multi-year strategy we are executing and the investments we have made in it. Given the solid performance and the expected incremental strength in the fourth quarter, we are significantly increasing our full-year 2026 financial expectations across all metrics. This quarter, again, demonstrated the ability for our operating model to deliver with certainty at scale. The breadth of our portfolio, combined with the fungibility of our skilled workforce across multiple and markets, provides a significant competitive advantage. This flexibility allows us to strategically deploy resources where demand is strongest. Mitigate exposure to individual market cycles, and deliver more consistent, predictable outcomes for our customers and stockholders. WANA is embedded in the long-term planning of our industry-leading customers across the utility, power generation, and large load markets, and inbound demand is accelerating. We stay in front of our markets by remaining deeply customer-focused. Our customers want a partner that can plan with them for years in advance, align craft, labor, and supply chain solutions to their capital programs, and bring certainty to their projects and programs at a reasonable cost and in a way that delivers lasting economic benefits to the communities where these projects are built. Our reputation for delivering and our ability to mobilize people in supply chain quickly is driving the demand for our solution. That reputation was built in our utility business, which remains the foundation of Quanta. Utilities are being asked to double in size over time, and we believe the need to significantly expand and enhance the power grid for reliability, resiliency, and load growth is visible and necessary. We expect additional opportunities, including high-voltage transmission, Power generation, large load, and technology to stack on top of what we view as long-duration, compounding utility base, where we continue to extend our leadership position. These opportunities extend our visibility well beyond 2030. We see large transmission programs across the country making positive progress, from permitting and approvals to planning and engineering and moving closer to contract execution and backlog. Power generation opportunities are also active and in various stages, and we are encouraged by the stacking opportunity we see across our diverse markets building over the coming years. Technology is moving as fast as it can. Utilities are working to protect stakeholders, and Quanta sits at the nexus of facilitating both. The proven success of our operating model on the utility side of the business is also why technology and large-load customers are embracing it. The collaborative, solution-based approach we have built over decades serving utilities is exactly what we bring to those customers. As evidenced by our results this year, the demand for our solution is significant and growing. In this market environment, our scope and scale, the fungibility of our resources, and the solutions they enable are valuable. So committing our resources to the best overall opportunities has never been more important. We prioritize high-quality, well-capitalized, industry-leading customers that value our collaborative, long-term approach and have multi-year infrastructure programs. We believe the power of our portfolio is that it does not overly rely on the pace of a single market. It builds on broad, diverse, and resilient base, and is supported by an increasingly flexible craft workforce. Our self-performed model is designed to deliver on time and on budget at scale. None of this is possible without our craft labor. And you cannot buy craft. You have to build it. We are investing in curriculum and innovative training programs across our operations and creating industry-leading training environments, which allows us to attract and retain talent. We are growing our foreman and superintendent leadership, which we believe has a multiplier effect on our ability to enhance our craft and self-perform capabilities. Craft builds craft. We have invested heavily in our workforce for more than a decade. With a decade of strong double-digit compound earnings growth, the results speak for themselves. We are also investing in the expansion of our integrated fabrication solutions, which we believe is a workforce multiplier that increases speed and efficiency, quality, and schedule certainty. We apply the same absolute performance mindset to our capital deployment decisions. Each high-quality company that has joined our Quanta is a relationship often cultivated over many years. We are patient in buying great companies, and we are disciplined around our strategy. We culture and fit a primary criteria. Our recently completed acquisitions are great companies that strengthen our fabrication, engineering, and supply chain capabilities, and extend our ability to deliver integrated solutions for customers, and we welcome them to the Quanta family. We are proud of the exceptional results of our teams have delivered this year, and the larger programs across the utility, generation, and technology and load-centered markets are still in front of us. We are pacing ahead of the multi-year growth targets outlined at our 2026 Investor Day, and our conviction in Qantas' ability to compound profitable growth over the longer term continues to strengthen. We see the opportunity to deliver strong, double-digit, adjusted EPS growth again in 2027, supported by our record backlog and growing workforce. We remain focused on executing our customer success, deploying capital with discipline, and compounding earnings and stockholder value over the longer term. I will now turn the call over to Jayshree Desai, Quanta CFO, to provide a few remarks about our results. And 2026 guidance. And then we will take your question. Fishery?",
+   "startSeconds": 164.53,
+   "endSeconds": 611.75
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Jayshree S. Desai",
+   "speakerRole": "CFO",
+   "text": "Thanks, Duke, and good morning, everyone. The third quarter was an excellent one, with record results across the board. Revenue was $12 billion, up 57% from $7.6 billion a year ago. Adjusted EBITDA was $1.4 billion, up 69% from the third quarter of last year. And our adjusted EBITDA margin expanded to 12.1%. Adjusted diluted earnings per share was $6.06, up 82% from $3.33 last year, and GAAP diluted earnings per share was $4.55, more than double last year's $2.24. Third quarter operating cash flow was $1.5 billion, and free cash flow was $1.2 billion, both quarterly records. Turning to 2026 guidance, we now expect revenue to range between $41.3 and $41.6 billion, up approximately $1.9 billion at the midpoint from our prior outlook. We expect adjusted EBITDA to range between $4.4 and $4.49 billion, an implied margin profile of 10.7% at the midpoint, and adjusted EPS to range between $17.90 and $18.30. Regarding cash flow, after a historically strong first nine months of the year, we now expect free cash flow to range between $2.5 to $3 billion, which would represent another annual record and reflect greater than 60% conversion of adjusted EBITDA at the midpoint. During the quarter, we used our operating and financial strength to bolster our liquidity and financial flexibility, positioning Quanta to continue deploying capital in support of our growth strategies. In July, we upsized our revolving credit facility commitments to $2.98 billion and extended its maturity to July, 2031. In August, we issued $2 billion of senior notes, and in September, we prepaid the remaining outstanding balance on our term loan. We ended the quarter with $2.3 billion of cash and had only $20 million drawn on our revolver. Total liquidity was $5.2 billion, and our bank-defined leverage ratio was approximately 1.3 times, affording us ample capacity to support our strategic initiatives. Regarding acquisitions, we continued to deploy capital with discipline. Subsequent to our second quarter earnings release, we completed two acquisitions for approximately $245 million of consideration, net of cash acquired. As Duke mentioned, these companies bring leadership and management teams and management talent and strengthen our front-end engineering fabrication and supply chain capabilities, enhancing our ability to self-perform more scope and deliver costs and schedule certainty for our customers. We believe our strategy is materializing and to improve forward visibility. As of September 30th, we had record backlog of approximately $64 billion, a $10 billion sequential increase from June 30th, with backlog growth across each of our key markets. To close, we delivered a record quarter, significantly raised our four-year expectations, and strengthened our balance sheet, all of which positioned us well to continue investing our resources from a position of strength. As Duke mentioned, our conviction and our ability to compound profitable growth over the long term continues to strengthen. Additional detail and commentary on our 2026 financial guidance can be found in our Operational and Financial Commentary and Outlook Expectations Summary, both available on our Investor Relations website. With that, we're happy to take your questions. Operator?",
+   "startSeconds": 614.21,
+   "endSeconds": 843.17
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. We will now move on to the question and answer session. For today's session, we'll be utilizing the raise hand feature via the webinar. If you would like to ask a question, simply click on the raise hand button on the bottom of your screen. If you have dialed in, please press star 9 to raise your hand and star 6 to unmute. Once you've been called on, please unmute yourself and begin to ask your question. Again, that is star 9 to raise hand and star 6 to unmute if you have dialed in. We ask all participants to limit themselves to one question and one follow-up. If you have additional questions, you may re-queue, and those questions will be addressed, time permitting. Thank you, and we will now pause a moment to assemble the queue. Our first question will come from Ameet Thakkar with Dienbo Capital Markets. Please unmute your line and ask your question.",
+   "startSeconds": 845.17,
+   "endSeconds": 901.43
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Ameet Thakkar",
+   "speakerRole": "Analyst \u2014 Deutsche Bank Capital Markets",
+   "text": "Hi, good morning. Thanks, and congratulations, and thanks for the update. You know, your electric disease is run well above kind of your long-term growth framework. Kind of given what you're seeing in the utility generation and kind of face low-centered demand, what are the biggest constraints to sustain this level of growth in 2027? Is it kind of customer spending, labor, or simply available to kind of execute? Thank you. And then just on margins, how much of that strength kind of reflects favorable project execution versus kind of a mix or something more structural that we should think about as being sustainable? Thanks, guys.",
+   "startSeconds": 903.8,
+   "endSeconds": 940.68
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "I think the margin question, we had a great quarter. It's the third quarter. We got some leverage as well. I do think that when you're thinking through it, if you think about the employee count, how much growth we had organically, you know, you're growing. 7,000 employees, 6,000 employees on both the previous quarter and this quarter, and then like 25,000, 26,000 this year, it gives you some leverage with our training, and that's showing up. We've always said, look, we're pressing margins because of the training, but if we're getting that kind of leverage out of it, which I think is great, it's something that's certainly helping the margin profile of the company. Look, we can operate the utility business 10 to 12. We've said that all along. We're getting some leverage out of MEP in the business. You know, you're able to do some off-site manufacturing, do a lot of different things to increase efficiency in the field. So we're super happy with what we're doing and where it's going. Has it fundamentally changed? You know, it's moved up. The UI is still down. I do think we can do much better there. We can get into double digits. The profiles and things of that nature, as old work burns off and we start to get into the newer business there, that should move up. So, look, I like where we're going. I do think we can increase some margins, but it's not a margin story. I go back and say we're going to compound kind of the margin profile we've talked about. The utility business is still, call it, $20 billion or so of the electric segment. That's in the 10 to 12s, you know, call it 11. And then you have the other businesses that we're getting efficiencies out of. I would turn to the ROIC, though, and look at that growth. To me, like, we watch that a lot, what we're doing with return invested capital, And that's where you can go through the numbers on that at some point. But I do think that's what's driving that. As far as the growth and what's inhibiting the growth, I think the markets are there. We can't be everything for everybody. We continue to think that both the TANS, what gives me a lot of, you know, what I would consider optimism of the growth and us keeping that up is that we've done it for 12 years, well plus 20% growth. So I wouldn't bet against this on growth. And, yes, big numbers, but it's been big numbers in my career, so we're just going to continue to compound those. And when you think about the two TAMs, our utility business in the past, if you go back five years, we couldn't take advantage of the generation, the fossil generation, even the renewable generation. That wasn't us. We were in T&D. Now we have that whole addressable market, and I think it's a big deal when it goes unnoticed of how much TAM we have in the utility business. So if you look at that, Pam, it's there, and then you roll it over into what we're doing very early in our technology business, but the five largest technology companies will spend three times the capital budget. of the utility side. And we can perform the vast majority of that capital other than chips. So I like our chances to grow. We talked about, you know, it's not just next year. It's, you know, we gave five-year guidance, and we said 10 to 15. If we can compound, it'd be 20 plus. We had a hell of a year. It's setting up, and I'm looking at 28-29. I think we got growth out there as well, and you know, we're not going to give guidance today, but I feel highly comfortable with kind of the 15-20%, and we'll compound that as well, but it's super early. I got five months. I'm going to take my time.",
+   "startSeconds": 942.64,
+   "endSeconds": 1170.14
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question will come from Justin Hawk with Bye. Please unmute your line and ask the question.",
+   "startSeconds": 1175.72,
+   "endSeconds": 1182.52
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Justin Hawk",
+   "speakerRole": "Analyst \u2014 BofA",
+   "text": "That's prepared, but that's okay. So, obviously, really strong quarter here. I think the thing that stands out the most is the sequential backlog gain, and, you know, there was a tiny bit of the contribution from M&A, and you can talk about the NiSource scope. But it looks like there was a lot more beyond that, and there wasn't anything, like, specifically quantified as a large project win. I'm just curious if there was anything, you know, chunky, any of the 765 lines you've talked about. I know there were some questions on some hearings on some of those in Texas that seemed like they went favorable, but anything you can comment on kind of the contribution makeup of the backlog? Thank you.",
+   "startSeconds": 1184.72,
+   "endSeconds": 1226.34
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "No, look, it was broad-based backlog growth. I mean, our renewable business is fantastic. It went all the way across the segment. We did book the one my source, but that's a program. You know, if you can listen to their capital and what they're doing, it's a larger program. I expect us to book more there against that. It was both T&D and... And the power plant that we had discussed. And I really like what we're doing with the largest customers in the industry. We're staying in bond. They want to build fossil, we'll go build fossil. We're super happy to do it. We believe we have a good model to do that and de-risk the customer, the end customer as well as us. And I think that's key for us in that business. And when we look at just straight up, our distribution business is growing nicely, transmission business is growing nicely. So nothing really pulled in. We haven't started really the 765 build. It's much bigger than Texas. You have the Ohio work. You have MISO work. There's a lot of work out there that is not in backlog yet. In many ways, it's just getting started. We say it all the time, but I'm not seeing big projects. That's not what's making up the company today. And it's a heck of a growth underneath it without the stacking of those in here yet. So, I believe you'll see in the future, you'll start to see the generation business come into the business as well as the large transmission, which is not in there today. You know, we talked about growth. That's growth. That's stacking growth that we'll see in the outward years. So super happy where we sit. I think that we've done a real good job. I think the business... Ten years ago, five years ago, it was very transactional, and today I think it's more transformational, and we're running a transformational business that compounds earnings over time, and that backlog is broad-based.",
+   "startSeconds": 1228.37,
+   "endSeconds": 1347.24
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Justin Hawk",
+   "speakerRole": "Analyst \u2014 BofA",
+   "text": "If I could just squeeze one more in for Jay Shree just on the cash flow. It looks like there was a decent amount of prepayments in the contract viabilities. Is that favorable terms on the contracts, or is that really a function maybe of some of the prepayments on some of the modular and the capital investments you've made on the supply chain? I'm just curious the contribution of that in the working capital.",
+   "startSeconds": 1350.91,
+   "endSeconds": 1375.81
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Jayshree S. Desai",
+   "speakerRole": "CFO",
+   "text": "Yeah, thanks, Justin. No, as you can see, our working capital is continuing to improve. That is more of a function of the contract terms of getting on a significant part of our revenue, especially from our MEP, our EPC business, as well as our renewable business. All of those are contributing to that favorable working profile, working capital profile you're seeing. Our DSOs continue to improve. So we're pleased at where our free cash flow is coming in. You know, that's why we raised it for the year. There are some things we're doing around our supply chain, as well as the, as Duke mentioned in his prepared remarks, around the expansion around our OSM facilities that actually are a use of cash. So I would say in general, what we told you in March continues to be the right way to think about our cash flow profile around 55 to 60. This year we look to be at the high end of that, actually higher than that, and our expectation going forward will depend very much on the mix of work around those factors I talked about. But 55 to 60 is still the right way to think about it, Justin.",
+   "startSeconds": 1377.23,
+   "endSeconds": 1442.15
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question will come from Julien Dumoulin-Smith with Jeffreys. Please unmute your line and ask your question.",
+   "startSeconds": 1446.98,
+   "endSeconds": 1454.12
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Julien Dumoulin-Smith",
+   "speakerRole": "Analyst \u2014 Jefferies",
+   "text": "Andy, good morning to you. Nicely done. I've got to hand it to you guys. Seriously. Wanted to come back to a couple of things you said. First off, you said inbound interest is accelerating, I think, to quote you from the transcript, yet at the same time, Duke, you've put up two quarters in a row, I mean, several quarters in a row, but more to the point, just really exceptional quarters. Is it conceivable that you accelerate on the cadence of backlog additions, I mean, if I'm hearing you right? And then related to another point you made earlier here on rowing, how do you think about the skills of possible here, economic rowing here? I mean, you've been putting up a point or so every year, or maybe even more than that of late. Trajectory-wise, do you think that's the right cadence here to the forecast? And as much as you say you're focused on that row metric, just how do you think about what that trajectory could look like, if not margin expansion?",
+   "startSeconds": 1456.0,
+   "endSeconds": 1501.54
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "I mean, like, better terms on our contracts, so I do think we're generating, you know, free cash. At a faster pace, Vichery is probably unwilling to go there in guidance yet, but I do think that's happening. We are leaning into some supply chain building, which I'm worried about copper. I'm worried about other things, and so we will use that balance sheet to mitigate risk for our clients, and if they can't see it, I can, and so I get to see it broad-based, so we'll lean into some of those supply chain constraints to keep our people busy. Margins are expanding. The use of capital in these lighter capital businesses that we have, such as Inside, that's certainly a bigger portion of what we do, so it's going to expand the ROIC. And how fast, I'm not signing up for that quite yet, but it's certainly something that we're highly focused on and the cadence thereof. As far as backlog expansion, look, I believe we'll set records and continue to set records. The timing on that, it gets lumpy for us. A lot of MSAs coming in, a lot of good things happening. So what I would say is, I mean, we've stayed true to... It's not in backlog until it's signed. And so that, for us, some of that kind of billion-dollar beat over the last two quarters is because it's booked a bill. We're moving building to building or job to job without it ever hitting backlog. So, you know, I'm not sure how to classify that. Gap says for us, at least, not Gap. It's the way our... The SEC requirements and the way we think about it is its sign. So that's just how we're going to go about it and not over time. We've been doing it that way 10 years. We're not changing now. So it's just going to be that way. And I think you're going to get some lumpiness in it. I would say as far as what the outlook of the business and what we see, the inbounds coming in certainly is, you know, moving at a faster pace than it's ever moved in my career.",
+   "startSeconds": 1506.44,
+   "endSeconds": 1638.16
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Julien Dumoulin-Smith",
+   "speakerRole": "Analyst \u2014 Jefferies",
+   "text": "And then just on the data center front, real quickly to ask about that, how do you think about the rights to win and what this is going to look like? Is this a partnership, like, with NICE, for example, where you have, like, multiple sites, or how do you think about, you know, moving into that sector? I mean, obviously, it's stuff beneath the surface. You guys haven't released, especially smartly, already cooking, but how do you think about, you know, that TAM and tackling it and what we'll see more visibly?",
+   "startSeconds": 1640.88,
+   "endSeconds": 1663.42
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "Yeah, I just think we're doing it now. I mean, we're... You know, we're providing behind-the-meter generation that's going to utility generation, you know, so utility-scale generation today, I mean, and balance of plant and balance of facilities in multiple areas. So we're doing that today. We just didn't press release. We didn't say anything about it. We don't need to. We just go up, put the numbers up, and I think that's the key, but the clients and both from... The technology side, as well as our utility customers, we're in the middle of that, building that whole thing out. When you look at it in a geographic area, if we're doing everything in that area with our people, which we self-perform 85%, we have a lot of control of certainty. And we don't have people jumping trucks. We don't have the issues that others have, the scale of the company, the growth of the company, and what we're able to accomplish, because we can perform all of it, It's certainly beneficial to the end user and to the rate payer. And I just think if we're able to do more, we can certainly, you know, help with labor on those sites, those big areas. I mean, you have 5,000, 6,000, 10,000 people. If we can control that environment, it's certainly helpful. It keeps the wage pressures down and things like that. So, yes, I mean, the clients are coming to us. They see it on both sides. We're able to really, you know, give them something they want. They want certainty. They want speed. If that's the two things, the criteria, I like our chance. So, and that's what we're seeing today out there. So, I do think as we see it, you know, we're in the right spot doing the right things, and you'll continue to see more and more. We were about, if you look on a megawatt basis for MEP, and say it's 15 million a meg, you know, everybody has a different classification. CEO math or whatever you want to call it, but it's 15 million a meg. Say that the company was getting three or four million a meg a year ago. We're able to expand that into five to seven. And as it goes farther, that'll be seven to 10. So you can see us just capturing more and more of what the spend is per location. And that's not counting generation or utilities behind it. So we're getting more and more as we move forward. We're creating more verticals in the business. I like our growth patterns. I like our strategies, and we're doing well, so thank you.",
+   "startSeconds": 1665.16,
+   "endSeconds": 1810.36
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question will come from Nick Amicucci with Evercore. Please unmute your line and ask your question.",
+   "startSeconds": 1813.39,
+   "endSeconds": 1820.15
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Nick Amicucci",
+   "speakerRole": "Analyst \u2014 Evercore",
+   "text": "Hey, good morning, everyone. So, I just wanted to see, it seems like you guys are, especially this year, kind of positioning for the higher end of that 15% to 20% EPS CAGR growth target through 2030. Just wanted to see, like, kind of the probability seems in your favor that you're going to get to kind of that full stack scenario. So, I would just ask, like, how do you see the opportunities that would drive the full stack really coming together, and where do you see the company really kind of going from here?",
+   "startSeconds": 1821.44,
+   "endSeconds": 1850.94
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "Yeah, look, we're performing well above expectations. If you take the 20% on this year, you're well, you're already in basically the low end of the plan. And so very close to it. And I just, the acquisition profiles, the companies that we're able to acquire, what we see out there, what we see, and I'm not signaling that we're going to go make acquisitions. But we have in the past, and I continue to see opportunities for us to employ capital in the right places with the right businesses. If we see that and we continue down this path, sure, we're going to be well above plan and probably be talking about something different, you know. Earlier than five years, because we're going to have to. I do think, you know, as we see it, the markets, there's risk to the markets. There's things that are out there in these long plans. So that's why we give you a good CAGR basis. And we're ahead. We're certainly above 20. But we've operated above 20 on a CAGR basis for 12 years. And I think it's one thing to say it. A lot of people go out and they talk about it. Talk, talk, talk about what they've done. I just say, look at our past, look what we've done, and it's predictive of the future.",
+   "startSeconds": 1853.73,
+   "endSeconds": 1928.39
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Nick Amicucci",
+   "speakerRole": "Analyst \u2014 Evercore",
+   "text": "Definitely fair. And then as we kind of think about the past too, just you guys have always been very prudent on kind of the risk profile of kind of contracts. And so just wanted to make sure that kind of less than 15% of revenue that was tied to fixed price contracts, exceeding $300 million that you guys outlined at the investor day, is that still representative just given the magnitude of the recent awards and your recent acquisitions?",
+   "startSeconds": 1930.74,
+   "endSeconds": 1958.36
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "I mean, the way you define, I would say a risk profile, whether, how we define it, because you can define it in a fixed price. You can have UPIs or, you know, some measure that allowed it to be de-risked. There's a lot of ways to de-risk these things. The GMP profile is all the different ways to contract. So no matter what you call it, I'll look at every one of them, and I would say the risk profile of a company is in a better position than it's ever been.",
+   "startSeconds": 1960.59,
+   "endSeconds": 1990.36
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Perfect.",
+   "startSeconds": 1992.86,
+   "endSeconds": 1993.34
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "Thanks.",
+   "startSeconds": 1993.46,
+   "endSeconds": 1993.68
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question will come from Steven Fisher with UBS. Please unmute your line and ask a question. Thanks.",
+   "startSeconds": 1995.92,
+   "endSeconds": 2004.8
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Steven Fisher",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Good morning. Can you hear me okay?",
+   "startSeconds": 2005.1,
+   "endSeconds": 2006.2
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "Thanks, Steve.",
+   "startSeconds": 2008.62,
+   "endSeconds": 2009.28
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Steven Fisher",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Hey. Just, you know, Duke, you mentioned some of the larger transmission projects that you have in the pipeline here. How close do you think we are actually to getting those programs in backlog, and how should we think about in terms of the order of booking Texas versus Ohio versus MISO? Those are the few that you mentioned.",
+   "startSeconds": 2010.06,
+   "endSeconds": 2036.24
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "Yeah, I mean, I think we have LNTPs and things like that on multiple projects. We have things that we're doing with AAP, so we talk about that where we're doing some supply agreements and doing some agreements with them, and you can see what they're doing with their capital. I think the business is tripling, and we're super happy to work with Our clients and I think I'm not rushing them to get them signed. We want to take our time. Both sides need to. The environments are moving, and they have their own customers on the back side. We want to get it right, but we'll be on 765 and 27 for sure. Some of that's not booked already, so it's hard for me to say. Some are booking earlier LNTPs. We need to order material. Places and do some things like that. I think you'll see really good bookings, probably first half of 27, and even some starts. I'm not sure the cadence on that. It's hard to say. We're probably farther along in, I don't know, Texas, Ohio, probably the first two to go.",
+   "startSeconds": 2038.81,
+   "endSeconds": 2108.8
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Steven Fisher",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Terrific. And then, Duke, on your mission to provide certainty of delivery, do you think there's still some important big pieces that are missing, or are you really at this point kind of just filling in the more kind of strategic, focused, but smaller pieces of it?",
+   "startSeconds": 2110.83,
+   "endSeconds": 2128.61
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "I mean, we talked about it in length of any pulse wire transformers, and we thought that those would be the short items, and we're not wrong. So we've leaned into Transformer Breakers. This quarter, we've acquired a pole manufacturing facility and a company, a nice company that we've been talking to for over five years. And I think we see it, we see poles, you know, coming out of Mexico and various areas that, you know, we're waiting on material today. So we're going to solve those problems. I mean, it won't be, our growth will be dependent on the OEMs. It will. It always has been. Everyone's worried about our labor constantly, and we grew 26,000 people this year. So I'm waiting on material. I'm hoping they hurry up, and if they don't, we will lean into it. We have to to keep our customers moving, keep the supply chains moving, and, you know, we're not a manufacturer at heart, but if we need to be, we will be, and we're going to provide the solution to these clients when we see it. If we see issues out there, the company will lean into those issues with our clients and move it forward. It's the right thing for the rate payer.",
+   "startSeconds": 2130.65,
+   "endSeconds": 2202.17
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Steven Fisher",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Thank you. Fantastic, Porter.",
+   "startSeconds": 2203.93,
+   "endSeconds": 2205.31
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question will come from Jamie Cook with Truist Securities. Please unmute your line and ask your question. Jamie, if you were able to unmute your line.",
+   "startSeconds": 2206.9,
+   "endSeconds": 2225.16
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "That was a good question.",
+   "startSeconds": 2231.79,
+   "endSeconds": 2232.73
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "We will move on to the next question and potentially come back to Jamie one moment. Our next question will come from Michael Dudas with Vertical Research Partners. Please unmute your line and ask your question.",
+   "startSeconds": 2236.19,
+   "endSeconds": 2251.64
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Michael Dudas",
+   "speakerRole": "Analyst \u2014 Vertical Research Partners",
+   "text": "Good morning, Kip. Duke J. Shreve.",
+   "startSeconds": 2254.51,
+   "endSeconds": 2255.91
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "Good morning.",
+   "startSeconds": 2257.17,
+   "endSeconds": 2257.95
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Michael Dudas",
+   "speakerRole": "Analyst \u2014 Vertical Research Partners",
+   "text": "Duke, you highlighted maybe your thoughts on over the next several quarters, several years, what is the risk to the market or what your utility or hyperscalers are thinking about that might cause? Some delays or slowdowns, or is it just the supply chain and the labor issues that you guys have gotten your handles around to provide that turnkey solution? Because sometimes the market seems like the risk to the end of the cycle is quite dramatic relative to what appears reality is.",
+   "startSeconds": 2261.03,
+   "endSeconds": 2295.16
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "Yeah, I would just say our inbounds are, you know, accelerating as far as what our clients are telling us. I don't... So they're doing things in years, two years, kind of time frames, and the demand is there when you listen to calls, when we listen to them, and they're asking us for solutions out to well past 2030. So we're just basically positioning the company for what we're asked by the client. We're staying very close to the customer. I do think when you think about it. If you think about demand, it's out there. We're building a factory in 10 states, something like that, that's going to create close to 1,000 jobs against all these markets. So I'm waiting on power hookups in two or three factories, and the people that are building it are the people that are building data centers. So the very fungibility of labor, what we see here, I don't think labor is going to be the issue. I think it'll be supply chain, critical items in supply chain. It'll always... Thank you. You know, lean into these things. I mean, you can see what GE did yesterday or the day before, whenever they did that, the criticality of their supply chain. And we have to lean into it as well on the things that we do. So I like what the manufacturer doing. Almost every OEM is expanding. It certainly helps us. It makes me feel more comfortable with where the markets are going and our ability to be certain on the time frame. So as long as those things stay intact, you know, and the things that we're doing, the good that we're doing for the country out there with labor and communities and things like that, that I know the political rhetoric and all the rhetoric that's out there, but what reality is, is it's a very good thing for people and for teachers and for communities. And it's much like the Industrial Revolution. We're doing great things. The industries are doing great things. We're super proud to be a part of it, and we see growth.",
+   "startSeconds": 2297.28,
+   "endSeconds": 2419.73
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "We will now go back to Jamie Cook with Truist Securities. Please press star six to unmute your line.",
+   "startSeconds": 2426.27,
+   "endSeconds": 2433.13
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Jamie Cook",
+   "speakerRole": "Analyst \u2014 Truist Securities",
+   "text": "Can you hear me? Can you hear me?",
+   "startSeconds": 2436.5,
+   "endSeconds": 2440.1
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "Yes, ma'am.",
+   "startSeconds": 2441.4,
+   "endSeconds": 2442.14
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Jamie Cook",
+   "speakerRole": "Analyst \u2014 Truist Securities",
+   "text": "Oh, perfect. Sorry about that. All right, so now you get a tough question because I screwed up on this. I guess my first question, understanding, you know, the growth that you're seeing in data centers and looking at the margins, you know, relative to some of your public peers. As data center is, you know, one of the higher growth markets, and given where your peers are, your margins, why wouldn't structurally, you know, Qantas' margins, you know, improve greater than the 10% to 11% that you target? Is there any, like, structural reason why your margins can't be where your public peers are? And then my second question, just want to understand. How are you thinking about the M&A pipeline? Obviously, it's been, you know, focused on, you know, getting more in data centers, you know, but I'm just wondering how, if you want to move sort of out of power more so and consider other markets within your large load market that you talk about, like advanced manufacturing, you know, infrastructure, just wondering if we're going to start moving beyond power, whether, you know, besides utility data center, if that makes sense. Thanks.",
+   "startSeconds": 2442.94,
+   "endSeconds": 2510.34
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "I got it. So for the margins, I mean, I don't think anyone has a $20 billion utility business that we would be compared to. I don't know who it would be. Maybe all of them put together. So that said, I mean, if you fundamentally, we're not going above 10 to 12% in there by design. We're going to stay there. The rate payers, what we're pressing on, we're not doing it. So we'll compound it over time. It's been a great business for us. We're part of that industry, and we understand what it takes to be long there. What I would say is I see decades of growth for this company. We've done a nice job staying part of that fabric, and we're not going to get transactional. We're going to stay transformational and continue to compound. So that's going to be there in that business and continue to grow nicely in the utility business. As far as MEP, we are getting some efficiencies with our advanced manufacturing. We're doing some good things there. It is pressing upward on those margins in that segment. And it's still only 20% of the business, give or take, probably 15 to 20. And when we look at it, I think that's because the utility business is growing nicely. Our renewable business is fantastic. And that's another issue. You know, you got a real nice renewable business, 5 to 10 billion of renewables in there. So I think when you look at those two businesses and What we're doing from capital and return on invested capital, we're getting the right growth of return, and I think that's the key to it, but it's compounding, and it's not something that's going to have wildly margin increases. We are enhancing the underground segment. I do think there's room there. We are improving there. We're getting efficiencies. You can see some leverage coming in. Our training now, when you're looking at training, you know, people get scared of heights. And instead of dropping out of the programs, they can be a plumber, a bullet maker, electrician, and stay on the ground. So we're creating craft, and that creates efficiencies within that. So we're picking up some efficiencies there. But as far as margins, I like what we're doing. We're de-risking the company along the way. Better cash flows, better returns. I like where it's going. It's got the right trajectory. But as far as pure operating income margin expanding to some... Astronomical level, I don't see it. I think we'll compound it. We'll continue to increase a little bit. Certainly have room in the UI. But we execute through a lot of different variables that go unnoticed. I mean, fuel's up, insurance is up. I'm sure someone will be talking about fuel somewhere. We run right through all that, never say a word, move along, compound earnings, and we make sure that we account for all those things and guidance in the things that we say. If we operate through all that and Canada becomes world-class, yes, margins are going to move up. And as far as M&A, I do think, like, we're very cognizant of the hockey sticks on data center. We're not buying a pure data center company, per se. Like, I look at it constantly to say, like, the businesses that we acquired, our data center business cut in half, what would it do to the company long term? And it's, we're in a very good position. It does... Sure, it comes down a little bit, but it does not, we don't fall off a cliff and we continue to still see growth in the business. So we can still see growth without data center. You know, our pharmaceutical businesses, what we're doing in power plants, what we're doing across the board, you have 50% of the growth in the utility business is not data center, by the way. So, we have growth in the utility sector without data centers. We haven't had that in 20 years. Our distribution business, all the things that we're doing, all the things that they're doing, it's fantastic, I mean, across the board. So, super excited, and it has, you know, we like the fact that data centers are there, but we're not acquiring it, so for sure.",
+   "startSeconds": 2511.99,
+   "endSeconds": 2765.62
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Jamie Cook",
+   "speakerRole": "Analyst \u2014 Truist Securities",
+   "text": "Thank you.",
+   "startSeconds": 2766.82,
+   "endSeconds": 2767.48
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "All right. Moving forward, we ask that participants limit their questions to just one and re-queue for any additional questions to allow for remaining questions to be addressed. Thank you. Our next question will come from Sherif El-Sabbahy with Bank of America. Please unmute your line and ask a question.",
+   "startSeconds": 2769.44,
+   "endSeconds": 2791.08
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Sherif El-Sabbahy",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Hi, good morning. You know, Duke, you've said you don't expect labor to be the restricting factor going forward and, you know, talked about getting more productivity out of your existing labor base. But with demand the way it is, do you need to accelerate the rate of hiring from the $6,000 or $7,000 a quarter it's at now? And if so, where could that go and what investments do you need to make in training?",
+   "startSeconds": 2792.06,
+   "endSeconds": 2813.58
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "I mean, I think we will continue to train. I mean, it's an expense. So that's not going anywhere. We continue to invest in it. I don't think you'll invest in more than we already have and may actually go down some, because we're getting some leverage. But look, I don't... You've got seasonality, you've got quarters that you won't grow as fast as well. I mean, the first quarter certainly wasn't like the second and the third, and so you'll come down in some seasonality. We're able to, you know, flexibility, you can see our fourth quarter kind of stays flat now to the third, and when you think about it. You know, the people in northern climes are moving around our system and moving to other things. The first quarter still falls a bit. It naturally does. It always has an infusionality. So I think you'll lose some headcount in the first, a little bit. But they're moving around more. We're moving segment to segment. We're moving company to company. We're moving across our, you know, what I would consider verticals, which is good. So we're getting more efficiencies out of the labor that we're trained, but we still, I mean, I still see the company, you know, kind of. Then call it $6,000 to $8,000 a year on the average, and then you'll have hour years where you're growing like we did this year. Some of it's acquisition, but I still think the organic growth surround, call it $12,000. So something like that of organic growth, and I would say the organic growth of the company, you know, we heard a lot about that, organic growth, organic growth, you know, I hope everyone looks at the numbers of the organic growth of the business, and maybe we can stop talking about that now, and talk about, you know, what we've done organically. That's because we invested in it later.",
+   "startSeconds": 2816.34,
+   "endSeconds": 2923.44
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question will come from Andy Kaplowitz with Citigroup. Please unmute your line and ask your question.",
+   "startSeconds": 2927.06,
+   "endSeconds": 2932.94
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Andy Kaplowitz",
+   "speakerRole": "Analyst \u2014 Citigroup",
+   "text": "Good morning, everyone. Good morning. I'm going to take your softball about, you know, asking about fuel in a different context. I think there's a quarter that everyone in industrials is concerned about inflation and, you know, price versus cost, but obviously you delivered strong electric power margin, as you said. So obviously there's some positive mix, but, you know, maybe it's your vertical integration that's helping you, but maybe you can talk about how much better position Quanta is to handle, you know, inflation versus a few years ago, Where it did kind of show up in your electric market margins.",
+   "startSeconds": 2934.0,
+   "endSeconds": 2970.31
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "Yeah, you know, we've done a nice job with the supply chain as well as just in general. I think we've always had pastries on labor escalations in our utility business just the way by design. So I think we've done a good job with labor and, you know, being able to really... From a risk standpoint, mitigated. We've done that forever, and it doesn't show up much. The things that are, like, for us, like health care insurance, just risk and insurance, things like that have escalated faster than other things, and we have seen inflationary things in the business. We've got a lot of efficiencies. We haven't had to pass all that through to the client, which is nice, and so I think the good thing is the industry is working together in a collaborative manner, and as we do that, if we can do that with them, we can off-site manufacture. We can do a lot of things that make tons of sense where we both don't have to add people in what I would consider supply chain initiatives, all kinds of different things that we can do together. If we do that and think about it as a solution, we can reduce costs for the client, and for us, it increases top line as well as our margin profiles in many ways on these solution-based approaches. So we've been able to do that, and that's why that inflationary piece hasn't came into the business, because we've been able to absorb it. But I do think, look, scale matters. It matters in the utility business. It matters in every business. We continue to create scale within the business, and I wouldn't underestimate that. It means a lot for us, and it means a lot for the business for us to continue to scale it.",
+   "startSeconds": 2972.6,
+   "endSeconds": 3077.53
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Appreciate the call. Our next question will come from Liam Perk with B. Riley Securities. Please unmute your line and ask your question.",
+   "startSeconds": 3078.81,
+   "endSeconds": 3087.81
+  },
+  {
+   "speakerIndex": 17,
+   "speakerName": "Liam Perk",
+   "speakerRole": "Analyst \u2014 B. Riley Securities",
+   "text": "Thank you. Good morning, Duke. Good morning, Duke. The underground infrastructure segment is seeing very steadily improving operating margins, both for the fourth quarter last year and then sequentially. Can you give us some color as to what's driving that improvement?",
+   "startSeconds": 3088.87,
+   "endSeconds": 3105.15
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "Thanks for noticing. Um, look, it's work mix. A lot of it, and a lot of it is the risk profiles that we're willing to take on it. Two different things. So I think, you know, we've added our mechanical businesses in it. We have some of our civil business in it. It's on both sides of it. Those additions are certainly something that are pushing it up. We'll continue to grow our mechanical business faster than anything else. There's some growth in our traditional business, not as much. So what I see is the work mix is changing as such that you can get into double digits fairly quickly. And it's incrementally happening. You can see it throughout the quarter, the growth. And I think it's getting to sustain. You'll have some seasonality in the first quarter. But I do think, you know, in the next year, you could see us in double digits and quarters and get on a run right there in the next year. So exponentially getting that up into the double-digit range.",
+   "startSeconds": 3107.49,
+   "endSeconds": 3167.53
+  },
+  {
+   "speakerIndex": 17,
+   "speakerName": "Liam Perk",
+   "speakerRole": "Analyst \u2014 B. Riley Securities",
+   "text": "Thank you, Dave.",
+   "startSeconds": 3168.72,
+   "endSeconds": 3169.52
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Sure. Our next question will come from Philip Shen with Roth Capital Partners. Please unmute your line and ask your question.",
+   "startSeconds": 3171.08,
+   "endSeconds": 3179.26
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Philip Shen",
+   "speakerRole": "Analyst \u2014 ROTH Capital Partners",
+   "text": "Hey, thanks for taking my questions, and congrats on your strong bookings and the quarter. I wanted to explore the data center outlook some more. I know imbalance have never been greater. And you've spoken very positively about this opportunity. That said, some of our checks suggest some data center work may be sliding or even going dark. Can you give a little bit of color on some of this risk that projects could be sliding? And then, you know, what is the potential for? Maybe a slowdown or just, you know, some pushouts in 27 or 28, or are you able to just backfill some of the things that are pushing out? So a little bit of color on some of the, you know, if you can lift the hood a bit so we can see, that'd be great. Thanks.",
+   "startSeconds": 3180.46,
+   "endSeconds": 3228.12
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "Yeah, I mean, I think for us, it's much like our renewable business. We said all along when the sky was falling there that we worked for the top 10 best. And from a developer standpoint, I would say the same applies to the data centers. I mean, we're working for the very best in the world at this and the most liquid balance sheets that you see in the world. And all I can say is we can't even get to 25% to 30% of what they have in front of us, and we're having to basically look out five years and see how much we can take at this point. All I can do is tell you that the inbounds that we see... And when we sign contracts, we put it in backlog. Our backlog is growing nicely, not only 12 months, but beyond 12. All the investments that you see in engines from GE that are three years out, all the investments that you see in factories that are coming, it's creating businesses as well with farm and things like that. We have fungibility of labor as well, so if they're not on, if they're not. You know, we're building chips, chip plants, or we're building, you know, pharmaceuticals, or we're doing a lot of different things with that same workforce if we're not, so we're able to move across segments and move across verticals. If something was this slow, I'm not concerned at this point, but the data center demand is there. We see it. You know, that's all I can say is what we see on a daily basis, the inbounds that we get at the very highest level of everyone that we talk to. The cloud-based environment, just the cloud alone, which is the majority of what we do, that inference-based, cloud-based business has been there for 10 years and has done nothing but go vertical. And I continue to believe that's the case. You may get some learning centers that slow a little bit. There's very little of our work today, and I just, I'm not as concerned as the market may perceive it at this point. We still see large. And we see, you know, the cloud-based business growing much like our MSA business, the utility side, and we continue to capture more of the spin as we move forward. So, I don't know, you know, I think we're early stages for us. We're creating something like we did in the utility side, and it's coming from the technology side now. And if it was to slow, the company will capture more of the spin anyway. So, I don't know. It's growth on growth right now, and I don't see it stopping.",
+   "startSeconds": 3230.04,
+   "endSeconds": 3381.33
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Philip Shen",
+   "speakerRole": "Analyst \u2014 ROTH Capital Partners",
+   "text": "All right, thanks for calling.",
+   "startSeconds": 3382.45,
+   "endSeconds": 3383.61
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question will come from Alexa Breno with Goldman Sachs. Please unmute your line and ask your question.",
+   "startSeconds": 3386.89,
+   "endSeconds": 3393.45
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Alexa Breno",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Hey, good morning, team, and thanks for taking our question. Can you just talk a little bit about what the dialogue looks like on the hyperscaler side? Are you seeing them engage with you earlier in the development process, similar to your utility relationships, and then how do we think about that in the context of the scope of the work that you could be doing?",
+   "startSeconds": 3394.69,
+   "endSeconds": 3412.29
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "Yeah, they're engaging early. I think a couple things, community-based engagement. We're seeing, you know, our labor. How do we collaborate on labor? How do we collaborate on hiring? So, yes, it's early. We can help a lot with the dialogue of actually what's going on with the workforce and the community. So, I think just being a part of the industry there, you know, companies moving in the right direction. We're having great conversations at very high levels with that side as well. So we're working hard to create the same environment and the same trust. That we have. It's a trust thing, so I do think the company has a long track record generationally in the utility business, and the same applies. I mean, Cupertino grew up with the industry, and their reputation is every bit as good as anyone in the world. They do a great job and very customer-focused. So the whole company is customer-focused, and as long as we stay like that, we'll continue to see. We're in balance from the very biggest in the world at the early stages of these projects where we can really make a difference in the community. And certainly, I feel like if we're able to do that, that's what creates us to be a part of that fabric as well and create the mode that we have in the utility side is make sure that we are enhancing our customers' ability to build and perform much like we are.",
+   "startSeconds": 3414.55,
+   "endSeconds": 3503.36
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Alexa Breno",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Thank you.",
+   "startSeconds": 3505.78,
+   "endSeconds": 3506.44
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question will come from Alex Rygiel with Texas Capital Securities. Please unmute your line and ask the question.",
+   "startSeconds": 3510.18,
+   "endSeconds": 3517.78
+  },
+  {
+   "speakerIndex": 19,
+   "speakerName": "Alex Rygiel",
+   "speakerRole": "Analyst \u2014 Texas Capital Securities",
+   "text": "Duke, I was curious about your reference to increasingly flexible craft workforce. What do you mean by increasingly flexible, and what's kind of different today versus, say, five to ten years ago? Because, obviously, you've had a pretty tremendous training program in place for many, many years, but the comment of increasingly flexible kind of caught my ear.",
+   "startSeconds": 3519.26,
+   "endSeconds": 3540.16
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "I did. It was intended to, so thanks, Alex. I think what we're saying is we were really confined to the utility business, and, you know, if you can't climb. It's very difficult to, you know, stay in our craft. You can drive trucks, you can do other things, but now, like, a person that can't climb but has the intellect. And from math and the things that you need on the electric side or even plumbing, we're able to put them in a different craft because of our expansions in the verticals and inside electrical voltage, bowl makers, pipe fitters, plumbers. We've really expanded the company over the last two to three years of what craft we have and how big we are in each one of them as we moved in. And so I think the flexibility for us to take a person and say, where do you want to sit in this? Here's a way to profiles, and here's where you can go across the country. As we recruit, we can move people all the way through, and our recruitment goes way up because of the things that we can do. I just. It's certainly there, and then when you get in the tray, I mean, an electrician can go from a power plant all the way through. You basically go home. It doesn't matter where if you get in a high voltage side, yeah, they can come down and do some low voltage work, but it's just different. They usually don't, and so it's not as fungible. So I think we've created the fungibility of a craftsman to move across the system. And if they don't want to be in the high-voltage arena, we can move them into low-voltage, or we can move them across. So we've done a nice job with that training and with the curriculum, craft, and how we think about craft and how important they are to the heartbeat of this company. We value it, and I think people resonate with that, especially in the field. We'll just resonate with our ability to create an environment for them if they can go as far as they want in this company, and we're going to continue to do that.",
+   "startSeconds": 3542.06,
+   "endSeconds": 3672.65
+  },
+  {
+   "speakerIndex": 19,
+   "speakerName": "Alex Rygiel",
+   "speakerRole": "Analyst \u2014 Texas Capital Securities",
+   "text": "Thank you.",
+   "startSeconds": 3673.92,
+   "endSeconds": 3674.38
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question will come from Dimple Gosai with Piper Sandler Companies. Please unmute your line and ask your question.",
+   "startSeconds": 3677.1,
+   "endSeconds": 3684.22
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Dimple Gosai",
+   "speakerRole": "Analyst \u2014 Piper Sandler",
+   "text": "Hi. Good morning, guys. Thank you for taking my question here. You know, we've heard a lot of commentary just about large data centers that have spoken about risk of just getting, you know, physical gas pipelines to data centers today. How do you think about leveraging this opportunity to win some of the, you know, programmatic work that you could potentially benefit from?",
+   "startSeconds": 3685.55,
+   "endSeconds": 3711.17
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "Yeah, look, on the gas side, we're winning. We're doing a nice job there. We're in the business, and I do think you're starting to see expansions. You're going to need gas pipe. It's going to expand. I think that market, if it's not confident in 27, you're going to see expansion of pipe and things like that. We're in that market. We're going to take advantage of it. We've got great clients there that we're supporting. Some of them are on the electric side now building gas generation in places, so we're working for them there. We're not giving up on it. We're going to be cognizant of the risk. We don't want risks we can't control. I can't control the weather.",
+   "startSeconds": 3713.26,
+   "endSeconds": 3753.16
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "I can't.",
+   "startSeconds": 3753.76,
+   "endSeconds": 3754.4
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "And so we're not going to go into businesses where I have to give you a weather report. I'm not doing it. We haven't done it in seven, eight years, and I couldn't stand it when we did it in the past. So we're really trying to de-risk the company from weather and things we can't control. So if we can control it, we can execute against it. We're the very best craft in the world. I'm not concerned. But we've got to be able to control it. So we'll be, you know, risk tolerant on those things, but the market's there going forward, and you're right about what you're saying. In a systematic way, you've got to feed all this gas generation with pipe. It's got to be done.",
+   "startSeconds": 3754.6,
+   "endSeconds": 3789.28
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question will come from Brian Brophy with Stiefel. Please unmute your line and ask your question.",
+   "startSeconds": 3792.66,
+   "endSeconds": 3798.1
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Brian Brophy",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Yeah, thanks and congrats on the very good quarter. A couple quarters ago, you mentioned $500 to $700 million of incremental manufacturing-related capex over the next few years. Just curious how your views have changed here given some of the supply chain constraints that you mentioned and any other opportunities you're seeing on that front. Thanks.",
+   "startSeconds": 3800.9,
+   "endSeconds": 3822.04
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "Yeah, I said it a minute ago, I think we have like 10 states that we're increasing our manufacturing capabilities, whether it be transformers, breakers. You know, all across polls now that we acquired. So I don't think it's going to be, you know, a huge part of the business. We're certainly going to lean into where we need to to make sure we stay in front of the demand. We're also, you know, having great conversations with the OEMs to be good partners and to try to get along on things that we need to with them and partner with them. I think that's really important as well. You know, they're important to us. We value what they do. So, we're probably in the top five buyer of HP equipment, and so, you know, I think that's important that not only are we building and putting capital in, we're also partnering and doing some things. Um, with our OEM providers that allow us to be certain on projects. And that's going to be important going forward as we see constraints. And so we recognize those things, Brian, and we're staying in front of them as well as investing capital in them where we think we have good backstop, um, longstanding relationships that, you know, we're not just going to go out and build factories without the demand in front of them. So we're getting trying to get long on those things. We've been able to do that primarily to keep the workforce busy and get exponential growth. The business itself is great, but what it can do for our overall business is 10 times what the factory can do. So those expansions are meant to grow the business in a multiplying effect as we move to the field and EPC and all those things. That's really what it's about. It's our ability to go EPC with certainty.",
+   "startSeconds": 3824.96,
+   "endSeconds": 3933.88
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Brian Brophy",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Appreciate it. Paul.",
+   "startSeconds": 3936.18,
+   "endSeconds": 3938.78
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "There are now no more questions at this time. I'd now like to turn the call back over to management for closing remarks.",
+   "startSeconds": 3941.92,
+   "endSeconds": 3947.5
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Duke Austin",
+   "speakerRole": "CEO",
+   "text": "We want to thank the men and women in the field. They make this possible. They're the very best in the world, and we want to thank our shareholders for participating in the conference call. We appreciate your questions and ongoing interest in Kiwama services. Thank you. This concludes our call.",
+   "startSeconds": 3950.8,
+   "endSeconds": 3965.06
+  }
+ ],
+ "corrections": []
+}

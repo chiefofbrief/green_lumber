@@ -1,0 +1,473 @@
+{
+ "eventId": "b3cbbf22-c139-4738-aa37-7239ed7dd43a",
+ "ticker": "SANM",
+ "eventTitle": "Q4 2026 Sanmina Corporation Earnings Call",
+ "callDate": "2026-11-09T22:00:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 4,
+ "turnCount": 57,
+ "totalTurnCount": 57,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Good afternoon, ladies and gentlemen, and welcome to Sanmina's fourth quarter fiscal 2026 earnings conference call. At this time, all lines are in listen-only mode. Following the presentation, we will conduct a question and answer session. If at any time during this call you require immediate assistance, please press star zero for an operator. This call is being recorded on Monday, November 9, 2026. I would now like to turn the conference over to page melching. Please go ahead.",
+   "startSeconds": 1.33,
+   "endSeconds": 30.59
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Paige Melching",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, Marissa. Good afternoon, ladies and gentlemen, and welcome to Sanmina's fourth quarter in fiscal 2026 earnings call. A copy of our press release and slides for today's discussion are available on our website at SanMena.com in the investor relations section. Joining me on today's call is Yuri Sola, Chairman and Chief Executive Officer.",
+   "startSeconds": 31.6,
+   "endSeconds": 51.34
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jure Sola",
+   "speakerRole": "Board Member",
+   "text": "Good afternoon.",
+   "startSeconds": 51.72,
+   "endSeconds": 52.54
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Paige Melching",
+   "speakerRole": "Head of Investor Relations",
+   "text": "And Jon Faust, Executive Vice President and Chief Financial Officer.",
+   "startSeconds": 53.22,
+   "endSeconds": 56.94
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jure Sola",
+   "speakerRole": "Board Member",
+   "text": "Good afternoon.",
+   "startSeconds": 57.22,
+   "endSeconds": 57.74
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Paige Melching",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Before I turn the call over to URI, let me remind everyone that today's call is being webcasted and recorded and will be available on our website. You can follow along with our prepared remarks and the slides provided on the website. Please turn to slide 3 of our presentation and take note of our safe harbor statement. During this conference call, we may make projections or other forward-looking statements regarding future events or the future financial performance of the company. We caution you that such statements are just projections. The company's actual results could differ materially from those projected in these statements as a result of factors set forth in the safe harbor statement. The company is under no obligation to, and expressly disclaims any such obligation to, update or alter any of the forward-looking statements made in this earnings release, the earnings presentation, the conference call, or the investor relations section of our website, whether as a result of new information, future events, or otherwise, unless otherwise required by law. Included in our press relations slides issued today, we have provided you with statements of operations for the fourth quarter and fiscal year end, October 3, 2026, on a GAAP basis, as well as certain non-GAAP financial information. A reconciliation between the GAAP and non-GAAP financial information is also provided in the press relations slides posted on our website. In general, our non-GAAP information excludes restructuring costs, acquisition and integration costs, non-GAAP stock-based compensation expense, amortization expense, and other unusual or infrequent items. Any comments we make on this call as it relates to the income statement measures will be directed at our non-GAAP financial results. Accordingly, unless otherwise stated in this conference fall, when we refer to gross profit, gross margin, operating income, operating margin, taxes, net income, and earnings per share, we are referring to our non-GAAP information. I would now like to turn the call over to Uri.",
+   "startSeconds": 58.54,
+   "endSeconds": 169.17
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jure Sola",
+   "speakerRole": "Board Member",
+   "text": "Thanks, Paige. Good afternoon, ladies and gentlemen. Welcome, and thank you all for being here with us today. First, I would like to take this opportunity to recognize our employees. And Sanmina's leadership team for doing a great job. So to you, Sanmina's team, thank you for your dedication, hard work, and delivering strong execution for our customers. Please turn to slide four. Ladies and gentlemen, I can tell you that I am very pleased with our performance. We delivered the great results for fiscal year 26. Revenue grew 79% year-over-year to $14.53 billion. Non-GAAP operating margin expanded from 5.7% operating margin to 7.4% operating margin year-over-year. Non-GAAP diluted EPS more than doubled to $13.48. Cash flow from operation was also very, very strong. Came in at $944 million. I can tell you that we are executing according to our plan. It's strong execution in both core Sanmina and Sanmina AI Group ZD systems. Now let's go to our agenda for today's call. We have John, our CEO, to review details of the results for you. I will follow up with additional comments about results and future goals, and John and I will open for questions and answers. And now, I'd like to turn this call over to John. John? Thank you, Yuri.",
+   "startSeconds": 169.75,
+   "endSeconds": 284.06
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jonathan Faust",
+   "speakerRole": "CFO",
+   "text": "Good afternoon, ladies and gentlemen, and thank you for joining today's earnings call. Before I review our financial results for the quarter and the fiscal year, I want to acknowledge the entire Sanmina team for their focused execution and thank them for delivering a great fourth quarter and a strong finish to the fiscal year. This was a transformative year for Sanmina as we delivered strong, broad-based growth across all of our end markets. While largely completing the integration of the ZT Systems business, expanding our position in the cloud and AI infrastructure and marketing. I'm very proud of the team's performance, and I'm excited about the opportunities ahead across our entire business. Now, please turn to slide six, where I'll speak to the financial highlights. As you already mentioned, we are very pleased with our financial results, which, as you can see, exceeded our previously communicated outlook for more of the quarter and the fiscal year across all metrics. Revenue exceeded the high end of our outlook ranges. This was driven by both the Corsair and Mena business, which exceeded its outlook ranges with growth coming from all end markets, and the VT Systems business, which came in line with our outlook. Additionally, our non-GAAP operating margin and our non-GAAP diluted earnings per share both exceeded our outlook, driven by strong execution, mix, and disciplined cost management. We also had about $30 million of tariff recoveries, primarily associated with legacy VT systems products, which wasn't factored into our outlook and contributed about 75 basis points of favorability to our non-GAAP operating margin and about $0.42 to our non-GAAP diluted earnings per share. All in all, this was an outstanding quarter for Sanmina, which closed out the strong fiscal year, and with our proven track record of solid operational execution, we're now well-positioned to take advantage of robust market demand in the new fiscal year ahead. Now, please turn to slide 7, where I'll speak to our non-GAAP P&L performance. As shown on the prior slide, we delivered revenue of $3.86 billion, which was up 84% versus the same period a year ago. Our core San Diego business revenue of $2.97 billion grew 42% versus the same period a year ago, exceeding our outlook with broad-based strength across all of our end markets, several of which through double digits year-over-year. Our ZT Systems business revenue of $884 million was in line with our outlook. Our non-gap gross profit was $444 billion, or 11.5% of revenue. This was about 210 basis points versus the same period a year ago and above the high end of our expectations. Our non-GAAP operating expenses, or $96.3 million, or 2.5% of revenue, in line with our expectations. Our strong revenue and non-GAAP gross profit results, along with ongoing cost discipline and operating leverage, enabled us to achieve non-GAAP operating profit of $348 million, or 9.0% of revenue, up 300 basis points, this is the same period a year ago. Our non-GAAP Other Income and Expense was a net expense of $20.9 million, lower than our expectations, largely due to strong cash flow generation. Our non-GAAP diluted earnings per share was $4.43, based on approximately 55 million shares out in. This strong non-gap diluted earnings per share performance represents a 166% increase versus the same period a year ago, and showcases the high potential of our combined core San MENA and ZT Systems businesses. Now, please turn to slide 8, or I'll speak to the segment results. IMS revenue came in at $3.08 billion of 83.3% versus the same period a year ago. This was driven by growth in all of our end markets, including the contribution from the ZT Systems business. Quarter Sanmina IMS revenue was $2.2 billion for the quarter of 30.8% versus the same period a year ago. ZT revenue was $884 million for the quarter. Our total IMS, non-GAAP gross margin, was 11.2 percent, up 340 basis points versus the same period a year ago. This was driven primarily by favorable mix, including the impact from the addition of the ZG Systems business, plus the tariff recoveries that I mentioned previously. EPR's revenue came in at $822 million, up 83 percent versus the same period a year ago. This was driven by strong growth in our Viking Enterprise Solution Storage business, our metal fabrication business for AI system racks, and our high-technology printed circuit board business for aerospace and defense-related products, all of which we've been investing in since the end of last fiscal year. DPS non-gap gross margin was 12.0%, down 250 basis points versus the same period a year ago. This sequential and year-over-year decrease was primarily driven by mix, as well as the impact of the depreciation and other expenses related to investments to support future growth that I've spoken about on prior earnings calls. Now, please turn to slide 9, where I'll speak to our P&L performance for fiscal year 2026 as compared to fiscal year 2025. At the beginning of the year, when we provided our high-level expectations for fiscal 2026, we said we expected core Sanmina revenue to grow into high single digits and GEG Systems revenue to be at a run rate of $5 to $6 billion as it was being integrated into Sanmina and going through a product transition, and we delivered on both of those commitments. Coruscant revenue came in stronger than expected with growth of 18.3% compared to the prior year, driven by a solid performance across all end markets. And GT systems revenue came in at $5.4 billion on an annualized basis, falling well within the $5 to $6 billion annualized run rate. As you may recall, we provided a formal full-year outlook in April during our second quarter earnings call, and then we increased that outlook in July in our third quarter earnings call. Please report that we exceeded the July outlook with revenue of $14.5 billion, which is up 79% year-over-year, and $225 million above the high end of that outlook. Non-GAAP gross profit was $1.47 billion, or 10.1% of revenue, up 90 basis points compared to the prior year. Non-GAAP operating income was $1.07 billion, or 7.4% of revenue, representing a 170 basis point improvement compared to the prior year, and exceeded the high end of our outlook. Non-GAAP delivered earnings per share was $13.08, which represents an increase of 120% versus the prior year, and it exceeded the high end of our outlook provided in July by $1.08, and the outlook we provided back in April by $1.93. These improvements were the result of strong revenue growth, favorable product mix, and solid operational execution. Now, please turn to slide 10, or I'll speak to the balance sheet highlights. We continue to have a very strong balance sheet with prudent leverage and ample liquidity, giving us the capacity to invest in support of our growth objectives. Cash and cash equivalents were $1.68 billion. At the end of the quarter, with inventory of $2.6 billion, none of the customer advances. Which is up 131 percent, which was at the same period a year ago, driven by the GT systems acquisition and material staging required to support current and forecasted revenue growth. Immatory terms, net of customer advances, were 5.2 times for the quarter, down from 6.7 times in the same period a year ago. It's important to remember that inventory is bound to firm customer purchase orders and binding forecasts, and that we do not make purchases on a speculative basis. In addition, we continue to utilize customer advances and prepayment agreements to de-risk against shifts and end market demand. Our strong earnings growth and disciplined working capital management resulted in non-GAAP pre-tax ROIC of 48.8% for the quarter, which is well above our weighted average cost of capital and an improvement from the 28.3% from the same period a year ago. Our net leverage ratio was 0.33 times for the quarter, below our long-term target range at 1.0 to 2.0 times, but we still expect an increase into that target range this coming year as we invest in working capital to support the growth of the business. That being said, we remain committed to maintaining a healthy balance sheet, which means carefully managing the liquidity needed to invest in the business and capitalize on the strategic opportunities that further strengthen our position in the market. Now, please turn to slide 11, where I'll speak to our cash flow highlights. As a result of the team's disciplined working capital advancement, cash flow from operations came in at $242 million for the fourth quarter and $944 million for the fiscal year. Capital expenditures were $159 million for the quarter and $404 million for the fiscal year, and free cash flow was $83 million for the quarter and $541 million for the year. For the last several quarters, we've been making strategic investments in new capabilities and incremental capacity across both the Core-San-Mena and GT systems businesses, and we will continue to do so to support future growth. In the Core-San-Mena business, these investments include metal fabrication capacity, or AI system racks, New capabilities for high-technology printed circuit boards for both AI and aerospace and defense-related products, and capacity equipment for the new medium-voltage transformer business for the rapidly growing energy end market. In the ZTE systems business, the focus has been on incremental power, liquid cooling, test-tail capacity, and automation for the next generation of accelerated compute. We believe these strategic investments will help drive profitable growth and future cash flows and generate an attractive ROI for the company and shareholders. In the quarter, we repurchased about 825,000 shares for $154 million, and for the full year, we repurchased about 2.4 million shares for $393 million. At the end of our fourth quarter, we had approximately $446 million available under our board-authorized share repurchase program. Now please turn to slide 12, where I'll speak to our liquidity position. The end of the quarter, with total available liquidity of over $3.83 billion, which consists of $1.68 billion in cash and cash equivalents, an undrawn revolver and other similar facilities of $1.55 billion, and a term loan A delayed draw of $600 million. After the other quarter, we refinanced our debt, further enhancing our financial flexibility and increasing our liquidity while reducing our interest costs. The refinancing, which was very well received by our existing annual lenders, Increased our Funded Term Loan A amount back to $1.4 million, which was the original amount of that facility before we repaid approximately $70 million over the past year, so only a nominal increase. In addition, The maturity of both our revolver and the Term Loan A facility was extended by one year to October 2031, and our option to borrow the delayed draw component of the Term Loan A facility, which is currently undrawn, has been extended by six months to April 2027, which better aligns with our actual needs. The annual mandatory repayment amounts have also been reduced, giving us further financial flexibility. And finally, the credit spreads have been reduced by approximately 25 basis points and are now linked to our credit rating rather than our leverage ratio, providing us with an additional opportunity to further reduce our interest costs in the future. As I mentioned previously, we remain committed to maintaining a healthy balance sheet, which means carefully managing the liquidity needed to invest in the business and capitalize on the strategic opportunities that further strengthen our position in the market. Now, please turn to slide 13, where I'll speak to our capital allocation strategy. When it comes to capital allocation, it's incredibly important to have a clear strategy and a well-defined set of priorities when making decisions. As we shared with you before, our first priority is to invest in our business to drive long-term organic growth and margin expansion. We evaluate all investments with discipline and take a structured, ROI-based approach. Second, we continuously evaluate strategic acquisition and partnership opportunities, which need to meet our ROI expectations to help accelerate our growth. Third, we carefully manage our balance sheet and liquidity position with a focus on our long-term net leverage target, as well as our long-term goal of achieving an investment-grade rate. And finally, when appropriate, we return capital to shareholders through share repurchases, subject to maintaining a strong balance sheet and liquidity position. We have, and will continue, to execute on this strategy by utilizing these options, which enables us to take advantage of opportunities to grow our business. Now please turn to slide 14, or I'll speak to our cloud and AI infrastructure strategy. Earlier this year, I provided an overview of our three-phase plan for the ZT Systems business and I explained how we had clear objectives for how to realize the full value of combining the two companies. In that plan, the first phase was focused on executing the immediate post-transaction integration actions, including making the necessary capital investments in incremental power, liquid cooling, and test cell capacity to be production-ready for the next generation of accelerated compute, all of which is largely complete at this point. The second phase was focused on the successful execution of a product transition process. It's required that we win new accelerated compute business, which we've now done with Hyperscale, Frontier AI Lab, and OEM customers. And the third and final phase is about driving growth and expansion, and that's what I'd like to speak about today. First step is focused on our AMD partnership. Over the past year, we've made tremendous progress in establishing our partnership with AMD by winning new business with Hyperscale, Frontier AI Lab, and OEM customers for the E-Mail's Accelerated Compute Program. The customer validation process is going well, and we're working in very close collaboration with AMD and our joint customers to support pre-production activities, providing the quality, delivery, and services to support customer needs. We've finalized the operating models for several customers and are working to do the same for the others, and will continue to do so as new customers get added. We've also received preliminary production schedules from our customers, which will continue to get refined and updated throughout the program launch process. I'm also pleased to announce that we've now begun to ship the Helios product, albeit in small quantities, and we're very excited about the opportunity ahead as we grow and scale the program. The second step is focused on adding new platforms. In our last audience call, we announced that we wanted new programs on a second platform, which we're very excited about as it took place earlier than expected. These new programs, which will start to ramp this fiscal year, are included in our fiscal year 2027 outlook, which I will provide shortly. This past quarter, we also started discussions to win programs on a third platform. These programs are not included in our fiscal year 2027 outlook, but could lead to upside later in the year. We're very pleased with the progress we've made with these new platforms, which demonstrate our value proposition through a full suite of product and service offerings and our ability to build upon what we acquired with VG Systems to significantly scale our business in the cloud and AI infrastructure and market. The third and final step is focused on vertical integration. While we didn't expect to participate in vertical integration with the Helios program, due to high demand and our ability to demonstrate our key technology offerings, we've won some additional programs. Our close collaboration with customers during the pre-production validation process has given us the opportunity to showcase our unique value proposition. By combining ZT Systems' large-scale systems integration capabilities, With FANUNA's extensive sub-assembly expertise, we can deliver a full suite of offerings that includes our components, products, and services. We plan to continue investing in our engineering capabilities to support all platforms, and in doing so, we expect our vertical integration opportunities and wins to grow in scale throughout the year and into the future. Now, please turn to slide 15. I will provide our outlook for the first quarter. Our outlook is based on current customer forecasts, the return to a 13-week quarter, and takes into account ongoing market uncertainties and the geopolitical environment. With that said, we expect revenue between $3.8 and $4.1 billion. With the ZT Systems integration largely completed, going forward, we will report revenue for cloud and AI systems, which includes ZT Systems, as well as the additional platforms and other related products and services that I just spoke about. To be clear, cloud and AI systems is a subset of our cloud and AI infrastructure and market. We expect cloud and AI systems revenue to be between $1.3 to $1.5 billion. As we mentioned last quarter, we expect this part of our business to accelerate throughout the year, primarily driven by the timing of the Helios program ramp, as well as the additional platform opportunities and other related products and services. At the midpoint, Full standing revenue would be $3.95 billion, which represents 23.8% growth versus the same period a year ago. Now we get an operating margin of 7.0 to 7.5%, depending on mix. Above the high end of the expectations, Yuri and I set for the combined business when we first announced the GT Systems acquisition. We expect other income expense to be at net expense of approximately $24 million. We expect our non-GAAP effective tax rate to be between 21% to 23%. We estimate an approximate $5 million non-cash reduction to our net income to reflect our NGA joint venture partners' equity interest. Non-GAAP diluted earnings per share in the range of $3.50 to $3.85, based on approximately 55 million diluted shares outstanding. At the midpoint of $3.67.5, that represents a 54.4% increase compared to the same period a year ago. We expect capital expenditures to be $150 million as we continue to invest strategically to support our future growth expectations. And finally, depreciation of approximately $48 million. Now please turn to slide 16, where I will provide our outlet for the full fiscal year, 2027. Just like our outlook for the first quarter, our fiscal year 2027 outlook is based on current customer forecasts and patient-to-account ongoing market uncertainties and the geopolitical environment. With that said, we expect revenue between $17.5 and $19.5 billion. We expect cloud and AI system revenue to be in the range of $7.5 to $9.0 billion. Thank you. As I mentioned earlier, Cloud and AI Systems is a subset of our Cloud and AI infrastructure at market and includes ZT Systems, as well as additional platforms and other related products and services. When we first announced the ZT Systems acquisition in May 2025, we said we expected to see our revenue to double from about $8 billion to about $16 billion within three years. At the start of fiscal 2026, We accelerated that timeline to two years. Based on this fiscal 2027 guidance, we're now setting that bar even higher, with a revenue midpoint of $18.5 billion, which represents 27.4% growth versus the same period a year ago, and sets us on a great trajectory for the future. We expect non-GAAP operating margin 7.0 to 7.5%, depending on mix. This is above the high end of the expectations Yuri and I set for the combined business when we first announced the ZG Systems acquisition. We expect other income expense to be at net expense of approximately $140 million. We expect our non-GAAP affected tax rate to be between 21% to 23%. We estimate an approximate $20 million non-cash reduction to our net income to reflect our India joint venture partners' equity interest. BOMGAP diluted earnings per share in the range of $15.50 to $17.50 based on approximately $55 billion fully diluted shares outstanding. At the midpoint of $16.50, That represents a 24.2% increase compared to the same period a year ago. We expect capital expenditures to be $450 million as we continue to invest strategically to support our future growth expectations while carefully managing our liquidity position in order to maintain a strong balance sheet. And finally, depreciation of approximately $200 million. In summary, I'm very pleased with our results for both the fourth quarter and the three-year, 2026, as the team did an excellent job staying focused on the core Sanmina business while we worked to integrate the ZG Systems business and worked through a transition process, and did so in a very dynamic market. And on top of that, we exceeded expectations on all fronts. Not only for the fourth quarter, but also on a full-year basis from a revenue growth, non-GAAP operating margin expansion, and non-GAAP diluted earnings per share growth perspective. There is still a lot of work to do, but we're on a great trajectory, and that is clearly evident in our outlook for the full fiscal year 2027. And with that, I would like now to turn the call back over to you.",
+   "startSeconds": 284.42,
+   "endSeconds": 1890.29
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jure Sola",
+   "speakerRole": "Board Member",
+   "text": "Thank you, John. Ladies and gentlemen, Please turn to slide 18. As you heard from John, we delivered strong financial results. But also, you heard from him, there's a lot of things that we're doing making this company a stronger company for the future. We are executing through our business plan. As you heard from John, we exceeded all our outlook, both the fourth quarter and fiscal year 26. Also, we've been adding new customers and expanding our partnerships with existing customers. This allowed us to deliver the growth across all land markets in fiscal year 26. Most important, again, is that Sanmina is well positioned for growth in fiscal year 27 and beyond. Please turn to slide 19. Let me share with you some of the performance by market. As you heard, cloud and AI infrastructure did really well. In our last quarter, $2.37 billion. That's a growth of 179% year over year. And for a year, we delivered, in this segment, $9.25 billion, up 198%. Industrial, energy, medical, defense, aerospace, and automotive. Did well in the fourth quarter and delivered $1.49 billion in revenue, up 19% year over year, and for a year delivered $5.27 billion, up 5%. Also, exciting news for us is when we look at our business is the bookings. Bookings in the fourth quarter were very strong. Book to build came in 1.2 to 1. Please turn to slide 20. Now, let me talk to you about, you know, market view for fiscal year 27 and beyond. I can tell you that we see strong demand across our customer base. For cloud, AI infrastructure, communication networks, bookings continue to be strong. We are running new AI platform business. We've added new customers. And for this segment, we see strong demand, not just for 27, but also for 28 today and beyond. For industrial and energy, we have very strong customer base. We expect growth to accelerate in fiscal year 27, driven by expanding our energy business for AI data centers and others. And a lot of other new programs that we have in our pipeline to drive the growth in fiscal year 27 and beyond. For medical, in this medical business, we are well diversified. We have a great customer base. We are leveraging our regulatory knowledge and experience to expand our customer base and programs. And for fiscal year 207, we expect to see improvements in demand, mainly driven by new programs that are coming up. For defense and aerospace, we expect the growth in traditional USA defense and aerospace business to continue to grow. We are expanding a customer base in a satellite market, which is very exciting for us. And we continue to see strong demand also in this segment, not just for 27, but also for 28 and beyond. For unloading and transportation, overall we see stable demand. We continue to bring new programs from new and existing customers. And we also have a great customer base in this segment. Please turn to slide 21. Let me talk to you about a few things. As John was talking about, you know, we've been investing into a diverse set of industry-leading capabilities. We also, as we got more and more involved in AI business, we're looking into increasing our addressable market through vertical integration and engineering. We've been making up our full system architecture and design. We've been investing in our traditional high-technology business around military. We're expanding our assembly capabilities, mechanical precision machining around rocks and enclosure. We're investing in liquid cooling, including cooling manifolds and bus bars. We've been expanding our joint development and ODM products, such as compute and storage. Our cost of memory has been doing well, and we're expanding that. We're also expanding our custom optical modules and investing in that segment. Sean talked to you a lot about the AI investments around the GT, and, of course, all the way to global order fulfillment and services. So really excited what's in front of us from that point of view. So please turn to slide 22. Let me talk to you now what are my personal priorities. I go internally back to basics. Number one is continue to diversify our customer base. On the positive side, we are expanding our long-term customer partnerships. We are adding new customers through building strong partnership by providing industry-leading technology solutions to them. Number two. We're executing cloud and AI strategy. Just to add a few things that you heard from John. ZTE system has been a great acquisition for us. Not just from our technology and capabilities, but from the people that we acquired. But also, in the last 12 months, we made a lot of investments to drive operational excellence. Companies well positioned. In AI segment, an expanding partnership with AI market leaders. Very exciting time for us. Number three, we are focused on long-term growth, margin expansion, and cash generation. For fiscal year 27, we see strong demand, and we expect strong demand to continue into fiscal year 28. In this market, we expect to maximize our operating leverage to expand profitability, and number four is always to maximize shareholders' value by focusing on long-term shareholders' returns. We do have lots of opportunities to drive the growth in the next two years, and the goal is to build Sanmina a bigger and stronger company. And longer term, we expect to see continue to improve margins. We still believe there's room for improvements there. Now please turn to slide 23. In summary, we delivered a strong fourth quarter and a fiscal year 26. Exciting the time for us. We're executing strategic priorities to try to drive sustainable growth. We will continue to expand our industry-leading capabilities and manufacturing footprint. Investments that we are making today is not just for a growth for 27, but also for a growth for 28. We are seeing new products and platforms being introduced in fiscal year 27. Very positive trends for us. We expect to grow from all of our key end markets in fiscal year 27 based on what we see today. Our outlook for 27 reflects a strong demand and a relentless focus on operational execution. So, as you heard from John, for fiscal year 27, we are well positioned for profitable growth. As he shared our outlook for a year, revenue of $17.5 billion to $19.5 billion, an operating margin of 7 to 7.5 percent, and non-GAAP $15.50 to $17.50. The key for our success, as always, is being delivered in competitive advantage to our customers, and I believe we are doing that. Ladies and gentlemen, now I would like to thank you all for your time and support. Operator, we are now ready to open the lines for questions and answers. Thank you again.",
+   "startSeconds": 1891.55,
+   "endSeconds": 2448.3
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you, Mr. Sola. Ladies and gentlemen, we will now begin the question-and-answer session. Should you have a question, please press star followed by one on your touch-tone phone. You will hear a prompt that your hand has been raised. Should you wish to remove your hand from the queue, please press star followed by two. And if you are using a speakerphone, please lift the handset before pressing any keys. Your first question comes from Ruplu Bhattacharya with Bank of America. Please go ahead.",
+   "startSeconds": 2449.54,
+   "endSeconds": 2477.04
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Ruplu Bhattacharya",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Bye-bye. Bye-bye. Bye-bye. Bye-bye. Bye, Yuri. Thanks for taking my questions. For fiscal 27, you're guiding to a strong 8.25 billion of AI, cloud and AI infrastructure revenue. Can you comment on how you should think about the cadence of that, like how much is first half, how much is second half, how much is the mix, GPU versus CPU, and how much is consignment versus non-consignment, and I have a follow-up.",
+   "startSeconds": 2478.16,
+   "endSeconds": 2507.72
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jure Sola",
+   "speakerRole": "Board Member",
+   "text": "You've got a lot of questions. First of all, let me add a few there, and maybe John can add more to it. First of all, we expect a strong demand for AI and hardware in the second half of fiscal 27. I mean, we see it today. It's all about now, you know, where, you know, customers will accept the deliveries. The good thing is we're starting to deliver. We are learning a lot, and, you know, it's a very exciting time for us, so not to break in all details, you know, when we deliver the full system, it includes everything that you just said, from GPUs, CPUs, and so on. It's a very expensive system. That's why performance, engineering performance, quality is very, very critical for us. At the same time, we are expanding, you know, if you look at our Samina customer, and I don't want to talk about it and name it today, but we have a lot of customers that are typically being in networking business for a long time, are now also, you know, growing this business. So a lot of their products that we used to ship to them will actually be shipping it to ourselves to be integrated in the systems that we built. So it's a very strong demand group, and now it's all about executing, you know, and delivering when our customer needs it. Gone. Yeah, just to add to what Gary said, I agree with all that.",
+   "startSeconds": 2508.81,
+   "endSeconds": 2601.82
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jonathan Faust",
+   "speakerRole": "CFO",
+   "text": "In short, not a whole lot has changed. So from a timing perspective, still expected to be back-end loaded, you know, to the second half. Still early days, you know, we wanted to give a full-year perspective, so we did that as committed, both a Q1 guide and a full-year guide, but still expected to be more back-end loaded. In terms of it makes no real change either, right? A lot of that revenue, the $7.5 billion to $9 billion for the whole year, you know, is related to ZT systems and the GPU and the Helios business. But, you know, as far as some of these other platforms, like, we expect those to ramp throughout the year, so we'll see what those are able to deliver. And then, yes, the assumption is still that net accounting basis of the consignment model. So, we've, you know, as I said in my prepared remarks, we finalized that with a couple of the customers already. You know, the rest are in the works, but no change to the core assumptions.",
+   "startSeconds": 2602.04,
+   "endSeconds": 2658.62
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Ruplu Bhattacharya",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Got it. Thanks for the details there. Can I ask your guiding for the full year's 7.25% operating margin at the midpoint? Again, how much is that being contributed by the core business improving versus having AI become a bigger part of the mix? And how does that impact working capital and free cash flow for fiscal 27?",
+   "startSeconds": 2659.98,
+   "endSeconds": 2683.1
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jonathan Faust",
+   "speakerRole": "CFO",
+   "text": "Yeah, so, you know, the contribution is from both parts of the business or all of the business, so I'll say that, you know, when Mary and I, when we first announced the CP Systems acquisition, you know, we made an assumption that, you know, we'd have, that that business would have stand, you know, like margins, and we talked about a 6 to 7 percent operating margin range. So now that we're guiding fiscal year 27, you know, we're a little bit above that, which is great. A big part of that is the contribution of the core business. You know, the core business is doing very well. It grew quite a bit in the second half of this past year. You know, we expect that trajectory to continue, and we've been driving margin expansion there, too, both in terms of the mix of the business, operational improvements, and just operating leverage. And then, yeah, the VT systems side, or what we're calling cloud and AI systems, you know, is doing well, too. So, all in all, we're in a pretty good place. And, you know, we're very happy with where we're at from an execution standpoint, essentially being ahead of the curve of what we initially thought in our investment thesis. And what I mean by that is, you know, winning programs on new platforms, starting to get things going with vertical integration. Now, the working capital front, you know, This past year, we had a great year for cash flow. We saw that with what we just reported. Cash flow from operations coming in at $944 million, almost a billion dollars, was great. As we head into this next year, we do expect working capital to build. As I was saying in my prepared remarks, I do expect we'll start to fall within our target range at that leverage ratio. But that has to be as expected. No different than what we said before. And we're certainly still very well at Capital West.",
+   "startSeconds": 2684.77,
+   "endSeconds": 2787.3
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Ruplu Bhattacharya",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Can I just ask a quick clarification? When you say second platform and third platform, John, are we still with AMD, or does ZT have the capacity now to move beyond AMD to other platforms as well?",
+   "startSeconds": 2788.68,
+   "endSeconds": 2801.64
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jonathan Faust",
+   "speakerRole": "CFO",
+   "text": "So it's moving beyond AMD. So when we talked about it last quarter, there was a second platform, so separate from AMD, so just early stages of that, but it is included in our guide and part of that cloud and AI systems revenue, because we do expect that to ramp throughout the year. So still a lot of work to get that off the ground, but we're making good progress. The third platform that I mentioned is not included in our guide. Now, that's still early stages, so not, you know, not definitive enough to be able to include in guidance, but that's why I said in my prepared remarks, you know, we're very positive about that third separate platform. Hopefully, if all goes to plan, we'll be able to talk more about that, and it could provide some upside potential. But again, it's a little bit too early, so first we've got to get that deal done, and then we can start thinking about the timing of revenue and profit that comes from that. Yeah. Our short term, we are flatly on our plate. Only on our plate.",
+   "startSeconds": 2802.25,
+   "endSeconds": 2857.75
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Ruplu Bhattacharya",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "All right. Thanks for all the details. Appreciate it. Thanks, Ruflu. Thanks, Ruflu.",
+   "startSeconds": 2858.69,
+   "endSeconds": 2863.03
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from Manmohanpreet Singh with J.P. Morgan. Please go ahead.",
+   "startSeconds": 2864.75,
+   "endSeconds": 2869.63
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Manmohanpreet Singh",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Thank you for taking my questions and congrats on the Strong Print and Guide. For my first question, I just wanted to double click on the Fiscal 27 Guide. I think it's a pretty wide range than usual. So can you just help us understand what are the drivers which are making you give a wider range and over time what would help you to narrow that range down to a more discrete guidance and a follow-up.",
+   "startSeconds": 2874.78,
+   "endSeconds": 2899.1
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jonathan Faust",
+   "speakerRole": "CFO",
+   "text": "Yeah, sure. So, you know, it's really just the length of the fiscal year. If you look at our Q1 guide, our guidance ranges are very much in line with what we've been doing historically. So, a revenue range of about $300 million, EPS range of $0.35, so below 10% on both fronts, you know, very much similar to what we've done for the last several quarters. On a full-year basis, you're right, right? The revenue range of $2 billion and the $2 EPS, a little bit wider, above that 10% mark. But really, the rationale is that, you know, we've got a lot of new programs, big programs that are coming online. So, it's a little bit early. Like we said on the call, you know, everything that we know about from a customer forecast perspective, there's a lot of demand, as Yuri said, you know, geopolitical perspective, you know, all those things have been factored in. But there's still a lot of risk out there when you have a big new program, a complex program, there's always some risk. So even if you look at the Cloud and AI Systems Revenue Guide, if I point you to that on the full year, $7.5 billion to $9 billion. So that's one and a half of the two billion overall range, you know. So that's really the context. It's really just the length of time and just the dynamic nature of the market.",
+   "startSeconds": 2899.63,
+   "endSeconds": 2974.48
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jure Sola",
+   "speakerRole": "Board Member",
+   "text": "But over time, we should expect to tighten that up. Yeah, if I can add to that, also the supply chain, you know, we have right now. Sure, it is out there, and there are some uncertainties around supply chain. Exactly.",
+   "startSeconds": 2974.7,
+   "endSeconds": 2988.25
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Manmohanpreet Singh",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Well, that's helpful. And a quick follow-up on the fourth quarter result. So, the course and business growth accelerated to, I think, over 40% in fiscal 4Q. While, like, firstly, you just want to double-click on, like, what exactly are the drivers within there? Is it some new market share wins or new program wins or what's really driving that? And then when we look into fiscal 27, course and meaner growth kind of moderates into 27. So, is it just conservatism given it's early into the year or are there any definite drivers? Thank you.",
+   "startSeconds": 2990.03,
+   "endSeconds": 3027.57
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jure Sola",
+   "speakerRole": "Board Member",
+   "text": "Yeah, and the, you know, and of course, you know, legacy Sanmina business, you know, in the last couple of years, we invested a lot of, how do I say, time with our critical customers. We had a lot of new programs coming in the end of 25 into the 26. So we see a lot of those now programs starting to mature, and, you know, we believe that's what drove the growth. Well-diversified customer base, you know, across all the key markets. And if you look at our industrial energy, medical defense, and aerospace, you know, that market today's well-position grew nicely in that fourth quarter of 19%, and so we expect the Sanmina's business to grow, you know, double digits. But there's a lot of strong programs in the pipeline, and, you know, it's a good time for us, and when you combine the opportunities we have with the ZTAI, that's why we're excited about the fiscal year 27 and beyond. John, you want to add anything to that? I think you said it well, Jero.",
+   "startSeconds": 3027.98,
+   "endSeconds": 3103.52
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jonathan Faust",
+   "speakerRole": "CFO",
+   "text": "I mean, we're not reporting, of course, Sanmina versus ET systems anymore, right? If you're kind of back into the high-level math of low double digits growth of that core business, you know, I think that's a good proxy at the end of the day. Rally uses both cloud and AI infrastructure, communication networks. You know, for a while, we had six quarters in a row of 20% year-over-year growth. But last quarter in Q3, now this quarter got accelerated. So, you know, we expect that to continue to the first half, but then in the second half, we'll have some tougher compares, right? But the rest, industrial, energy, medical, defense, and aerospace, you know, that's really been accelerated and we expect that to continue.",
+   "startSeconds": 3103.62,
+   "endSeconds": 3141.51
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jure Sola",
+   "speakerRole": "Board Member",
+   "text": "But our team, if I can really give a compliment to our operational team, our team is executing really well. Anytime you do a major acquisition as we did a year ago, you always kind of worry. So if you look at our forecast from a year ago and what we delivered, we delivered better than 40% than what was the forecast beginning of the year. And that's all. I've been very supportive because of our execution and technology that we bring to them, and that's what we are building on. In this business, MP, you never can relax. You know, it's one day at a time, but the team has been doing well, and I think that's the reason we are winning the new programs, and hopefully that will continue.",
+   "startSeconds": 3142.34,
+   "endSeconds": 3189.97
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Manmohanpreet Singh",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Thank you. Thanks a lot for the call. Thanks, Martin.",
+   "startSeconds": 3192.21,
+   "endSeconds": 3195.35
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from Steven Fox with Fox Advisors. Please go ahead.",
+   "startSeconds": 3197.58,
+   "endSeconds": 3202.18
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Steven Fox",
+   "speakerRole": "Analyst \u2014 Fox Advisors LLC",
+   "text": "Hi. Good afternoon, and congrats. I guess, first of all, just thinking about the full-year margin guidance, how would we think about that on sort of an apples-to-apples comparison? You had the tariff benefits in Q4, but you also had some unusual margins on some pre-engineering work you called out in prior quarters. Like, what are we comparing the seven to seven-and-a-half to you, would you say, you know, just to get a sense for that? And within that question, can you just give us \u2013 it sounds like Mix is the biggest driver on top of Volume, but I just want to make sure I got that right. And I had a follow-up.",
+   "startSeconds": 3202.94,
+   "endSeconds": 3239.74
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jonathan Faust",
+   "speakerRole": "CFO",
+   "text": "Yeah, no, that's exactly right, Steve. I mean, I think it's a fairly apples-to-apples comparison. You know, the NRE, the non-recurring engineering that we saw with the Helios program, the reality is that that's part of our business model, not just on the ZT system side of the business, but, of course, in the main business, too. We always do that. It just happens that Helios is a very large program with large customers, and so that had a pretty big impact, and it was just more than what we expected within the year, so that kind of led to some of the beef that we saw. But that will continue, and hopefully if we win the programs after Helios, we'll see some of that again, but it exists on both sides of the business, so kind of apples to apples. You know, tariffs was kind of a unique, you know, one-time thing, the $30 million. You know, at the end of the day, that was related to some legacy CT systems products because it wasn't so much \u2013 it's not part of, like, the core same business model, and it won't be part of CT systems going forward either. So you can kind of adjust for that on a full-year basis, which isn't a huge amount, and that's why if you think about where we exit in 26, you know, full-year compared to our full-year 27 outlook, not too far off aside from mixed adjustments.",
+   "startSeconds": 3240.5,
+   "endSeconds": 3310.95
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jure Sola",
+   "speakerRole": "Board Member",
+   "text": "And also, if you look and see what we've been investing in the last 12 to 18 months, we've been in all more advanced technology products that should help us sometimes in .7 back to the bottom line.",
+   "startSeconds": 3312.11,
+   "endSeconds": 3327.07
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Steven Fox",
+   "speakerRole": "Analyst \u2014 Fox Advisors LLC",
+   "text": "Great, that's very helpful, and that actually leads into my second question, which is, if I think about sort of the revenue guidance for the cloud and AI segment that you're now defining, ZT plus additional platform business, is basically the difference between the total and whatever would be ZT related to you guys getting more attach rate on, you know, your vertical capabilities? Is that how we should think about it? Is there anything else that's getting in there that you're having success with? And then what do we think about the attached rate, you know, maybe now versus actually in the year for some of those vertical skills?",
+   "startSeconds": 3328.86,
+   "endSeconds": 3361.7
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jure Sola",
+   "speakerRole": "Board Member",
+   "text": "Let me try to take that question, Steve, more from a business where we are being focused on. Every year is a different year, and the mix of the business is very critical. So we've been strategically investing in a business that will allow us a lot more difficult to build, require bigger investments, but should deliver us a better margin in the future. We're not there yet. We think there's room for improvements as we go out a few quarters. And, you know, John's a little bit talked about the energy investment, that this is a new business building large transformers that are over 12 tons. You know, we have a huge demand on that right now. You know, once we start the production on that in January, we expect to start seeing some good profitable business middle of the next year. All those things, and we think differently today. I mean, even ZT. ZT is completely a different company today from capabilities point of view than when we acquired it. We invest a lot of money into that. We strategically position for these. We're building some very, very advanced systems. That can't fail. And those type of things, if you can do it right, you can squeeze out based on our efficiencies and leveraging your capabilities. A penny here, a penny there should help us move in the right direction.",
+   "startSeconds": 3362.96,
+   "endSeconds": 3452.05
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jonathan Faust",
+   "speakerRole": "CFO",
+   "text": "Yeah, just to add to that, Steve, I mean, when we did the ZT systems acquisition, that was a decision Gary and I made to expand deeper into the data center and market, you know, big focus on RAC integration, but other opportunities, too. So when you think about, like, adding new platforms, for example, some of that could happen in the ZT plants, but some would be done in, of course, in Mena plants. So the lines are starting to blur, right? And even some of the vertical integration opportunities that we have. We went with, like, a Helios program, for example, is don't get incremental revenue for that. It helps on the profit side because it gets eliminated. But we can also sell some of those products and services to non-Helios, right? So if you think about mechanical racks, right, we can give mechanical racks for Helios for those customers. That revenue gets eliminated. But if we sell mechanical racks to other customers, then that's upside. So the point is, is the lines are blurring, as we talked about, between core-sending and GP systems, which is why we shifted to this cloud and AI systems, you know, category to help to give some insight in this first year, you know, as we turn the corner and grow.",
+   "startSeconds": 3452.89,
+   "endSeconds": 3517.25
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jure Sola",
+   "speakerRole": "Board Member",
+   "text": "Great. That's all very helpful. Thank you. Thank you. Operator, we have time for one more question.",
+   "startSeconds": 3518.42,
+   "endSeconds": 3524.64
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Wonderful. The final question comes from...",
+   "startSeconds": 3526.28,
+   "endSeconds": 3529.92
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jure Sola",
+   "speakerRole": "Board Member",
+   "text": "Two more questions. Sorry. Two? Okay.",
+   "startSeconds": 3529.92,
+   "endSeconds": 3531.88
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Absolutely. The next question comes from Mehdi Hosseini with SIG. Please go ahead.",
+   "startSeconds": 3532.14,
+   "endSeconds": 3537.4
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Mehdi Hosseini",
+   "speakerRole": "Analyst \u2014 SIG",
+   "text": "Thank you. Thank you. Thank you. Thanks for taking my question.",
+   "startSeconds": 3539.36,
+   "endSeconds": 3543.18
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jure Sola",
+   "speakerRole": "Board Member",
+   "text": "Nnedi, I almost forgot you here for a second.",
+   "startSeconds": 3543.4,
+   "endSeconds": 3545.78
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Mehdi Hosseini",
+   "speakerRole": "Analyst \u2014 SIG",
+   "text": "That's all right. I'm sure you've been busy. And actually, speaking of being busy, if I just take the midpoint of your fiscal year 27, a guide for cloud and AI system, can you talk into diversification of customers? I know you talked about a second platform, but I also want to get a better sense of how The second platform is, and I'm sure if I ask, you're not going to give me the dollar amount, but perhaps you could talk about a diversification of the customer mix in the cloud and AI system midpoint.",
+   "startSeconds": 3546.77,
+   "endSeconds": 3589.23
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jonathan Faust",
+   "speakerRole": "CFO",
+   "text": "Yeah, a couple things, Mehdi. So, one, even with the AMD platform business, primarily Helios, you know, we've got a very diversified business, right? So, we've got multiple customers. Talked about hyperscalers, the frontier AI labs, OEMs, NeoClouds, and that's across both the U.S. and non-U.S. or international, so a pretty diverse base. Then you add on top of that, to your point, additional platforms and other products and services. Now, one thing I'll point you to, if you didn't notice it, but in slide 19 in our earnings presentation, the end market makes the year recovered, we did actually put in there the cloud and AI systems baseline for FY26. You got a comparison point. So what you can see is that GT was $4.9 billion for last fiscal year. You know, cloud and AI systems 5.3, so again, it's mostly GT. And we'll see how things progress throughout the year. This is why we have that broader range, right? But our goal is always to be in \u2013 we've always wanted to drive diversification within the AMG business and then across the broader, you know, category overall. Gotcha.",
+   "startSeconds": 3592.43,
+   "endSeconds": 3659.08
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Mehdi Hosseini",
+   "speakerRole": "Analyst \u2014 SIG",
+   "text": "Gotcha. Which is really encouraging, and this is... It leads to my next question. If I just take your commentary and the point of the overall revenue, you're exiting the fiscal year 27 in a revenue, a quarterly revenue of 5.5 to 6 billion. And given this diversification of AI customers and the prospect of the third platform materializing, then I see a continued double digit growth into FY28 given The wrong way you answered in Tony's seminar. Would you agree with that thought process?",
+   "startSeconds": 3659.56,
+   "endSeconds": 3697.37
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jure Sola",
+   "speakerRole": "Board Member",
+   "text": "Everything is possible. Yeah, that's a potential. We'll just say we are very positive with the key customers that we have today about the future, you know, definitely 27, but we also see a lot of positive things in 28. I think potential is there to grow. I mean, that's what we want to do. That's what we are hoping for and working for, not just hoping. We're making things happen to position the company to have that potential.",
+   "startSeconds": 3698.37,
+   "endSeconds": 3729.0
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jonathan Faust",
+   "speakerRole": "CFO",
+   "text": "And I think you already said it well earlier when you said that there's a lot of demand out there, right? You can go out and execute. You know, we can manage the supply chain well, and that's done in coordination with our partners and with our customers. You know, if we can take advantage of that demand, you know, I mean, anything's possible.",
+   "startSeconds": 3729.55,
+   "endSeconds": 3745.93
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Mehdi Hosseini",
+   "speakerRole": "Analyst \u2014 SIG",
+   "text": "So, Joe, with your CapEx going off, sorry, I forgot your CapEx going off $450 million. I'm sorry, 450, right? Right, that's correct. Yeah. Is that count-backs from fiscal year 27 be enough to sustain a global vision growth into FY28?",
+   "startSeconds": 3747.53,
+   "endSeconds": 3773.12
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jonathan Faust",
+   "speakerRole": "CFO",
+   "text": "Well, the one thing I'll remind you of, Mehdi, is that, you know, that third platform that we talked about is not part of our guide, either on the P&L perspective, you know, either CapEx as well, right? So put that aside. But, you know, the guide that we have right now, 450, very much supports. The P&L that we guided, the $17.5 to $19.5. Now, the things go very, very well. We start to see that demand develop, right, that you were just asking about for FY28 and beyond. You know, and we start trending towards the higher end of $19.5 billion, then certainly could we invest a bit more? And, you know, we'll always look at those opportunities, you know, following our capital allocation strategy that I talked about as part of my prepared remarks. So, yeah. Thank you.",
+   "startSeconds": 3774.57,
+   "endSeconds": 3822.36
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your final question comes from Anya Soderstrom with Sudoti. Please go ahead.",
+   "startSeconds": 3825.34,
+   "endSeconds": 3830.04
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Anya Soderstrom",
+   "speakerRole": "Analyst \u2014 Susquehanna",
+   "text": "Hi. I'm going to take my questions, and congrats on the ninth quarter here.",
+   "startSeconds": 3831.98,
+   "endSeconds": 3836.42
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jure Sola",
+   "speakerRole": "Board Member",
+   "text": "Thanks, Anya.",
+   "startSeconds": 3837.02,
+   "endSeconds": 3838.02
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Anya Soderstrom",
+   "speakerRole": "Analyst \u2014 Susquehanna",
+   "text": "Most of my questions have been answered already or addressed already, but I'm just curious, you're talking about the third platform not included in the guidance, but what does the pipeline look like beyond that third platform?",
+   "startSeconds": 3839.12,
+   "endSeconds": 3850.42
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jonathan Faust",
+   "speakerRole": "CFO",
+   "text": "Yeah, I mean, you know, at this point, as Yuri was saying just a few minutes ago, like, we've got a lot to execute, you know, with what we've got going on with the core business, you know, the AMD partnership, even the second platform. But, you know, we've got the capacity to do more. Now, you know, we're focused on this third platform right now, so we'll see if there's something beyond that that makes sense. But one point I do want to make on you is that, you know, we intend to maintain a very well-diversified portfolio. We exited this year. I applied to 26. We'll diversify between all of our end markets, and we want to continue that going forward because as great as, you know, the data center business has been and how much demand is out there, there's a lot of opportunities elsewhere, you know, and we feel it's important to say, well, diversify across end markets, you know, the customers that we have, geographies, you know, all of those things. We'll balance those decisions about what comes next, you know, with that lens.",
+   "startSeconds": 3852.78,
+   "endSeconds": 3906.9
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Anya Soderstrom",
+   "speakerRole": "Analyst \u2014 Susquehanna",
+   "text": "Okay, and again, just in terms of the margins, you guided to the same margin for the first quarter and the full year, but given it's going to be sort of a back-end loaded year, shouldn't that expand as you get higher revenue, and might the full year margin guidance be a little bit shy, maybe?",
+   "startSeconds": 3909.11,
+   "endSeconds": 3926.41
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jonathan Faust",
+   "speakerRole": "CFO",
+   "text": "Yeah, no, I think it's fair and balanced. You know, we always forecast on a center-weighted basis, you know, like the midpoint is our best guess. There's upside risk, there's downside risk. That's why we put the ranges out there in a slightly higher range to MPs questioning on a full-year basis. But it's predominantly mixed. I guess to your point, as we grow, should we get more operating leverage? Yes. More fixed cost leverage? Yes. But also, you know, some of the businesses that we're in have a little bit lower margin profile. Some of the other ones that we're growing is higher. So our best guess at this point in time is that seven to the seven and a half, but it will depend on this. And we'll update that on a quarterly basis.",
+   "startSeconds": 3927.69,
+   "endSeconds": 3969.73
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Anya Soderstrom",
+   "speakerRole": "Analyst \u2014 Susquehanna",
+   "text": "Okay. Thank you.",
+   "startSeconds": 3971.35,
+   "endSeconds": 3972.25
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jure Sola",
+   "speakerRole": "Board Member",
+   "text": "Thank you. Well, ladies and gentlemen, thank you very much for the great questions and the call. You know, we're excited what's in front of us, so if you have any more, if we didn't answer any of your questions, please give us a call, and I appreciate your support, and talk to you 90 days from now. Thank you. Bye-bye.",
+   "startSeconds": 3973.04,
+   "endSeconds": 3994.16
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Ladies and gentlemen, this concludes today's conference call. Thank you for your participation. You may now disconnect.",
+   "startSeconds": 3995.54,
+   "endSeconds": 4000.62
+  }
+ ],
+ "corrections": []
+}

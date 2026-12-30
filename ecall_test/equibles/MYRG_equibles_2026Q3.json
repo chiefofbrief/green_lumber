@@ -1,0 +1,561 @@
+{
+ "eventId": "c98b48b2-cde3-43a1-b338-d17b2826cd40",
+ "ticker": "MYRG",
+ "eventTitle": "Myr Group Inc. Q3 FY2026 Earnings Call",
+ "callDate": "2026-10-29T14:00:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 68,
+ "totalTurnCount": 68,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Good morning, everyone, and welcome to the MYR Group Third Quarter 2026 Earning Results Conference Call. At this time, all participants are in a listen-only mode. After the speaker's presentation, there will be a question and answer session. To ask a question during the session, you will need to press star 11 on your telephone. You will then hear an automated message advising that your hand is raised. To withdraw your question, please press star 11 again. Today's conference is being recorded. I will now turn the call over to Jennifer Harper, Vice President of Investor Relations and Treasurer, for introductory remarks.",
+   "startSeconds": 0.0,
+   "endSeconds": 34.6
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Jennifer Harper",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, and good morning, everyone. I would like to welcome you to the MYR Group conference call to discuss the company's third quarter results for 2026, which were reported yesterday. Joining us on today's call are Rick Swartz, President and Chief Executive Officer, Kelly Huntington, Senior Vice President and Chief Financial Officer, Brian Stern, Senior Vice President and Chief Operating Officer of MYR Group Transmission and Distribution Segment, and Don Egan, Senior Vice President and Chief Operating Officer of MYR Group's Commercial and Industrial Segment. A copy of yesterday's press release announcing our third quarter results can be found on the MYR Group website at myrgroup.com under the Investors tab. Please note, today's discussion may contain forward-looking statements. Any such statements are based upon information available to MYR Group's management as of this date, and MYR Group assumes no obligation to update any such forward-looking statements. These forward-looking statements involve risks and uncertainties that could cause actual results to differ materially from the forward-looking statements. Accordingly, these statements are no guarantee of future For more information, please refer to the risk factors discussed in the company's most recently filed annual report on Form 10-K. Certain non-GAAP financial measures will also be presented. A reconciliation of these non-GAAP measures to the most comparable GAAP measures is set forth in yesterday's press release. With that, let me turn the call over to Rick Swartz.",
+   "startSeconds": 36.08,
+   "endSeconds": 133.82
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "Thanks, Jennifer. Good morning, everyone. Welcome to our third quarter I will begin by providing a summary of the third quarter performance before turning the call over to Kelly Huntington for a detailed financial review. Following Kelly's remarks, Brian Stern and Don Egan will provide updates on our T&D and C&I segments, including recent performance and market opportunities. I will then return with some closing comments before opening the call up for your questions. Our third quarter results reflect the strength of our business, the benefits of disciplined execution, and the continued demand for services we provide. Investments in electrical infrastructure, grid monitorization, and electrification continue to create opportunities across the markets we serve. The additions of Valley Electric and Comet Electric have expanded our capabilities, geographic reach, and customer relationships, further strengthening our platform for long-term growth. As we move forward, we remain focused on serving our customers, executing projects safely and efficiently, and creating value for our shareholders. Our success is driven by the dedication and expertise of our employees across the organization. Their commitment to safety, quality, and operational excellence enables us to consistently deliver for our customers and position the company to capitalize on future opportunities. I want to thank our team for their continued hard work and contributions to our success. I will now turn the call over to Kelly to review our third quarter 2026 financial results.",
+   "startSeconds": 135.98,
+   "endSeconds": 239.36
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Kelly Huntington",
+   "speakerRole": "CFO",
+   "text": "Thank you, Rick, and good morning, everyone. Our third quarter 2026 revenues were a record $1.26 billion, which represents an increase of $309 million, or 32%, compared to the same period last year. Our third quarter C&I revenues were $704 million, a record high for our C&I segment, and an increase of 58% compared to the same period last year. T&I revenues increased primarily due to an increase in revenue on fixed-price contracts, which included incremental revenues from the Valley and Comet acquisitions. T&D revenues were $555 million, an increase of 10% compared to the same period last year. T&D revenues increased due to higher revenue on T&E, fixed-price, and unit-price contracts. Work performed under Master Service Agreements represented approximately 65% of our T&D revenue. Our gross margin was 13.6% for the third quarter of 2026 compared to 11.8% for the same period last year. The increase in gross margin was primarily due to significant changes in our estimated gross profit on certain projects related to better-than-anticipated productivity and favorable job closeouts. Gross margin was also positively impacted by the continued benefit of higher margins on certain projects nearing completion, largely due to better-than-anticipated productivity. These margin increases were partially offset by an increase in costs associated with inefficiencies on certain projects. T&D operating income margin was 9.3 percent for the third quarter of 2026 compared to 8.2 percent for the same period last year. The increase was primarily The increase was primarily related to better-than-anticipated productivity and a favorable job closeout, partially offset by an increase in costs associated with inefficiencies on certain projects. The NI operating income margin was 8.7 percent for the third quarter of 2026, compared to 6.4 percent for the same period last year. The increase was primarily related to better-than-anticipated productivity on certain projects, most of which are nearing completion, partially offset by an increase in costs associated with inefficiencies on certain projects. C&I operating income margin was partially offset by an additional $4.9 million of amortization expense related to certain intangibles acquired with Valley and Comet. Third quarter 2026 SG&A expenses were $82 million, an increase of approximately $16 million compared to the same period last year. The increase was primarily due to SG&A expenses associated with Valley and Comet, which were acquired on July 1st, and increases in employee incentive compensation costs and employee-related expenses to support future growth. Our third quarter effective tax rate was 27.1% compared to 28.3% for the same period last year. The decrease was primarily due to a favorable impact from state taxes, partially offset by higher U.S. taxes on Canadian income, other permanent difference items, and a reduction in foreign tax credits. Third quarter 2026 net income was a record $60 million compared to net income of $32 million for the same period last year. Net income for diluted share of $3.82 increased 86% compared to $2.05 for the same period last year. Third quarter 2026 EBITDA was a record $110 million compared to $63 million for the same period last year. Total backlog as of September 30th, 2026 was a record $3.68 billion, 38% higher than a year ago. Total backlog as of September 30th, 2026 consisted of $1.29 billion for our T&D segment and $2.39 billion for our C&I segment. Third quarter 2026 operating cash flow was $46 million compared to operating cash flow of $96 million for the same period last year. The decrease in cash provided by operating activities was primarily due to the timing of billings and payments associated with project starts and completions. Third quarter 2026 free cash flow was $9 million compared to free cash flow of $65 million for the same period last year. The decrease was due to the decrease in operating cash flow and higher capital expenditures to support future growth. Moving to liquidity in our balance We had approximately $298 million of working capital, $216 million of funded debt, and $650 million in borrowing availability under our credit facility as of September 30, 2026. We had a funded debt to EBITDA leverage ratio of 0.63 times at the end of the third quarter. In September, we completed an amendment and extension of our credit facility, which now includes a $690 million revolving facility and a term loan facility consisting of a $150 million U.S. dollar tranche and a $70 million Canadian dollar tranche, representing a $400 million aggregate capacity increase. We believe that our credit facility, strong balance sheet, and future cash flow from operations will enable us to support the organic growth of our business, pursue acquisitions, and opportunistically repurchase shares. Our board of directors authorized a new $100 million share repurchase program that is effective on November 4th. The new program will expire on November 3rd, 2027, or when the authorized funds are exhausted, whichever is earlier. I'll now turn the call over to Brian Stern, who will provide an overview of our transmission and distribution segment.",
+   "startSeconds": 241.58,
+   "endSeconds": 586.26
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Brian K. Stern",
+   "speakerRole": "COO",
+   "text": "Thanks, Kelly, and good morning, everyone. The T&D segment maintained steady performance in the third quarter as our teams continued to execute work across our markets. Bidding activity remained consistent, supported by ongoing utility infrastructure needs. Our focus remains on selecting projects that align with our capabilities, maintaining strong customer relationships, and delivering results across the markets we serve. This quarter, Kelly Myers was awarded multiple transmission projects in Indiana, Virginia, and Iowa. We also secured an EPC contract for substation work in New Mexico and Washington. Great Southwestern was selected for additional line and substation work, including a transmission line rebuild in Texas and Greenfield substation work in Indiana. Harlan Electric was selected for a 345 kV line rebuild in Massachusetts, and E.S. Boulos was awarded a collector and switchyard substation project in New York. Looking ahead, the broader market backdrop remains supportive. According to Power Insights' latest report, transmission is expected to continue growing about 10% a year through 2030. Power Insights points to low growth, aging infrastructure, and ongoing resilience programs as the drivers, which supports the durable demand backdrop for T&D work. We're proud of the work accomplished this quarter, and the continued focus of our employees brings safety, quality, reliable project delivery. Their efforts across the business are important, part of our ability to serve our customers and perform well across our markets. I will now turn the call over to Don Egan, who will provide an overview of our commercial and industrial segment.",
+   "startSeconds": 588.18,
+   "endSeconds": 693.0
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Don Egan",
+   "speakerRole": "COO",
+   "text": "Thanks, Brian, and good morning, everyone. Our C&I segment delivered solid results in the third quarter. Supported by steady activity across our core markets and continued focus on project execution. Bidding activity remained healthy and backlog continued to grow as we pursued new opportunities and strengthened existing customer relationships. We remained focused on meeting customer needs, delivering quality work safely and efficiently, and maintaining a balanced mix of projects across our business. Market conditions continue to support demand across commercial and industrial construction. The Dodge Momentum Index, which tracks non-residential building projects entering the planning stage, increased 3.7% in September compared with a year ago. Growth was led by institutional projects, particularly health care, education, and government. These trends point to continued opportunities for our subsidiaries across the markets we serve. During the quarter, our operating companies secured a diverse mix of new work across several key markets. Huen added warehousing work in New Jersey, while Sturgeon continued its momentum in Colorado with data center and airport transportation awards. In California, Comet secured a light rail extension project, and CSI added municipality work while also securing additional data center opportunities. Valley also added wastewater work in Seattle. These results reflect the hard work and commitment of our employees across the organization. Their focus on execution, safety, and customer relationships continues to support our performance and position us for future opportunities. Thank you, everyone, for your time today. I will now hand the call back to Rick for his closing remarks.",
+   "startSeconds": 695.7,
+   "endSeconds": 802.08
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "Thank you, Kelly, Brian, and Don, for your updates. As we look ahead, we remain encouraged by the opportunities created by continued investment in electrical infrastructure, And the ongoing demand for reliable power, grid modernization, and electrification. We will continue to approach growth thoughtfully, focusing on operational excellence, strong customer relationships, and the values that have guided our success for many years. I want to thank our employees for their commitment to safety, quality, and execution, and our shareholders for their continued confidence and support. As we move through the remainder of 2026, we remain focused on serving our customers, executing our strategy, and creating long-term value for our stakeholders. Operator, we are now ready to open the call for questions.",
+   "startSeconds": 804.51,
+   "endSeconds": 877.35
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. As a reminder to those of you on the phone, to ask a question, please press star 11 on your telephone, and then wait until you hear your name announced. To withdraw your question, please press star 11 again. Please stand by while we compile the Q&A roster. Our first call comes from the line of Caitlin Donahue of Goldman Sachs. Caitlin, your line is open.",
+   "startSeconds": 878.05,
+   "endSeconds": 900.12
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Caitlin Donahue",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Good morning, team, and thank you for taking our questions. So we saw C&I results come in strong this quarter. Can you walk us through how you're seeing growth within the end markets that are involved in that segment through 4Q in 2027, and then how you see margin progression on top of that?",
+   "startSeconds": 901.44,
+   "endSeconds": 916.4
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "Yeah. For us, I think we're seeing good activity in all our key markets. So, when you look at that side, it's not just data centers. It's the diversification that Don talked about during his prepared comments. So, we see good opportunities, I would say, from a margin progression standpoint. We plan on operating in the higher range of kind of our profile there on the 6% to 9%, so consistent with where we've been in this last quarter. Going into next year, I think we see the same thing, kind of that mid-range of growth or mid-range of operating margin to the upper end there on the CNI side, and then we look at probably that 18% to 20% or 22% growth on the CNI side. And probably that 10% to 13% on the T&D when you're looking at revenue growth. So, overall, probably in that 15% to 18% range as a company.",
+   "startSeconds": 917.76,
+   "endSeconds": 976.0
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Caitlin Donahue",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "That's very helpful. Thank you. And then just some commentary on what you're hearing on the T&D side. I know that we've seen a lot of regulatory headlines around larger projects recently. Just curious to what you're hearing from the customer perspective, particularly for some of these anticipated higher voltage projects.",
+   "startSeconds": 977.84,
+   "endSeconds": 993.06
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "When we look at that, I would say when you're looking at the larger projects out there, we're really seeing good opportunities. The projects seem to be moving forward. As we said before, that primary build-out will probably start in the 28 timeframe. Though we'll have some larger projects that probably start towards that mid to end part of 27, I would say you'll see a lot more growth in 28 and beyond as it relates to large projects.",
+   "startSeconds": 994.9,
+   "endSeconds": 1021.12
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Jennifer Harper",
+   "speakerRole": "Head of Investor Relations",
+   "text": "That's helpful. Thank you. I'll turn it back.",
+   "startSeconds": 1023.06,
+   "endSeconds": 1024.64
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you very much. Our next call comes from the line of Sangita Jain of KeyBank Capital Markets. Sanjita, your line is open.",
+   "startSeconds": 1026.14,
+   "endSeconds": 1035.66
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Sangita Jain",
+   "speakerRole": "Analyst \u2014 KeyBanc",
+   "text": "Great. Thanks so much. Good morning. So if I can ask another one on C&I margins, we were expecting to see some impact from the value acquisitions, From the amortization, but clearly margins were super strong. So was there anything one-timey around positive closeouts there, or is that just strength and performance? As Rick, you mentioned, do you expect margins trending towards the high end of the range?",
+   "startSeconds": 1036.74,
+   "endSeconds": 1067.36
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Kelly Huntington",
+   "speakerRole": "CFO",
+   "text": "Yeah, I can start on that one, Sangeeta, and then Rick might have some more to add. So, you're correct. We did see some impact from amortization expense. As we finished the purchase price allocation work, we did see that being less of a headwind on margins than we had originally anticipated. You know, we do see the backlog burning on Valley and Comet and the way that works for amortization expense being a little over two years. So that is a little bit longer than some of our prior acquisitions, so not quite as much of a headwind as we anticipated.",
+   "startSeconds": 1069.54,
+   "endSeconds": 1105.06
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "Yeah, and I would say on the margin profile, it's good performance across the business units. You know, that's the strong closeouts, but again, we anticipate that being at that upper end of the margin profile of that six to nine going into next year and throughout next year.",
+   "startSeconds": 1106.58,
+   "endSeconds": 1122.16
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Sangita Jain",
+   "speakerRole": "Analyst \u2014 KeyBanc",
+   "text": "And then, can you help us with the revenue contribution from Valley and Comet in 3Q and the expectations for 4Q?",
+   "startSeconds": 1123.94,
+   "endSeconds": 1135.28
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "I think it's, you know, we projected that, you know, coming into the second half of this year. When we closed them, we're pretty much right on plan for what we anticipated there. So really no change, and then we see continued growth in the next year. But again, we don't cover it company by company or district by district. So overall, I would say the contribution was positive. Kelly talked about the amortization and how that affected us. But again, good performance and I think good growth opportunities there.",
+   "startSeconds": 1137.02,
+   "endSeconds": 1170.2
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Sangita Jain",
+   "speakerRole": "Analyst \u2014 KeyBanc",
+   "text": "Rick, can I ask on the T&D margin outlook that you just gave to the prior question, and what is driving your optimism in margins heading into next year when, you know, T&D margins tend not to swing a whole lot?",
+   "startSeconds": 1172.22,
+   "endSeconds": 1189.6
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "Yeah, and if I didn't say that, I meant to say they would be in the middle range as far as operating margins on the T&D side. So, kind of, you know, 8 to 11 would be right in the middle where we're at now. I think, you know, the large projects don't start until the second half of next year, so you really won't see an impact from those. And as I said, they really start a little bit more from what we're anticipating projects coming out in 28 and beyond.",
+   "startSeconds": 1190.76,
+   "endSeconds": 1217.18
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Kelly Huntington",
+   "speakerRole": "CFO",
+   "text": "Yeah, just to clarify, thank you. So, the 10% to 13% that Rick mentioned, that was year-over-year revenue growth that we anticipate for T&D. So, I think he just clarified the margin contribution, but just wanted to link back to that.",
+   "startSeconds": 1218.88,
+   "endSeconds": 1234.84
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Sangita Jain",
+   "speakerRole": "Analyst \u2014 KeyBanc",
+   "text": "Yeah, I figured as he was answering. Thank you, Kelly.",
+   "startSeconds": 1235.76,
+   "endSeconds": 1238.78
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you very much. Our next call comes from the line of Justin Halk of Bayer. Justin, your line is open.",
+   "startSeconds": 1241.64,
+   "endSeconds": 1249.74
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Justin Halk",
+   "speakerRole": "Analyst \u2014 Bayer",
+   "text": "Oh, great. I've got two here. First one, quick one. You didn't give the quantification of the revenue, but she said it was in line. I'm just curious on the backlog contribution from the acquisitions. And is it similar to the kind of the $400 million of kind of annualized revenue that you were expecting as a contribution from that, or is the backlog a smaller number for that quarter?",
+   "startSeconds": 1252.23,
+   "endSeconds": 1277.91
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "Again, we don't talk about backlog by division or group, but I would say it's what we anticipated coming in, and it's consistent with where the revenue's kind of been.",
+   "startSeconds": 1278.41,
+   "endSeconds": 1289.31
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Justin Halk",
+   "speakerRole": "Analyst \u2014 Bayer",
+   "text": "And then I guess my next question is more on the balance sheet and cash flow. And just was curious, I mean, it looks like there's more fixed price contract work mix that's coming in. We noticed that the unbilled receivables, the balance is kind of growing in the percentage of revenue. You have kind of a step up in unapproved change orders. I'm just curious if that's just a function of mixed shifts or if there's anything else unusual that you would call out specific on that for the quarter.",
+   "startSeconds": 1292.7,
+   "endSeconds": 1327.86
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Kelly Huntington",
+   "speakerRole": "CFO",
+   "text": "Yeah, nothing unusual there. You know, the last several quarters, we've had such a low balance of the pending change orders, and I'd say that's just kind of ordinary course fluctuations from quarter-quarter. You know, often we'll get a change order that we have a verbal on, but until we get that final approval, it can show up in that bucket. So I'd say that's the ordinary course. As far as looking at cash flows and working capital, so there we do see some continued headwinds, especially with interest rates being higher for longer. We are seeing payment terms being part of our conversations with customers and contract negotiations more than we were a few years ago. So I think that does represent some headwind against, you know, the otherwise strong EBITDA growth that we would be expecting with, you know, the revenue growth and sustaining the strong margins we've seen this year.",
+   "startSeconds": 1328.72,
+   "endSeconds": 1383.22
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you very much. Our next question comes from the line of Manish Samaya of Cantor Fitzgerald. Manish, your line is open.",
+   "startSeconds": 1388.96,
+   "endSeconds": 1399.64
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Manish Samaya",
+   "speakerRole": "Analyst \u2014 Cantor Fitzgerald",
+   "text": "Thank you so much, and congrats, team, on a strong quarter. Thank you. Rick, thank you. Rick, my first question is on Valiant comment. Obviously, 3Q demonstrates that those transactions have worked out favorably, but I just wanted to kind of get some more, I guess, clarity from you as to how, Well, those transactions have performed, you know, as far as your revenue, profitability, backlog, and specifically, as it relates to creating cross-selling opportunities.",
+   "startSeconds": 1400.64,
+   "endSeconds": 1443.58
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "All right. Yeah. From that standpoint, I would say the acquisitions of Valley and Comet are really, they're meeting our expectations. We have pretty high expectations, and I would say they're meeting them today. So I think they have good opportunities in their marketplace. We continue to cross-sell where we can. As I said before on individual conversations, I think anytime we do an acquisition, we try to capitalize on customers they have that we may not have across the country and vice versa. So great opportunities on that side and continued growth in those markets they're in. So pretty pleased with the acquisition today.",
+   "startSeconds": 1444.92,
+   "endSeconds": 1485.62
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Manish Samaya",
+   "speakerRole": "Analyst \u2014 Cantor Fitzgerald",
+   "text": "And perhaps if you can just talk about the acquisition pipeline that you see ahead, you know, clearly based on your comments, markets remain strong. and just wanted to kind of get a sense from you as to, you know, what pockets of potential opportunities might make sense, you know, as far as geographically or by business. And then just secondly, you know, with the strong growth that you have talked about, you know, is backlog and RPO a good measure of indication of forward visibility? Because it seems that, you know, there could be a lot of opportunities that may not be captured in the backlog. So I guess, you know, a two-pronged question there.",
+   "startSeconds": 1487.52,
+   "endSeconds": 1536.82
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think on your second part of the question, our backlog is always going to be lumpy. You know, I would say listen more to what we're saying about the activity in the market. We're seeing good activity on large projects out there. So great opportunities there. A lot of conversations going on with clients. And I would anticipate some larger projects coming into our backlog, you know, either by the end of this year or kind of the end of the first quarter of next year. So good opportunities there and good conversations. So pretty excited about that market and where it stands today. I think, you know, up from the Valley side, I think good opportunities there. And then when you look at the acquisition out there in that pipeline, it's active. I think we're patient. We're always going to find that right acquisition. It might take us a while to find one. But when we do, it's one we definitely want to capitalize on if we can close the deal. So, again, good activity out there, both on the T&D and C&I side. I don't have a preference either way. It's really finding the quality acquisition out there and making sure that it is quality and long-term and they have more than one customer. Again, we're not focused on, you know, storm chasing contractors, but any of the ones that are on the T&D side or C&I that have a solid business and a great reputation, and that's what we're looking for. We're still, again, patient on that side, but good activity in the marketplace as far as acquisitions.",
+   "startSeconds": 1537.96,
+   "endSeconds": 1630.32
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Manish Samaya",
+   "speakerRole": "Analyst \u2014 Cantor Fitzgerald",
+   "text": "Have valuations adjusted, Rick, to what's transpired in the public markets? In private markets, have those also compressed, I guess, from what we've seen in the past?",
+   "startSeconds": 1631.38,
+   "endSeconds": 1644.6
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think they probably compressed a little bit from where they were. But again, we're looking at, you know, the quality of the acquisition. And I think from that side, they are, I would say multiples are down a little bit. But still, I think with the activity out there, we see that multiple potentially coming up a little bit again from where it is today. But again, you can capitalize on the right acquisition with the right growth profile. We'll pay a fair price for a good acquisition.",
+   "startSeconds": 1645.66,
+   "endSeconds": 1676.92
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Manish Samaya",
+   "speakerRole": "Analyst \u2014 Cantor Fitzgerald",
+   "text": "So, is 8 to 10 times a reasonable sort of estimate for where the private markets are in terms of M&A before synergies? Or is that...",
+   "startSeconds": 1678.06,
+   "endSeconds": 1688.4
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "I would say probably on the C&I side, that's within that range. On the T&D side, it could kick up a little bit from that, depending on what the acquisition is. But I'd say it's within those ranges on the C&I side. And again, a little higher on the T&D side.",
+   "startSeconds": 1690.9,
+   "endSeconds": 1704.1
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Manish Samaya",
+   "speakerRole": "Analyst \u2014 Cantor Fitzgerald",
+   "text": "Okay, wonderful. Thank you so much.",
+   "startSeconds": 1704.82,
+   "endSeconds": 1707.5
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you very much. Our next question comes from the line of Brent Thielman of Oppenheimer & Company. Brent, your line is open.",
+   "startSeconds": 1708.72,
+   "endSeconds": 1717.3
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Brent Thielman",
+   "speakerRole": "Analyst \u2014 Oppenheimer & Company Inc.",
+   "text": "Hey, thanks. Good morning. Great quarter. Hey, Rick, maybe just one more on the C&I margins. You know, as you look at it this year, they're up, call it, 300 basis points. I guess that's the amortization year as well, in the third quarter. And I understand the assumed margin range going forward. I know you've got to go out there and you've got to execute. But would it be fair to say the new business you're entering into, I guess the contract agreements as they're structured, did they afford you more leeway to the upside, to that range? Again, assuming you go out and execute as you have.",
+   "startSeconds": 1719.66,
+   "endSeconds": 1754.36
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "I think for part of our performance, we've said it's related to better contract terms and conditions. We really push that side for more favorable ones, and I think our project outcomes reflect a little bit of that. But then again, good performance and good execution is also necessary. So, I would say we're seeing that today, and we anticipate that continuing. So, as I said, we'll be within that, you know, high range of the six to nine next year is where we're anticipating it right now.",
+   "startSeconds": 1755.56,
+   "endSeconds": 1787.46
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Brent Thielman",
+   "speakerRole": "Analyst \u2014 Oppenheimer & Company Inc.",
+   "text": "Yep. Understood. I appreciate that. And then on that side of the business, as you look at the larger project funnel, sort of beyond backlog, How far out is your visibility your customers are sharing with you just in terms of projects? Just curious kind of what you see beyond the book of business you have today in that segment.",
+   "startSeconds": 1789.44,
+   "endSeconds": 1809.56
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "So on the C&I segment, again, they're sharing projects that are further and further out. They want to make sure that they have the labor secured to do those projects and the material, you know, is also available. So we're seeing a lot of Part A, Part B contracts where maybe we're securing the material, working with them on pricing and development. And some of those projects go out into, you know, 29, 30. So I think we're seeing good opportunities there for long-term growth.",
+   "startSeconds": 1810.78,
+   "endSeconds": 1838.56
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Brent Thielman",
+   "speakerRole": "Analyst \u2014 Oppenheimer & Company Inc.",
+   "text": "Just last one on the share repurchase authorization. I don't think you've been especially active this year on that front. I guess I'm just wondering if this is a statement of your view on your own share price being more compelling today versus other opportunities or just simply keeping all the options on the table.",
+   "startSeconds": 1841.82,
+   "endSeconds": 1861.04
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Kelly Huntington",
+   "speakerRole": "CFO",
+   "text": "Yeah, so I would say we've always thought about share repurchases being part of our capital allocation strategy, and we've had a good history of using that opportunistically. You know, the program we're putting in place is $100 million, and I think reflects that we're in a really strong financial position, even after closing on and funding the Valley acquisition, that we feel like we've got room to make repurchases where it makes sense, As well as continue to pursue tuck-in acquisitions and support the organic growth that we see ahead. And, you know, that's a place where, you know, we've talked about this year. Our expectation is for CapEx to represent 3% of our revenues. You know, we've trended a little bit below that year to date, just really because of timing. So, do you expect that to be picking up here in the fourth quarter? And as we look forward into 2027, see that probably being in the low to mid 3% of revenues, and that's just really reflecting the opportunities that we see ahead on the T&D side in particular, which, of course, is the more capital-intensive side of the business, but also continue to make investments in prefab on the C&I side as well. Okay.",
+   "startSeconds": 1864.62,
+   "endSeconds": 1936.2
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Brent Thielman",
+   "speakerRole": "Analyst \u2014 Oppenheimer & Company Inc.",
+   "text": "Very good. Thanks for the time.",
+   "startSeconds": 1939.02,
+   "endSeconds": 1940.16
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you very much. Our next question comes from the line of Julien Dumoulin-Smith of Jeffries. Julian, your line is open.",
+   "startSeconds": 1942.44,
+   "endSeconds": 1950.34
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Julien Dumoulin-Smith",
+   "speakerRole": "Analyst \u2014 Jefferies",
+   "text": "Yeah, hi. Good morning. It's Brian, and so on for Julian.",
+   "startSeconds": 1952.93,
+   "endSeconds": 1954.81
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Morning, Brian.",
+   "startSeconds": 1956.53,
+   "endSeconds": 1957.11
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Julien Dumoulin-Smith",
+   "speakerRole": "Analyst \u2014 Jefferies",
+   "text": "Hey, good morning. Just first on the T&D side, we've seen several of your key MSA customers on the utility side significantly increase their capex yesterday and today, and I'm just wondering what your conversations are with them. In theory, does your MSA They work increase with the increased capital expenditures, and is that the primary driver of the 10 to 13 percent revenue growth in 2026, or is it the 345 KB projects with Excel that start in the second half? Just trying to get a sense of, you know, your organic MSA kind of growth and then layering on top some of these larger projects that appear to be forthcoming.",
+   "startSeconds": 1958.25,
+   "endSeconds": 2005.57
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think for us, we're seeing, you know, good activity on the MSA side, but also on the small and medium-sized projects. We've talked about the large projects really not starting until, you know, the second half of 27 and beyond. So, really, it's just CapEx growth that our customers are having. So, a lot, you know, the majority of our customers we have MSA agreements with. We also do small and medium-sized projects with that are outside of that. And, you know, I would say all our clients are having, or we're having good conversations with our clients, and they have, you know, additional capex, you know, I guess, capex that they're spending. So, for us, it's a good place to be, and I think we've got a good relationship with our clients, and the long-term growth perspective is strong.",
+   "startSeconds": 2006.97,
+   "endSeconds": 2055.45
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Kelly Huntington",
+   "speakerRole": "CFO",
+   "text": "Yeah, Brian, I would just add in and make one comment just as you think about kind of timing, too. You know, we talked about that 10% to 13% year-over-year increase for T&D next year. We do see that being more weighted to kind of starting to pick up in second quarter and more weighted to the back half of the year. You know, so especially as we see a tougher comp for T&D. We had a big uptick in our revenue, T&D revenues last year in the fourth quarter. So we do see that revenue growth being more modest the next two quarters, but then really starting to pick up in second quarter and into the second half of the year.",
+   "startSeconds": 2057.45,
+   "endSeconds": 2092.41
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Julien Dumoulin-Smith",
+   "speakerRole": "Analyst \u2014 Jefferies",
+   "text": "Okay, great. And then just to confirm your earlier comments, the Valley second half 2026 revenue is $250 million, and then it'll grow kind of consistent with what you guys are forecasting for organic growth at CNI. Is that accurate?",
+   "startSeconds": 2095.93,
+   "endSeconds": 2116.83
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "Go ahead, Kelly.",
+   "startSeconds": 2121.05,
+   "endSeconds": 2122.75
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Kelly Huntington",
+   "speakerRole": "CFO",
+   "text": "Sorry about that, Rick. So, just to clarify, the 18 to 22 percent growth next year for CNI that Rick talked about is inclusive of having full-year contributions from Valiant Comet and their continued growth. So, we put that all together in that number.",
+   "startSeconds": 2123.37,
+   "endSeconds": 2139.03
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "Yes, I wouldn't look at it. You know, we don't look at it from district by district or company by company as we talk about it with investors. We look at that overall. So, again, we haven't said anything about the growth for Valley next year, but we see good opportunities for them. But I wouldn't tie them into that 18 to 22 or any individual unit into that.",
+   "startSeconds": 2140.47,
+   "endSeconds": 2162.89
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Julien Dumoulin-Smith",
+   "speakerRole": "Analyst \u2014 Jefferies",
+   "text": "Okay, understood. And then just lastly, to follow up on the opportunistic M&A question, are you still strictly focused on electrical only at CNI, or may you look to, you know, kind of add adjacent services given the robust market we're seeing out there?",
+   "startSeconds": 2164.43,
+   "endSeconds": 2184.03
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "So, you know, I'd say all our conversations with customers are around the electrical side. That's what we know. That's what we're good at, and we see plenty of expansion there as we go forward. So, good opportunities out there, and I think there's some potentially good acquisitions out there. So, again, we'll continue to focus on the electrical side, not looking at Jason's side on the CNI. On the T&D side, I think we could take on some of the ancillary services that we don't do today or that we do limited in certain areas. So, again, and expand from that side. So, on the T&D, it's either, you know, T&D companies specifically or kind of that ancillary services. So, a little more potential for expanded growth there than there is on the CNI side.",
+   "startSeconds": 2186.03,
+   "endSeconds": 2229.19
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Julien Dumoulin-Smith",
+   "speakerRole": "Analyst \u2014 Jefferies",
+   "text": "Okay, great. Thank you very much.",
+   "startSeconds": 2231.0,
+   "endSeconds": 2232.3
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you very much. Our next call comes from the line of Brian Brophy of Stifle. Brian, your line is open.",
+   "startSeconds": 2234.65,
+   "endSeconds": 2241.97
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brian Brophy",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Yeah, thanks. Good morning. Appreciate you taking the question. Just another one on CNI. I guess, were there any end markets or geographic regions where you saw a disproportionate amount of strength in the quarter? Thanks.",
+   "startSeconds": 2243.35,
+   "endSeconds": 2256.05
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "I would say in the quarter, it was pretty well, you know, evenly distributed. We always have some pockets in any given quarter that can grow a little more or have a little better performance just due to the timing of the work. So, again, it fluctuates from quarter to quarter, but fairly even across, as far as the way we budgeted and looked at it, pretty close to where we were, what we anticipated.",
+   "startSeconds": 2257.77,
+   "endSeconds": 2283.27
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brian Brophy",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Okay, that's helpful. And then you touched on prefab investments driving some of the capex. I guess I'm curious if you could talk about where you stand on kind of that adopting curve from a prefab standpoint and how much opportunity is left there to continue to increase the amount of mix on the prefab side. Thanks.",
+   "startSeconds": 2284.47,
+   "endSeconds": 2303.37
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "For us, we continue to push that side. It's something that we started many years ago, so it's not new to us. I think as technology continues to change and we find more ways to take labor out of the field and have our people do more installing than assembling in the field, we'll continue to focus on that. So it's something, again, we focus for years. We've got teams that focus on taking that work out of the field and putting it into a controlled environment to assemble all those pieces. So we'll continue to expand that. And, again, part of our CapEx for the, you know, past five, ten years has been, you know, building out our prefab, and we'll continue to do that going forward.",
+   "startSeconds": 2304.61,
+   "endSeconds": 2345.95
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brian Brophy",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Appreciate it.",
+   "startSeconds": 2347.53,
+   "endSeconds": 2348.35
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. At this time, I'm showing no further questions in the queue. I would now like to turn the call back over to Rick Swartz for any additional closing remarks.",
+   "startSeconds": 2349.55,
+   "endSeconds": 2357.77
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Rick Swartz",
+   "speakerRole": "CEO",
+   "text": "To conclude, on behalf of Kelly, Brian, Don, and myself, I sincerely thank you for joining us on the call today. I don't have anything further, and we look forward to working with you in the future and speaking with you again on our next conference call. Until then, stay safe.",
+   "startSeconds": 2359.69,
+   "endSeconds": 2373.85
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. This concludes today's conference call. We thank you for your participation, and you may now disconnect.",
+   "startSeconds": 2374.41,
+   "endSeconds": 2379.87
+  }
+ ],
+ "corrections": []
+}

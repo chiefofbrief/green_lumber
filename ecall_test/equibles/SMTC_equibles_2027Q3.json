@@ -1,0 +1,657 @@
+{
+ "eventId": "8d45a880-2a0f-41ab-a103-9233fab31b01",
+ "ticker": "SMTC",
+ "eventTitle": "Semtech's Q3 of FY2027 Earnings Conference Call",
+ "callDate": "2026-11-23T15:25:00+00:00",
+ "fiscalYear": 2027,
+ "fiscalQuarter": 3,
+ "turnCount": 80,
+ "totalTurnCount": 80,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Good day, and thank you for standing by. Welcome to Semtech Corporation's Fiscal Third Quarter 2027 Earnings Conference Call. At this time, all participants are in a listen-only mode. Following our prepared remarks, there will be a question-and-answer session. Please be advised that today's conference call is being recorded. I would now like to hand the conference over to Mitch Haws, Senior Vice President of Investor Relations for Semtech. Please go ahead.",
+   "startSeconds": 0.0,
+   "endSeconds": 23.12
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Mitch Haws",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you and welcome to Semtech's Fiscal Third Quarter 2027 Financial Results Conference Call. Participants on today's call are Hong Hou, President and Chief Executive Officer, and Mark Lin, Executive Vice President and Chief Financial Officer. Before we begin the prepared remarks, I would like to highlight upcoming investor events, including the UBS Technology Conference on November 30th, the Stiefel Tech Forum on December 7th, Amelia's Research Conference on December 8th, and the Needham Growth Conference on January 12th. The day after the market closed, we released our unaudited results for the third quarter ended October 25th, 2026, which are posted along with an earnings call presentation to our investor relations website at investors.semtech.com. Today's call will include various remarks about future expectations, plans, and prospects, which comprise forward-looking statements. Please refer to today's press release and see slide 2 of the earnings presentation, as well as the risk factors section of our most recent annual report on Form 10-K, for a number of risk factors that could cause our actual results and events to differ materially from those anticipated or projected on today's call. You should consider these risk factors in conjunction with our four lucky statements. We will refer primarily to non-GAAP financial measures during today's call, and we'll also be referring to results for a third quarter of fiscal year 2027, unless otherwise noted. Please see today's press release in Slides 3 and 4 of the earnings presentation for important information regarding our non-GAAP financial measures. Press release and earnings presentation also include reconciliations of our GAAP and non-GAAP financial measures. With that, I will turn the call over to Hong.",
+   "startSeconds": 25.39,
+   "endSeconds": 128.5
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Thank you, Mitch. Good afternoon to all of you joining today. The Semtech team delivered another quarter of record financial results, driven by significant growth across our broad data center portfolio, Enelora. As the industry moves from 800 gig to 1.60 and beyond for data center connectivity, we believe our portfolio spanning copper, optical, and photonics positions Semtech as a trusted partner for the signal integrity challenges of the next generation AI networking architecture. Third quarter revenue was a record $423 million, growing 24% sequentially and 58% year-over-year. We delivered strong operating leverage with record adjusted earnings per share of $1.17, growing 144% year-over-year. Now let me move on to the discussion of our end markets. Infrastructure net sales were $175 million in the quarter, up 42% sequentially and 125% year-over-year, once again led by data center. Data center revenue was $145 million, up 45% sequentially and 158% year-over-year. The product ramps we laid out at our analyst day are being realized. In our results, with the growth across optical, copper, and photonics. In optical, we hold significant market share in 800GB. The superb performance of an 800GB product portfolio, combined with our ability to deliver to our customers, is a key differentiator in today's capacity-constrained environment. The industry is also recognizing our product performance at 1.6T. Our GN1834D TIA build on tower semiconductor's side-g process won the Optical Component Innovation Award at ECOG, an external validation of the performance behind the 1.6T ramp. FiberEdge at 1.60 is expanding across fully re-timed architectures, or FRO, and we are well-positioned to support adoption of TRO, a half-re-timed architecture, expected in the latter part of fiscal 2028. We believe pluggable modules will remain the workhorse of scale-out networks for the next few years. However, at the length speeds and the bandwidth density rise, the industry is moving optics closer to the switch and XPU through near-packaged optics and co-packaged optics to reduce power consumption and address bandwidth density requirements. At present, MPO form factors vary by customer, but every customer consistently wants smaller form factors, more length, and lower power. The TIAs and drivers we developed for Linear Pluckable Optics, or LPO, a power-efficient solution SEMPEC has been long championed, carried directly into these designs. We are engaged with a wide range of hyperscalers and transceiver module manufacturers on NPO, and we anticipate initial revenue in the second half of fiscal 2028. We see NPO as an additive tool of SEM. Supplementing our expanded content growth at the industry transitions from 800 gig to 1.6 T and on to 3.2 T. We expect active copper to remain a strong growth driver for semtech, as we highlighted at analyst day. Inference clusters will predominantly deploy on a single rack, where copper remains the most cost-effective and power-efficient interconnects. As signaling reads rise, signal integrity challenges compound, and the value of analog signal conditioning through our copper edge linear equalizer correspondingly rises. We are making great progress in copper edge adoption. Our initial hyperscaler customer is deploying 1.60 active copper cables. And in the past quarter, we secured the design wins on additional platforms with the same customer, reflecting our multi-generational alignment with this hyperscaler. Subsequent to the analyst day, we achieved a new corporate design win at the second leading hyperscaler, this time in a line cart or onboard application. Our engineers have been in close collaboration with the second hyperscaler to achieve signal integrity performance levels on par with an onboard retimer, at the same time reducing power consumption by 90% and eliminating added latency. We expect deployment of this line card application will begin in the first half of fiscal 2028. Together with the ongoing ACC ramp at our initial hyperscaler customer, this should drive substantial revenue contribution in fiscal 2028 and catalyze broader ecosystem adoption. In photonics, our gain chips and the coherent light lasers are gaining traction with several key customers, defining the architecture for the next generation scale across optical interconnects. A very high power of VHP laser now reliably delivers 250 milliwatt optical output at 50 degrees centigrade. A single VHP laser can drive an eight-lane silicon photonics modulator, making it very well suited for 1.6 T transceivers and NPO optical engines. We're also actively developing our ultra-high power, our UHP lasers, with a 400 milliwatt of optical output paired with a semiconductor optical amplifier. This can address customer requirements for a CPO scale-up light source, where the laser and amplification functions are central to system power and performance. This is our photonics. The capacity expansion program is on track to support substantial demand for a differentiated product. Taken together copper, optical, and photonics give Semtech a portfolio that spans the vast majority of interconnect architectures our customers are evaluating, from pluggable optics Fix an active copper today to near-packaged and co-packaged optics ahead. We believe owning both electronic and photonic components in our portfolio allows Semtech to co-optimize chip performance and help our customers accelerate the new product introductions. Few companies currently capitalize on this advantage, and fewer still do so with a robust capacity plan and products qualifying at multiple hyperscalers. Our portfolio breadth is why we are becoming a trusted partner as the industry moves to each new generation of AI architecture. We expect the new data center momentum to continue into Q4 and fiscal 2028, supported by a record backlog, design wins, and an ecosystem that is progressively moving toward the power-efficient analog solutions. That has been the hallmark of a data center portfolio. We are confident in the growth framework we outlined at our analyst day. Now moving to our industrial end market. Q3 industrial net sales were $208 million, up 16% sequentially and up 41% year-over-year, driven by another record quarter for LoRa. LoRa-enabled net sales were a record $68 million, up 18% sequentially and up 69% year-over-year. As we laid out at an analyst day, LoRa is our second growth vector, a differentiated high-margin franchise with a broadening set of end applications. At the recent Electronica event in Munich, we demonstrated LoRa Plus with the Z-Wave and YSAN running alongside LoRa on a single chip. The LoRa Plus platform received two industry awards in Q3 and continues to gain traction as a device that brings LoRa together with other protocols. LoRa Plus delivers a dual-band capability and expands data throughput to 2.6 megabits per second while preserving the sensitivity, multi-protocol flexibility, and ultra-low power consumption that defines the LoRa advantage. With additional product offerings announced in Q3, customers can build everything from cost-optimized sub-Gigahertz sensors to multi-band global tractors with satellite connectivity on a single architecture and software platform. As we demonstrated at Analyst Day, enhanced data throughput enables new classes of edge AI applications. From high-fidelity audio verification in public safety to video and image transfer for security and drones, and opens an incremental application vertical in smart home and security. Amazon Sidewalk continues to build momentum. Ring launched a new line of LoRa-based sensors in the U.S. And Sidewalk is now available in Canada and Mexico, with Europe, Australia, and Japan expected to follow. This is a meaningful step towards mass-market consumer adoption at Amazon scale. So, you know, AirLink IoT network solution business. Our RX400 and the EX400 5G REDCap routers now in full-scale production won IoT Evolutions Product of the Year Award. Their industry-leading power efficiency opens up remote industrial applications where the great power is limited. As customers connect the more remote assets, Security is becoming a deciding factor in their deployments. Our integration with Apollo Auto Networks extends the zero-trust protection from field assets to the enterprise core for critical infrastructure operators. For government and public safety customers, Compatible air-linked routers can now meet the FIPS 140-3 federal security standard through a software update. With no hardware replacement. Together, this capability strengthened our position in mission-critical applications where security and reliability matter most. Now moving to our high-end consumer end market, net sales for Q3 were $39.2 million, flat sequentially and down 6% year over year. Our TVS business grew sequentially and held up well despite the memory supply constraints weighing on the broader smartphone industry. Drills continue to be driven by our position at the premium brand handset manufacturers, where we are adding device content and seeing steady design wind activity with market leaders. Search switch extends our TVS content to higher-voltage USB power delivery port, now standard in smartphones and notebooks, maintaining consistent performance across temperature, while conventional solutions derate. We view this as incremental higher-value content for mobile and computing customers with early adoption in industrial applications. Our per se capacitive sensors designed when pipeline continues to expand across specific absorption rate, smart wearable, and other consumer applications, and we are deepening engagement with our lead customers across a wide set of use cases. The combination of capacitive and force sensing broadening of value to each customer strengthens retention and pulls through sensing and the TVS content within the same accounts. As we highlighted at our analyst day, power-efficient analog connectivity is a critical enabler of the global AI build-out. Every generation of the compute demands more bandwidth at a lower power and a lower latency, and Semtech meets all this requirement with our high-speed analog solutions. The market is moving toward us, and Semtech is uniquely positioned to play a leading role in supporting this generational AI build-out. We are encouraged by our progress and also recognize that we are in the early innings, and there is much work and execution on the horizon. I am convinced the best for some tech is yet to come. With that, I will turn the call over to Mark for additional details on our financial results and our fourth quarter outlook. Mark.",
+   "startSeconds": 130.7,
+   "endSeconds": 1015.1
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark Lin",
+   "speakerRole": "CFO",
+   "text": "Thank you, Hong. For Q3, we recorded our 11th consecutive quarter of net sales growth, with record net sales of $423 million, above the high end of the Outlook range updated at our Analyst Day on October 15th. Net sales grew 24% sequentially and 58% year-over-year. Net sales trends by end market, reportable segment, and geographic region are included in the accompanying earnings presentation. Adjusted gross margin was 59.3%, up 480 basis points sequentially, up 630 basis points year-over-year, and up 30 basis points from the midpoint outlook we provided at Analyst Day. Excluding the cellular module business, Q3 adjusted gross margin was 64.0%, consistent with the post-investiture baseline we outlined at Analyst Day. Adjusted net operating expenses were $111 million, 26% of net sales, improving from 30% in Q2 and improving from 32% a year ago, all while increasing R&D investment on key data center and lower programs and maintaining discipline in SG&A, which declined as a percentage of revenue, both sequentially and year-over-year. Our gross margin and operating expense profile flowed through to record adjusted operating income of $139 million and record adjusted operating margin of 33.0% of 860 basis points sequentially and 1,240 basis points year-over-year. We also achieved record-adjusted EBITDA of $146 million and record-adjusted EBITDA margin of 34.5%, up 790 basis points sequentially and up 1,100 basis points year-over-year. CENPEC remained in a net interest income position for Q3. Our adjusted normalized income tax rate was 18%, consistent with our outlook. Adjusted diluted earnings per share was a record $1.17. Above the high end of our updated guidance range from Analyst Day, up 65% sequentially, and up 144% year-over-year. Operating cash flow for Q3 was $65 million, up 38% from $47 million a year ago, and compares to $69 million in Q2. Q3 operating cash flow reflected investments in inventory and supply agreements to support projected business growth. Free cash flow for Q3 was $55 million, up 24% from $45 million a year ago. CapEx was $10 million, or approximately 2% of net sales, and includes expenditures to grow our photonics capacity. Our Q3 ending cash and cash equivalence balance was $251 million, and principal amount of debt was $503 million, resulting in net debt of $252 million and a net leverage ratio of 0.7 times, down from 1.1 times at the end of Q2, and consistent with our expectation we shared at Analyst Day of moving below 1 times by the end of Q3. Now turning to our outlook for the fourth quarter of fiscal 2027, which is a 14-week fiscal period. We expect net sales of $480 million plus or minus $5 million, up 13% sequentially and 75% year-over-year at the midpoint. Our outlook includes a cellular module business for the full quarter, though we continue to expect to receive regulatory clearances and close the divestiture in Q4. A mid-quarter close would reduce cellular module revenue, but we expect it to increase adjusted operating margin with no meaningful impact on adjusted earnings per share. By end market, we expect an increase in infrastructure revenue led by data center. At our analyst day, we said we expected fiscal 2027 data center revenue would more than double For fiscal 2026. Our Q4 outlook now puts fiscal 2027 growth at more than 2.3 times fiscal 2026, placing Q4 data center growth at about 40% sequentially and about 222% year-over-year. This compares to Q3 year-over-year growth of 158%. We expect an increase in revenue from our industrial end market. LoRa is the second growth pillar for Centec and grew 18% sequentially in Q3. For Q4, we expect LoRa to grow at a similar rate. We expect high in consumer revenue to decrease about 10% sequentially, reflecting typical seasonal trends, partially offset by content gains in our TBS products. Based on expected product mix and net sales levels, we expect Adjusted Gross Margin to be 58.9%, plus or minus 50 basis points. At the midpoint, this equates to a decrease of 40 basis points sequentially and an increase of 730 basis points year-over-year, reflecting the relative mix of lower-margin cellular modules revenue. Excluding the cellular modules business, we expect an adjusted gross margin of 64.3%, representing a 30 basis points sequential increase for this metric. Our gross margin outlook reflects the continued mix shift towards data center and LoRa, which carry gross margins that are among the highest in Centex portfolio, but also reflects incremental costs as we ramp capacity of our photonics business. We expect gross margins to progress towards 70% in our analyst day model, based on forecasted increases in 1.6T data center applications and growth in LoRa. Adjusted net operating expenses are expected to be $123 million, plus or minus $2 million. Included in this outlook is increased R&D spend to accelerate time-to-market on key data center, photonics, and LoRa projects, along with SG&A that continues to decline as a percentage of revenue. Our R&D investments continue to deliver strong returns and remain disciplined on SG&A. This results in an expectation of adjusted operating margin at the midpoint of 33.3%, up 30 basis points sequentially, and up 1,510 basis points year-over-year. Adjusted EBITDA is expected to be $166 million, plus or minus $3 million, resulting in adjusted EBITDA margin at the midpoint of 34.7%, up 20 basis points sequentially, and up 1,380 basis points year-over-year. We expect adjusted interest and other expense net to be approximately half a million dollars. We expect an adjusted normalized income tax rate of 18%, unchanged from Q3 and reflecting expected geographic mix of income. These amounts are expected to result in adjusted diluted earnings per share of $1.33, plus or minus 3 cents, up 14% sequentially and up 202% year-over-year at the midpoint. With that, I'll turn it back to Mitch.",
+   "startSeconds": 1016.92,
+   "endSeconds": 1435.3
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Mitch Haws",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, Mark. We can now turn the call back over to the operator for the question and answer session.",
+   "startSeconds": 1436.99,
+   "endSeconds": 1441.43
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. We will now be conducting a question and answer session. If you would like to ask a question, please press star 1 on your telephone keypad. A confirmation tone will indicate your line is in the question queue. You may press star 2 to remove yourself from the queue. For participants using speaker equipment, it may be necessary to pick up the handset before pressing the star keys. Our first question comes from the line of Quinn Bolton with Needham and Company. Please proceed with your question.",
+   "startSeconds": 1444.3,
+   "endSeconds": 1474.22
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Quinn Bolton",
+   "speakerRole": "Analyst \u2014 Needham",
+   "text": "Hey, guys. Congratulations on the nice quarter and outlook. I guess I wanted to start with a question on the 14th week in the January quarter. Can you give us any sense, you know, how much does that hit the top line? How much does that hit OPEX? Should we think about it? You know, do you get a full sort of 7% benefit from the extra week in revenue and OPEX? Just, you know, what are you sort of assuming as part of the guide for that 14th week?",
+   "startSeconds": 1476.29,
+   "endSeconds": 1503.85
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark Lin",
+   "speakerRole": "CFO",
+   "text": "Hey, Quinn. This is Mark. If I look through our portfolio of products, the 14th week, maybe if anything, it could benefit our consumer TVS business and the consumer business because we ship that business a little bit more linearly just from the volume of production. But we don't really look at the other businesses on a week-by-week basis. There's a little bit of batching for those products. But on OpEx, you did hit it, we would have, you know, about 7% incremental personnel expenses, but that's embedded in our forecast.",
+   "startSeconds": 1505.25,
+   "endSeconds": 1539.56
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Quinn Bolton",
+   "speakerRole": "Analyst \u2014 Needham",
+   "text": "Got it. Okay, so no real significant benefit on the top line and probably an extra week on OpEx. And that's great. And then I guess. In the past, you've talked about having, you know, 50 or low 50% gross, sorry, not gross, market share estimate on 800 gig TIAs, and I think you've set a target to reach a similar market share on 1.6 TIAs by the end of calendar 2026. Just wondering if you feel like you're on track to hit that sort of 50% share target in 1.6 T by the end of this year.",
+   "startSeconds": 1541.56,
+   "endSeconds": 1579.38
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Yeah, hi, Quinn. Thank you for the question. Yes, so for 800 gig, we come a long way from two years ago, 18% to now, we believe, well over 50%. And we have the same aspiration. We're seeing the same trajectory for 1.6 TIA. And remember, we come from early this fiscal year of zero. To now, we are in the process of gaining share, and we have the same aspiration, and as we have the right product, validated also by the industry award, we have the right capacity, we have the right engagement with the customers, and 1.60 shipment is in the process of ramping up, and we do believe we'll get to that level in the near future.",
+   "startSeconds": 1580.53,
+   "endSeconds": 1633.8
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Quinn Bolton",
+   "speakerRole": "Analyst \u2014 Needham",
+   "text": "Is that, do you think that's something you hit in fiscal 28 rather than, say, by the end of fiscal 27? Is that a more reasonable assumption to kind of get to those share aspirations?",
+   "startSeconds": 1635.79,
+   "endSeconds": 1647.37
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "So, Quinn, when you see, when you're in a steep ramp, it depends on which timeline you intercept, which snapshot at what time you're taking that. I do believe when we exit the year, we'll be having the market shares higher than today, and we'll continue that trajectory into the FY28.",
+   "startSeconds": 1648.67,
+   "endSeconds": 1671.82
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Quinn Bolton",
+   "speakerRole": "Analyst \u2014 Needham",
+   "text": "Excellent. Thank you, and congratulations.",
+   "startSeconds": 1673.28,
+   "endSeconds": 1675.42
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Thank you. Our next question comes from the line of Timothy Arcuri with UBS. Please proceed with your question.",
+   "startSeconds": 1676.24,
+   "endSeconds": 1685.43
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Timothy Arcuri",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Thanks a lot. Hong, you mentioned in the prepared remarks that supply, you said that it's kind of a driver for your optical business. Can you talk about sort of where you stand versus your peers and your lead times? Is that driving a lot of the share gain? And I guess I ask because can that be sustained as the supply sort of normalizes out? Thanks.",
+   "startSeconds": 1686.99,
+   "endSeconds": 1710.45
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Yeah, Tim, that's a good question. So, our supply is, you know, we have been working on the supply issue about two years ago. We actually, our operations team, especially our chief operating officer, We saw that, and we went out and qualified additional fabs and secured more capacity. At this point of time, the foundry capacity is not a limitation, and on the back end, we are building the diversification and also the resiliency as well. For example, some of the testers will have a longer lead time, but it is going to be supporting our FY28 plan. So, we view that as a differentiation because in the past, there are probably more competition, and but now, you know, there are few of us who have the capacity, and but this compounded With, you know, the growth, with the performance and the qualification cycle, since our product is already in the qualification with all module manufacturers, we know, you know, even for someone new to come in with a product, and they will have to go through the same process to get their customer and their customers qualified, and even they have the security. So, I say the combination. Of the performance, the roadmap alignment, and the secured capacity gave us the confidence for the future growth trajectory.",
+   "startSeconds": 1711.79,
+   "endSeconds": 1807.8
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Timothy Arcuri",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Got it. And then, Mark, one for you. So gross margin is up like 30 bps on a pretty big sequential increase in some pretty high margin businesses. So I would have thought maybe it could be up a smidge more than that. Can you just sort of talk? Are there any cost like headwinds to that? Thanks. And that's extra module business, I mean. Thanks.",
+   "startSeconds": 1810.36,
+   "endSeconds": 1827.88
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark Lin",
+   "speakerRole": "CFO",
+   "text": "Yeah, sure, sure, sure, yeah. So let's just say 64% is not a holding point for us. So we expect growth in our gross margin, and we believe we have a clear path to our 70% gross margin target that we provided at Analyst Day. For Q4, there are a few moving pieces, some puts and takes, a little bit of mix, but there's also, you know, we're wrapping our photonics fab, so there's a bit of headwind there for the near term, but it's a pretty short near term. We project that that business will, that business's ramp will come online and really contribute to our overall gross margins. Now, getting to that 70%, there's some pretty clear building blocks in my view. We're moving to 1.6T from 800 gig. That's kind of in the very near term. We have NPO. That's additive to our gross margin. And then the market is moving towards our linear solutions. So, just a lot more opportunity there to grow the business and grow gross margins.",
+   "startSeconds": 1827.88,
+   "endSeconds": 1890.5
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Timothy Arcuri",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Okay. Thank you so much.",
+   "startSeconds": 1892.92,
+   "endSeconds": 1894.2
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question comes from the line of Sean O'Loughlin with TD Cowan. Please proceed with your question.",
+   "startSeconds": 1898.31,
+   "endSeconds": 1905.39
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Sean O'Loughlin",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Great. Thanks, guys. Congrats on the results. Thanks for letting me hop on and ask a question here. So maybe dovetailing with Tim's last question, you know, we've got data center in the guide specifically, you've got data center strong, LoRa strong. I think that that's, you know, about half a sales putting those two together. Maybe can you just talk about the puts and takes of that, you know, other bucket? I think you mentioned some memory supply constraints, and maybe just as a part of that, can you talk about on the revenue side that's contemplated in the guide for the held-for-sale modules business? Thanks.",
+   "startSeconds": 1907.2,
+   "endSeconds": 1944.74
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Yeah. So, Sean, if I can address that question, you're right. There are some puts and takes. In general, the broad category of data center had higher growth margin. And if you double-click on that, the fiber edge had a high growth margin, accretive to the average margin. The fiber, the copper edge, even more so. There is a third piece of that growth pillar, the photonics. In our Q4, we're projecting a meaningful contribution of the photonics. You know that's a pretty new business. We only became the proud owner nine months ago, so we are in a steep ramp in resources, in development effort, in building up the infrastructure, in capital spending, so that part of the contribution is a little bit of drag to the data center's gross margin, but we are catching up very quickly, and you know, among the portfolio you're saying puts and takes, that's the Okay, that's the take. LoRa continues to be a very strong contributor in high margin, and the rest of the portfolio is a balance. So 30 basis points sequential improvement is a meaningful step towards a 70% growth margin goal. We're pretty confident that the future growth driver gave us the opportunity to accelerate the growth margin improvement.",
+   "startSeconds": 1946.19,
+   "endSeconds": 2036.99
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Sean O'Loughlin",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Great. Thanks for all that, Kyler Hong. And then as a follow-up, I wanted to ask about the second CopperEdge win that you mentioned. Design win, I guess, within the last six weeks, but then, unless I misheard, a pretty short flash to bang for design win into actually shipping that to revenue. And I was just wondering if maybe you could just talk about how that developed and was the customer sort of waiting for the first design win to start shipping in volume, sort of see how it goes, or if there was another dynamic that sort of is shortening the timeline here. Thanks.",
+   "startSeconds": 2040.88,
+   "endSeconds": 2078.57
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Yeah. Good question. So since the analyst day, it's only a few weeks. It seems to be a decade in development. There's good development in the copper edge front. There are two things. One is that with the existing customer, hyperscaler customer, we are in the process of ramping 1.60 ACC for backpoints. With that customer, We secured two additional design wins of ACC for their new platforms. The second design win is, as we discussed, linear equalizer onboard. We have been actively engaging with multiple customers. We finally get one of them to the finish line and secured a design win of linear equalizer onboard for a major inference platform of that customer. So, we are projected to start ramping and shipping revenue in the first half of 2028 fiscal year.",
+   "startSeconds": 2078.57,
+   "endSeconds": 2141.91
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Sean O'Loughlin",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Great. Thanks, and congrats again.",
+   "startSeconds": 2144.85,
+   "endSeconds": 2146.45
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Tore Svanberg",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Thank you.",
+   "startSeconds": 2147.39,
+   "endSeconds": 2148.01
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question comes from the line of Cody Acree with StoneX. Please proceed with your question.",
+   "startSeconds": 2150.74,
+   "endSeconds": 2156.8
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Cody Acree",
+   "speakerRole": "Analyst \u2014 StoneX",
+   "text": "Yeah, guys, thanks for taking my questions, and congrats on the progress. Maybe just following up on that last question, Hong, now with the expansion of your ACC design wins, your CopperEdge design wins, can you maybe talk about the breadth of your ACC engagements across hyperscalers and the various customer base? Can you talk about, and also are you any closer to helping us size the Fiscal 28 CopperEdge opportunity and maybe even 28 or beyond?",
+   "startSeconds": 2158.03,
+   "endSeconds": 2190.49
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Yeah, so, Cody, that's a good question. Thank you. So, we have been talking about, over the last two years, we spent a lot of effort to evangelize the The Copper Edge Advantage in ACC for platform level and linear equalizer onboard level, and we formed the ACC MSA and helped to generate white papers and educated in the entire industry. So the activity has been tremendous, and what we also found out that the ACC penetration at the cable level on platform just takes time. You need to find the right opportunity, the right timing for hyperscalers to redesign their platform, and that will be the right insertion point. A couple of times with a possible proliferation, what we found in the last- Month, they run out of time, so they chose to use the existing solution, so pass down the ACC at the back plane. But on the other hand, the linear equalizer onboard, the dynamics is very different. Hyperscaler is redesigning the board, the compute board, the memory board, and the switchboard almost on a monthly basis. What we found, and what they found very often, they are shy in signal integrity from one end to other end for 200 gig. And so traditionally, they have been using re-timers. It type would simplify the DSP on board. But we have been working and supporting the hyperscalers, some potential customers with a redriver solution, basically linear equalizer onboard. We still have to develop optionality for them to do AC coupling, DC coupling, number of channels, interchangeability, pin-to-pin compatibility with the red timers in case their qualification process goes sideways. So, those are the time-consuming parts. The great news is that this hyperscaler, the second hyperscaler we were talking about, and finished all of that and getting the signal integrity on par or better than using re-timer. Of course, with the 90% of power saving with the removal of the latency, and they chose to use a re-driver instead of re-timer to bridge the signal integrity. You can just imagine this is going to be a catalyst for other hyperscalers to use the same solution. And better yet, when the data rate goes to 400 gig per second, the signal can now even travel from one side of the board to the other side of the board without a read timer or a read driver. So you're gonna see for 400 gig per lane, the linear equalizer onboard is gonna become a mainstream solution. So we're very excited about this.",
+   "startSeconds": 2192.16,
+   "endSeconds": 2387.07
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Cody Acree",
+   "speakerRole": "Analyst \u2014 StoneX",
+   "text": "Thanks for that color, Hong. Maybe moving to NPO, CPO, can you maybe help to give us some color on the shape of the ramp that you expect next year, specifically at NPO, and how are those engagements transitioning to design wins, and how does your dollar content at TIAs and drivers compare to your multiple dollar content?",
+   "startSeconds": 2389.14,
+   "endSeconds": 2415.64
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Yeah, good question, Cody. For CPO, we are developing CPO scale-up lasers, but that's a contribution of potential revenue beyond 2027. On the other hand, MPO, we do believe by the second half of 2027, we'll have the meaningful revenue contribution. To us, as I said that before, MPO is LPO on steroids, you know, they use the same content of linear equalizer, linear TIA, linear drivers, and also we have our VHP lasers can be incorporated. With the 8-lane or 4-lane silicon photonics modulator to make the laser in the module, in the optical engine, so our content compared to pluggable transceivers is going to grow from just the TIA to TIA plus driver for at least, and then with the potential to insert lasers. We talked about we are in development for photodiode, high-speed photodiode, but that's probably too late to insert into the 1.6T or 3.2T MPO at 200 gig per lane, and we're preparing for a future product. So, MPO, we're very well positioned. CPO is a story for 2028 and beyond, and we'll see the meaningful revenue the second half of FY28.",
+   "startSeconds": 2417.23,
+   "endSeconds": 2516.45
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Cody Acree",
+   "speakerRole": "Analyst \u2014 StoneX",
+   "text": "Hong, any help on the content increase of adding the driver and the lasers versus just the TIAs?",
+   "startSeconds": 2517.01,
+   "endSeconds": 2523.81
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Yes, so we talked about that before. For a linearized application, DSP-less applications, the requirement is more stringent. Therefore, there is incremental premium for the product. Okay, thank you, Chris.",
+   "startSeconds": 2525.11,
+   "endSeconds": 2542.17
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question comes from the line of Joe Moore with Morgan Stanley. Joe, your line is now live.",
+   "startSeconds": 2546.64,
+   "endSeconds": 2552.78
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Joe Moore",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Great. Thank you. I wonder how you think big picture about potential issues with land power shell in data centers, given that it could be a constraint on your business, but also a lot of the drivers of using your products are sort of getting to a lower power budget, lower power footprint within the rack. Just how are you thinking about that dynamic as we look forward?",
+   "startSeconds": 2554.26,
+   "endSeconds": 2575.36
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Yes, Joe. So, for data centers, certainly the powers are used to support the infrastructure, but even for the key pillars between compute and memory and networking, the majority of the power are consumed in the compute complex. For networking, you know, people report anywhere from 15 to 20 percent of total power consumption. They absolutely favor the low power solutions, so the linear solution, linear analog solution typically save power from 90 percent to 50 percent. That is why people are moving from pluggable optics to MPO and better yet, CPO in the future to even reduce the power consumption in the first couple centimeters. So, I think that's why in our prepared remarks, we say the market is moving toward us, and the industry and the networking architectures increasingly favors low-power linear analog solutions, and we are going to be riding on that trend.",
+   "startSeconds": 2576.91,
+   "endSeconds": 2652.33
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Joe Moore",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Great, thank you. Thank you. And then separately, There's been news about potential restrictions on Chinese transceiver models, and, you know, given the breadth of your business, can you just talk about any impact that you may have from that?",
+   "startSeconds": 2654.31,
+   "endSeconds": 2666.45
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Yeah, so we are paying close attention to that, but the good news is that... All the major module manufacturers are customers. If that were to happen, there would be some shift between the different customers and shipment between the different customers. So it wouldn't have any meaningful impact to us. So, we are the PurePlay component supplier, and many of the U.S.-based customers are among our largest customers.",
+   "startSeconds": 2668.09,
+   "endSeconds": 2704.66
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Joe Moore",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Great.",
+   "startSeconds": 2706.64,
+   "endSeconds": 2707.2
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question comes from the line of Rick Schafer with Oppenheimer. Please proceed with your question.",
+   "startSeconds": 2711.6,
+   "endSeconds": 2717.96
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Rick Schafer",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "Hey, thanks, and my congratulations, guys. You've kind of hinted at it a couple times, Paul, and you've mentioned HIFO, and I was kind of looking for a little bit more of an update there. I know you guys are clearly investing in capacity. I know you talked, I think, in the past about potentially quadrupling. Capacity by the end of this year and then doing the same next year. So I was curious if you could level set us on sort of where capacity will be in units, revenues exiting next year in terms of your laser capacity and, you know, any sense of design winner revenue funnel tied to that. And, you know, I'm curious, part of my question is, too, is that all, like, 250-milliwatt lasers, or does that include some of the new high-power, you know, 400-milliwatt stuff? And if I could speak in just a last little thing, I think Mark said, if I heard him correctly, that lasers and PDs are actually going to be gross margin accretive as they ramp. So I just wanted to make sure I heard that correctly.",
+   "startSeconds": 2720.12,
+   "endSeconds": 2775.77
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Yeah. So Rick, let me address your questions. So HIFO product is built upon this pretty differentiated high wall plug efficiency laser platform. So currently we are supplying In volume, the game chips used in tunable lasers to support metro in the scale across data center applications. The same design, but with a cavity coated, delivers a narrow length width and low noise and high power efficiency attributes. So those are ideal characteristic for coherent light. So, we are sampling multiple customers for coherent light optical transceiver applications. For that, typically, they only need about 100 to 150 milliwatt, and our laser can do that day in, day out. Then, I talked about the VHP lasers for IMDD, Intensity Modulated Direct Drive, which can be incorporated in 1.6T optical transceivers, and really, we're targeting to, again, insert into 3.2T optical transceivers in future years. It's because our laser can deliver 250 milliwatt single mode power with excellent beam profile, it allows a very low loss coupling into silicon photonics, modulator, and waveguide. So we are engaging with several customers in applications, and it can be as early as 1.60 to insert. Then, of course, we use that platform to develop ultra-high power lasers for CPO scale-up for future years. So we have multiple drivers, and they're coming on to the market at a different time in future years. And the roadmap of alignment and the customer engagement activities are really quite exciting. Right now, we are gated by the capacity, so that's why we're increasing capacity, and we're on track, as I said, to expand the capacity by 3 to 4x by the end of this year, and another 3 to 4x by the end of next year. By 3X increase, for example, end of this year, we will be having the capacity to support a run rate of $25 million a quarter. And of course, you can just scale that by the future capacity increase.",
+   "startSeconds": 2777.42,
+   "endSeconds": 2950.79
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark Lin",
+   "speakerRole": "CFO",
+   "text": "And Rick, you heard us right. We expect the photonics gross margins to mirror data center gross margins.",
+   "startSeconds": 2952.45,
+   "endSeconds": 2959.07
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Rick Schafer",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "Thanks. Thanks, Mark, and thanks, Mark, for that detailed answer. And it is hopefully a quick one, but I'm just curious, you know, on ACC and linear equalizer on board, you know, clearly that's an emergent market. It seems to be, especially on the board level, at the board side, it seems like it's happening quicker than I expected. I can speak for myself. Well, you know, I guess as we look forward, I mean, how do you look at that combined dam between ACC, like the cables, and then the onboard, you know, the linear equalizer application? So if you're splitting that market or however you want to talk about it, Hong, but I'm curious, I mean, is this a, you know, roughly a balanced market, or do you see onboard being a much bigger opportunity?",
+   "startSeconds": 2961.37,
+   "endSeconds": 3001.63
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Yeah, so Rick, these are all emerging opportunities, and I think it's hard to quantify, but I would imagine the linear equalizer onboard easier to apply, and it's a bigger market opportunity than the ACC for Backplane Interconnect. Thank you, Rick.",
+   "startSeconds": 3003.76,
+   "endSeconds": 3023.58
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thanks. Thank you. Our next question comes from the line of Harsh Kumar with BMO Capital Markets. Please proceed with your question.",
+   "startSeconds": 3024.64,
+   "endSeconds": 3033.81
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Harsh Kumar",
+   "speakerRole": "Analyst \u2014 BMO Capital Markets",
+   "text": "Yeah, hey, I had two questions. One is going back to the guidance and perhaps a question that Quinn asked. When you are doing your planning for the guidance for the January quarter, are you assuming any revenue at all from the data center business or the lower business from that extra week, or is it just tiny and de minimis and doesn't really matter?",
+   "startSeconds": 3034.77,
+   "endSeconds": 3055.25
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark Lin",
+   "speakerRole": "CFO",
+   "text": "Yeah, Harsh, as we said, you know, Other than the consumer business, because of the volumes in which that business ships at, you know, the other businesses don't ship exactly linearly on a week-to-week basis, so we don't plan on a week-to-week basis for modeling. The consumer business, for sure, right, just the quantity, it just ships out. There's not really another way to do it. That's why I think the consumer business, let's say it's slightly less than seasonal, slightly performing better than seasonal, I should say, right, with our guide. So there is some impact from that extra week. The other businesses, really, not so much.",
+   "startSeconds": 3056.58,
+   "endSeconds": 3090.68
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Harsh Kumar",
+   "speakerRole": "Analyst \u2014 BMO Capital Markets",
+   "text": "Okay, thanks, Mark. And then my question, the other question was a question that I guess a lot of buy-siders are asking me now. You know, the assumption is that 2027 is kind of bulletproof calendar is done, but 2028, there's a lot of questions on visibility. As you talk to your customers or your hyperscaler, I guess, friends in the Valley, what are you hearing in terms of the outlook and the conversations you're having for demand for 2028 calendar?",
+   "startSeconds": 3093.42,
+   "endSeconds": 3119.06
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Yeah, so Harsh, I can answer that question. Yeah, you were saying that comparing those with my peers, I probably have more opportunity to do that recently because I often get calls from my customers to pull in the demand and escalate, and they want to get more parts sooner while within the lead time. And across the board, the demand I hear, and especially for us, is very robust. We have the record booking in Q3 and the record backlog. And also, as we discussed, the future architecture is to our favor. Linear analog applications and to save power for high data rate, low latency, and low power consumption. And also, they are. Customer engagement activities on multiple programs, we talked about fiber edge for 1.60, NTO, CPO, linear equalizer onboard, ACC, photonics for transceivers and photonics for coherent light, and photonics for scale across tunable lasers and future CPO scale-up lasers. The activities and opportunities are just enormous, so that's what gives me the confidence and the conviction for the 2028 calendar year. We at Analyst Day are saying that FY27 to 26, we're going to be more than double the data center revenue. Well, now, you know, if we take the midpoint, Of the guidance, FY27 would be finishing the data center with the revenue roughly about $520 million. That represents about 133% year-over-year growth. We are pretty confident based on these three factors I just talked about, the backlog, the industry trend, and the momentum, we're going to be double that in FY28 to over a billion dollars.",
+   "startSeconds": 3120.88,
+   "endSeconds": 3254.5
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you, Hong.",
+   "startSeconds": 3255.78,
+   "endSeconds": 3256.8
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Thank you, Harse.",
+   "startSeconds": 3257.76,
+   "endSeconds": 3258.76
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question comes from the line of Tore Svanberg with Steve Spiefel. Please proceed with your question.",
+   "startSeconds": 3261.06,
+   "endSeconds": 3267.86
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Tore Svanberg",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Yes, thank you, Hong, Mark, Mitch. Congratulations on the record quarter. So, Hong, there's been a lot of macro things happening since you had the last day, so I feel like I have to ask this question, especially in light of what you said about you're maintaining your growth forecast. Obviously, you're tracking higher for fiscal 27, but what about that four-year CAGR of 70%? Do you still feel very confident about that? And maybe more importantly, is that growth still predominantly driven by your own content growth versus unit growth?",
+   "startSeconds": 3269.23,
+   "endSeconds": 3309.69
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Thank you, Tori. Yes, so if anything, of course, the analyst day was only a few weeks ago. It feels like a decade ago. Many things have changed, but it's actually the conviction for us is stronger, and because of the fiber edge design wins, and because of the activities on the MPO, it's because of the photonics. Product engagement with the customers. So in the meantime, Elora and the rest of the portfolio are achieving the record quarterly results. So we are pretty optimistic that we're going to be smashing the framework we have outlined with the new momentum.",
+   "startSeconds": 3312.18,
+   "endSeconds": 3359.28
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Tore Svanberg",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Very good. Thank you for that. And a follow-up for you, Mark. So I think you did say that eventually the photonics gross margin is going to be accretive. Obviously, near term, that's not the case. So I'm just curious, what are some of the guideposts that, you know, we should keep an eye on as far as that gross margin, you know, getting incrementally better? I mean, I assume it's a scale thing, because obviously you have to offset some fixed costs, right? But any, you know, any guideposts on that scale or anything like that that you could share with us would be really helpful. Thank you.",
+   "startSeconds": 3360.78,
+   "endSeconds": 3393.62
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark Lin",
+   "speakerRole": "CFO",
+   "text": "Yeah, Tori, you hit the nail on the head. It really is just scaling the business. So as that business grows, we need to be able to ramp capacity before we can ramp shipments. And that's just a near-term take, as we said before. But we expect the Photonics business to have data center gross margins. So in the end, I think it's a great investment in the business. It's a great added addition to our portfolio. And I think, you know, the rest of the portfolio, 1.6T, both in fiber edge and copper edge, will help propel gross margins. Like we said before, 64% is not a holding point, right? We expect some meaningful growth off of that 64% base.",
+   "startSeconds": 3394.49,
+   "endSeconds": 3439.58
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Tore Svanberg",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Very good. Congrats again.",
+   "startSeconds": 3440.92,
+   "endSeconds": 3442.1
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Thank you. Our next question comes from the line of Craig Ellis with B. Riley Securities. Please proceed with your question.",
+   "startSeconds": 3442.74,
+   "endSeconds": 3451.84
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Craig Ellis",
+   "speakerRole": "Analyst \u2014 B. Riley Securities",
+   "text": "Yeah, thanks for taking the question, and congratulations, and congrats on getting ACC equalizer-enabled ACC really going at the number of hyperscalers. I wanted to follow up on the comment that we expect initial NPO revenue in fiscal to have 28, and it seems like we're engaged with both hyperscalers and module makers. Can you talk a little bit more about the breadth of engagement on both of those sides, and would you expect revenues to ramp from both types of customers or primarily one of the two?",
+   "startSeconds": 3453.17,
+   "endSeconds": 3492.35
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Yeah, so we got, hey, Craig, a pretty broad engagement with pretty much all the major module manufacturers on the hyperscaler side. Probably about four in the U.S. and three in China, those are the major hyperscalers. They are having very active NPO programs, but of course, they usually having multiple module suppliers engaged in supporting their pursuit. So, we're seeing pretty diverse. Form factor in terms of the densities and number of lanes, and we're doing some customization in order to fit into their form factor, but some of them are pretty close and pretty far along. So that's give us the confidence that starting from the second part. Here, the photonic engine MPO will be available, but I have not tracked on their ASIC of switch dye and XPU readiness for the timing, so that's why, at this point, it's too early to comment which one is going to be the first.",
+   "startSeconds": 3494.13,
+   "endSeconds": 3568.92
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Craig Ellis",
+   "speakerRole": "Analyst \u2014 B. Riley Securities",
+   "text": "Got it. That's really helpful. And then, Mark, the follow-up question is to you. You're really clear in terms of your color on the impact of the 14-week to OPEX in fiscal 4Q. What are the gives and takes as we look out to how OPEX will perform as we go from 14-week fiscal 4Q to fiscal 1Q28? Thank you.",
+   "startSeconds": 3570.35,
+   "endSeconds": 3596.17
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark Lin",
+   "speakerRole": "CFO",
+   "text": "So there are OPEX, you know, we have roughly 7% headwind into Q4. I think that's very, very natural, right? In a 14th week, I think you should have a similar pickup into Q1, all else being equal. So, you know what, maybe this is going into our capital allocation priorities and what we're spending in the business. We're still very bullish in the data center markets. We still are spending reasonable amounts in R&D to support customer-backed products, both for data center and for LoRa. Really, we're trying to support our portfolio. So, we're seeing as we're incrementing up in R&D. SG&A is coming down as a percentage of revenue at pretty healthy levels, too. So, we remain pretty prudent. That's been our playbook in terms of how we're spending OPEX. But, you know, the headwind that we have in Q4, actually, you know, it's just an extra week, right? I'm not really viewing it as that much of a headwind nor that much of a tailwind going into Q1.",
+   "startSeconds": 3597.38,
+   "endSeconds": 3659.16
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Craig Ellis",
+   "speakerRole": "Analyst \u2014 B. Riley Securities",
+   "text": "Very helpful. Thanks, Mark.",
+   "startSeconds": 3661.32,
+   "endSeconds": 3662.84
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question comes from the line of Christopher Rolland with Susquehanna International Group. Please proceed with your question.",
+   "startSeconds": 3666.62,
+   "endSeconds": 3673.67
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Christopher Rolland",
+   "speakerRole": "Analyst \u2014 Susquehanna",
+   "text": "Hey, guys. Thanks for squeezing me in. Two quick ones for me. I guess first on optical, I think the Chinese manufacturer, module manufacturers, they talked about some delays in assembly due to tie floods and also three nanometer DSP shortages. Are you guys seeing any of this from any of your customers?",
+   "startSeconds": 3674.81,
+   "endSeconds": 3702.66
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Yeah, Chris, we have been paying close attention to that, but we have not experienced any push out of consolation on our components.",
+   "startSeconds": 3704.04,
+   "endSeconds": 3711.8
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Christopher Rolland",
+   "speakerRole": "Analyst \u2014 Susquehanna",
+   "text": "Excellent. Thank you. And then, Hong, as I have you, if you could just dive back into the ACC wins, I'm not sure I totally understood. I guess, first of all, you were talking about, I believe, a win on an additional platform with your initial hyperscaler. Was that for their inference platform? Am I getting that right? And then secondly, the new hyperscaler, I think you guys talked about line cards, and that sounds to me perhaps like Nix, which could be a high-volume opportunity. Am I getting that right? Should we be excited on that socket? And any way to think about how meaningful it could be.",
+   "startSeconds": 3713.71,
+   "endSeconds": 3761.67
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Yeah, so, yeah, Chris, let me clarify. The first one, the main hyperscaler, we had ACC design wins, and now the design wins are expanding into two new platforms, and it can be for inference, it can be for training as well. But the second design win of linear equalizer onboard, that's the second hyperscaler's major inference platform. So those are the two design wins we were talking about.",
+   "startSeconds": 3762.51,
+   "endSeconds": 3796.21
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Christopher Rolland",
+   "speakerRole": "Analyst \u2014 Susquehanna",
+   "text": "I see. Was that also attached to a line card? I think there was some...",
+   "startSeconds": 3797.05,
+   "endSeconds": 3803.25
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Yeah, linear equalizer onboard is a line card design win, yeah.",
+   "startSeconds": 3803.25,
+   "endSeconds": 3808.01
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Christopher Rolland",
+   "speakerRole": "Analyst \u2014 Susquehanna",
+   "text": "I see. Thank you very much. Thank you.",
+   "startSeconds": 3808.97,
+   "endSeconds": 3811.83
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our last question comes from the line of Trish and Gero with Robert W. Baird. Please proceed with your question.",
+   "startSeconds": 3813.97,
+   "endSeconds": 3820.59
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Tristan Ihrig",
+   "speakerRole": "Analyst \u2014 Robert W. Baird",
+   "text": "Hi, good afternoon. Thanks for letting me in. As you talk about the the WAMP of the copper cable and linear equalizer and as I believe a lot of this is based on Tomahawk 6 Service speeds improve. Is there a path where, ultimately, you could consider a crossover of ATC versus AEC, or is it just different application? Just trying to get a sense, medium term, of the volume opportunity relative to AEC, even though the two don't completely overlap.",
+   "startSeconds": 3822.23,
+   "endSeconds": 3859.88
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Yeah, so Tristan, that's a good question. And so, for... AEC is probably still provide marginally longer reach, so ACC, we know it can reach up to 2.5 meters in production for 1.60, so for some customers, they can use ACC to interconnect the servers to top of the rack. Certainly, you have the right distance for it. But with the current hyperscaler, the design wins for backplane interconnect. And then for the linear equalizer onboard, it's all fair game. It can be in a compute board, it can be in a switchboard, it can be in a memory board as well. So wherever the 200 gig per lane or 400 gig per lane trees exist, they have the challenges on signal integrity. And the V-driver or linear equalizer can come in to help bridge that signal integrity and link budget.",
+   "startSeconds": 3861.2,
+   "endSeconds": 3929.74
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Tristan Ihrig",
+   "speakerRole": "Analyst \u2014 Robert W. Baird",
+   "text": "And then as a follow-up, it looks like the CPO market could be delayed a bit. It looks like some... Some hyperscalers are demanding a detachable connector for reliability purposes. Does that increase or extend the life of NPOs and any commentary on the timeline for TPO? Have you seen it change as a result of this redesign, and how does it potentially impact you from a mixed standpoint?",
+   "startSeconds": 3934.32,
+   "endSeconds": 3964.78
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Hong Hou",
+   "speakerRole": "CEO",
+   "text": "Yeah, so, Tristan, that's a great question. In my view, the MPO is- Better and easier and faster in adaption because it leverages the ecosystem and improves the serviceability. So I think the NPO, we will have more opportunities in there because we can insert our TIAs and drivers and even lasers in that. As for the CPO, the only- Play in the contribution from the open ecosystem is the CPO lasers, and so we are developing that for the future years, but MPO represents a great near-term opportunity. As we said, we expect some revenue contribution even in the second half of fiscal 2028.",
+   "startSeconds": 3966.16,
+   "endSeconds": 4015.6
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Tristan Ihrig",
+   "speakerRole": "Analyst \u2014 Robert W. Baird",
+   "text": "Thank you very much. Thank you.",
+   "startSeconds": 4019.44,
+   "endSeconds": 4022.18
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. We have reached the end of the question and answer session. Therefore, I'd like to turn the floor back to Mitch Hollis for closing remarks.",
+   "startSeconds": 4023.5,
+   "endSeconds": 4030.28
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Mitch Haws",
+   "speakerRole": "Head of Investor Relations",
+   "text": "That concludes today's call. Thanks to all of you for joining us today. We look forward to seeing you at various investor events during Q4. Good evening.",
+   "startSeconds": 4031.5,
+   "endSeconds": 4039.28
+  }
+ ],
+ "corrections": []
+}

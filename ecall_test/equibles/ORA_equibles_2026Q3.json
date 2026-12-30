@@ -1,0 +1,425 @@
+{
+ "eventId": "023930c2-da54-4b04-84d2-0fe149d47093",
+ "ticker": "ORA",
+ "eventTitle": "Q3 2026 Earnings call",
+ "callDate": "2026-11-05T15:00:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 51,
+ "totalTurnCount": 51,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 12,
+   "speakerName": "Josh Carroll",
+   "speakerRole": "Head of Investor Relations",
+   "text": "In addition, during the call, the company will present non-GAAP financial measures such as adjusted EBITDA, reconciliations to the most directly comparable GAAP measures, and management's reasons for presenting such information are set forth in the press release that was issued last night as well as in the slides posted on the website. Because these measures are not calculated in accordance with GAAP, they should not be considered in isolation from the financial statements prepared in accordance with GAAP. Before I turn the call over to management, I would like to remind everyone that a slide presentation accompanying this call may be accessed on the company's website at ormat.com, under the presentation link that's found on the Investor Relations tab. With all that said, I would now like to turn the call over to Ormat's CEO, Doron Blachar. Doron? Thank you, Josh.",
+   "startSeconds": 2.62,
+   "endSeconds": 49.16
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Doron Blachar",
+   "speakerRole": "CEO",
+   "text": "Good morning, everyone, and thank you for joining us today. Let me begin with the key highlight from the third quarter, starting on slide four. Ormat delivered a strong third quarter, building on the momentum we have sustained throughout the first nine months of the year. During the third quarter, revenue increased 10.2%. And adjusted EBITDA grew 11.1% compared with the prior year period, reaching a third-quarter record. As a result of this growth and our visibility into the fourth quarter, we are raising the midpoint of our full-year revenue and adjusted EBITDA guidance. Energy storage was the main driver of our growth this quarter, supported by new capacity, High asset availability and favorable merchant pricing in PGM. In our electricity segment, our 10 MW Dominica geothermal plant began commercial operations in July, and generation at Olkaria continued to improve following our resource utilization work. These gains were partially offset by lower generation at our Puna plant due to hurricane-related forced outage. On the EGS front, we continue to advance two pilot projects with SLB and SAGE, while negotiating power purchase agreement for Dixie Valley, our first planned commercial EGS project, and for other potential projects. I will provide more details shortly. Finally, as many of you are aware, we hosted an Investor Day in September, where we outlined our growth target for 2030. While it is still early, we believe today's results reflect solid initial progress toward these goals. Before I dive deeper into some of our operational highlights, I would like to turn the call over to our CFO, Asi, to cover the financial results for the quarter. Asi?",
+   "startSeconds": 49.48,
+   "endSeconds": 170.12
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Asi",
+   "speakerRole": "CFO",
+   "text": "Thank you, Doron. I will begin my review of the financial results on slide 6. The third quarter revenue was $275 million. Marking an increase of 10.2% compared with the prior year period, led by strong energy storage performance. Gross profit increased 20.8% to $77.4 million, and consolidated gross margin expanded by 250 basis points to 28.1%. Net income attributable to the company's stockholders was $31.9 million, or $0.51 per diluted share. Compared with $24.1 million, or $0.39 per diluted share, in the prior year period. The year-over-year increase of 32.2% was mainly driven by higher energy storage revenue and gross profit. Adjusted net income attributed to the company's stockholders in the third quarter of 2026 increased 39.8% to $34.8 million, or $0.56 per diluted share. Compare with $24.9 million or $0.41 per rooted share in the third quarter of 2025. Adjusted EBITDA increase, 11.1%, to a third quarter record of $153.8 million. Slide 7 provides additional details on our segment performance. Electricity segment revenue in the third quarter declined 2.1% to $163.7 million. The decline was driven by a temporary lower generation at Puna, following a hurricane-related forced outage, which had a $5.1 million revenue impact in the quarter. In the fourth quarter, we plan to clean out wells at Puna. While this work will temporarily reduce revenue, we expect it to support higher generation in 2017. The Puna impact was partially offset by $2.2 million revenue from our new Dominica plan. And $1.9 million from higher generation at Olkaria following improved resource utilization. Segment gross margin was 22.2%, compared with 25.4% in the prior year period. Excluding the Puna impact, electricity gross margin would have been approximately 24.5%. The fourth quarter, we expect the electricity gross margin to be slightly above last year's level, as improved operation at the remaining of our plants should more than offset the temporary impact of the Puna well clean-out. Product segment revenue was $61.5 million, down 1.2%, mainly reflecting the timing, manufacturing, and construction progress. Gross margin was 16.5%, an improvement from the second quarter, compared with 21.7% in the prior year period. We continue to expect full-year product segment gross margin of approximately 18%. Energy storage segment revenue increased 145.2% to $49.9 million. High assets availability enable us to capture strong merchant pricing in PGM, while capacity additions over the past 12 months contribute incremental revenue. The segment generated a gross margin of 62.1%, reflecting our strategy of optimizing the mix of contracted and merchant revenues. We expect energy storage segment gross margin for the full year to be approximately 50% to 55%. Slide 8 and 9 summarize our non-month results. Revenue increase 31.4% to $937.8 billion, driven mainly by strong growth in the product and energy storage segments. Adjusted EBITDA increased 16.4% to $492.6 million, while adjusted diluted EPS increased 50% to $2.34. Turning to slide 10, during the first nine months of 2026, we collected approximately $69.3 million of proceeds from tax credit monetization transactions. For the full year, we now expect approximately $90 million in proceeds, including approximately $68 million related to ITCs and approximately $22 million related to PTC transfers. During the third quarter, we recorded $10.6 million of ITC benefits. For the full year, we expect to record $59.9 million in ITC benefits. Which should result in effective income tax benefit rate of approximately 15% in the fourth quarter, excluding changes in law and any other one-time items. Slide 11 presents the change in our cash position during the first nine months of the year. Cash and cash equivalent and restricted cash totaled approximately $512 billion. As of September 30, 2026, compared with approximately $281 million at year-end 2025, the increase reflected the proceeds from our convertible notes offering and recent financing activity, cash generated from operation, and tax credit monetization, partially offset by capital expenditures. Debt repayments, acquisitions, and investments. As of September 30, 2026, total debt was approximately $3.3 billion, excluding deferred financing costs, as shown on slide 34. The weighted average interest rate on our debt was approximately 3.9%. Turning to slide 12. Total liquidity was approximately $977 million as of September 30, 2026. Net debt was approximately $2.8 billion, equivalent to 4.3 times net debt to adjusted EBITDA. And net debt represented approximately 50% of total capitalization. We expect capital expenditure for the remainder of 2026 to be approximately $287 million. Of the total, approximately $157 million is allocated to a pre-city segment for construction, exploration, drilling, and maintenance. Approximately $90 million to the storage segment asset construction. Approximately $80 million to the SLB pilot and other EGS activities. And approximately $22 million to the product segment and business development. Our detailed capital expenditure plan is on slide 35 of the appendix. Our liquidity and access to capital provide us with the flexibility to fund our development pipeline while continuing to service our debt and return capital to share homes. On November 4, 2026, our board of directors declared a quarterly dividend of $0.12 per diluted share, payable on December 2, 2026, to shareholders on records as of November 18, 2026. I will now turn the call back to Doron to discuss our recent operating and strategic development.",
+   "startSeconds": 170.74,
+   "endSeconds": 662.66
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Doron Blachar",
+   "speakerRole": "CEO",
+   "text": "Thank you, Asif. Turning to slide 14, our total operating portfolio now stands at approximately 1.85 gigawatts. On slide 15, our electricity portfolio stands at approximately 1,358 megawatts globally, with 13 megawatts added during the quarter. We currently have 204 megawatts of electricity projects under construction and development through the end of 2028, including 89 megawatts of geothermal capacity and 115 megawatts of solar capacity. All of these projects are supported by long-term PPAs with attractive pricing, providing strong visibility for future growth. Slide 16 details the electricity segment third-quarter drivers, as mentioned earlier. Moving to slide 17, re-contracting remains one of our key priorities. We are actively negotiating blend and extend agreements with several utility customers, engaging well ahead of contract expiration to expand terms and capture a meaningful share of today's higher geothermal pricing without significant incremental capital. With market pricing for new geothermal PPA still above $100 per megawatt-hour, we see re-contracting as a multi-year opportunity. We expect it to be a primary driver of electricity gross margin recovery towards our 2030 target of 40%. Turning to slide 18, our product segment backlog stood at approximately $183 million as of November 4, 2026. The backlog remains geographically diversified, with the majority associated with projects in Asia and New Zealand. Moving to slide 19. The increase in energy storage revenue includes $19.6 million of higher revenue from existing PGM assets and approximately $9.3 million from newly commissioned facilities. The operating portfolio now stands at 495 megawatts or 1,358 megawatt hours. While we continue to benefit from strong merchant pricing in our storage portfolio, Our long-term strategy does not depend on today's high electricity prices to drive long-term performance. Our future U.S. storage projects are expected to come online under full tolling agreements, providing strong, stable, long-term revenues and reducing the portfolio reliance on PJM. Slide 21 outlines our long-term portfolio growth targets. We remain on track to achieve our 2028 portfolio target of 2.6 to 2.8 gigawatts. Looking further out to our recently released 2030 target, we expect to approximately double our year-end 2025 capacity by year-end 2030, with our electricity segment reaching 2 to 2.1 gigawatts and storage reaching 1.5 to 1.6 gigawatts. This growth is supported by projects already under construction or in advanced development, many with interconnections, permitting, and contracting in place. As a reminder, these targets do not include any contribution from EGS. Slides 22 and 23 provide details on our geothermal and solar development pipeline. Construction and development continues across our U.S. and international portfolio, including the Puna expansion and Lone Mountain projects. Turning to slide 24 and 25, we have seven energy storage projects under construction and development with total capacity of 497 megawatts or 1,888 megawatt hour. This includes the 100-megawatt, 400-megawatt-hour Denali Energy Storage Facility in California, which we decided to move forward with in August. Upon completion, expected by the end of 2028, the project is anticipated to provide energy storage services under a 20-year tolling agreement with Clean Power Alliance. Our broader U.S. energy storage pipeline now totals approximately 3 gigawatts or approximately 11.6 gigawatt hours across 31 named prospects. Turning to EGS on slide 26, as we outlined during our investor day, our EGS approach leverages the full range of capabilities that we have developed over the past six decades as a leading geothermal developer, We believe EGS has a credible path to commercial viability, but that path must be demonstrated side by side. The question that matters is not whether initial flow can be achieved. It is whether a project can sustain temperature, flow, water balance, and well integrity over For many years, with seismicity safely managed at the cost the PPA support. That is exactly what our pilots are designed to answer. We continue to advance two subsurface pilots through our alliance with SLB and our collaboration with Sage Gear Systems with drilling plans for late 26 to early 27. In parallel, we are building commercial and operational foundations. At Dixie Valley, an existing Ormat site, we have the land, water rights, and an executed interconnection agreement for the first Omega-100 unit, and we have filed interconnection for the rest of the project. We are negotiating a PPA structure to reflect the risk profile of a new technology with commitments that scale as the technology matures. We continue to secure land and file for interconnections across Nevada, Utah, and New Mexico. In September, the Department of Energy selected Ormat alongside SLB and the University of Utah for up to $35 million in funding to advance EGS at Dixie Valley and hydrothermal development at Cofford, Utah. Moving to slide 27. Since our investor day in September, we have significantly expanded our EGS land position. We added approximately 16,000 acres of new BLM leases through Nevada's October lease sale and identified additional acres with EGS potential within our existing portfolio. As a result, our EGS land position has grown from approximately 70,000 acres to approximately 170,000 acres in the last two months. We estimate it could support 5 to 6 gigawatts of future EGS development, up from the 3 to 4 gigawatts we outlined at our investor day. Longer term, we are targeting one gigawatt of operating EGS projects between 2033 and 2035, subject to the pilot results, project economics, and final investment decisions. Our experience as an owner, operator, our land, water, and interconnection positions, and our manufacturing capabilities give us a strong foundation to pursue this opportunity with discipline. Please turn to slide 28 for updated 2026 guidance. Based on our strong performance in the first nine months and continued business momentum, we are raising the midpoint of our full year revenue and adjusted EBITDA guidance. We now expect total revenue of $1.17 billion to $1.2 billion, representing growth of approximately 19.7% at the midpoint compared with 2025. By segment, we expect electricity revenue of $700 million to $710 million, reflecting the PUNA impact in the third and fourth quarter. Product revenue of $310 million to $320 million, and energy storage revenue of $160 million to $170 million. We now expect adjusted EBITDA of $640 million to $650 million, representing growth of approximately 10.8% at the midpoint compared with 2025. Approximately $13 million of adjusted EBITDA is expected to be attributable to minority interest. Let me close on slide 29. The third quarter showed the strength of our diversified model. We delivered double-digit revenue growth, expanded the gross margin, and raised the midpoint of our full-year guidance. As we look ahead, we remain focused on executing the plan we outlined at our recent investor day, doubling our year-end 2025 capacity. Enriching annual revenues and adjusted EBITDA of more than $1.5 billion and $1 billion run rates, respectively, by the end of 2030, excluding any contribution from ETS. With growing demand for reliable power and our expanding portfolio of contracted geothermal and storage projects, we believe Ormat is well-positioned to execute this strategy and deliver sustainable long-term growth for our shareholders. With that, I will conclude our prepared remarks. Operator, we are now ready to take questions.",
+   "startSeconds": 663.3,
+   "endSeconds": 1296.96
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "We will now begin the question and answer session. If you would like to ask a question, please press star 1 to raise your hand. To withdraw your question, press star 1 again. We ask that you pick up your handset when asking a question to allow for optimum sound quality. If you are muted locally, please remember to unmute your device. Please stand by while we compile the Q&A roster. Your first question comes from the line of Noah K. with Oppenheimer. Your line is open. Please go ahead.",
+   "startSeconds": 1298.89,
+   "endSeconds": 1335.84
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Noah K",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "Hey, good morning, all, and thanks for taking the questions. I would like to start with electricity. You know, I think, Asi, you mentioned the prepared remarks, you know, what gross margin would have been in 3QX, the PUNA factor, and then you mentioned that. We should see some slight year-over-year expansion in 4Q. My question is just... Broadly on how expansionary trends start to play out as we lap some of these items and see some of the benefits of blend and extend, because I think last year there was a, you know, one-time headwind, if I remember correctly, of about $5 million related to some discrete costs that I presume didn't recur. Just when do you, in your view, expect the segment to start seeing some real expansion on an underlying basis, and what drives that?",
+   "startSeconds": 1337.52,
+   "endSeconds": 1390.4
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you.",
+   "startSeconds": 1390.58,
+   "endSeconds": 1390.96
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Doron Blachar",
+   "speakerRole": "CEO",
+   "text": "Hi, Noah. So, I will start, and Asi can follow. We see the electricity segment gross margins increase over time, and as we said on our investor day, that we're looking to reach 40% at the end of 2030. The increase is expected, you know, to come. From ongoing enhancements that we are doing, from blend and extend that we are doing on contract for new power plants coming online. So there's a variety of things that we are doing in order to increase the growth margin, and we have a detailed plan that as time passes we will share with you and show you in the future guidance that we give to the market.",
+   "startSeconds": 1394.41,
+   "endSeconds": 1448.44
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Asi",
+   "speakerRole": "CFO",
+   "text": "First, thank you for the question. I'll start by saying that we should start seeing an increase in margin already in Q4, and we expect to see a jump already in 2027. In general, there These are three main items that will impact our profitability going forward. One is the blend and extend opportunity that will kick in every year. We will see additional megawatts. Two, PUNA, for example, we expect next year to have a brand new facility towards the second half of the year. So, expectantly, we should not have the issues that we've seen this year with PUNA. And three, as we are adding more assets to our Google and other data centers portfolio, the average price of the PPA of new facilities is expected to be newer. In addition to that, we are looking and returning every, I would say, quarter to make sure that we are running our plants in the most efficient way, and we expect this to start seeing improvement already in Q4.",
+   "startSeconds": 1452.54,
+   "endSeconds": 1525.38
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Noah K",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "Very helpful. Turning to EGS, I would say that to have this kind of expansion of the pipeline in such a short period of time is very positive and encouraging. Maybe just help us understand, you know, when you talk about that pipeline potential, you know, how exactly are you assessing the gigawatts of potential capacity there? At a high level, what assumptions are you making about the new land position, and what kind of gives you confidence in the development potential of those new resources?",
+   "startSeconds": 1529.05,
+   "endSeconds": 1566.06
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Doron Blachar",
+   "speakerRole": "CEO",
+   "text": "So, on the EGS, you know, the significant increase is basically, you know, When we acquire land private or through BLM for our traditional hydrothermal project, we usually take land that is also surrounding the asset, the hydrothermal system, in order to make sure that we maximize the system. What we've seen is that adjacent to hydrothermal systems, many times, there's potential for EGS, and that's what we've seen. We've analyzed the land position we have across our assets, and this is the big jump that you see in the potential that we have. Obviously, there are some locations that have potential for significant megawatts in the hundreds of megawatts, and other places have... In the tens of megawatts and some are not relevant to EGS. At this stage, when we look at the land, we have all the information from the hydrothermal system, and through geological analysis and models, you know, we estimate what is the potential we see. Obviously, until you don't drill, actually drill, you don't have the... To confirm the number, but this is the range that we give, and we expect it to be in that range, and we hope it might be even higher than that, but we usually take the more conservative view on the numbers we give to the market.",
+   "startSeconds": 1568.88,
+   "endSeconds": 1671.16
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Noah K",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "Very helpful. I won't ask a question on energy storage, I'll just say well done, and good job on the quarter, guys. Thank you. Thank you, John.",
+   "startSeconds": 1674.18,
+   "endSeconds": 1681.4
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Justin Clare with Roth Capital Partners. Your line is open. Please go ahead.",
+   "startSeconds": 1683.26,
+   "endSeconds": 1690.12
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Justin Clare",
+   "speakerRole": "Analyst \u2014 ROTH Capital Partners",
+   "text": "Hey, good morning. Thanks for taking the question here. I wanted to just touch on the PPAs here. And the 60 megawatts that you've already recontracted at this point, can you share how those contracts will start and, you know, how those will layer in over the coming years here? Could we see a meaningful portion of those that have been recontracted kind of kick in in 2027? And then there's the longer-term opportunities, 2031 to 34, I think 200 megawatts there. Just wondering if you could give us a little bit more color on the conversations you're having and how willing customers are to renegotiate, and then how far in advance of those contracts could you... Could you re-contract them?",
+   "startSeconds": 1691.88,
+   "endSeconds": 1741.62
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Doron Blachar",
+   "speakerRole": "CEO",
+   "text": "The contract that we already blend and extend, one of them started in October, the other one is expected to re-contract sometime next year, and so these are the ones that we've already negotiated, but the discussion basically with the Utility or the off-taker basically starts with the fact, you know, that prices are going up, the demand for electricity is very high, and power plants that end the contract two, three, four years down the road, and there is a joint, basically, willingness by us and by the off-taker to extend the relationship, and then the question comes, at what price? We negotiate the price, we, the blended extent, from our perspective, we would like to get the price today, they would like to get the extension, and it's a negotiation, you know, when it starts and what price do you reach. On slide 17, you can see the potential upside that we have split into years. Obviously, to try today to re-contract the PPA that ends in 2034 or 2035, it's very hard, but as time passes, these PPAs are getting closer, and we're speaking with the utilities.",
+   "startSeconds": 1743.44,
+   "endSeconds": 1828.93
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Justin Clare",
+   "speakerRole": "Analyst \u2014 ROTH Capital Partners",
+   "text": "Got it. Okay. Maybe then just shifting over to storage here. I'm wondering if you could just share how merchant pricing has been trending into Q4 here. Have you seen any normalization at this point? And then just curious on the expectations for Q4 and your guidance. Are you assuming kind of normal merchant conditions? And then just looking into 2027, you know, what potential do you see for this year's outperformance to extend into next year, given what you're seeing in terms of market conditions?",
+   "startSeconds": 1831.94,
+   "endSeconds": 1868.0
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Doron Blachar",
+   "speakerRole": "CEO",
+   "text": "When we look in Q4 this year, what we do see is that October was a much more stable or normal month with not very high merchant pricing. November, December, we don't know yet, you know, it's coming, and we'll see how it unfolds. In 2026 was a very, very high year for merchant prices in PGM, and we're looking to 2027, and we hope the prices will be the same, but it's very hard to focus so high prices, you know, 26 prices are more than double of the 25 prices, and 27, We expect to be a bit lower than the 26 numbers, but it's merchant, you know. It depends on climate, it depends on prices, and we will see a time factor.",
+   "startSeconds": 1871.21,
+   "endSeconds": 1936.96
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Justin Clare",
+   "speakerRole": "Analyst \u2014 ROTH Capital Partners",
+   "text": "Got it. Okay. Thanks very much.",
+   "startSeconds": 1939.66,
+   "endSeconds": 1941.26
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Derek Podhaizer with Piper Sandler. Your line is open. Please go ahead.",
+   "startSeconds": 1943.94,
+   "endSeconds": 1950.66
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Derek Podhaizer",
+   "speakerRole": "Analyst \u2014 Piper Sandler",
+   "text": "Hey, good morning, everyone. I wanted to ask about just some of the new details around your EGS build-out with the lease acreage purchases. We have land that could be up to five to six gigawatts. It's up from the three to four gigawatts we heard during the investor day. I think there's some concern as far as, like, interconnection delays and what those gigawatts can look like. Can you talk about what your expectations are for behind the meter with these, with the EGS projects, and when you think these should be, you know, coming online? Just some more thoughts around how we should balance interconnection delays, but also the appeal of deploying behind-the-meter projects with EGS.",
+   "startSeconds": 1952.32,
+   "endSeconds": 1993.71
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Doron Blachar",
+   "speakerRole": "CEO",
+   "text": "Sure. So, thank you. So, I'll say one, we gave, on our investor day, our 20-30 targets, excluding EGS, that basically doubles the megawatts that we have today. And these are projects that most of them have permitting interconnection land and others. When we look on the EGS front, we expect the first... Phase of the Dixie Valley EGS project to come online between 29 to 2030. And for this first phase, we have interconnection, we have water and land, and we are basically looking at the pilots that we are developing to get the right technology to develop it. Interconnection for additional EGS projects down the road after the pilot, basically 2030 and onwards. These are interconnection requests that we are filing today. We already filed in 26. We will be continuing to file in 27 and onwards. We expect that by the time that the project will be ready, we will have the relevant interconnections to develop them. We said on the investor day that we are looking for One gigawatt between 2032 to 2035. We assume this will not be behind the meter, we'll have interconnection by that time. On behind the meter discussion, we have discussions on behind the meter. None of them have moved to a very advanced stage. And taking the risk of behind the meter, it's not a risk that we will be taking. Obviously, it's the data center risk that we'll be taking. And I think that it can maybe compensate for a period of time, waiting for the interconnection and actually having a data center earlier. But at this stage, we don't see somebody going all in on behind the meter, one gigawatt project.",
+   "startSeconds": 1995.59,
+   "endSeconds": 2130.62
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Derek Podhaizer",
+   "speakerRole": "Analyst \u2014 Piper Sandler",
+   "text": "Great. Okay, I appreciate all that color. Moving over to energy storage. I know a couple months ago, there was a bulk power executive order out by the administration and included the battery energy storage systems. Just wanted to get your thoughts and color on how this could potentially impact your energy storage segment, just given the supply chain out of China. Just some thoughts around that would be helpful. Thanks.",
+   "startSeconds": 2134.1,
+   "endSeconds": 2156.04
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Doron Blachar",
+   "speakerRole": "CEO",
+   "text": "We follow very closely the regulation that continues to come up. We obviously meet all the requirements. We buy batteries from China if we can, and if it is allowed, based on the regulation. We buy from Tesla, we buy from others. We feel very comfortable with the guidance we gave to the market. I'm getting to about 1.5 to 1.6 gigawatts of energy storage project by the end of 2030, taking into account all of these limitations.",
+   "startSeconds": 2159.09,
+   "endSeconds": 2194.38
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Derek Podhaizer",
+   "speakerRole": "Analyst \u2014 Piper Sandler",
+   "text": "Great. Thanks, Geron. I'll turn it back.",
+   "startSeconds": 2197.1,
+   "endSeconds": 2198.86
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Julian Dumoulin-Smith with Jeffries. Your line is open. Please go ahead.",
+   "startSeconds": 2200.84,
+   "endSeconds": 2207.64
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": null,
+   "speakerRole": "Analyst",
+   "text": "Hey, guys, this is partner on for Julian. Thank you for taking our questions. Just another one on PPA pricing. As we think about the gross margin improving to that 40% level and blend and extend and new projects coming online, driving a lot of that, just wanted to touch on, you know, what you're seeing in terms of leading edge pricing data points as you have some of these discussions. I think at the investor day, you were talking about $110 to $120 a megawatt hour if you wanted to recontract the whole portfolio today. I'm curious if anything has changed in your view on pricing given some of these discussions you're having today.",
+   "startSeconds": 2209.72,
+   "endSeconds": 2245.03
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Doron Blachar",
+   "speakerRole": "CEO",
+   "text": "We talked in the investor day and before that, PPA pricing today are well above $100 per megawatt hour. We don't see any trend of reducing this pricing. On the contrary, we see a potential increase to these prices, and that's why we're looking for the blend and extend, and I think that increase in prices actually pushes it. The off-taker to actually come early and do a blend and extend earlier rather than later, managing the risk of increased PPA pricing, and as I said on slide, you can see the potential upside that we have today on the blend and extend. Asi, do you want to add something?",
+   "startSeconds": 2253.59,
+   "endSeconds": 2303.31
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Asi",
+   "speakerRole": "CFO",
+   "text": "No, not at all.",
+   "startSeconds": 2306.94,
+   "endSeconds": 2308.04
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": null,
+   "speakerRole": "Analyst",
+   "text": "Great. Thank you for that. And then shifting to EGS, we talked about the pipeline expansion a little bit here. You called out the PPA negotiations at Dixie Valley, as well as other potential projects. You guys have been talking, I think, about in the illustrative slide you laid out at the Investor Day, you know, roughly $120 a megawatt hour. Curious as you're having some of those discussions on EGS specifically, you know, what you're seeing on pricing.",
+   "startSeconds": 2311.04,
+   "endSeconds": 2336.04
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Doron Blachar",
+   "speakerRole": "CEO",
+   "text": "On EGS, PPA pricing, this is a much more complicated discussion than a traditional one, the hydrothermal, due to the fact that technology is not fully proven yet. We're working on the pilots to prove the technology, and obviously, even once the technology will be proven, there's a question of scalability and long-term operations. We are trying to negotiate a bit of a different PPA that has a balance between the return that we can get from the project versus the PPA price. I think in today's pricing and technology, $100 PPA for an EGS project is not high enough. In order for it to be economic, maybe over time when the cost to develop EGS projects will continue to go down, it will become economical, but today we believe we need higher pricing than that. And these are the discussions we have on the Dixie Valley EGS projects, as well as other projects.",
+   "startSeconds": 2339.34,
+   "endSeconds": 2415.24
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of David Anderson with Barclays. Your line is open. Please go ahead.",
+   "startSeconds": 2421.13,
+   "endSeconds": 2427.47
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "David H. Anderson",
+   "speakerRole": "Analyst \u2014 Barclays",
+   "text": "Hi, good morning. Just in relation to the two pilot projects that are going on with Sage and SLB, so presumably both are going to be starting to effectively test the concept to make sure it works. But beyond that, the key will clearly be the economics around commercialization. Can you talk about how you see some of those economics kind of lining up today versus commercial geothermal and whether or not they're superior as of now? And what are some of the metrics that you're looking at? Can you talk perhaps say on the capex to megawatt? Is there like a target that you're trying to get to? Is there a hurdle that you need to see in order to move ahead with commerciality on these two projects?",
+   "startSeconds": 2428.77,
+   "endSeconds": 2469.65
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Doron Blachar",
+   "speakerRole": "CEO",
+   "text": "Yes, we have our targets for the long term on the EGS, as we presented on the investor date, between five and a half to six and a half million dollars per megawatt. These are the long term targets that we have. I can tell you that internally we have lower targets, but at this stage, these are the targets that we feel comfortable with. Five and a half to six and a half, I believe the first project will be higher than that. It takes time to have all the lessons learned and reduce costs, but from the pilot, I think the pilot needs to demonstrate, on one hand, the technological feasibility of the EGS, and on the other hand, it needs to give us comfort how the cost will go down to the levels I mentioned. On the above surface, you know, we are the largest ORC supplier in the world by far. We are working on the Omega 100, building the right supply chain to get the above surface cost to around $1.5 to $2 million per megawatt. And on the subsurface, we need to see the pilots and see the technology that we with SLB will develop or SAGE will develop and see how we are able to reduce this to economical pricing. Now, as I said before, we need higher PPAs for the initial, for the first project with EGS to make them economical.",
+   "startSeconds": 2472.62,
+   "endSeconds": 2575.6
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "David H. Anderson",
+   "speakerRole": "Analyst \u2014 Barclays",
+   "text": "So you now have 170,000 acres that you're looking at. And let's assume that SAGE and Schlumberger and the SLB pilots are both successful. What then? So on that 170,000, are you going to be licensing SLB or SAGE? Will you be taking equity interest in this? What does that arrangement look like going forward in terms of developing that 170,000 acres, either with SAGE or SLB? How does that work in terms of a framework?",
+   "startSeconds": 2578.22,
+   "endSeconds": 2606.8
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Doron Blachar",
+   "speakerRole": "CEO",
+   "text": "Ormat is a developer and an owner of power plants. We are not going to license any technology to anybody else. We don't own the Sage technology at the starting point. We have a license to the technology. With the SLD, it's a joint development on the 5 to 6 gigawatts, if the technology is in the world. It does well as we expect. And economically, we will develop that. I don't know to tell you timing-wise, because we need first to see the pilot. Then we have the project Dixie Valley GS that we expect to first trade to start end of 29 and beginning of 2030. And after that, we will develop. We're not licensing or selling the land to anybody else. It's not what we do.",
+   "startSeconds": 2608.72,
+   "endSeconds": 2660.38
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "David H. Anderson",
+   "speakerRole": "Analyst \u2014 Barclays",
+   "text": "Okay, thank you.",
+   "startSeconds": 2662.9,
+   "endSeconds": 2664.0
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Ben Kallo with Baird. Your line is open. Please go ahead.",
+   "startSeconds": 2665.7,
+   "endSeconds": 2671.66
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ben Kallo",
+   "speakerRole": "Analyst \u2014 Baird",
+   "text": "Hey, thank you, guys. Good day. I know it's very soon. After the U.S. elections, but is there anything, I know there's very good policy support for geothermal and batteries, but anything that you think that the industry, either industry storage or geothermal will be looking for, then I have a follow-up.",
+   "startSeconds": 2673.24,
+   "endSeconds": 2696.19
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Doron Blachar",
+   "speakerRole": "CEO",
+   "text": "As you said, I'd say that Geothermal has had always both bipartisan support, and Geothermal started receiving PPCs and grants in 2010, regardless of the president, which was a Democrat and Republican, you know, all of them extended them similarly to what Trump did. Democrats will obviously support it more in the energy storage. The old BBB law that came in to support energy storage. It has some limitation on China, but that's a limitation that doesn't relate specifically to renewable. It relates to the relationship between the U.S. and China on many aspects. So, a democratic regime or a republican regime, both, we see them as supporting our business model.",
+   "startSeconds": 2699.96,
+   "endSeconds": 2759.45
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ben Kallo",
+   "speakerRole": "Analyst \u2014 Baird",
+   "text": "Thank you. And just as we look ahead to the product segment, could you just talk about what you guys see out there in early stages, not necessarily guided for next year, but just how you think about that business and the growth rate?",
+   "startSeconds": 2763.08,
+   "endSeconds": 2781.48
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Doron Blachar",
+   "speakerRole": "CEO",
+   "text": "Yes, the product segment, third-party sales, what you see on the TNL, relies basically on other developers, developing projects, and we see projects being developed in Indonesia, in New Zealand, and other locations. We don't see too many projects being developed over time. In the last few months, but we do see some, usually there is some kind of a wave when there's more projects, after that some less projects, and then again higher number of projects. We don't see today that many projects coming online.",
+   "startSeconds": 2784.07,
+   "endSeconds": 2831.3
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Ben Kallo",
+   "speakerRole": "Analyst \u2014 Baird",
+   "text": "Okay, thank you very much.",
+   "startSeconds": 2835.23,
+   "endSeconds": 2836.41
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Sunaina Ajalan with Bernstein. Your line is open. Please go ahead.",
+   "startSeconds": 2839.05,
+   "endSeconds": 2845.55
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Sunaina Ajalan",
+   "speakerRole": "Analyst \u2014 Bernstein",
+   "text": "Hey, good morning, good afternoon. I think I'll stick with EGS for my question. Thank you for all the color that you've been providing on the previous questions. As much as possible, without going into names, because it's early, if you can provide some color on who the counterparties are in your PPA negotiations, are they data centers, are they hyperscalers, are they utilities, any color would be great. And then I have a follow-up on schedule of the first 100 megawatts, but I'll wait for that.",
+   "startSeconds": 2847.37,
+   "endSeconds": 2881.02
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Doron Blachar",
+   "speakerRole": "CEO",
+   "text": "Obviously, we cannot come with specific names on our negotiations, but we are negotiating with data center company, we are negotiating with hyperscalers, and we are negotiating with utilities. All of them, we are negotiating with them on different kinds of PPAs, different duration, but we have... The structure of a PPA for a technology that we are developing, basically managing the risk in a way that a public company like Ormat can manage without taking risk that is not reasonable when you don't have a confirmation for the technology, the scalability of it. But we are speaking with all of them.",
+   "startSeconds": 2884.01,
+   "endSeconds": 2940.24
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Sunaina Ajalan",
+   "speakerRole": "Analyst \u2014 Bernstein",
+   "text": "Excellent. Thank you. And then maybe if I can just follow up on the schedule. I'm trying to understand just sort of if you can provide any color on the first 100 megawatts coming online. What's sort of the critical path between now and then? And then how much contingency do you have in the project planning? How do we sort of think about when it comes online?",
+   "startSeconds": 2942.96,
+   "endSeconds": 2964.06
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Doron Blachar",
+   "speakerRole": "CEO",
+   "text": "The timeline that we said is that we will have the first phase, end of 29, beginning of 2030. The critical path for this are the pilots, because we do have already the interconnection, we do have the land, and we have the water right, so effectively, we need the technology to develop, and the pilots are due to start end of 27. And as the pilot operates for a few months, we will, at that time, we need to make a decision when we feel comfortable enough with the pilot performance to start drilling the new, the first phase of Dixie Valley. So it's really a question of the pilots, because the development part, or the business development part of the first phase, we have it, we have it because that's what Ormat has been doing for decades, and we are working now on the development of the other phases of the project and other projects, but for the first phase that you asked, the one critical milestone is the pilot success.",
+   "startSeconds": 2967.85,
+   "endSeconds": 3044.69
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Sunaina Ajalan",
+   "speakerRole": "Analyst \u2014 Bernstein",
+   "text": "Great. Thank you so much. I'll hand it back.",
+   "startSeconds": 3048.36,
+   "endSeconds": 3050.4
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "There are no further questions at this time. I will now turn the call back to Doron Blachar for closing remarks.",
+   "startSeconds": 3052.46,
+   "endSeconds": 3058.98
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Doron Blachar",
+   "speakerRole": "CEO",
+   "text": "Thank you. This was another strong quarter for us. We are very focused on our geothermal and storage operating assets while continuing to develop new assets. In parallel to that, we are developing the new EGS technology and increasing the pipeline for EGS products. Thank you for joining us today, and thank you for your continued support.",
+   "startSeconds": 3060.0,
+   "endSeconds": 3086.34
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "This concludes today's call. Thank you for attending. You may now disconnect.",
+   "startSeconds": 3088.37,
+   "endSeconds": 3092.44
+  }
+ ],
+ "corrections": []
+}

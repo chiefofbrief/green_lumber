@@ -1,0 +1,401 @@
+{
+ "eventId": "02951fbc-946b-4061-ac88-9a5dde6b5ce3",
+ "ticker": "FSLY",
+ "eventTitle": "Fastly Third Quarter 2026 Financial Results",
+ "callDate": "2026-11-04T21:30:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 48,
+ "totalTurnCount": 48,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 6,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Good afternoon. My name is Michelle, and I will be your conference operator today. At this time, I would like to welcome everyone to the Fastly Third Quarter 2026 Earnings Conference Call. At this time, all participants are in a listen-only mode. After the speaker's presentation, there will be a question and answer session. Please be advised, today's conference is being recorded. I would now like to turn the conference over to Vern Essi, Investor Relations at Fastly. Sir, please go ahead.",
+   "startSeconds": 0.0,
+   "endSeconds": 27.3
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Vernon Essi",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, and welcome, everyone, to our third quarter 2026 earnings conference call. We have Fastly's CEO, Kip Compton, and CFO, Rich Wong, with us today. The webcast of this call can be accessed through our website, Fastly.com, and will be archived for one quarter. A copy of today's earnings press release, related financial tables, and supplements, all of which are furnished in our 8K filing today, can be found in the investor relations portion of Fastly's website, along with the investor presentation. During this call, we will make forward-looking statements, including statements related to the expected performance of our business, future financial results, product and services, sales and growth, strategy, long-term growth, and overall future prospects. These statements are subject to known and unknown risks, uncertainties, and assumptions that could cause actual results to differ materially from those projected or implied during the call. For further information regarding risk factors for our business, please refer to our filings with the SEC, including our most recent annual report filed in Form 10-K and quarterly reports filed in Form 10-Q filed with the SEC and our third quarter 2026 earnings press release and supplement for discussion of the factors that could cause our results to differ. Please refer in particular to the sections entitled Risk Factors. We encourage you to read these documents. Also note that the forward-looking statements on this call are based on information available to us as of today's date. We undertake no obligation to update any forward-looking statements except as required by law. Also during this call, we will discuss certain non-GAAP financial measures and certain key performance indicators. Unless otherwise noted, all numbers we discussed today, other than revenue, will be on an adjusted non-GAAP basis. We do not provide reconciliations of forward-looking non-GAAP measures because quantitative reconciling of information for these measures is unavailable without unreasonable effort. Reconciliations to the most directly comparable GAAP financial measures are provided in the Earnings Release and Supplement in our Investor Relations website and filed with the SEC. These non-GAAP measures are not intended to be a substitute for our GAAP results. Before we begin our prepared comments, please note that during the fourth quarter, we will be attending the RBC 2026 Global TIMT Conference in New York on November 17th, the UBS 30th Annual Global Technology and AI Conference in Scottsdale on December 2nd, and the Wells Fargo 10th Annual TMT Summit in Rancho Palos Verdes on December 8th. Now we'll turn the call over to Kip.",
+   "startSeconds": 29.74,
+   "endSeconds": 179.36
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Kip Compton",
+   "speakerRole": "CEO",
+   "text": "Good afternoon, everyone, and thank you for joining us. Fastly delivered another strong quarter with record revenue, operating income, and free cash flow. Q3 revenue was $190.2 million, up 20% year-over-year and above the high end of our guidance. Operating income was $31.2 million for an operating margin of 16.4%. Gross margin was 65.8%, matching record levels. This is our fifth consecutive quarter of operating profit and our seventh consecutive quarter of positive free cash flow. Trailing 12-month net retention rate rose to 119%, and we continue to see customers expanding across our platform and driving more revenue. Today, I'll cover what's driving these positive results. Our customers are growing with us, we're delivering outcomes that matter most to them, and we're building for AI scale. I will also share details of a planned transition in our go-to-market leadership in the year ahead. Customers come to us with business problems, traffic they can't afford to drop, an attack they need to stop, or a wave of AI agents they need to govern. The breadth of our platform and relationships built on trust allow us to solve those challenges, and that's how we grow with our customers. Customers, increasing the value that they derive from the Fastly platform is a central driver of our financial performance and underpins our ability to create long-term value for you, our shareholders. As we continue to refine our operating metrics, multi-product adoption, along with incremental margin, will be key to how we evaluate our performance. In the third quarter, 74% of our large customers used two or more of our product suites, and 34% used four or more, up from 30% in the second quarter, and more than three times the level we saw just two years ago. Customers who use more of our product suites see more value, are stickier, and spend more with us over time. Our go-to-market transformation is a multifaceted strategy with investments aimed at driving growth across customer cohorts. Parts of it are already paying off. We have seen tremendous success with our largest customers, driving robust growth that, in turn, is powering our overall growth. Expanding the growth we are seeing with our largest customers to our other customer cohorts is our biggest near-term opportunity and a clear execution priority. The other go-to-market investments that we have made, including our international expansion, strategic partnerships, and marketing transformation, are progressing well, and we expect them to have a larger impact over time. Our customer wins this quarter show this strategy at work. Many span multiple product suites and highlight our platform's high performance. As AI use cases continue to accelerate, one of the world's leading AI companies signed a seven-figure commitment with Fastly to secure and scale its authentic traffic. Agents are central to its strategy. They chose Fastly to protect that mission-critical work. A track record of delivering reliability and performance at scale continued to pay dividends when a major U.S. media and entertainment company, home to leading news, sports, and entertainment brands, selected Fastly to power live streaming across its digital properties. We are also seeing significant success in unseating incumbent providers. One of the largest restaurant chains in the U.S. replaced a legacy security vendor with Fastly to protect and accelerate its online checkout, and has already seen critical performance and reliability metrics improve for its most important digital revenue stream. Security and control are winning us business. A global online marketplace with tens of millions of members added Fastly Delivery, WAF, and Bot Management, giving it network resilience, improved security posture, and the transparency and control it wants over its network. In the APJ region, our investments are producing results. A major Japanese apparel and lifestyle retail group moved to Fastly for delivery, security, and bot management to optimize infrastructure costs while maintaining performance and security. A leading Japanese streaming service chose Fastly to scale while reducing infrastructure costs. And one of the world's largest consumer electronics makers is using Fastly to protect user privacy and deliver more reliable software updates as it launches AI services on its devices. As the breadth of our platform expands, we are also building new routes to market through strategic partnerships. A digital experience platform company that runs websites, customer portals, and intranets is building Fastly's delivery, WAF, bot management, and DDoS protection into its platform through a managed service provider partnership, expanding our reach to critical new customers. In September, we announced an industry-first deployment in partnership with Comcast. It puts Fastly's entire platform, including security and compute, inside Comcast's network to deliver content and applications closer to users. Uniquely, we have integrated Fastly's software directly into Comcast's networking elements, delivering high capacity and performance. For customers, it means lower latency and faster downloads, even when millions are streaming at once. For Comcast, it means delivering a new level of speed, reliability, and quality. And for Fastly, it adds capacity close to end-users and serves as a foundation for latency-sensitive applications, from online gaming to emerging AI services. We look forward to adding more network partners and deployment models in the coming quarters. We're also investing for what's next. As enterprise AI shifts from experimentation to business-critical production, the focus turns to leveraging AI at scale. AI use cases on Fastly are showing up across our network in more ways, from agents interacting with our customers' applications to code generation, model distribution, and content authenticity. In Q3, we expanded the Fastly for AI portfolio beyond capabilities like bot management and next-gen WAF. We announced new innovations, including AI runtime control to govern AI access and usage, AI firewall to protect AI applications, and expanded API security to control how AI agents access enterprise applications and websites. We built these solutions with our customer design partners who helped shape what we shipped. We'll keep working closely with customers as their challenges evolve. This quarter also shows progress on three priorities, increasing product velocity, transforming our go-to-market motion, and driving profitable growth with record revenue, operating income, and free cash flow. I'm proud of this team, grateful for the trust our customers place in us, and as optimistic as ever about the future of Fastly. Before I hand it over to Rich, I want to share a leadership update. Scott Lovett, president, go-to-market, plans to retire next year. Together, Scott and I will lead a broad search for our new Chief Revenue Officer, and Scott will continue to run the go-to-market organization during the transition. Since joining Fastly in 2024, Scott has transformed how we sell. He brought executive selling and true customer partnerships to our largest accounts, aligned our sales motion and compensation around the platform, and expanded our presence in APJ. He also built a seasoned leadership team across sales, marketing, channel, and customer success. That strength and our strategy are not changing. Scott's leadership through the transition gives us time to find the right leader for the next phase of our go-to-market transformation with continuity for our customers and our teams. On behalf of the entire Fastly team, Scott, thank you. And now I'll hand it over to Rich, who will take you through our results and our outlook. Rich?",
+   "startSeconds": 180.18,
+   "endSeconds": 632.35
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Rich Wong",
+   "speakerRole": "CFO",
+   "text": "Thank you, Kip, and thank you, everyone, for joining us today. Before I review our detailed financial results, I want to emphasize that Q3 demonstrated the strength of our underlying business model that Kip and I discussed at our first earnings call together a year ago and highlighted again our investor day back in September. We delivered durable revenue growth of 20% or more for four consecutive quarters while driving meaningful operating leverage across our expense base. Q3 was also our fifth consecutive quarter of non-GAAP operating profit and our seventh consecutive quarter of positive free cash flow. Now, onto the specifics of our Q3 results. I'd like to remind you that, unless otherwise stated, all financial results in my discussion are non-GAAP-based. Revenue for the third quarter increased 20% year-over-year to $190.2 million, above the high end of our guidance range of $184 to $190 million. This result was a record high for Fastly, and as I mentioned, the fourth consecutive quarter of 20% or more year-on-year revenue growth. The revenue strength in the quarter was driven by continued success in our go-to-market upsell and cross-sell motions as we see customers adopt more product suites within our platform. The upside was driven by better-than-anticipated traffic at some of our larger customers and continued success with our security products. At Investor Day, we highlighted our shift toward a single unified edge platform with six main product suites. Beginning in 2027, we're aligning our financial metrics to match this strategy by transitioning from three separate revenue lines, network services, security, and other, down to one consolidated revenue line. To give investors full visibility into platform adoption, we're introducing a new reporting metric, multi-product adoption. This metric measures the percentage of large customers adopting two or more product suites and those adopting four or more product suites. In the third quarter, 74% of our large customers adopted two or more product suites, up seven percentage points year-over-year and up two percentage points quarter-over-quarter. More importantly, 34% of large customers have now adopted four or more product suites, up from 30% in the second quarter and more than three times the level we saw just two years ago. For more information on multi-product adoption, including a description of the product suites and a historical trended view of this data, please refer to our investor presentation and supplement on our IR website. I will now review our prior three revenue line reporting. In the third quarter, network services revenue of $138 million grew 16% year-over-year. Security revenue was $44.7 million, which represented growth of 32% year-over-year and represented 24% of revenue. Recall that our security revenue growth faced tougher year-over-year comps as it was impacted by a large security win with a top-10 customer in the third quarter of 2025. However, on a sequential basis, security revenue has demonstrated growth in excess of 7% for every quarter in 2026. Our other products' revenue of $7.4 million grew 37% year-over-year. We will report these three revenue lines one final time for the fourth quarter of 2026 before retiring them in favor of our streamlined single revenue structure and multi-product adoption metrics. In the third quarter, our top 10 customers represented 39% of revenue, a moderate increase from 37% in the second quarter. Revenues from our top 10 customers grew 46% year-over-year. Revenue from our customers outside of our top 10 grew 8% year-over-year. Also, no single entity accounted for 10% of more revenue in the third quarter. A group of entities under common control as a single customer accounted for 12% of the company's revenue for the quarter. Our large customer count, which represents customers with more than $100,000 in annualized revenue in the quarter, was 634 customers. Our trailing 12-month net retention rate was 119%, up from 117% in the prior quarter and up from 106% in the year-ago quarter. This marks Fastly's sixth consecutive quarter of NRR expansion. The quarter-over-quarter and year-over-year increases were due to revenue increases in our larger customers as they expand their use of our platform. We exited the third quarter with RPO of $334 million, growing 24% year-over-year. The current portion of RPO was 81% of total RPO and grew 31% year-over-year. We believe improvements in our go-to-market motion have contributed to year-over-year RPO growth, though RPO will fluctuate quarter-to-quarter with the timing of large renewals. Given this variability, we continue to encourage investors to focus on our current RPO, which gives a more accurate indication of a revenue disability and year-over-year progress. I will now turn to the rest of our financial results for the third quarter. Our gross margin was 65.8% in the third quarter, matching our record high for Fastly. Gross margin was 80 basis points above our guidance midpoint of 65% and up 300 basis points from 62.8% in Q3 2025. Our gross margin performance is driven by revenue scale relative to our cost-effective software-defined infrastructure. Combined with our continued financial discipline and our cost of revenue, we believe our gross margins are sustainable at these levels. This is further substantiated by our incremental gross margin flow through on a trailing 12-month basis, increasing to 93% in the third quarter, up from 58% a year ago. Operating expenses were $94 million in the third quarter, coming in better than anticipated due to disciplined expense management and a non-recurring tax benefit of $1.5 million that favorably impacted operating expenses. We had operating income of 31.2 million dollars in the third quarter, exceeding the high end of our operating income guidance range of 20 to 24 million dollars. As mentioned, this upside was a combination of higher revenue and resulting gross profit flow through as well as less than anticipated operating expenses. We believe this reflects inherent operating leverage in our business model. This is demonstrated by our operating margin expanding from 7% in the third quarter of last year to 16% this quarter, expansion of approximately 900 basis points year over year. This is underscored by our incremental operating margin flow through of 79% of revenue on a trailing 12-month basis, significantly above our long-term target of 30 to 40%. In the third quarter, we reported a net profit of $31.6 million, or $0.17 per diluted share, compared to a net profit of $11.1 million, or $0.07 per diluted share in Q3, 2025. Our adjusted EBITDA was $43.5 million, or 23% of revenues, in the third quarter, compared to $25.7 million, or 16% of revenues, in the third quarter of 2025. Turning to the balance sheet, we ended the quarter with approximately $365 million in cash, cash equivalents, marketable securities, and investments, including those classified as long-term, a sequential increase of $28 million over Q2, 2026. We also ended the quarter with a positive net cash balance of $41 million compared to $5 million one year ago. Our cash flow from operations was positive $40 million in the third quarter, compared to positive $29 million in Q3, 2025. Our free cash flow for the third quarter was positive $25 million, representing our seventh consecutive quarter of positive free cash flow. Our infrastructure capital expenditures were approximately 6% of revenue in the third quarter. As we discussed in prior quarters, we front-loaded our 2026 capex to ensure we have adequate equipment given supply chain constraints. We anticipate our CapEx spend will remain at a lower level in the fourth quarter, as I will discuss in a moment. In closing, the results from our first nine months reflect discipline execution and expanding platform reach. We believe this strengthens our underlying financial model and reinforces our conviction in our 2026 and longer-term goals. I will now discuss our outlook for the fourth quarter in full year 2026. I'd like to remind everyone again that the following statements are based on current expectations as of today and include forward-looking statements. Actual results may differ materially, and we undertake no obligation to update these forward-looking statements in the future except as required by law. Our revenue model is primarily based on customer consumption, which can lead to variability in our quarterly results. Our revenue guidance reflects these dynamics in our business and is based on the visibility that we have today. Customers who trust us with one business problem bring us to the next. That's the engine behind our platform strategy, which as Kip discussed is foundational to our success. Over time, we expect this to mean deeper relationships and a more durable revenue model. The strategy is working, and it gives us added assurance in the opportunity ahead. In the fourth quarter, we expect revenue in the range of $198 million to $202 million, representing 16% annual growth at the midpoint. We anticipate our gross margins for the fourth quarter will be 65.5% plus or minus 50 basis points. As a reminder, our gross margins performance is highly dependent upon incremental revenue increases or declines relative to our infrastructure We anticipate OpEx to increase mid-single-digit millions on a sequential basis due to increased go-to-market spend on incentives and seasonal marketing activities, as well as increased IT spend. As I mentioned earlier, we incurred a $1.5 million non-recurring tax benefit in the third quarter. For the fourth quarter, we expect a non-GAAP operating profit of $30 million to $34 million, reflecting an operating margin of 16% at the midpoint. We expect a non-GAAP net earnings per diluted share of $0.16 to $0.18. For calendar year 2026, we are raising our revenue guidance to a range of $744 million to $748 million, reflecting annual growth of 20% at the midpoint. We anticipate our 2026 gross margins will be 65.5% plus or minus 50 basis points. We are increasing our non-GAAP operating profit expectations to a range of $107 to $111 million, reflecting an operating margin of 15% at the midpoint, and highlighting our improved profitability compared to 2025's operating margin of 4%. We expect our non-GAAP net earnings per divided share to be in the range of $0.61 to $0.63. We continue to closely monitor supply chain dynamics, particularly regarding memory components, and have taken strategic actions in the end of 2025 and through the first half of 2026 to mitigate potential impact. Our software-defined infrastructure is continuously improving, typically with lower capital requirements for expansion than legacy competitors. We are also implementing server component upgrades in our fleet to efficiently expand our capacity. This structural efficiency underpins our expanding gross margins. Positioning us to stay ahead of global traffic trends while maintaining strict capital discipline. For 2026, we anticipate our infrastructure capital spend will be approximately 10% of revenue, compared to our previous guidance range of 10 to 12% of revenue, as we are at the tail end of our front-loaded 2026 capacity expansion. We will continue to have a rigorous planning process to ensure that our capital investments align with demand. As a result, we are raising our 2026 free cash flow guidance in the range of 50 to $60 million. To recap, we're seeing continued evidence that disciplined execution and growing platform adoption are translating into stronger financial performance. We believe our refined strategy to focus on the power of our platform is working, and we are evaluating ways to better align our financial disclosures to our success. Before we open the line for questions, we would like to thank you for your interest and your support in Fastly. Operator?",
+   "startSeconds": 634.06,
+   "endSeconds": 1348.13
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. As a reminder, to ask a question, please press star 11 on your telephone and wait for your name to be announced. To withdraw your question, please press star 11 again. We ask that you please limit yourselves to one question, one follow-up. One moment while we compile our Q&A roster. Our first question will come from the line of Jackson Adder with KeyBank Capital Markets. Your line is open. Please go ahead.",
+   "startSeconds": 1349.77,
+   "endSeconds": 1375.44
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Aidan Daniels",
+   "speakerRole": "Analyst \u2014 KeyBanc Capital Markets",
+   "text": "Hey, this is Aidan Daniels on for Jackson. Thanks for taking our questions. Last quarter, you talked about AI-driven traffic growing materially faster than human traffic. In this quarter, you landed a seven-figure deal to secure agentic traffic workloads. Can you maybe just walk us through just how agentic traffic shows up in their revenue for Fastly? You know, maybe using this deal as an example, are revenues solely showing up in security? But also in more traditional CDN revenues, you know, as a function of bytes delivered. And then just the follow-up on that is just maybe is this template, you know, is this deal maybe a template for additional deals you're seeing in the pipeline? Thanks, guys.",
+   "startSeconds": 1377.16,
+   "endSeconds": 1414.98
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Kip Compton",
+   "speakerRole": "CEO",
+   "text": "Yeah, thanks. Thanks for the question. I think there's a few ways that agentic traffic shows up in our revenue. Sometimes it's helping the agents and protecting their traffic, and that's what that deal that I mentioned in the prepared remarks was about. And that's certainly a source of revenue for us, and I would not be surprised if we saw further interest in that from other AI companies. Of course, you mentioned the security side. That's right now a broader set of concerns with our broader customer base around managing the agents and the bots that are coming to their sites, and that drives some volume in our CDN business, although I think people in the industry have noted that actual Amount of traffic related is relatively low, given that these are text-based things, but it also drives security revenue in AI bot detection, regular bot detection, and things like our new AI runtime controller and AI firewall that we launched during the quarter.",
+   "startSeconds": 1416.46,
+   "endSeconds": 1482.9
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. One moment for our next question. Our next question will come from the line of Pa Ram Singh with Oppenheimer & Co. Your line is open. Please go ahead.",
+   "startSeconds": 1491.34,
+   "endSeconds": 1503.29
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Pa Ram Singh",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "Yeah, hi. Thanks for taking my question. I want to kind of dive a little bit into your go-to-market strategy. Obviously, losing Scott is a big loss, but I want to think about how you want to address this in terms of bringing on an outside go-to-market leader or kind of looking internally. And also, how does your go-to-market change into the next year as more and more of the security portfolio begins to cross-sell into your customer base? Thank you.",
+   "startSeconds": 1504.3,
+   "endSeconds": 1533.0
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Kip Compton",
+   "speakerRole": "CEO",
+   "text": "Yeah, this is the top of mind for us today with the announcement of Scott's retirement. Scott's been, you know, obviously foundational to the reinvigoration of our go-to-market engine over the last few years and has helped us drive to now, I think, four quarters of 20% or greater growth. So we'll miss him. We're very happy, though, that he's going to be sticking around for a while in the next year and helping us. Very much with this transition. He and I will be leading a search for his successor. In terms of the search, you know, we will be looking at internal candidates. Scott has built a strong team, as well as external candidates to make sure that we find the best leader for the next phase of our go-to-market transformation. You mentioned how will things change. I mean, security cross-sell, you're right, will continue. And as you've seen, it's launching additional security products like AI Runtime Control and AI Firewall. Those will continue to provide us with additional cross-sell opportunities. We also have a lot of momentum with our existing security products. We had a triple-digit growth again this last quarter in bot and DDoS. You know, I think the thing that will change. Will be just the progress we make on the investments we've already talked about, so whether it's strategic partnerships or what our new CMO is doing on the marketing side or the international expansion of our go-to-market motion that we've talked about, Scott will continue to drive those, and those will be key priorities for his successor as well.",
+   "startSeconds": 1534.54,
+   "endSeconds": 1634.06
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Pa Ram Singh",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "Thank you so much. Follow the caller. Appreciate it.",
+   "startSeconds": 1635.3,
+   "endSeconds": 1637.64
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you, and one moment for our next question. Our next question will come from the line of Fatima Boolani with Citi. Your line is open. Please go ahead. Good afternoon.",
+   "startSeconds": 1638.88,
+   "endSeconds": 1650.97
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Fatima Boolani",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Thank you for taking my questions. My first question is for Kip. I was hoping you could opine on the PHP headlines, you know, that took over the news cycle a couple of weeks ago as it relates to server-side website vulnerabilities, you know. How is the platform positioned to monetize some of these newer threats on the web security stack landscape? And how broadly would you characterize pipeline and demand for the security portfolio in direct response to that? And then a follow-up for Reg. Just wondering if you can talk to some of the gating factors for the non-top 10 segment of the business. So that's been decelerating. So just hoping you can put some finer points on why the momentum is trending in the opposite direction and what you can do to rehabilitate that, especially in the context of Scott's transition. Thank you.",
+   "startSeconds": 1651.17,
+   "endSeconds": 1710.69
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Kip Compton",
+   "speakerRole": "CEO",
+   "text": "Yeah, you know, with respect to PHP to Shell, our hypothesis for a while has been that the emergence of AI bringing accelerated vulnerability discovery and exploitation would actually increase the value of security products, particularly like our next-gen WAF at the edge. That was our reaction earlier this year when Mythos came out, and we've seen that a number of times, and I think PHP to Sell is just the most recent example of that. Customers can use the NextGen WAF to virtually patch all of their components because we can detect that exploit and block it before it reaches their components. And that gives them time to remediate the different components in their estate. And that can take some time, especially if some of the things in their IT estate are older, patches may not be immediately available. So I don't know that I can point to specific demand. Specifically from the PHP to Shell exploit, but we do see it as an overall trend that reinforces the value of having sort of one control point, like our next gen WAF, for customers to deal with this accelerated threat environment. I'll let Rich take your second question.",
+   "startSeconds": 1712.5,
+   "endSeconds": 1791.08
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Rich Wong",
+   "speakerRole": "CFO",
+   "text": "Yeah, Fatima, thank you for that second question. So, you know, I think the go-to-market transformation that Scott's done with the organization has been phenomenal. I mean, for 2025 and 2026, we are really focused on the largest customers, you know, and focusing on where we succeed, which is where performance matters. You know, we basically have, you know, talked about the platform approach and cross-selling opportunities, and we've made a lot of progress on that. That said, the photo market transformation is still continuing. His focus right now has also been acquiring new customers. We've mentioned on the prior earnings calls that, you know, we have a new CMO with Joan, who started. Joan is very focused on Top of funnel and expansion value for all customers, and we've also talked about our international expansion, specifically in APAC and even the LATM regions, and so we're basically, you know, investing in that. These investments take, you know, come out at different points in time, and so I think that we should be seeing improvement on the non-top 10 to come.",
+   "startSeconds": 1791.44,
+   "endSeconds": 1849.5
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you, and one moment for our next question. Our next question comes from the line of Frank Louthan with Raymond James and Associates. Your line is open. Please go ahead.",
+   "startSeconds": 1851.66,
+   "endSeconds": 1863.1
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Frank Louthan",
+   "speakerRole": "Analyst \u2014 Raymond James",
+   "text": "Great. Thank you. For the new contract, the AI company, what kind of drove that business to you? And I assume there's no sort of GPU commitment, but is there any CapEx involved with that? And then I had a follow-up regarding some of the discussions around AI agents as a potential opportunity or threat, depending on where you are with subscription-based businesses and so forth. How do you play in that? Do you benefit that? Is it more on the delivery side or the security side of that play? Thanks.",
+   "startSeconds": 1864.29,
+   "endSeconds": 1893.61
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Kip Compton",
+   "speakerRole": "CEO",
+   "text": "Great question. On that AI deal, no, you're correct in your assumption that GPUs are not required and there's no specific additional capital investment required. You know, we've talked about in the past, and this is another example of our unified platform. So we have one network, one infrastructure that runs all of our services, and that gives us the flexibility to onboard new workloads like this one without additional specific investments. In terms of what drove them to work with us, I think it was a combination of the quality of some of the security products that we could offer with as often as the case with our exceptional performance where they really wanted to make sure that they had a high-performance solution. And we're excited to be working with them on that. On the threats to subscription models, it's an interesting phenomenon. I don't know that it's just to be clear. I don't think, Frank, you were suggesting this, but we don't see it as a threat to our subscription model, but we do see the consumer dynamics where agents can help people manage their subscriptions more effectively, and that could certainly affect those consumer business models. You know, for us, agentic traffic is agentic traffic, and we process that traffic, as I said earlier, relative modest impact on delivery revenue, more significant opportunities in security, and, you know, we help our customers govern that traffic, and it depends on their business strategy as far as how they want that traffic treated. All right. Great. Thank you very much.",
+   "startSeconds": 1894.93,
+   "endSeconds": 1996.2
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. And one moment for our next question. Our next question will come from the line of Peter Levine with Evercore. Your line is open. Please go ahead.",
+   "startSeconds": 1997.2,
+   "endSeconds": 2005.36
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Peter Marc Levine",
+   "speakerRole": "Analyst \u2014 Evercore",
+   "text": "Great. Thank you very much for taking my questions. NRR picked up higher. I think the highest we've seen for a while, since maybe 2022, just based on my model. But I guess how much of that impact or improvement reflects just broader base expansion across your customer base versus maybe a handful of larger customers just kind of increasing consumption? Can you maybe just break down kind of the acceleration, net retention this quarter, what drove it?",
+   "startSeconds": 2006.82,
+   "endSeconds": 2031.64
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Rich Wong",
+   "speakerRole": "CFO",
+   "text": "Yeah, Peter, thank you for the question. Yeah, so NRR we reported was 119%. That was our sixth consecutive quarter of increasing NRR. As you can imagine, of course, you know, very obviously the NRR expansion is both cross-sells and up-sells. You know, I think that for us, the addition of multiple products and new products over the past kind of 12 to like 18 months has really helped the cross-selling efforts on that front. And what, you know, the more we release, you know, we talked about the product suites and having six product suites out there, the more that we've released, you know, we've actually noticed a general correlation that as customers buy more products suites, the NRR tends to increase. And so what we're seeing here and what we're benefiting from is really a broader product portfolio. And, you know, as they adopt more and more, that kind of NRR tends to rise with our customer base. You know, we are seeing kind of, you know, broad base across, you know, I think your question was larger or smaller customers. You know, we do see strong, you know, NRR across both our, you know, top customers and our non-top customers as well. So it's pretty uniform across that group.",
+   "startSeconds": 2033.26,
+   "endSeconds": 2098.56
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Peter Marc Levine",
+   "speakerRole": "Analyst \u2014 Evercore",
+   "text": "I know I'm picking the right way to phrase the question is, you know, Scott's going to be on board. You're going to be going through this transition. You're looking for a new CRO, and you're not dying for 27. But maybe help us or investors, you know, how are you going to mitigate any kind of, you know, not risk, but there's always going to be disruption with the new CRO. We've seen it. Maybe it doesn't happen, but should we be prepared? For the 27 guide to maybe adjust for potential disruption to go to market, maybe that's going to impact numbers when you report next, when you give us the guide next quarter. Just help us understand how you're thinking about any possible disruption and how you're going to mitigate that. And when you do guide for 27, you know, should we be prepared now just to, I guess, just assuming that maybe that is baked into the numbers.",
+   "startSeconds": 2100.72,
+   "endSeconds": 2152.05
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Kip Compton",
+   "speakerRole": "CEO",
+   "text": "Yeah, I mean, I certainly understand the concern. I'll comment, and Rich may have some more detail. Our guide that we've offered today incorporates our view of the impact of that transition. We're very pleased with the transition plan that we've worked out with Scott, and we think it affords us. We have more than enough time to find a fantastic leader and, in fact, for Scott to continue to be involved in the business even as we're ramping that leader up. We're very pleased with the momentum that we've established with four quarters now in a row of 20 percent or greater revenue growth, and we're very happy with the strength of the leadership team that Scott has assembled as well as the investments that I mentioned earlier that are playing out now and we think will help in the future. I don't know that we can comment on our 27 guide until we have it to offer. If we develop concerns one way or the other about any aspect of the business, including its transition, obviously we'll incorporate that into our guide. But for now, the guidance that we've offered incorporates our view of the situation. I don't know, Rich. I don't know if we have anything more specific.",
+   "startSeconds": 2153.42,
+   "endSeconds": 2230.48
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Rich Wong",
+   "speakerRole": "CFO",
+   "text": "Nothing else to add. I've been through a number of transitions in prior career, and I would say that the best transitions are ones where, you know, there's a next level bench strength that has been formed and developed. I think that Scott's just done a fantastic job in building his next level bench strength. And it's not just Scott's org. I think that the rest of the leadership team has a good bench strength that kind of brings the continuity and the continuity that's needed in a regular business as public.",
+   "startSeconds": 2231.12,
+   "endSeconds": 2256.1
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Peter Marc Levine",
+   "speakerRole": "Analyst \u2014 Evercore",
+   "text": "Thank you.",
+   "startSeconds": 2258.15,
+   "endSeconds": 2258.85
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "And one moment for our next question. Our next question will come from the line of Rudy Kessinger with DA Davison. Your line is open. Please go ahead.",
+   "startSeconds": 2261.33,
+   "endSeconds": 2269.89
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Rudy Kessinger",
+   "speakerRole": "Analyst \u2014 DA Davidson & Co.",
+   "text": "Hey, guys. Thanks for taking my questions. I want to go back to the 15th question on the non-top 10. Just any further colors you can add there as to why the growth has really desailed so significantly the last couple quarters. You know, is it just weak overall traffic growth in that top 10, or is there anything else you can share that can help us kind of reconcile the 10-point decel in that growth the last two quarters?",
+   "startSeconds": 2271.35,
+   "endSeconds": 2297.11
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Rich Wong",
+   "speakerRole": "CFO",
+   "text": "Yeah, I think the only other thing I would add is that I think that we probably over-focused a little bit on the top 10, or even top 50, actually, because I think one of the areas that Scott's done a fantastic job on has been really focused on the customers where performance matters to them. And so as a result, we spent a lot of time on that. And it's really timing, right? I mentioned that these initiatives, different initiatives take different times, building a brand beyond top 50, making investments on kind of getting out there and doing executive selling beyond the top 50. That takes a little bit more time than it does with the top 50.",
+   "startSeconds": 2299.45,
+   "endSeconds": 2336.45
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Kip Compton",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think that's right. I mean, obviously, our engagement with those top customers has been incredibly effective, and that's something we were able to put in place early on. In Scott's tenure, and so we're seeing the results of that now. Engaging more tightly with those customers is something we could get in place fairly quickly. You think about transforming our marketing engine with bringing in a new marketing leader. Obviously, that's going to take time to show results. You think about international expansion with new leadership team and APJ and changes in Latin America as well, where both areas where we see significant opportunities going forward, that takes some time as well. And with partnerships. You know, we talked about the Comcast one on the call today, but we have a number of other partnerships in the pipeline, and those can have a huge impact on the business, but they take time to develop. So, I think it really is just these investments have different timescales, and we're, you know, we're pretty confident in the progress we're making in those investments, and we think that they will generate results over time.",
+   "startSeconds": 2337.28,
+   "endSeconds": 2403.98
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Rudy Kessinger",
+   "speakerRole": "Analyst \u2014 DA Davidson & Co.",
+   "text": "Yeah. Okay. Got it. And then, secondly, Thank you very much. Everybody's been asking GTA 6, Q4, you know, any kind of commentary you can provide, maybe just comparing it to the Fortnite download traffic you had Q4 last year, the World Cup, just in terms of how much it could potentially generate in Q4 you and just what all you have assumed in your guide at this point for it.",
+   "startSeconds": 2405.5,
+   "endSeconds": 2429.24
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Kip Compton",
+   "speakerRole": "CEO",
+   "text": "Yeah, I mean, GTA 6, a bunch of us are looking forward to it, but I'll turn it over to Rich to comment on how his team incorporated into the guide he offered.",
+   "startSeconds": 2430.31,
+   "endSeconds": 2439.75
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Rich Wong",
+   "speakerRole": "CFO",
+   "text": "Yeah, the way we are looking at it, basically, we work pretty closely with our infrastructure team, making sure that we have the capacity to support the customers we have here. We do model it out based on a number of assumptions. So the assumptions that really drive kind of what goes into our model is really around initial download size, kind of the number of subsequent patches, and the size of those patches, kind of our share of wallet with those customers and their share of wallet on the GTA 6 distribution. You know, you can tell that there's a lot of assumptions that go behind it. And, you know, we basically, you know, work very closely with our customers to really make that model and put it in. But as you can imagine, it is very episodic, and it could be highly variable. You know, I appreciate the question and the drill down here. You know, I think that's all I can really say on the GTA 6. Beyond GTA 6, I would say that other episodic areas that we think about and are factoring in, it's a little bit more known because it happens, you know, it's happened in the past, Which would be holiday shopping, NFL, and then midterm elections, of course. Yeah, I think the other part of your question was GTA relative to like Fortnite and others. You know, I would say that GTA from a download kind of assumption perspective, you know, it is bigger. And of course, the number of downloads is a lot bigger too. So it's, you know, definitely, you know, assumed to be bigger in our Q4 guide than Fortnite has been.",
+   "startSeconds": 2440.38,
+   "endSeconds": 2520.65
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. And as a reminder to ask a question, please press star 11 on your telephone. And our next question is going to come from the line of Jeff Van Rie with Craig Hallam Capital Group. Your line is open. Please go ahead.",
+   "startSeconds": 2524.5,
+   "endSeconds": 2538.46
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Daniel",
+   "speakerRole": "Analyst \u2014 Craig-Hallum Capital Group",
+   "text": "Hey, Kip, Rich, congrats on the quarter. This is Daniel on for Jeff. Maybe just in terms of the component upgrades you talked about in the network in terms of efficiency that you're thinking you can put through that way, I'm assuming what you're talking about there is that instead of replacing servers wholesale, you can sort of selectively replace individual components and save on CapEx. Is that something you've done before? Any thoughts on how meaningful that could be? Is that part of what already saved here in terms of the 2026 CAPEX guidance coming down? Just any further thoughts or elaboration on that would be great. Thanks.",
+   "startSeconds": 2540.03,
+   "endSeconds": 2572.95
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Kip Compton",
+   "speakerRole": "CEO",
+   "text": "Yeah, I'll comment, and then Rich can maybe comment on how it fits into the CapEx guide. Generally speaking, the capital that we spend on our network is to expand it. We generally do not. I have a significant capital of going to repair or upgrade existing servers. We're typically expanding it. There are cases, especially given the current supply chain issues around things like memory, where we are looking at component upgrades that enable us to get more out of memory that we already have. But in general, you should interpret the capex that we spend on our network as expanding our capacity. And now I'll also comment, though, that beyond The capital and growing the server and the network base, you know, we regularly improve our software. And we've seen, you know, some significant improvements in our efficiency for various services this year. As services scale up, our engineering team looks at how they can make them more efficient, and often that provides us with an advantage as well. But, Rich, maybe you can comment on the CapEx guide.",
+   "startSeconds": 2573.47,
+   "endSeconds": 2646.4
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Rich Wong",
+   "speakerRole": "CFO",
+   "text": "Yeah, you know, our CapEx guide for the full year is now at 10%. I think in prior, we had guided 10% to 12%. I would say that from a network perspective, you know, I think because we have one network that supports all of our products, we're just like a lot more efficient and we can use a lot of off-the-shelf, you know, hardware. That gives us a lot more flexibility. In terms of how we kind of want to build out our network. And so whether it's going to be components or whether it's going to be wholesale, you know, servers across the board, you know, we have flexibility in how we scale and grow. And that's actually, you know, playing out, you know, if you look at what we did for this past year, you know, almost 70% of our CapEx was in the first half. And we had chosen to do a combination of like regular wholesale purchases of servers, but we also chose to do some component upgrades that actually helps us a lot. And I think it's because, you know, we have a software configured kind of infrastructure, and it makes us more efficient than our peers.",
+   "startSeconds": 2646.4,
+   "endSeconds": 2701.56
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Daniel",
+   "speakerRole": "Analyst \u2014 Craig-Hallum Capital Group",
+   "text": "Yeah, and then just one follow-up in terms of AI traffic and this use case that was discussed in particular on this call with the seven-figure win. Just when we talk about that as agentic traffic, just how does that work? So this is primarily security, not delivery or compute, if I'm correct. That's what I got it from the call. If it's security, that primarily I take it as on sort of a software subscription basis. Is it priced based on volume of traffic? To what degree does sort of the volume of traffic Drive the pricing relative to this sort of just being a flat subscription for the solution. Thanks.",
+   "startSeconds": 2703.3,
+   "endSeconds": 2738.44
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Kip Compton",
+   "speakerRole": "CEO",
+   "text": "I mean, I don't want to comment on any specific deal. Broadly speaking, the majority of our security revenue is based on subscriptions, but those subscriptions do increase in price based based on the amount of volume of traffic that's covered by the subscription. So, um, That does provide us with growth of revenue with the volume of traffic, but I don't know, Rich, if you have further insight.",
+   "startSeconds": 2741.42,
+   "endSeconds": 2768.06
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Rich Wong",
+   "speakerRole": "CFO",
+   "text": "No, I think that's absolutely right. I mean, I think that it is, you know, pseudo-subscription based on consumption, how much, you know, how much RPS requests that we expect to kind of process for our customers.",
+   "startSeconds": 2768.34,
+   "endSeconds": 2779.76
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Daniel",
+   "speakerRole": "Analyst \u2014 Craig-Hallum Capital Group",
+   "text": "Makes sense. Thanks, guys. Congrats on the quarter.",
+   "startSeconds": 2781.9,
+   "endSeconds": 2783.76
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you, and one moment for our next question. Our next question comes from the line of Timothy Shubdub with Piper Sandler. Your line is open. Please go ahead.",
+   "startSeconds": 2785.14,
+   "endSeconds": 2794.73
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Timothy Shubdub",
+   "speakerRole": "Analyst \u2014 Piper Sandler",
+   "text": "Hey, guys. Thanks for taking the question. I know you guys aren't guiding up to 2027, but kind of given the transition here, how should we start thinking about kind of balancing investments with the go-to-market and increasing the product velocity with kind of profitability just kind of moving forward?",
+   "startSeconds": 2796.31,
+   "endSeconds": 2815.23
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Rich Wong",
+   "speakerRole": "CFO",
+   "text": "Yeah, I think that we had Investor Day in September. We laid out a framework up to 2029 where we're targeting. I think with Scott's announcement today, nothing really changes or deviates from what we've talked about. We do think that we're going to continue to make investments in the right areas around product, but also go to market, and we want to continue the expansion in APAC and LATM that we've talked about. So I don't think from my perspective, anything really changes. We're looking longer term towards that 2021 objectives and seeing how we get there. And so we're keeping kind of eye on the ball and continuing the same path that we're on.",
+   "startSeconds": 2817.57,
+   "endSeconds": 2857.39
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Timothy Shubdub",
+   "speakerRole": "Analyst \u2014 Piper Sandler",
+   "text": "Got it. And really, I appreciate kind of the history of the multi-product adoption here, some kind of big increases, especially with the four-plus products. Can you talk about what's kind of driving that, and what are some ways that you can keep pushing that higher? Thank you.",
+   "startSeconds": 2860.12,
+   "endSeconds": 2874.78
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Rich Wong",
+   "speakerRole": "CFO",
+   "text": "Yeah, I think that what's driving it, I would say it really starts with a real good product offering. I think that, you know\u2026 You know, from over the past kind of even 24 to 36 months, we've launched a number of products, you know, at parity or better than our peers. And so, you know, having that is, you know, very helpful in terms of existing customer base. But that alone doesn't do it, right? I think the investments we made on the go-to-market side, bringing in, you know, sellers who know how to sell security was really important, bringing in people who know how to do the platform approach and changing the way our commissions plan. So I would say that both a combination of having a broader product portfolio combined with a real go-to-market motion that's adjusted for a platform approach is what's really driving it. I think that as I look forward, we've talked and announced some AI products as well, and I just think that we're on that trajectory where as we launch more products and as we get deeper with our customers and as we add more value, that opportunity just gets bigger and bigger for us.",
+   "startSeconds": 2876.84,
+   "endSeconds": 2937.99
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. I would now like to hand the conference back over to Kip Compton for closing remarks.",
+   "startSeconds": 2941.12,
+   "endSeconds": 2945.96
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Kip Compton",
+   "speakerRole": "CEO",
+   "text": "Thank you. I want to thank our Fastly employees for all of their contributions, our customers for their trust and partnership, and our investors for their continued support and interest. Thank you, and have a great day.",
+   "startSeconds": 2947.72,
+   "endSeconds": 2959.38
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "This concludes today's conference call. Thank you for participating. You may now just connect, everyone. Have a great day.",
+   "startSeconds": 2960.12,
+   "endSeconds": 2965.38
+  }
+ ],
+ "corrections": []
+}

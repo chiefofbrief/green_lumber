@@ -1,0 +1,1001 @@
+{
+ "eventId": "2b56b655-6562-4e99-a595-92b162d3089b",
+ "ticker": "TT",
+ "eventTitle": "Trane Technologies Q3 2026 Earnings Call",
+ "callDate": "2026-10-29T14:00:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 123,
+ "totalTurnCount": 123,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 12,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Good morning. Welcome to the Trane Technologies Q3 2026 Earnings Conference Call. My name is Warren, and I will be your operator for the call. The call will begin in a few moments with the speaker remarks and the Q&A session. At this time, all participants are in a listen-only mode. If you would like to ask a question, please press star 1 to raise your hand. To withdraw your question, press star 1 again. Please limit yourself to one question and one follow-up. I will now turn the call over to Pat Uotila, Director of Investor Relations. Please go ahead.",
+   "startSeconds": 1.62,
+   "endSeconds": 39.52
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Pat Uotila",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thanks, Operator. Good morning, and thank you for joining us for Trane Technologies' third quarter 2026 Earnings Conference call. Our webcast and slide presentation are available at traintechnologies.com, where a replay will also be archived. Today's discussion includes forward-looking statements. Key risk factors are detailed in our SEC filings. We also use non-GAAP measures. Explanations and reconciliations are in our press release and presentation appendix. Joining me on today's call are Dave Regnery, Chair and CEO, Chris Kuehn, Executive Vice President and CFO, and joining us for Q&A is Donny Simmons, Executive Vice President and Chief Operating Officer. With that, I'll turn the call over to Dave. Dave?",
+   "startSeconds": 39.52,
+   "endSeconds": 88.2
+  },
+  {
+   "speakerIndex": 17,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Thanks, Pat, and good morning, everyone. Please turn to slide number three. Our focus strategy is aligned to powerful megatrends and continues to propel strong performance. Today, global energy systems are stretched, and buildings still waste about 30% of the energy they pay for. If we want a sustainable and resilient energy future, efficiency isn't optional. It's imperative. Customers choose trained technologies because we solved this problem at scale. Our smart systems, advanced controls, and deep service expertise allow buildings and industry to optimize their energy footprint in real time. This enables our customers to boost performance, reduce cost, and reduce emissions, and help create more resilient energy systems. When you combine this strong customer demand with our leading innovation and talented team, we are well positioned to deliver differentiated long-term value for our shareholders. Please turn to slide number four. Q3 was another strong quarter. Enterprise organic bookings grew 20%, fueled by robust growth across all segments. Our commercial HVAC businesses delivered outstanding performance, with global applied bookings up over 40%, driving our backlog to $12.5 billion. Organic revenue grew 16%, led by the Americas, and with growth across all segments. Our service business, which represents about one-third of enterprise revenue, continues to be a resilient growth driver with low teens compound annual growth rate since 2020. All in, we delivered adjusted EPS growth of 25%. This includes a tax benefit of about $0.10 due to timing. Excluding this tax benefit, our underlying adjusted EPS growth is up 23%. We also delivered exceptional free cash flow, reaching $2.8 billion year-to-date, and now expect to deliver free cash flow greater than 100% of net earnings for the full year. Given our robust backlog, strong pipeline, and proven execution, we are raising our full-year revenue guidance and reaffirming our EPS guidance. Please turn to slide number five. Our third quarter results were driven by standout performance in the America segment. Commercial HVAC delivered exceptional bookings up low double digits and strong organic revenues up low 20s. As expected, Applied Solutions revenues ramped significantly, with growth exceeding 60%. Services in the Americas continues to be a key growth engine, up 10%. The residential business exceeded our expectations, with both bookings and organic revenues up approximately 20%. Our transport business also gained momentum, with bookings up in the high 30s and revenues up high single digits. In EMEA, our performance was solid and in line with our expectations. Excluding the Middle East, segment bookings were up over 50% and revenues grew high single digits. Our team in Asia Pacific delivered strong results outside of China, with bookings in the rest of Asia up 70% and revenues up in the high teens. China now represents one-third of our Asia Pacific segment. Now, I'd like to turn the call over to Chris. Chris?",
+   "startSeconds": 89.06,
+   "endSeconds": 302.02
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Christopher J. Kuehn",
+   "speakerRole": "CFO",
+   "text": "Thanks, Dave. Please turn to slide number six. As Dave highlighted, enterprise organic revenue grew a strong 16%, supported by robust equipment and services growth. Adjusted EPS increased 25%, underscoring the power of our business operating system. We are capitalizing on unprecedented demand, which has created near-term supply chain and inflationary pressures that we are actively mitigating. A prime example is our recent acquisition of CanCoil, one of our key suppliers, which strengthens our supply chain and bolsters our heat transfer expertise. Leverage in Q3 improved versus Q2, and we are confident we will see further leverage improvement in the fourth quarter, driven by both higher price and productivity. Please turn to slide number seven. Our third quarter performance reflects solid execution in a dynamic environment and strategic reinvestment for future growth. Operating income margins in the Americas expanded by 50 basis points on strong volume growth that helped offset inflationary and supply chain headwinds. In EMEA, we delivered solid performance in Europe, with segment margins impacted by the continued conflict in the Middle East. Excluding the Middle East, our commercial HVAC business leveraged above 25%. Asia-Pacific margins were impacted by challenging markets in China, balanced by notable strength in the rest of Asia. With that, I'll turn the call back over to Dave. Dave? Dave?",
+   "startSeconds": 302.72,
+   "endSeconds": 397.1
+  },
+  {
+   "speakerIndex": 17,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Thanks, Chris. Please turn to slide number eight. Commercial HVAC Americas continues to set the pace with another quarter of exceptional bookings and backlog. Data centers continue to be a powerful driver, and our core markets also remain strong. Year-to-date, we delivered growth in 11 of our 14 verticals. As a result, we are raising our full-year commercial HVAC organic revenue outlook. In residential, we are also raising our full-year outlook, reflecting our strong year-to-date performance. Transport markets continue to show improvement, and we expect strong revenue growth in the fourth quarter, leading into a 2027 recovery. In EMEA, we continue to expect flattish organic revenue growth for the full year, with commercial HVAC offsetting headwinds in the Middle East and transport. In Asia, we expect strong demand in the rest of Asia to offset challenges in China. With that, I will turn the call back to Chris. Chris?",
+   "startSeconds": 397.24,
+   "endSeconds": 457.44
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Christopher J. Kuehn",
+   "speakerRole": "CFO",
+   "text": "Thanks, Dave. Please turn to slide nine. For the full year, we are increasing our organic revenue growth outlook to approximately 11% and reaffirming our adjusted EPS guidance range of $15.20 to $15.30. For the fourth quarter, we expect organic revenue growth in the mid-teens with adjusted EPS of approximately $3.40 to $3.50. This includes a 10-cent headwind from a higher fourth-quarter tax rate, which neutralizes the third-quarter benefit and keeps our full-year effective tax rate forecast unchanged at 19%. Looking at the balance of the year, we are updating our full-year price realization expectation from 1.5 points to approximately 1 point, primarily reflecting timing and mix across our shorter-cycle businesses. We expect price to accelerate in the fourth quarter to approximately 1.5 points at the enterprise and close to 2 points in the Americas segment. We now expect organic leverage to land in the low 20s, an adjustment from our prior expectation at 25% plus, primarily due to the updated price expectation and near-term supply chain and inflationary headwinds, all of which we are actively managing. Please turn to slide number 10. We remain committed to our balanced capital allocation strategy, which is focused on deploying excess cash to maximize shareholder returns. First, we strengthen our core business through relentless and strategic reinvestment. Second, we maintain a strong balance sheet to ensure optionality as markets evolve. Third, we are on track to deploy 100% of excess cash over time. Our disciplined approach includes pursuing strategic M&A to enhance long-term returns and executing share repurchases when our stock trades below its calculated intrinsic value. Please turn to slide number 11. We now expect to deploy more than $3.4 billion in 2026, Exceeding the high end of our prior range. A key pillar of this strategy is our commitment to shareholder returns. Earlier this year, we increased our dividend by 12%. We also repurchased approximately $1.4 billion of shares year-to-date, with significant share repurchase authorization remaining. Our M&A pipeline is active. During the third quarter, we committed to three strategic acquisitions, including CanCoil, which we expect to close in late 2026 or early 2027. We now expect CapEx of approximately 2% of revenue in 2026, which will further bolster our strong free cash flow and balance sheet position. And with that, I'll turn the call back over to Dave. Dave?",
+   "startSeconds": 458.32,
+   "endSeconds": 622.02
+  },
+  {
+   "speakerIndex": 17,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Thanks, Chris. Please turn to slide number 13. In America's transport, we are seeing positive signs after a multi-year downturn. Preliminary discussions with customers have been encouraging, and we believe that markets will continue to improve into 2027 and enter a multi-year upcycle. Please turn to slide number 14. While we'll provide formal 2027 guidance on our fourth quarter call, I'll share an early view based on current insights. Globally, commercial HVAC remains very strong, led by our innovation and direct sales force. With backlog up more than 70% from the prior year, we are well positioned for strong growth in 2027. For residential, we will be exiting 2026 with normalized channel inventories and stronger momentum than the year before. We will be monitoring the interest rate environment and other economic indicators as we move into 2027. In Thermal King, Americas, as discussed, we expect market conditions to strengthen through 2027. Services representing one-third of our business remains a resilient growth engine, powered by our expanding applied installed-based and digital energy management solutions. Underpinning all of this, our business operating system continues to drive productivity while navigating inflation and supply chain dynamics. In short, we are well positioned for strong performance in 2027 and beyond. Please turn to slide number 15. In closing, our strategy is aligned to powerful megatrends that are intensifying the need for our sustainable solutions and services. Customers choose trained technologies for our leading innovation, strong execution, and the expertise of our team around the world. With our clear strategy, elevated backlog, and booking strength across all segments, we are confident in raising our full-year revenue guide and well-positioned to deliver differentiated shareholder value. And now, we'd be happy to take your questions. Operator?",
+   "startSeconds": 622.02,
+   "endSeconds": 749.26
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "We will now begin the question and answer session. Please limit yourself to one question and one follow-up. If you would like to ask a question, please press star 1 to raise your hand. To withdraw your question, press star 1 again. We ask that you pick up your handset when asking a question to allow for optimum sound quality. If you are muted locally, please remember to unmute your device. Please stand by while we compile the Q&A roster. Your first question comes from the line of Andy Kaplowitz with Citi. Your line is open. Please go ahead.",
+   "startSeconds": 750.4,
+   "endSeconds": 786.74
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Andy Kaplowitz",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Hey, good morning, everyone.",
+   "startSeconds": 788.7,
+   "endSeconds": 789.42
+  },
+  {
+   "speakerIndex": 17,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Hey, Andy, how are you?",
+   "startSeconds": 790.46,
+   "endSeconds": 791.48
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Andy Kaplowitz",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Good, how are you? So, David, Chris, like, maybe just a little more color on what you're seeing in terms of the competitive environment in America's commercial HVAC. Obviously, your orders in the Americas were still good in mid-teens, but it did de-seller from Q2, and I'm sure you're going to tell me, The data center orders are lumpy, but maybe you can elaborate on what you're seeing in terms of the visibility toward continued strong water growth in America's commercial HVAC.",
+   "startSeconds": 792.86,
+   "endSeconds": 817.16
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Yeah, Andy, it's a fair question. And yeah, look, they are lumpy. I think you know that. But look, I think that the pipeline of activity that we're seeing is still very, very robust. And that's very encouraging to me. So, you know, I know I've read some of the pre-reports, and I know that there's some conversation about orders are slowing. Let me tell you something. We're not concerned about orders slowing. And in fact, the pipeline continues to grow. And we're seeing that not only in the Americas, but we're really seeing that around the globe. When you and I were together a few weeks ago, we talked about Europe, and I told you that we're seeing a strong pipeline there. I'm happy to say that some of that pipeline converted to orders. It actually even had more upside than I thought there with orders, where if you exclude the Middle East, they were up over 50%. And we had very strong orders in the rest of Asia. So, orders are, you know, those, to me, the order rate was a positive, and the pipeline remains very, very robust. And just to reiterate, yeah, the data center orders will be more lumpy, and they're larger than what we would see in our core verticals.",
+   "startSeconds": 817.98,
+   "endSeconds": 895.94
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Andy Kaplowitz",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Thanks for that, Dave. And then, Chris, I know you lowered your incremental margin guide for the year a bit, but your America's incremental margin was just south of your 25% long-term target. So maybe you could give us more color in terms of the price-cost dynamic that you're seeing. Have you been more aggressive with pricing in your residential business, and how are you thinking about your ability to get back to that 25% normalized incremental in 2017?",
+   "startSeconds": 898.31,
+   "endSeconds": 922.05
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Christopher J. Kuehn",
+   "speakerRole": "CFO",
+   "text": "Andy, no change to our long-term framework here, 25% or greater. There are some impacts this year in terms of navigating through a little bit lower price than we expected. And let me spend a moment on that. You know, look, comps matter in the third quarter. We delivered over three points of price last year at the enterprise, and actually the Americas delivered over four points of price. In our residential business, we're still experiencing some of the impacts of the transition to the 454B product. Just a reminder, we account for that price, actually, in volume. That normalizes next year, but that's part of the story here for 2026. And, you know, pricing did come in a little bit lighter in the third quarter than we expected. And it's really due to timing and mix in our short cycle businesses. I'll give you an example or two. Residential had a very strong quarter, up 20% in terms of revenues in the third quarter. And when you think about incentives in the IWD channel, as you have higher volumes, there's more incentives there. So we wound up not expecting as much growth in the third quarter residential that we delivered, but the incrementals on the incentives wound up just being a little bit of a headwind on price. On the mixed side, our Transport Americas business delivered 10% revenue growth in the quarter, and we saw the mix to the larger fleet customers, which with the larger volumes that they buy from, they get a little bit better pricing for that. The good news is that's typically the start of the uptick of the cycle, where the larger fleets start buying earlier. So again, on the way we account for it, on price, a little bit lower than we expected. But I'll tell you, going into the fourth quarter, we're expecting price to be stronger than the third quarter. Think of that around one and a half points at the enterprise, closer to two points at the America segment. And we're putting all of our plans in for next year as well.",
+   "startSeconds": 923.91,
+   "endSeconds": 1034.37
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "And our incremental leverage in the fourth quarter, we're projecting to be north of our target range.",
+   "startSeconds": 1034.91,
+   "endSeconds": 1042.25
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Andy Kaplowitz",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Appreciate the call, guys.",
+   "startSeconds": 1044.71,
+   "endSeconds": 1045.67
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "All right. Take care, Andy. Talk to you soon.",
+   "startSeconds": 1046.73,
+   "endSeconds": 1048.29
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Scott Davis with Mellius Research. Your line is open. Please go ahead.",
+   "startSeconds": 1049.53,
+   "endSeconds": 1055.63
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Scott Davis",
+   "speakerRole": "Analyst \u2014 Melius Research",
+   "text": "Hey, good morning, guys. Can you hear me okay?",
+   "startSeconds": 1057.17,
+   "endSeconds": 1059.27
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Hey, Scott. How are you?",
+   "startSeconds": 1060.17,
+   "endSeconds": 1061.31
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Scott Davis",
+   "speakerRole": "Analyst \u2014 Melius Research",
+   "text": "I'm good. I'm glad you can hear me. On the last call, I seemingly was on mute, I guess. But anyways, I'm kind of confused. Are supply chains getting worse or better? They almost feel like they're getting worse. Is that just maybe just how we're seeing it? But what are the remaining bottlenecks and kind of how are you guys seeing it?",
+   "startSeconds": 1063.21,
+   "endSeconds": 1085.33
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Yeah, I'll start with, yeah, we did see supply chain headwinds build as we moved through the quarter. However, I will tell you that our team's done a great job of managing through this. Some of this was caused by what I would call like ordinary supply and demand constraints. As we ramp up demand on our suppliers, specifically around like fans, coils, heat exchanges, we're putting a lot of demand on our supply partners. And obviously, they're trying to expand their capacity. We're working with them, helping them become great lean operators, but it is putting stress on them. I think that's going to continue through the, I know that will continue in the fourth quarter. We'll see that get better as we work through the first half of 2027. Also in the quarter, though, we had to navigate some sudden regulatory changes in early August, and I'm not sure if you're aware of this, but more than 40 companies were added to what they call the UFLPA list. So this is a list that blocks goods tied to where there's perceived forced labor from entering the U.S., and unfortunately, in our case, one of our lower-tier suppliers, so think of this as like a Tier 4 to us, maybe even a Tier 5, they make capacitors, and they sell to some of our motor suppliers as well as some of our drive suppliers, and what that did was it caused them to have to pivot and find another source. Well, they did that in the quarter. Unfortunately, it caused us to have a couple weeks where we didn't have supply, and these both drives and motors are components that we are just in time for in our manufacturing location. So we had like three or four of our plants where we were running product down the line, and we didn't have all the components. Then when the components came in, we had to put those products back on the line, and that caused a relatively large disruption as well as a large cost for rework. The good news there is that's behind us. At least 80% of it was behind us at the end of the third quarter. As we speak today, it's 100% behind us. That rework has all been done now. Unfortunately, it was an unforeseen item that hit us, and our team reacted quickly. You know, part of our operating system is, believe it or not, to run a line without all the components, and how do you do that? So we acted quickly and implemented that. It just was a cost for us in the quarter, and it's behind us now, but look, those things can happen from time to time. It's really how agile you are to be able to adapt to those, and I would tell you with our operating systems, we're pretty agile, and I'm proud of what our team was able to accomplish with some pretty stiff headwinds in front of us.",
+   "startSeconds": 1086.09,
+   "endSeconds": 1253.51
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Scott Davis",
+   "speakerRole": "Analyst \u2014 Melius Research",
+   "text": "So, Dave, just a natural follow-on. I mean, you announced this CanCoil deal. Are we going to see other types of transactions like this where you guys really just need to be able to control more around your supply chain and just take that risk off the table, assuming there could be a pretty long upcycle in front of us? Is this the type of mitigation that we should expect more to deal with this?",
+   "startSeconds": 1254.79,
+   "endSeconds": 1279.21
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Yeah, look, Kencall is a great company, okay? They've been a supply partner of ours for years. Think of them as manufacturers of, you know, coils and heat transfer products. They have a lot of expertise there. It's going to be a nice bolt-on for our company. So we're going to continue to, if opportunities like this continue to present themselves, we'll be looking at them. And obviously, as a major HVACR player, we're going to get to see lots of opportunities. But this one in particular, it certainly helps us with our supply chain resiliency. And that's obviously one of the reasons why we jumped at it. And also, the expertise, though, that they're bringing to us is also going to help us in other areas. I don't know, Donny, if you want to add anything.",
+   "startSeconds": 1280.01,
+   "endSeconds": 1323.13
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Mr. Donald E. Simmons",
+   "speakerRole": "COO",
+   "text": "Yeah, I'll just add there, you know, a really great partner of ours. We represented roughly 40% of the volume, so we're already a major player for them. So us bringing that in-house is a big benefit. Think of these as very large coils that go into large air handlers and large air-cooled chillers. So this really does help solve one of our core component issues from a supply chain perspective.",
+   "startSeconds": 1323.13,
+   "endSeconds": 1345.97
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Scott Davis",
+   "speakerRole": "Analyst \u2014 Melius Research",
+   "text": "Okay. Thanks, Donny. Best of luck, Dave and Chris. See you guys.",
+   "startSeconds": 1346.95,
+   "endSeconds": 1349.91
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Thanks, Scott. Talk to you soon.",
+   "startSeconds": 1350.69,
+   "endSeconds": 1351.87
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Julian Mitchell with J.P. Morgan. Your line is open. Please go ahead.",
+   "startSeconds": 1353.13,
+   "endSeconds": 1358.91
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Julian Mitchell",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Hi, good morning. Hey, good to hear you again. Thank you very much, Dave. Good to connect. Maybe just a first question, please, around organic operating leverage. So I think, as you said, that steps up above the sort of placeholder in the fourth quarter. So maybe it's close to sort of 30% after low 20s in Q3. Just trying to understand the drivers of that and how sustainable that rate is as we look into early next year. I realize the comp was very easy from the resi headwinds in Q4 last year. Is that what's helping it or a one-time catch-up on the component shortage reversing? Just trying to understand sort of how you're thinking about that organic operating leverage driving Q4 and then beyond.",
+   "startSeconds": 1360.65,
+   "endSeconds": 1419.23
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Christopher J. Kuehn",
+   "speakerRole": "CFO",
+   "text": "Yeah, Julian, it's Chris. So, the way you described it, exactly right. The comps are easier in the fourth quarter. When we think about the third quarter, leverage last year was actually over 50%. So a tough comp in the third quarter, but it sequentially gets better in the fourth quarter, a little bit easier comps on price. We've announced a number of price increases this year, and that continues to stick. Dave described some of the challenges around supply chain in the third quarter that are behind us now, so that is not carrying over into the fourth quarter. And I think at this point, we're looking forward to ending the year on a strong momentum in terms of leverage, and we're putting the plans in for next year to return to the 25%-plus algorithm. That's our long-term algorithm for a very long period of time.",
+   "startSeconds": 1420.63,
+   "endSeconds": 1467.49
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Yeah, the only point I would add to, Julian, is remember in EMEA, okay, if you take our commercial HVAC business, you look at that at the segment level and then remove the Middle East, it leveraged that over 25%. So it's really kind of isolated as to where we're seeing the issues, the supply chain here, for sure. Inflation's been a little bit higher than we thought. The Middle East is going to, next year, obviously, that's going to be, hopefully, that gets resolved, but obviously, it's going to be easier comps there. But we're confident in our long-term framework, and that's the important part I want all investors to take away. Our long-term framework continues to be the 25% plus, and we're going to continue to invest heavily in our business so we can maintain the future growth that we believe is all possible for trained technologies.",
+   "startSeconds": 1468.69,
+   "endSeconds": 1520.45
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Julian Mitchell",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "So that's helpful. And maybe just one follow up, Dave, in a way to where you left off on reinvestment. Just wondered, you know, as you look across the business, particularly some of the larger pieces like applied commercial HVAC, on the smaller side, residential, do you see anything changing in terms of competitive dynamics? You know, I think residential, a lot of companies are struggling to get price. And then on the applied side, we receive a lot of questions about a lot of supply coming on from different manufacturers. And could that affect pricing? Any thoughts on that, please?",
+   "startSeconds": 1520.45,
+   "endSeconds": 1561.21
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Yeah, I mean, on pricing side, look, you have been saying this for a long time. As you become an innovative company, right, it helps with pricing. So we're going to continue to invest in our innovation. We're going to continue to invest in what the future is going to be for thermal management systems. And whether that's in a data center or that's in our core market, that's fundamental to who we are. So we're never going to back off of those high investment levels because we know we could always sell innovation to our customers. We could always sell total cost of ownership. We could always sell efficiency. So that's our strategy. It's been working quite well for the last five or six years, and it's going to work well into the future as well.",
+   "startSeconds": 1561.81,
+   "endSeconds": 1607.41
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Christopher J. Kuehn",
+   "speakerRole": "CFO",
+   "text": "And, Julian, to be clear, residential delivered positive price in the third quarter, sequential improvement from the second quarter. It remained a little bit lower than we thought based on the fact that we had much stronger volume growth and that IDBD channeling incentives I previously mentioned. But the business has announced, you know, two price increases this year, early April effective date, early July effective date. They continue to take all the cost inputs and leveraging our business operating system to drive not only negotiations with suppliers, to ultimately productivity, and then to the extent there's still inflation, we'll look at pricing, but just leveraging the business operating system here for that business as well. But again, sequential improvement in price, and we'd expect that to continue to be better in the fourth quarter than in the third quarter. Great.",
+   "startSeconds": 1607.41,
+   "endSeconds": 1657.11
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Thank you. Thanks, Julian. Good to hear your voice again.",
+   "startSeconds": 1657.31,
+   "endSeconds": 1660.49
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Amit Mehrotra with UBS. Your line is open. Please go ahead.",
+   "startSeconds": 1661.67,
+   "endSeconds": 1667.79
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Amit Mehrotra",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Thanks a lot. Morning, everybody. Maybe this one's for Chris. Just a quick one on Stellar. I know you have $500 million going to a billion run rate in 28, currently sort of neutral to EPS. What is the normalized margin opportunity? That's obviously a big ramp in revenue. What's sort of the normalized And when can that sort of become more meaningfully accretive?",
+   "startSeconds": 1670.03,
+   "endSeconds": 1693.93
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Christopher J. Kuehn",
+   "speakerRole": "CFO",
+   "text": "Yeah, no change to the outlook for Stellar for 2026 and around $500 million of revenue and really neutral on the earnings line. We described a few months ago in our last call around the investments we saw in the business to scale with volume. One of our large investments is not only the factory in Florida, but also the new factory that's in the process right now of commissioning in Texas. So continue to execute on those investments here in the quarter. And we've described it, Amit, as in a couple of years now, a couple of years time, mid-teens EBITDA opportunity. So, you know, we'll see as we put our plans together for 2027, but backlog remains very strong. The fundamental theme of modular designs and the need for modular chiller plants on job sites remains very, very strong. And we're putting the investments in place to be ready for a couple years right now to make it a billion-dollar revenue business with mid-teams EBITDA.",
+   "startSeconds": 1695.13,
+   "endSeconds": 1755.79
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "And the pipeline remains very strong, the activity we're seeing there within the Stellar business. And just so everyone's clear, Stellar today is predominantly, almost 100% data centers. We believe that that will continue to be an opportunity, but we believe this will move to our core verticals as well. We just want to make sure we're ready. That's why we're spending a lot of money deploying our operating system so we can flex more as our customers need.",
+   "startSeconds": 1755.79,
+   "endSeconds": 1782.03
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Amit Mehrotra",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "That's great. Thanks. Yes, and just as a quick follow-up, Dave, I know you talked about the lumpiness of orders, but the decline, at least sequentially in orders in the Americas, was double digits. Book to bill is still above one, but it was down a lot, and you talked about interest rates. Is it really just lumpiness? Is that what explains it, or are there sort of some non-data verticals that are a little bit also longer cycle that are starting to feel a little bit of this pause from an interest rate perspective?",
+   "startSeconds": 1783.88,
+   "endSeconds": 1814.18
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Well, I would say it's lumpiness. I mean, look, if you look at mega projects, and I know I'm the one who probably doesn't like looking at mega projects, but that list continues to grow. I mean, we were in the second quarter, we were talking about tracking 1,400 projects. We're tracking 1,700 projects now. Some of those have greater opportunities than others. A lot of those are over 90% of those are data centers, but there's also some nice high techs in there as well. So, look, it's going to be lumpy, okay? These orders are quite large, and I am not concerned about order rates. In fact, our backlog now at $12.5 billion, look, we're executing well on the front end of our business, pipeline strong. We'll continue to have a bit of lumpiness, but we also continue to see strong order growth.",
+   "startSeconds": 1815.02,
+   "endSeconds": 1861.74
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Amit Mehrotra",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Okay, that's encouraging. Thank you very much. Appreciate it.",
+   "startSeconds": 1863.26,
+   "endSeconds": 1866.06
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Sure. Thanks, Matt.",
+   "startSeconds": 1866.74,
+   "endSeconds": 1867.64
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Steve Tusa with Wells Fargo. Your line is open. Please go ahead.",
+   "startSeconds": 1868.76,
+   "endSeconds": 1874.7
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Steve Tusa",
+   "speakerRole": "Analyst \u2014 Wells Fargo",
+   "text": "Hey, good morning.",
+   "startSeconds": 1875.82,
+   "endSeconds": 1876.26
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Hey, Steve. Another voice. So glad to hear you again. I saw you on TV the other day. You look great.",
+   "startSeconds": 1877.36,
+   "endSeconds": 1882.3
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Steve Tusa",
+   "speakerRole": "Analyst \u2014 Wells Fargo",
+   "text": "Yep, yep. Not feeling so good this morning, but, you know, it's what it is. And thanks. Happy to be back, for sure. Um, just on, uh, on the backlog, um, you guys give kind of a figure of, of, you know, what's booked for forward years. I think it was 6 billion last quarter. Um, what's that number roughly around, uh, now?",
+   "startSeconds": 1883.42,
+   "endSeconds": 1904.08
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Christopher J. Kuehn",
+   "speakerRole": "CFO",
+   "text": "Yeah, it's over $8 billion of the 12 and a half billion dollars of backlog in September would be for 2027 and beyond Steve. So that continues to grow.",
+   "startSeconds": 1905.62,
+   "endSeconds": 1914.7
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Steve Tusa",
+   "speakerRole": "Analyst \u2014 Wells Fargo",
+   "text": "Okay. And then if you guys actually reported kind of price mix, if you will, in resi, I think there's a bit of confusion out there just the way you guys report. What would price mix have been in the quarter? And then what are you guys actually expecting for price cost this year? However, is the right way to look at that? I mean, are you guys like underwater, neutral-ish, a little bit positive? I assume you're below kind of the 20 to 30 BIP algo.",
+   "startSeconds": 1915.58,
+   "endSeconds": 1943.7
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Christopher J. Kuehn",
+   "speakerRole": "CFO",
+   "text": "Yeah, I'll start with your second question. We've described price versus inflation this year as being a headwind. It was in the third quarter. We're anticipating that for the fourth quarter in the full year, and that is baked into our guide. We continue to remain nimble here as we think about offsets to inflation, and one of the levers there as we leverage our business operating system will be price, so we're actively managing that. But I do expect it to be a continued headwind through the balance of this year. On residential, when we launched the 454B product last year, think of that as the pricing on that was in the high single-digit range. And we've accounted for all of that in volume. And that carryover into 2026 is also reported in volume for us this year. If I look at on a year-over-year basis, we have positive price on those products. So, again, we're accounting for 454B initially in volume. On a year-over-year price, it's positive, and that'll all normalize as we go into next year.",
+   "startSeconds": 1946.38,
+   "endSeconds": 2005.6
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Steve Tusa",
+   "speakerRole": "Analyst \u2014 Wells Fargo",
+   "text": "Sorry, one more quick one. There's a lot of hysteria out there about these hybrid ductless products. You guys, I think, have a pretty nice hedge through your Mitsubishi train JV. Am I correct about that?",
+   "startSeconds": 2006.72,
+   "endSeconds": 2021.0
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Mr. Donald E. Simmons",
+   "speakerRole": "COO",
+   "text": "Yeah. Hey, Steve, this is Donny. And yeah, we do have a partnership there with Mitsubishi that helps us with the hybrid systems. I think a lot of the discussion you're hearing is also around a side discharge outdoor unit. We also have that in our own portfolio as well. The trend in the marketplace is that part of the portfolio is growing, and we would expect that to continue to grow.",
+   "startSeconds": 2022.14,
+   "endSeconds": 2044.68
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "But with 20% growth, a lot's growing in residues.",
+   "startSeconds": 2045.0,
+   "endSeconds": 2048.12
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Steve Tusa",
+   "speakerRole": "Analyst \u2014 Wells Fargo",
+   "text": "Yep. All right. Great. Thanks a lot, guys.",
+   "startSeconds": 2049.02,
+   "endSeconds": 2050.62
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Thank you.",
+   "startSeconds": 2051.34,
+   "endSeconds": 2052.38
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Toby Okwara with Morgan Stanley. Your line is open. Please go ahead.",
+   "startSeconds": 2053.3,
+   "endSeconds": 2059.62
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Toby Okwara",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Hi, thank you for the question. I wanted to follow up on some of the service commentary. I mean, it looked like the comp was getting easier quarter over quarter, but the organic still stepped down. Is there anything to call out there? Is it just some timing differences, or how should we think about it?",
+   "startSeconds": 2061.38,
+   "endSeconds": 2078.94
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Look, our service business is strong. I mean, if you took the Middle East out of our number, our service business on a global basis was over 10% again. And if you go back, I think we're back to 2020, I was quoting numbers where, you know, our compound annual growth rate is in that, you know, low teams rate. So this is a very strong, very dependable engine that we have in our company. And it represents approximately a third of our revenues. And I would tell you that it doesn't happen by accident. We invest heavily in our service business, whether that be on the training side or that be the tools that we provide our service techs, so they're the best possible in front of our customers. Remember, all of our service technicians are company employees, company trained, and they do a great job every day of representing trained technologies with our customers.",
+   "startSeconds": 2079.54,
+   "endSeconds": 2130.88
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Toby Okwara",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Thank you. And kind of to follow up on that piece, and also kind of tying into the broader labor side of it, how much does market labor constraints kind of factor into some of the supply chains and inefficiencies you've called out? And any sense on how hiring and training practices are trending in second half and potentially for 27?",
+   "startSeconds": 2134.4,
+   "endSeconds": 2156.54
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Yeah, I mean, just so I'm clear, is your question on the service side or is on the supply side or both?",
+   "startSeconds": 2157.54,
+   "endSeconds": 2163.22
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Toby Okwara",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "The labor side, both for service and for your own manufacturing.",
+   "startSeconds": 2164.7,
+   "endSeconds": 2168.36
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "So on the service side, I'll start with that. And we saw this coming probably, I'll say three years ago. And we've developed apprenticeship programs where we're basically developing some of the best technicians in the world in our company. And this is a very, you know, it's registered with the Department of Labor here in the United States. It's a very robust program. Think of it as a four-year program. Some of it is classroom. Some of it's on the job, mentorships. I mean, we're really proud of what we've been able to accomplish with that program. And we're getting a lot of \u2013 I was at an event recently out in Detroit, and we were actually presented, you know, an opportunity to describe this so other companies could learn from what we've been able to do to really promote work in the essential workforce, as it's being, you know, referred to as. So, look, we're very proud there, and that pipeline continues to grow. I think we have now over 350 in the program, and that number is going to continue to grow. So that's a good side. On the supplier side, that's one that I can't really comment too much about. I don't have that level of detail. I would just tell you that skilled labor, the essential worker, is certainly something that we all need to make sure that we're helping to develop the next set of workers that are going to continue to make the United States and really all of the manufacturers around the world great manufacturers. And we're participating, certainly within our own operations, whether that be in our service organization or in our plants, to make sure that we develop, we create career ladders, and people understand that if you come to Trane Technologies, it's not just a job for a year, it's a job for a career. And we want all of our employees to think that way. That's great. Thank you. All right. Thanks, Toby.",
+   "startSeconds": 2168.74,
+   "endSeconds": 2285.81
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Joe Ritchie with Goldman Sachs. Your line is open. Please go ahead.",
+   "startSeconds": 2287.15,
+   "endSeconds": 2293.03
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Hey, guys.",
+   "startSeconds": 2295.87,
+   "endSeconds": 2296.07
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Joe Ritchie",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Good morning.",
+   "startSeconds": 2296.21,
+   "endSeconds": 2296.45
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Hey, Joe. How are you? Good morning.",
+   "startSeconds": 2297.27,
+   "endSeconds": 2298.97
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Joe Ritchie",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Yeah, doing great. Thanks. So, look, I want to focus on some of the announcements you've made recently. You had the successful lab demonstration for 800 volt DC architecture and then the 250 megawatt reference designs with Stellar. I'm just wondering, as you talk to hyperscalers, how quickly are these like next generation systems and modular plants moving from reference design to the actual pipeline? And then also, how does that change your content per facility?",
+   "startSeconds": 2300.61,
+   "endSeconds": 2332.27
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Yeah, if I told you the answer to the first one, we wouldn't be here, but no, I'm only kidding you. Look, we're doing a lot of work with hyperscalers and other influencers, and the 800 direct current system that we were able to demonstrate, okay, that's going to happen, okay? We could all get varying levels as to the when, okay? Anyway, I would just tell you that we'll be ready. And when we get the right standards developed around that, we're more than capable of delivering that. And that's a good thing, right? In the data center vertical, Joe, and I've said this for a long time, innovation has continued to evolve very, very quickly. And I want everyone to know that we're sitting at the table helping to develop the future data centers. And they're referred to as reference design or next generation. But we're there. We're developing it. And it's fun, and it's exciting. On the CDU, Don, I don't know if you want to comment on that.",
+   "startSeconds": 2333.41,
+   "endSeconds": 2391.81
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Mr. Donald E. Simmons",
+   "speakerRole": "COO",
+   "text": "In terms of what?",
+   "startSeconds": 2392.61,
+   "endSeconds": 2393.63
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Was it the 250 megawatt from a liquid stack?",
+   "startSeconds": 2394.49,
+   "endSeconds": 2397.33
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Mr. Donald E. Simmons",
+   "speakerRole": "COO",
+   "text": "Yeah, so that modular design that we have there is, I mean, your question is, how fast will that be adopted? I mean, we've got orders in the pipeline now that we're projecting to come in for that portfolio. So it's very positive.",
+   "startSeconds": 2397.33,
+   "endSeconds": 2413.17
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Joe Ritchie",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Great. That's helpful. And then just a quick one on the EMEA margins. I know that the Middle East is, like, roughly 15% of that overall business. How much of the margin impact that you're seeing this year is coming just from the Middle East situation?",
+   "startSeconds": 2415.69,
+   "endSeconds": 2432.23
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Christopher J. Kuehn",
+   "speakerRole": "CFO",
+   "text": "Hey, Joe. It's Chris. Yeah, for the third quarter, you have to think of it as probably 80-plus percent of the impact of the margins in EMEA are due to the conflict in the Middle East. It's important to look at the dollars as well as the percentages. So when you look at the dollars on a year-over-year basis, it's around $18 million of an operating income impact lower this year than last year. And of that, I'd say over 80% of it is really due to the deleverage in the Middle East in terms of the conflict. The other piece of it would be we've done some acquisitions in the region and we're making some modest investments there to take what I'd call lower margin businesses and ultimately make the investments to have them grow. But the Middle East is certainly having a big impact on the segment itself. The good thing is, if you take the Middle East out and you look at commercial HVAC across the segment, leverage is over 25% in the quarter. So it's executing well, and we'll get through to Dave's earlier point. We'll see what this means for 2027, but it's unfortunately a big impact to the segment.",
+   "startSeconds": 2433.49,
+   "endSeconds": 2496.49
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "I'm very happy, Joe. I'm very happy with the order rates that we're seeing in EMEA. That's going to give us a lot of momentum as we move into 2027. So the Middle East, obviously the comps are going to get easier there. Chris explained to you how that does have a pretty big impact on our margins there, but we'll get behind that. Hopefully the world gets behind and we don't have a war going on. But the order rates that we saw in the third quarter were very, very encouraging to us.",
+   "startSeconds": 2499.08,
+   "endSeconds": 2526.66
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Joe Ritchie",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Good to hear. Thanks, Dave. Okay, Joe.",
+   "startSeconds": 2529.22,
+   "endSeconds": 2532.08
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Andrew Obin with Bank of America. Your line is open. Please go ahead.",
+   "startSeconds": 2533.02,
+   "endSeconds": 2539.24
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Andrew Obin",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Hey, guys. Good morning. Hey, Andrew. How are you? Good morning. I'm good. I'm good. Just want to confirm, when you said the pricing in third quarter was below expectations, was that both residential and commercial or just residential? Sorry.",
+   "startSeconds": 2540.3,
+   "endSeconds": 2556.88
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Christopher J. Kuehn",
+   "speakerRole": "CFO",
+   "text": "Think of it really in the short-cycle businesses, Andrew. Think of, say, residential and transport were really the big drivers there.",
+   "startSeconds": 2557.96,
+   "endSeconds": 2565.98
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "And unitary as well.",
+   "startSeconds": 2566.04,
+   "endSeconds": 2567.24
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Christopher J. Kuehn",
+   "speakerRole": "CFO",
+   "text": "And unitary as well. So I think about, again, the strong performance in both of those businesses on a revenue side and in the short-cycle businesses, in residential, the higher incentives, and in transport, the mix-up to the larger fleet customers, really a Q3 impact. We don't see that repeating into the fourth quarter, but it is having an impact on the full year, and that's why we're expecting, you know, pricing for the full year to be around a point. But pricing in the fourth quarter will accelerate versus the third quarter. Think of that as around a point and a half at the enterprise and approaching two points at the America segment in Q4.",
+   "startSeconds": 2567.24,
+   "endSeconds": 2602.0
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Which will, again...",
+   "startSeconds": 2602.2,
+   "endSeconds": 2603.24
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Christopher J. Kuehn",
+   "speakerRole": "CFO",
+   "text": "So a five was fine, right? Yes, positive price and commercial HVAC.",
+   "startSeconds": 2603.24,
+   "endSeconds": 2608.5
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "The pricing in Q4, Andrew, is going to provide some momentum going into 2027.",
+   "startSeconds": 2608.78,
+   "endSeconds": 2612.7
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Andrew Obin",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Thank you. And then just to follow up on EMEA, you know, these strong orders, you know, is it technology, you know, because clearly you are very active with new technology introduction in Europe, but are you seeing any discernible change in attitude towards just HVAC, you know, getting a bit of a mixed message? Some OEs are more constructive, that we are seeing some change after last year's heat wave, and some basically say, hey, not much is happening. What do you sort of stand on that?",
+   "startSeconds": 2614.14,
+   "endSeconds": 2645.68
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Obviously, I think for sure that will have an impact. You're probably going to see it more on the resi side, maybe than on the applied side, but I'm sure there will be an impact there. Look, Europe, the pipeline of activity is in both core and in data centers. So it's really both. So we're very proud of what that team's been able to develop and deliver around the innovation. I think we've talked about this in the past with, you know, thermal management systems there, really just kind of changing the game. And in Europe, there's a carbon footprint and how we can really help our customers reduce their carbon footprint is still super, super important. And we have great solutions that we're winning with our customers and really all of our verticals.",
+   "startSeconds": 2647.36,
+   "endSeconds": 2696.58
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Mr. Donald E. Simmons",
+   "speakerRole": "COO",
+   "text": "Yeah, I would add to that, which is a lot of times we talk about electrification of heat. So you're asking about air conditioning, but when we look at the electrification of heating in Europe is also growing, where then we're able to provide both cooling and heating from the same plant, as opposed to having a boiler operation and a chiller operation providing an applied solution to a customer.",
+   "startSeconds": 2697.2,
+   "endSeconds": 2719.38
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Andrew Obin",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Thank you very much. Thanks, Andrew.",
+   "startSeconds": 2721.43,
+   "endSeconds": 2724.41
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Noah Kaye with Oppenheimer. Your line is open. Please go ahead.",
+   "startSeconds": 2725.55,
+   "endSeconds": 2731.35
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Noah Kaye",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "Hey, good morning, gentlemen.",
+   "startSeconds": 2733.58,
+   "endSeconds": 2734.48
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Good. How are you, Noah? Good morning.",
+   "startSeconds": 2735.66,
+   "endSeconds": 2737.04
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Noah Kaye",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "Good, good. So, you know, Dave, you know, you said in the past, we're kind of four years into the 18-month recovery on transport, and it looks like, you know, you're finally seeing some inflection there. So, you know, mixed issues and 3Q aside, is it still fair to think about the incrementals on that recovery being above the 25% organic average for the company? And I would assume that partly supports better 4Q organic incrementals, but maybe just frame for us what recovery means.",
+   "startSeconds": 2738.52,
+   "endSeconds": 2771.7
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Yeah, look, first of all, very bullish on our Thermal King business in the Americas. They had The order growth over 30%, which is great to see. As Chris said earlier, a lot of that was the large fleets. We tend to see the large fleets jump in faster, okay? So that's good. That's a great sign. And I would tell you that we also have fundamentals that would say the recovery that ACT is forecasting, maybe it's not at the 28% growth that they have for 2027. It will be a robust number. Which is going to be great for that business. Because I don't know if you want to talk about the incrementals.",
+   "startSeconds": 2772.38,
+   "endSeconds": 2812.22
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Christopher J. Kuehn",
+   "speakerRole": "CFO",
+   "text": "Look, as we think about volumes coming up, that'll give us a nice opportunity to get strong incrementals on volume. We're obviously putting all of our plans in place as we think about pricing for next year. The business actually opened up the order book here in October for the first half of 2027. We're remaining very nimble around the cost inputs to think about what pricing needs to be. And they're executing their business operating system. So, look, it should be very much a contributor into next year as we think about 25% or better incrementals as we start and look into every year.",
+   "startSeconds": 2813.68,
+   "endSeconds": 2847.4
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Noah Kaye",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "Yep. Helpful. Thanks. And then, you know, it looked like the M&A impact to reported leverage actually looks a little better now versus the prior guide. So maybe just unpack that a little bit for us. More operating profits, what is better versus your prior expectations, given your earlier comments on Stellar?",
+   "startSeconds": 2849.94,
+   "endSeconds": 2872.76
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Christopher J. Kuehn",
+   "speakerRole": "CFO",
+   "text": "Yeah, I mean, Stellar hasn't changed in terms of the revenue and or the expectations on bottom line performance. We've purchased a couple other businesses here in the channel, namely in transport and a few others we mentioned earlier. But a little bit of a lot of small numbers here on the delta. It'll still be meaningful of a 500 basis point delta between reported incrementals and organic incrementals. But we're still seeding these acquisitions with investments, making sure that we've got strong growth going into next year.",
+   "startSeconds": 2873.96,
+   "endSeconds": 2908.5
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "I know, obviously, the longer we own some of these businesses and we deploy our operating system, we certainly see them improving as we deploy them.",
+   "startSeconds": 2908.5,
+   "endSeconds": 2920.28
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Noah Kaye",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "And so there's maybe some of that improvement already. All right. Thank you.",
+   "startSeconds": 2923.4,
+   "endSeconds": 2926.66
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Thanks, Noel. That's correct. Thank you.",
+   "startSeconds": 2927.48,
+   "endSeconds": 2929.18
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Nigel Coe with Wolf Research. Your line is open. Please go ahead.",
+   "startSeconds": 2929.9,
+   "endSeconds": 2936.12
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Nigel Coe",
+   "speakerRole": "Analyst \u2014 Wolfe Research",
+   "text": "Hi, guys. Can you hear me okay?",
+   "startSeconds": 2939.99,
+   "endSeconds": 2941.63
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Yeah. Hey, Nigel. How are you doing?",
+   "startSeconds": 2942.53,
+   "endSeconds": 2943.83
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Nigel Coe",
+   "speakerRole": "Analyst \u2014 Wolfe Research",
+   "text": "Hi, Dave. Good to hear your voice, I'd say. So maybe just start off with maybe just a bit more on 27 as you see it. I know you haven't given guidance, but I'm just curious of that backlog, how much of that backlog is convertible or shippable in 27? And then if we do get to a 35,000-unit market for TK Americas next year, 30% growth, how much of that \u2013 how does that translate to an actual segment number for trains?",
+   "startSeconds": 2944.67,
+   "endSeconds": 2978.97
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Yeah. As far as the backlog goes, Chris already talked about this. We got $8 billion beyond 2027. Some of that is in 2028, though, so just be aware of that. And remember, our backlog is equipment only, so there's no services in that number. On the Thermal King side, look, I don't believe that, you know, ACT has a number out there in 2027. I think it came down a little bit. I think they're at 28% growth. I don't think that's realistic for a lot of other reasons, like basically, can trailer OEMs actually ramp up at that level? I don't think they can. But I think it's going to be a robust year for Thermal King in 2027, and beyond, by the way. These up cycles, they tend to go for a longer period of time. And, yeah, you're right. We've been in a trough for a while, and I'm just glad to see that trough hopefully ending. And I look forward to reporting our fourth quarter results here in January and hopefully be able to tell you that story is continuing.",
+   "startSeconds": 2980.65,
+   "endSeconds": 3047.87
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Christopher J. Kuehn",
+   "speakerRole": "CFO",
+   "text": "Yeah, and, Nisle, this is on the 8th. Sorry, the over-end of backlog, that's for 2027 and beyond. And as Dave described, there's probably some backlog we're already building here for 2028 that could be over a billion dollars at this point. Yeah. Okay.",
+   "startSeconds": 3048.29,
+   "endSeconds": 3064.61
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Nigel Coe",
+   "speakerRole": "Analyst \u2014 Wolfe Research",
+   "text": "Okay, that's helpful. And then, I'm sorry to be annoying, just want to go back to the price question. You know, obviously, we'll get the price kind of disclosure in about a few hours in the 10Q. You know, we're back into like 50 basis points or so for the enterprise. Based on your The comments around Resi and commercial. If you want to consider that, that's helpful. But Asia-Pac last quarter was slightly negative. And just given the margin performance in APAC, I'm wondering if that's maybe gotten a bit worse. And I'm thinking China, perhaps. But any comments on that would be helpful.",
+   "startSeconds": 3065.09,
+   "endSeconds": 3097.49
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Christopher J. Kuehn",
+   "speakerRole": "CFO",
+   "text": "Yeah, I'll share with you the numbers you'll see. I mean, for the third quarter, you're right. Enterprise was around 50 basis points. Americas was up about 60 basis points in price, so positive price in the Americas. To my earlier Another comment about transport and the mix to the larger fleets, transport was actually negative in the quarter based on that mix. So it just gives you a little bit, maybe more insight on the Americas sub-businesses. But EMEA had positive price of 50 basis points, and Asia did have negative price of around a point, really all attributable to China here as we're just, you know, again, focused on the customers we want to do business with.",
+   "startSeconds": 3098.39,
+   "endSeconds": 3136.17
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Nigel Coe",
+   "speakerRole": "Analyst \u2014 Wolfe Research",
+   "text": "Perfect. Thanks, Chris. Appreciate that.",
+   "startSeconds": 3138.04,
+   "endSeconds": 3139.84
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Christopher J. Kuehn",
+   "speakerRole": "CFO",
+   "text": "Welcome.",
+   "startSeconds": 3139.84,
+   "endSeconds": 3140.98
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Nigel Coe",
+   "speakerRole": "Analyst \u2014 Wolfe Research",
+   "text": "Thanks, Nigel.",
+   "startSeconds": 3141.9,
+   "endSeconds": 3142.6
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Joe O'Day with Vertical Research. Your line is open. Please go ahead.",
+   "startSeconds": 3143.8,
+   "endSeconds": 3150.36
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Joe O'Day",
+   "speakerRole": "Analyst \u2014 Vertical Research",
+   "text": "Hi, good morning. I'm doing well. Hope you're well. Can you elaborate on the inflation side of things, where it stands now for 2026 relative to how you were thinking about it earlier in the year? And then any detail on the different buckets? So if we think about commodities and components or logistics and supply chain inefficiencies and tariffs, just to unpack some of the inflation drivers.",
+   "startSeconds": 3151.94,
+   "endSeconds": 3182.7
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Christopher J. Kuehn",
+   "speakerRole": "CFO",
+   "text": "Yeah, versus three months ago, six months ago, nine months ago, I'd put all those categories into higher inflation, Joe. So, obviously, the commodity markets and the metals markets, we can see where that is net inflationary, fuel cost inflationary, tier two is electronics and components inflationary. So, it's been a pretty dynamic year as we think through the inflation. You know, we've described this year as a bit of a headwind as we think about price versus inflation. And we're putting our plans in place for next year to return to our long-term algorithm of positive price over inflation, 20 to 30 basis points. So we're going to measure twice and cut once here, so to speak, but we'll provide more color on that in our Q4 call. But it has remained an inflationary environment, and we're going to drive for the negotiations with suppliers. We're going to drive the productivity in the plants, and whatever's left over, we're going to look at pricing as we leverage our business operating system.",
+   "startSeconds": 3184.2,
+   "endSeconds": 3242.0
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Joe O'Day",
+   "speakerRole": "Analyst \u2014 Vertical Research",
+   "text": "That's helpful. And then shifting to America's Resi-HVAC, can you just talk a little bit about direction of travel there? Good growth in the third quarter, the year pacing better than initially thought. It does look like that growth is expected to slow in the fourth quarter. Was there any pull forward ahead of anticipated price increases? Anything that you're managing before price increases? And then just bigger picture, you know, the confluence of replacement demand versus mortgage rates and consumer sentiment, how you're thinking about demand and rosy HVAC moving forward.",
+   "startSeconds": 3244.1,
+   "endSeconds": 3281.22
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Look, I mean, I think, you know, as far as the third quarter goes, obviously, stronger than we anticipated. We already talked about that. I'll remind you, it was a relatively easy comp there, too. But it was certainly stronger than we thought. Look, the fourth quarter, there's no pull through. There's no pull forward there. So I think that the fourth quarter will be fine in the fourth quarter. I think when you start getting into 2027, I'm not ready to guide 2027 yet, but obviously we have to have our eyes wide open, as I said in our third remarks around the fact that we'll pay attention to what's going on with interest rates. Obviously, that could be an impact. But we think that the resi business, we've been more bullish on resi than maybe others have been, certainly in 2026. And I think that's proving to be accurate. See what happens in 2027. On the repair versus replace, look, we had a very strong quarter in our completes. We had a very strong quarter we call our supply business or parts. So, we're not really seeing any clear direction there, whereas last year, obviously, we saw a lot of repair versus replace just because of the refrigerant debacle that occurred. We weren't able to get complete units installed.",
+   "startSeconds": 3282.08,
+   "endSeconds": 3361.38
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Christopher J. Kuehn",
+   "speakerRole": "CFO",
+   "text": "Joe, let me add, you know, year-to-date sell-in and sell-through are roughly equivalent to each other. Our inventory in the channel at the end of September was in very good position. That's very similar to where we saw it throughout each of the quarters this year. And for the fourth quarter, in terms of our guide, we're expecting residential to be up in that high single-digit range. Again, a bit easier comps on a year-over-year basis. But otherwise, the fundamentals in the business remain intact here as we're managing inventory and sell-in, sell-through.",
+   "startSeconds": 3362.32,
+   "endSeconds": 3394.82
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "And I'll also tell you that our team is executing at a very high level on that business.",
+   "startSeconds": 3394.82,
+   "endSeconds": 3399.36
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Varun Govindaraj with Bernstein. Your line is open. Please go ahead.",
+   "startSeconds": 3406.35,
+   "endSeconds": 3412.87
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Varun Govindaraj",
+   "speakerRole": "Analyst \u2014 Bernstein",
+   "text": "Morning, Dave, Chris, Donny. Thanks for the question. Hey, Varun. How are you? All good. All good. So just picking up on the point of reference design someone brought up earlier, Trane puts out a lot of these. What role does that play in the commercial process? Is it more of a tool showcasing expertise, or have you found it almost necessary to engage with some kinds of customers?",
+   "startSeconds": 3414.15,
+   "endSeconds": 3435.63
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "I would tell you that we get called to sit around a lot of tables to help, whether it be hyperscalers or other influencers, to think through how we can make the thermal management system more efficient. And we have a team that, you know, led by our chief technology officer and his team of experts that are really, really good at it. And that's why we get called to a lot of different tables to help design what the future is going to look like. In the data center world, you're going to hear a lot more about this. There's tradeoffs that need to be considered, right? It used to be all about PUE, and that's still obviously very, very important. But there's other tradeoffs that need to be considered that we're really good thinking through, because we like to think of everything at a system level. I mean, that's kind of like our DNA and kind of like what we do in all of our core verticals. We're just taking that thought process to the data center vertical. And I think if you talk to some of the hyperscalers or some of the chip manufacturers, they'd say it's a refreshing view and how we look at what's possible for the future. So, I expect more reference designs, not less in the future, and it's really just, again, speaks to the innovation that trained technologies can bring to the table.",
+   "startSeconds": 3437.45,
+   "endSeconds": 3517.15
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Varun Govindaraj",
+   "speakerRole": "Analyst \u2014 Bernstein",
+   "text": "Absolutely. Appreciate the color. And then, just as a quick follow-up, outside of chillers, CDUs, and then modular via cellar, are there any other white spaces in the data center space that you're looking at and thinking of expanding into?",
+   "startSeconds": 3518.43,
+   "endSeconds": 3531.85
+  },
+  {
+   "speakerIndex": 18,
+   "speakerName": "Mr. David S. Regnery",
+   "speakerRole": "CEO",
+   "text": "Yeah, I mean, obviously, I won't go into the M&A pipeline, but as a major HVACR player on a global basis, we're going to see lots of opportunities. I would just tell you that we're going to be disciplined, and we like our portfolio that we have today. We certainly like our service capability that we have today, but we'll also be opportunistic as opportunities present themselves to us.",
+   "startSeconds": 3533.61,
+   "endSeconds": 3554.89
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Varun Govindaraj",
+   "speakerRole": "Analyst \u2014 Bernstein",
+   "text": "Thanks so much, guys. All the best for the next quarter.",
+   "startSeconds": 3556.33,
+   "endSeconds": 3558.07
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "We have reached the end of the question and answer session. This concludes today's call. As always, Pat and Kirsten with Investor Relations are available for any questions. Thank you for joining. You may now disconnect.",
+   "startSeconds": 3560.97,
+   "endSeconds": 3573.55
+  }
+ ],
+ "corrections": []
+}

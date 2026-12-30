@@ -1,0 +1,505 @@
+{
+ "eventId": "2eab1fef-6323-41b4-a329-7427753d5b47",
+ "ticker": "XE",
+ "eventTitle": "Third Quarter 2026 Financial Results Conference Call",
+ "callDate": "2026-11-12T13:00:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 61,
+ "totalTurnCount": 61,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Hello, and welcome to the X-energy third quarter 2026 earnings conference call. All participants are in a listen-only mode. After today's prepared remarks, there will be a question-and-answer session. At that time, I will provide instructions for those wishing to ask a question. Please note that this call is being recorded. I'll now turn the call over to Patricia Gil, Director of Investor Relations for X-energy. You may begin.",
+   "startSeconds": 0.78,
+   "endSeconds": 24.32
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Patricia Gil",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, and good morning, everyone. Welcome to X-energy's third quarter 2026 earnings call. This morning, we released third quarter 2026 financial results and operational highlights for X-energy, Inc. You can find today's presentation and our earnings press release available on the Investor Relations portion of X-energy's website at investors.x-energy.com. Our remarks today will include forward-looking statements which are based on assumptions as of today and are subject to significant risks and uncertainties. Actual results may differ materially from those set forth in the forward-looking statements. Our SEC filings, including our quarterly report on Form 10-Q, identify certain risk factors and cautionary statements that could cause the company's actual results to differ materially from those projected in our forward-looking statements. We undertake no obligation to update any forward-looking statement except as required by law. During this call, we also present non-GAAP financial measures. There are reconciliations of these measures included in our earnings press release and investor presentation posted on the investor relations portion of our website. Joining me today are Clay Sell, our Chief Executive Officer, and Daniel Gross, our Chief Financial Officer. On today's call, Clay will open with a review of our recent highlights and operational updates. Followed by what we believe are our compelling and differentiating business factors. Daniel will then review our financial performance for the third quarter in more detail before turning it back to Clay for closing remarks. We will then open the call up to Q&A. With that, I'll now turn the call over to Clay.",
+   "startSeconds": 26.06,
+   "endSeconds": 124.7
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "Thanks, Patricia, and it's good. Good morning to everyone. It's good to be with you today. X-energy had a great third quarter, and the good news has continued even into this week. Before I turn to a rundown of the news and achievements from this quarter, let me remind you in the main how I think about our overall strategy. First, we have deep conviction that the world needs a lot of new nuclear power. That goes to our TAM. Second, we have to bring a Technology to the market that is materially better. That is materially safer, that can be licensed by our regulators, that is significantly simpler, easier to build on a smaller footprint with high functionality to provide electricity in a scalable manner, processing for industrial plants, or even load-following capability. We have to have more attractive overall economics and a supply chain that is secure, available, and ready. We believe our reactor and fuel technology does all of these things. That goes to our tech. Along the way, we must attract and build a team that can execute at a high level. That goes to the talent we attract and the culture we build. As you know, I believe we have the best team in the business here at X-energy. That's our team. Beyond the TAM, the tech, and the team, we have to do two other things. We have to have two other things. The capital to get our products developed into the marketplace and the customers, the DAOs, the Amazons, the AEPs, the Citricas, that have the expertise, the balance sheets, and the corporate motivation to see projects through to fruition. And we have to have enough of those customers with big needs to build enough units to get really good at it. This is the process. This is where we develop the mastery through repetition to move from the first, more expensive plants all the way down to lower cost, lower risk, shorter schedule plants that can be financed and deployed at scale. And this process allows us to drive margins and profitability on the sale of our reactor technology, associated services, and fuel for the expected life of the power plant. This is our strategy. This is our process. It is what we are focused on every day, and you will see with the announcements in progress since our last earnings call how each is retiring risk and moving us towards our greater business objective, to reinvent nuclear power, to make it abundant, to make it easy to build, widely available, and quite frankly, boring and profitable. That is our strategy at X-Energy, and again, it has been a quarter of substantial progress. PAM, tech, team, capital, customers. That's what we're talking about. So here's the roadmap of the updates that I want to cover in today's call. First, I'll talk about our receipt of the construction permit from the NRC just this week for Dallas Project Longmont. Secondly, I want to review our joint development agreement with AEP and Amazon. Third, I want to talk about our progress at our Triso X fuel company. Fourth, I want to go over our progress in the UK's regulatory process. And finally, I want to talk about how we are de-risking deployment at our X-TAC facility at X-Energy. We are doing exactly what we said we would do when we went public in April of this year. We're meeting our announced milestones, advancing our engineering and manufacturing capabilities, and converting the significant commercial interest in our technology into tangible project commitments. And we're doing so from a position of financial strength. Supported by a strong balance sheet with $1.8 billion in cash and investments, and significant expected federal funding support of up to $2.15 billion in total from the Department of Energy's Advanced Reactor Demonstration Program. With those highlights in mind, I'll discuss what these developments mean in the context of our broader commercial strategy. So let's go to the Dow Construction Permit. The Nuclear Regulatory Commission's completion of its review and issuance of a construction permit to Longmont Energy, a subsidiary of Dow for our project at Dow's Seadrift manufacturing site on the Texas Gulf Coast, was a major, major event this week. It's a significant achievement, both for X-energy and, we believe, for the commercialization of advanced nuclear technology in the United States. This construction permit was issued over one month ahead of schedule, and it marks the first NRC construction permit for a high-temperature gas-cooled reactor in nearly 60 years, the first First-ever Pebble Bed gas reactor approval. And the first-ever nuclear project designed to provide both industrial process heat and electricity for an industrial facility. Achieving this milestone reflects years of collaboration among Dow, the Department of Energy, the NRC, and X-Energy, with X-Energy playing a central role in the process. While Dow's subsidiary, Longmont Energy, was the applicant and recipient of the construction permit, X-Energy, our team, led the reactor licensing work on their behalf, building on technical and regulatory engagement that began many years ago, before X-Energy was even selected for the Advanced Reactor Demonstration Program. One of the reasons we received the construction permit ahead of schedule is because we did those years of work alongside the NRC and our partners at Dow. We worked proactively with the NRC to establish the technical and scientific basis for evaluating our reactor technology, addressing key questions, and demonstrating the safety characteristics of our design. This experience underscores the importance of regulatory engagement as one of our core competencies in the advanced nuclear industry and why we were able to obtain the construction permit earlier than expected. Again, this is evidence of our extraordinary team. Just as importantly, the permit provides a valuable proof point for all of our customers across our entire commercial pipeline. As we standardize our design and leverage technical information and analyses from earlier projects, we will identify new opportunities to improve the efficiency and repeatability of subsequent licensing efforts. Including for our projects with Energy Northwest and AEP. We did it once, and we plan to do it over and over again with greater speed and regulatory efficiency. Now, while the construction permit is a significant milestone, investment and construction decisions still lie with our customer. We expect Dow to consider a preliminary investment decision in 2027 with full-scale nuclear construction following its final investment decision. Between now and then, we're finalizing and standardizing the design, we are maturing the supply chain for long-lead components, and developing the operator license application. A construction permit earns the right to build. Being ready before we build earns the right to build well. And building well earns the right to build again. And we now have the customers, the projects, and runway to build many plants well with an eye for reducing costs, reducing risk, and shortening the schedule. In the meantime, we continue to advance engineering, procurement, and development activities for Dow's Longmont project. Let me give you an example. SGL, one of our supply chain partners, has already taken delivery of nuclear-grade graphite billets, and we are progressing procurement activities of key plant systems and components. Such is our recently announced first order for XC100 steam generator tubing from Alleima and Doosan Enerbility. This purchase order follows years of technical collaboration and reflects our approach to addressing manufacturing and supply chain risks early. Now, I want to move on and discuss our commercial development and recently announced collaboration with American Electric Power. And Amazon. On our last earnings call, I previewed our expectation to announce the next one gigawatt project in 2026 with a major investor-owned utility. We have now delivered on that announcement. In October, we announced a joint development agreement with AEP to advance plans for a 12-unit XE100 project in Sullivan County, Indiana. The proposed project would provide approximately 960 megawatts of new generating capacity, delivering clean, reliable electricity to the regional grid. It also represents our second announced commercial deployment opportunity, supported by Amazon, building on our first collaboration with Energy Northwest in Washington State. AEP represents an important addition to our customer portfolio. As a major investor-owned utility, with extensive experience developing and operating critical energy infrastructure, AEP brings capabilities that are essential to advancing projects of this scale. Amazon brings a long-term need for reliable electricity. And a willingness to commit development capital toward creating new sources of generation. And X-Energy brings the advanced reactor technology, the technical expertise, and integrated fuel fabrication capability. Together, the three of us are committing resources to advance the development work needed to develop the project's path forward, including site characterization, feasibility studies, and preparation for a future NRC construction permit application. Interestingly, this project was redeveloped a former coal-fuel generation site. and use existing infrastructure and the existing PJM grid connection. The relatively small footprint for our technology makes us uniquely attractive for former coal sites. It shows how the XC100's compact, modular design suits sites built for conventional thermal power, and how it could support Indiana's energy communities through new jobs and tax revenues. As utilities evaluate the retirement or replacement of aging power generation assets, we believe this creates a unique additional opportunity for our technology. I'll take this moment to provide a brief update on our first Amazon project with Energy Northwest in central Washington. We're advancing the initial phase of front-end engineering. We're working with Fluor and the Cascade Nuclear Partners Consortium. Now, that is a consortium composed of Kiewit, Black & Veatch, and Ancon, and they are progressing together the plant design. Fluor is supporting the design of established systems within the nuclear island, while Cascade Nuclear Partners is advancing the conventional island design and coordinating requirements across the broader plant. Together, these efforts are establishing the engineering foundation necessary to advance the project through subsequent development phases. From a big-picture standpoint, across our 144-reactor pipeline, We now have up to 40 XE100 reactors associated with identified project plans and development partnerships, including Dow, Energy Northwest, AEP, and Centrica. That growing portfolio gives us greater visibility into the potential progression from the early projects towards standardized, highly repeatable deployments. And everything that we do is geared towards scale to ensure that every lesson learned on our first project with Dow carries into the projects that follow. That's the long-term commercial opportunity we're working to unlock.",
+   "startSeconds": 125.94,
+   "endSeconds": 991.25
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Now let me turn to our third topic, TRISO-X.",
+   "startSeconds": 995.47,
+   "endSeconds": 998.29
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "We continue to make meaningful progress towards establishing the commercial fuel manufacturing capabilities necessary to support our reactor fleet and beyond. This, again, goes to our tech and its supply chain. At our Oak Ridge, Tennessee campus, vertical construction of TX-1, our first commercial-scale fuel facility, was completed on schedule. The next phase includes interior construction, equipment installation, and development of supporting production infrastructure. This includes the construction of our graphite matrix outer facility, which will support an essential step in the production of our Triso-X fuel pebbles. For context. While our field pebbles contain the uranium that produces energy through fission,",
+   "startSeconds": 999.43,
+   "endSeconds": 1055.18
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "the surrounding pebble \u2013 excuse me. Excuse me.",
+   "startSeconds": 1055.88,
+   "endSeconds": 1064.03
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "While our fuel pebbles contain the uranium that produces energy through fission, the surrounding pebble structure is composed primarily of graphite. This facility will prepare and blend the graphite materials necessary for pebble fabrication. It's an important part of establishing the integrated manufacturing process required for commercial production. Beyond TX1, we're advancing design activities for TX2, our second planned commercial fuel facility, and TXL, our dedicated research and development center. Together, these are intended to support our transition to commercial production while providing the flexibility to refine processes, expand manufacturing capabilities, and address future customer needs. TRISOX is unique in our industry. It is unique in our industry. It holds a 40-year special nuclear material license from the NRC under Part 70, authorizing commercial manufacturing of fuel enriched up to 20% at our first two commercial facilities. This NRC license establishes a foundation for serving the commercial reactor market at scale, and we believe. Distinguishes our business from other potential triso-fuel manufacturers that operate solely under Department of Energy authorization for research, testing, or other limited purposes. Our NRC Part 70 license creates opportunities for us to leverage our manufacturing expertise and our flexible fuel design capabilities well beyond supplying our own XC100 fleet. Our strategy includes pursuing third-party fuel customers whose reactor technologies use coated particle fuel, including other developers of SMRs, micro-reactors, and specialized nuclear applications. We believe our fuel will be one of the most cost-effective nuclear fuels on the market. With our anticipated large-scale production and testing capabilities, TRISO-X's campus is expected to deliver fuel capacity at scale for the growing Generation IV reactor market. Our fuel manufacturing methods are further differentiated by our 10-plus years of research and development supporting our patented methods that we expect To reduce waste, reduce cost, and ensure higher fuel quality. In this way, TRISOX represents both a critical component of our vertically integrated commercial strategy and a potentially distinct long-term source of recurring revenue. For the near term, our priorities are completing the fuel and R&D facilities, installing and commissioning equipment, qualifying production processes, and establishing the manufacturing capacity necessary to support our first projects. September marked another important milestone for X-energy's international efforts. Our ExE100 design was formally accepted into the United Kingdom's generic design assessment process. This begins a structured regulatory evaluation of our reactor technology by the UK's nuclear and environmental regulators. They will evaluate the suitability of the design for potential deployment in the UK ahead of the site-specific approvals required for individual projects. Importantly, this work builds on the substantial licensing progress we've already made in the United States, enabled by expanded collaboration between U.S. and U.K. regulators. That allows us to leverage our NRC-approved technical documentation and safety analyses in the UK's assessment. We expect this innovative model to create opportunities for enhanced efficiency in licensing our technology in the UK and a template for licensing and deploying more efficiently in established nuclear markets around the world. This project supports our broader partnership with Centrica, through which we're exploring the deployment of up to six gigawatts of advanced nuclear capacity in the UK. It is also a credit to the expertise and technical proficiency of our licensing and engineering teams, who are now advancing commercial licensing across two countries with two regulators, making us one of only a few developers worldwide with the design maturity required to reach this stage. As in the United States, our focus abroad is on combining regulatory preparation, commercial partnerships, and supply chain development to create credible pathways towards deployment. That brings me to another critical area of execution in the work we're doing to reduce deployment risk. We are currently progressing through phased renovations of our X-Energy Technology Advancement Center. We call it X-Tech. This is in Frederick, Maryland. It's a 90,000-square-foot facility supporting advanced component development, fabrication, machining, integration, and component testing. The pebble bed technology that we're using is proven. Some of the components that we are putting in the plant are innovative and novel, and we are using this facility to have the ability to test those components at the EXTAC before they're used in a commercial reactor. We're making progress toward establishing the capabilities required to test several of the reactor's most important systems, including our helium circulator and our fuel handling systems. We're also establishing capabilities to fabricate and machine important components in the XE-100's reactor core, and our team is already advancing graphite-related work at X-TAC. I want to underscore what this facility is designed to accomplish. High-temperature gas-cooled reactors have a substantial technical and operating history. And our design incorporates decades of learning from that experience. We want to refine manufacturing processes and resolve practical engineering challenges before equipment reaches a commercial project site. In the simplest terms, we want to have done it at the EXTAC before we do it in the field. That is how we reduce execution risk, and that's how we support the transition from developing a reactor design to delivering what we believe will be a best-in-class, repeatable project product. As I've discussed today, we've delivered on the significant milestones that we established for 2026 when we went public in April. We've told you in April what we were going to do, and we've done it on time or earlier. These accomplishments reflect the breadth of the work underway across the company, and we're equally focused on what comes next. Our priorities include advancing site-specific engineering and procurement for DAO, progressing feasibility and site characterization activities with AEP, Completing the design for our XE100 reactor and expanding, testing, and machining capabilities at XTAC. At Triso X, the next phase is interior build-out and equipment installation at TX1, while advancing the facilities and capabilities needed to support our broader fuel manufacturing strategy. The key takeaway is that we have the financial resources, the capital, we have the commercial partnerships, the customers, we have the technical capabilities, that is the tech and the team, necessary to continue executing our current strategy. We're building the foundation for a business designed not simply to deliver its first reactors, but to support the repeatable commercial deployment of advanced nuclear technology to meet the massive total addressable market that is before us. We look forward to rolling out our 2027 milestones in the near future. And with that, I'll turn the call over to Daniel Gross, our CFO, to discuss our financial results for the quarter in more detail before I wrap up with a final comment and we go to questions. Daniel. Thank you, Clay. Our results for the third quarter are",
+   "startSeconds": 1064.23,
+   "endSeconds": 1643.84
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Daniel Gross",
+   "speakerRole": "CFO",
+   "text": "fairly straightforward, so I can keep this brief. In Q3 of 2026, Total revenues and grant income were $66.3 million. That's $51.5 million of services revenue, mostly XE100 design work under the Advanced Reactor Demonstration Program, plus $14.8 million of grant income tied to the Dow Demonstration Reactor. Total revenues and grant income were up 118% compared to Q3 of last year. These results were driven by more engineering work and progress on our projects. Under the ARDP program, we are entitled for reimbursement of roughly half of this work, and as of December 30th of 2026, the Department of Energy has reimbursed $618 million to us under that program. Our total operating expenses in Q3 of 2026 were $169.9 million. This breaks down into direct costs of $93.6 million and SG&A of $76 million. When looking at our SG&A for the quarter, it's important to recognize that $22 million of that expense was non-cash equity-based compensation. And our SG&A figures also include certain expenses associated with design and site preparation for our planned TX2 fuel facility. These costs are being expensed and not capitalized because the U.S. GAAP accounting treatment for the project current stage of development requires that treatment. Total operating expenses were up 139 percent compared to Q3 of 2025. There were three primary drivers, more work under the advanced reactor demonstration program, more people and contractors doing that work, and the equity-based compensation I alluded to previously, which was a non-cash expense. Below the operating line, interest income was $19.7 million and benefited from optimization of how we invest our cash and reserves. Turning to cash flow, net cash used in operating activities was $51.2 million in the quarter, up from $30.8 million in Q3 of 2025. And that also reflects the higher activity under the Advanced Reactor Demonstration Program, corporate headcount contractors, and prepayments to vendors on log lead materials, as well as preliminary work on our TX2 facility, which was expensed as SG&A. Investing activities used $49.9 million in Q3, and a lot of this was from rolling cash into debt instruments as other debt instruments matured, as well as for CapEx. We spent $71.8 million on capital expenditures for construction projects, including TX1, for which the Department of Energy reimbursed us $27.8 million in cash during the quarter. We get a lot of questions related to ARDP and the 50-50 cost share, so let me remind you that our reimbursements for CapEx and OpEx are never exactly half of what we spend during the quarter, and this is for two reasons. First, we spend the money, then we invoice, then we get paid. So keep in mind that we're affected by the timing of cash payments versus cash receipts, inflows versus outflows. Second, the cost share of the XE100 design work in TX1. So while we track ARDP eligible costs separately from ineligible costs, We report them together in our financials, and so our financial statements include amounts of CapEx and OpEx associated with other projects that are not eligible for ARDP cost sharing. Now, I'd like to briefly walk you through our capital structure and balance sheet. We ended September with $1.8 billion in cash and investments. That's $1 billion of cash and cash equivalents. $514 million of short-term investments and $247 million of long-term investments. And we continue to invest this money conservatively, prioritizing capital preservation, liquidity, and credit quality. At the end of Q3, we had no debt outstanding. So that leaves X-energy in a well-capitalized position. And we will continue to exercise disciplined cash management. Our robust liquidity supports the execution of our near-term milestones and the advancement of our strategic objectives and growth strategy. And with that, I'll turn it back over to Clay.",
+   "startSeconds": 1643.84,
+   "endSeconds": 1963.01
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "Thank you, Daniel. Great report. Before we open the call for questions, I want to recognize an important leadership transition at TrisoX. As I've previously told you, Joel Duling, the president of TRISOX, plans to retire, it happens eventually to all of us, from his full-time role to devote more time to his health, his family, and his personal priorities. I'm hugely grateful for Joel's leadership, his commitment to our mission, and the foundation he has helped establish. And I'm very pleased that Joel will remain with X-Energy as a part-time employee in a senior advisor role to me and the company. Our search for his successor is progressing, and we're engaging with highly qualified candidates who bring significant manufacturing and operational experience. As you know, we have an incredible team, and we're excited to build on that track record. I expect to provide an update in the coming months on the next president, TRISO-X. As we close, I want to return to the theme I began with today. The opportunity ahead of us is substantial. That's the TAM. What matters is our ability to turn that opportunity into tangible commercial results. That is about the tech, the team, the capital, and the customers. We're demonstrating that we can support customers through the regulatory process. We're advancing manufacturing, engineering, and supply chain readiness. We're building commercial fuel production capacity. We are supported by a strong balance sheet, and we're attracting a growing and increasingly diverse portfolio customers. We have the right formula. Our focus remains on the work ahead, executing against our milestones, reducing risk, and preparing for commercial deployment. We're heads down and encouraged by the progress we're making, and we're confident in the opportunity before us. Thank you for your continued interest and support of X-Energy. And with that, We'll now go to questions.",
+   "startSeconds": 1963.85,
+   "endSeconds": 2111.75
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. We will now begin the question and answer session. If you have dialed in and would like to ask a question, please press a star 1 on your telephone keypad to raise your hand and join the queue. If you would like to withdraw your question, simply press a star 1 again. Please stand by while we pull for questions. And your first question for today is from Mark Bianchi with PD Cowan. Please go ahead.",
+   "startSeconds": 2115.19,
+   "endSeconds": 2139.4
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Mark Bianchi",
+   "speakerRole": "Analyst \u2014 PD Cowan",
+   "text": "Hey, thanks very much, and congrats on all the progress since the last call. So, you now have the construction permit, or the project has a construction permit for Dow, and you mentioned preliminary FID in 27. Maybe talk to us a little bit more, to the extent you can, about what needs to happen to get to preliminary FID, and then as we think about the milestones that you'll put up for, you know, in the slides when we get to 4Q looking out to 2027, And would preliminary FID be the milestone for the DAO project, or are there some other things you would also put on that list?",
+   "startSeconds": 2140.98,
+   "endSeconds": 2176.38
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "Thanks, Mark, for the question. You know, one of the most important assets that we have is our relationship with DAO. The opportunity to build a first project with an industrial giant of their capability that has a long history of building and successfully building large, complex megaprojects is a huge, huge benefit to X-Energy, and they have a proprietary and formalized gated decision process. By which they determine that an appropriate amount of engineering has been done, that the cost targets are being met, that the O&M assumptions have been validated. So they have a formal process through which they go through that, and then they take their decisions in their proprietary procurement process, they take those gated decisions to the board. And so... We're working closely with them. We have a good view as to when that will happen, you know, over the course of 27, but that will be a key milestone for the project, and we'll provide further guidance, or DAO will provide further guidance as appropriate, you know, in the months ahead.",
+   "startSeconds": 2178.38,
+   "endSeconds": 2253.53
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Mark Bianchi",
+   "speakerRole": "Analyst \u2014 PD Cowan",
+   "text": "Okay.",
+   "startSeconds": 2255.87,
+   "endSeconds": 2256.43
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "Thanks for that, Clay. And then I guess just on the\u2026 Can I answer your question?",
+   "startSeconds": 2256.89,
+   "endSeconds": 2259.53
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Mark Bianchi",
+   "speakerRole": "Analyst \u2014 PD Cowan",
+   "text": "Yeah, yeah. I mean, it sounds like, I guess, whatever preceding items to the preliminary FID really are on Dow's side, and that's a bit, you know, up to their process. I don't know if that \u2013 would you agree with that feedback?",
+   "startSeconds": 2260.58,
+   "endSeconds": 2276.58
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "It is their process, to be sure, and it is fed by both inputs from their side and inputs from our side, which will. Shape exactly when and how that decision is made.",
+   "startSeconds": 2276.58,
+   "endSeconds": 2292.01
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Mark Bianchi",
+   "speakerRole": "Analyst \u2014 PD Cowan",
+   "text": "Right. Okay. And then on the AEP announcement, I'm curious, there's a comment in there about the capital protections and financial safeguards provided by Amazon and X-energy. Could you talk about, you know, what that involves and how the risk sharing might be allocated between X-energy and Amazon? I mean, I'm sure there's lots of stuff that wouldn't. It would be proper to discuss in a public domain, but just to the extent you could give us a little more color on it would be helpful.",
+   "startSeconds": 2293.36,
+   "endSeconds": 2324.64
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "Well, we've defined the early scope of the project,",
+   "startSeconds": 2326.24,
+   "endSeconds": 2329.18
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Joseph Osha",
+   "speakerRole": "Analyst \u2014 Guggenheim",
+   "text": "feasibility, preparation of the construction permit,",
+   "startSeconds": 2329.48,
+   "endSeconds": 2332.2
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "you know, our community engagement, and the outline of what the commercial arrangement would be between Amazon and AEP. So it is a defined early scope. We'll develop all of the information that is necessary for AEP and the parties involved to make the next steps through the process. So I think, again, we benefit from working with very sophisticated parties. That have a structured proprietary process to move through the decision-making channels, and we're thrilled. We're thrilled that AEP has selected us to move forward at the Sullivan County site, which is a fantastic site for XE100 reactors and represents a really extraordinary opportunity. To the best of my knowledge, There is no investor-owned utility in the United States that has, you know, certainly chosen an SMR or an advanced technology like ours to proceed forward with the project, and it's the early stage, but, you know, you can't get to the second stage unless you start with the first stage, and I think we are in a unique, advanced position, you know, in that regard.",
+   "startSeconds": 2332.82,
+   "endSeconds": 2419.68
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Okay, thanks, Clay. I'll turn it back.",
+   "startSeconds": 2422.36,
+   "endSeconds": 2423.82
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "And your next question comes from the line of Joseph Osha with Guggenheim Securities. Please go ahead.",
+   "startSeconds": 2426.82,
+   "endSeconds": 2432.04
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Joseph Osha",
+   "speakerRole": "Analyst \u2014 Guggenheim",
+   "text": "Thanks, and good morning. Thanks for taking my question. Just following up a little bit on the previous one, obviously the DAO FID is important, but in your materials you also talk about procuring long lead time materials as part of that process of getting ready to build. Can you talk about some of the key challenges there and things we should be looking for?",
+   "startSeconds": 2433.86,
+   "endSeconds": 2454.48
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "Well, thanks for the question, Joe. Part of our strategy is, you know, we are playing to get to scale and to get to scale relatively quickly. And that means that we have to make early investments to ensure that the supply chain for graphite, for steel forging, for enriched material, for steam generator tubes. You know, that those materials are available in the capacity that we need when we need it, and so we've chosen to make some early investments to secure capacity and to buy early material with the full expectation that when our customers reach their investment decisions, they will take over those obligations on a go-forward basis. So, why are we doing that? We are doing that to accelerate the development of our supply chain so we and our customers will have confidence that it's there when they need it. So, you've seen, over the course of the last several months, we've announced the securing of capacity at Doosan Enerbility for our large steel components. You've seen us announce Capacity reservations and material from Toyo Tanso and SGL for graphite. We recently announced an early procurement of material for steam generator tubes from Alleima. So all of these strategies are really to support the development of our supply chain and ensuring I'm agreeing that it is available. For our customers when they need it. And I think it's a smart and appropriate and limited use of our capital and balance sheet to support our long-term goals.",
+   "startSeconds": 2456.22,
+   "endSeconds": 2581.39
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Joseph Osha",
+   "speakerRole": "Analyst \u2014 Guggenheim",
+   "text": "Yeah, thank you. And just a quick follow-up. I know we're out into the future here, but we've got Dow FID in hand. We start building. What would be the timing of when you go back to the NRC for an operating permit? Does that process take maybe a year or so? Just talk a little about what that looks like as we get closer to operations.",
+   "startSeconds": 2584.61,
+   "endSeconds": 2606.39
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "Yeah, the work is already in development. You know, we previously guided that the, you know, we expect that first project to be online in the early 2030s. So we are planning for, you know, we expect the operating license review period to be about 18 months. That will conclude. Just before we load fuel and begin the startup and commissioning process. So, you know, we have an ample period of time to do the work, to prepare that operating license, and probably, you know, you can kind of think in terms of us following it with the NRC, you know, probably about two years before the project goes into commissioning. So we're well ahead where we need to be. And we kind of highlight that. In our, on page four of the deck that we submitted today.",
+   "startSeconds": 2607.89,
+   "endSeconds": 2673.38
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Joseph Osha",
+   "speakerRole": "Analyst \u2014 Guggenheim",
+   "text": "Okay, great. Thanks very much for the additional caller. I'll turn it over.",
+   "startSeconds": 2675.08,
+   "endSeconds": 2678.82
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "And your next question comes from the line of David Arcaro with Morgan Stanley. Please go ahead.",
+   "startSeconds": 2681.26,
+   "endSeconds": 2686.04
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "David Arcaro",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Okay, thanks so much. Good morning. Congratulations on all the operational milestones that you've achieved over the past quarter. I did, let's see, I wanted to ask maybe more broadly, following the midterm elections, do you see any changes to overall levels of support for nuclear and fuel production, maybe at the federal level, post-election?",
+   "startSeconds": 2688.24,
+   "endSeconds": 2711.76
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "Honestly, no. Our industry has been one of the rare, unique, bipartisan issues in Washington for almost the last eight years, and it's been really extraordinary, and we anticipate that that will continue going forward. We've already had. You know, we've continued to have discussions with both sides of the aisle. It's always been our practice. You know, I'm in the energy business. My interest is long-term, durable policy support. And so we've always worked to maintain the strong bipartisan support. We've benefited from it. I think it will be an asset for us going forward. And so, you know, the Republican-controlled Congress and the administration has been great. The Biden administration in the previous term was great for nuclear, and we anticipate we'll continue to see strong support across the board going forward. I mean, we're really in a fortunate... But quite frankly, it's earned and it's deserved because there is broad recognition of the role that nuclear can play in national security, in energy security, and in addressing the needs for climate change. So whatever your motivation is. Sometimes they come from different sides or different corners, but they all get to the same answer, which is the United States and the world needs a massive deployment of new nuclear power to meet our national interests. And so I think we're going to continue to be in a strong position. Yeah, makes sense. Okay, thanks so much.",
+   "startSeconds": 2714.08,
+   "endSeconds": 2839.9
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "David Arcaro",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "And then I was wondering, maybe on the NRC side of things, you know, you've got the construction permit here for the Dow project ahead of schedule. I'm curious if you could talk about, is that replicable now for future projects? Could it be even faster? Kind of what's the aspiration for the next one that you would submit?",
+   "startSeconds": 2840.9,
+   "endSeconds": 2862.2
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "Yes and yes. A tremendous amount of the work. I mean, because remember, David, like the nuclear island, the reactor and the nuclear steam supply system, that is where all of our safety-related systems exist, and that package will be the same for our first and our subsequent plants. And so all of the engineering and safety analysis that was required to get that approved for the Dow project will be, you know, replicable for Energy Northwest, for AEP, and on and on. So we do anticipate that, you know, this process, it took us 17 months from the time it was docketed until it was issued. We anticipate that that will go down substantially for each subsequent application. The unofficial guidance that we've heard that the NRC has provided to us is that their goal, their objective, is to get it to something in the range of 6 to 12 months. So, I've told... You, I've told others for many months now that, you know, the regulatory framework, the regulatory risk can be well managed, and, you know, the regulatory pathway is not on the critical path for any of our projects. I'll say that again. Regulatory approval is not on the critical path for any of our projects. It really relates more to the supply chain, which is why we are making early investments in the supply chain, because that's the best opportunity to reduce schedule on our future projects.",
+   "startSeconds": 2863.2,
+   "endSeconds": 2990.06
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Great. Makes a lot of sense. Thank you.",
+   "startSeconds": 2993.26,
+   "endSeconds": 2994.62
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. And your next question comes from the line of Jeremy Tonette with J.P. Morgan. Please go ahead.",
+   "startSeconds": 2997.17,
+   "endSeconds": 3002.15
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Hi, good morning. Hi, Jeremy.",
+   "startSeconds": 3004.35,
+   "endSeconds": 3007.11
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Daniel Gross",
+   "speakerRole": "CFO",
+   "text": "I just wanted to come back to this announcement",
+   "startSeconds": 3008.51,
+   "endSeconds": 3012.13
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "David Arcaro",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "with AEP and Amazon here. And if I look across AEP's footprint, there's a lot of coal plant retirements. It's a large footprint, and I imagine there's other overlap with Amazon.",
+   "startSeconds": 3012.13,
+   "endSeconds": 3026.27
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Daniel Gross",
+   "speakerRole": "CFO",
+   "text": "How much could this serve as a template for future announcements? Is there anything that we should be thinking about there?",
+   "startSeconds": 3026.99,
+   "endSeconds": 3034.71
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "I would love for you to think about it. I'm not in a position to preview future announcements, but neither will I argue with the... Conclusion or the deduction that you've made.",
+   "startSeconds": 3037.51,
+   "endSeconds": 3055.5
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seth Basham",
+   "speakerRole": "Analyst \u2014 Redbush Securities",
+   "text": "Got it. That's my only question. Thank you very much. Appreciate it.",
+   "startSeconds": 3058.45,
+   "endSeconds": 3062.59
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Thanks, Jeremy.",
+   "startSeconds": 3064.03,
+   "endSeconds": 3064.89
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "And our next question comes from the line of Nate Pendleton with Texas Capital. Please go ahead.",
+   "startSeconds": 3066.91,
+   "endSeconds": 3072.27
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Nate Pendleton",
+   "speakerRole": "Analyst \u2014 Texas Capital",
+   "text": "Good morning, and congrats on the continued progress. Can you walk us through the non-nuclear test program at Frederick? What have the tests at X-Tax shown so far? Maybe how is testing of key components sequenced against design finalization in Dow's 2027 investment decision?",
+   "startSeconds": 3073.63,
+   "endSeconds": 3093.26
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "So, we have done some \u2013 we're doing initial testing now on graphite components and some of our less material but nonetheless important components. In other words, the activity at Frederick... At the EXAC facility is not a significant input to Dow's next investment decision. You can really think about this facility as a place, you know, it's not whether things work. It's the process that we will use to install them. It's an opportunity to validate our manufacturing processes, to validate our long-term O&M assumptions, and so that's really, you know, the work that will go on at Frederick. The main thing that we will do is, over the course of the next couple of years, we will bring to operation our helium test loop. So this will be a helium test loop where we will exercise and validate all of our mechanical systems that operate in the helium environment. And there aren't very many mechanical systems that operate in the helium environment. You can really think as basically three. Our fuel handling system, our helium circulator system, and our control rods and our control rod drive mechanisms. So, we will test those components in the helium environment just to assure, again, it goes to how we install them, how we do O&M on them over the course of the life of the plant. That's really, that's the best picture I can provide to you as to the data, the type of data we'll be collecting out of our XTAC facility. Great question.",
+   "startSeconds": 3098.29,
+   "endSeconds": 3225.42
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Nate Pendleton",
+   "speakerRole": "Analyst \u2014 Texas Capital",
+   "text": "Got it. Thanks for that, Clay. And perhaps, can you talk about your irradiation campaign at the ATR, since I believe it should be nearing completion at this point? What has the team learned, and how do those results line up with what you're expecting?",
+   "startSeconds": 3226.81,
+   "endSeconds": 3242.09
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "I don't think \u2013 I don't have any news to report to you on that. You're right. We're still \u2013 it's a very, very exciting campaign that we're going. I'll tell you, we've been \u2013 the interim results that we have obtained have met all of our expectations. But we'll complete the campaign, we'll do the full assessment, and we'll provide, you know, an appropriate report, you know, thereafter. But, yeah, it's nothing like having your own fuel under a radiation at the advanced test reactor in Idaho and seeing it perform to expectations. It's, you know, it's kind of like watching your child. You know, play sports, seeing them succeed. It's a very, very satisfying part of our campaign.",
+   "startSeconds": 3244.82,
+   "endSeconds": 3301.86
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Nate Pendleton",
+   "speakerRole": "Analyst \u2014 Texas Capital",
+   "text": "That's great. Thanks for all that detail, and congrats again.",
+   "startSeconds": 3303.94,
+   "endSeconds": 3306.2
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "All right. Thank you. And your next question comes from the line of Seth Basham with Redbush Securities. Please go ahead.",
+   "startSeconds": 3309.26,
+   "endSeconds": 3314.92
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seth Basham",
+   "speakerRole": "Analyst \u2014 Redbush Securities",
+   "text": "Thanks a lot. Good morning, and thanks for taking my question. Back to the DAO project, you mentioned that you're still completing the design for the XE100 reactor. Is this a prerequisite for preliminary FID by DAO?",
+   "startSeconds": 3316.84,
+   "endSeconds": 3331.6
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "Do you complete the design?",
+   "startSeconds": 3334.26,
+   "endSeconds": 3335.28
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Correct.",
+   "startSeconds": 3335.78,
+   "endSeconds": 3336.48
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "Is that your question?",
+   "startSeconds": 3337.16,
+   "endSeconds": 3338.58
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "No. No, it's not.",
+   "startSeconds": 3338.74,
+   "endSeconds": 3341.62
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "No, we'll have the design complete before we start construction, but we're still in the final design process, the manufacturing drawings. Detailed construction plans. We're still in that phase, and that will not be completed before DAO takes its preliminary investment decision. It will be completed before we start construction.",
+   "startSeconds": 3342.66,
+   "endSeconds": 3372.46
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seth Basham",
+   "speakerRole": "Analyst \u2014 Redbush Securities",
+   "text": "Got it. That's helpful. I mean, just given the history of the industry with... Cost overruns, with Darlington being the most recent example, from engineering-related problems, how should we think about the level of engineering that's necessary before DAO gives FID? Are we talking class three or something even more detailed?",
+   "startSeconds": 3374.0,
+   "endSeconds": 3394.17
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Well, I love this question.",
+   "startSeconds": 3395.63,
+   "endSeconds": 3401.76
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "And I have to acknowledge my bias. Seth, I've been around this industry. I've been a participant and an observer of it for 30 years. And there is a reason when I came back to this industry that I joined X-Energy with their Generation 4 technology. Like, I have a strong bias. It is my view. That the future belongs to advanced technologies that have a meltdown-proof design, that have a forensic safety, that have a simpler design with fewer components, with less steel, with less concrete. And the reason I believe that is because I think we have to make these plants easier to build. Now, we also have to avoid other mistakes that have been made in our industry in the past, like starting construction before you have it completely designed. And so, you know, we observe closely everything that is happening in our sector. And it does not intimidate us. It validates the choices that we've made when we see challenges across the sector, because we set out. At the beginning, to bring a technology to the marketplace that could address the number one risk that has held nuclear power plants back. And that is the inability to deliver these projects on time and on budget due to the increasing complexity of these designs. So we've simplified. We've learned the lessons. We'll get the engineering and design work done before we start construction. We'll get, we'll have an acceptable cost target. Our objective, our belief, is that whatever Dow and Exyn or Dow publishes as the initial cost and the initial schedule, that we will be in a confident position to meet that. I think once we do that, when we do that, The world will be the path to our door. And even in addition to the backlog of projects that we have already, many more will come. So that's the game. That's the game for us. And we are intensely, intensely focused on succeeding on that front and avoiding the mistakes that have been made in the past. So, you know, you've hit on something that I'm quite passionate about. It's what X-energy is taking its reputation on, and we intend to. Exceed and succeed on our first project.",
+   "startSeconds": 3402.62,
+   "endSeconds": 3568.07
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seth Basham",
+   "speakerRole": "Analyst \u2014 Redbush Securities",
+   "text": "Great insight. Thank you so much.",
+   "startSeconds": 3569.93,
+   "endSeconds": 3571.49
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. And that concludes our question and answer session. I would like to hand it back to Claysell for closing remarks.",
+   "startSeconds": 3573.59,
+   "endSeconds": 3579.51
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Clay Sell",
+   "speakerRole": "CEO",
+   "text": "Well, thank you everyone for joining us today. We look forward to sharing additional updates next quarter as we continue to execute against our near-term milestones and show you how we are continuing to position the company to be a leader in the nuclear industry. I really appreciate your time. I appreciate your questions. It's 9.01, and we're happy to close it down right on schedule. Thank you.",
+   "startSeconds": 3582.35,
+   "endSeconds": 3607.55
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you, presenters. And ladies and gentlemen, this concludes today's conference call. Thank you all for joining. You may now disconnect.",
+   "startSeconds": 3609.14,
+   "endSeconds": 3615.44
+  }
+ ],
+ "corrections": []
+}

@@ -1,0 +1,721 @@
+{
+ "eventId": "30d6d763-277b-4601-aaa9-54a76cc150e9",
+ "ticker": "SKHY",
+ "eventTitle": "Q3 FY2026 Earnings conference call (announced in 6-K)",
+ "callDate": "2026-10-28T00:00:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 88,
+ "totalTurnCount": 88,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 9,
+   "speakerName": "Park Sung-hwan",
+   "speakerRole": "Other",
+   "text": "Good morning, and thank you for attending SK Hynix earnings release conference call. Today, we will begin with SK Hynix's earnings presentation, followed by a Q&A session. Please press star 1, that is star and 1, if you have any questions. Please note that the presentation will be interpreted simultaneously, and Q&A session will be interpreted consecutively. With that, we are now ready to begin. Good morning, afternoon, and evening. This is Park Seonghwan, head of IR at SK Hynix. Welcome to the SK Hynix 2026 third quarter earnings release conference call. Allow me to introduce the executives present here with me today. We're joined by President and CEO, Gwang Nohjung, CFO, Kim Woo-hyun, head of DRAM Marketing, Park Joon-dok, head of NAND Marketing, Song Chang-seok, and head of HBM Sales and Marketing, Kim Ki-tae. Let me issue a disclaimer that our third-quarter results included in this conference call are consolidated figures and provisional in nature, as the external auditor's review has not yet been completed. Accordingly, they remain subject to change. In addition, forward-looking statements, including market outlook and the company's plans, may vary depending on changes in macroeconomic and market circumstances. With that, we will now begin SK Hynix earnings release conference call for the third quarter of 2026. Before we begin the earnings presentation, CEO Gwang Nohjung will first speak on the Solidigm IPO and shareholder returns. Following this, CFO Kim Un-hyun will present third quarter earnings, the company's future plans, and market outlook. Good morning, everyone. This is CEO Hwang Muzhong. I would like to express my sincere gratitude to our shareholders for your unwavering interest and trust in SK Hynix, even amid the recent heightened market volatility. Today, I would like to speak directly to you about our decision regarding Soledyn's IPO, which has recently attracted considerable market attention and a special dividend to share the returns on our strategic investment with our shareholders. First, Solidigm has been exploring financing options to support initiatives such as expanding its manufacturing footprint to meet demand growth. Among the options considered, raising external capital through an IPO was expected to ease our investment burden and increase our capacity for shareholder returns. However, after carefully considering recent financial market volatility and the correction in semiconductor stocks, Solidigm has concluded that an IPO would not fully deliver the anticipated benefits at this time and has therefore decided to discontinue its review of potential pre-IPO and IPO options. Solidigm will continue to strengthen its competitiveness and pursue growth opportunities in the AI data center storage market. Investments and financing arrangements to support these efforts will be pursued in a manner that enhances the corporate and shareholder value of both Solidigm and SK Hynix. We have upheld the principle of sharing the majority of the returns from our strategic investments with our shareholders. By using those returns to replenish our capacity for shareholder returns, which may temporarily decline as we invest for the future, we aim to protect our shareholders' interests while continuing to invest boldly in sustainable growth. In line with this principle, we intend to return the gains realized from our investment in Kioxia this year to our shareholders through a special dividend. We will remain steadfast in this commitment, ensuring that our shareholders directly benefit from the success of our strategic investments. Our Chief Financial Officer will now present this quarter's results and outlook, along with the details of our shareholder return plan. Thank you. Good morning, everyone. This is CFO Kim Woo-hyun. Allow me to first introduce the company's performance for the third quarter of 2026. In the third quarter, tight supply and demand conditions continued due to growing demand for AI memory, leading to sustained rise in memory prices. Both DRAM and NAND recorded high price increase rates for a second consecutive quarter, driven by continued price hikes centered on HBM, server DRAM, and enterprise SSD. Consequently, third-quarter revenue increased by 32% quarter-on-quarter and 328% year-on-year, reaching 104.6 trillion won. This marks the first time quarterly revenue surpassed 100 trillion won, setting a new record high. For DRAM, we expanded sales centered on AI servers achieving sequential bid shipment increase of approximately 10% as planned. In particular, full-scale mass production and shipments of HBM4 commenced in the third quarter. Additionally, shipments of server DDR5 increased by over 40% compared to Q2, driving overall growth in DRAM bid shipments. With continued strength in conventional DRAM prices and an expanding sales mix of HBM4, which commands higher prices in the prior generation, DRAM ASP rose by high 20%, recording a high growth rate similar to the previous quarter. Fernand, although bid shipments decreased slightly compared to Q2 as we adjusted sales to focus on high-value-added products such as 321-layer TLC Enterprise SSDs, ASP rose by mid-20% due to overall price strength and an expanded SSD mix. Despite unfavorable exchange rate effects due to the strong Korean won, product price increases and the expanded sales of high-value-added products led to an operating profit of 83.3 trillion won for the third quarter. This represents a 38 percent increase quarter-on-quarter and a 632 percent increase year-on-year. Operating profit margin also improved by three percentage points quarter-on-quarter to reach 80%, setting new all-time quarterly records for both operating profit and operating profit margin. In the third quarter, depreciation and amortization expenses totaled $4.3 trillion. EBITDA reached $87.7 trillion, with an EBITDA margin of 84%. Regarding major non-operating items, foreign exchange-related net loss of 11.6 trillion won due to exchange rates decline and valuation losses on investment assets of 22.9 trillion won were reflected, resulting in total net non-operating expenses of 32.6 trillion won. Consequently, income before tax was 50.7 trillion won, net income was 39.8 trillion won, and net profit margin was 38 percent. As of the end of the third quarter, cash and cash equivalents stood at 114.5 trillion won, an increase of 26.5 trillion won from the end of the previous quarter. Interest-bearing debt decreased by 2.8 trillion won to 15.8 trillion won. As a result, net cash expanded to 98.7 trillion won, and debt-to-equity ratio improved by 2 percentage points compared to the end of the previous quarter to 5 percent. Next, I will discuss the market outlook. The AI market is evolving endlessly. As AI leads to productivity improvements and new revenue generation in various areas such as software development, customer response, and search, a virtuous cycle is forming where increased AI usage leads to further infrastructure investment. Such changes are evident in the scale of investment and the power capacity secured by major global cloud service providers. According to recent estimates from market research firms, global CSP CapEx is projected to grow by more than 60% in 2027, while secured power capacity is also expected to increase by over 100% year over year. More notably, this growth will not stop next year. The global AI data center infrastructure market is expected to grow at a high annual growth rate of 40% until 2030, driven by the commercialization of AI services and the expansion of application areas. This mid- to long-term growth trend is expected to continue. In particular, as AI plans complex tasks and carries them out over extended periods using multiple tools, AI compute requirements, and the volume of data generated, transferred, and stored are rising sharply. Consequently, demand growth across the entire memory sector is significantly exceeding initial expectations. AI infrastructure investment is now moving beyond the initial phase, which relied on preemptive spending by a handful of players as participation broadens to include more enterprises and national governments. Accordingly, even allowing for some potential investment adjustments, we expect growth in AI infrastructure investment to remain robust. In the short term, enterprise and personal AI are expected to lead demand growth, while in the mid to long term, physical AI such as autonomous driving and robotics is expected to broaden the scope of demand. While shipment volumes for PCs and mobile devices are expected to decrease due to cost burdens from rising memory prices and supply shortages, AI infrastructure demand growth is expected to more than offset this decline, sustaining growth in the overall memory market. On the other hand, memory supply cannot keep pace with this level of demand growth. Thus, we expect it to be difficult to fully meet customers' volume requirements in the near term. Given the complexities involved in implementing leading-edge processes and the lead times required to construct new production facilities, a situation where supply cannot keep up with demand is expected to persist for some time, a constraint projected to continue through 2030. Despite the high level of demand, considering actual supply conditions, achievable demand growth for 2027 is expected to be at a similar level to this year, with growth rates of mid-20% for DRAM and high 10% for NAND. We expect this favorable market environment to be a strong foundation supporting the company's earnings growth next year as well. Based on our expanded production capacity and competitiveness in high-value-added products, we plan to achieve results at a significantly higher level, both in terms of absolute revenue and profit. Next, I will discuss the company sales plan for the fourth quarter and our future operational direction. In the fourth quarter, we plan to further accelerate supply expansion to respond more proactively to market demand. First, for DRAM, production increases due to the expansion of 1C nanometer process, and increased HBM4 production through N15X ramp-up will occur simultaneously. Consequently, fourth-quarter shipment volume is expected to grow meaningfully by mid-20% sequentially. For conventional DRAM, we are rapidly increasing the portion of 1C nanometer products for server applications. In the fourth quarter, we plan to further strengthen our portfolio centered on high-value-added server products by expanding sales of 1C nanometer-based DDR5 and AI server LPDDR5 SOCAM. Our shipments of 12 high HBM4 are proceeding smoothly according to the schedule agreed with our major customers. To actively respond to surging customer demand, we're accelerating N15X ramp and plan to reach full capacity by the end of the year. Accordingly, in the fourth quarter, HBM4 is expected to surpass HBM3E in both its share of total HBM shipment volume and revenue, establishing it as our flagship product. The company has finalized negotiations with major customers for next year, including HBM volume and prices. These negotiations faithfully reflect the increased product value of HBM4. As a result, we expect the profitability gap between HBM and conventional DRAM to narrow meaningfully. For an end, we plan to expand the portion of our flagship 321 layer process to over 50% of domestic capacity in the fourth quarter. Through this, we will expand the supply of 321-layer enterprise SSDs, and fourth-quarter NAND bid shipments are expected to increase by mid-single percent sequentially. Building on the supply expansion, we plan to further broaden the role and business opportunities of NAND in the AI infrastructure market. We will expand the supply of high-performance, high-density enterprise SSDs suited for KV cash tiering. In the mid to long term, through HBF and system optimization technologies, we aim to evolve MEND into a core solution that enhances AI service. And cost efficiency. To improve visibility into mid-to-long-term demand and secure a stable growth foundation, we're continuously expanding long-term agreements with customers. To date, we have signed LTAs with 14 key customers, including major global CSPs. While LTEs typically operate on a five-year basis, we're proactively discussing extension of existing contract periods with some customers. The fact that customers are requesting longer-term collaboration based on our product roadmap and supply capabilities indicate that LPEs are evolving to strengthen customer relationships and business continuity. While pricing structures vary by customer and product, they are generally designed to reflect market conditions within a price range agreed upon with the customer. Furthermore, to ensure that customers' purchase plans lead to actual orders and shipments, we have included safeguards such as deposits. This structure not only supports our stable profitability, but also allows us to capture opportunities from market improvements by reflecting improvements in market prices and product value. The volume secured under LTAs currently account for more than 50% of our total capacity for 2027 and 2028, establishing a foundation for mid- to long-term profit stability and demand visibility. Meanwhile, to respond to mid-to-long-term customer demand and growth opportunities, we are continuously pursuing investments to expand production capabilities. We expect capital expenditures in 2027 to increase significantly compared to 2026 as we invest in equipment to expand the share of leading-edge processes and ramp up our first fab in Yongin, while domestic and overseas infrastructure investments accelerate. The scale and execution timing of investment will be determined by considering mid- to long-term demand visibility secured through customer discussions, product competitiveness, profitability, and investment efficiency. Finally, let me explain shareholder returns. Last August, we announced the shareholder return plan, including $14 trillion of share acquisition and cancellation, and indicated that we would provide details on the size and method of additional shareholder return in the third quarter earnings call. Today, let me provide an update on the implementation of that plan and outline additional shareholder returns that reflect our improved business performance and investment results. The company has decided to pursue shareholder return of approximately 100 trillion won for the 2026 fiscal year. We plan to execute cash dividends of 30 trillion won or more and share acquisition cancellations of 60 trillion won or more, including the 40 trillion won announced in August. Of this, the 40 trillion won share acquisition was completed last week and will be canceled shortly. Through dividends, we will directly share the results of our earnings with shareholders and continuously acquire and cancel shares to ensure that the per share value appropriately reflects our intrinsic value. Through this, we will fulfill our promise to return over 50% of free cash flow to shareholders. Today, the board of directors resolved on cash dividends of 14 trillion won and a share acquisition of 20 trillion won. Of this, treasury shares to be utilized for executive and employee compensation is expected to be approximately 10 trillion won. Excluding this, shareholder return for the third quarter is approximately 24 trillion won. I will now provide details on each. First, we are expanding cash dividends to reflect Earnings Improvement and Investment Results. We will determine dividend levels based on operating performance, and in cases where substantial investment gains occur, we will share those results additionally with shareholders through special dividends. We will utilize the results not only from the proof of our core business, but also the realization of value from our invested assets as a source of shareholder returns. Accordingly, dividend for third quarter has been decided at 20,001 per share, totaling 14 trillion won. This consists of a 10,001 dividend reflecting earnings improvement and a 10,001 special dividend to share the investment results from Kioxia. We plan to return most of the gains from our investment in Teoxia to shareholders through a special dividend. A portion will be paid as part of this quarter's dividend, with the remainder included in the year-end dividend once our financial results for FY2026 have been finalized. Second, we will continue to acquire shares each quarter. The size of quarterly share acquisition will be determined through board resolutions that consider share price, market conditions, and cash flow. This quarter, we plan to acquire a total of 20 trillion won of shares. Of this, 10 trillion won is acquired for shareholder return purposes will be canceled in full. The $10 trillion one acquired for executive and employee compensation purposes, as mentioned earlier, is not included in the 2026 fiscal year shareholder return amount. Moving forward, based on robust memory demand growth and the company's technological competitiveness, we will generate results in a stable manner and consistently share them with shareholders. Thank you. With that, we are now ready to take your questions.",
+   "startSeconds": 0.0,
+   "endSeconds": 1291.28
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Park Sung-hwan",
+   "speakerRole": "Other",
+   "text": "\uc9c0\uae08\ubd80\ud130 \uc9c8\uc758 \ub2f5\uc744 \uc2dc\uc791\ud558\uaca0\uc2b5\ub2c8\ub2e4. \uc9c8\ubb38\uc744 \ud558\uc2e4\ubd84\uc740 \uc804\ud654\uae30 \ubc84\ud2bc\uc5d0 \ubcc4\ud45c\uc640 1\ubc88\uc744 \ub204\ub974\uc2dc\uae30 \ubc14\ub78d\ub2c8\ub2e4. \uc9c8\ubb38\uc744 \ucde8\uc18c\ud558\uc2dc\ub824\uba74 \ubcc4\ud45c\uc640 2\ubc88\uc744 \ub204\ub974\uc2dc\uba74 \ub429\ub2c8\ub2e4.",
+   "startSeconds": 1295.86,
+   "endSeconds": 1308.24
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Now Q&A session will begin. Please press star 1, that is star and 1, if you have any questions. Questions will be taken according to the order you have pressed the number star 1. For cancellation, please press star 2, that is star and 2 on your phone. The first question will be provided by Peter Lee from Citigroup. Please go ahead with your question. \ub124, \uc548\ub155\ud558\uc138\uc694.",
+   "startSeconds": 1308.88,
+   "endSeconds": 1340.81
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Lee Se-cheol",
+   "speakerRole": "Analyst \u2014 Citigroup",
+   "text": "Citigroup\uc758 \uc774\uc138\ucca0\uc785\ub2c8\ub2e4. \uba3c\uc800 \uc88b\uc740 \uc2e4\uc801 \ucd95\ud558\ub4dc\ub9bd\ub2c8\ub2e4. \uc800\ub294 AI \uc218\uc694 \ubc29\ud5a5\uc131\uc5d0 \ub300\ud574\uc11c \uc880 \uc9c8\ubb38 \ub4dc\ub9ac\uaca0\ub294\ub370\uc694. \ucd5c\uadfc\uc5d0 AI \uc778\ud504\ub77c \ud22c\uc790 \uaddc\ubaa8 \ub300\ube44 \uc218\uc775\ud654 \uc18d\ub3c4\uac00 \uc9c0\uc5f0\ub418\uba74\uc11c \uc2dc\uc7a5 \uc77c\uac01\uc5d0\uc11c\ub294 AI \uc218\uc694\uc758 \uc9c0\uc18d\uc131\uc5d0 \ub300\ud574 \uc6b0\ub824\uac00 \uc9c0\uc18d\ub418\uace0 \uc788\uc2b5\ub2c8\ub2e4. \uc774\ub7ec\ud55c \uc0c1\ud669\uc5d0\uc11c SK\ud558\ub2c8\uc2a4 \ucc28\uc6d0\uc5d0\uc11c AI \ud22c\uc790 \ubaa8\uba58\ud140\uc774 \ud5a5\ud6c4\uc5d0\ub3c4 \uacac\uc801\uc774 \uc774\uc5b4\uc9c8 \uac83\uc73c\ub85c \ud310\ub2e8\ud558\uc2dc\ub294 \ud575\uc2ec \uadfc\uac70\uac00 \ubb34\uc5c7\uc778\uc9c0 \uace0\uacac \ubd80\ud0c1\ub4dc\ub9ac\uaca0\uc2b5\ub2c8\ub2e4. \uac10\uc0ac\ud569\ub2c8\ub2e4.",
+   "startSeconds": 1341.07,
+   "endSeconds": 1374.87
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Congratulations on the performance. And my question is with regards to the AI investment. Now, we see that the AI investment continues to grow, but then it seems as if the monetization following the AI demand or the AI infrastructure build-out is slow to be realized. So, as a result, there are some concerns in the market over the sustained AI demand. Then, against this backdrop, my question is, what is the company's basis for believing that the AI investment momentum will continue?",
+   "startSeconds": 1377.31,
+   "endSeconds": 1410.72
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Kim Ki-tae",
+   "speakerRole": "Other",
+   "text": "\uc9c8\ubb38 \uac10\uc0ac\ub4dc\ub9ac\uba70 \ub2f5\ubcc0 \ub4dc\ub9ac\ub3c4\ub85d \ud558\uaca0\uc2b5\ub2c8\ub2e4. AI \ud22c\uc790 \uc18d\ub3c4 \uc870\uc808\uc5d0 \ub300\ud55c \uc5ec\ub7ec \ub17c\uc758\uac00 \uc788\uc2b5\ub2c8\ub2e4\ub9cc \ub2f9\uc0ac\ub294 \uace0\uac1d\ub4e4\uc774 \uac1c\ubcc4 \ud504\ub85c\uc81d\ud2b8\uc758 \uc2e4\ud589 \uac00\ub2a5\uc131\uacfc \uc218\uc775\uc131\uc744 \ubcf4\ub2e4 \uba74\ubc00\ud788 \uc810\uac80\ud558\uba74\uc11c \ud22c\uc790 \uc9d1\ud589 \uc2dc\uc810\uacfc \uc18d\ub3c4\ub97c \uad6c\uccb4\ud654\ud558\ub294 \uacfc\uc815\uc73c\ub85c \ubcf4\uace0 \uc788\uc2b5\ub2c8\ub2e4. AI \ud22c\uc790 \ubaa8\uba58\ud140\uc774 \uc9c0\uc18d\ub420 \uac83\uc73c\ub85c \ubcf4\ub294 \uadfc\uac70\ub294 \ud06c\uac8c \ub450 \uac00\uc9c0\uc785\ub2c8\ub2e4.",
+   "startSeconds": 1413.74,
+   "endSeconds": 1436.54
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Thank you for the question. Now, we do understand that there is some discussion about pacing investment in AI, but we view this as part of the process where our customers are more closely examining the feasibility and profitability of individual projects and defining the timing and pace of investment. There are two main reasons behind our view that the AI investment momentum will continue. First, we are seeing customers' AI investment actually leading to greater adoption of AI services and producing business results. In their latest earnings release, major hyperscaler customers reported YOI growth of 30% to 80% in their cloud revenue. A substantial portion of which we believe is coming from expansion of their AI business. We are seeing more long-term contracts for large-scale enterprise AI solutions as well, while cloud order backlogs have grown two-fold to five-fold YOY. Paying users are steadily increasing as well, confirming growth in major customers' AI-related sales and financial performance across multiple areas. Given this trend, major customers' AI sales and cash flow will only improve, which will also help ease the current market concerns on investment burden.",
+   "startSeconds": 1438.61,
+   "endSeconds": 1591.63
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Kim Ki-tae",
+   "speakerRole": "Other",
+   "text": "\ub610\ud55c, \uba40\ud2f0\uc0ac\uc774\ud2b8 \uad6c\ucd95, \uc804\ub825 \ud655\ubcf4\uac00 \uc6a9\uc774\ud55c \uc911\uc18c\ud615 \ub370\uc774\ud130 \uc13c\ud130\uc758 \ud655\ub300, \uadf8\ub9ac\uace0 \uc790\uac00 \ubc1c\uc804 \ubc0f \ub0c9\uac01 \uae30\uc220 \uace0\ub3c4\ud654 \ub4f1 \uc81c\uc57d\uc744 \uadf9\ubcf5\ud558\uae30 \uc704\ud55c \uace0\uac1d\ub4e4\uc758 \ub2e4\uc591\ud55c \ub300\uc548\ub3c4 \ud22c\uc790 \ubd80\ub2f4 \uc644\ud654\uc5d0 \ub3c4\uc6c0\uc774 \ub420 \uac83\uc73c\ub85c \uc608\uc0c1\ud569\ub2c8\ub2e4.",
+   "startSeconds": 1593.08,
+   "endSeconds": 1607.98
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "And upgrading on-site power generation and cooling technology, which will help ease the investment burden.",
+   "startSeconds": 1622.94,
+   "endSeconds": 1630.06
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Kim Ki-tae",
+   "speakerRole": "Other",
+   "text": "\ub458\uc9f8\ub294 \ud22c\uc790 \uc8fc\uccb4\uac00 \uad6c\uc870\uc801\uc73c\ub85c \ub2e4\ubcc0\ud654\ub418\uace0 \uc788\ub2e4\ub294 \uc810\uc785\ub2c8\ub2e4.",
+   "startSeconds": 1631.8,
+   "endSeconds": 1635.92
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Second reason is that the investor base is becoming structurally more diverse.",
+   "startSeconds": 1636.96,
+   "endSeconds": 1642.56
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Kim Ki-tae",
+   "speakerRole": "Other",
+   "text": "A.I. \ud22c\uc790\ub294 \uc18c\uc218 \ube45\ud14c\ud06c\uc5d0 \uc9d1\uc911\ub418\uc5b4 \uc788\uc5b4 \ud2b9\uc815 \uae30\uc5c5\uc758 \ud22c\uc790 \uc870\uc815\uc774 \uace7 \uc804\uccb4 \uc218\uc694 \ubcc0\ub3d9\uc131\uc73c\ub85c \uc9c1\uacb0\ub418\ub294 \uad6c\uc870\uc600\uc2b5\ub2c8\ub2e4. \ud558\uc9c0\ub9cc \uc774\uc81c\ub294 \ud074\ub77c\uc6b0\ub4dc \uc0ac\uc5c5\uc790\ubfd0 \uc544\ub2c8\ub77c \uc77c\ubc18 \uae30\uc5c5\uc758 \uc790\uccb4 A.I. \uc778\ud504\ub77c \uad6c\ucd95, \uc18c\ubc84\ub9b0 A.I. \ud22c\uc790, \uadf8\ub9ac\uace0 \uc628\ud504\ub808\ubbf8\uc2a4 \uc218\uc694\uc5d0 \uc774\ub974\uae30\uae4c\uc9c0 \ud22c\uc790 \uae30\ubc18\uc774 \ube60\ub974\uac8c \ub113\ud600\uc9c0\uace0 \uc788\uc2b5\ub2c8\ub2e4. The early",
+   "startSeconds": 1644.5,
+   "endSeconds": 1677.08
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "AI investment was concentrated among the big tech, so a single company adjusting its investment could directly result in overall demand volatility. But today, the investor base is rapidly broadening, also including non-tech companies investing in their own AI infrastructure, sovereign AI, or on-prem demand. This marks a structural shift, where investment adjustment by some would be offset by increased demand from others.",
+   "startSeconds": 1677.08,
+   "endSeconds": 1708.53
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Kim Ki-tae",
+   "speakerRole": "Other",
+   "text": "\uc608\ub97c \ub4e4\uc5b4 \uae08\ub9ac \ubd80\ub2f4\uc73c\ub85c \uc77c\ubd80 \ud504\ub85c\uc81d\ud2b8 \ud22c\uc790\uac00 \ub454\ud654\ub418\ub354\ub77c\ub3c4 \uc815\ucc45 \uae30\ubc18\uc758 \uc18c\ubc84\ub9b0 AI \ud22c\uc790\ub098 \uae30\uc5c5\uc758 AI \ub3c4\uc785 \ud655\ub300\uac00 \uadf8 \uacf5\ubc31\uc744 \uba54\uc6b8 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \ub2e4\uc591\ud55c \uc8fc\uccb4\uac00 \uc11c\ub85c \ub2e4\ub978 \ub3d9\uae30\uc640 \uc7ac\uc6d0\uc744 \uac00\uc9c0\uace0 \ucc38\uc5ec\ud558\ub294 \ub2e4\uce35\uc801 \uad6c\uc870\uc5d0 \uae30\ubc18\ud558\uac8c \ub418\uc5b4 \uc804\uccb4 \ud22c\uc790 \ud750\ub984\uc5d0 \ud2b9\uc815 \uae30\uc5c5\uc758 \uc7ac\ubb34 \uc5ec\ub825\uc774\ub098 \ud22c\uc790 \uc870\uc815\uc774 \ubbf8\uce58\ub294 \uc601\ud5a5\uc740 \uc904\uc5b4\ub4e4\uace0 \uc788\uc2b5\ub2c8\ub2e4.",
+   "startSeconds": 1710.32,
+   "endSeconds": 1735.02
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "For example, even if investment in some projects slows due to interest rate pressure, policy-backed sovereign AI investment or broader corporate AI adoption can still fill the gap. With a multi-layered structure involving diverse participants with different motivations and resources, any single company's financial capacity or investment moderation affecting The overall investment trend is becoming limited.",
+   "startSeconds": 1736.9,
+   "endSeconds": 1765.28
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Kim Ki-tae",
+   "speakerRole": "Other",
+   "text": "\uc885\ud569\ud558\uba74 AI \ud22c\uc790\uc640 \uc218\uc694 \uac15\ub3c4\ub294 \uc2e4\uc81c \uc0ac\uc5c5 \uc131\uacfc\uc640 \ud22c\uc790 \uc8fc\uccb4\uc758 \ub2e4\ubcc0\ud654\ub97c \uae30\ubc18\uc73c\ub85c \ucda9\ubd84\ud788 \uacac\uc8fc\ud560 \uac83\uc73c\ub85c \ubcf4\uba70, \uba54\ubaa8\ub9ac \uc2dc\uc7a5\ub3c4 \uc218\uc694\uac00 \uacf5\uae09\uc744 \uc555\ub3c4\ud558\ub294 \uad6c\uc870\uc801 \uc218\uae09 \ubd88\uade0\ud615\uc774 \ub2f9\ubd84\uac04 \uc774\uc5b4\uc9c8 \uac83\uc774\ub77c \uc804\ub9dd\ud569\ub2c8\ub2e4.",
+   "startSeconds": 1766.42,
+   "endSeconds": 1782.02
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Also, in the memory market, we expect the current structural supply-demand imbalance, where demand outplaces supply, to continue for the time being.",
+   "startSeconds": 1793.63,
+   "endSeconds": 1802.93
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Park Sung-hwan",
+   "speakerRole": "Other",
+   "text": "Thank you very much. \ub2e4\uc74c\uc73c\ub85c \uc9c8\ubb38\ud574 \uc8fc\uc2e4 \ubd84\uc740 \uba54\ub9ac\uce20\uc99d\uad8c\uc758 \uae40\uc120\uc6b0\ub2d8\uc785\ub2c8\ub2e4.",
+   "startSeconds": 1807.25,
+   "endSeconds": 1818.37
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Kim Seon-woo",
+   "speakerRole": "Analyst \u2014 Meritz Securities",
+   "text": "\uc548\ub155\ud558\uc138\uc694. \uc800 \uba54\ub9ac\uce20\uc99d\uad8c\uc758 \uae40\uc120\uc6b0\uc785\ub2c8\ub2e4. \uc6b0\uc120 \ud6cc\ub96d\ud55c \uc2e4\uc801 \ub2e4\uc2dc \ud55c \ubc88 \ucd95\ud558\ub4dc\ub9bd\ub2c8\ub2e4. \ub610\ud55c \ucd5c\uadfc\uc5d0 \ud604\uc548\uc5d0 \uad00\ud574\uc11c \uc124\uba85\ud574 \uc8fc\uc2e0 \uad11\ub178\uc815 CEO\ub2d8\uc5d0\uac8c\ub3c4 \uc124\uba85 \uac10\uc0ac\ud558\ub2e4\ub294 \ub9d0\uc500 \ub4dc\ub9ac\uace0 \uc2f6\uc2b5\ub2c8\ub2e4. \uc800\ub294 \uc8fc\uc8fc\ud658\uc6d0 \uad00\ub828\ud574\uc11c \uc9c8\ubb38\uc744 \ub4dc\ub9ac\uaca0\uc2b5\ub2c8\ub2e4. \ucd1d \uc8fc\uc8fc\ud658\uc6d0 \ub0b4\uc5d0\uc11c \ubc30\ub2f9\uacfc \uadf8\ub9ac\uace0 \uc790\uae30\uc8fc\uc2dd \ub9e4\uc785, \uadf8 \ube44\uc911\uc744 \ub098\ub204\ub294 \ud68c\uc0ac \uce21\uc758 \uae30\uc900\uc774 \ubb34\uc5c7\uc778\uc9c0 \uc788\uc73c\uc2dc\ub2e4\uba74 \ub9d0\uc500 \uc880 \ubd80\ud0c1\ub4dc\ub9ac\uaca0\uc2b5\ub2c8\ub2e4. \uac10\uc0ac\ud569\ub2c8\ub2e4.",
+   "startSeconds": 1826.72,
+   "endSeconds": 1853.52
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Thank you. I would also like to congratulate the company on the outstanding performance, and I would like to especially thank the CEO, Gwang Nohjung, for the briefing on the company's update. Now, my question is with regards to the shareholder return. Now, what is the basis for the company to determine the proportion between the dividend payout and share acquisition out of the total shareholder return? Thank you very much for the question. Now, for us, we sought to balance between cash dividend and share acquisition and cancellation, or, meaning, between the direct way of sharing our improved performance with shareholders and raising the value per share by reducing the number of outstanding shares.",
+   "startSeconds": 1855.86,
+   "endSeconds": 1928.4
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Kim Woo-hyun",
+   "speakerRole": "CFO",
+   "text": "Thank you very much. Thank you very much.",
+   "startSeconds": 1928.4,
+   "endSeconds": 1947.6
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "First, we decided on cash dividend at a level that will be sustainable. For this, we reflected our performance improvement, as well as our historical dividend yield, global peers' dividend yield, and appropriate level of cash holding.",
+   "startSeconds": 1956.56,
+   "endSeconds": 1971.78
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Kim Woo-hyun",
+   "speakerRole": "CFO",
+   "text": "\uc774\ubc88 \ud0a4\uc625\uc2dc\uc5b4 \ud22c\uc790\ub85c \uac70\ub454 \uc131\uacfc\ub294 \uc9c1\uc811 \uccb4\uac10\ud558\uc2e4 \uc218 \uc788\ub3c4\ub85d \ud22c\uc790 \uc218\uc775\uc758 \ub300\ubd80\ubd84\uc744 \ud2b9\ubcc4 \ubc30\ub2f9\uc73c\ub85c \uc9c0\uae09\ud560 \uacc4\ud68d\uc785\ub2c8\ub2e4. \uc62c\ud574 \uacb0\uc0b0\uc774 \ub9c8\ubb34\ub9ac\ub418\uae30 \uc804\uc774\uc9c0\ub9cc \ud604\uc7ac\uae4c\uc9c0 \uc608\uc0c1\ub418\ub294 \ud22c\uc790 \uc131\uacfc\uc758 \uc77c\ubd80\ub97c \uc8fc\uc8fc \uc5ec\ub7ec\ubd84\uacfc \uba3c\uc800 \ub098\ub204\ub294 \uac83\uc774 \uc758\ubbf8 \uc788\ub2e4\uace0 \ud310\ub2e8\ud588\uc2b5\ub2c8\ub2e4.",
+   "startSeconds": 1985.52,
+   "endSeconds": 2009.48
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "And we also plan to share any meaningful return on our investment when it arises, namely the return on our investment in Kioxia, Most of it will be paid out in special dividend so that it can be actually felt by our shareholders. Although we have yet to close the books for this year, we decided that it would be meaningful to share at least part of the expected returns with our shareholders first. So part of the special dividend will be paid out early, in the third quarter, and the rest will be included in the year-end dividend after finalizing the return on investment.",
+   "startSeconds": 2025.77,
+   "endSeconds": 2063.78
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Kim Woo-hyun",
+   "speakerRole": "CFO",
+   "text": ". . Today, J.A. \uc8fc\uac00\ub294 J.A.\uac00 \ucc3d\ucd9c\ud558\uace0 \uc788\ub294 \uc774\uc775\uacfc \ud604\uae08 \ud750\ub984\uc744 \ucda9\ubd84\ud788 \ubc18\uc601\ud558\uc9c0 \ubabb\ud558\uace0 \uc800\ud3c9\uac00\ub418\uc5b4 \uc788\ub2e4\uace0 \ubcf4\uace0 \uc788\uc2b5\ub2c8\ub2e4. \uc774\ub7ec\ud55c \uc0c1\ud669\uc5d0\uc11c \uc790\uae30 \uc8fc\uc2dd\uc744 \ub9e4\uc785\ud558\uc5ec \uc18c\uac01\ud558\ub294 \uac83\uc774 \uc8fc\ub2f9\uac00\uce58\ub97c \ub192\uc774\ub294 \ud6a8\uacfc\uc801\uc778 \ubc29\ubc95\uc774\ub77c\uace0 \ud310\ub2e8\ud588\uc2b5\ub2c8\ub2e4.",
+   "startSeconds": 2072.47,
+   "endSeconds": 2095.85
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "After the cash dividend, the rest of the total shareholder return is allocated to share acquisition. We believe our share price today is undervalued, not adequately reflecting our earnings and cash flow. That is why we decided that share acquisition and cancellation would be an effective way of raising the per share value. The acquisition will continue every quarter within the annual size. And the size of the quarterly acquisition will be determined by the board of directors, considering such factors as the share price, valuation, cash flow, and so forth. Going forward, we will faithfully implement our shareholder return policy based on our robust cash generation, and we remain committed to continue to enhance our shareholder value.",
+   "startSeconds": 2117.28,
+   "endSeconds": 2180.96
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Park Sung-hwan",
+   "speakerRole": "Other",
+   "text": "Thank you very much.",
+   "startSeconds": 2181.96,
+   "endSeconds": 2184.84
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Park Sung-hwan",
+   "speakerRole": "Other",
+   "text": "We'll take the next question. \ub2e4\uc74c\uc73c\ub85c \uc9c8\ubb38\ud574 \uc8fc\uc2e4 \ubd84\uc740 \uace8\ub4dc\ub9cc\uc0ad\uc2a4\uc758 \uc774\uc900\ud76c \ub2f4\uc785\ub2c8\ub2e4.",
+   "startSeconds": 2184.94,
+   "endSeconds": 2193.06
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The following question will be presented by Junhee Lee from Goldman Sachs.",
+   "startSeconds": 2193.68,
+   "endSeconds": 2197.8
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Junhee Lee",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Please go ahead with your question. \ub124, \uc6b0\uc120 \uc88b\uc740 \uc2e4\uc801 \ucd95\ud558\ub4dc\ub9bd\ub2c8\ub2e4. \uc800\ub294 LTA \uad00\ub828 \ud55c \uac00\uc9c0 \uc9c8\ubb38\uc774 \uc788\uc2b5\ub2c8\ub2e4. \ud604\uc7ac \ud655\ubcf4\ub41c LTA \ubb3c\ub7c9\uc774 27, 28\ub144 \uc804\uccb4 \ucea1\ud30c\uc758 50% \uc774\uc0c1\uc774\ub77c\uace0 \ub9d0\uc500\ud558\uc168\ub294\ub370, I would like to ask you",
+   "startSeconds": 2198.02,
+   "endSeconds": 2221.2
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "how to look at the LTA's volume of 50% of the total capacity for the 2027 and 2028. So, what would it mean for the company's performance and potential for increment growth in the longer term? Thank you for the question. By increasing LTA coverage, our goal is to improve longer-term demand visibility, which can lead to stable revenue and earnings growth.",
+   "startSeconds": 2221.2,
+   "endSeconds": 2269.33
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Kim Ki-tae",
+   "speakerRole": "Other",
+   "text": "\uc774\ubbf8 \ud655\ubcf4\ud55c LTA \ubb3c\ub7c9\uacfc \ud604\uc7ac \uace0\uac1d\uc0ac\ub4e4\uacfc \uad6c\uccb4\uc801\uc73c\ub85c \ud611\uc758 \uc911\uc778 \uc218\uc694\ub97c \uc885\ud569\ud558\uba74, 2029\ub144\uae4c\uc9c0 \ud5a5\ud6c4 3\ub144 \ub3d9\uc548 \ub2f9\uc0ac\uc758 DRAM\uacfc HBM \ubb3c\ub7c9\uc740 \uc0ac\uc2e4\uc0c1 \ubaa8\ub450 \uc194\ub4dc\uc544\uc6c3\ub41c \uc0c1\ud669\uc785\ub2c8\ub2e4.",
+   "startSeconds": 2270.89,
+   "endSeconds": 2285.71
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "The volume already secured under LTAs and the demand currently being discussed with customers taken together means that our DRAM and HBM volume for the next three years through 2029 are effectively sold out. The volumes under discussion are based on customers' concrete purchasing plan and are highly likely to come through. Overall, we believe our medium-to-long-term sales visibility has significantly improved. As mentioned earlier, the volumes committed under LTAs account for more than 50% of total capacity in 27 and 28, and we plan to keep it similar over the medium to longer term. This arrangement will help us secure a reliable earnings space. At the same time, we can utilize the non-LTA capacity to flexibly respond to market conditions and demand for our next generation products to keep strengthening our future competitiveness. \ub2e4\uc74c \uc9c8\ubb38\ud574 \uc8fc\uc2ed\uc2dc\uc624. Thank you.",
+   "startSeconds": 2287.41,
+   "endSeconds": 2404.77
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Park Sung-hwan",
+   "speakerRole": "Other",
+   "text": "Next question, please. \ub2e4\uc74c\uc73c\ub85c \uc9c8\ubb38\ud574 \uc8fc\uc2e4 \ubd84\uc740 Bank of America\uc758 Simon Wooning\uc785\ub2c8\ub2e4.",
+   "startSeconds": 2404.87,
+   "endSeconds": 2412.45
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The following question will be presented by Simon Wooning from Bank of America. Please go ahead with your question.",
+   "startSeconds": 2412.95,
+   "endSeconds": 2418.9
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Simon Wooning",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Yes. Vancouver America's U\ub3d9\uc7ac\uc785\ub2c8\ub2e4. \uc81c \uc9c8\ubb38\uc740 \uc544\ubb34\ub798\ub3c4 \uacfc\uac70 \uba54\ubaa8\ub9ac \uc0ac\uc774\ud074 \uc911 \uc5b4\ub824\uc6e0\ub358 \uc2dc\uc808\uc774 \uc788\ub2e4 \ubcf4\ub2c8 \ud639\uc2dc \uacfc\uc789 \uc0dd\uc0b0 \uac00\ub2a5\uc131\uc5d0 \ub300\ud574 \uacbd\uc601\uc9c4\uaed8\uc11c \uc5b4\ub5a4 \ub300\uc751 \uc804\ub7b5\uc774 \uc788\uc73c\uc2e0\uc9c0 \uc880 \uc5ec\ucb64\ubcf4\uace0 \uc2f6\uc2b5\ub2c8\ub2e4. \uc9c8\ubb38 \ubc30\uacbd\uc740 \ud604\uc7ac \uac15\ud55c \uba54\ubaa8\ub9ac \uc218\uc694\uac00 \uc788\ub2e4 \ubcf4\ub2c8 Hynix\uac00 \uc6a9\uc778\ubfd0\ub9cc \uc544\ub2c8\ub77c \uc5ec\ub7ec \uac70\uc810\uc5d0\uc11c FAP\ub3c4 \uac74\uc124\ud558\uc2dc\uace0 \ub610 \uae30\uc874\uc758 CAPA\ub3c4 \ud655\ub300\ud558\uc2dc\uace0 \uc5c5\uadf8\ub808\uc774\ub4dc\ud558\uc2dc\ub294 \uac83 \uac19\uc544\uc11c. \ud639\uc2dc \uadf8 \uc218\uc694\uac00 \uc608\uc0c1\ubcf4\ub2e4 \uc801\uac8c \ub098\uc654\uc744 \ub54c \uc774\uac70\uc5d0 \ub300\ud55c \ub300\uc751 \uc804\ub7b5\uc774, \ub300\uc751 \uc804\ub7b5\uc774 \uc5b4\ub5a0\uc2e0\uac00 \uc880 \uad81\uae08\ud558\uace0\uc694. \uc800\ub3c4 \uc5ed\ub300\uae09 \uc2e4\uc801\uacfc \ud2b9\ud788 \uc8fc\uc8fc\ud658\ud658 \uc815\ucc45 \ub514\ud14c\uc77c\uc5d0 \ub2e4\uc2dc \ud55c\ubc88 \uac10\uc0ac\ub4dc\ub9bd\ub2c8\ub2e4.",
+   "startSeconds": 2419.86,
+   "endSeconds": 2473.78
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Now, my question is with regards to possible overproduction, and that is because there have been some challenging cycles in the past. So, the question or the concerns over possible overproduction come from the fact that now because of the very strong market demand that is continuing, Hynix continues to build either new fabs or build out or upgrade existing fabs, including the ones in Yongin. So then, what if demand were to fall short of expectations, then what would be the company's strategy or the management's plan against it? And I would also like to congratulate the company on the excellent performance as well as the very detailed shareholder return plan.",
+   "startSeconds": 2477.65,
+   "endSeconds": 2524.0
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Kim Woo-hyun",
+   "speakerRole": "CFO",
+   "text": "Yes, thank you. I will answer the question. Thank you. We have a strong customer service, and we have a lot of equipment that needs to be able to build the equipment and production space. However, we have a lot of customers that need to be able to build the equipment. I don't know.",
+   "startSeconds": 2526.84,
+   "endSeconds": 2556.44
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Thank you for the question. Now, it is true that the company is currently pursuing medium-to-long-term investment to accommodate the strong demand and secure enough space for the equipment and production needed for tech migration. But more investment or more fabs does not necessarily mean more supply. . .",
+   "startSeconds": 2558.64,
+   "endSeconds": 2581.88
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Kim Woo-hyun",
+   "speakerRole": "CFO",
+   "text": "The HBM is a high-quality product, and the production of the HBM is a high-quality product, and the production of the HBM is a high-quality product.",
+   "startSeconds": 2581.9,
+   "endSeconds": 2598.58
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "With the rising share of high-performance products like HBM and increasingly complex processes, more resources are needed for production. But increasing bit output with finer technology is becoming more and more limited. So our investment today is not only to expand production capacity, it is also intended to build the production base that is needed for a tech migration and expansion of high-value-add product line-up.",
+   "startSeconds": 2617.35,
+   "endSeconds": 2647.67
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Kim Woo-hyun",
+   "speakerRole": "CFO",
+   "text": "\ud22c\uc790 \uc9d1\ud589\uc740 \ub2e8\uacc4\uc801\uc73c\ub85c \uc774\ub8e8\uc5b4\uc9c8 \uc608\uc815\uc785\ub2c8\ub2e4. Thank you very much.",
+   "startSeconds": 2650.73,
+   "endSeconds": 2662.94
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Our investment will be executed in stages. The foundational infrastructure will be rated in advance for medium-to-long-term demand. But the key resources needed to increase supply, such as equipment move-in and mass production ramp-up, will be adjusted in line with demand. For example, for new fabs, including the Yongin Cluster and M17, we plan to accelerate construction of the shelf structure. But clean rooms will be opened in phases. This approach is specifically intended to allow flexible operation in the future.",
+   "startSeconds": 2697.5,
+   "endSeconds": 2733.82
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Kim Woo-hyun",
+   "speakerRole": "CFO",
+   "text": "Thank you very much.",
+   "startSeconds": 2743.13,
+   "endSeconds": 2745.93
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "And when assessing demand, we don't just look at the customer's CAPEX or demand forecast. We also review their financial health and funding capability, as well as the readiness of key supply chains, before reflecting this in our investment plan. Our own financial soundness is also an important parameter, while maintaining sufficient financial room in light of our medium to long-term net cash target and appropriate cash holding, We will manage the scale and pace of investment based on demand visibility and investment returns. So to sum up, we will prepare our medium-to-long-term supply infrastructure as planned based on improved demand visibility. But actual production capacity will be ramped up only in line with demand and profitability. If conditions do differ from our expectations, we will make sure to respond to any risks by flexibly adjusting our investment disbursement, production plan, and resource allocation.",
+   "startSeconds": 2760.43,
+   "endSeconds": 2885.32
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Park Sung-hwan",
+   "speakerRole": "Other",
+   "text": "Thank you.",
+   "startSeconds": 2888.26,
+   "endSeconds": 2889.78
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "We'll take the next question.",
+   "startSeconds": 2889.88,
+   "endSeconds": 2890.76
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The following question will be presented by J. Kwon from J. P. Morgan.",
+   "startSeconds": 2896.89,
+   "endSeconds": 2900.95
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "J. Kwon",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Please go ahead with your question. \ub124, \uc800\ud76c \ud638\uc2e4\uc801 \ucd95\ud558\ub4dc\ub9ac\uba70 \uc9c8\ubb38 \uae30\ud68c\uc5d0 \uac10\uc0ac\ud569\ub2c8\ub2e4. \uc11c\ub450\uc5d0\uc11c HBM \uc0ac\uc5c5 \uc804\ub9dd\uc744 \uacf5\uc720\ud574 \uc8fc\uc168\ub294\ub370, \ub354 \uad6c\uccb4\uc801\uc778 \ud604\uc7ac HBM4 \uacf5\uae09 \uc9c4\ud589 \uc0c1\ud669\uc774 \uc5b4\ub5a4\uc9c0 \uad81\uae08\ud569\ub2c8\ub2e4. \ub610 \uc544\uc6b8\ub7ec\uc11c \uc774\ud6c4\uc5d0 HBM4 \ubc0f \ucee4\uc2a4\ud140 HBM \uc900\ube44 \ud604\ud669\uc5d0 \ub300\ud574\uc11c\ub3c4 \uae30\ud68d \uacf5\uc720 \uc880 \ubd80\ud0c1\ub4dc\ub9ac\uaca0\uc2b5\ub2c8\ub2e4. \uac10\uc0ac\ud569\ub2c8\ub2e4.",
+   "startSeconds": 2901.47,
+   "endSeconds": 2929.35
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Congratulations on the good performance, and thank you very much for taking my question. Now, the HBM4 supply was mentioned earlier, but then I would like to get an update from the company on the specifics of the HBM4 supply. And also, can you also share your plan for the follow-ups, the HBM4E and custom HBM?",
+   "startSeconds": 2932.39,
+   "endSeconds": 2953.91
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Song Chang-seok",
+   "speakerRole": "Other",
+   "text": "\uc55e\uc11c \ub9d0\uc500\ub4dc\ub9b0 \ub300\ub85c 4\ubd84\uae30\uc5d0\ub294 HBM4\uac00 \ucd9c\ud558 \ubb3c\ub7c9\uacfc \ub9e4\ucd9c \ube44\uc911 \ubaa8\ub450 HBM3\ub97c \ud06c\ub85c\uc2a4\uc624\ubc84\ud560 \uac83\uc73c\ub85c \uc608\uc0c1\ud558\uace0 \uc788\uc2b5\ub2c8\ub2e4. \uc774\ub294 \uc591\uc0b0\uc774 \ucc28\uc9c8 \uc5c6\uc774 \uc9c4\ud589\ub418\uace0 \uc788\uae30 \ub54c\ubb38\uc785\ub2c8\ub2e4.",
+   "startSeconds": 2959.38,
+   "endSeconds": 2972.88
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Thank you very much for the question. Now, as mentioned earlier, HBM4 is expected to cross over HBM3E in the fourth quarter in both bid shipment and revenue share, thanks to mass production proceeding without disruption.",
+   "startSeconds": 2974.16,
+   "endSeconds": 2989.74
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Song Chang-seok",
+   "speakerRole": "Other",
+   "text": "KGSD \ud14c\uc2a4\ud2b8 \uac19\uc740 \uac1c\ubcc4 \uacf5\uc815\uc774 \uc544\ub2c8\ub77c \uc804\uccb4 \uacf5\uc815\uc744 \uae30\uc900\uc73c\ub85c \ub9d0\uc500\ub4dc\ub9b0 \uac83\uc785\ub2c8\ub2e4. \uc774 \uae30\uc900\uc73c\ub85c HM4\ub294 \uacc4\ud68d \uc218\uc720\ub97c \uc0c1\ud68c\ud558\uc5ec \ubaa9\ud45c\ub97c \uc0c1\ud5a5 \uc870\uc815\ud588\uace0, HM3\ub3c4 \ub2f9\ucd08 \uacc4\ud68d\ud588\ub358 \uc131\uc219 \uc218\uc720\ub97c \ucd08\uacfc \ub2ec\uc131\ud588\uc2b5\ub2c8\ub2e4.",
+   "startSeconds": 3004.1,
+   "endSeconds": 3021.66
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "In particular, our back-end yield refers to the entire process, not just individual steps like bump, stack, or KGSD test. On this basis, HBM-4 already exceeded its planned yield, so the target was revised up. HBM-3E has also surpassed the planned mature yield. For now, we are focused on maximizing productivity to meet strong customer demand. Our performance in the HBM business will once again demonstrate our unparalleled competitiveness. And of course, we are also steadily preparing for next generation products. For example, for the HBM4E, we already completed sample shipment in the second quarter. Development and qualification are moving ahead in line with customers' timeline. And looking further ahead, in addition to stable supply of standard HBM, we are seeing growing importance of custom HBM, which is optimized for each customer's system and workloads. So we are working closely with major customers on related projects. As the first supplier to our key customers, we will keep growing our HBM business, drawing on proven product competitiveness and reliable mass production capability.",
+   "startSeconds": 3032.48,
+   "endSeconds": 3173.74
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The following question will be presented by Dong Hee Han from SK Securities. Please go ahead with your question.",
+   "startSeconds": 3186.18,
+   "endSeconds": 3193.3
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Thank you for taking my question, which is also on the HBM, particularly on the possibility of lowering the HBM stacks. So what is the company's view on this possibility of having shorter HBM stack, and what would be the potential impact on the HBM business, including HBM shipment and profitability?",
+   "startSeconds": 3220.54,
+   "endSeconds": 3241.96
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Song Chang-seok",
+   "speakerRole": "Other",
+   "text": "HBM \uacf5\uae09\uc774 \ubd80\uc871\ud55c \uc0c1\ud669\uc5d0\uc11c \uace0\uac1d\uc740 \uc81c\ud55c\ub41c \ubb3c\ub7c9\uc73c\ub85c \ub354 \ub9ce\uc740 AI \uac00\uc18d\uae30\uc640 \uc2dc\uc2a4\ud15c\uc744 \uad6c\ucd95\ud574\uc57c \ud569\ub2c8\ub2e4. \uc774\uc5d0 \uc801\uce35 \ub2e8\uc218\ub97c \ub0ae\ucdb0 \ub3d9\uc77c \uc6a9\ub7c9 \uae30\uc900\uc73c\ub85c \ud655\ubcf4 \uac00\ub2a5\ud55c \ud050\ube0c \uc218\ub97c \ub298\ub9ac\ub824\ub294 \uc804\ub7b5\uc774\ub77c\uace0 \ubcf4\uace0 \uc788\uc2b5\ub2c8\ub2e4.",
+   "startSeconds": 3256.58,
+   "endSeconds": 3273.86
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Thank you for the question. Now, the recent moves by some customers to adjust HBM specifications. Illustrate that demand is indeed overwhelming supply. With HBM supply remaining constrained, customers need to build more AI accelerators and systems using limited quantity. So we see the stack lowering as a strategy to increase the number of cubes that can be obtained for the same capacity. Having said that, lower stack does not necessarily mean a proportionate decrease in HBM capacity. Even if it goes from 12-stack HBM4 to 8-stack HBM4E, the increase in capacity per die can offset a substantial part of the impact. So even when considering such adjustments, our medium-to-long-term HBM demand outlook remains unchanged. Demand remains so strong that customers' volume requirement is more than double that of what we can supply today, which is also indicative of customers' continued strong preference for our products.",
+   "startSeconds": 3275.84,
+   "endSeconds": 3395.56
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Song Chang-seok",
+   "speakerRole": "Other",
+   "text": "\uacf5\uae09 \uce21\uba74\uc5d0\uc11c\ub3c4 \uc601\ud5a5\uc740 \uc5c6\ub294\ub370\uc694. \ub3d9\uc77c \ube44\ud2b8 \ubb3c\ub7c9\uc744 \ub0ae\uc740 \ub2e8\uc218\ub85c \uacf5\uae09\ud558\uba74 \ud544\uc694\ud55c \ud050\ube0c \uc218\uac00 \uc99d\uac00\ud558\uace0 \uc774\uc5d0 \ub530\ub978 \ubca0\uc774\uc2a4 \ub2e4\uc774\uc640 \ud6c4\uacf5\uc815 \uc18c\uc694\ub3c4 \ub298\uc5b4\ub098\uac8c \ub429\ub2c8\ub2e4.",
+   "startSeconds": 3397.48,
+   "endSeconds": 3410.74
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "And neither the supply side will be affected. Supplying the same bid volume with lower stacks requires more cubes, which in turn increases the need for base dice and back-end processing. We already incorporated this into our production and supply plan, and we will implement our HBM shipment and supply as planned. As for profitability, it is not determined solely by the stack count. There are a combination of factors like terms of trade for each product, product mix, yield, back-end productivity, and cost. Next year, share of HBM4 and its price will increase, while mass production yield and cost competitiveness will further improve, making it likely that HBM revenue and profit grow significantly while a while, with meaningful improvement in profitability as well. And looking ahead, profitability is expected to remain high, far above the peak in past cycles. \ub124, \ub2e4\uc74c \uc9c8\ubb38\uc744 \ud574 \uc8fc\uc2ed\uc2dc\uc624. Thank you.",
+   "startSeconds": 3424.16,
+   "endSeconds": 3533.73
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Park Sung-hwan",
+   "speakerRole": "Other",
+   "text": "Next question. \ub2e4\uc74c\uc73c\ub85c \uc9c8\ubb38\ud574 \uc8fc\uc2e4 \ubd84\uc740 \ubbf8\ub798\uc758 \uc2e4\uc99d\uad8c\uc758 \uae40\uc601\uad8c\uc785\ub2c8\ub2e4.",
+   "startSeconds": 3533.83,
+   "endSeconds": 3540.03
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The following question will be presented by Youngjun Kim from \ubbf8\ub798 Asset Securities.",
+   "startSeconds": 3541.15,
+   "endSeconds": 3545.39
+  },
+  {
+   "speakerIndex": 17,
+   "speakerName": "Youngjun Kim",
+   "speakerRole": "Analyst \u2014 Mirae Asset Securities",
+   "text": "Please go ahead with your question. \uc548\ub155\ud558\uc2ed\ub2c8\uae4c. \ubbf8\ub798\uc138 \uc99d\uad8c \uae40\uc6a9\uac74\uc785\ub2c8\ub2e4. \ucd5c\ub300 \uc2e4\uc801 \ucd95\ud558\ub4dc\ub9ac\uace0 \uc9c8\ubb38 \uae30\ud68c \uc8fc\uc154\uc11c \uac10\uc0ac\ub4dc\ub9bd\ub2c8\ub2e4. \ucd5c\uadfc \ud6c4\ubc1c \uc5c5\uccb4\ub4e4\uc774 \uc0c8\ub85c\uc6b4 \uc140 \uad6c\uc870\uc640 \ucc28\uc138\ub300 \ub514\ub7a8 \uae30\uc220 \uac1c\ubc1c\uc744 \ucd94\uc9c4\ud558\uba74\uc11c \uc7a5\uae30\uc801\uc778 \uae30\uc220 \uacbd\uc7c1 \uad6c\uc870\uc5d0 \ub300\ud55c \uad00\uc2ec\uc774 \ucee4\uc9c0\uace0 \uc788\uc2b5\ub2c8\ub2e4. SK\ud558\uc774\ub2c9\uc2a4\uc758 4X2 \ub514\ub7a8 \uc900\ube44 \uc0c1\ud669\uc5d0 \ub300\ud574\uc11c \uacf5\uc720 \ubd80\ud0c1\ub4dc\ub9ac\uace0 \uae30\uc220 \uacbd\uc7c1\ub825\uc744 \uac15\ud654\ud558\uae30 \uc704\ud574 \uc911\uc810\uc744 \ub450\ub294 \uac1c\ubc1c \ubc29\ud5a5\uc740 \uc5b4\ub5bb\uac8c \ub418\uc2dc\ub294\uc9c0 \ub9d0\uc500 \ubd80\ud0c1\ub4dc\ub9bd\ub2c8\ub2e4. \uac10\uc0ac\ud569\ub2c8\ub2e4.",
+   "startSeconds": 3545.83,
+   "endSeconds": 3576.9
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Congratulations on the record performance. Now, my question is on the 4F square. We see that other companies are also working on new cell structures and next-generation DRAM technology, which is heightening interest in long-term technology competition. So, is there an update on the preparation for the 4F square, and what is the company's areas of development focus to strengthen our technological competitiveness? Thank you for the question. The 4F-square is a next-generation DRAM technology that increases density with a smaller cell area than 6F-square, and the applicability and strategy would depend on each company's scaling capability, process environment, and cost structure.",
+   "startSeconds": 3580.12,
+   "endSeconds": 3648.88
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Kim Ki-tae",
+   "speakerRole": "Other",
+   "text": "\ub2f9\uc0ac\ub294 \uacf5\uc815\uc131\uc219\ub3c4\uc640 \uc548\uc815\uc801\uc778 \ud14c\ud06c \ud50c\ub7ab\ud3fc \uc6b4\uc601\uc744 \ud1b5\ud574 \uae30\uc874 6F2 \uad6c\uc870\ub97c \ucd5c\ub300\ud55c \ud65c\uc6a9\ud558\uace0, \uc774\ud6c4 4F2 \ub610\ub294 3DDRAM \ud50c\ub7ab\ud3fc\uc73c\ub85c \uc804\ud658\ud558\ub294 \uae30\uc220 \uac1c\ubc1c\uc744 \uc9c4\ud589\ud558\uace0 \uc788\uc2b5\ub2c8\ub2e4.",
+   "startSeconds": 3651.34,
+   "endSeconds": 3667.28
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Through process maturity and stable tech platform, then transition to 4F2 or 3D DRAM platform.",
+   "startSeconds": 3678.13,
+   "endSeconds": 3685.97
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Kim Ki-tae",
+   "speakerRole": "Other",
+   "text": "EUV \uae30\ubc18\uc758 \ubbf8\uc138\ud654 \uacf5\uc815 \ud601\uc2e0\uc744 \ud1b5\ud574 \ud604\uc7ac\uc758 6Square \ud50c\ub7ab\ud3fc\uc744 \ucd94\uac00\ub85c \ud655\uc7a5\ud560 \uc218 \uc788\ub294 \uae30\uc220\uc801 \uc5ec\ub825\uc744 \ud655\ubcf4\ud558\uace0 \uc788\uc2b5\ub2c8\ub2e4. \ub530\ub77c\uc11c \ud604 \uc2dc\uc810\uc5d0\uc11c\ub294 \uc591\uc0b0 \uc548\uc815\uc131\uacfc \uc6d0\uac00 \uacbd\uc7c1\ub825\uc774 \uac80\uc99d\ub41c \ud50c\ub7ab\ud3fc\uc744 \ucd5c\ub300\ud55c \ud65c\uc6a9\ud558\uc5ec \uc81c\ud488 \uacbd\uc7c1\ub825\uc744 \ub192\uc774\ub294 \uac83\uc774 \uac00\uc7a5 \ud6a8\uc728\uc801\uc778 \uc804\ub7b5\uc774\ub77c\uace0 \ud310\ub2e8\ud558\uace0 \uc788\uc2b5\ub2c8\ub2e4.",
+   "startSeconds": 3688.14,
+   "endSeconds": 3709.86
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Through the EUV-based scaling and process innovation, we have secured the technological ability to further extend our current 6F2 platform. So at this point, we believe that the most efficient strategy for the company is to strengthen our product competitiveness by making the most of a platform whose mass production reliability and cost competitiveness have already been proven.",
+   "startSeconds": 3711.82,
+   "endSeconds": 3738.66
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Kim Ki-tae",
+   "speakerRole": "Other",
+   "text": "\uc0c8\ub85c\uc6b4 \uc140 \uad6c\uc870\ub97c \uc2e4\uc81c \uc81c\ud488\uc5d0 \uc801\uc6a9\ud558\uae30 \uc704\ud574\uc11c\ub294 \uc131\ub2a5\ubfd0 \uc544\ub2c8\ub77c \uc218\uc728\uacfc \uc2e0\ub8b0\uc131, \uc6d0\uac00 \uacbd\uc7c1\ub825\uc744 \ub450\ub8e8 \ud655\ubcf4\ud558\uace0 \uc81c\ud488 \uc124\uacc4\uc640 \uace0\uac1d \ud3c9\uac00\uae4c\uc9c0 \uac70\uccd0\uc57c \ud569\ub2c8\ub2e4. \uadf8\ub807\uae30 \ub54c\ubb38\uc5d0 \uae30\uc220 \uad6c\ud604\uacfc \uc2e4\uc81c \uc0c1\uc6a9\ud654 \uc2dc\uc810\uc740 \uad6c\ubd84\ud574\uc11c \ubcfc \ud544\uc694\uac00 \uc788\uc2b5\ub2c8\ub2e4.",
+   "startSeconds": 3741.26,
+   "endSeconds": 3758.82
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "To apply a new cell structure into the products, we must secure not only performance but also yield, reliability, and cost competitiveness. Not only that, the product design and customer qualification must also be completed. This is why the timing of technological development and the timing of commercialization are distinct from each other.",
+   "startSeconds": 3760.51,
+   "endSeconds": 3784.83
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Kim Ki-tae",
+   "speakerRole": "Other",
+   "text": "\uc800\ud76c\ub294 \uae30\uc874 DRAM\uc758 Extreme Scaling\ubd80\ud130 4F Square\uc640 3D DRAM\uae4c\uc9c0 \ub2e8\uacc4\ubcc4 \uae30\uc220 \ub85c\ub4dc\ub9f5\uc744 \uc900\ube44\ud558\uace0 \uc788\uace0, \uac01 \uae30\uc220\uc758 \uc644\uc131\ub3c4\uc640 \uacbd\uc81c\uc131\uc744 \ud655\ubcf4\ud558\ub294 \uc2dc\uc810\uc5d0 \ub9de\ucdb0 \uc801\ud569\ud55c \uc81c\ud488\uc5d0 \uc801\uc6a9\ud574 \ub098\uac08 \uacc4\ud68d\uc785\ub2c8\ub2e4.",
+   "startSeconds": 3786.35,
+   "endSeconds": 3801.79
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "We are preparing a step-by-step roadmap covering from the extreme scaling of the existing DRAM to 4F-square and 3D DRAM. Each technology will be applied to the right product at the right time, the right time meaning when it is ready technologically and economically. We will keep drawing on our process and design capability, production experience, and customer cooperation, and sustain our technological competitiveness in next-generation DRAM by combining performance, cost efficiency, and producibility. Thank you.",
+   "startSeconds": 3817.54,
+   "endSeconds": 3861.94
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Park Sung-hwan",
+   "speakerRole": "Other",
+   "text": "We'll take the last question.",
+   "startSeconds": 3862.04,
+   "endSeconds": 3863.68
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "The last question will be presented by Youngho Ryu from NH Investment and Securities.",
+   "startSeconds": 3869.84,
+   "endSeconds": 3875.44
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Youngho Ryu",
+   "speakerRole": "Analyst \u2014 NH Investment & Securities",
+   "text": "Please go ahead with your question. \ub124, \uc9c8\ubb38\uc744 \ud574\uc8fc\uc154\uc11c \uac10\uc0ac\ud569\ub2c8\ub2e4. \uc800\ub294 NHL \uc99d\uad8c\uc758 \ub958\uc601\ud638\uc785\ub2c8\ub2e4. \uc800\ub294 \ub79c\ub4dc \uad00\ub828\ub3fc\uc11c \uc9c8\ubb38\uc744 \ub4dc\ub9ac\uace0 \uc2f6\uc740\ub370\uc694. \ucd5c\uadfc\uc5d0 KB \uce90\uc2dc \uaddc\ubaa8\uac00 \uad49\uc7a5\ud788 \ube60\ub974\uac8c \ucee4\uc9c0\uace0 \uc788\uc2b5\ub2c8\ub2e4. \uadf8\ub798\uc11c \uc774\uac70\ub97c \uc5ec\ub7ec \uac00\uc9c0 \uba54\ubaa8\ub9ac \uacc4\uce35\uc5d0 \ub098\ub220\uc11c \uc800\uc7a5\ud558\uac70\ub098 \uc7ac\uc0ac\uc6a9\uc744 \ud558\ub294 \uc6c0\uc9c1\uc784\ub4e4\ub3c4 \uc880 \uad6c\uccb4\ud654\ub418\uace0 \uc788\ub294 \uac83 \uac19\uc740\ub370 \uc774\ub7f0 \ubd80\ubd84\ub4e4\uc774 \ud5a5\ud6c4 \ub79c\ub4dc \uc218\uc694\uc5d0 \uc5b4\ub5a4 \uc601\ud5a5\uc744 \ubbf8\uce60 \uac83\uc73c\ub85c \uc804\ub9dd\ud558\uc2dc\ub294\uc9c0 \uc880 \uad81\uae08\ud558\uace0\uc694. \uadf8\ub9ac\uace0 \uad00\ub828\ub3fc\uc11c\ub294 \uc5b4\ub5a4 \uc900\ube44\ub97c \ud558\uc2dc\ub294\uc9c0 \uc880 \uacf5\uc720\ub97c \ubd80\ud0c1\ub4dc\ub9ac\uaca0\uc2b5\ub2c8\ub2e4.",
+   "startSeconds": 3875.84,
+   "endSeconds": 3906.3
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Thank you for taking my question, which is on NAND. Now, we see these days that the size of KVCash is growing rapidly, and now there is also work underway to store and reuse it across multiple memory tiers. So how does the company expect this to affect future NAND demand, and what type of preparation is being made? Thank you for the question on NAND. Now, as agentic AI and non-context use cases spread, the size of KV cache is growing rapidly, making it difficult to store it all in HBM or DRAM due to capacity and cost constraints. As a result, a tiered memory architecture is becoming increasingly important, which distributes data across HBM, DRAM, and SSD according to access frequency.",
+   "startSeconds": 3908.27,
+   "endSeconds": 3989.58
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Park Joon-dok",
+   "speakerRole": "Other",
+   "text": "NAND\uc758 AI \ucd94\ub860\uc5d0 \ud544\uc694\ud55c \ucee8\ud14d\uc2a4\ud2b8\ub97c \ubcf4\uad00\ud558\uace0 \uc7ac\uc0ac\uc6a9\ud558\ub294 \uc0c8\ub85c\uc6b4 \uc218\uc694 \uae30\ud68c\ub97c \uac00\uc838\uc62c \uac83\uc73c\ub85c \uae30\ub300\ud558\uace0 \uc788\uc2b5\ub2c8\ub2e4. SSD\ub294 \uc774\ubbf8 \uc77c\ubd80 AI \uc2dc\uc2a4\ud15c\uc5d0\uc11c KVCache \uc624\ud504\ub85c\ub4dc\uc5d0 \ud65c\uc6a9\ub418\uace0 \uc788\uc73c\uba70 \ud5a5\ud6c4\uc5d0\ub294 \uc5ec\ub7ec \uc11c\ubc84\uc640 GPU\uac00 \ub300\uaddc\ubaa8 KVCache\ub97c \uacf5\uc720\ud558\ub294 \ucee8\ud14d\uc2a4\ud2b8 \uba54\ubaa8\ub9ac \uacc4\uce35\uc73c\ub85c \uc5ed\ud560\uc774 \ud655\ub300\ub420 \uac83\uc73c\ub85c \ubcf4\uace0 \uc788\uc2b5\ub2c8\ub2e4.",
+   "startSeconds": 3991.58,
+   "endSeconds": 4013.12
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "This is expected to create new demand for NAND to store and reuse the context needed for AI inference. SSD is already being used in some AI systems to offload KVCache, and we believe its role will expand into the context memory tier that allows multiple servers and GPUs to share large-scale KVCache. And in response to this opportunity, the company is developing memory tiering technologies, including the semantic aware lifecycle tiering for KV and CMM hybrid.",
+   "startSeconds": 4015.34,
+   "endSeconds": 4064.33
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Park Joon-dok",
+   "speakerRole": "Other",
+   "text": "SALT KV\ub294 \uac01 KV \uce90\uc2dc\uc758 \uc7ac\uc0ac\uc6a9 \uac00\uce58\uc640 \uc800\uc7a5 \ube44\uc6a9\uc744 \ud310\ub2e8\ud574 HBM, DRAM, SSD \uac04 \ub370\uc774\ud130 \ubc30\uce58\ub97c \ucd5c\uc801\ud654\ud558\ub294 \uc18c\ud504\ud2b8\uc6e8\uc5b4 \uae30\uc220\uc774\uace0, CMM \ud558\uc774\ube0c\ub9ac\ub4dc\ub294 \uc804\uccb4 KV \uce90\uc2dc\ub97c SSD\uc5d0 \uc800\uc7a5\ud558\uba74\uc11c \ud5a5\ud6c4 \ud544\uc694 \uac00\ub2a5\uc131\uc774 \ub192\uc740 \ub370\uc774\ud130\ub97c \uc608\uce21\ud574 DRAM\uc73c\ub85c \ubbf8\ub9ac \ubd88\ub7ec\uc624\ub294 CXL \uae30\ubc18 \ud558\uc774\ube0c\ub9ac\ub4dc \uba54\ubaa8\ub9ac \uae30\uc220\uc785\ub2c8\ub2e4.",
+   "startSeconds": 4066.26,
+   "endSeconds": 4089.84
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "SALT-KV is a software technology that optimizes data allocation across HBM, DRAM, and SSD by assessing the reuse value and storage cost of each KV cache. CMM-Hybrid is a CXL-based hybrid memory technology that stores the entire KV cache on SSD. It then predicts which data is likely to be needed and preloaded into DRAM.",
+   "startSeconds": 4092.69,
+   "endSeconds": 4122.52
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Park Joon-dok",
+   "speakerRole": "Other",
+   "text": "\uc911\uc7a5\uae30\uc801\uc73c\ub85c\ub294 \ub300\uc6a9\ub7c9\uacfc \ube44\uc6a9 \ud6a8\uc728\uc774 \ub192\uc740 \ub79c\ub4dc \ud2b9\uc131\uc758 \uace0\ub300\uc5ed\ud3ed\uc744 \uacb0\ud569\ud55c HBF\ub85c HBM\uacfc SSD \uc0ac\uc774\uc758 \uc0c8\ub85c\uc6b4 \uba54\ubaa8\ub9ac \uacc4\uce35\uc5d0\ub3c4 \ub300\uc751\ud574 \ub098\uac08 \uacc4\ud68d\uc785\ub2c8\ub2e4. AI \uc2dc\uc2a4\ud15c \uc544\ud0a4\ud14d\ucc98 \ubcc0\ud654\uc5d0\uc11c \ubc1c\uc0dd\ud558\ub294 \uc0c8\ub85c\uc6b4 \ub79c\ub4dc \uc218\uc6a9 \uae30\ud68c\ub97c \uc120\uc81c\uc801\uc73c\ub85c \ub300\uc751\ud568\uc73c\ub85c\uc368 \ub79c\ub4dc \uc0ac\uc5c5\uc758 \uc9c0\uc18d\uc801\uc778 \uc131\uc7a5\uc744 \ub9cc\ub4e4\uc5b4\uac08 \uc218 \uc788\ub3c4\ub85d \ud558\uaca0\uc2b5\ub2c8\ub2e4.",
+   "startSeconds": 4141.19,
+   "endSeconds": 4163.41
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "And more recently, through system demonstrations based on actual AI workloads, we are defining the applicability and performance requirements for ESSDs in real inference environment to make it ready for adoption in our customers' and platform partners' architecture. And for the medium to longer term, we plan to address the new memory tier between HBM and SSD using HBS, which combines high bandwidth with NAND's high capacity and cost efficiency. By preempting the new NAND demand opportunities arising from changes in AI system architecture, we will sustain growth in our NAND business.",
+   "startSeconds": 4165.42,
+   "endSeconds": 4210.14
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Park Sung-hwan",
+   "speakerRole": "Other",
+   "text": "Thank you for the answers.",
+   "startSeconds": 4216.14,
+   "endSeconds": 4227.42
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "And due to the time constraint, this brings us to the end of the Q&A session. We will conclude the SK Hynix third quarter 2026 earnings release conference call with the CEO's closing comments.",
+   "startSeconds": 4227.66,
+   "endSeconds": 4239.38
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Gwang Nu-jung",
+   "speakerRole": "CEO",
+   "text": "Yes, I think it's a 6th century career. However, we are more interested in this kind of business. The market has been changing the market. The market has been growing up with the market. It's a huge market for the market. It's a huge market for the market. \uc989, \uacfc\uac70\uc640\ub294 \ub2e4\ub978 \uc131\uc7a5\uc758 \uac00\ub2a5\uc131\uc774 \uad6c\uccb4\uc801\uc778 \uc0ac\uc5c5\uad6c\uc870\uc758 \ubcc0\ud654\ub85c \ub098\ud0c0\ub098\uace0 \uc788\uc2b5\ub2c8\ub2e4.",
+   "startSeconds": 4241.65,
+   "endSeconds": 4280.03
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "No, we have delivered record results for six consecutive quarters, but what we find more significant is that the underlying business environment is changing. The customer trust that we have built through our technological leadership is translating into long-term Giving us greater medium-to-long-term demand visibility and a stronger foundation for sustained profitability. This means that the potential for a new phase of growth that is distinct from the past is manifesting through concrete changes in our business structure.",
+   "startSeconds": 4282.29,
+   "endSeconds": 4318.79
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Gwang Nu-jung",
+   "speakerRole": "CEO",
+   "text": "\uc55e\uc73c\ub85c\uc758 \uacfc\uc81c\ub294 \uc774 \ubcc0\ud654\ub97c \uc9c0\uc18d\uac00\ub2a5\ud55c \uacbd\uc7c1\ub825\uc73c\ub85c \ub9cc\ub4dc\ub294 \uac83\uc785\ub2c8\ub2e4. \uc624\ub298\uc758 HDM \ub4f1 \uba54\ubaa8\ub9ac \uacbd\uc7c1\ub825\uc744 4\uc138\ub300 \uc81c\ud488\uc73c\ub85c \uc774\uc5b4\uac00\uba70 \uace0\uac1d\uc774 \ubbf8\ub798\ub97c \uc900\ube44\ud560 \ub54c \uac00\uc7a5 \uba3c\uc800 \ucc3e\ub294 \ud30c\ud2b8\ub108\uac00 \ub418\uaca0\uc2b5\ub2c8\ub2e4. \uc2dc\uc7a5\uc758 \uae30\ud68c\ub97c \uc131\uacfc\ub85c \uc5f0\uacb0\ud558\uace0 \uc774\ub97c \uc9c0\uc18d\ud560 \uc218 \uc788\ub294 \uc5ed\ub7c9\uc744 \ub354\uc6b1 \uac15\ud654\ud558\uaca0\uc2b5\ub2c8\ub2e4.",
+   "startSeconds": 4321.52,
+   "endSeconds": 4345.84
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Our task now is to turn these changes into lasting competitive advantage. We will extend our current leadership in memory, including in HBM, to next-generation products and become the first partner that customers turn to as they prepare for the future. We will translate market opportunities into results and further strengthen our ability to sustain that performance. And as our business grows and our investments deliver returns, the rewards we share with our shareholders should also increase. The shareholder return plan announced today reflects this principle. We will continue to build confidence in our future growth through sustained performance and by sharing the rewards with our shareholders. Thank you very much for your continued interest and support. This concludes the closing remarks and the earnings release conference call. Thank you very much.",
+   "startSeconds": 4347.82,
+   "endSeconds": 4442.75
+  }
+ ],
+ "corrections": []
+}

@@ -1,0 +1,433 @@
+{
+ "eventId": "11fb1f80-16d9-40d8-a886-5b588f41dc5a",
+ "ticker": "AMKR",
+ "eventTitle": "Q3 2026 Amkor Technology, Inc. Earnings Conference Call",
+ "callDate": "2026-10-26T21:00:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 52,
+ "totalTurnCount": 52,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 9,
+   "speakerName": "Diego",
+   "speakerRole": "Conference Facilitator",
+   "text": "Good day, ladies and gentlemen, and welcome to the Amkor Technology Third Quarter 2026 Earnings Conference Call. My name is Diego, and I will be your conference facilitator today. At this time, all participants are in a listen-only mode. After the speaker's remarks, we will conduct a question-and-answer session. As a reminder, this conference is being recorded. I would now like to turn the call over to Jennifer Jue, Head of Investor Relations. Ms. Chew, please go ahead.",
+   "startSeconds": 1.74,
+   "endSeconds": 33.31
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Jennifer Jue",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Good afternoon, and welcome to Amkor's third quarter 2026 earnings conference call. Joining me today are CEO Kevin Engel and CFO Megan Faust. Our earnings press release was filed with the SEC this afternoon and is available on the Investor Relations page of our website, along with the presentation slides that accompany Thank you for joining today's call. During this presentation, we will use non-GAAP financial measures and you can find reconciliation to the comparable GAAP financial measures in the slides. We will make forward-looking statements today based on our current beliefs, assumptions, and expectations. Please refer to our press release for a disclaimer on forward-looking statements and our SEC filings for a discussion on the risk factors and uncertainties that may affect our future results. I will now turn the call over to Kevin.",
+   "startSeconds": 34.35,
+   "endSeconds": 89.37
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Kevin K. Engel",
+   "speakerRole": "Board Member",
+   "text": "Thank you, Jennifer. Good afternoon, everyone, and thanks for joining. Amkor delivered a strong third quarter with revenue of approximately $2 billion. For the second consecutive quarter, we achieved record revenue in both computing and automotive and industrial end markets. Gross margins expanded to over 18% and operating margins increased to over 11%. These results reflect continued execution against our strategy and demonstrate the improving earnings power of our business. On a year-on-year basis, Revenue in the third quarter continued to accelerate in computing and automotive and industrial, with both end markets growing 37%. In computing, demand remained robust, and our flagship HDFO CPU program ramped throughout the quarter. Automotive and industrial continue to benefit from strong demand for advanced in-car computing applications, such as ADAS and infotainment. Now let me share an update on our three strategic pillars. First, enhancing strategic partnerships in key markets. Customers are engaging earlier, aligning technology roadmaps. And making longer-term commitments as advanced packaging becomes increasingly critical to AI and high-performance computing. We continue to see a shift in how customers support capacity expansions. Customers are not only planning further ahead, but are also making long-term commitments and providing advanced payments tied to future capacity requirements. This gives us confidence as we accelerate our capital spending above historical norms. We believe this reflects a broader change in our industry. These commitments reflect our customers' confidence in their long-term, advanced packaging requirements and in Amkor's ability to support their product roadmaps. For Amkor, these agreements improve visibility, strengthen alignment with our customers, And support disciplined investment in advanced packaging capacity as our global footprint increases, including Arizona and our Asia facilities. The second pillar is elevating technology leadership. Customer engagements remain strong across our advanced packaging platforms, and our pipeline continues to broaden. The progress we are making across our HDFO and 2.5D programs continues to reinforce positive outlook for the long-term growth opportunities in computing. Our flagship HDFO CPU program is scaling. An additional HDFO CPU program for a hyperscaler began ramping in Q3. And two new 2.5-deep programs in networking and data center are expected to come online in Q4. Customer engagement is particularly strong in next-generation AI infrastructure, with additional advanced packaging opportunities developing across traditional data center, PC applications, and automotive. Advanced packaging is on the critical path of system performance. As customers push for greater performance, higher bandwidth, and improved power efficiency, packaging technology is playing a larger role in enabling product roadmaps. As a result, customer discussions today are broader than they were just a few years ago. We are increasingly engaged in architectural design, technology roadmaps, and test strategy, along with long-term capacity planning. Our turnkey model allows us to integrate advanced packaging and test capabilities, providing customers with more complete solutions. This strengthens our competitive position, deepens customer relationships, and creates additional opportunities to deliver value across the product lifecycle. Taken together, the breadth of customer engagements we see today affirms our view that Advanced Packaging will remain a meaningful growth driver for Amkor over the coming years. Our third pillar is expanding our geographic footprint. In September, we announced Phase 2 of our Arizona Advanced Packaging and Test Campus. which is expected to break ground in late 2027 as phase one construction nears completion. Together, both phases are planned to be over 90,000 square meters of clean room space and represent an estimated investment of $12 billion. When fully ramped, the campus is expected to support a workforce of over 3,500 employees, Strengthening the U.S. Semiconductor Ecosystem and support our customers' long-term needs. In Korea, we recently broke ground on two new buildings on our Gwangju campus. This additional space is being built to support the continued ramp of HDFO for our data center customers, including the recent announcement with NVIDIA. On our Songdo campus, the new assembly and test building remains on schedule for completion by year-end. The incremental space is planned to expand test capacity for automotive and data center customers and strengthen our regional turnkey capabilities. Following completion of these expansions in 2028, our Korea footprint is expected to increase by 40% from 2025. This cements Korea as a center of excellence for high-value advanced packaging. Our Vietnam build-out. It's also progressing as planned, with increasing scale and a continued focus on automation. Automation allows for optimal space planning, higher equipment utilization, and quality assurance. Our vision is for Vietnam to become our SIP Center of Excellence. It's been exciting to see this facility ramp from a piece of undeveloped land in 2021 to a high-tech manufacturing operation today. As we migrate SIP from Korea to Vietnam, we are opening up needed cleanroom space in Korea for additional advanced packaging growth. The release space in Korea is being redeployed and quickly consumed by advanced packaging customers. In closing, our third quarter results demonstrate strong execution and continued momentum across the business. We delivered record revenue in computing and automotive and industrial, expanded margins, and advanced key programs. Customer commitments continue to grow, giving us greater visibility as we expand advanced packaging capacity. We are well positioned to capture long-term growth opportunities ahead. I will now turn the call over to Megan to provide more detail on our third quarter performance and near-term outlook.",
+   "startSeconds": 90.29,
+   "endSeconds": 568.58
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Megan Faust",
+   "speakerRole": "CFO",
+   "text": "Thank you, Kevin, and good afternoon, everyone. Amkor delivered third quarter revenue of $1.99 billion, an increase of 5% sequentially. Our computing and automotive and industrial end markets each achieved record revenue. Revenue in the communications end market declined 8% sequentially. The factors we discussed last quarter largely developed as expected. These included the strategic migration of SIP technology to Vietnam, memory supply constraints, and changes in build patterns. Component shortages affecting premium tier smartphones and IoT wearable devices created an additional headwind during the quarter across both communications and consumer applications. We expect these conditions to continue in the fourth quarter and for communications revenue to decline high single digits sequentially. Revenue in the computing end market increased 25% sequentially to a new record. During the quarter, we continued to scale our flagship HDFO CPU program and saw growth in other data center programs. Looking ahead to the fourth quarter, We expect revenue to increase low double digits sequentially, driven by ongoing scaling and new program ramps. Q4 is estimated to result in over 50% growth year-on-year and provides strong momentum heading into 2027. Revenue in the automotive and industrial end market reached a new record, increasing 7 percent sequentially. Growth was driven by both ADAS and industrial products across multiple customers. In the fourth quarter, we expect continued strength, with revenue growing low single digits sequentially. Consumer revenue increased 10% sequentially, driven by demand for IoT and home electronic products. Revenue was impacted by the same component shortages affecting premium-tier smartphones. We expect these shortages to continue in the fourth quarter, with consumer revenue declining more than seasonal into the mid-teens' percent sequentially. Gross margin for the quarter was 18.3%, an increase of 150 basis points sequentially and 400 basis points year-on-year. Gross profit was $364 million. Gross margin expansion is primarily driven by a richer mix of high-value advanced packaging. Reflecting strong growth in computing and automotive. During the quarter, gross margin was impacted by foreign currency headwinds and, to a lesser extent, the impact of the July earthquake on our Kumamoto, Japan facility. Together, these factors had an unfavorable impact of approximately 60 basis points sequentially. Our Japan facility returned to full operations within the quarter. Third quarter operating expenses were $139 million. Operating income was $225 million, resulting in operating income margin of 11.3%. Net income was $191 million, resulting in earnings per Thank you for your share of 76 cents. EBITDA was $435 million, and EBITDA margin was 21.8%. Our balance sheet remains strong and provides significant flexibility as we continue to invest to support long-term growth. As of September 30th, we held $2.4 billion in cash and short-term investments, and total liquidity was $3.4 billion. Total debt was $2.5 billion, and our debt-to-EBIDA ratio was 1.7 times. Now, turning to our fourth quarter outlook. Q4 revenue is expected to be between $1.9 and $2 billion. Gross margin is expected to be between 18 and 19 percent. We expect operating expenses of approximately $140 million. Thank you. Our full-year effective tax rate is expected to be in the high teens percent due to year-to-date discrete tax benefits. Net income is forecasted to be between $160 and $185 million, resulting in earnings per share between 65 and 75 cents. We are narrowing our estimated 2026 CapEx spend to around $2.5 billion, primarily reflecting the timing of construction payments for our Arizona campus. Phase 1 construction remains on schedule for completion by the end of 2027. Looking ahead, we expect a step-up in CapEx in 2027. Driven primarily by facility investment in Arizona, Korea, and Vietnam as we expand capacity to support our long-term growth opportunities. We will provide specific 2027 CapEx guidance on our fourth quarter call in February. Customer advance payments are expected to provide significant funding support for these CapEx investments. Since 2025, Amkor has executed advanced payment arrangements with a dozen customers, primarily supporting advanced packaging capacity across both Korea and Arizona, and there are several more customer agreements under discussion. In closing, our third quarter results demonstrate the earnings power of our business. A richer mix of advanced packaging revenue and strong execution drove meaningful margin expansion. We remain focused on disciplined investment as we position the business for profitable long-term growth. This concludes our prepared remarks. Operator, we will now open the call for questions.",
+   "startSeconds": 570.0,
+   "endSeconds": 1013.26
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Diego",
+   "speakerRole": "Conference Facilitator",
+   "text": "Thank you. And at this time, we will be conducting a question Question and answer session. If you would like to ask a question, please press star 1 on your telephone keypad. A confirmation tone will indicate your line is in the question queue. You may press star 2 if you would like to remove your question from the queue. For participants using speaker equipment, it may be necessary to pick up your handset before pressing the star keys. One moment, please, while we pull for questions. And your first question comes from Ruplu Bhattacharya with Bank of America. Please state your question.",
+   "startSeconds": 1014.74,
+   "endSeconds": 1054.65
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Ruplu Bhattacharya",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Hi, thanks for taking my questions. First one for Megan, you're guiding to about 20 bifs of sequential gross margin improvement for the fourth quarter. How should we think about the impact of the SIP migration to Vietnam, as well as weakness in the Android smartphone market, and any other factors like FX or if there's any lingering issues in Japan? Can you just help us parse how you're thinking about that sequential improvement? And I have a follow-up.",
+   "startSeconds": 1055.15,
+   "endSeconds": 1082.87
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Megan Faust",
+   "speakerRole": "CFO",
+   "text": "Sure. So, correct. We are going to see some modest expansion in our gross margin in Q4. That's primarily due to favorable product mix as it relates to, you know, further growth in our compute, and then I would say lower SIP, as you had mentioned before. We are also anticipating continued unfavorable effects. As it relates to the communications market, we've indicated in Q4 that would be down sequentially as it relates to the dynamics between I would say the iOS and the Android. We do see Android being down in Q4 compared to Q3, and we also see iOS down, so we see both ecosystems down. And did you have a follow-up?",
+   "startSeconds": 1084.43,
+   "endSeconds": 1138.4
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Ruplu Bhattacharya",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Yeah, thanks for the details there. I had a follow-up for Kevin. So with this new announced agreement with NVIDIA, it looks like total prepayments are now about $3 billion. Kevin, how should we think about the division of programs between South Korea and Arizona? And will the margin and capital return profiles differ materially between these two locations? And from a risk management standpoint, if any major AI program changes, how fungible is this advanced packaging equipment? So a couple of different parts, but if you can just talk about Korea versus Arizona, the margin and capital return profiles, and how you're thinking about risk management. Thank you so much.",
+   "startSeconds": 1139.12,
+   "endSeconds": 1181.08
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Kevin K. Engel",
+   "speakerRole": "Board Member",
+   "text": "Yeah, thanks, Ruplu. So, you know, a few components there. So, you know, when we think about the mix between Korea versus Arizona, you know, obviously for Korea, we're ramping today. You know, that's obviously, you know, very important for us to continue to accelerate that ramp. There's a lot going on there. I mean, I have a little bit of color, you know, because we talked about the expansions in these locations as well. So in Korea, obviously, as we migrate the SIP from the Korea facility over to Vietnam, that opens up space, you know, in the Korea facility, and that we're quickly filling with assets that we already have on order to continue that ramp profile, I would say, short term. Then when we get to midterm, we have the new building on the Songdo campus that will be opening the end of this year that will start to ramp, you know, to continue that acceleration. And then that announcement is also contemplating these K4, or that's our Gwangju location, where we have two new buildings where we recently broke ground, and those will drive the acceleration into, you know, late 27 into 28. Those buildings will be completed construction in late 27. To give you an idea of scale there from a spend perspective. The construction in Korea will basically, for 2027, be in the $400 to $450 million range, and then we talked about, obviously, this expansion in Vietnam, where the SIP is going in, and that expansion, facility-wise, for 2027 is in the $50 million range. Obviously, for Arizona, you know, that ramp is later. You know, again, the facility will be completed late this year. We'll start moving assets in. So for that customer, you know, that'll be more of a 2020, late 2028 type ramp profile. And then when we think about gross margins for both facilities, you know, what we, you know, obviously, when we think about Arizona, we do expect the overall cost to be higher related to building depreciation, you know, labor. We're managing that through multiple ways. You know, number one is... Keeping the factory very heavily utilized, so it'll be lower product mix, higher utilization, and the customers we have planned for that facility understand that we want to, you know, reduce the seasonality, preferentially load in Arizona, and then obviously offload into Asia. So that allows us to really keep that factory running at a high level, and obviously it'll be our most advanced related to automation, so that'll help us from a labor perspective. So long-term, while there may be some slight deltas in the margin profile, we wouldn't expect a big delta between the two. So I think that's a positive outlook. When we think about risk, you know, the cap agreements really help us from a risk profile. There's obviously, you know, multiple terms in those agreements that build confidence for us in getting that profile built. The asset fungibility, you know, we think about any high-density fan-out program, 2.5D, even, you know, wafer bumping type things, these assets are fungible up and down that stack. You know, obviously, the scale that we're working with this customer is hard to offset, but I'd say, you know, regardless, the technology is very fungible to different customers.",
+   "startSeconds": 1181.82,
+   "endSeconds": 1382.13
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Diego",
+   "speakerRole": "Conference Facilitator",
+   "text": "Thank you. And your next question comes from Joe Moore with Morgan Stanley. Please state your question.",
+   "startSeconds": 1384.73,
+   "endSeconds": 1391.02
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Joe Moore",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Great. Thank you. You had good results in compute, up 25%. I think you had talked about up 30% when you reported last quarter. So can you just talk about, you know, I assume that's sort of more constraints on the supply side, but can you give us some indication of, you know, that trajectory and any nuance there?",
+   "startSeconds": 1392.24,
+   "endSeconds": 1408.34
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Kevin K. Engel",
+   "speakerRole": "Board Member",
+   "text": "Yeah, I wouldn't necessarily say supply side, actually, Joe. It's more related to, you know, you have to kind of imagine this process flow for these HDFO parts. This is over 300 steps in the process. So to build out that pipeline, get the product in the right locations, you know, I think that we talk a lot about whip loading, you know, to get that built into that whole chain with multiple steps takes time. So I'd say we were, you know, it took a little bit longer to really load the line to the level we wanted to. I wouldn't say anything related to supply constraints.",
+   "startSeconds": 1409.04,
+   "endSeconds": 1443.06
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Joe Moore",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Okay, that's helpful. Thank you. And then also on the end market mix, it looked like you had some strength in automotive. Any sense of what you're seeing in that part of the market?",
+   "startSeconds": 1444.69,
+   "endSeconds": 1455.95
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Kevin K. Engel",
+   "speakerRole": "Board Member",
+   "text": "Yeah, thanks for that question. I wasn't sure that was going to come up today, but I'd say automotive and industrial are actually very, very positive on that. There's a few things. For automotive, the advanced products, again, think in-car computing, ADAS. All those applications are continuing to grow for us, and that's a really exciting area. If you think about how the automotive industry has changed over the few years, it used to take years to develop a product, get it into a car. That's really accelerating, and so the advancement of new technologies in cars is going much more aggressively than we've seen in the past, which benefits these advanced packages. Think about Arizona in general, where we have a lot of autonomous cars. The amount of semiconductor content in these vehicles is really increasing as that continues to proliferate down into passenger cars. We obviously will continue to see semiconductor content per car growing. And then in addition to that, the mainstream legacy-type packages going into cars are also rebounding. I'd say our customers, you know, it's nice to hear them talk about their positive outlooks, you know, inventory being under control, whereas that's taken, you know, years to get to that level. So that's all boding well. And then I don't want to leave out industrial. Industrial, we also see some pretty significant growth there. So all three of those areas, we've seen positive momentum.",
+   "startSeconds": 1456.61,
+   "endSeconds": 1546.63
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Diego",
+   "speakerRole": "Conference Facilitator",
+   "text": "Thank you. Your next question comes from Ben Reitzes with Milius Research. Please, take your question.",
+   "startSeconds": 1548.21,
+   "endSeconds": 1556.84
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Jack Adair",
+   "speakerRole": "Analyst \u2014 Melius Research",
+   "text": "Hi, this is Jack Adair on for Ben. Thank you for taking the question. I wanted to dive deeper into the computing segment. You had guided computing to be up over 50% year-over-year in 4Q. Could you talk more about the momentum in 2027 with more capacity coming online in Korea and more data center engagements?",
+   "startSeconds": 1559.08,
+   "endSeconds": 1579.72
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Kevin K. Engel",
+   "speakerRole": "Board Member",
+   "text": "Yeah, thanks for the question. Yeah, I mean, so basically, you know, with our guide, we're expecting over 30% growth in computing from 2025 to 2026. Again, keep in mind, that encompasses PC as well as data center. PC is relatively soft, but the data center has offset that, and that's really what's driving this over 30% growth. We would expect a similar growth rate to, you know, even higher growth rate into 2027, again, based on that space profile that I outlined already.",
+   "startSeconds": 1586.65,
+   "endSeconds": 1620.71
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Jack Adair",
+   "speakerRole": "Analyst \u2014 Melius Research",
+   "text": "That's helpful. Thank you. And if I could ask one more about... Your communications business, and with the new launch cadence at Apple, just if you could help us with more color on seasonality in 27, and if you're expecting content gains to be a factor there with new form factors in the mix.",
+   "startSeconds": 1623.31,
+   "endSeconds": 1643.62
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Kevin K. Engel",
+   "speakerRole": "Board Member",
+   "text": "Okay. Yeah. So comms is interesting. I think overall, it's a little early to tell what the full year profile will look like. But you're right with the different launch profiles, which we tried to signal a little bit going back last quarter. We would expect that to change our typical seasonality. But I think it's, again, a little too early to see how that's going to completely play out. You can imagine there's lots of different dynamics going on there between supply constraints, memory pricing affecting overall demand, the build cycles like he talked about. So there's lots of components there. You know, in general, related to the form factors, you know, I don't see that there's a lot of impact related to that. Obviously, it's more about, you know, unit sales, you know, the better these, you know, the phones sell. Obviously, that bodes well to just increase demand overall.",
+   "startSeconds": 1644.26,
+   "endSeconds": 1698.56
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Jack Adair",
+   "speakerRole": "Analyst \u2014 Melius Research",
+   "text": "Thank you.",
+   "startSeconds": 1701.71,
+   "endSeconds": 1702.31
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Diego",
+   "speakerRole": "Conference Facilitator",
+   "text": "Your next question comes from Randy Abrams with UPS. Please see your question.",
+   "startSeconds": 1704.81,
+   "endSeconds": 1708.77
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Randy Abrams",
+   "speakerRole": "Analyst \u2014 UPS",
+   "text": "Yes. Hi, thank you. Yeah, my first question, I wanted to expand on your computing opportunities. You're having a nice ramp on the CPU program. Could you talk about your progress on the fan-out bridge, how that is progressing, and also if you could talk about the scope? I think you mentioned a couple other new projects, such as networking ramping up, how you see those incremental activities for compute.",
+   "startSeconds": 1710.2,
+   "endSeconds": 1737.06
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Kevin K. Engel",
+   "speakerRole": "Board Member",
+   "text": "Okay. Yeah, thanks, Randy. So, yeah, a few things there. So, when we think about the bridge opportunities, I'd say that's progressing as expected. We talked about that being a late 2027 opportunity into 28. I think our timeline still matches that. The discussions with the customer are ongoing. Obviously, there's a lot of interest, again, to kind of secure capacity overall. Again, we kind of paint a little bit of a picture around capacity constraints in general across the industry. You know, when we think about computing, you know, obviously, early on, there's a lot of discussion around, you know, silicon availability, you know, memory availability. I'd say those seem to be, I mean, they're still there, but at least customers understand better what is available to them going into 2027. You know, I think that has highlighted even more that packaging is becoming one of the key bottlenecks. So customers are really working to make sure they secure capacity into 27 and even into 2028. So that's where you start to see a lot of these advanced payment discussions. And help me with the second question again, Randy?",
+   "startSeconds": 1737.87,
+   "endSeconds": 1807.73
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Randy Abrams",
+   "speakerRole": "Analyst \u2014 UPS",
+   "text": "Yeah, or the second part of that was the other projects. If you could talk a bit more about the scope, is compute concentrated with the core CPU where you're seeing good broadening out to these other projects, if you expect them to be meaningful?",
+   "startSeconds": 1808.97,
+   "endSeconds": 1822.61
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Kevin K. Engel",
+   "speakerRole": "Board Member",
+   "text": "Yeah, so, I mean, meaningful. You know, I think these core fundamental programs are scaling much, much faster. So, I think I have to say that. But I think we, you know, we have programs going on in XPU, you know, networking programs and things like switches. You know, those are 2.5D type programs. And then, again, we talked about the CPU program for a hyperscaler. Again, all of those are on track, you know, either ramping now or ramping in the next quarter or this quarter, late this quarter. But I think, you know, overall, the scale-wise, you know, the big driver is the key programs we talked about.",
+   "startSeconds": 1823.66,
+   "endSeconds": 1861.4
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Randy Abrams",
+   "speakerRole": "Analyst \u2014 UPS",
+   "text": "Okay, great. And my second question, I wanted to ask about the cost and also the pricing environment. We're seeing a lot of the substrate and material costs rise, but also tight capacity. I think your Taiwan peer has been raising price. How do you see both of those drivers? And if I could add just one offset, would the SIP business rebound stronger next year to offset if you indeed could see some pricing improvement? Do you see any offsets from SIP? Thank you.",
+   "startSeconds": 1863.21,
+   "endSeconds": 1895.08
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Kevin K. Engel",
+   "speakerRole": "Board Member",
+   "text": "Okay. Yeah. So, yeah, I mean, there's definitely cost pressure. You know, I think we're managing that closely with our suppliers, and typically we're passing those costs on to our customers. You know, I think the pricing environment in general is, you know, still... You know, attractive related to being able to pass costs along and think about, you know, long-term investment and how we're managing that margin profile to make sure the return is there. And again, you think about the number of players that support these types of products or these types of packages. It's relatively limited. So that creates an environment where I think, you know, all of the players in this field are able to, you know, really You know, driving an attractive cost structure and price structure just because of the overall constraints and the capacity in general. Then when it comes to SIP, you know, we definitely see that, again, we talked about the short-term kind of, you know, headwinds related to the transfer and how you always have a little bit of a gap as you're moving assets, you know, across the oceans. But we definitely see, you know, with working with the customers that the rebound is there. You know, there's a lot of pipeline built up for SIP. You know, pricing, I'd kind of go back with that related to passing on cost increases that we're seeing. Maybe not so much related to really driving an overall margin acceleration related to that business part.",
+   "startSeconds": 1895.58,
+   "endSeconds": 1987.21
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Randy Abrams",
+   "speakerRole": "Analyst \u2014 UPS",
+   "text": "Okay, great.",
+   "startSeconds": 1989.19,
+   "endSeconds": 1990.13
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Diego",
+   "speakerRole": "Conference Facilitator",
+   "text": "Your next question comes from Steven Fox with Fox Advisors. Please state your question.",
+   "startSeconds": 1993.61,
+   "endSeconds": 1998.41
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Steven Fox",
+   "speakerRole": "Analyst \u2014 Fox Advisors",
+   "text": "Hi, good afternoon. I had two as well. I guess, first of all, you gave a lot of great clues on how CapEx could look like for next year. Can you talk about how some of the capacity expansion could impact gross margins in the coming calendar year and also how much of a mix offset you could get roughly when we think about that? And I had a follow-up.",
+   "startSeconds": 1999.55,
+   "endSeconds": 2020.03
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Kevin K. Engel",
+   "speakerRole": "Board Member",
+   "text": "Okay. Megan, can you take that one?",
+   "startSeconds": 2020.46,
+   "endSeconds": 2022.0
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Megan Faust",
+   "speakerRole": "CFO",
+   "text": "Sure. So just to reiterate, Steve, we did want to signal without we're not yet ready to provide full 2027 CapEx guidance, but that we are proceeding with some programs that Kevin outlined that are going to step up CapEx specifically around facilities. So just to recap there, you know, we have the Arizona facility. We gave a framework that 27 could be up to 15% of that $12 billion in 27, and then for Korea in the range of 4 to 450, and then Vietnam, 50 million. So altogether, those are, you know, higher than $2 billion just around those programs. So as it relates to margin impact, just as a reminder, the Arizona facility will not yet be completed until the end of 27. So that won't start being recognized in the income statement until that's completed. So we'll be capitalizing that over the course of the year, similarly with the other primary projects in Korea. As it relates to equipment, we do anticipate further expansion on the equipment side. We're going to see probably around a mid-teens percent increase in depreciation in 26. I do expect that that will increase somewhat in 27. It's still too early to tell yet what that impact on margin will be. However, as you just mentioned, we are executing on our strategic plan, which identified product mix as one of the primary areas for margin expansion. And with our plan around compute to grow similarly 30% or more in 27, we would anticipate having a benefit related to that in 27.",
+   "startSeconds": 2022.14,
+   "endSeconds": 2136.73
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Steven Fox",
+   "speakerRole": "Analyst \u2014 Fox Advisors",
+   "text": "Great. That's super helpful. And then just as a follow-up, I know you just covered pricing, but maybe just asking it a little differently on some of these agreements. Obviously, you've taken a lot of the risk out in terms of planning for capacity with some of these new compute agreements and networking, et cetera. How do we think about just how you're creating pricing power within that? Is there any other thing, anything else we should think about besides you mentioned sort of the predictability of the production in a specific plant?",
+   "startSeconds": 2138.33,
+   "endSeconds": 2168.78
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Kevin K. Engel",
+   "speakerRole": "Board Member",
+   "text": "Now, again, I think if you look at all of the computing customers, the environment and the pricing environment, they understand that these are very significant capital investments, and there needs to be a return on these capital investments. So I think the margin profile and the return is not a major issue. They are more focused on making sure they secure the capacity. So at this point, we feel very optimistic around the pricing environment related to these multi-year agreements.",
+   "startSeconds": 2169.87,
+   "endSeconds": 2200.19
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Steven Fox",
+   "speakerRole": "Analyst \u2014 Fox Advisors",
+   "text": "Great. That's super helpful.",
+   "startSeconds": 2201.56,
+   "endSeconds": 2202.72
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Diego",
+   "speakerRole": "Conference Facilitator",
+   "text": "Thank you. And a reminder to the audience, to ask a question at this time, press star 1 on your phone. To remove yourself from the question queue, press star 2 on your phone. Your next question comes from Steve Barger with KeyBank Capital Markets. Please see your question. Thanks.",
+   "startSeconds": 2202.96,
+   "endSeconds": 2224.4
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Steve Barger",
+   "speakerRole": "Analyst \u2014 KeyBank Capital Markets",
+   "text": "Megan, you talked about the dozen customers with prepayments, and it sounds like there could be some more coming. As you think about CapEx timing versus these payments arrangements, can you manage this build out without incremental debt, or is it too early to tell?",
+   "startSeconds": 2225.06,
+   "endSeconds": 2240.3
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Megan Faust",
+   "speakerRole": "CFO",
+   "text": "Thanks, Steve. So with what we have outlined, we are, obviously, there's going to be significant support in 27. So that, you know, even pushes through 28, where there may not even need to be incremental debt at that point. So I would say it's still too early to tell whether we would need incremental debt, you know, within 28 and beyond. But I would say, you know, the balance sheet positioning is solid through 2027.",
+   "startSeconds": 2242.38,
+   "endSeconds": 2271.3
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Steve Barger",
+   "speakerRole": "Analyst \u2014 KeyBank Capital Markets",
+   "text": "Got it. Thanks for that. If consumer electronics and comms and compute remain soft for multiple quarters into next year, does it change the margin trajectory or the earnings trajectory as you think about the CapEx investments that you've talked about relative to the unit volume, potential losses from some of these consumer electronics programs, or do you expect that the AI-related devices acceleration can mitigate that?",
+   "startSeconds": 2273.31,
+   "endSeconds": 2304.26
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Kevin K. Engel",
+   "speakerRole": "Board Member",
+   "text": "Yeah, so let me just start again with the overall picture. I think we talked about this a good bit during the investor day. So when we think about what's our long-term vision, compute is going to continue to accelerate, and obviously that's a very attractive margin profile, and become a larger portion of the business. We talked about the CAGRs we would expect there. Some of these opportunities that we've talked about in advanced payments were already contemplated in those long-term targets. But I think, you know, when we look at communications, you know, We would expect it to continue to grow, you know, maybe not at, obviously not at the kind of growth rates we're talking about for computing. So, in general, we feel the assets, you know, we will have, you know, troughs and things like that, but the assets overall, we don't think that utilization levels will change over time. You know, they'll continue to rise and be an attractive profile for the overall communications business. And Megan, anything to add there?",
+   "startSeconds": 2305.94,
+   "endSeconds": 2364.95
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Megan Faust",
+   "speakerRole": "CFO",
+   "text": "Yeah, I just wanted to mention that we do see having a diversified portfolio as a benefit. And so in times like this, where we are seeing weakness in communications and consumer, you know, those changes in market dynamics, you know, are being cushioned by the strength in compute. And we've seen this before when we had automotive significantly declining post-COVID, and we had other markets such as communications and compute at the time. So I think having a diversified portfolio definitely helps move through dynamics such as what we're experiencing today.",
+   "startSeconds": 2364.95,
+   "endSeconds": 2404.35
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Kevin K. Engel",
+   "speakerRole": "Board Member",
+   "text": "Yeah, and again, just thinking about, you know, build cycle changes, we're optimistic that the first half, second half peaks will be different moving forward. You know, we'll see if that cycle continues longer term. But, you know, I think that will also be pretty significant related to the communications, you know, first half, second half dynamic.",
+   "startSeconds": 2405.08,
+   "endSeconds": 2426.72
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Steve Barger",
+   "speakerRole": "Analyst \u2014 KeyBank Capital Markets",
+   "text": "Thanks for that.",
+   "startSeconds": 2429.62,
+   "endSeconds": 2430.2
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Diego",
+   "speakerRole": "Conference Facilitator",
+   "text": "And your next question comes from Denis Pyatchanin with Needham & Company. Please state your question.",
+   "startSeconds": 2433.33,
+   "endSeconds": 2438.43
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Denis Pyatchanin",
+   "speakerRole": "Analyst \u2014 Needham & Company",
+   "text": "Great. Thank you very much. My first one is for Kevin. Given persistently high memory prices over the last year, what are you seeing in terms of impact on PC and smartphone-related product volume? Would you be able to quantify the current impact for each, and could you maybe provide an output for these markets for the next year?",
+   "startSeconds": 2440.01,
+   "endSeconds": 2456.75
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Kevin K. Engel",
+   "speakerRole": "Board Member",
+   "text": "Yeah, that's a hard question. I'd say, obviously, memory pricing and then just availability in general has affected both markets. Definitely in communications, and I think we tried to signal some of this before, we saw that Android maybe had a little bit harder time adjusting than iOS. And that may be related to, you know, overall, you know, pricing dynamics. I think the low tier type phones had a harder time absorbing those cost changes than the premium tier. So I think that will continue. You know, and then we think about the PC market, you know, again. Memory is a pretty sizable component to the overall PC cost, so we definitely saw impacts there, but I think the general trend that we've always highlighted about the migration to ARM from x86 is continuing, and that's helping to offset some of those challenges for us.",
+   "startSeconds": 2457.87,
+   "endSeconds": 2516.33
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Denis Pyatchanin",
+   "speakerRole": "Analyst \u2014 Needham & Company",
+   "text": "Thank you. And my second one is for Megan. So more recently, CapEx has come up to over 30% of sales, while historically it has been in the low to mid-teens. Would you be able to provide a longer-term outlook for CapEx intensity? Any thoughts on whether it will ramp down more slowly or if there will be a more significant drop at some point two or three years out?",
+   "startSeconds": 2518.5,
+   "endSeconds": 2536.88
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Megan Faust",
+   "speakerRole": "CFO",
+   "text": "Sure. So, we have indicated 27 will have a step-up in CAPEX for, you know, specifically for the facility build-out. We've also at least shared a framework that our Arizona build-out will peak in 28 and 29. That's because we will be constructing Phase 2 at the same time that we're bringing on equipment for Phase 1. So, I think the CapEx is going to stay elevated through those periods, and then, you know, from that perspective, from what we've shared so far, it will probably taper back down. As far as a long-term kind of normalized, we have not provided that level of detail.",
+   "startSeconds": 2538.86,
+   "endSeconds": 2583.54
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Denis Pyatchanin",
+   "speakerRole": "Analyst \u2014 Needham & Company",
+   "text": "Understood. Thank you very much.",
+   "startSeconds": 2585.87,
+   "endSeconds": 2586.85
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Diego",
+   "speakerRole": "Conference Facilitator",
+   "text": "Thank you. At this time, I'm showing no further questions. I would like to turn a call back over to Kevin for closing remarks.",
+   "startSeconds": 2590.29,
+   "endSeconds": 2597.35
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Kevin K. Engel",
+   "speakerRole": "Board Member",
+   "text": "Okay. Thank you, everyone, for the questions. Let me close with three key messages. First, our financial performance continues to strengthen. Record computing and automotive and industrial revenue and margin expansion demonstrates the improving earnings power of the business. Second, advanced packaging is driving significant growth opportunities. We continue to make progress across our HDFO and 2.5D programs with strong momentum in AI and high-performance computing. And third, customers are making longer-term commitments to Amkor. This gives us greater visibility as we accelerate our global capacity expansions. Thank you for joining the call today.",
+   "startSeconds": 2598.63,
+   "endSeconds": 2642.56
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Diego",
+   "speakerRole": "Conference Facilitator",
+   "text": "Ladies and gentlemen, this concludes today's conference call. You may now disconnect.",
+   "startSeconds": 2644.13,
+   "endSeconds": 2647.87
+  }
+ ],
+ "corrections": []
+}

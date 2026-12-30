@@ -1,0 +1,433 @@
+{
+ "eventId": "a78a692f-de90-4a5c-b631-d46b709bda51",
+ "ticker": "TEL",
+ "eventTitle": "TE Connectivity Fourth Quarter 2026 Earnings Webcast",
+ "callDate": "2026-10-28T12:30:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 4,
+ "turnCount": 52,
+ "totalTurnCount": 52,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Everyone, thank you for standing by and welcome to the TE Connectivity fourth quarter earnings call for fiscal year 2026. At this time, all lines are in a listen only mode. Later, we will conduct a question and answer session. If you would like to ask a question, please press star one to raise your hand. To withdraw your question, press star one again. As a reminder, today's call is being recorded. I would now like to turn the conference over to our host, Vice President of Investor Relations, Sujal Shah. Please go ahead.",
+   "startSeconds": 0.85,
+   "endSeconds": 33.15
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Sujal Shah",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Good morning, and thank you for joining our conference call to discuss TE Connectivity's fourth quarter and full-year results for fiscal 2026, along with the outlook for our first quarter of fiscal 2027. With me today are Chief Executive Officer Terrence Curtin and Chief Financial Officer Heath Mitts. During this call, we will be providing certain forward-looking information, and we ask you to review the forward-looking cautionary statements included in today's press release. In addition, we will use certain non-GAAP measures in our discussion this morning, and we ask you to review the sections of our press release and the accompanying slide presentation that address the use of these items. The press release and related tables, along with the slide presentation, can be found on the investor relations portion of our website at te.com. Finally, during the Q&A portion of today's call, due to the number of participants, we're asking everyone to limit themselves to one question, and you may rejoin the queue if you have a second question. Now, let me turn the call over to Terrence for opening comments.",
+   "startSeconds": 34.89,
+   "endSeconds": 98.27
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Terrence Curtin",
+   "speakerRole": "CEO",
+   "text": "Good morning, and thank you, everyone, for joining us. And before I get into the slides and the details of our results and expectations going forward, I do want to make some overall comments. TE is positioned around the accelerating data and power trends that are driving significant growth for us today and creating opportunities for strong growth in the years ahead. As I mentioned last quarter, our products and technology are at the intersection of some of the largest technology and infrastructure investments taking place around the world, and you'll see the benefits in our results and our outlook during this call. Our fourth quarter performance above guidance was a good finish to the year, and full 2026 fiscal financial results demonstrate strong execution by our team in delivering $2.6 billion of sales growth. which is an increase of 15% year-over-year, along with adjusted earnings per share growth of 24%. The sales and earnings performance was coupled with another year of strong cash generation, while continuing to invest in expanding capacity and engineering resources to support future growth. We also made bolt-on acquisitions that expand our addressable market in both optics as well as power filtering. So let me click down on the trends and how these are shown up in our results. You are all familiar with the investments taking place in AI infrastructure. Our digital data networks business is benefiting from increasing data and power connectivity requirements, including growing networking demand as AI architectures evolve. At the same time, our energy business supports the electrical infrastructure needed to power These data centers and the TE or opportunity extends from the grid all the way to the chip. And together, DDN and energy accounted for approximately half of our organic sales growth in fiscal 2026. But AI is also moving beyond the data center into physical AI applications. As intelligence moves through the edge of the network, more machines and devices need increased computing. That, in turn, leads to more connectivity, so information can be processed and decisions can be made in real time. We're seeing this in factory automation, intelligent vehicles, battery electric storage, and industrial and humanoid robots, and TE is well-positioned to benefit from these emerging applications. And just as importantly, the breadth of our growth extends well beyond AI. We're driving strong content growth in automotive and commercial transportation and benefiting from continued strength in commercial aerospace and defense, as well as our other businesses. Across all of our markets, the need for increasing data and power requirements is creating opportunities for additional connectivity content, reinforcing growth across the portfolio. And while I'm excited about our positioning and opportunities tied directly to AI, we're also benefiting from broader trends outside of AI, as they contributed the other half of our sales growth this past year. So with that as a quick backdrop around trends, let's get into the presentation, and I'd ask you to go to slide three, and I'll get into fiscal fourth quarter results, as well as the And I'll get into more details on both the sales and the full year, and our guidance for the first quarter of fiscal 2027. In the fourth quarter, we delivered another quarter of double-digit sales growth that was ahead of our guidance. Sales were $5.3 billion, and this was an increase of 13% organically year-over-year, and both segments delivered strong growth. Orders were $6.1 billion, growing 29% versus the prior year. And I'll get into more details on both the sales and the orders on the next few slides. Against the sales growth, we delivered 21% EPS growth with adjusted earnings per share of $3.14, and adjusted margins expanded 100 basis points over the prior year. And we had strong free cash flow generation of $1.2 billion, with approximately $800 million returned to our shareholders. Now let me touch upon full-year fiscal results quickly. And, you know, across the board, we achieved record sales, orders, adjusted operating margins, EPS, and free cash flow. So just a really strong year. For the full year, sales were nearly $20 billion, growing 15% on a reported basis and 12% on an organic basis. And we achieved order levels of over $22 billion and are entering fiscal 2027 with record backlog levels. Adjusted earnings per share increased 24% to $11.52. And adjusted operating margins expanded 120 basis points year over year to 22%. We continue to demonstrate the cash, the strength of our cash generation model, and Heath will get more into this in his section. As we look ahead to fiscal 2027 and our outlook, for the first quarter of 2027, we are expecting sales of $5.35 billion, and this is an increase of 15% year-over-year on both a reported and an organic basis, and the growth, again, will be broad-based. We expect adjusted earnings per share to be around $3.30, and this will be growing 21% over last year's levels. The other thing I want to highlight is that when we look at the trends in our markets and customer programs and backlog, we are expecting another year of double-digit organic sales growth in fiscal 2027, and we expect that will be similar to the 12% organic growth levels we had in 2026. So at this point, I'd like to talk about orders, and I'd ask you to turn to slide four where you can see the details on the slide. Order momentum remained strong and increased 6% sequentially in nearly $1.4 billion year-over-year to $6.1 billion in the quarter, with orders increasing double digits in both segments. The industrial segment continued its momentum, with orders increasing 47% versus the prior year. While the strongest growth was in DDN, every business had over 20% order growth year-over-year in the fourth quarter in the segment. In our transportation segment, orders increased 13% versus the prior year, and this reflects continued content growth in both automotive and commercial transportation, Along with the continued improvement in the commercial transportation and market in North America. Our book-to-bill of 1.14, along with our backlog position, are strong indicators of growth as we start our new fiscal year. Now, let me get into the segment results, and I'll start with the industrial segment, which is on slide five. In our fourth quarter, our industrial solution sales grew 20% on both a reported and on an organic basis year-over-year. with ongoing momentum and broad-based growth across the segment. Sequentially, segment sales increased close to 10% with growth in all of our businesses, including 17% sequential growth in DDM. In digital data networks, we delivered another strong year performance in fiscal 2026, with orders growing by roughly 70% for the full year, driven by our strong position with our hyperscale customers. We expect a strong performance to continue into fiscal 2027, as well as longer term. In 2027, we expect to add over $1 billion of DDN revenue, with a vast majority of that from AI applications. And looking at our backlog aging and timing of customer program ramps, we expect that over half of that growth will be in the second half of our fiscal year. I do want to take a moment to talk about AI technology and architecture evolution and how we think about our DDN growth longer term. I can say with confidence that this business will be significantly larger in the next four to five years and beyond than it is today. Our DDN business more than doubled in size the past couple of years, and based upon our momentum that we have with our customers, Our product and technology roadmaps and our design and manufacturing capabilities, we expect to grow well over $1 billion per year over an extended time horizon, implying that this business will double again in the next few years. And we've been increasing our capacity in engineering as well as manufacturing to support the design wins and our expected growth. We still believe we're in the early stages of the AI infrastructure build-out, but it's clear that future architectures will require both copper and fiber connectivity. On data connectivity, the shift towards inference and agentic AI is expanding demand for CPUs and networking connectivity. And as workloads evolve, we're seeing intelligence move closer to where the data is generated and decisions are made at the edge of the network. And these trends will enable continued TAM expansion. As we talked to you before, when it comes to power connectivity needed, that's architecture agnostic. And our leadership position allows us to capture additional content as data centers transition to 800-volt direct current, as well as liquid cooling. At the same time, optical increases our addressable market and adds another significant growth opportunity for our DDM business. You know, a great example I want to share with you in our role of next-generation connectivity is the recent NVIDIA and Cisco announcement of a new industry specification and next-generation high-speed optical transceiver technology. It shows how TE is providing key-enabling technology to deliver significantly greater performance to 12.8 terabits per second and four times the bandwidth density. This is a hybrid solution that combines both optical technology with a copper interconnect, and I feel it's a good leading indicator of how our customers are using multiple technologies to get to the best engineering solution for the architectures of the future. These types of solutions, combined with our RAM photonics technology that's focused on addressing CPO fiber-attached density and scalability, expands our addressable market for optics on or near the chip. These examples demonstrate the strength of our engineering capabilities, our portfolio, and our customer relationships in next-generation AI infrastructure. So at this point, still staying in industrial solutions, I do want to turn to our energy business. And, you know, once again, our team delivered another strong quarter, and it had organic sales growth increasing 12% in the quarter. And this resulted in 18% organic sales growth for the year. As we've talked to you before, the growth that we're seeing is driven by the continued investment across grid hardening, where utilities continue to modernize aging infrastructure for increased power needs, as well as data center build-outs, which I discussed earlier. We provide the connectivity solutions that enable generation, transmission, and distribution infrastructure, which gives us a unique position. Turning to our automation and connected living business, our sales increased 18% organically in the fourth quarter, with growth across every region. We continue to see indicators of both cyclical growth as well as content outperformance, particularly on the factory automation and battery electric storage applications. And in our aerospace and defense business, we grew 16% organically in the quarter, reflecting ongoing strength in both the commercial aerospace and defense markets, where our data connectivity and power products are essential to next-generation platforms. Looking at margins in this segment, the segment's adjusted operating margins expanded 40 basis points to over 22%, reflecting continued strong execution of our teams while delivering on the growth for our customers. Now, if you could, I'd ask you to turn to slide six and let me get into transportation solutions performance. In the fourth quarter, our transportation solutions sales grew 8% on a reported basis and 7% organically year over year. In automotive, sales increased 6% organically despite a decline in vehicle production. Due to our content drivers, we delivered strong growth above the market in the fourth quarter, which was above our expectations and driven by ongoing strength out of Asia from a content perspective as well as improvement in Europe. The auto growth was also driven by our global leading position in our customer co-creation model. As we look forward, we do expect global vehicle production to be down slightly in fiscal 2027, continuing the production trends that we saw this past year. We do expect our growth of our market in fiscal 2027 to be in our four to six point range, driven by the three pillars of content growth for us, which is data connectivity in the The other thing I want to highlight that goes beyond auto applications is we continue to see an exciting opportunity in humanoid robots. And this is where our automotive business is really well positioned to lead, and will be supported by capabilities across TE. You know, when you think about it, our transportation segment provides power and signal connectivity, things needed to charge a robot, like charging inlets, while our other businesses, industrial, contributes high-speed data, as well as connectivity needed for motors and actuation solutions, and really the whole basket sets us up well to take advantage of this emerging application. We view these technologies represent up to $500 of potential TE content per humanoid robot. We're also working closely with leading OEMs on next-generation designs, positioning us to benefit as this emerging market scales. And I think this is just another great example of how the need for power and data connectivity, combined with our broad capabilities, enables TE to build additional future growth drivers. Let me turn over to our commercial transportation business, which had very strong sales growth, which increased 18 percent, and this growth was across all regions, including improving trends in North America. Our team is delivering significant content growth above market through new program wins, further electrification of trucks in Asia, and strong execution across all regions. For the segment on the margin side, the team delivered adjusted operating margins of 21% in the quarter, and this is an increase of 80 basis points versus the prior year, and demonstrates the resiliency and the execution of our transportation team. So with that as a wrap-up of the segments, let me turn it over to Heath, who will get into more details on the financials and expectations going forward.",
+   "startSeconds": 99.37,
+   "endSeconds": 1108.08
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Heath A. Mitts",
+   "speakerRole": "CFO",
+   "text": "Thank you, Terrence, and good morning, everyone. Please turn to slide 7. Our fourth quarter sales were $5.3 billion, which included IEPA tariff refunds that resulted in a reduction in sales of $87 million. Going forward, we expect an additional $50 million tariff refunds in the first quarter, and that reduction in sales is included in our guidance. For the quarter, we achieved adjusted operating income of nearly $1.2 billion and adjusted operating margins of 22.1 percent. GAP operating income was approximately $1.1 billion and included $12 million of acquisition-related charges, $14 million of restructuring and other charges, and $57 million of amortization expense. For the full year, restructuring charges were $110 million, and I expect restructuring charges in fiscal 27 to be below the $100 million level. Adjusted EPS was $3.14, and GAAP EPS was $3.10 for the quarter, and included restructuring, acquisition, and other charges of $0.08, as well as amortization expense of $0.16. Additionally, we had a tax benefit of $0.20 related to the decrease in the valuation allowance for deferred tax assets. The adjusted effective tax rate was 21% in our fourth quarter, and we expect 21% in the first quarter as well. For fiscal 27, we expect our adjusted effective tax rate to be 22%, similar to last year's rate. Currency exchange rates provided a year-over-year tailwind in fiscal As noted in the attached bridge schedules. However, based on current exchange rates, we anticipate a slight year-over-year headwind in fiscal 27. Turning to slide 8 for fiscal 26 full-year performance, this slide lays out the strong performance across the key financial metrics that both Terrence and I talked about. These are all records. We are confident that this momentum will continue into fiscal 27. Let me spend a minute on cash flow. Cash from operations was approximately $4.5 billion, and free cash flow was $3.4 billion in fiscal 26, which was up $200 million year-over-year. We achieved 100% free cash flow conversion of adjusted net income while increasing capital We expect the pending Astrodyne TDI acquisition to close by the end of our fiscal first quarter. Before I turn it over to questions, let me reinforce that our performance in fiscal 26 reinforces our positioning to benefit from the largest technology and infrastructure investments taking place globally. Our strong orders and backlog positions support our outlook for double-digit sales growth this year, 27. We are investing in both capacity and engineering to ensure that our capitalized on these opportunities. We will continue to perform ahead of our through-cycle business model, generating strong margins, earnings growth, and cash flow. Now, let's open it up for questions.",
+   "startSeconds": 1110.16,
+   "endSeconds": 1342.86
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Sujal Shah",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you.",
+   "startSeconds": 1343.54,
+   "endSeconds": 1343.96
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "At this time, I would like to remind everyone to press star 1 on your telephone keypad if you'd like to ask a question. In order to have time for all questions, each participant is limited to one question. Your first question comes from the line of Scott Davis with Mellius Research. Scott, your line is open. Please go ahead.",
+   "startSeconds": 1344.44,
+   "endSeconds": 1370.0
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Scott Davis",
+   "speakerRole": "Analyst \u2014 Melius Research",
+   "text": "Hey, good morning, Terrence, Heath, and Sugil. Congrats on wrapping up a great year. Despite the stock, you know, having fits and starts, you guys did your job. So, look, I wanted to kind of get into the horse that's going to be ridden today, obviously, around DDM. Can you guys talk a little bit about how your content changes or content intensity or value map, however you want to talk about it as we move into more architectures, 800 BDC, liquid cooling, kind of next generation stuff? I'm thinking solid-state transformers as well because it feels like there's going to be a fair amount of connectors in there as well, but maybe if you guys can talk a little bit about that. If possible, size it. That'd be wonderful, but if not, just give us some subjective color on that pathway.",
+   "startSeconds": 1371.5,
+   "endSeconds": 1425.9
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Terrence Curtin",
+   "speakerRole": "CEO",
+   "text": "No, thanks. Thanks, Scott, and appreciate the question and comments. So the first thing that you come into is, you know, the architecture changing significantly. And one of the things that's really great where we play is we're right at the center of those tradeoffs that our customers are making, the data tradeoff as well as the power tradeoff. And you mentioned a lot of the power tradeoffs. The one thing, you know, while there's questions of where does the data path and signal path go between where's copper used and fiber when it comes to power, that's agnostic. And the only thing that's happening is that content's going up. So we do see customers that clearly are experimenting with 800-volt DC liquid cooling, but you do have customers that are different spots in there. Now, when you look at our DDN revenue, our DDN revenue is approximately 30% power connectivity. And with that being agnostic, with all those trends you're talking about, whether it's a sidecar, whether it's liquid cooling, all of those things, our content goes up. And even in the guide we talk about for 2027 and our DDN growth, we expect the power connectivity part of our portfolio to grow faster than overall DDN. And I think that's a trend that you're going to continue to see build because, like you just talked about, all those technologies you bring to drive increased power needs. Increased power needs means more difficult power connectivity. And let's face it, it's different materials, different challenges, and power connectivity has been a strong grower in our DDM business and is going to continue to be because we have a very strong position there. So you're going to continue to see it. I would say, like I talk about with data and fiber, I mean, copper and fiber, you have people experimenting to get to the best cost, best performance, and it won't be a complete straight line across the customer base, but it's good content growth for us, regardless as it evolves.",
+   "startSeconds": 1427.68,
+   "endSeconds": 1551.64
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Sujal Shah",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Okay, thank you, Scott. Can we have the next question, please? Pascal, can we have the next question, please?",
+   "startSeconds": 1552.84,
+   "endSeconds": 1565.06
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "My apologies. My apologies. I was on mute. Your next question comes from the line of Wamsi Mohan with Bank of America. Wamsi, your line is open.",
+   "startSeconds": 1565.06,
+   "endSeconds": 1573.32
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Wamsi Mohan",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Yes, thank you. Good morning. So you're entering fiscal 27 with a very strong backlog, and you noted sort of preliminary outlook of similar growth as fiscal 26 on an organic basis. Terrence, can you share some color on both the trends across the segments and any seasonality that you would call out that's important for us to think through? Thank you.",
+   "startSeconds": 1574.9,
+   "endSeconds": 1597.44
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Terrence Curtin",
+   "speakerRole": "CEO",
+   "text": "No, thanks, Wamsi. So let me talk a bit about the backlog, and, you know, it is strong, and, you know, it's up about 30% year over year, and, you know, the $22 billion of orders versus the revenue, you see, we grew $2 billion of backlogs. So our backlog is about $8 billion. I think it's important for everybody that when you look at that backlog growth, the biggest chunks of that backlog growth are DDN, as well as our aerospace and defense business. You know, both of those combined are probably 60% of our backlog growth. And, you know, in DDN's case, you're building out, you know, backlog where, you know, our customers want to make sure the capacity is in place. And, you know, that's a very strong indicator. And in ADNM, it's the trends that relate to ADNM. And also ADNM is typically longer lead time. So the biggest growth are in those two businesses. And clearly that ties into, in DDN, the 70% order growth we had and, you know, what I said in the call that we expect our revenue to be up over a billion dollars this year in 2027, driven by our hyperscaler customers. You know, in AD&M, I would say energy and, you know, ACL, all of them have very strong trends. You're looking at double-digit growth in those businesses based upon the momentum that we're seeing next year. We really don't see that slowing down with the indicators we're getting, and clearly our industrial segment will be, you know, the big driver of our growth again that we teed up for 27. I think the thing that's interesting is, you know, in transportation, while the market looks similar in automotive, you know, our content is driving the order growth. As I said, you know, Asia continues to be very strong content performance. Europe, we're actually seeing an improvement in electric vehicle, which we're benefiting from, and you saw that in our quarter four results. And then we're finally getting North American industrial transportation to come back, which has been slow, and that's good for us. So when you think about all the things that are in the backlog as well as the momentum, you know, it's what gets us to, hey, this look 27 growth looking similar to the 12% we just delivered organic growth this past year. And then lastly, on your shape, we will have, you know, we will be above seasonal in our first quarter, and that's really driven by the strength we have in the industrial segment, which typically is down a little bit seasonally. You won't see that this year. It'll be only down slightly. So that's just one thing to your seasonal element I'd highlight.",
+   "startSeconds": 1599.18,
+   "endSeconds": 1766.3
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Sujal Shah",
+   "speakerRole": "Head of Investor Relations",
+   "text": "All right. Thank you, Wamsi. Can we have the next question, please?",
+   "startSeconds": 1767.16,
+   "endSeconds": 1769.42
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Amit Daryanani with Evercore.",
+   "startSeconds": 1770.12,
+   "endSeconds": 1775.1
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Amit Daryanani",
+   "speakerRole": "Analyst \u2014 Evercore",
+   "text": "Thanks a lot, and good morning, everyone. Are you okay? I'm good. Thank you. Yes, I'm fine. Terrence, I wanted to ask you around the speed side of your DDN revenues. There's this internal investor worry around copper versus fiber when it comes to your AI revenues, and really the industry broadly, I would say. You spend a lot of time with your customers. I'm wondering, is this part of the debate you see customers having as their design next-gen solutions? And maybe you can just talk about, you know, what do you retain versus what do you potentially lose and gain as we go from copper to pluggable optics and eventually CPO? I think everyone would sort of love to understand, you know, how do we think about the revenue opportunity across the AI stack as we start to see optics move inside the rack?",
+   "startSeconds": 1779.38,
+   "endSeconds": 1828.4
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Terrence Curtin",
+   "speakerRole": "CEO",
+   "text": "Sure. So, you know, let's face it, and I know you've done some work on this, you know, as you see our customers, our customers are working constraints constantly on the power side, the data side. And when we see that and what we're working on, it goes back to, you know, what we've said that you're going to see both copper and optical connectivity in next generation racks. And that's a constant discussion, and it builds on even Scott's question. And when we look at that evolution of the architecture, including the adoption of optical at the switch level in the rack, you know, it's an opportunity that we see our addressable market continuing to expand. When you think about the traditional copper connectivity that you have in the rack, you know, we go through and we pressure test scenarios and where optical reach different levels, you know, three, four, five years out, and what we know about our customers' roadmap and where they're experimenting, and they experiment and they don't just have one line of sight. And, you know, when we look at these scenarios, we see the copper addressable market growing over 100%. So we expect that to double with where the copper will be used. And you look at it, and that's going to be the drivers that you see about the continued expansion of AI in the infrastructure. When you get into inference andogenic, you get increasing demand at CPUs, which is copper-based, as well as, you know, dedicated inference architecture. So we see copper still playing a pretty big role. As I said to Scott, you got to remember, 30% of the connectivity we have is power connectivity. It's agnostic, and when you bring optics in, it only goes up more. And we talked about 800 volt direct current already. So that we see growing faster than our overall DDM business. And then, you know, where we've been placing our bets in optical is another growth opportunity. You know, this is additional TAM, and, you know, we're building a portfolio that's chip-to-fiber, fiber-to-fiber, and high-density fiber routings. And, you know, we're in the middle of validations with our customers as they're looking at their next gen on where these products play as they solve the fiber connectivity problem at the densities they need. And that's a key, key vector. I did mention the program today, and I think it sort of shows what we work on. You know, this I.O., which has optical and a copper interconnect on it that was announced recently, you know, that's a hybrid solution. It has both in it. And they're the types of things that our customers are trying to figure out how they maximize the architecture as they move forward. And, you know, we do expect where we play in the TAM in that optical connectivity, it'll be shared similar to what we have elsewhere in the copper connectivity. So, we get excited about where we're at. It's certainly going to evolve, but we see a TAM that's going to grow on both vectors, and it's why we laid out the script. We view our DDM business as going to continue to grow by a billion dollars a year and continue to compound based around where we're positioned.",
+   "startSeconds": 1829.7,
+   "endSeconds": 2026.32
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Sujal Shah",
+   "speakerRole": "Head of Investor Relations",
+   "text": "All right. Thank you, Amit. Can we have the next question, please?",
+   "startSeconds": 2027.82,
+   "endSeconds": 2029.98
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Will Stein with Truist Securities. Will, your line is now open.",
+   "startSeconds": 2031.1,
+   "endSeconds": 2038.42
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Will Stein",
+   "speakerRole": "Analyst \u2014 Truist Securities",
+   "text": "Great, thanks. I want to congratulate you both on the fundamental work and your leadership in that I think you're the first company I've seen use an AI agent to manage the call. But I'd like to ask about auto and markings for you. The indicators for semis and components through Q3, calendar Q3 earnings have seemed to be pretty dispersed. Foundry data points were surprisingly positive, but most of the semi companies that have a lot of exposure to automotive haven't been as optimistic. You're coming in, you know, on the more optimistic side of those, but not quite as much as Foundry. So we're trying to put these together. Maybe you can help us understand what's driving the outgrowth currently in September and December, and what gives you the confidence that you're going to have outgrowth and, in fact, growth at all in that end market in fiscal 27 as we consider rates elevated and gas prices rising. It's just a little bit confusing. Thank you.",
+   "startSeconds": 2040.26,
+   "endSeconds": 2102.76
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Terrence Curtin",
+   "speakerRole": "CEO",
+   "text": "Sure. Thanks, Will, and you had a lot of elements of that. So let me tell you how we see production, because I think we always have a start on that. We expect production to be slightly down again with everything you've talked about, and it's going to be slightly down pretty much in every region of the world. There isn't, like, one region that has great production and the other two are down. You do have to go back to our global positioning, which is, you know, very unique across, you know, our China position, our European position, and where it is around the world. And when you really look at the strong performance in the fourth quarter, you know, throughout this year, we've been talking about how Asia's been overperforming from a content pretty consistently. We talked to you about, hey, EV traction in Europe and in North America was, you know, not great. I think what you're really starting to see in Europe now, and it does come into some of your element of the macro, we've seen EVs pick up in Europe. And we're seeing that momentum continue as we work with our customers in Europe into next year. And, you know, our content performance in Asia, you know, was double digit in the fourth quarter. In Europe, it was slightly above the high end of the range. And North America was still sort of, you know, not contributing within the range. So we still continue to see a North American environment that is going to be challenged into next year. But I would say Europe with the EV content has that driver, which was really our biggest driver years ago, is actually going to be contributing more consistently. That gives us the confidence. The other two drivers we talked to you about, data connectivity in the vehicle continues to march. It was strong all year this year. We don't see anything slowing that down. And then electronification, which is around, hey, 48-volt zonal and all of those things that also get in the safety future, that's been steady. So, you know, this year we were at the lower end of our range for the year, ending very strong. It's really the ending strong is really due to EV in Europe coming back in, you know, what's still going to be a slightly sideways environment in Europe next year. So we do see the four to six. We have confidence in that with the programs that we sort of said, and certainly I think the fourth quarter shows the momentum as we're exiting this year going into next year.",
+   "startSeconds": 2104.62,
+   "endSeconds": 2260.34
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Sujal Shah",
+   "speakerRole": "Head of Investor Relations",
+   "text": "All right. Thank you, Will. Can we have the next question, please?",
+   "startSeconds": 2261.18,
+   "endSeconds": 2263.36
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Joe Giordano with TD Cohen. Joe, your line is now open.",
+   "startSeconds": 2265.53,
+   "endSeconds": 2271.83
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Giordano",
+   "speakerRole": "Analyst \u2014 TD Cohen",
+   "text": "Hey, thanks, guys. I want to switch over to humanoids. I mean, we mentioned a $500 potential per robot. Obviously, the scale of robots, depending on what company we're talking about, is dramatically different, I'm just curious, like, where you are in terms of discussions with the leading manufacturers who appear poised to, you know, be at least at the forefront of putting out real, like, scaled volumes of these things.",
+   "startSeconds": 2274.24,
+   "endSeconds": 2307.24
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Terrence Curtin",
+   "speakerRole": "CEO",
+   "text": "Yeah, I mean, I think the real wild card is where you sort of went, which is, hey, there's a lot of people have them. And one of the things that I think is unique for us is, you know, you take our strong automotive position, you know, both here in North America as well as China, many of our automotive customers are trying to take their capabilities of, you know, let's face it, something that has wheels, something that needs a battery, something that needs a controller and data going on. I'm going through it in actuators and motors. Guess what? That's a car in some cases. So they've leaned into it. As well as there's independent companies that have done it. Certainly, the China momentum is strong. And let's face it, we have very strong position in China. So when we look at it, we do have content on those platforms. The wild card is the units. I'm just going to be honest with you, Joe. You know, you go out five years, you have some people that think there's a million humanoid robots being made. You have some people thinking 10 million and humanoid robots made. But when you think about where we play, you're going to have these traditional things that our automotive team would supply. You're going to have a lot of connectivity that needs to be harsh. You have a lot of movement. You're going to have a power supply that needs to be charged. Our automotive team does a great job with that. We leverage some of the things in DDN when you think about the data connectivity needed, depending upon the compute in the robot. And then there's a whole bunch of motors and actuators that are in a robot that really are ACL unit industrial, has a complete suite that we provide to our automation customers. And each one of those is going to depend upon the type of robot. I know I said up to $500. That would be a robot with some pretty heavy compute in it. But, you know, it's a content opportunity. And, you know, whether it ends as a content similar to a car or higher, we'll see. But it's just one of those things where data and power go. That's where we play. And I think you've seen us continue to take advantage of those opportunities when that occurs.",
+   "startSeconds": 2309.02,
+   "endSeconds": 2437.64
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Sujal Shah",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Okay. Thank you, Joe. Can we have the next question, please?",
+   "startSeconds": 2438.98,
+   "endSeconds": 2441.08
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Joe Spak with UBS. Joe, your line is open. Please go ahead.",
+   "startSeconds": 2444.54,
+   "endSeconds": 2451.36
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Joe Spak",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Thanks. Good morning, everyone. Terrence, I just wanted to go back to maybe pull together some of the comments you made about DDN and the shape of the year, because you said over a billion for the year, second half weighted. But even if we assume like pretty flattish or very modest sort of And quarter over a quarter, first quarter growth, that would be $300 million. So that's like a $1.2 billion pace. And I know the comps get tougher, but then you did also say, like, more of the growth seems back halfway. So can you just help me understand that again? Or if I'm wrong, like, why wouldn't it be, like, significantly stronger than that billion dollars?",
+   "startSeconds": 2453.87,
+   "endSeconds": 2493.79
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Terrence Curtin",
+   "speakerRole": "CEO",
+   "text": "Well, I did say over a billion dollars. So I want to make sure that first element is clarified. I know that was in the script, Joe. And when you look at the shape, I think how you all should think about the shape as we go through this year is, you know, that's all based upon programs we want. And as you look at it, we do expect our DBN sales to be up slightly from quarter four to quarter one, and we'll expect it to be up a little bit higher in quarter two, and then we'll have a bigger step up in the second half. So I think that's the way you should frame it as you model it from a shape and interpreting more than half in the script. But I do think you're going to have a bill from quarter four to quarter one to quarter two, and then you're going to get the bigger element in the second half, just how our programs are rolling in from our customers that we've won.",
+   "startSeconds": 2495.63,
+   "endSeconds": 2547.81
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Sujal Shah",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Okay. Thank you, Joe. Can we have the next question, please?",
+   "startSeconds": 2549.58,
+   "endSeconds": 2551.62
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from Asiya Merchant with Citi. Your line is now open.",
+   "startSeconds": 2553.12,
+   "endSeconds": 2558.54
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Asiya Merchant",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Oh, just hold one second. Great. Thanks for taking my question.",
+   "startSeconds": 2558.98,
+   "endSeconds": 2562.62
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "There we go.",
+   "startSeconds": 2563.2,
+   "endSeconds": 2563.88
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Asiya Merchant",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Great. Thanks for taking my question. Oh, hi. Thank you. Can I just double-click a little bit on margins? You guys had pretty good incrementals here in the fourth quarter that you reported. Just based on the guide, incrementals are going to be strong again in the December quarter. Just should be sustained throughout the year. And if you can just, you know, talk a little bit about the drivers here for continued incremental margin expansion. Thank you.",
+   "startSeconds": 2564.04,
+   "endSeconds": 2595.68
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Heath A. Mitts",
+   "speakerRole": "CFO",
+   "text": "Thank you. Certainly, we're balancing a lot of balls in the air right now from a margin perspective relative to how much is making it to the bottom line versus the reinvestment levels in the business, particularly in the areas that Terrence has spent the last 15 or so minutes talking about in the segments. So, you know, in the quarter, certainly, you know, margins came in plus or minus where we expected and have a decent jumping off spot as we go into the first quarter. I would expect that to continue. There will be some quarter noise from time to time where we're making certain investments and dealing with some things. There is also no relief coming in our expectations on the inflationary front. We're still feeling heightened inflationary pressures, particularly on resins, metals, and certainly freight costs with where prices are right now. So, those are not markedly different as we enter 27 versus what we felt throughout 26. So, I'm not flagging incremental year over year, but those are real, and we don't see a lot of relief coming from those. And so, the productivity machine is humming pretty well right now, and where we can, we've got a little bit of pricing opportunity, but that's not a big instrument for us to use. So, but yeah, I think from a modeling perspective, you can assume that it looks consistent year over year with how we've been trending.",
+   "startSeconds": 2597.52,
+   "endSeconds": 2699.4
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Sujal Shah",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, Asya. Can we have the next question, please?",
+   "startSeconds": 2700.2,
+   "endSeconds": 2702.24
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Mark Delaney with Goldman Sachs. Mark, your line is now open. Please go ahead.",
+   "startSeconds": 2703.8,
+   "endSeconds": 2710.76
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Mark Delaney",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Yes, good morning. Thank you very much for taking my question. I appreciate all the helpful comments the company already gave on the outlook for the DDN business, as well as your thoughts on both copper and fiber. I'm hoping you could double-click on the fiber attraction, and in particular with the Ramp Photonics acquisition. Can you share more around how the engagements with Ramp Photonics are going with hyperscalers and what your outlook is for the fiber-attached technology? Thanks.",
+   "startSeconds": 2712.7,
+   "endSeconds": 2738.14
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Terrence Curtin",
+   "speakerRole": "CEO",
+   "text": "Yeah. Now, so, Mark, good morning as well. You know, where we are with that, you know, clearly this is cutting edge technology, which is fiber attached. It's very high density. And, you know, we are in the middle of engineering validation with certain customers. I would also say, building on the comments I made earlier, not every customer is looking at, you know, fiber to the chip in their roadmaps near term. So, our engagement is with the customers you would expect it to be with, and we'll continue to keep you updated. There's not much more I can say on that, but it will be something that we're very pleased on the validation we do have going on from an engineering, and then as we always have to do with these programs, you always have to scale it, which I think we've shown a propensity that we can do when you see the growth of DDN. And, you know, this is a hard challenge to solve as you bring signals onto the chip. How do you get the density of the fibers coming off? And that's what we have here from the fiber to the chip connectivity that I talked about a little bit earlier.",
+   "startSeconds": 2739.74,
+   "endSeconds": 2807.98
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Sujal Shah",
+   "speakerRole": "Head of Investor Relations",
+   "text": "All right. Thank you, Mark. We have the next question, please.",
+   "startSeconds": 2809.36,
+   "endSeconds": 2811.5
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Manwun Preet Singh from J.P. Morgan. Your line is open. Please go ahead.",
+   "startSeconds": 2814.05,
+   "endSeconds": 2821.81
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Manwun Preet Singh",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Hi. Thank you, guys. Thank you for taking my question. I just want to double-click on DDN from a slightly different perspective. Maybe the orders for the segment tracked at almost 70% growth through fiscal 26, while revenues were, I think, closer to 44%, 43%. Maybe, and it's kind of in line with the backlog bill commentary, which you have highlighted earlier, but just wanted to double-click on what is the actual timing relative to conversion of the backlog into revenues, and maybe, like, should that at some point drive an inflection in DDN revenues? Thank you.",
+   "startSeconds": 2823.35,
+   "endSeconds": 2856.29
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Terrence Curtin",
+   "speakerRole": "CEO",
+   "text": "No, thank you, and I'll just build on some of the other answers I said. You know, first off being, you know, that those orders are from our hyperscale customers. We continue to think that growth will be driven no different than was this year from the hyperscalers. And then what the shape that you do think of how that converts is do think about the revenue back to Joe's question, that going from quarter four to quarter one, it's going to be our DDM revenue will be a little bit up, increase a little bit up into quarter two. And then certainly you'll see a bigger step up in the second half. which gets into that over $1 billion of growth. And that backlog does is spread out over next year. So and a little bit into the year after, which is really good, because their program wins and really locking in with the customers.",
+   "startSeconds": 2858.09,
+   "endSeconds": 2906.25
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Sujal Shah",
+   "speakerRole": "Head of Investor Relations",
+   "text": "All right. Thank you, MP. We have the next question, please.",
+   "startSeconds": 2907.57,
+   "endSeconds": 2909.91
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Varun Kovindaraj with Bernstein. Your line is now open. Please go ahead.",
+   "startSeconds": 2910.95,
+   "endSeconds": 2918.17
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Varun Govindaraj",
+   "speakerRole": "Analyst \u2014 Bernstein",
+   "text": "Good morning, everyone. Thank you for the question. I just had a follow-up on the price cost that you touched upon a little bit earlier. Naturally, we're in this environment where input costs are going up a ton. From the time something enters your backlog to the time it's delivered, outside of the internal actions that you're taking, what other levers do you have to pass price on? Can you also go talk to customers and increase it when the order has come in earlier, or is that really not as much on the table? Specifically interested on the DDN side.",
+   "startSeconds": 2919.33,
+   "endSeconds": 2947.75
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Terrence Curtin",
+   "speakerRole": "CEO",
+   "text": "Yeah, so a couple of things. First off, I do want to thank you for picking up coverage on us. So appreciate that. Appreciate the question. You know, when we look there, you know, pricing is, you know, across our business units, that does relate to how it happens in markets. In some cases, we have metal riders, and metal riders are very common. You know, we put them in over the years. Certainly, you see the benefit of that in our transportation margin, that we don't have to chase or get into negotiations, and they're sort of real-time things. You know, and things like resonance stuff, that is a little bit more real-time discussions because, you know, the resins that we use don't have, you know, core indicators, but our teams have done a good job, and you've seen that in our results. I would also say when we have seen an acceleration, there's even times we've repriced backlog in areas where we see backlog going out that we don't believe we should take the risk of inflation in. And, you know, we do have those customer discussions. And so, you know, while he said, you know, very correctly, you know, we're price positive, we really view price in our business to be an offsetter of these inflationary costs with our productivity tools. And I think our teams have been doing a really good job with it in this environment.",
+   "startSeconds": 2949.37,
+   "endSeconds": 3026.07
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Sujal Shah",
+   "speakerRole": "Head of Investor Relations",
+   "text": "All right. Thank you, Brian. We have the next question, please.",
+   "startSeconds": 3028.25,
+   "endSeconds": 3030.39
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Shreyas Patil with Wolf Research. Shreyas, your line is open.",
+   "startSeconds": 3031.89,
+   "endSeconds": 3038.31
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Shreyas Patil",
+   "speakerRole": "Analyst \u2014 Wolfe Research",
+   "text": "Hi, thanks so much. Terrence, I'm curious if you could help us unpack your AI business a little bit. You've mentioned about 30% is tied to power. I believe around 10% or so is tied to optical. So clearly, you're seeing very good growth on the power side. Market factors are supporting optical growth. But as we think about that remaining piece, I suspect investors are just assuming I mean, that's all scale-up copper, which is almost certainly wrong, but I'm curious if you can help unpack that and then the factors that support scale-up copper in the RAC going forward. Thanks.",
+   "startSeconds": 3039.85,
+   "endSeconds": 3074.81
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Terrence Curtin",
+   "speakerRole": "CEO",
+   "text": "Yeah, no, it's a mix of many products. So when you look at it, you know, clearly the power is there. There's also elements that we get into Edge and IoT that is, you know, further away from the RAC, which is the percentage that's not directly AI. But when you get into what we would call computer daver fabric, this can be copper backplane, this will be things that are midboard, and some of these things will not disappear in an optical infrastructure. Certainly, you also get into cables that actually jump as well from a data side that's similar to what I talked about earlier. So the complexity of the interconnects, there isn't just one. It's similar to all of our units. It's much more complex. But when you think about it, about 30% is power. The rest is both between what's happening in the backplane, what's happening in the middle, what's flyover cables, as well as IOs on the front end. And all of those are things that we have to design with our customers on that create a lot of stickiness. And actually, they're experimenting with different things. So there will still be, as I sort of say, you know, it's a fiber and copper. There will be things that will remain copper for a long time, even in an optical as it comes into the rack.",
+   "startSeconds": 3076.31,
+   "endSeconds": 3152.93
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Sujal Shah",
+   "speakerRole": "Head of Investor Relations",
+   "text": "All right. Thank you, Shreyas. I'd like to thank everybody for joining us this morning. And if you have any additional questions, please contact InvestorRelations at TE. Thanks, everyone, and have a nice day.",
+   "startSeconds": 3154.55,
+   "endSeconds": 3166.05
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Today's conference call will be available for replay beginning at 1130 a.m. Eastern Time today on the Investor Relations portion of TE Connectivity's website. That will conclude the conference for today.",
+   "startSeconds": 3167.62,
+   "endSeconds": 3180.02
+  }
+ ],
+ "corrections": []
+}

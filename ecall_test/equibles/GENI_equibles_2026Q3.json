@@ -1,0 +1,561 @@
+{
+ "eventId": "ce335bdf-83b3-4df8-87c3-f191d545dba5",
+ "ticker": "GENI",
+ "eventTitle": "Genius Sports Ltd Q3 FY2026 Earnings Call",
+ "callDate": "2026-11-05T13:00:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 68,
+ "totalTurnCount": 68,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Hello, everyone. Thank you for joining us and welcome to Genius Sports third quarter 2026 earnings results. After today's prepared remarks, we will host a question and answer session. If you would like to ask a question, please press star one to raise your hand. To withdraw your question, press star one again. I will now hand the conference over to Genius Sports. Please go ahead.",
+   "startSeconds": 0.78,
+   "endSeconds": 25.44
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Good morning, and thank you for joining before we begin. We'd like to remind you that certain statements made during this call may constitute forward looking statements that are subject to risks that could cause our actual results to differ materially from our historical results or from our forecast. We assume no responsibility for updating forward looking statements. Any such statements should be considered in conjunction with cautionary statements in our earnings release and risk factor discussions in our filings with the SEC, including our annual report on form 20 F filed with the SEC on March 17th, 2026. During the call management, we'll also discuss certain non gap measures that we believe may be useful in evaluating Genius operating performance. These measures should not be considered in isolation or as a substitute for Genius financial results prepared in accordance with us. Gap. A reconciliation of these non gap measures to the most directly comparable us gap measures is available in our earnings press release and earnings presentation, which can be found in our website at investors that genius sports dot com. With that, I'll now turn the call over to our CEO mark.",
+   "startSeconds": 27.54,
+   "endSeconds": 87.51
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark",
+   "speakerRole": "CEO",
+   "text": "Thank you, and good morning, everyone. This is an important and exciting quarter for genius sports. Against a backdrop of significant attention on prediction markets, the legend acquisition, and our cash flow potential, we're pleased to report our first full quarter as a combined business. This earnings report proves our critical position in the ecosystem, our successful ongoing integration of legend, and our ability to generate meaningful cash flow. Our strategy is working, and it's translating to financial outperformance. Group revenue of $270 million exceeded our guidance of $260 million, and group adjusted EBITDA of $87 million also beat our guidance of $85 million. This resulted in a 32% adjusted EBITDA margin or 12 percentage point expansion compared It's last year. Importantly, we generated $54 million of free cash flow, representing 61% conversion from adjusted EBITDA. From here on out, you will hear me reference free cash flow as an important metric to demonstrate the earnings power of the combined business. I'm holding my team and myself accountable to free cash flow generation because we are confident that today's results set a foundation that we will build upon in the quarters and years ahead. This performance reflects the strength of our commercial model, predictable revenue, multiple opportunities to grow across the sports ecosystem, and increasing operating leverage as we scale. Today, we will cover four key topics. One, the rapidly growing demand for sports wagering, spanning traditional online sports betting and prediction markets. Two, an update on legend, which is continuing to perform strongly. Three, our continued momentum in the combined media space. And finally, four, the importance of free cash flow as a key measure of operating performance and the value that we create for shareholders. I'll start with our betting business, which increased 33% year over year. This remains a highly reliable and predictable revenue stream, with approximately 70% to 80% of betting revenue coming from contractually fixed minimum revenue guarantees. Our contracts have always provided strong downside protection while preserving the upside, creating more consistent and durable revenue streams as the market evolves. That upside is driven by a diverse set of factors, each of which moved in our favour this quarter. The NFL season started late, so this quarter only captures three weeks of it. But looking at our first four weeks of the NFL season year over year, gross gaming revenue is up nearly 60%. InPlay Betting was a particularly strong contributor, as improving bookmaker win margins translated to nearly 50% growth in InPlay GGR. BetVision, our watch and bet product, is part of that. We are seeing record levels of engagement through our BetVision product, including with the NFL's in-market and national games on mobile. During the first four weeks of the NFL season, minutes per user increased by nearly 50% year-over-year. This means fans are spending more time with the product and engaging more deeply with the live game experience. This creates more opportunities for in-play betting, an area driving significant value for Genius and its bookmaker partners. Our bookmaker contracts, many of which we recently renewed, provide a stable base of reoccurring revenue with opportunities for both parties to benefit from future growth. We've been intentional about building a strong foundation to support a predictable and resilient vetting business. We're now leveraging that same foundation of data and infrastructure to capture new growth opportunities, most notably in prediction markets. We believe this is the biggest opportunity in our industry right now and in financial markets more broadly. The scale of investor interest is already evident in the private market. Kaoshi and Polymarket have a combined valuation of approximately $60 billion based on their latest funding rounds. That is a striking indication of the expectations surrounding this category. For the public market, we believe Genius offers a differentiated way to invest in this growing category. The reason is simple. As dollars flow through prediction market ecosystem, we generate revenue at every step along the way. It starts with customer acquisition. Prediction market operators are competing aggressively to acquire customers, establish their brands and gain market share. This is an area where our media business already has proven track record, helping sportsbooks acquire customers at scale. The combination with Legend strengthens these capabilities considerably. Legend owns and operates established products that attract highly engaged sports fans, representing some of the most valuable audiences in gaming. As operators and prediction exchanges compete for those customers, our media properties and marketing capabilities become even more valuable. Importantly, we support nearly every operator across traditional sports betting and prediction markets. Therefore, as customer acquisition spend increases across the industry, Genius takes a share, regardless of which platform wins. Once acquired, those customers trade sports contracts on the exchanges where liquidity is critical. Much of that liquidity is provided by institutional market makers who rely on real time data to set the price for those contracts. This is particularly important in live trading, which we estimate accounts for roughly two thirds of total sports volume. As more market makers enter the space. And as trading activity grows, demand for our data increases. We already supply many of the major institutional market makers providing that liquidity, meaning genius shares in the growth of the market, regardless of where that liquidity comes from. The final step is in settlement, the moment a contract pays out. Exchanges rely on official data, a single source of truth sanctioned by the league to settle contracts quickly and accurately. So as more sports contracts are traded, genius takes a share regardless of where those trades occur. Customer acquisition, trading, settlement. Three critical stages of the prediction market ecosystem, with Genius already monetizing all three, with over 50 new customers this year and counting. And we're doing it using the same data, technology and infrastructure that have underpinned our sports betting business for 25 years. That's the operating leverage of our business model. The rise of prediction markets reinforces our original investment thesis. Genius provides data and services to the entire regulated sports wagering ecosystem and is positioned to benefit regardless of which platforms ultimately succeed. The thesis hasn't changed. Only the size of the opportunity has. And I want to build on that point and clarify how we think about the size of that opportunity. Genius serves regulated sportsbooks, major prediction market exchanges, and the market makers that provide liquidity to those exchanges. Our opportunity is therefore linked to the total dollars legally wagered on sports, regardless of the platform. Prediction markets have clearly proven the demand that exists for sports wagering in America. These platforms are simply bringing more dollars into the sports wagering ecosystem, which increases our TAM and reinforces our confidence in the potential upside to our 2028 guidance. This brings me to the question surrounding the regulatory future of prediction markets. After 25 years in the industry, my view is that today's structure will evolve. Rules around access products and taxation will change. Some of today's advantages will shift, and some of today's winners may not be tomorrow's. We often get asked what it would mean for genius if oversight moves from a federal to a state-by-state model. Our view is that the underlying opportunity remains meaningful either way. We're already seeing states take steps towards taxing or regulating this activity. North Carolina is taxing exchange trading fees. Illinois has proposed a transaction levy, and tribes in California have signalled interest in gaming regulation. These are early indicators of how oversight could evolve. Given the scale of the activity, we believe governments will have strong incentives to establish a regulatory and taxation framework. Whether that framework ultimately operates at the federal or state level, we expect the activity to continue in some regulated form. The question is how it will be governed, not simply whether it will exist. So to put it simply, the ground is shifting. But we do not need it to land any particular way. If it flows back to the sports books we already serve, we win. If it stays on prediction market exchanges, we're already there, too. There's no version of this that doesn't pay genius. Our business is built to engage fans and provide our partners with mission-critical tools to monetize that engagement. Prediction markets give us an opportunity to expand that role. This has always been the core investment thesis for Genius. What's changed is the size of the opportunity in front of us. Now, legend. We're even more excited today by the asset that we acquired, the talented people and longstanding customer relationships that underpin its superb track record of cash generative growth. We're now proving this through execution and results. Integration is progressing as planned across commercial technology and culture. And as a result, we're realizing revenue synergies ahead of schedule. Our deals with Cauchy and Polymarket are high profile examples of what the combined business can achieve. They demonstrate how genius and legend create greater commercial value together than either could independently. And while these deals make the headlines, we're applying the same approach across a long tail of operators and sports betting, iCasino and prediction markets. We're also seeing the strength of Legend's audience firsthand. Since closing the acquisition, Legend has set multiple engagement records, first during the World Cup and more recently across the NFL and college football weekends. It's a consistent pattern, and it's converting to results, particularly as competition for prediction market customers intensifies. The timing of the acquisition could not have been better for Genius to capitalize on these competitive dynamics and capture a share of the increasing advertiser spend. We're also building on this success through the launch of Prediction.com, a dedicated destination for prediction markets, offering a compelling suite of tools and data. It's another example of how we combine Legends audience and technical capabilities with Genius Sports official data to create differentiated products. For instance, one product brings real time data for live sporting events together with a live feed of trades that are taking place on exchanges for those events. The results are encouraging. Users who engage with this product are five times more likely to transact. That's proof that the combination works better than either business alone. Prediction.com also gives us deeper understanding of sports fans, the leagues and teams they follow, and the products and content that resonate with them. Over time, these insights can help deliver better outcomes for advertisers and attract additional advertising spend. This represents another important area of potential synergy across the combined business. Taken together, these early results reinforce our conviction in the strategic and financial value of the acquisition. As discussed, our media business has a strong foundation in gaming, with reoccurring revenue and contractual minimums providing meaningful visibility. We're building on that foundation by expanding the moment engine to a broader range of consumer brands beyond the gaming space. The opportunity is clear. Live sports gives brands access to large, highly engaged audiences in real time. By combining real time sports data with first party audience data, we help advertisers understand fan behavior and reach the right audiences in the moments that matter the most. We're seeing growing demand for the Moment Engine and our integrations across major supply side and demand side platforms allows us to capture that demand at scale. Advertisers can tap into our data and technology through the channels that they already use, giving us broad access to advertising budgets without relying on any single platform or buying channel. The proof is in our customer growth since launching a Moment Engine. We added 174 advertisers in Q2 and another 279 in Q3, including a wide range of non-gaming brands such as Toyota, State Street, Whoop, and Domino's, to name a few. Additionally, what's most encouraging is that the existing advertisers are returning to the platform and increasing their spend. In Q3, our net revenue retention was 224% compared to Q2. While the product is still in its early stages, we believe these metrics demonstrate the value that the Moment Engine can deliver. We recognize that the growth may vary over time as advertiser adoption and spending patterns evolve, but we're pleased with the early traction and remain very excited about the opportunity to build on this foundation. Beyond helping brands make better use of existing advertising inventory, we're also creating new inventory through our data and technology. This expands the ways that we can engage sports fans and creates additional opportunities for brands to reach them. Two developments this quarter illustrate the opportunity. First, we announced a new partnership with the NBA All-Star Chris Paul to create original athlete-led sports content powered by GeniusIQ. This is more than a content partnership. It's a powerful demonstration of how we are translating our proprietary computer vision and AI technology into differentiated fan experiences and new commercial opportunities. GeniusIQ captures and transforms next generation data into insights and stories that brings fans closer to the game, allowing them to see and understand basketball through the eyes of its most accomplished players. At the same time, this model creates a compelling opportunity for brands to connect with highly engaged audiences through premium, athlete-led content and sponsorship. What makes this particularly exciting is the way that it brings together our technology, data and commercial capabilities to unlock new opportunities for monetization. Second, our partnership with Univision, the largest broadcaster of Liga MX, brings a new level of insight to live broadcasts. GeniusIQ turns real-time tracking data into insights and visualizations that gives fans a deeper understanding of the game. Through our Moment Engine, these moments also become premium sponsorship opportunities, allowing brands to connect with fans directly on screen as the action unfolds. Together, these initiatives demonstrate how we're extending the value of our data, creating more engaging experiences for fans, more valuable inventory for advertisers, and additional ways to monetize our technology across the sports ecosystem. Taking a step back, the story is clear. We've built a differentiated position across the sports ecosystem, and legend makes that position even stronger. Our data and technology underpin predictable betting business, position us to capture growth in prediction markets, and power up our expanding media business. Legend extends our reach, creates new commercial opportunities, and adds further diversification of our revenue. These businesses reinforce one another, allowing us to generate more value from the same underlying infrastructure and drive greater operating leverage as we scale. We've talked about what this business could become. We're now demonstrating what it can deliver. We're beating expectations, generating significant free cash flow, and proving the earnings power of the combined company. Our strategy is delivering, our opportunity is growing, and we're just getting started. Before I turn to Brian, a personal point. I'm the largest individual shareholder in Genius. In September, I sold about 800,000 shares, around 4% of my vested holding, and arranged at my own cost a collar over a further 4.4 million shares. The collar sets a floor under those shares and is structured in a way that allows me to keep those shares. Maintaining those shares is of paramount importance to me because I believe in the future of this company. The cash is for my growing family and personal tax planning. You can expect me to collar further shares as that planning requires, and to handle any other transactions thoughtfully in a similar vein. My intention is to unwind the collars as liquidity arrives from elsewhere. I remain substantially invested in Genius, and my confidence in the business has never been higher. We've invested heavily for the future, and that investment is clearly delivering, and I'm committed to seeing As a founder, I take a long-term view. As CEO, I'm accountable for meeting our commitments, generating cash, and being disciplined with your capital. We will keep growing Genius and turn that growth into lasting value per share. Hold us to both. And with that, it's over to Brian.",
+   "startSeconds": 88.85,
+   "endSeconds": 1294.34
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Brian",
+   "speakerRole": "CFO",
+   "text": "Thanks, Mark. As we just outlined, this quarter was another strong quarter for Genius Sports. What I want to focus on in my remarks is not just the growth we're delivering, but how that growth is translating into higher margins, stronger free cash flow, and an increasingly attractive financial profile. But first, let's start with revenue, where we saw continued growth across both product groups. In batting... Revenue increased 33%, matching our strongest quarter of growth this year. This was driven by multiple factors, including a strong start to the NFL season, increased in-play betting, improving operator win margins, and pricing uplift on recent contract renewals. This growth was also supported by new monetization opportunities across prediction markets, which Mark highlighted earlier. In media, revenue increased 126% year-over-year, which was supported by the Legend Acquisition. Along with underlying strength in prediction market and online sportsbook spend, plus the increasing adoption of the moment engine. One important point to keep in mind when assessing our media performance is the mix of our revenue. An increasing portion of media revenue is now generated through our self-serve platform. Where revenue is recognized on a net basis. As a result, the reported revenue figure is lower than it would be under a gross presentation. But the margin profile is higher. Importantly, we're growing group revenue significantly faster than our cost base. Driving greater operating leverage and allowing more of that revenue growth to flow through to profitability. On that note, one area worth highlighting is data rights costs. The increase we reported in the first half of the year reflected the timing of new rights acquired in the fall of 2025. With those additions now behind us. Cost growth is normalizing, and data rights are declining significantly as a percentage of revenue. And with long-term agreements in place for our major rights, we have good visibility into these costs over the next several years and expect the rate of growth to continue declining. We're already seeing the benefits of this operating leverage in our results. Gross profit more than doubled year-over-year, with gross margin expanding to 34% from 25% in the prior-year quarter. Stock-based compensation was $15 million in the quarter. Representing 6% of revenue, down from 16% a year ago. And we achieved $10 million of GAAP operating profit, which we expect to continue building on. Finally, adjusted EBITDA margin expanded to 32%, up from 20% a year ago. Reflecting the growing profitability of our combined business as we scale. Importantly, this profitability is converting to free cash flow. This quarter demonstrates the quality of our earnings and the cash-generating power of the combined business. We converted 61% of adjusted EBITDA into free cash flow, which, in line with market practice, reflects operating cash flow, less capital expenditure, capitalized software development costs, And purchases of intangible assets. Excluding $16 million of cash interest expense incurred in the quarter, our unlevered free cash flow conversion was approximately 80%. As we're discussing free cash flow and unlevered free cash flow, I want to make sure that we're clear that we are focused on free cash flow as a key financial metric going forward. For completeness, and to be clear, we previously guided to over 60% unlevered free cash flow by 2028. That target remains unchanged, and we expect to progress materially towards that target in 2027. This strong cash-generating profile gives us significant financial flexibility, and our capital allocation priority remains debt repayment. We are committed to delevering, and we expect net leverage to fall to approximately two times by the end of 2026 and even further in 2027. Moving on to guidance, the outperformance in Q3 reinforces our confidence in the business and our outlook for the full year. Therefore, we are raising our group revenue guidance to a range of $1.015 billion. to $1.035 billion, and adjusted EBITDA to a range of $287 million to $297 million. Additionally, we expect a year-end cash balance of approximately $260 million, representing free cash flow of more than $100 million across the second half of the year. With strong revenue growth, expanding margins, increasing cash generation, and a strengthening balance sheet, we believe our results continue to demonstrate the financial strength and scalability of our business. We enter 2027 with significant momentum, a strong foundation for continued profitable growth. And increasing financial flexibility to capitalize on the opportunities ahead. We look forward to sharing more details on our 2027 outlook next quarter. With that, I'll hand it back to Mark for closing comments.",
+   "startSeconds": 1295.62,
+   "endSeconds": 1769.65
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark",
+   "speakerRole": "CEO",
+   "text": "Let me close summarizing how we've delivered on our key objectives for the year. We have outperformed the guidance we set in the first two quarters with Legend. We reported 10 million of GAAP operating income, and we've generated $54 million of free cash flow, which underpins our confidence in our deleveraging path. We're the infrastructure layer that our customers rely on, and we supply every regulated channel in which people bet on and watch sport. We take no view on which way the ball bounces. Our financial profile is now reflecting that. We have contracted revenue, a predictable cost pace, and multiple upside opportunities, resulting in significant operating leverage. This is what gives us confidence in achieving our 2028 targets of 35% adjusted EBITDA margins and at least 60% unlevered free cash flow conversion. We believe that this quarter demonstrates the progress we've made, and we look forward to updating you as we continue to execute. We will now open the line for questions.",
+   "startSeconds": 1772.19,
+   "endSeconds": 1834.73
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "We will now begin the question and answer session. Please limit yourself to one question and one follow-up. If you would like to ask a question, please press star 1 to raise your hand. To withdraw your question, press star 1 again. We ask that you pick up your handset when asking a question to allow for optimum sound quality. If you are muted locally, please remember to unmute your device. Please stand by while we compile the Q&A roster. Your first question comes from the line of Josh Nichols with Bea Riley. Your line is open, Josh. Please go ahead.",
+   "startSeconds": 1838.9,
+   "endSeconds": 1874.5
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Josh Nichols",
+   "speakerRole": "Analyst \u2014 Barclays",
+   "text": "Yeah, I appreciate you taking the time to answer my question. And look, it's great to see the really strong free cash flow generation here to kick off the second half. The betting revenue accelerated pretty meaningfully up 33%, despite some more better favorable outcomes at the start of the NFL. I'm kind of curious if you could give a little bit more granularity on what's driving that in terms of, you know, the breakdown for the renewal mix in play and prediction markets that's leading that growth.",
+   "startSeconds": 1876.14,
+   "endSeconds": 1905.1
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark",
+   "speakerRole": "CEO",
+   "text": "Yeah. Hey, it's Mark. So obviously, we talked a lot before about the way that our underlying deals have locked in revenue. So we're not particularly exposed to the wins or losses that any particular team or sport may experience at any time. So that's coming through pretty clearly in the numbers and that exposure isn't there. Prediction markets, obviously a strong growth area for us. We're seeing revenue that we make through deals with, you know, the likes of Kaoshi and Polymarket, but also through the market makers as well. So we're selling to all the market makers. And just to remind everybody, we take a profit share from those market makers as well as charging a data fee in the same way that we sort of charge OSBs. So from our point of view, the betting business is growing particularly strongly. I think you said it's 33% growth. So we're very, very happy with that. That we expect to continue to all the way through 27 towards 28, and we're very happy with where we are of that.",
+   "startSeconds": 1906.9,
+   "endSeconds": 1968.58
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Josh Nichols",
+   "speakerRole": "Analyst \u2014 Barclays",
+   "text": "Appreciate it. And just for my one follow-up, you know, the Legend acquisition seems to be performing quite well. You previously talked about there's a multitude of synergies that really are not into the 2028 guidance number. If you could just provide a little bit of update on how the company has been executing on those synergies relative to plan and things like customer acquisition pricing that you're seeing today.",
+   "startSeconds": 1971.19,
+   "endSeconds": 1994.41
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark",
+   "speakerRole": "CEO",
+   "text": "Yeah, I mean, look, the acquisition is going brilliantly. We're really happy with it. From a cultural point of view, the teams are working really closely, and the business is getting fully integrated on that side. The main areas that we're focused on are obviously the commercial side. I think the evidence of that was the cash in the polymarket deals that we originally did, but there's also a number of other areas that are coming through on the commercial synergies. We're looking at doing more close work on OSB. As well as other prediction market players. And then the other area that probably isn't so visible, but from our point of view, it's pretty exciting is the technical integration. We're bringing data in to both businesses. Prediction.com is a really good example of that. And I think the most interesting sort of, and it's early days, but the most interesting piece of work we're doing at the moment is on the prediction.com where the legend engine that we talked about a lot when we bought the deal, we bought the business has really been sort of put in. You know, put out to use in that particular project. And we're seeing really strong initial results from that. So overall, integration is going, I would say, you know, fairly well ahead of schedule. And we think there's a lot more opportunity still to come.",
+   "startSeconds": 1997.65,
+   "endSeconds": 2075.25
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Josh Nichols",
+   "speakerRole": "Analyst \u2014 Barclays",
+   "text": "Thanks, Mark. Looking forward to continued progress and seeing that pre-cash flow KPI continue to improve over time.",
+   "startSeconds": 2078.3,
+   "endSeconds": 2084.2
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Sam Nielsen with J.P. Morgan. Your line is open, Sam. Please go ahead.",
+   "startSeconds": 2086.89,
+   "endSeconds": 2093.27
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Sam Nielsen",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Hey, good morning, guys. Congrats on the quarter, and thanks for taking our question. We've heard some other industry participants talk about increasing CPAs in the space as a result of an increasingly competitive customer acquisition environment. Obviously, we assume you saw well, but wondering if you could talk about this more specifically in the scope of your performance in the quarter, and maybe what your outlook is for that spend to continue going forward here.",
+   "startSeconds": 2095.63,
+   "endSeconds": 2116.07
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think that's right. I mean, I think it goes without saying that as the market becomes more competitive, CPAs go up. I think I've said before, we've seen CPAs double on the prediction market side since we bought Legend, which has been good. And again, we see a strong trajectory for growth over the coming time. So yeah, I mean, I think what you're hearing is pretty much what we're seeing.",
+   "startSeconds": 2117.14,
+   "endSeconds": 2137.08
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Sam Nielsen",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Makes sense. And then as a follow-up, appreciating that it's early and you aren't yet got into 2027, but is there any way you can kind of give us a sense of some of the puts and takes and building blocks to kind of be thinking about for next year between maybe the core business legend prediction markets and maybe some offsets in Brazil or elsewhere?",
+   "startSeconds": 2139.6,
+   "endSeconds": 2155.3
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Brian",
+   "speakerRole": "CFO",
+   "text": "Sure. Hey, it's Brian. We are early in planning for 27. We'll share more of that in March. As we look to the growth, it's the consistent building blocks. When you think about just the expanding TAM, both behind betting, prediction markets, ads further, iGaming continuing to grow, and the Legend acquisition gives us exposure to that. And so that coupled with our continued product penetration, and we're always adding and negotiating new deals and able to drive pricing uplift as well. So a number of things helping drive the top line. And then as we look to margins, and you're seeing it come through this quarter and this year with operating leverage, where the cost base grows lower than the revenue base, and so you get the compounding effect and the expanding margins. And then additionally, and as you can see how we've highlighted our focus on free cash flow, that flowing through there and continuing that ramp to our 28 guidance and building 27 will reflect that. So we're positioned well, the continued momentum sets us up, and we'll share more on the next call.",
+   "startSeconds": 2158.74,
+   "endSeconds": 2240.74
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think it's also probably worth adding that we've got a lot of visibility on this already because of the way the business operates and because of the deals that we've got locked in, especially on the betting side. We've got very strong, very clear visibility of what the revenues look like, but also on the right side, what the cost base is. The rights market has sort of acted as we predicted and is coming down. So I think from our point of view, we feel increasingly confident about our 28 Guide. Thank you very much.",
+   "startSeconds": 2240.74,
+   "endSeconds": 2275.05
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Sam Nielsen",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Congrats and good luck.",
+   "startSeconds": 2275.17,
+   "endSeconds": 2275.81
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Jed Kelly with Oppenheimer. Your line is open, Jed. Please go ahead.",
+   "startSeconds": 2277.49,
+   "endSeconds": 2283.97
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jed Kelly",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "Hey, Greg, thanks for taking my question. Just going back to your earlier comments, you know, on the net revenue on media now, I think it's pretty important. You sort of look at the leverage there. I think it's now media direct costs as a percentage of media revenues. You know, mid-20s. How much of that is being driven by legend versus how much of that is being driven by more people in your core fan hub experience choosing to do self-service advertising? How should we think about those margins going forward?",
+   "startSeconds": 2285.25,
+   "endSeconds": 2317.68
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark",
+   "speakerRole": "CEO",
+   "text": "Yeah, sure. I mean, look, we think about Legend as a component of our broader media business, and obviously that allows us to cover the full funnel of all the operators. CTV and video are building awareness at the top of that funnel, and that's powered by the sports data and, of course, by the Moment Engine. ProBatic display and native keep operating in front of those players through the consideration. So from our point of view, Legend's properties These covers, Sportsbook Review, Oddspedia, and Casino Guru, reach the players with the highest intent and drive the lower funnel from comparison to deposit. So we're feeling pretty good about it.",
+   "startSeconds": 2317.9,
+   "endSeconds": 2354.24
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jed Kelly",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "Got it. And then just as a follow-up. We are seeing market makers or smaller market makers starting to have to pay the exchanges higher fees, particularly for RFQs. Do you think this is a business model where market makers, it starts to consolidate for a handful of larger scale players? And how does that impact your, you know, how does that impact? Is it more higher volume, but you're getting, you know, lower rev share because it's higher volume market makers? Just can you talk about that dynamic and the impact of higher fees? Thanks.",
+   "startSeconds": 2356.54,
+   "endSeconds": 2387.04
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark",
+   "speakerRole": "CEO",
+   "text": "Yeah, I mean, the key dynamic we think about is liquidity. Obviously, the TAM in our space has expanded enormously and very rapidly with the addition of prediction markets. And I think I've said this before, Jed, the way we think about the business and the way we think about the market is about the total amount that's bet, whether it's bet through OSBs or whether it's bet through prediction markets, we're fairly agnostic. So I think, you know, the expansion that we're seeing in the TAM and the way that we make money on every bet is becoming pretty clear. The way the prediction markets evolve is going to be quite interesting. You know, you've seen case studies in other countries with exchanges about the way that they charge. And I think we've all got a keen eye on that. But overall, from our point of view, it's really about liquidity. The more liquidity in the market, the more money we're making as we're basically taking a slice of every bet.",
+   "startSeconds": 2389.62,
+   "endSeconds": 2443.92
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jed Kelly",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "Thank you. A nice job.",
+   "startSeconds": 2445.98,
+   "endSeconds": 2447.18
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Eric Sheridan with Goldman Sachs. Your line is open, Eric. Please go ahead.",
+   "startSeconds": 2448.78,
+   "endSeconds": 2455.12
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Eric Sheridan",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Thanks so much for taking the question. It was great to see the level of growing advertiser adoption that you called out. Can you talk to us a little bit about both the seasonality and the structural long-term potential for growth in the advertiser pipeline and the revenue retention as well? Just can we understand some of that being either seasonal and also how you continue to possibly have confidence interval about the pipeline longer term? Thanks so much.",
+   "startSeconds": 2456.56,
+   "endSeconds": 2482.86
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark",
+   "speakerRole": "CEO",
+   "text": "Yeah, thanks. Look, we're super happy with it. The strategy on media is really about land and expand. We're looking to acquire and add in as many new customers as we can. And I think we went from 174 last quarter, we added another 279 this quarter. So we're up at sort of 450 odd customers running through that. Once we've got those customers, there's obviously a period of time where they're testing the results, making sure that we're actually delivering what we said. We were going to deliver and we're seeing net revenue retention come through very well there. Our job now is to expand the amount of money that they're spending with us. So they've got through the test campaigns. We've got a lot of customers. So it's really a case of working with those customers to drive usage over time. Great. Thank you.",
+   "startSeconds": 2483.43,
+   "endSeconds": 2536.57
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Jordan Bender with Citizens. Your line is open, Jordan. Please go ahead.",
+   "startSeconds": 2539.03,
+   "endSeconds": 2545.95
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jordan Bender",
+   "speakerRole": "Analyst \u2014 Citizens",
+   "text": "Hey, everyone. Morning. Thanks for the question here. You know, one of the key themes here during third quarter has just been around some of the decelerating iGaming growth across North America. You know, it sounds like the Legend business is performing great here, but can you just remind us how much Legend is kind of tied to market growth? And then maybe a separate question on that is, just in terms of the legend properties, kind of what are you seeing in terms of traffic to those sites as we start the NFL season?",
+   "startSeconds": 2547.44,
+   "endSeconds": 2578.32
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark",
+   "speakerRole": "CEO",
+   "text": "Yeah. So, I mean, we obviously just to remind you how we get paid on Legend, over half of Legend's money comes from historic deals that have already been signed. So we're getting paid in some cases from customers that were signed up 15 years ago. So the sort of annual dynamics, you know, they're important on some basis, but they don't really affect the overall macro view of Legend. The majority of Legends customers is iGaming, as I said, but we're adding many new channels. So obviously covers, launch, prediction.com, you know, some of the RIP stuff that's been coming out, I think provides an exciting opportunity going forward. So we see fairly significant growth opportunities across the market. And as I said, from Legend's point of view, we've got a very stable, solid and reliable historical revenue stream that's delivering as we would expect.",
+   "startSeconds": 2582.74,
+   "endSeconds": 2637.46
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Brian",
+   "speakerRole": "CFO",
+   "text": "I just wanted to add in that the diversity within legend, there's diversity geographically. It's not tied to any one market or significant region. The other point is there is the covers in the sports business. So there is iGaming and also exposure to online sports betting and prediction markets. So there's diversity within it, and then certainly, as Mark hit upon, the recurring revenue within those contracts also provides predictability as well. So less tied to any one market or any one change in the regulatory environment.",
+   "startSeconds": 2638.5,
+   "endSeconds": 2678.78
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jordan Bender",
+   "speakerRole": "Analyst \u2014 Citizens",
+   "text": "Great, thank you. And then just maybe one quick follow up here. On the implied guidance for 4Q, how much was Brazil maybe part of the old guide that isn't in there anymore? I guess more broadly, just how much was Brazil a percentage of revenue, or how should we be thinking about that in the model? Thank you.",
+   "startSeconds": 2681.44,
+   "endSeconds": 2700.88
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark",
+   "speakerRole": "CEO",
+   "text": "Yeah, so just to remind you, the way we get paid is we have very strong contracts that don't have us exposed to any particular regulatory environment. So in the same way that we don't take risk on the outcome of sporting events, we also don't take regulatory risk. So from our point of view, the closing of Brazil didn't really have any material impact on the underlying business. Admittedly, it's probably taken some of the upside that we may have had going forwards and probably mutes that a little bit, but that doesn't really affect our view on any of the numbers through to 28.",
+   "startSeconds": 2701.81,
+   "endSeconds": 2742.65
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Jordan Bender",
+   "speakerRole": "Analyst \u2014 Citizens",
+   "text": "Great. Thank you.",
+   "startSeconds": 2745.6,
+   "endSeconds": 2746.6
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Chad Beynon with McQuarrie. Your line is open, Chad. Please go ahead.",
+   "startSeconds": 2748.34,
+   "endSeconds": 2754.68
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Chad Beynon",
+   "speakerRole": "Analyst \u2014 Macquarie",
+   "text": "Morning. Thanks for taking my question. Brian, you mentioned that leverage will be at two times at the end of the year and then further decline here as we move forward. So given the growing free cash flow and your confidence in the earnings power, how are you guys thinking about share repurchases versus debt reduction in the near term? Thanks.",
+   "startSeconds": 2755.96,
+   "endSeconds": 2774.44
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Brian",
+   "speakerRole": "CFO",
+   "text": "Hey, thanks, Chad. That's right. As we grow our free cash flow and the operating leverage, the path to two is clear further down in 27 and 28. We prioritize, as we continue to say, delevering and debt-free payment. Again, we think as we get into 2728, we'll be well on the path of that, and that will give us optionality. But right now, the focus is that debt repayment and getting the net leverage down.",
+   "startSeconds": 2775.76,
+   "endSeconds": 2808.0
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Chad Beynon",
+   "speakerRole": "Analyst \u2014 Macquarie",
+   "text": "Thank you. And then with respect to further bet vision or in-play adoption, why do you think you're seeing so much growth this year? You know, the product's been out there. Is this just an evolution of the customer, kind of what they like, and how do you think this could portend for future years? Is there still upside in terms of in-play percentage from your customers? Thank you.",
+   "startSeconds": 2810.62,
+   "endSeconds": 2833.8
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark",
+   "speakerRole": "CEO",
+   "text": "Yeah, I mean, look, we've always said there'd be a shift from pre-match to in-play. I mean, the benefits to customers are pretty obvious. The margins are significantly higher, and I think the customers are pretty focused on that now. So that aligns with us really well. Obviously, you know, things like BetVision, where we've seen a, you know, significant increase in, you know, the viewing minutes on that, I think helped change user behavior, and ultimately the products are getting better. So I think the combination of all of those things is taking us to the place that, frankly, you know, we sort of thought would come over time. Thank you very much.",
+   "startSeconds": 2836.46,
+   "endSeconds": 2873.91
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Ryan Sigdahl with Craig Hallam. Your line is open, Ryan. Please go ahead.",
+   "startSeconds": 2876.15,
+   "endSeconds": 2882.91
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Ryan Sigdahl",
+   "speakerRole": "Analyst \u2014 Craig-Hallum",
+   "text": "Hey, good day, Mark, Brian. I want to start on that last question you just answered for Chad, but you mentioned kind of the benefits from an in-game standpoint and what's driving adoption and growth there, bet vision being one of those. But how do you think about that from a prediction market standpoint, evolution of the product and services and the ability to help drive even accelerated volume from the current growth they have there, namely bet vision and ways to drive in-game betting?",
+   "startSeconds": 2884.62,
+   "endSeconds": 2910.08
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark",
+   "speakerRole": "CEO",
+   "text": "Yeah, so prediction market, I mean, already it's about two thirds of the volume. So it's already a very significant part. And that kind of marries with what you see in Europe and some of the more mature betting markets, although it's slightly higher in Europe, to be fair, it's maybe up to 70%. Obviously, prediction market product sets suits in play betting really well, you know, and the adoption of the products of, you know, the things like BetVision is something that we're clearly, you know, in conversations about and, you know, Watch this space.",
+   "startSeconds": 2911.24,
+   "endSeconds": 2941.6
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Ryan Sigdahl",
+   "speakerRole": "Analyst \u2014 Craig-Hallum",
+   "text": "Maybe a question for Brian. Free cash flow was better in Q3. Kudos on that. I'm good to see it flow through. You reaffirmed your $100-plus million target in the second half. The cash target actually implies like $105 million in the second half. You got some EBITDA upside a couple million. Appears like that flowed to free cash flow, which is good to see. I guess, would you agree with that? And then when you say you're going to exit the year with $260 million of cash, I guess my question is, why not proactively pay down debt quicker? Maybe it's as simple as just talking to net debt targets going forward so you can utilize that cash faster. Thanks.",
+   "startSeconds": 2944.93,
+   "endSeconds": 2981.79
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Brian",
+   "speakerRole": "CFO",
+   "text": "The, you know, we remain consistent on the second half and generating over $100 million in free cash flow. So you saw the 54 in Q3. Q4 will be at a comparable absolute level and sets us up well. Obviously, you know, there can be timing across quarters, but generally we're consistent on that second half and poised well for 27 to ramp that towards our 28 guidance.",
+   "startSeconds": 2984.65,
+   "endSeconds": 3018.57
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Barry Jonas with Truist Securities. Your line is open, Barry. Please go ahead.",
+   "startSeconds": 3024.88,
+   "endSeconds": 3032.32
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Jeremy",
+   "speakerRole": "Analyst \u2014 Truist Securities",
+   "text": "Hey, it's Jeremy. I'm for Barry. Thanks for taking our questions. I believe the guidance raise implies no change to Q4 assumptions, so can you just walk us through the puts and takes, if there's any upside over there, given the strong in-play GGR growth and new prediction market revenue contribution?",
+   "startSeconds": 3033.96,
+   "endSeconds": 3049.36
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark",
+   "speakerRole": "CEO",
+   "text": "Hey, it's Mark. Look, last quarter, we took it up 15 million on revenue, 15 million on EBITDA, which equates to about a 34.5% EBITDA margin for Q4. Incidentally, that's, I think, the highest Q4 margin that the business has ever had. So, obviously, that's been done off the back of good momentum for prediction markets, strong integration with the Legend product. So I think we're feeling quite good about the Q4 setup, and more importantly, we're feeling very good about the setup into 2027.",
+   "startSeconds": 3050.56,
+   "endSeconds": 3085.62
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Jeremy",
+   "speakerRole": "Analyst \u2014 Truist Securities",
+   "text": "Got it. And then with the NBA embracing prediction markets, do you think that changes anything in terms of timing for the NFL to sign on as well? Curious your thoughts there. Thank you.",
+   "startSeconds": 3088.8,
+   "endSeconds": 3098.34
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark",
+   "speakerRole": "CEO",
+   "text": "Look, I don't speak for the NFL. I don't know if it does or not, but all I can say is that it's not in our guidance for this year, next year, or 2028.",
+   "startSeconds": 3100.72,
+   "endSeconds": 3112.16
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Jeff Stanchel with Stiefel. Your line is open, Jeff. Please go ahead.",
+   "startSeconds": 3118.22,
+   "endSeconds": 3125.24
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Jeff Stanchel",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Hey, good morning, Mark, Brian, team. Thanks for taking our questions. Maybe just starting off on the media business. So, you know, a lot going on there, Brian, you mentioned, you know, some of the changes in self-service and how that impacts revenue growth from an accounting perspective. There's also legend flowing in. Can you, is there anything you could do to sort of quantify or help us think about, you know, sort of underlying organic rates of growth during Q3 for both the legend business as well as? You know, media, if you sort of normalize out for some of the accounting changes, I guess you can look at it on a gross margin basis, but just anything to sort of, you know, better frame for us sort of underlying organic growth in that business would be helpful. Thanks.",
+   "startSeconds": 3126.67,
+   "endSeconds": 3164.71
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Brian",
+   "speakerRole": "CFO",
+   "text": "Yeah, is Mark kind of walked through how we think about the business and Legend's a component of the overall and being able to work from the top of the funnel down to the bottom with operators and advertisers and marketers. Uh, we are growing that moments engine just launched in March, really, really good traction and ramp, uh, coming off small base, uh, and now up to over 400 cumulative advertisers. So good indicators there. And you're right that, you know, the more we drive into that programmatic and curation or self-serve business, that it is a net accounting where our take is lower, but our margin is higher. And so that will start to flow in more as it grows and ramps. But good traction there, and we're excited about it.",
+   "startSeconds": 3167.12,
+   "endSeconds": 3224.46
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Jeff Stanchel",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Got to take that, Brian. And then maybe, you know, I'll stick with you, Brian. You said something in the prepared remarks on, I think it was that you have line of sight, the moderating rate of growth in sports rights costs. Can you just, you know, expand on that point? Are your contracts structured in a way, you know, where the annual escalator steps down later on in the contract, or is this more in regards to sort of, you know, a more rational bidding environment between you and your main player for the new contracts come up and extensions and things of that nature?",
+   "startSeconds": 3226.25,
+   "endSeconds": 3253.53
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark",
+   "speakerRole": "CEO",
+   "text": "Shall I pick that up? I mean, look, I mean, there's a few dynamics going on in the right space. You know, we have a very rational market these days with us and our main competitor, which is good news. We've kind of got our lanes, and I think we're operating well in those respective lanes. I think the technology investment that we've made over the last few years is really paying significant dividends in our rights. Now, all of our rights deals, you know, right across the board are starting to include GeniusIQ in some way or another. And that's giving us a real position and helping the partnerships that we've got with the leagues, which again is reflecting directly in the rights fees. So obviously the majority of our rights fees go to the NFL and Premier League. Those are locked into the, you know, to the end of the decade. So we've got good visibility on that. But the rest of the market, we've got very strong position with the technology stack that we've got. And I think we feel pretty clear about the direction continuing as we sort of outlined previously.",
+   "startSeconds": 3257.27,
+   "endSeconds": 3331.2
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Brian",
+   "speakerRole": "CFO",
+   "text": "The other thing I would add, and just a reminder, last summer, we added a couple of rights agreements. So now that those are elapsed, that also contributes to the moderating rate of growth. And as Mark said, our major contracts are locked in. We know what those are. And so line of sight and predictability gives us confidence in that.",
+   "startSeconds": 3331.2,
+   "endSeconds": 3350.34
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark",
+   "speakerRole": "CEO",
+   "text": "And there's only one other point, which is probably worth making as well, is we don't actually need any more ride steels. You know, we've got an incredible portfolio of rides. We've got the two largest sports in the world for sports betting. And we've got a very strong long tail. So from our point of view, we can be very, very discerning about the ride steels that we do. And we've obviously got a very high bar from a profitability and accretion point of view to any deals that we would choose to do in the future. Thank you both.",
+   "startSeconds": 3350.34,
+   "endSeconds": 3384.72
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Trey Bowers with Wells Fargo. Your line is open, Trey. Please go ahead.",
+   "startSeconds": 3386.26,
+   "endSeconds": 3392.26
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Trey Bowers",
+   "speakerRole": "Analyst \u2014 Wells Fargo",
+   "text": "Hey, guys, I appreciate the question. Mark, maybe a big picture question for you. I think one question investors have in mind these days is just kind of the durability of the prediction markets. I think you did a good job kind of lining up that the whole market should continue to grow. But if we do get a Supreme Court decision sooner rather than later, and the prediction market sports betting is kind of reversed, you know, how quickly do you think the states can move? And just any sense of what that means for you guys' business, given how strong kind of the tailwinds are right now of that being replaced on more of a state-regulated environment. Thanks so much.",
+   "startSeconds": 3393.62,
+   "endSeconds": 3430.14
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark",
+   "speakerRole": "CEO",
+   "text": "Yeah, I mean, look, I think we, frankly, everyone on this call probably would welcome the clarity. But I sort of stand by what you said a number of times that we believe that the market is, you know, is proving its demand. You know, there's a huge demand for prediction markets or betting liquidity to be placed somewhere in the market. And at the moment, that's through betting on the prediction markets. But ultimately, the thing that I keep coming back to is I think the thing that's going to change is the regulatory wrapper around it. Do I think that prediction markets will look exactly like they do in three years' time as they do today? I think it will evolve. But I think what is going to be durable is that betting volume. We've seen it in other countries. And I think what, you know, the opportunity for us through the TAM expansion is really quite significant, because not only is this a catalyst for sort of growth in our business, but I think it's a catalyst for states to change. You know, once you've, you know, if you've seen, you know, there's a number of states that are already taxing prediction markets, they're looking at ways of working with them. You've got the tribes who have already indicated that they would like a regulated betting space to move forward. You're seeing those sort of dynamics, which I think are very beneficial. And ultimately, if you look at it from a taxation point of view, you can now quantify the taxation level that these states will be turning down because they know how much prediction markets are generating. So I think the argument is a very different argument to one that's previously been where everyone's been slightly blind on this. You know how much money is going through these markets and you know what the taxation rates could be. So I think it becomes a very different conversation. I think the other thing that's going on is it's a sort of bipartisan issue. You know, it used to be, I think, you know, something that I think the Republicans were pushing pretty hard. But, you know, Cauchy and Polymarket have done a very good job of, you know, making that a bipartisan issue with some of the hires and some of the work they've done on the political side. So I think all of these benefit pretty well the sort of durability of the markets going forwards.",
+   "startSeconds": 3432.35,
+   "endSeconds": 3565.57
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Trey Bowers",
+   "speakerRole": "Analyst \u2014 Wells Fargo",
+   "text": "Awesome. And then quick follow-up question, Brian. Great to see the free cash flow really turn a corner this quarter and expected next. You provided the 60% unlevered free cash target by 2028. Could you just give \u2013 I think you've maybe given this before. Could you remind us what the interest expense or leverage assumption against that is just so we could kind of bridge from unlevered to free cash conversion by 2028? Thanks.",
+   "startSeconds": 3567.31,
+   "endSeconds": 3592.23
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Brian",
+   "speakerRole": "CFO",
+   "text": "Yeah, on an unlovered basis, as we've said, it's over 60%. Our interest is between $50 to $60 million a year, and so that over 60, I would tell you, becomes over 50% on a free cash flow basis.",
+   "startSeconds": 3592.97,
+   "endSeconds": 3610.55
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Trey Bowers",
+   "speakerRole": "Analyst \u2014 Wells Fargo",
+   "text": "Perfect. Thank you.",
+   "startSeconds": 3611.87,
+   "endSeconds": 3613.05
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Greg Gibas with Northland Securities. Your line is open, Greg. Please go ahead.",
+   "startSeconds": 3615.81,
+   "endSeconds": 3622.29
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Greg Gibas",
+   "speakerRole": "Analyst \u2014 Northland Securities",
+   "text": "Great. Thanks for getting the questions. Congrats on the results. I know you likely don't want to speak for them, but to the degree that you can share what you're hearing from the NFL as it relates to their updated stance on prediction markets and if anything has changed there from your perspective.",
+   "startSeconds": 3623.85,
+   "endSeconds": 3636.11
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark",
+   "speakerRole": "CEO",
+   "text": "Look, I can't speak. I don't speak for the NFL. I can't speak for the NFL. You're right, I don't want to speak for the NFL. Look, I think the biggest clues in the market that you should look at are what's going on in the other sports and some of the conversations that have been sort of made public that the NFL have put out there. I think, you know, as I said on the sort of last comments, you know, we're going to welcome some clarity with the Supreme Court. But from Genius's point of view and bringing it back to what we do, you know, we haven't assumed it in any of the numbers that we have put out there and what we think is going to happen at any point. And, you know, our guide for 28 stands without the NFL.",
+   "startSeconds": 3638.24,
+   "endSeconds": 3684.18
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Greg Gibas",
+   "speakerRole": "Analyst \u2014 Northland Securities",
+   "text": "Got it. Fair enough. And I wanted to follow up on a previous question, but as it may be related to the upside in relation to your prior expectations or your expectations going in, was it mostly prediction market and or market maker derived versus OSB derived based on GGR growth, or would you say just generally broad based?",
+   "startSeconds": 3686.48,
+   "endSeconds": 3704.7
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Mark",
+   "speakerRole": "CEO",
+   "text": "Yeah, I mean, look, it's broad-based and it's Legend. We're seeing strong growth across the business. Legend is integrating really well. We're super happy with the product sets that we're putting out. The market dynamics are good for us as well. There's some tailwinds. So, overall, the business is performing, frankly, as we expected it to. Got it. Thanks very much.",
+   "startSeconds": 3708.86,
+   "endSeconds": 3735.47
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "We have reached the end of the Q&A session. This concludes today's call. Thank you for attending. You may now disconnect.",
+   "startSeconds": 3737.25,
+   "endSeconds": 3743.47
+  }
+ ],
+ "corrections": []
+}

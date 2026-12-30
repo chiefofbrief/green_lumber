@@ -1,0 +1,868 @@
+{
+ "eventId": "f3cbf2a7-0fb4-4f7a-b98c-4b0d4c9f7267",
+ "ticker": "MKSI",
+ "eventTitle": "MKS Q3 2026 Earnings Conference Call",
+ "callDate": "2026-11-05T13:30:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 105,
+ "totalTurnCount": 105,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 16,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you for standing by. My name is May. I will be your conference operator today, and at this time, I would like you to welcome everyone to MKS to record a 2026 earnings conference call. All lines have been placed on mute to prevent any background noise. After the speaker's remarks, there will be a question and answer session. And to ask questions, please press star 1. To redraw your question, please press star 1 again. Thank you.",
+   "startSeconds": 0.64,
+   "endSeconds": 32.32
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Paretosh Misra",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Good morning, everyone. I'm Paretosh Misra, Vice President of Investor Relations, and I'm joined this morning by John Lee, President and Chief Executive Officer, and Ram Mayampurath, Executive Vice President and Chief Financial Officer. Yesterday, after market close, we released our financial results for the third quarter of 2026, which are posted to our investor website at investor.mks.com. As a reminder, various remarks about future expectations, plans, and prospects for MKS comprise forward-looking statements. Actual results may differ materially as a result of various important factors, including those discussed in yesterday's press release and in our most recent annual report on Form 10-K and any subsequent quarterly reports on Form 10-Q. These statements represent the company's expectations only as of today. and should not be relied upon as representing the company's estimates or views as of any date subsequent to today and the company disclaims any obligation to update these statements. During the call, we will be discussing various non-GAAP financial measures. Unless otherwise noted, all income statement-related financial measures will be non-GAAP other than revenue and gross margin. Please refer to our press release and the presentation materials posted to the Investor Relations section of our website for information regarding our non-GAAP financial reserves and a reconciliation to our GAAP measures. Our investor website also provides a detailed breakout of revenues by end market and division. Now, I'll turn the call over to John. Thanks, Paritash, and good morning, everyone.",
+   "startSeconds": 37.49,
+   "endSeconds": 136.38
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "MKS's strong business momentum continued in the third quarter, driving revenue and ETS above the high end of our guidance. We also expanded operating margins by approximately 700 basis points year over year, demonstrating the leverage in our business as revenue scale. Each of our end markets performed at or above the high end of our guidance, and we continue to see strong order flow, providing us greater visibility into future demand. Our guidance today points to a very strong finish to the year with continued, robust, year-over-year revenue growth driven by unprecedented demand across our key end markets. As AI-related investments accelerate across semiconductor manufacturing and electronics and packaging, we are capitalizing on our broad capabilities, long-term relationships with customers, And our ability to develop solutions that address the fundamental trends of scaling, stacking, and new materials. These same trends are driving complex requirements for memory and logic devices, as well as the advanced circuit boards and substrates that integrate them. We are uniquely foundational to enabling customer roadmaps across both markets. This position is also translating into new design wins. That create opportunities to gain share and further expand our visibility into the AI supercycle. At our upcoming Investor Day in December, we look forward to sharing more about how and where we innovate and when. I'll turn now to our 2-3 end market performance and 2-4 outlook. Starting with our semiconductor market, revenue was at the high NRI guidance range, up 15% sequentially and 54% year-over-year. Growth was broad-based across our vacuum and satanic solutions, including power, pressure, microwaves, and plasma and reactive gas solutions. We also secured a major customer win with a leading foundry, collecting our dissolved gas solutions for advanced logic. NAND upgrades continued at a healthy pace, and with greenfield capacity planned for 2028, our RF power outlook is robust. Design win activity remains solid, including an important pulsed DC power win for a significant conductor-edge application. Overall, order activity remains very strong, providing rapid revenue growth and excellent visibility well into the new year. Our semi-outlook for Q4",
+   "startSeconds": 136.94,
+   "endSeconds": 285.97
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "points to accelerating year-over-year growth with continued strength across our product portfolio.",
+   "startSeconds": 285.97,
+   "endSeconds": 291.43
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Customer conversations we are having give us confidence in",
+   "startSeconds": 292.24,
+   "endSeconds": 295.7
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "our ability to continue up-growing WFE during this period of elevated investment.",
+   "startSeconds": 295.7,
+   "endSeconds": 300.96
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Against this backdrop, some customers have noticed certain constraints elsewhere in their supply chain. We plan several years ahead so that we and our suppliers are positioned to meet customer demand. From a manufacturing perspective, we are preparing for WFE approaching $300 billion in 2028. Our Malaysia Supercenter will ramp over the coming quarters, with room for further expansion. We also plan to expand Supercenter capacity in other key regions, such as North America and Europe. MKS has the depth, scale, and financial strength to expand capacity across our own operations and supply chain, while maintaining capex intensity within our targeted 3% to 5% range. Turning now to electronics and packaging. The business continued to deliver outstanding growth. Revenue was well above our guidance range, increasing 9% sequentially, on top of a strong Q2, and up 43% year-over-year. Our chemistry equipment business continued to see record order volumes as customers expand capacity, largely to support AI-related applications. Chemistry revenues grew 26% year-over-year, excluding the impact of FX and Palladium pass-through. The strongest growth in the history of the company. That performance reflects strong AI-driven demand, as well as increasing consumables revenue as the equipment we have installed over the past several quarters is qualified and moves into production. As a reminder, our proprietary chemistries have an attach rate of greater than 85% to our equipment installed base, generating years of steady revenue at gross margins well above the corporate average.",
+   "startSeconds": 302.2,
+   "endSeconds": 406.4
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "AI-related chemistry revenue represented",
+   "startSeconds": 407.56,
+   "endSeconds": 410.14
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "10% of our electronics and packaging chemistry revenue last year, and is now tracking towards the high end of the 15% to 20% range we had talked about for 2026. Including all of our EMP capabilities, chemistry equipment, chemistry, and laser systems, AI exposure is expected to represent approximately 25% of total EMP revenue for the full year. An approximately 180% annual increase in dollar terms. And as we've reported throughout the year, our momentum is accelerating. At the midpoint of our guidance, we expect approximately one-third of our E&P revenue to come from AI in Q4. And we will expect this to continue to increase as we help customers meet growing demand for AI applications. Chemistry equipment sales were up more than 75% year-over-year in the third quarter, and we expect full-year sales of more than $300 million, over 50% above our historic annual peak. Current capacity is sold out through 2027, and to meet accelerated chemistry equipment demand, we are expanding capacity in Guangzhou, China, and this will double our overall capacity when completed, which we are targeting for Q3, 2027. Across the electronics ecosystem, AI demand is increasingly challenging semiconductor innovation as well as advanced packaging substrates of PCB technologies. As package sizes grow, layer counts increase, and package architectures become more complex, we are leveraging our broad electronics and packaging portfolio to address these technological challenges. Looking ahead to Q4, order activity remains extremely strong across the board, with chemistry equipment now booking for deliveries well into 2028. We've also seen considerable new order value for our laser systems for rigid PCB applications, including optical modules, with deliveries expected to accelerate significantly in 2027. These wins reflect years of coordinated go-to-market groundwork. Across our PCB laser drilling systems and chemistry businesses, which has positioned us well to meet the industry's needs for innovation at just the right time. We expect Q4 electronics and packaging revenue to increase over 40% year-over-year, driven by strength and chemistry equipment, AI-related chemistry, and rigid PCB laser drilling systems. On an annual basis, our E&P business is on track to grow nearly 40% in 2026. As AI continues to drive elevated capital investment across the PCB industry. As new equipment is qualified and ramps in coming quarters, we expect our larger install base will support steady growth in our higher-margin chemistry consumables over the long term. Turning to our specialty industrial market, revenue grew 15% sequentially and 27% year-over-year, well above our guidance range, led by strength in datacom and improvement in general industrial markets. Automotive posted modest growth despite soft vehicle production, highlighting our value-add position in the market. The growth of these businesses in 2026 demonstrates our ability to extend our core capabilities. Into attractive markets. Looking ahead to Q4, we expect revenue to remain at this level following the significant growth we've delivered. Last month, we announced that we entered into an agreement to sell Ophir Optics business to TTM technologies. Ophir Optics develops high-precision infrared thermal imaging and laser optic solutions for defense, security, and industrial applications. We grew this business organically, improved its profitability, and have agreed to sell it at an attractive valuation to an industry leader. For MKS, the transaction gives us balance sheet flexibility and shows how our specialty industrial activities enhance shareholder value creation. Wrapping up, MKS is poised to end 2026 on a strong note, and we're excited about what lies ahead. As the only company in our space broadly exposed to powerful trans-driving innovation in",
+   "startSeconds": 410.14,
+   "endSeconds": 673.1
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "both semiconductors and advanced PCBs,",
+   "startSeconds": 673.1,
+   "endSeconds": 676.26
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "we're in a great position to significantly grow our business in the coming years. AI is not just driving investment. It's pulling forward our customers' technology roadmaps across semi- and electronics packaging landscapes, elevating the value of innovation for those who can deliver it. As a foundational enabler of that innovation, the future is bright for MKS. I want to thank our outstanding MKS team for their tireless efforts to deliver for our customers amid unprecedented demand, and our suppliers and customers and industry partners across the electronics ecosystem for their continued support and collaboration. Now here's Ram to run through the quarter and our financial outlook in more detail.",
+   "startSeconds": 676.44,
+   "endSeconds": 719.16
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Ram Mayampurath",
+   "speakerRole": "CFO",
+   "text": "Thank you, John, and good morning, everyone. We deliver another very strong quarter driven by broad-based demand across all our end markets. Our results demonstrate our ability to translate high-revenue growth into even better earnings growth through disciplined execution. We are driving strong operating leverage while continuing to invest in the multiple growth opportunities that we see ahead. For the third quarter, NPS supported revenue of $1.41 billion. Up 13% sequentially and 43% year-over-year. As our guidance indicates, we expect strong demand across all RN markets to continue in the fourth quarter. Third quarter semiconductor revenue was $638 million, up 15% sequentially and 54% year-over-year. In addition to continued strength in DRAM and logic demand, we saw increased momentum in NAND upgrade activity. Collectively, this demand is driving continued strength across our key product categories, led by plasma and reactive gas solutions and vacuum products, as well as accelerating growth in power solutions, optics, and photonics. Third quarter electronics and packaging revenue was $415 million, up 9% quarter-over-quarter and 4% year-over-year, continuing its record growth. The sequential improvement was driven by higher chemistry and chemistry equipment sales, partially offset by typical seasonal decline in flexible PCB drilling system sales. The strong year-over-year growth was driven by demand for chemistry equipment, chemistry solutions, and flexible PCB drilling equipment, underscoring our strong market position despite smartphone market softness. As John mentioned, our chemistry business continues to benefit from accelerating demand from AI-related applications, with sales up 26% year-over-year, excluding the impact of FX and Pinedian pass-through, and a record year-over-year growth rate. In our specialty industrial market, third quarter revenue was $360 million, an increase of 15% sequentially and 27% on a year-over-year basis. The year-over-year sequential growth was driven primarily by Datacom and General Industrial, while our automotive business remains stable. We reported third-quarter gross margin of 47.7%, supported by higher volumes and a 30 basis points benefit from IEPA tariff refunds, which we do not expect to repeat in Q4. Our gross margin continues to expand, driven by the value of our solutions, as well as higher volumes despite modest headwinds from growing sales of lower-margin chemistry equipment, as well as cost incurred from the expansion of manufacturing capabilities. While we expect these headwinds to continue into next year, both are expected to become margin tailwinds longer term as chemistry consumables grow with our newly installed chemistry equipment and new capacity reaches full utilization. Third quarter operating income was $393 million, with operating margin improving approximately 700 basis points year-over-year. To 27.8%, well above our guidance, and our highest quarterly operating margin in over eight years. Operating expenses of $281 million were in line with our guidance as we continue to drive operating leverage in the business. Third quarter adjusted EBITDA was $434 million, yielding a 30.7% margin and above the high end of our guidance. Net interest expenses were $33 million compared to $45 million in the third quarter of 2025, reflecting the benefits of our first quarter financing actions as well as continued proactive principal prepayment. Our third quarter effective tax rate was 19.1%, slightly favorable relative to our guidance. Third quarter net earnings were $292 million, or $4.18 per diluted share, more than doubling year-over-year and above the high end of our guidance. Let me now turn to our cash flow and balance sheet. We closed the quarter with over $1.6 billion of liquidity, comprised of cash and cash equivalents of $676 million, and our undrawn revolving credit facility of $1 billion. We generated strong free cash flow of $243 million, about 17% of revenue. We expect to continue to invest in CapEx and working capital through the year-end to support organic growth, with full-year capital spending remaining within our target range of 3 to 5%. With excess cash, we made a 50 million euro principal prepayment on our euro term loan in Q3. In addition, we made another $100 million prepayment on the USD term loan this month, bringing total year-to-date prepayments to over $450 million. Our net leverage ratio at the end of Q3 was 2.4 times based on a trailing 12-month adjusted EBITDA of $1.3 billion, down one and a half turns from a year ago and within our target net leverage of 2.5 times. With our stronger balance sheet and healthy business outlook, our board recently approved a $500 million share repurchase program, providing flexibility to repurchase shares opportunistically. Finally, we paid a dividend of $0.25 per share, or $17 million. Let me now turn to our fourth quarter outlook. We expect revenue of $1.49 billion, plus or minus $40 million. Which represents a 44% growth over the prior year. Our fourth quarter outlook by end market is as follows. Revenue from our semiconductor market is expected to be $700 million plus or minus $15 million. Revenue from our electronics and packaging market is expected to be $430 million plus or minus $15 million. And revenue from our speciality industrial market is expected to be $360 million plus or minus $10 million. Based on anticipated revenue levels and product mix, we estimate fourth-quarter gross margin of 47.5%, plus or minus 100 basis points, similar to where we ended Q3, excluding IFA tariff refunds. We expect to continue to deliver strong operating leverage with fourth-quarter operating expenses at $288 million, plus or minus $5 million, and increasing at a much lower rate than revenue. We expect fourth-quarter operating income of $420 million, plus or minus $29 million, with an operating margin of over 28%. We estimate fourth-quarter adjusted EBITDA of $461 million, plus or minus $29 million. We expect our fourth-quarter tax rate to be approximately 9%, and full-year tax rate to be just over 16%. Based on these assumptions, we expect fourth quarter net earnings per diluted share of $5 plus or minus 38 cents. Our strong Q3 performance and Q4 outlook position us for an outstanding second half of the year. Order volumes are healthy, visibility is improving, and strong execution is driving higher profitability and cash generation, while we invest in the business to address the strong growth cycle we see ahead on our semiconductor and electronics and packaging businesses.",
+   "startSeconds": 720.56,
+   "endSeconds": 1212.02
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Paretosh Misra",
+   "speakerRole": "Head of Investor Relations",
+   "text": "With that, operator, please open the call for questions.",
+   "startSeconds": 1213.12,
+   "endSeconds": 1216.28
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you very much. So, ladies and gentlemen, we will now begin the question and answer session. If you would like to ask a question, please press star followed by one on your touch phone. You will hear a confirmation once your line has been placed in the queue. If you wish to withdraw your question, please press star followed by one again. And if you are using a speakerphone, we kindly ask that you lift the handset before passing anything. Please hold for a moment while we gather questions. Our first question comes from the line of Matthew Presto Cantor.",
+   "startSeconds": 1221.2,
+   "endSeconds": 1270.96
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Paretosh Misra",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Hey, guys. Thanks for taking the questions.",
+   "startSeconds": 1272.66,
+   "endSeconds": 1274.48
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Michael",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "I guess first starting on the semi-side, can you give a bit more color on that visibility that the customers are giving you today, maybe how that splits between actual orders and forecasts? And maybe your latest thoughts on MCAS's ability to outgrow WFD through 2027. What type of magnitude should we be thinking? Thank you.",
+   "startSeconds": 1274.68,
+   "endSeconds": 1294.55
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Yeah, good morning, Matt. It's John. So we are in, obviously, constant contact with all of the semi-customers, and they are giving us much better visibility than the past, extends out certainly into the 28 timeframe. And those are guidance levels. The bookings and actual orders, of course, are in a shorter period of time because you actually, you know, need the details of actually what they need. But the visibility is great, as you would expect. You know, during up cycles, MKS has always demonstrated that we outperform WFE, and we see that happening now. I think early in 26, it was a little slower start. I think the critical subsystems folks were trying to rev the engine, if you will, in our supply chains. And now you're starting to see that acceleration. And I think with the guidance, we'll probably grow, you know, something like 40% year over year. And then I think WFE is kind of in that, you know, mid-30% range. And I think that will continue in 27.",
+   "startSeconds": 1295.83,
+   "endSeconds": 1356.6
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Paretosh Misra",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Okay, thank you. And then I guess speaking on semis, can you offer some more color on the constraints that you're seeing in today's market?",
+   "startSeconds": 1359.22,
+   "endSeconds": 1365.5
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Michael",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Are there any share opportunities that you see arising from this? Any problem areas for you guys in securing supply? Thank you.",
+   "startSeconds": 1365.5,
+   "endSeconds": 1373.7
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think, you know, there's been reported shortfalls in certain commodities, and some of those commodities are things that we make as well. And so those are share gain opportunities for us. I think if you look at our delivery, our operations team has been doing a great job. We've talked about our factory expansions, and we're well on our way to supporting $300 billion WFE. And, you know, I'd like to take a little time to also just remind everybody how much hard work this is for the entire supply chain. We have thousands of suppliers. They're all stepping up. We've asked them to double, and we've asked them to double again. This is not a small feat, right? And so I think it shouldn't be lost that we're asking the entire supply chain to do something that's never been done before. We may end this year as an industry increasing WFE by 50 billion just in one year. Of course, that was a slower rate in the beginning of the year than the end of the year. So I think the accomplishments for the industry are really impressive.",
+   "startSeconds": 1374.83,
+   "endSeconds": 1436.69
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Paretosh Misra",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you.",
+   "startSeconds": 1439.63,
+   "endSeconds": 1440.09
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Great. Thank you very much. Our second question comes from the line of Krish Sankar of TD Cohen.",
+   "startSeconds": 1444.4,
+   "endSeconds": 1450.82
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Krish Sankar",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Yeah, hi. Thanks for taking my question. I told him, John, you know, if you look at some of the big, well-known constraints out there, one is MSC, the other one is, you know, the rigid PCB drilling tool. You have a position in both of those, and it looks like the constraint is coming from one of your Japanese competitors. I'm wondering, is there a chance for you to gain market share in both? The MSC side and also the rigid PCB side.",
+   "startSeconds": 1452.22,
+   "endSeconds": 1477.4
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think for sure those are opportunities, especially since, you know, we've been delivering pretty well. I would say that in our prepared remarks, we did call out a little bit of the rigid PCB drilling business and how that has been very strong now and will continue to accelerate through 2027. And that is a lot of it driven by the fact that we've already been qualified, but there are constraints. And that's an opportunity for us. So, yes, these are share gain opportunities, one of which we're calling out already.",
+   "startSeconds": 1478.77,
+   "endSeconds": 1510.65
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Krish Sankar",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Got it. Got it. And then the other thing I just want to find out is that, you know, clearly you've been selling quite a bit of these tools this year on the EPC side, and my understanding is that the chemistry follows later. So is it fair to assume in 2027 the chemistry revenues could be higher than 26, and what is its implication to gross margin?",
+   "startSeconds": 1512.21,
+   "endSeconds": 1530.97
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Yeah, so as you know, our gross margin for chemistry is higher than corporate average significantly, and that remains the same. And so as that chemistry starts being put into the tools we have been delivering, we will get that tailwind and gross margin as the chemistry revenue increases. And I would say we are already seeing some of that chemistry revenue from the first tools that we have shipped several quarters ago. So that's starting. And obviously, the shipment of tools has continued since, you know, three or four, maybe five, six quarters ago. And so we expect that to accelerate in 27 and that chemistry revenue to come with that.",
+   "startSeconds": 1532.5,
+   "endSeconds": 1571.27
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Paretosh Misra",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thanks, John. Thanks, Chris.",
+   "startSeconds": 1572.9,
+   "endSeconds": 1575.04
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you very much. Our third question comes from the line of Melissa Weathers from the OCHI path. Go ahead, please.",
+   "startSeconds": 1580.58,
+   "endSeconds": 1586.34
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Melissa Weathers",
+   "speakerRole": "Analyst \u2014 Citigroup",
+   "text": "Hi, thank you for the question. I guess following up on that gross margin point, Can you help walk us through the different puts and takes as we go through next year? You've got some mixed headwinds, you've got some capacity headwinds, but then you do have that chemistries piece, and volumes are clearly going higher. So can you just kind of hold our hands as we walk through next year and how you're thinking about gross margins?",
+   "startSeconds": 1587.82,
+   "endSeconds": 1612.28
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Ram Mayampurath",
+   "speakerRole": "CFO",
+   "text": "Yeah, sure. Hi, Melissa. This is Rob. We are improving our gross margins, as you noted, as we saw this quarter. We have improved it sequentially and year-over-year. We continue to execute very well, and we are translating that high revenue to higher gross margin, earnings, and cash flow. So in the past, you've said we will be 47% plus, and we are there now with the two headwinds you noted. That's the investments we are making to improve capacity and capabilities and the mix impact from a fast-growing equipment mix. So those two are masking our true underlying performance, if you may, in the near term. However, you know that this will turn to tailwinds in the longer term. We do have a path to a higher gross margin, and that will come. The volume is certainly helping, and ongoing improvement activities will help margins in 27. And in the near term, we expect the margins to stay at these levels, but we do have a path to higher gross margins. And we'll talk more about that in a month in our investor date.",
+   "startSeconds": 1613.96,
+   "endSeconds": 1693.28
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Melissa Weathers",
+   "speakerRole": "Analyst \u2014 Citigroup",
+   "text": "Perfect. Looking forward to that investor day. And then you called out in the prepared remarks the NAND upgrade spending and maybe it seemed like a rosier outlook on Greenfield NAND spending for 2027. So can you give a little more color on the signals that you're seeing in that market and kind of what's changed and how you expect that to grow through the next couple of years?",
+   "startSeconds": 1696.11,
+   "endSeconds": 1719.57
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think what we have seen is the nano upgrade is in full swing. One of our biggest customers has mentioned that that's been pulled in, and so we're seeing that. We're seeing the ARF power that goes with those upgrades, so we're really happy to see that. And, of course, this has no green fields. And, you know, the publicly announced greenfields are, you know, coming online kind of in the late 27, early 28 timeframe. And so the equipment will go in, you know, hopefully a little bit before that. So I think that upgrades will continue for the most part of 27, but then greenfields start taking off in the later half of 27 likely and into 28. And you hear every day, you know, another announcement about another NAND fab out in the future. So I think it's a multi-year tailwind in terms of NAND equipment building that has to happen to support this AI infrastructure.",
+   "startSeconds": 1720.78,
+   "endSeconds": 1780.4
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Thank you, Beth.",
+   "startSeconds": 1783.18,
+   "endSeconds": 1783.94
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Paretosh Misra",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thanks, Melissa.",
+   "startSeconds": 1784.88,
+   "endSeconds": 1785.88
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you very much. And our fourth question comes from the line of Steve Barger from Keyback.",
+   "startSeconds": 1787.4,
+   "endSeconds": 1795.0
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Steve Barger",
+   "speakerRole": "Analyst \u2014 KeyBanc",
+   "text": "You said chemistry equipment is sold out through 27, bookings extend into 28, and then the Guangzhou capacity doesn't come on until the third quarter of next year. Can you help us frame the cadence of E&P growth next year? Like, how much growth is constrained by available? Equipment capacity right now versus customer qualification timing, and just how should that larger consumable base allow chemistry revenue to grow faster than equipment revenue?",
+   "startSeconds": 1801.74,
+   "endSeconds": 1831.42
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Yeah, Steve, thanks for the question. I think I'll give you a couple of pieces. So we are likely to grow equipment revenue, chemistry equipment revenue, to that $300 million range in 2026. And as we said in the prepared remarks, our historic peak has never exceeded 200 million. We hit that in 25, actually, and this year we're at 300 plus. And that's without new factories. So that is really just using the factories we have, working with our partners, supply chain partners to help us with their space. Taking every bit of space we can while we prepare for the next set of capacity. So, and, you know, even though we've been able to increase our revenue by 50% without adding a factory, that is really why our bookings are booking out into 28. So there is obviously a constraint. And, you know, we'll try to pull in the Q3 2020-27 timeframe, but when that comes online, that doubles our equipment capacity. And so, you know, we'll try to deliver that as fast as possible. And, you know, I think that will allow the revenue growth to accelerate towards the second half of 27 and on. Then the chemistry revenue, to your point, we have said it's between 20 months to 30 months from the acceptance of a PO. There's a six to eight month time frame to build the thing. There's an installation period, and there's a qualification period of the customers, and then there's a ramp. As I said, some of that equipment that we shipped six or seven quarters ago is now seeing that chemistry revenue, and we expect that to accelerate as more of that equipment gets qualified. And that accelerates, especially if we continue putting more equipment in in the second half of 27 and beyond.",
+   "startSeconds": 1832.78,
+   "endSeconds": 1952.48
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Steve Barger",
+   "speakerRole": "Analyst \u2014 KeyBanc",
+   "text": "Yeah, that is great detail. And looking forward, do you expect stability or maybe even improvement in attach rates as layer counts and process complexity increases? And can you talk about trends in chemical consumption per machine, meaning are more complex boards driving higher chemical consumption per machine?",
+   "startSeconds": 1954.13,
+   "endSeconds": 1975.09
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Yeah, I'll answer the second question a little easier. So, each board is made one layer at a time. And so the consumption is pretty much consistent. It's just that there are more layers and therefore more square inches of PCBs as layer count grows. So it's really that. Now, at the same time, we're making more complex PCBs, so the chemistry is changing. We're making different kinds of chemistries that allow you to fill smaller features, allows you to bond 80 layers together instead of 20. Much better. So all these technological innovations are occurring at the same time as we're increasing the number of layers and shrinking the device sizes. And to your point, if you can provide that chemistry and that technology... It is much harder to displace that. There's very little motivation to change that because it's such a difficult process now. It's kind of the same story as SEMI, right? The copy exact idea in SEMI, which is it is so hard to make a chip work, and there's thousands of steps. You really don't want to change anything, and I think we're in a great position because the thesis for buying Atotech was to have the chemistry and the equipment knobs, and when you have both knobs, you're optimizing both. And therefore, you're going to come up with a solution that I think is much better and faster and harder to displace. And so we're really happy with the position we're in with our E&P business.",
+   "startSeconds": 1976.17,
+   "endSeconds": 2063.88
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Paretosh Misra",
+   "speakerRole": "Head of Investor Relations",
+   "text": "That's great. Thank you. Thanks, Steve.",
+   "startSeconds": 2066.62,
+   "endSeconds": 2069.02
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our fifth question comes from the line of Jim Shetty of Nidham & Company. Go ahead.",
+   "startSeconds": 2075.12,
+   "endSeconds": 2081.1
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Jim Shetty",
+   "speakerRole": "Analyst \u2014 Needham & Company",
+   "text": "Hi, thanks. Good morning. You alluded a couple of times, I think, to this, but the growth that you're seeing in chemistry, which I think you said was 75%, if I heard you correctly, in Q3, are you able to actually parse out how much of that is coming from legacy? Because you are beginning to see some initial revenues, I think you said, from the equipment that was installed over the last, I'll call it, six quarters or so. But any color on how much of that is coming from, if you will, the legacy hardware in the field?",
+   "startSeconds": 2082.48,
+   "endSeconds": 2119.26
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Yeah, Jim. So I think what we said in prepared remarks is that in Q3, chemistry revenue organically grew about 26 percent.",
+   "startSeconds": 2120.75,
+   "endSeconds": 2130.27
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Year-over-year.",
+   "startSeconds": 2130.94,
+   "endSeconds": 2131.76
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "And of that, very little of it is this chemistry from new equipment. That is just starting. So the vast majority of that chemistry growth is from installed equipment that's already out there. And I think that our year-over-year growth will be strong as well. As equipment chemistry does come in with our equipment, and you'll see that percentage grow over time for sure. And our growth rates for chemistry, we think, will also follow that.",
+   "startSeconds": 2132.74,
+   "endSeconds": 2165.2
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Jim Shetty",
+   "speakerRole": "Analyst \u2014 Needham & Company",
+   "text": "Thanks for clarifying the growth in chemistry. That makes it a lot clearer. With respect to the fact that you're essentially out of capacity on the hardware side, even though you're expanding, have there been other options for customers that need capacity earlier, or is this, do you think, more of an industry-wide phenomenon?",
+   "startSeconds": 2167.22,
+   "endSeconds": 2193.04
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think, you know, we talked to, obviously, the whole ecosystem of customers, and I would just say that there are some that are much more aggressive in their expansion, and some that are a little more measured, as you would expect with a large, fast array. I would say that all of them are starting to accelerate. Whatever their original plan was, they are all starting to accelerate their pace. There are some customers, though, that are making some really big investments. You probably follow them. Those are the customers that we certainly saw start earlier.",
+   "startSeconds": 2195.6,
+   "endSeconds": 2240.27
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Paretosh Misra",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Now we see everybody jumping in now.",
+   "startSeconds": 2240.65,
+   "endSeconds": 2243.71
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Jim Shetty",
+   "speakerRole": "Analyst \u2014 Needham & Company",
+   "text": "John, any concerns that you see? And the question we get a lot is, at what point do we get into an overbuild situation? And clearly, the AI demand is driving this. But as you think about what you're seeing in the market, do you have any concerns? What signs are you looking for that potentially things are, you know, as you look out into 2027, potentially could get overheated on this side of the business, since it is easier to add this kind of capacity?",
+   "startSeconds": 2248.08,
+   "endSeconds": 2286.52
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Yeah, you're right, Jim. It's a little fast to add capacity on the EMP side than the SEMI side.",
+   "startSeconds": 2288.18,
+   "endSeconds": 2292.44
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "But I would say this.",
+   "startSeconds": 2292.56,
+   "endSeconds": 2293.3
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "The things I look at are when data centers are built, are they turned on? So far, the answer is absolutely yes. And then certainly if the people building those data centers are making money, and certainly they are. So, I think those are the kind of signs we see. We see the same thing. We hear the same things about pushback on data centers, et cetera. But the demand for the data centers and the ability to make money building those data centers is still very much intact. And so, those are the things we watch for, Jim, because we've been in SEMI a long time, you and us both, and we know the cycles change, and they change fast. We've had a long history of being able to react very quickly because we've had to, having lived in semi for 65 or 75 years. And just a final point, our capex intensity is still very low, Jim. We're doing 3% to 5% is our capex intensity while we're building a semi-fab as well as a chemistry equipment fab factories. So, you know, in terms of the financial strength we have, it's still",
+   "startSeconds": 2293.38,
+   "endSeconds": 2366.01
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Paretosh Misra",
+   "speakerRole": "Head of Investor Relations",
+   "text": "a relatively small risk for us.",
+   "startSeconds": 2366.01,
+   "endSeconds": 2368.05
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Jim Shetty",
+   "speakerRole": "Analyst \u2014 Needham & Company",
+   "text": "Got it. Thank you.",
+   "startSeconds": 2371.53,
+   "endSeconds": 2372.55
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Paretosh Misra",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thanks, Jim.",
+   "startSeconds": 2373.43,
+   "endSeconds": 2373.99
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you very much. Our sixth question comes from the line of Vijay Rakesh of Muzi Group.",
+   "startSeconds": 2386.16,
+   "endSeconds": 2394.94
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Paretosh Misra",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Congratulations on a good quote and guide here.",
+   "startSeconds": 2400.06,
+   "endSeconds": 2401.92
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Vijay Rakesh",
+   "speakerRole": "Analyst \u2014 Mizuho Group",
+   "text": "Just on the, as you look at your semis and ENP, it looks like you're growing much faster than WFE. It looks like growing almost 40% year on year. Given the visibility that you have out to 27, 28, and you mentioned 300 billion WFE, would you expect the growth to kind of track in those same ranges as you go out? I just wanted to get some visibility on those two big markets. Thanks. And a quick follow-up.",
+   "startSeconds": 2402.62,
+   "endSeconds": 2432.16
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Yeah, thanks for the question, Vijay. I think I would comment on this. When you look at our growth rates in SEMI for the first four quarters of 26, relative to WFE, you'll see that it took a couple of quarters to rev up. And Q3 was the quarter where we started, you know, kind of starting materially to exceed WFE. And that's just because it takes time to rev up the entire supply chain. So we're kind of in that phase where for MKS, the engine is humming, and we're ready to continue accelerating that build. And for the next several quarters, if not a year or two, we see that we'll continue to have to accelerate this. This is the feedback our customers are giving us. And, as we've said in the past, that's usually a time when we overperform and exceed WFE by a large factor. So, I think that's kind of our expectations. And then, to your point, at some point, the thing flattens and the thing comes down. So, I think that's still far away. At least, that's the customer conversations we're having. So I think you'll start seeing us continue to accelerate our performance over performance relative to WFE in the coming quarters.",
+   "startSeconds": 2433.39,
+   "endSeconds": 2513.7
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Vijay Rakesh",
+   "speakerRole": "Analyst \u2014 Mizuho Group",
+   "text": "Got it. And just a quick one for Ram. When you look at the gross margin side, just wondering, are you seeing any ASP tailwinds on the equipment side or the material chemistry side, given how tight things are or given how, you know, some of the chemistry costs have gone up, I guess? Are you contemplating any price increases, ASP increases into, like, 27, 28? Thanks.",
+   "startSeconds": 2515.16,
+   "endSeconds": 2539.98
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Paretosh Misra",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Yeah. Hi. Can you hear me? Yes.",
+   "startSeconds": 2542.42,
+   "endSeconds": 2548.02
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Yeah. Yeah.",
+   "startSeconds": 2548.22,
+   "endSeconds": 2548.7
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Paretosh Misra",
+   "speakerRole": "Head of Investor Relations",
+   "text": "So there",
+   "startSeconds": 2549.3,
+   "endSeconds": 2551.64
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Ram Mayampurath",
+   "speakerRole": "CFO",
+   "text": "are pockets of inflation that we are seeing. It's not widespread so far. And we always try and balance our cost and price. Cost is always a reference point for our pricing decisions. So it could increase in the second half and into 27. But right now we're seeing certain pockets of inflation.",
+   "startSeconds": 2551.64,
+   "endSeconds": 2570.98
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "And Vijay, I would say, too, that we've always tried to get value pricing for the technology we bring, and this is an environment where there's a lot more need for that technology, and so we are continuing to do that and to accelerate that value-based pricing.",
+   "startSeconds": 2571.89,
+   "endSeconds": 2593.21
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Vijay Rakesh",
+   "speakerRole": "Analyst \u2014 Mizuho Group",
+   "text": "Got it. Thank you.",
+   "startSeconds": 2594.65,
+   "endSeconds": 2595.71
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you very much. And our next question comes from the line of Elizabeth Sons of CD Group.",
+   "startSeconds": 2598.58,
+   "endSeconds": 2606.1
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Elizabeth Sons",
+   "speakerRole": "Analyst \u2014 Citigroup",
+   "text": "Go ahead, Lee. Good morning. Thanks for doing it. Hey, good morning. Thanks for taking my question. I guess my first question is on the, if we look into next year, so this year, SEMIs and EMP are going, like, similar rates, both around 40%, and next year, SEMIs clearly outperforming WFE again, and just if I think about, like, you know, the growth in EMP, are you seeing it's, like, again, similar growth with the SEMIs side, or can you outperform or under, like, Growing slower than the sunny side.",
+   "startSeconds": 2608.34,
+   "endSeconds": 2642.18
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Good morning, Elizabeth. I would say this. You know, the difference between the semi-side and E&P side is that the E&P side has a consumables component to it, which does not grow as fast as a CapEx component, and I think that's just normal. And whereas the semi-side is all CapEx. So the expectation would be that the semi-side would, as we start accelerating, the supply chain revs up. That should grow faster than EMP, but not necessarily the equipment side of EMP. As we talked about, the equipment side of EMP is sold out through 27, and now we have lasers in it as well as chemistry equipment.",
+   "startSeconds": 2643.84,
+   "endSeconds": 2684.13
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Thank you.",
+   "startSeconds": 2684.13,
+   "endSeconds": 2684.99
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "I think that's the only difference, Elizabeth, I would call out is a CapEx-only market, semi, and a consumables plus CapEx market in the E&P side. And so the growth rate should track those kinds of businesses.",
+   "startSeconds": 2685.86,
+   "endSeconds": 2702.4
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Elizabeth Sons",
+   "speakerRole": "Analyst \u2014 Citigroup",
+   "text": "Thank you. Thanks. That's helpful. And then on the supply chain side, obviously you are doing a much better job right now, giving a lot of visibility to your suppliers. But I'm just curious, are you seeing any supply chain constraint right now for your own? And is this kind of like... Q4 guide, and if you look into the next couple of quarters next year, is your growth kind of supply constraint? Obviously, it's very strong growth, but if there is no good site constraints, can you do better?",
+   "startSeconds": 2704.68,
+   "endSeconds": 2738.1
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "I would say this. Our supply chain is an incredible group of people that have really stepped up. We just had a supplier day, met with all the key CEOs. They are all behind us investing and hiring people. I would say this, you know, there's always a golden screw. You know, something happens, a yield bust happens somewhere further down the supply chain that even our suppliers, you know, can't control. That's happening, but still really relatively in control for us, at least in our supply chain. So I would say the revenue and the guidance we're giving is very little constraint from our supply chain. And that may change over time, but right now we believe that our supply chain is... It's been quite strong, maybe unique, in that they have been stepping up and helping us deliver to our customers.",
+   "startSeconds": 2740.12,
+   "endSeconds": 2796.88
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Great. Edgar is here. Thanks, John.",
+   "startSeconds": 2799.02,
+   "endSeconds": 2800.66
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you very much. Our next question comes from the line of Shane Brett of Morgan Stanley. Go ahead.",
+   "startSeconds": 2809.46,
+   "endSeconds": 2818.4
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Shane Brett",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "On Krish's earlier question on rigid PCB, would you be able to quantify how much of your ENP tools business comes from rigid PCB application at the moment, as my assumption is the majority of your lasers are for flex? I'm asking this question because my understanding is that the TAM for rigid is multiples of flex. If we do have the capacity to deliver tools, just how big can this opportunity get for you in 27 and 28? Thank you.",
+   "startSeconds": 2823.5,
+   "endSeconds": 2846.8
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Yeah, Shane, good question. I think, you know, for Flex, Flex is pretty strong in Q3, but Flex has that seasonality to it because of consumer product cycles. So we expect it to come down in Q4, kind of the low point Q1, and then goes up in Q2, Q3. So we're seeing that. So the guidance for the future rigid drilling is, or the laser drilling is really rigid. And you're right, the rigid drilling market is multiple times bigger than the flex market. And so that's a huge opportunity for us. And as you know, we started this business many years ago, and have had some success, but not as much as we'd want it. And now the market is giving us this opportunity, and we're working extremely hard, you can imagine, to expand our capacity, expand the supply chain. For that particular product line as well. So we'll report more on it going forward. And as we said, we expect that to accelerate through 2027.",
+   "startSeconds": 2848.6,
+   "endSeconds": 2911.03
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Shane Brett",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "That's exciting to hear. And for my follow-up, I was going to ask about Semi. If I look to prior cycles, share gains across subsystem players have been more about OEM or customer performance more than anything. But a lot of smaller suppliers haven't been able to keep up with the OEMs this year and may have difficulty next year. But you guys have executed, adding a lot of inventory in advance. Just beyond your end market exposure, do you think your scale and execution has led to share gains this year and can contribute to outgrowth next year as well? Are your OEMs giving you a lot more responsibly given the performance this year? Thank you.",
+   "startSeconds": 2912.96,
+   "endSeconds": 2945.54
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Yeah, it's a question. I would say this. Yes, OEMs, our customers, are certainly asking everybody, including us, if we can get more, if we can give more and deliver more. And I think in some of those opportunities, they are share gain opportunities. I would say quantifying it is a little difficult, but I would say it's pretty small in 26 because this is just kind of a recent phenomena. And we'll see in 27 if that becomes more material. The only thing we've talked about is laser drilling, for sure. But in semi, I think that could be a more interesting number in 27. I think size does matter now. I think even we, as well as our customers, all think about our supply chains and their ability to scale. As I said earlier in the remarks, we never asked the industry to scale by $50 billion in one year. So in order to do that, you have to have companies that can actually make those kinds of investments in inventory and factories. And, you know, fortunately, MKS has the financial strength to do that, and we are doing that. You saw us taking a lot of inventory very quickly. You've heard us talking about building the factories. So I think when you're trying to grow at this kind of scale, you know, $50 billion a year, you have to be big. And so if you're not or not willing to spend on those investments, then I think you'll get left behind for sure.",
+   "startSeconds": 2947.13,
+   "endSeconds": 3036.27
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Paretosh Misra",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Great. Thank you. Thanks, Shane.",
+   "startSeconds": 3037.74,
+   "endSeconds": 3040.22
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you very much. Our next question comes from the line of Wells Fargo, Joe Quatrochi.",
+   "startSeconds": 3042.08,
+   "endSeconds": 3051.5
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Joe Quatrochi",
+   "speakerRole": "Analyst \u2014 Wells Fargo",
+   "text": "Yeah, thanks for taking the question. Please go ahead. Thanks. Maybe on the gross margin side, can you quantify just the impact within the guidance that's related to the chemicals equipment mix and capacity investments that you're making? And then historically, you guys have been kind of incremental gross margin at around 50%. But given that chemicals continues to increase in mix, like why should we not think about that being, you know, potentially higher?",
+   "startSeconds": 3053.8,
+   "endSeconds": 3080.47
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Paretosh Misra",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Hi, Joe.",
+   "startSeconds": 3084.01,
+   "endSeconds": 3085.41
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Ram Mayampurath",
+   "speakerRole": "CFO",
+   "text": "Let me talk about near-term versus longer-term. In the near term, it is a mix between investments we need to make and the mix impact from the ramping chemistry equipment sales. And as we have said before, both these will turn to tailwinds. So in the longer term, to your second question, Gross margin could be higher than 50% on incremental sales. And we'll talk more about that again on Investor Day. But in the near term, we have ongoing programs to offset most of that. In 2027, there will be a meaningful impact, especially from accelerating chemistry equipment. Investments step up happened in Q2, and now we'll stay at these levels. There won't be much incremental investments for building manufacturing capabilities into 27. It'll stay at these levels through most of 27. But you will see some incremental impact from chemistry equipment accelerating sales. And we have a path to higher gross margin beyond that. And so we'll get to the puts and takes of that again in the investor day. But to your question, in the short term, we will maintain that 50% incremental gross margin on sales. In the longer term, it can be higher than 50%. I'll also say that we are making great progress in our operating margin. Operating margin is well above the 40% we have talked about in a driving scale. And as that top line continues to grow, we'll drive more scale out for OPEX.",
+   "startSeconds": 3085.77,
+   "endSeconds": 3190.08
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Joe Quatrochi",
+   "speakerRole": "Analyst \u2014 Wells Fargo",
+   "text": "Thanks for that. And then, you know, you guys announced a $500 million share repo authorization. Historically, MKS hasn't really been a big participant in share repurchase. So maybe can you talk about just the focus of excess cash flow for share repo versus debt reduction?",
+   "startSeconds": 3192.26,
+   "endSeconds": 3209.32
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Ram Mayampurath",
+   "speakerRole": "CFO",
+   "text": "Sure. So we welcome that authorization, the Find a Million authorization. This gives us more optionality and flexibility. And as you noted, we are moving to a new phase now. The balance sheet is strong. And that has happened mostly because of the... Cash flow we are generating and the disciplined approach to managing debt. So we have stayed focused on that for several quarters now, and we are moving to a phase where our balance sheet is now strong, and the growth we see ahead will further strengthen our cash position. So, making investments necessary to support organic growth and managing our debt will remain top priorities, but we'll all actively look at.",
+   "startSeconds": 3211.02,
+   "endSeconds": 3259.72
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Paretosh Misra",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Opportunistic buyback going forward. Thanks.",
+   "startSeconds": 3260.57,
+   "endSeconds": 3266.36
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you very much. And our next question comes from the line of James from Goldman Sachs. Go ahead, please.",
+   "startSeconds": 3267.92,
+   "endSeconds": 3279.66
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "James",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Good morning. Thanks for taking my question. I was wondering if you could maybe just comment on the outlook for 2027 for WFE up 35% or so. Do you see, you know, clearly you're not supply constrained, but I'm wondering if some of your peers are to a point where you see any problems with the industry actually achieving that from a supply perspective, I guess. So the question is, do you think there's a point in time where your own shipments could get impacted because of supply constraints from others that are also selling to your customers?",
+   "startSeconds": 3282.22,
+   "endSeconds": 3317.1
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Hey, James, John, I'll take a crack at that. I think that's logical. I think what you say is logical. I think, you know, for our customers to build a whole tool, they need all the parts, right? If someone else can't deliver, it's a very critical part that we don't make, let's say, that will certainly constrain us for sure. And that's really an industry commentary, right? I think when, you know, just as an anecdote for sure, you know, as well as we do, when we came into 26, we thought 135 billion was going to be awesome, right, from 115 billion WFE. And then I went to 145 and 155, and now people are talking about 160. And so what that says is everybody in the industry, everybody making all the parts, was able to come through. So, I think, you know, we'll see what happens, but certainly increasing another $40 or $50 billion will be a challenge, but I think we are certainly going to be ahead of that, and I think many of our peers will try to do the same.",
+   "startSeconds": 3318.98,
+   "endSeconds": 3384.99
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "James",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "That's helpful. Thank you, John. And then maybe on the, on the gross margin side, I know this may be something you cover at the Investor Day in a month or so, but can you maybe kind of comment on your ability to drive any kind of like-for-like pricing resets as we head into the calendar year 2027 and when that, when that can actually contribute to some gross margin uplift beyond the factors you already talked about?",
+   "startSeconds": 3387.14,
+   "endSeconds": 3409.46
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think, as I said, we are continuously looking at, you know, getting value pricing for what we deliver. You know, in those discussions, I would just comment, it's an environment where it's a little more conducive to those discussions, just because, you know, everybody understands constraints. Everybody understands that inflation is happening, and everybody understands that those suppliers that can deliver... That's another leg of value beyond the technology, right? So if a supplier can deliver, that is very valuable to our customers. And so that gives us another leg up in terms of being able to have those pricing discussions.",
+   "startSeconds": 3410.98,
+   "endSeconds": 3455.45
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "James",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Thank you.",
+   "startSeconds": 3458.19,
+   "endSeconds": 3458.77
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Paretosh Misra",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thanks, Jim.",
+   "startSeconds": 3459.99,
+   "endSeconds": 3460.63
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you all very much. And our last question comes from the line of Michael from Bank of America.",
+   "startSeconds": 3464.24,
+   "endSeconds": 3470.5
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Michael",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Hi, thanks so much for taking my question. My first question is just on the competitive landscape. Particularly in China, are you seeing any meaningful domestic competitors from China, whether in chemistry, equipment, or laser drilling systems? I know in some cases these are probably customers as well, but are you seeing these customers more when you attempt to qualify as some of your local customers there? And also on the chemistry side, too, is there any sort of... Has there been any sort of change in the competitive dynamics related to the chemistry, consumable landscape within China as well? Thank you.",
+   "startSeconds": 3472.42,
+   "endSeconds": 3510.81
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Yeah, Mike, I would say that for chemistry equipment, we provide industry-leading equipment that enables HDI and MLB processing. Thank you. There are always competitors in China and other countries as well. But I would say, you know, when you're pushing technology, you kind of need the most advanced tools. So I think our position in chemistry equipment is very, very strong. With laser drilling, as we talked about, you know, our market share has been very little, very small in the past. And now, while the technology has been qualified, the volume wasn't there until now. And again, this was an industry constraint challenge that we are benefiting from, and we're going to try to take as much share as we can. So that's really more commentary on the industry rather than a China-specific competitor or a non-China-specific competitor. And in terms of chemistry, I would say, you know, the same thing is happening. The chemistry needs to be better, needs to be more innovation in it. Those competitors are usually in other countries, U.S. competitors, Japanese competitors, et cetera, highly technological competitors. Many of our competitors in China in the past have been more on cost, competing on cost. And so as technology evolves, and that's our strategy, right, which is to be in markets where technology continuously evolves. Therefore, we are always concerned about competitors, but really it's about innovation competitors at this point.",
+   "startSeconds": 3512.29,
+   "endSeconds": 3616.03
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Michael",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Great. Thank you. And I think you mentioned an important pulse DC power design win for pretty significant conductive batch application. Could you talk about this more? Is this a share game at an existing customer or a new customer? And how do we think about the content on a dollar per tool basis, maybe relative to something like your standard RF power product?",
+   "startSeconds": 3618.99,
+   "endSeconds": 3640.35
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Yeah. Yeah, thanks for the question. So there's an inflection going on in conductor etch using something called Pulse DC. And that's an opportunity, right? Anytime technology changes and inflections occur. And we've been using and doing Pulse DC in dielectric etch, which has been our strength. And so, you know, we usually don't talk about design wins until after we've won. And that's why we're calling this one out. This is with, you know, obviously there are not a lot of potential customers there. It's a customer of ours for other products. But this particular application is something we were not in and is displacing the incumbent. And I'm not going to get into dollar terms, but I would say this. We called it out because we believe it will be significant in the future. But hopefully it's just the beginning of the use of our technology, our Pulse DC technology, in the conductor application. So that's probably all I'd add to it, Michael.",
+   "startSeconds": 3641.11,
+   "endSeconds": 3703.61
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you very much. There are no further questions at this time. I will now hand the call back over to John Lee for any closing remarks. Go ahead, please.",
+   "startSeconds": 3715.09,
+   "endSeconds": 3724.35
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "Yes, thank you. So, thank you all for joining the call. As you can see from our results in Q4 Outlook, MKS continues to gain momentum. The strength of our business model is driving profitable growth at scale. The midpoint of our Q4 guidance suggests",
+   "startSeconds": 3725.57,
+   "endSeconds": 3740.07
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "more than 85% growth in EPS this year. And looking out further, our order growth and future design wins point to new opportunities across",
+   "startSeconds": 3740.07,
+   "endSeconds": 3747.99
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John T. C. Lee",
+   "speakerRole": "CEO",
+   "text": "our semiconductor and electronics and packaging businesses. We believe we have a unique position across both markets, and this positions us to play a foundational role in enabling advanced electronics in the AI era. Our balance sheet and cash generation are strong, and we just announced a new $500 million share repurchase program. Suffice to say, we're excited about the future and look forward to sharing much more with you at our Investor Day in New York City on December 14th. Thanks, everyone, for joining today.",
+   "startSeconds": 3747.99,
+   "endSeconds": 3777.41
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Paretosh Misra",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Operator, you may now close the call.",
+   "startSeconds": 3777.59,
+   "endSeconds": 3779.29
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "This concludes today's conference call. Thank you for participation. You may not disconnect.",
+   "startSeconds": 3783.79,
+   "endSeconds": 3788.17
+  }
+ ],
+ "corrections": [
+  {
+   "metricLabel": "Electronics & Packaging revenue year-over-year growth",
+   "transcriptQuote": "Third quarter electronics and packaging revenue was $415 million, up 9% quarter-over-quarter and 4% year-over-year",
+   "transcriptValue": "4%",
+   "filingValue": "43%",
+   "filingForm": "8-K",
+   "filingFiledDate": "2026-11-04",
+   "filingDocumentId": "57eb6b55-d746-49ae-a4d9-f4732e9ba61e",
+   "note": "Electronics & Packaging revenue year-over-year growth: the transcript reads \u201c4%\u201d, but the company's 8-K filed 2026-11-04 reports 43%."
+  }
+ ]
+}

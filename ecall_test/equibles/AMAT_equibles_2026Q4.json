@@ -1,0 +1,633 @@
+{
+ "eventId": "ee2f02c5-1cbf-4be9-9971-879051ef6c51",
+ "ticker": "AMAT",
+ "eventTitle": "Q4 2026 Applied Materials Earnings Conference Call",
+ "callDate": "2026-11-12T21:30:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 4,
+ "turnCount": 77,
+ "totalTurnCount": 77,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Welcome to the Applied Materials fourth quarter of fiscal 2026 earnings call. During the presentation, all participants will be in a listen-only mode. Afterwards, you will be invited to participate in a question-and-answer session. I would now like to turn the call over to Mike Sullivan, Corporate Vice President of Investor Relations. Please go ahead.",
+   "startSeconds": 0.0,
+   "endSeconds": 19.32
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Mike Sullivan",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Good afternoon, everyone, and thank you for joining today's call. With me are Gary Dickerson, our President and CEO, and Brice Hill, our Chief Financial Officer. Before we begin, I'd like to remind you that today's call includes forward-looking statements, which are subject to risks and uncertainties that could cause our actual results to differ. Information concerning these risks and uncertainties is discussed in our most recent Form 10-Q and other filings with the SEC. Today's call also includes non-GAAP financial measures. Reconciliations to GAAP measures can be found in today's earnings press release and in our quarterly earnings materials, which are available on our website at ir.appliedmaterials.com. In addition, any comments regarding calendar 2026 refer to fiscal Q2 2026 through fiscal Q1 2027. And with that introduction, I'd now like to turn the call over to Gary Dickerson.",
+   "startSeconds": 21.38,
+   "endSeconds": 71.98
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Gary E. Dickerson",
+   "speakerRole": "CEO",
+   "text": "Thanks, Mike. With quarterly results at the top end of our guidance range and all-time highs for revenue and profitability, Applied delivered a record fiscal 2026 in our seventh consecutive year of growth. I would like to recognize our employees and supply chain partners around the world for their outstanding execution this year, which enabled us to maintain high levels of customer trust during an unprecedented industry ramp. As this is our year-end call, I'll begin with a brief review of our performance in 2026. I'll provide our perspective on the market environment as demand continues to strengthen. Finally, I'll talk about how Applied has built the most enabling portfolio to advance the AI computing roadmap, giving us a strong foundation for multi-year revenue and profit growth. In fiscal 2026, we grew revenue more than 21% and earnings nearly twice as fast, reflecting the operating leverage in our model. Based on the midpoint of our first quarter guidance, we expect our semiconductor systems revenue to be up more than 40% in calendar 2026. As AI computing drives strong, secular growth in semiconductors and wafer fab equipment, Applied is outgrowing the wafer fab equipment market because we've built leadership positions in the most enabling, highest-value technologies for AI computing. Our outperformance is driven by addressable market growth and nodal share gains in both Advanced Foundry Logic and DRAM. Our strength in advanced packaging, where we expect revenues to be up around 90% this calendar year, and our growing inspection and metrology business, where we're on track to increase revenue more than 50% in calendar 2026. Demand for advanced semiconductors remains much higher than supply, and multiyear investments in new fab capacity are needed for the industry to close this supply-demand gap. We expect 2027 to be another record year for the market and for Applied. Our current view is that wafer fab equipment demand will be up more than 30% year over year, and we are in a strong position to outperform the market again. The rate of industry growth will depend on how quickly the end-to-end semiconductor ecosystem can scale. All the way from cleanroom construction to equipment components and raw material supply. At Applied, we're taking multiple actions to ensure we have the capacity and resources in place to support our customers' ramps. We are working more closely with customers on demand planning. Our largest customers are giving us rolling eight-quarter forecasts and earlier orders. We're also deepening our collaboration with suppliers. In fact, I recently met with more than 250 senior executives from our key suppliers to align on capacity ramp expectations and readiness to serve a range of growth scenarios. In an AI data center, approximately 60% of the capital cost is silicon, and more than 85% of this silicon content is leading-edge Foundry Logic, DRAM, and advanced packaging. These three areas have the greatest impact on the AI computing roadmap, are expected to be the fastest-growing parts of wafer fab equipment in 2027, and together drive approximately 75% of WFE growth through 2030. This is exactly where Applied has invested over the past several years to build the industry's most enabling portfolio, positioning us to outperform the market again in 2027 and beyond as we gain share at major device inflections. In mid-October, we unveiled the Epic Center in Silicon Valley and hosted an investor breakfast in San Francisco. Thanks to all of you who attended in person or online. At the investor event, we shared three main themes. The unprecedented opportunities created by the AI era, the unique advantages in Applied's capabilities and portfolio to address these opportunities, and how we are creating more value for customers and capturing more value for Applied. As the pace of the global AI deployment increases and the adoption of AI rapidly broadens, there is an intense battle for AI computing leadership that comes down to two interconnected races, and applied is central to both. The first race is a race for technology leadership, which is enabled by accelerating the chip and packaging roadmaps that drive improvements in data center tokens per second per watt. The second is a race to add new chip manufacturing capacity by rapidly ramping new fabs while also optimizing the output and yield of existing factories. At Applied, we have created the industry's leading portfolio of materials innovation, integration innovation, and yield innovation technologies. The foundation for our leadership in materials innovation is our comprehensive and connected technology portfolio. We serve around 55% of total wafer fab equipment with number one positions in CVD, PVD, epitaxy, CMP, implant, thermal processing, e-beam, and conductor etch for advanced foundry logic and DRAM. At advanced nodes, smaller feature sizes, three-dimensional structures, and the introduction of novel materials all drive immense process complexity. The interaction between process steps is critical, especially when it comes to engineering interfaces where the layers of materials are now just one to two nanometers thick. That's why co-developing deposition, etch, treatment, inspection, and measurement technologies and solving integration challenges from the very start of development is such a powerful advantage and one that applied is uniquely positioned to deliver. Applied has also built world-class integration, modeling, and simulation teams, as well as comprehensive lab infrastructure to accelerate transistor, wiring, memory, and advanced packaging innovations. As yield and output become increasingly critical for customers, Applied is bringing new yield innovations to market. We have the highest resolution and fastest E-Beam imaging combined with industry-leading AI-enabled services that we call AIX. E-Beam and AIX enable faster learning cycles in R&D, faster transfer and qualification of new technologies in pilot production, and more good shifts out in high-volume manufacturing. Applied has by far the largest number of connected systems in the field, with more than 37,000 chambers connected to AIX today, growing at more than 20% annually. Materials innovation, integration innovation, and yield innovation are all accelerated by our EPIC platform. Epic enables Applied to develop technology side-by-side with customers and partners, providing them with much earlier access to next-generation applied technology, accelerated cycles of learning, and faster transfer and ramp to high yield and output. For Applied, EPIC means we are designed in earlier at new chip and packaging architectures, gain better visibility into multiple generations of customer roadmaps, and increase our R&D productivity. Since our last earnings call, we have added four more EPIC partners, Intel, Kioxia, Besi, and UCLA. Bringing our total number of announced EPIC partnerships to 15, clear validation of the value of co-innovating with Applied. At our investor event, we also outlined our 2025 to 2030 value creation targets to gain more than two points of wafer fab equipment share, increased service revenue per install-based tool by 20% or more, And increase gross margin and operating margin by 5 and 10 points, respectively. I am confident we will make meaningful progress toward these targets in 2027, and all our teams are driving to higher targets. Before I hand over to Bryce, I'll quickly summarize. Fiscal 2026 was a record year for applied materials, and we're on track to grow our semiconductor systems business more than 40% this calendar year. We are growing faster than the wafer fab equipment market because of the strong leadership position we've built in leading-edge Foundry Logic, DRAM, and Advanced Packaging. These are the most enabling areas for AI computing, the fastest-growing parts of wafer fab equipment in 2027, and WearApplied has invested strategically to build the industry's most enabling portfolio. We see 2027 as another record year for the industry and another year of outperformance for Applied, in which we expect to make significant progress towards our long-term targets. In short, AI is driving a multi-year expansion in semiconductor demand, and Applied has never been better positioned to lead and outgrow the market. Bryce, over to you.",
+   "startSeconds": 72.48,
+   "endSeconds": 734.17
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "Thanks, Gary. I'm pleased to share that Applied delivered a third consecutive quarter of double-digit sequential in year-over-year growth in revenue, operating profit, and non-GAAP earnings per share. Fiscal Q4 also marks our 14th consecutive quarter of year-over-year gross margin expansion, which demonstrates the customer value of our highly enabling product and services portfolio. We expect to outperform the market this calendar year with strong growth in DRAM, leading-edge foundry logic, and advanced packaging, which is precisely where we've been investing to lead. I'd like to thank our manufacturing and operations teams and our partners for responding to further increases in customer demand and helping make these strong results possible. On today's call, I'll update you on the demand environment, summarize our fiscal 2026 and Q4 results, All the leading indicators we track continue to point upwards. Cloud CapEx is expected to increase more than 50% in 2027 to well over a trillion dollars. AI token usage is growing exponentially. The increasing variety of AI models is enabling more applications and generating positive economics. Both for service providers and for early adopters, like Applied Materials. AI is now a core part of everyday work at Applied. Over 80% of our employees use tools like Microsoft Copilot and Anthropics Cloud, along with newer, domain-specific tools for materials discovery and engineering. Inferencing is driving positive results throughout the company. From equipment and software development to field service, operations, and back office functions, all our software developers use AI, with an average productivity gain of over 40%. As a result, our monthly token consumption grew by more than 50 times this year, and we expect our token and task usage to increase substantially in 2027 as we find more ways to use AI to accelerate revenue, improve customer service, and operate more efficiently. AI continues to drive strong, incremental growth in wafer demand, with leading-edge logic and DRAM fabs running at full utilization. NAND is not far behind, and ICAPS is now in a healthy zone. In the near term, a major focus is expanding our supply chain capacity to further increase the number of systems we can produce. We've raised our demand forecast to our suppliers every quarter this year, and they are partnering with us as the 2027 demand outlook continues to increase. We've mapped our supply chain, and our teams and partners are executing to manage pinch points and deliver another very strong growth year. Over the medium term, clean room capacity remains a gating factor for how much equipment the industry can consume. Fortunately, we're tracking more than 20 fab ramps and line expansions in 2027 alone. We've created new teams and AIX technologies that will help our customers accelerate these ramps and maximize wafer output and yields. Longer term, demand signals from our customers remain very positive, with more than 10 major fabs and expansion projects added to our tracker for the third quarter in a row. Many of these new projects are not expected to come online until 2029 and 2030, which indicates a much higher level of demand across the 5- and 10-year horizon than previously planned, in both logic and memory. At Applied, we're already working with customers to forecast their needs through 2030. To support our customers' growth, we're investing to be able to double our systems' output from Q426 levels by 2028. Next, I'll briefly summarize fiscal 2026, during which we grew revenue by over 21% to $34.4 billion, expanded non-GAAP gross margin by 130 basis points to 50.1%, and increased non-GAAP BPS by 37% to $12.89. We generated double-digit revenue growth in semi-systems and AGS and increased gross margins in both segments by around 150 basis points. Operating cash flow was $8.9 billion, up 11%, and after $2.7 billion in capital expenditures, free cash flow was $6.2 billion, up 9%. We distributed over $4.7 billion to shareholders, including nearly $3.2 billion in stock buybacks and $1.6 billion in cash dividends. Turning to our Q4 results, we delivered the highest dollar growth in our history, generating record revenue of $10.4 billion, which is up 14% sequentially and 53% year-over-year. Non-GAAP gross margin increased to 50.6%, up 20 basis points sequentially and 250 basis points year-over-year, driven by favorable mix effects and higher pricing. Non-GAAP operating margin expanded to a record 35.3%, up 130 basis points sequentially and 670 basis points year-over-year. We delivered strong operating leverage with non-GAAP OPEX as a percent of revenue declining by 430 basis points year-over-year to 15.2%. And we increased non-GAAP earnings per share to a record $4.16, up 19% sequentially and 92% year-over-year. We plan to drive further gross margin expansion by introducing more enabling products and sharing in the value they create for our customers. We also plan to further increase operating leverage and margins as our AI and automation strategies enable us to scale our support function capabilities with minimal increases in headcount. Turning to segment performance in Q4, Semiconductor Systems delivered record revenue of $8 billion, up 14% sequentially and 64% year-over-year, including record sales in Korea and Taiwan. DRAM grew strongly as we expected it would, and we posted record revenue in both DRAM and advanced packaging. From a product perspective in Q4, we had record revenue in deposition across PVD, CVD, ALD, and Epitaxy. We also had record revenue in etch, CMP, and process control. Segment non-GAAP gross margin increased 240 basis points year-over-year to 55.2 percent, and non-GAAP operating margin increased over 940 basis points year-over-year to 39 percent. Applied Global Services delivered record revenue of $1.9 billion, up 26 percent year-over-year, reflecting record revenue in both services and spares. AGS gross margin grew 100 basis points year-over-year to 35.1%. And non-GAAP operating margin increased nearly 170 basis points to 30.5%. Other revenue of $517 million was in line with our expectations for the quarter. We generated record operating cash flow of $3.3 billion in Q4. Capital expenditures declined sequentially to $684 million, resulting in record free cash flow of $2.6 billion. We distributed over $2.4 billion to shareholders, including $2 billion in stock buybacks and $421 million in cash dividends. We have $10.8 billion remaining in our share buyback authorization and continue to expect to distribute 80% to 100% of free cash flow to shareholders over time. Now, I'll share our business outlook for Q1, which, as a reminder, is a 14-week quarter, which benefits AGS revenue growth in the period. We expect company revenue of $11.1 billion, plus or minus $500 million, which is up 58% year-over-year at the midpoint. We expect non-GAAP EPS of $4.35, plus or minus $0.20, which is up 83% year-over-year. Within this outlook, we expect semiconductor systems revenue of around $8.7 billion, up 69% year-over-year. Our first AGS quarter of $2 billion. Up 28% year-over-year, and other revenue of around $400 million. We expect non-GAAP gross margin to increase to approximately 50.8%, up 170 basis points year-over-year, and we expect non-GAAP operating expenses of around $1.7 billion. We are modeling a non-GAAP tax rate of around 13%. Finally, to help with your modeling after the 14-week quarter, We expect AGS revenue to remain close to Q1 levels in Q2 and OPEX in Q2 to be around 15% of revenue. In summary, AI continues to add a fast-growing and incremental layer of demand to the industry. The investments we've made to help enable this new wave have given us a rich and growing portfolio of highly enabling products and services. Our technology leadership in the most critical markets is now evident in our strong revenue growth and gross margin expansion. Our focus on operating leverage is producing record operating margins and contributing to strong cash flow and shareholder distributions, including the largest quarterly share buyback in over eight years. We continue to have long visibility from our customers, expect another strong record year in 2027. And are making substantial investments to be able to ramp to higher levels beyond next year. We have high confidence in our strategy and that we will demonstrate continuous progress on share gains, gross margin expansion, and operating leverage.",
+   "startSeconds": 734.85,
+   "endSeconds": 1355.87
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Mike Sullivan",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Now, Mike, let's start the Q&A. Thanks, Bryce. To help us reach as many people as we can on today's call, please ask just one question and no more than one brief follow-up. Operator, let's please begin.",
+   "startSeconds": 1356.31,
+   "endSeconds": 1367.43
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Certainly. And ladies and gentlemen, if you do have a question at this time, please press star 11 on your telephone. If your question has been answered and you'd like to remove yourself from the queue, simply press star 11 again. And our first question for today comes from the line of C.J. Muse from Cantor Fitzgerald. Your question, please.",
+   "startSeconds": 1368.68,
+   "endSeconds": 1383.94
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "C.J. Muse",
+   "speakerRole": "Analyst \u2014 Cantor Fitzgerald",
+   "text": "Yeah, good afternoon. Thanks for taking the question. I guess first question, we'd love to hear how the demand environment has changed or evolved in the last three months. You talked about visibility at the 28, 29. We'd love to hear, you know, you know, more of, you know, how those conversations are going and if you can be kind of specific around end market, boundary logic, DRAM, NAND. And I guess as part of it, you know, I think, Bryce, you talked about doubling your system output, but also doubling manufacturing and lab capacity by 2030. If you can kind of kind of bridge what kind of growth you're implying overall for shipments into the 28 and then 30 timeframe as part of it would be very helpful. Thanks.",
+   "startSeconds": 1384.69,
+   "endSeconds": 1422.45
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "Sure. Nice to hear from you, CJ. So on the demand environment over the last 90 days, we've continued to see increases from customers. So we mentioned that we added more than 10 projects to our factory tracker. Those are new fab construction projects and existing fab conversions that are added. So that's the third quarter in a row that we've added more than 10 projects to the tracker. So the environment continues to strengthen. We see that the leading-edge logic and DRAM market are constrained. So customers are looking to add capacity as much as possible and pull in projects where they can do. So the environment continues to be similar to prior quarters where it continues to strengthen from that perspective. And then on capacity investments, we are increasing our capacity. By 2028, we'll be able to double our output. So we just had an $8 billion quarter, so you can calculate that. That'll be a capacity capability. That we'll have. And then, you know, since we're not fully loaded today, doubling the output is one thing, doubling our capacity is another thing, which we'll accomplish by 2030. So that will allow an even greater level of output. The way we think of it is we have to have the capacity to cover all ranges of scenarios from an output perspective. And, you know, we're definitely looking at the growth rate that continues to pick up and making sure that we'll have the capacity to to accomplish that. And then we're also sharing all this information with our suppliers.",
+   "startSeconds": 1423.82,
+   "endSeconds": 1518.68
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Gary E. Dickerson",
+   "speakerRole": "CEO",
+   "text": "You know, CJ, one thing I would add, beyond the leading-edge Foundry Logic and DRAM, which are being driven by AI, advanced packaging is another area that we see tremendous demand from customers. We talked about our business being up 90% in calendar year 26. We see very strong growth in 27 and also going forward in that segment also.",
+   "startSeconds": 1519.98,
+   "endSeconds": 1544.62
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "C.J. Muse",
+   "speakerRole": "Analyst \u2014 Cantor Fitzgerald",
+   "text": "Very helpful. And as a quick follow-up, if you could speak to kind of the work that you're doing with your suppliers and your suppliers' suppliers, you know, are you kind of funding or, you know, giving up from deposits? You know, we'd love to hear kind of how you're facilitating, you know, what should be, you know, another tremendous kind of growth vector over the coming two, three plus years.",
+   "startSeconds": 1547.51,
+   "endSeconds": 1570.21
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "Yeah, it's a great question, CJ. You know, we talk about having over 2,000 suppliers, and everybody needs to increase their output. The first thing we've done is made sure we've got all of the data coming from our customers and getting to our suppliers. We talk about the eight-quarter forecast. We're getting that data to them. We're getting it in detail so that they can plan their output. The second thing that we're doing is, you know, working closely with the actual schedules for each quarter as we go through those eight quarters of the year. And as far as investments, I think all the suppliers are, you know, incentivized to make these investments and grow their own profitability. So we don't see any issues there. And, you know, from, you know, what's it look like? We don't see any roadblocks to the higher levels of demand that are being envisioned. There'll be plenty of pinch points that we talk about, so just about all the suppliers need to add capacity and add labor, so we're working on that with each of them. Thank you.",
+   "startSeconds": 1571.17,
+   "endSeconds": 1631.04
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. And our next question comes from the line of Timothy Arcuri from UBS. Your question, please.",
+   "startSeconds": 1632.36,
+   "endSeconds": 1637.92
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Timothy Arcuri",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Thanks a lot. Bryce, I'm wondering if you can give us just a sense of what the mix is assumed for fiscal Q1. And I ask because DRAM was up a ton for fiscal Q4. So I'm wondering if you think it'll be up a lot again. If you can give us like a sense of what the mix looks like.",
+   "startSeconds": 1639.5,
+   "endSeconds": 1653.78
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "Hi, Tim. Yeah, we're expecting similar trends looking at Q1 where DRAM and leading logic will be very strong. We think both of those end markets are constrained, so customers are doing whatever they can to increase capacity as rapidly as possible. So we actually see a similar mix to what we saw in Q4. And as we look through the year for 27, we expect that to stay about the same. So leading edge DRAM and advanced packaging being the strongest growers for the year. And what's changing for us in 27 is that ICAPs, the mature logic technologies, that looks like it will start to grow again and see greater investment in 27 as the market has digested the capacity and is getting normal from a capacity utilization perspective.",
+   "startSeconds": 1655.76,
+   "endSeconds": 1708.28
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Gary E. Dickerson",
+   "speakerRole": "CEO",
+   "text": "Yeah, maybe one thing I would also add, Tim, is that relative to the ICAPS growth in 27, it's going to be growing much faster in non-China versus China.",
+   "startSeconds": 1709.0,
+   "endSeconds": 1720.88
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Timothy Arcuri",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Okay, Gary, thank you. So, Gary, I just wanted to ask, so... The stock market sometimes leaves fundamentals, but not always. And, you know, we know that there is a mismatch between what the supply chain is building in terms of gigawatts that will be ready from a, you know, shell point of view versus what, you know, the, you know, chips are being built. So have you seen lately in the past, I don't know, a few weeks or months or anything, have you seen any customers come to you and said, hey, you know, things are great, but I might not want to take that tool exactly when I thought I would. And so maybe I want to take that a quarter or two or like a month or two later. Are you seeing any of that? Or is literally everyone pushing to get tools as fast as they can? Thanks, Gary.",
+   "startSeconds": 1723.34,
+   "endSeconds": 1761.68
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Gary E. Dickerson",
+   "speakerRole": "CEO",
+   "text": "No, it's very clear the answer is no. Nobody is saying that they're not wanting the tools as fast as we can get them. I've been traveling quite a bit over the last couple of months, and we're constantly receiving requests from customers to accelerate our ramp and deliver earlier.",
+   "startSeconds": 1762.3,
+   "endSeconds": 1782.4
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you, Jay. Thank you. And our next question comes from the line of Vivek Arya from Bank of America Securities. Your question, please.",
+   "startSeconds": 1785.52,
+   "endSeconds": 1794.14
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Vivek Arya",
+   "speakerRole": "Analyst \u2014 Bank of America Securities",
+   "text": "Thanks for taking my question. Gary, I wanted to ask the last question in a slightly different way, which is, let's say there are, you know, if there is any slowdown in data center build out, right, whether it is next year and it impacts whether it's next year or 2028, what do you think that does to WSE forecast? Do you think your customers are planning this deployment for the long term so they're not going to be phased by a slowdown, any short-term slowdown? How should investors think about the impact on the semi-cap industry if there is any temporary or a little bit extended slowdown in the build-out of data centers?",
+   "startSeconds": 1795.92,
+   "endSeconds": 1838.18
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Gary E. Dickerson",
+   "speakerRole": "CEO",
+   "text": "Yeah, thanks for the question. So, as I mentioned on the last question, what I'm seeing, and, you know, some of our leading customer CEOs I'm meeting on a monthly basis, is really requesting for us to ramp faster. You know, I think demand in all of those areas, especially the ones that are being driven by AI, leading foundry logic, DRAM, and advanced packaging, demand is significant. And as you know, it takes time to ramp capacity. So you have to start with a view of computing demand, and everything we see, everything I hear when I'm talking to companies through the ecosystem, computing demand is going to continue to go higher. And so I don't see any signs from people that they're concerned about ramping too quickly. It's really the opposite, where people want us to pull in and ramp faster. I know, Bryce, if you want to add any color.",
+   "startSeconds": 1839.63,
+   "endSeconds": 1899.88
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "Yeah, I'll just add the point, Vivek, probably no surprise, but supply exceeds demand, especially DRAM and leading logic. So there's some buffer there between... I'm sorry. Sorry. Demand exceeds supply. So there's some buffer there. And then we have markets that are underserved at this point also. So we have PC market. You've got smartphone markets that are constrained, smart TVs that are constrained. So we think there's a considerable amount of buffer in the market, you know, even if a data center were to have less demand over the next couple of years. And I think Gary highlighted that's not what we're seeing, just to be clear.",
+   "startSeconds": 1899.88,
+   "endSeconds": 1941.67
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Vivek Arya",
+   "speakerRole": "Analyst \u2014 Bank of America Securities",
+   "text": "All right. Very helpful. And for my follow-up, you know, if I look at last year, when the year started, I think, you know, the expectation was that you would grow your semi-systems over 20%, right? And now the actual number is likely to be closer to 40%, right? So you grew much faster. And there was the same, you know, conservatism around, you know, availability of clean room and so forth. So what got better through last year? And then I guess the real question is that when you were saying the industry will grow 30%, is that a line in the sand? Like what can help the industry grow faster than 30%? Like why can't, you know, the same thing that happened in 26 happen in 27 also? Thank you.",
+   "startSeconds": 1942.98,
+   "endSeconds": 1986.52
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "Yeah, Vivek, great question. So we do think it's governed by clean room and clean room availability. Now, to your point, all through last year, customers were able to either add clean room, pull in projects. Work on projects that increased output from their factories by doing upgrades and those sorts of things. So those are the tools that customers have to increase output. I think the macro equation at the end of the day is guided by the clean room that can become available.",
+   "startSeconds": 1987.47,
+   "endSeconds": 2017.47
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. And our next question comes from the line of Stacy Rasgon from Bernstein Research. Your question, please.",
+   "startSeconds": 2022.74,
+   "endSeconds": 2028.5
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Stacy Rasgon",
+   "speakerRole": "Analyst \u2014 Bernstein Research",
+   "text": "Hi, guys. Thanks for taking my questions. First, so if you grew equipment, you're going to grow equipment more than 40% in 26. What do you think WV actually is growing on a percentage basis in 2026? And given you see WV growing more than 30% in 27, do you think we should expect the same kind of outperformance in 27 relative to WV that we're seeing in 26?",
+   "startSeconds": 2029.54,
+   "endSeconds": 2052.12
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "Hi, Stacey. Yeah, we do think that WFE, that we're outperforming WFE in 26, and we expect that in 27 also, and that's on the strength of, you know, our top positions in leading logic, DRAM, and advanced packaging, and the strong mix to those being the fast-growing markets. So, I think, you know, greater than 40% for our business, and whatever our business is, slightly less than that for WFE for 26.",
+   "startSeconds": 2053.52,
+   "endSeconds": 2081.6
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Stacy Rasgon",
+   "speakerRole": "Analyst \u2014 Bernstein Research",
+   "text": "Got it. Thanks. For my follow-up, you know, you had some competitors calling out near-term supply constraints that actually impacted their outlook in the next quarter. Are you actually seeing any of \u2013 it sounded like the same kind of stuff that you guys would be buying anyways. Are you seeing any of that? Is that actually \u2013 I mean, as strong as the outlook is, is it impaired in any way by supply constraints, and would it be higher if you weren't seeing anything or if you're seeing anything at all?",
+   "startSeconds": 2084.07,
+   "endSeconds": 2109.49
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "Yeah, Stacy, good question. As I've highlighted, there's a few pinch points from a supply perspective. Our Q1 number would be slightly higher if everything were perfectly available. It's not a major impact, but we are working closely with all the suppliers. You saw three sequential quarters of more than double-digit growth as we went through the year, and supply chain is just reacting greatly, and we're working hard to increase the output, and we expect to increase the output every quarter this year.",
+   "startSeconds": 2109.94,
+   "endSeconds": 2139.88
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Gary E. Dickerson",
+   "speakerRole": "CEO",
+   "text": "Yeah, Tacey, I would add, at least for me, as I'm engaging with all of our customers, they want us to ship as fast as we can. I mean, just demand is very, very strong. Compute demand is very strong. And as Bryce said, I think our teams have done a really great job in ramping, but we have more work to do in 27, but we are in a very strong position to outperform going forward.",
+   "startSeconds": 2141.74,
+   "endSeconds": 2167.7
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Stacy Rasgon",
+   "speakerRole": "Analyst \u2014 Bernstein Research",
+   "text": "Got it. Thank you, guys. Appreciate it.",
+   "startSeconds": 2169.34,
+   "endSeconds": 2171.28
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you, and our next question comes to the line of Ates Malik from Citi. Your question, please.",
+   "startSeconds": 2172.42,
+   "endSeconds": 2177.58
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Ates Malik",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Hi. Thank you for taking my questions. I have a question on the DRAM roadmap. One of the memory makers is going to pursue 3D DRAM versus 4F2, and I know you guys have done a good job in the master classes covering the technology. If you can just remind us about Applied Materials' product positioning and opportunity on one versus another.",
+   "startSeconds": 2179.42,
+   "endSeconds": 2197.9
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Gary E. Dickerson",
+   "speakerRole": "CEO",
+   "text": "Yeah, thanks for the question. One thing I would do is point to the investor breakfast, and there was a slide in there where we show the Foundry Logic technology nodes and DRAM technology nodes, and what you see there in DRAM is as you go to... New versions of 6F squared. We're gaining share. And then as you go to 4F squared and 3D DRAM, our Our servable market is increasing and our share is increasing multiple points. So from an applied materials standpoint, DRAM is a very strong segment for us. We're much larger than our nearest process equipment competitors. We're in very deep co-innovation relationships with every one of these different companies. So for Applied, we're in a good position. Certainly a 6F squared adoption continues and you have new transistors for higher speed. We have bandwidth on those chips, and then as you go to 4F squared and 3D DRAM, we showed in that breakfast that our SAM share is increasing for 4F squared and 3D DRAM. We also show the SAM per 100,000 wafer starts increasing significantly as you go from 6F squared to 4F squared and then 3D DRAM. So, again, from Applied's standpoint, we are deeply engaged with every one of these companies, and we have the most enabling technologies for these major inflections. So, again, this is an area where we have very, very deep co-innovation relationships.",
+   "startSeconds": 2199.73,
+   "endSeconds": 2297.31
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Ates Malik",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Thank you, Gary. And Bryce, for the AGS part, you mentioned growing 20% annually and service revenue per tool also growing 20%. So how should we think about AGS growth for next year?",
+   "startSeconds": 2299.12,
+   "endSeconds": 2310.14
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "Hi, Atif. Yeah, we've highlighted mid-teens, so I think 15% for the horizon. The way I would think about that is the installed base grows 5% to 10% each year, and the revenue per tool grows 5% to 10% each year, so giving you a total of approximately 15%. This year we grew faster. On the, you know, benefiting from the increase in utilization across the whole ecosystem. So, we're close to 100%. So, you don't get that unique benefit, again, in the forward years. But those are the two building blocks, and we expect to continue to build new products that, you know, help the customers ramp and get the highest yields. Thanks.",
+   "startSeconds": 2311.63,
+   "endSeconds": 2353.78
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. And our next question comes from the line of Krish Sankar from TD Cowan. Your question, please.",
+   "startSeconds": 2355.52,
+   "endSeconds": 2361.42
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Krish Sankar",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Yeah, thanks for taking my question. Bryce, I just want to follow up on the component, the supply question. You know, it seems like you're not adding inventory as much, and days of inventories is also down 10 days. I'm wondering why wouldn't you be more aggressive in adding inventory, and along the same path, you kind of gave some color on AGS in April. Any idea to think about semi-systems in April quarter, and then a quick follow-up.",
+   "startSeconds": 2362.9,
+   "endSeconds": 2385.78
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "Yeah, thanks, Chris. Nice to hear from you. So we added just over $300 million of inventory in the quarter, $6.9 billion of inventory. And I think it's fair. I would like to have even more inventory. So we're working on that with the suppliers. And, you know, I'll just highlight again, we had three quarters of double digit increases in output. So we're definitely, you know, pushing the system and we'll continue working on that as we go through the year. And it's a good point. We would like to have more inventory.",
+   "startSeconds": 2387.04,
+   "endSeconds": 2418.6
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Krish Sankar",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Any color on April Codis, any systems?",
+   "startSeconds": 2420.83,
+   "endSeconds": 2423.05
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "Yeah, nothing specific at this point. Yeah, what we said was we expect to increase output every quarter this year as we work with the supply chain.",
+   "startSeconds": 2427.56,
+   "endSeconds": 2436.26
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Krish Sankar",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Gotcha. And also a quick follow-up. Gary, you know, this year it seems like when you started the year to ending the year, DRAM WC actually grew pretty substantially. A lot of it was conversion-driven. How do you think about it in 2017? Do you think conversions slow down and greenfield picks up, or do you think conversions continue for next year?",
+   "startSeconds": 2438.04,
+   "endSeconds": 2456.34
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Gary E. Dickerson",
+   "speakerRole": "CEO",
+   "text": "I think our customers are doing everything they can to increase output, everything they can do on upgrades, and certainly much more aggressive investments in Greenfield. So I would say both. One thing that I've seen more so than any point in my career is the focus on yield and output innovation. We talked about this in the Investor Breakfast. Just every... The customer that I'm talking to, they want more good chips per wafer, and they want more wafers out. So I would say that, and again, I traveled quite a bit over the last couple of months with all of our leading customers. This is creating tremendous pull for our AGS business. We talked about having over 37,000 chambers connected to these AI-enabled AIX servers, and Tim Dean in the Investor Breakfast talked about what we're doing in advanced matching, in predictive models for preventative maintenance, a number of innovations that we're driving in our service business. That I really think is going to accelerate our service growth, and certainly that's incredibly valuable for a customer. So I see, again, more pull there in yield innovation and output innovation than I've ever seen in my career.",
+   "startSeconds": 2458.42,
+   "endSeconds": 2538.45
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Krish Sankar",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Very helpful, Gary. Thanks a lot.",
+   "startSeconds": 2540.37,
+   "endSeconds": 2541.97
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. And our next question comes from the line of Harlan Sur from J.P. Morgan. Your question, please.",
+   "startSeconds": 2543.79,
+   "endSeconds": 2550.05
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Harlan Sur",
+   "speakerRole": "Analyst \u2014 JPMorgan",
+   "text": "Yeah, good afternoon. Thanks for taking my question. On your process control segment, the team is anticipating 50% plus growth this calendar year. That's... Faster than your overall system segment growth, combination of strength in your e-beam and optical portfolio. Next year, you have the launch of your advanced packaging inspection platform, but next year is also biased towards aggressive technology migration and, therefore, strong focus on yield and cost. Given this sort of backdrop, does the apply team anticipate PDC outgrowing your overall semi-systems business next year as well?",
+   "startSeconds": 2551.02,
+   "endSeconds": 2585.62
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Gary E. Dickerson",
+   "speakerRole": "CEO",
+   "text": "Thanks, Harlan. As you said, this year, we're growing over 50% in both our E-beam and our optical businesses, and of course, for the business overall. There's really tremendous pull. Our E-beam is leading. We're two times bigger than our nearest competitor, and that's increasingly important as our customers are driving these big architecture inflections. E-beam, you can't fix what you can't see. We can look into structures and uniquely improve yield, and that has also tremendous synergies. I think Keith in the investor breakfast did a great job showing the synergies between this leadership that we have with our E-beam imaging and then how we're accelerating our process equipment innovations to enable device architecture inflections for our customers. So I would say, again, that synergy is stronger than it's ever been. The pull from our customers are very strong, and we have very strong product pipelines. So in E-Beam, we'll bring to market some really important new innovations that are critical for our customers to accelerate their roadmaps. And in optical, you mentioned advanced packaging. We have a number of big innovations in our optical business that I feel very optimistic about. So I would say that PDC will see very strong growth again in 27. And I think overall applied, we'll also see strong growth in 27.",
+   "startSeconds": 2587.18,
+   "endSeconds": 2683.71
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Harlan Sur",
+   "speakerRole": "Analyst \u2014 JPMorgan",
+   "text": "Thanks for that, Gary. And then for Bryce, AGS, another quarter of strong growth, second consecutive quarter, 30% plus operating margins. Incremental operating margin sort of in this high 30s, low 40% range. That's for the third consecutive quarter. Is this how we should think about the operating margin trajectory on future revenue growth? And maybe a little bit longer term, within your calendar 30, total corporate operating margin target of 40%. What's your assumption for AGS operating margins within that?",
+   "startSeconds": 2685.08,
+   "endSeconds": 2715.97
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "Yeah, thanks, Harlan. We do expect to continue to, you know, advance operating margins and gross margins in AGS. And what you see is with new products being launched, those products have a lot of value for customers in terms of yield and output management, and that's helping with our margin growth. So definitely a contributor to the overall targets for the company.",
+   "startSeconds": 2717.78,
+   "endSeconds": 2742.26
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thanks, Bryce. Thank you, and our next question comes from the line of Jim Schneider from Goldman Sachs. Your question, please.",
+   "startSeconds": 2744.4,
+   "endSeconds": 2753.06
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Jim Schneider",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Good afternoon. Thanks for taking my question. I was wondering if you could maybe comment on the pace of gross margin expansion you expect over, say, the next four or six quarters. Obviously, you're getting some good uplift in Q1. Maybe talk about what's driving that aside for mix and maybe talk about how much operational improvement or pricing improvement you can see over the course of the next year.",
+   "startSeconds": 2754.64,
+   "endSeconds": 2776.94
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "Hi, Jim. Thanks for the question. What we're seeing, we have some ramp costs that are being overcome by the output increases that we're having and also price increases for our tools as we launch new tools that are more and more valuable for customers. So really, the dynamics that we see is a faster-growing semi-market helps with gross margins, and then the pricing helps with gross margins. In the Q4 just printed and in our Q1 outlook, we've got some ramp costs as we're adding employees and training employees for the higher level of ramp. That's the other side of the equation for us. But in general, we expect to continue to advance gross margin as we go through the year. And I think you can sort of judge the pace by what you see in Q4 and Q1.",
+   "startSeconds": 2778.45,
+   "endSeconds": 2831.2
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Gary E. Dickerson",
+   "speakerRole": "CEO",
+   "text": "Yeah, Jim, maybe let me add that I think the setup for us is very positive. We are leading in the fastest growing parts of the market, the leading foundry, Logic, DRAM, and advanced packaging. And as we talked about in the investor breakfast, we are enabling these major architecture innovations for our customers. We're bringing... High value products to market. And that gives us a tailwind in terms of our semi systems gross margin. So I would expect that, you know, we'll continue to drive that forward. And as I talked about earlier on the call, this value for the yield and output innovation in our services also is incredibly valuable. So we're very well positioned there. I would expect 27. You're going to see Significant progress in margins, and then also going forward, as these new devices ramp, our positions there are very strong. The value we're creating is very strong, and it puts us in a good position to share value with customers as those new technologies ramp.",
+   "startSeconds": 2831.89,
+   "endSeconds": 2897.94
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Jim Schneider",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "That's helpful. Thanks. And then as we look into fiscal 27, can you maybe comment on sort of what you expect from China? I'm assuming you're expecting the growth to be better than it was in 26, but maybe not as good as the overall market. And maybe just comment on China's impact on gross margins too. Thank you.",
+   "startSeconds": 2899.82,
+   "endSeconds": 2917.82
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "Yeah, hi, Jim. You've got the right dynamic with the fast growth in leading-edge DRAM advanced packaging that we're seeing. We do expect to see growth in China, but it won't be as fast as those markets that are, you know, being pulled by AI. So, you know, our share that's related to China or our shipments to China will probably be less than 25% of the business as we look into 27.",
+   "startSeconds": 2918.95,
+   "endSeconds": 2942.79
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Thank you, and our next question comes from the line of Chris Caso from Wolf Research. Your question, please.",
+   "startSeconds": 2944.77,
+   "endSeconds": 2953.65
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Chris Caso",
+   "speakerRole": "Analyst \u2014 Wolfe Research",
+   "text": "Yes, thanks. Good afternoon. The first question is with regard to some of the clean room space constraints that you discussed in your remarks. And, you know, it sounds like that's one of the main constraints on shipments as you go into next year. You spoke about having eight quarters of visibility. What are you seeing into 28? Obviously, not providing guidance at this point, but if you could talk about what you're seeing in terms of your customers' cleanroom availability as you go into 28, do we get to a point where we can see accelerated WFE growth based on cleanroom availability? Do we still stay tight as an industry in 28 where clean room still becomes a constraint even beyond 27?",
+   "startSeconds": 2955.61,
+   "endSeconds": 3005.39
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "Hi, Chris. I think the best way to picture this is it's an expanding, you know, expanding envelope each year. So, you know, we've talked about how each quarter companies have added projects. A lot of those projects, for example, this quarter, more than 10 projects added. A large number of them are in 29 and 30 in terms of when those factories open up. And so as customers continue to add to the roadmap, it expands every year, but especially in the out years. So I would think of it as an expanding equation where you should expect the WFE market to continue to grow as more and more clean room is added each year. And that matches our expectation. You know, we highlighted at that same investor breakfast. That the growth rate for WFE that we experienced the last 10 years, we expect it to be larger as we look forward, and it's really this AI demand that's incremental to what we've seen in the past.",
+   "startSeconds": 3007.22,
+   "endSeconds": 3065.42
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Chris Caso",
+   "speakerRole": "Analyst \u2014 Wolfe Research",
+   "text": "Thanks. As a follow-up question, something else you folks talked about at the Investor Breakfast on hybrid bonding. And could you give us an update on that and kind of outlook and timing, given what you're seeing in the industry? And, you know, particularly as AI demand is increasingly driven by inference, what does that have \u2013 what impact does that have on hybrid bonding adoption?",
+   "startSeconds": 3069.54,
+   "endSeconds": 3096.78
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "Yeah, I'll start. And I think today, we see that in leading logic for some of the 3D packaging solutions. And then we know all the memory customers are evaluating it for HBM, and that's in process, you'll have to talk to them about actual insertion and adoption points. But we think it's a very important technology, we think it's critical to the, you know, 3D and advanced packaging market. And, you know, obviously, we're making investments there.",
+   "startSeconds": 3098.42,
+   "endSeconds": 3128.22
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Gary E. Dickerson",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think relative to power and performance, hybrid bonding is very important for IO density and shortening the wiring length. So when I'm engaging with all of our customers, this is a prime topic. So we're seeing adoption and high volume manufacturing in logic. But again, this is a very important technology for power and performance going forward. And we talked about this in the Investor Breakfast. We serve about 80% of the steps for hybrid bonding, and we're in a very strong position in that market. We're certainly a very strong position in high bandwidth memory stacking. We have a very, very high share, and all of that's contributing to our very strong growth in packaging in 26, and for sure, hybrid bonding will be adopted. Further in both logic and memory, and again, Applied is in a really good position with our partnership with Besi in hybrid bonding, but also in all of those adjacent steps, Applied has very strong positions, and that will enable us to drive significant packaging growth going forward. Thank you.",
+   "startSeconds": 3128.72,
+   "endSeconds": 3207.65
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. And our next question comes from the line, Ocho Quattroki from Wells Fargo. Your question, please.",
+   "startSeconds": 3209.23,
+   "endSeconds": 3215.87
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Stacy Rasgon",
+   "speakerRole": "Analyst \u2014 Bernstein Research",
+   "text": "Yeah, thanks for taking the questions. Just given it sounds like you think that non-China ICAP strengthens next year and maybe even China grows as well, why should we not think about your outperformance at WFD maybe accelerating in 2027 relative to 26?",
+   "startSeconds": 3217.01,
+   "endSeconds": 3231.35
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "We do expect to see, you know, rest of world investments. I think when you look at the customers worldwide, that digestion that we talked about the last few years with all the incremental investment in China looks like it's completing its cycle. So some of the rest of world customers are looking at capacity increases and an increased level of investment. And then in China, you know, we expect to see that also. And I'll just say focusing in on China. For the customers that we can serve, our addressable market in China, we think we're gaining share in 2026, and we think that's on the strength of, you know, mostly 28 nanometer type investments. So we feel good about execution in China, and, you know, we'll continue to serve that market as we go forward.",
+   "startSeconds": 3234.12,
+   "endSeconds": 3279.81
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Stacy Rasgon",
+   "speakerRole": "Analyst \u2014 Bernstein Research",
+   "text": "Thanks. And maybe as a follow-up, you know, you increased the advanced packaging growth rate again. Maybe could you help us understand just, you know, what's from HVM versus Foundry Logic, and then also how do we think about that into 27?",
+   "startSeconds": 3282.17,
+   "endSeconds": 3296.53
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "Yeah, so we've increased each quarter, and that really is like the rest of the equation where we saw additional projects and additional capacity being requested as we went through the year. From the advanced packaging market, a large portion of that in 2026 is HBM-related packaging, and that sees tremendous growth in 2026.",
+   "startSeconds": 3299.2,
+   "endSeconds": 3323.96
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Gary E. Dickerson",
+   "speakerRole": "CEO",
+   "text": "Yeah, I'd say 2027. Also, HBM remains very strong. And going forward, what our customers are focused on are new packaging architectures. They want to make the body sizes as large as they can. And Applied has invested to create the leading portfolio for those inflections. And so, again, as I'm engaging with all of these customers on a constant basis, this is an incredibly important focus for all of them because multi-chip connectivity for AI compute performance is really important. So, again, that portfolio that we've created over the last several years and that we've added to with some big innovations, also the acquisition of Next, that gives us a tailwind into 27 and going forward.",
+   "startSeconds": 3325.1,
+   "endSeconds": 3370.64
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Mike Sullivan",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thanks, and Operator, we have time for one more question, please.",
+   "startSeconds": 3372.48,
+   "endSeconds": 3374.52
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Certainly, and our final question for today then comes from the line of Melissa Weathers from Deutsche Bank. Your question, please.",
+   "startSeconds": 3375.54,
+   "endSeconds": 3381.6
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Melissa Weathers",
+   "speakerRole": "Analyst \u2014 Deutsche Bank",
+   "text": "Hey, thank you for squeezing me in. I'm sorry if I missed this, but as we think about the growth in 2027 and the shape of how that year is going to shape up, any way that we should be thinking about, like, first half versus second half? I don't know if there's some big clean room dynamics that we should be making sure we have in our models or capacity coming online. Just any caller on first half versus second half dynamics next year?",
+   "startSeconds": 3382.36,
+   "endSeconds": 3405.92
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "Hi, Melissa. It's Bryce. Nice to hear your voice. We expect to increase output every quarter as we go through the year, so I think that gives you a perspective on the shape. I don't think there's much from a clean room dynamics that's not known at this point.",
+   "startSeconds": 3406.9,
+   "endSeconds": 3421.52
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Melissa Weathers",
+   "speakerRole": "Analyst \u2014 Deutsche Bank",
+   "text": "Got it. And then on the other business, I know it's tiny, but I think if I remember from last quarter, you guys talked about some resegmenting some of the panel business out of that. So just high level on that other business, can you remind us what the trajectory is? And I think also there might be a gross margin headwind there. So just any modeling color on the other business would be helpful.",
+   "startSeconds": 3423.7,
+   "endSeconds": 3446.46
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "Sure. On Other, which is, you know, the collection of our non-reportable operating segments in the company, the largest one is Display. Display had a strong quarter in Q4 26, over $500 million. We said that we would tell you if it changed in terms of its performance. So that business, you know, think of the gross margins in the 40% range and the operating margins in the 20s. And what we've said is for the foreseeable future, please model that business as approximately $400 million per quarter from a revenue perspective. So that's where we are right now. So put in $400 million for Q1 and then for future quarters, and we'll let you know when it changes. And then that other segment will be approximately break-even as we move through the quarters. The profits from the display business are spent in our other adjacencies, the businesses that Gary highlighted at our investor breakfast that we're investing in as adjacencies to grow.",
+   "startSeconds": 3447.15,
+   "endSeconds": 3510.8
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Melissa Weathers",
+   "speakerRole": "Analyst \u2014 Deutsche Bank",
+   "text": "Perfect. Thanks, Bryce.",
+   "startSeconds": 3512.96,
+   "endSeconds": 3513.88
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Mike Sullivan",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you. Yeah, thanks, Melissa, for your question. And Bryce, would you like to give us your closing thoughts for today? Sure, Mike.",
+   "startSeconds": 3514.52,
+   "endSeconds": 3520.92
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Brice C. Hill",
+   "speakerRole": "CFO",
+   "text": "I'm pleased that the investments we've made are driving strong financial results, including record quarterly revenue growth and continued gross margin expansion. We look forward to seeing many of you here in Santa Clara this quarter and at conferences, including RBC in New York, UBS in Scottsdale, Wells Fargo in Dana Point, and Barclays in San Francisco. Mike, let's go ahead and close the call.",
+   "startSeconds": 3521.12,
+   "endSeconds": 3543.21
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Mike Sullivan",
+   "speakerRole": "Head of Investor Relations",
+   "text": "All right, great. Thanks, Bryce. And I'd like to let you know that a replay of today's call is going to be available on the IR page of our website by 5 o'clock Pacific time today. And we'd really like to thank you for your continued interest in applied materials.",
+   "startSeconds": 3544.19,
+   "endSeconds": 3555.53
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you, ladies and gentlemen, for your participation in today's conference. This does conclude the program. You may now disconnect.",
+   "startSeconds": 3557.64,
+   "endSeconds": 3563.84
+  }
+ ],
+ "corrections": []
+}

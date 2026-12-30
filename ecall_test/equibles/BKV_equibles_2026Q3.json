@@ -1,0 +1,25 @@
+{
+ "eventId": "8aee70ce-3349-436d-9088-8aca01a703b0",
+ "ticker": "BKV",
+ "eventTitle": "BKV Corp. Third Quarter 2026 Earnings Call",
+ "callDate": "2026-11-05T15:00:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 1,
+ "totalTurnCount": 1,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "Anyone can be a realist, but realism requires acknowledging that the world is changing. Ignore change, and you put yourself at risk, as a person and as a company. We all need energy, but where do we get it? How do we minimize the negative impact? How do we transition? How much? How fast? How? It's dawning on the industry that yesterday's approach isn't working so well. Carbon offsets are a step in the right direction, but it makes it easy to rely on the status quo. In my humble opinion, Targeting net-zero carbon emissions by 2050? It's not a goal. That's procrastination. BKV's goal is to be net-zero, scope 1, 2, and 3 emissions from our upstream operations by the early 2030s. We're well on our way, doing things like creating the pad of the future, where modern technologies streamline and refine operations, permanently eliminating emissions from the well site. We're investing millions into our carbon capture, utilization, and sequestration business. Barnet Zero, BKV's first commercial project in this space. Came online in November of 2023. There's a lot of energy wasted trying to manage the appearance of sustainability. I don't believe in wasting energy. I believe in solving problems, to ask the hard questions, to try, fail, learn, and try again. To do real things, to create real results. We're proving we can profit with sustainability as a company and as a planet. If our efforts can inspire other companies to move faster, then we all win. We're not going to let the status quo stand in our way. Did I mention I'm a realist?",
+   "startSeconds": 0.69,
+   "endSeconds": 143.81
+  }
+ ],
+ "corrections": []
+}

@@ -1,0 +1,249 @@
+{
+ "eventId": "b6d83d23-313f-408f-8921-7b1ab6e7c84b",
+ "ticker": "ACMR",
+ "eventTitle": "ACM Research Third Quarter 2026 Earnings Conference Call",
+ "callDate": "2026-11-05T13:00:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 29,
+ "totalTurnCount": 29,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Good day, ladies and gentlemen. Thank you for standing by, and welcome to the ACM Research Third Quarter 2026 Earnings Conference Call. Currently, all participants are in a listen-only mode. Later, we will conduct a question-and-answer session, and instructions will follow at that time. As a reminder, we are recording today's call. If you have any objections, you may disconnect at this time. I would now like to hand the conference over to your speaker today, Stephen Please go ahead.",
+   "startSeconds": 0.27,
+   "endSeconds": 28.69
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Stephen Pileo",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Good day, everyone. Thank you for joining us to discuss third quarter 2026 results, which we released before the U.S. market opened today. The release is available on our website as well as from Newswire Services. There's also a supplemental slide deck posted to the investor section of our website that we will reference during our prepared remarks. On the call with me today, our CEO, David Wang, our CFO, Mark McKechnie, and Lisa Fang, our CFO of our operating subsidiary, ACM Shanghai. Before we continue, please turn to slide two. Let me remind you that the remarks made during this call may include predictions, estimates, and other information that might be considered forward-looking. These forward-looking statements represent ACM's current judgment for the future. However, they are subject to risks and uncertainties that could cause actual results to differ materially. Those risks are described under risk factors and elsewhere in ACM's filings with the Securities and Exchange Commission. Please do not place undue reliance on these forward-looking statements, which reflect ACM's opinions only as of the date of this call. ACM is not obliged to update you on any revisions to these forward-looking statements. Certain financial results that we provide on this call will be on a non-GAAP basis, which excludes stock-based compensation. And unrealized gains and losses on short-term investments and beginning in. I'm sorry, and beginning in the second quarter of 2026, its impact to net income attributable to non-controlling interests. For our GAAP results and reconciliations between GAAP and non-GAAP amounts, you should refer to our earnings release, which is posted on the IR section of our website, and to slide 13. Also, unless otherwise noted, the following figures refer to third quarter 2026, and comparisons are to the third quarter 2025. I will now turn the call over to David Wein. David?",
+   "startSeconds": 29.49,
+   "endSeconds": 132.95
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "David Wang",
+   "speakerRole": "CEO",
+   "text": "Thanks, Stephen. Hello, everyone, and welcome to ACM's third quarter, 2026 earnings conference call. We delivered strong results for the September quarter, with revenue up 37% and shipment up 31%. We attribute the growth to, one, market share gain and product cycle, and two, good execution by our production and supply chain team. Growth was led by our ECP Advanced Packaging Categories. I'm especially pleased with the return to our growth for our cleaning categories. One, we are gaining market share with more cleaning steps and technology improvements. Two, our Linga Mini Line has helping our engineers to duplicate our customer production environment and deliver technology improvements to the market much faster. And three, broader adoption of our single-wafer SPM solution across multiple customers. We are making good progress with our proprietary panel-level horizontal electroplating technology. In October, we announced the shipment to our customers in Asia of a 310 by 310 millimeter panel-level horizontal plating tool. We believe this is the world's first shipment of its kind and it truly marks significant milestones in our commercialization efforts. This follows earlier shipment of a larger 515 by 510 millimeter system to a mainland China customer. I will provide more detail on this later. I will now provide an update on our backlog. As reported by ACM Shanghai about a month ago, total backlog as of September 29, 2026 was $2.5 billion, an 88% year-over-year increase. The backlog includes orders across all product categories, with a heavier emphasis on our new products. Year-to-date orders through September 30 were up 147 percent. Thanks to good execution by our sales, production, and the operation team, we continue to expect shipment to grow faster than revenue for 2026. We remain confident in our growth profile. For 2026, we see a healthy backdrop for China WFE as our customers continue to scale their production capacity. We expect an extra boost. For our business, from several product cycles, including SPM and Furnace, market share gains, together with strong execution, enable us to outgrow the China WFG market. We are optimistic that our newer platform will provide another source for growing as we expect the track PCVD and panel-level horizontal plating to proceed from evaluation phase into commercialization phase beginning next year. Now, on to our third quarter results, please send to slide three. Revenue was $368 million, upper 37%. Shipments were $343 million, upper 31%. Growth margin was 41.6%, and operating margin was 18%. And we ended the quarter with a gross cash of $1.3 billion. And the net cash, $0.9 billion. Now I'll provide a detail on product. Please turn to slide four. Revenue from single wafer cleaning, Tahoe, and the semi-critical cleaning tool was $211 million, up for 16%, and represents 27% of revenue. ACM has developed one of the industry brothers' cleaning product portfolios. Spanning a full range of our critical cleaning and wet process steps. Our product, including Saftibo, Maxonic, Tahoe, backside cleaning, solvent cleaning, bevel cleaning, scrubber, wet etcher, and our proprietary sulfuric oxide mixing of SPM technology. Semiconductor devices are becoming more complex with additional process steps and more demanding cleaning requirements. We believe our broader portfolio of differentiated technology positions ACM to capture those growing opportunities. We are fully committed to our long-term target for 60% market share in China's cleaning equipment market. Our SPM product line is a key part of the target. As a reminder, We estimate that SPM tool represents about one-third of the tool of total cleaning equipment market, and our product cycle is just now beginning to contribute. We recently introduced an enhanced version of our 170-degree C single-wafer hot SPM system incorporating sulfuric acid recycling. The system achieves a 70 percent sulfuric acid recycle rate with a reasonable particle performance. This innovation is expected to reduce sulfuric acid consumption by approximately 400 tons per tool annually, delivering meaningful environment and operating cost benefits. In October at the China International Industry Fair, ACM Shanghai was presented with the China International Industry Fair Innovation Achievement Award for its single wafer high-temperature SPM cleaning system. This is yet another award from a prestigious organization which further highlights the innovation and technology capability of our SPM platform. I'm pleased to repeat today that we are on track to ship more than 20 single wafer SPM tools across multiple customers for the full year of 2026. Beyond SPM, we continue to expand the capability and application of other differentiated cleaning technologies. Our ultra-sea TAHO now supporting additional wet etcher and modern wafer reclaim applications. Providing customers with a greater process of flexibility and expanding the range of address of applications, especially in the reduction for fine particles less than 19 nanometers. We are also getting more traction with our supercritical CO2 cleaning technology. Our differential technology with a much smaller CO2 chamber reduces CO2 usage by 30% as compared with other market solutions. At the same time, we deliver better drive-in performance. This is a strong combination, and we are confident we can take a share with this product online, and expanding application from DRAM to 3DNet and logic application. Revenue from ECB, furnace, and other technology grow 83% and represent 30% of total revenue. Roll in. Growth was driven primarily by strong momentum in both front-end wafer level and back-end advanced packaging electroplating applications, with the furnace contribute to a relatively small portion. We see increased demand for electroplating for both logic and memory applications as semiconductor manufacturing and packaging become more complex. Our proprietary panel-level horizontal plating technology is a game-changer for the industry. We began development for panel-level plating for more than five years ago, and the market is now coming to us. Our patterned horizontal design enables highly uniform plating across panels, including We increase the larger dimension substrate format, our 310 by 310 millimeter. The system supports copper, nickel, tin, silver, gold plating process, incorporates high-speed plating paddle technology, and supports tall copper peeler exceeding 300 microns with good within-die uniformity. We have engaged with multiple customers across different region and panel size configurations. We also offer a comprehensive set of wet processing tools for panel-level packaging, including Ultra-C Vacuum-P Flux Cleaning and Ultra-C Bevel-P Panel Bevel Etcher and Cleaning Tool. We are confident that ACM differential-aider technology positions us to enable next-generation solutions. I was driven by the increasingly complex 2.5D and 3D packaging roadmap for the global AI. Turning to our furnace business, we continue to make progress in expanding customer adoption. We are advancing our capability across key applications, including silicon nitrile LP-CVD, polysilicon LP-CVD, oxidation, thermal ALD, and plasma-enhanced ALD, addressing opportunity across both memory and logic applications. We also supply high-temperature 1,150 degrees C and ultra-high-temperature 1,250 C annealing furnace. It specially addressed the IGBT application. As this system completes customer acceptance and the transition into production, we expect the foreigners to make a more meaningful contribution to our revenue in 2027. Revenue from advanced packaging, which excludes ECP but includes service and spare parts, was up 71%. And we present them. 13% of the revenue mix, this including coater, developer, etcher, stripper, scrubber, and vacuum cleaning tools, supporting a broader range of advanced packaging applications. We are particularly pleased with our global progress here with active deployment in Singapore and North America across a range of those tools. We believe our broad product portfolio and expanding global customer relationships provision us well to capture additional opportunity as we continue to grow this business. Turning to our track and PE-CVD platform, we have made progress with customer evaluation and initial deployment of our next generation system. For TRAC, our focus remains on delivering industrial-leading throughput and the competitive process performance, addressing opportunity in KIF diastography, a crossing standalone system and configuration integrated with the diastography scanners. For PECVD, we believe our differentiator chamber architecture Electrostatic charge design and RF power source technology provide important advantages in throughput and process performance. We are working closely with a key customer to demonstrate the performance and the capability of both platforms. Looking ahead, we expect additional shipment in 2027 with a revenue contribution and expected. As customer qualification and production adoption progress through 2027 and into 2028. Next, I will provide an update on global manufacturing and operation infrastructure. First, Ling Dong, please turn to slide 8. Our first Lingang building continues to operate in a volume production, and we are currently ramping up our second building. Together, the two buildings can support up to $3 billion in annual output, providing a significant capacity to scale our business over time. I'm pleased to report that we expect shipment in the fourth quarter of 2026 to increase from further quarter levels. And we also plan for good growth in Siemens for 2027 and beyond. Next, our Oregon facility, present to slide 9. We are preparing for the official opening of our Oregon operation very soon. This is an important milestone to support customers outside mainland China. The facility including Class 100 cleaning room to product demonstration and customer evaluation. Along with the clean room, storage, preassembly, manufacturing, and technical support capability, we believe U.S.-based demo lab and production facility will support our efforts to scale our global business. In addition, we continue to strengthen our operation across Asia. In Korea, we are expanding the capability of ACM Hanguk, including manufacturing, engineering, and technical supporting resource to serve our growing international customer base. And in Singapore, we are adding local resource to support customer installation, service, and ongoing technical engagement. Our global business continues to gain momentum. As we discussed last quarter, we expect to have more than 20 tools in store at a customer site outside mainland China by year-end 2026. We present approximately 10 customers across five countries. We are particularly encouraged by our progress in North America, Singapore, and other parts of Asia. We're our global sales as a service team, expanding customer relationships, and supporting deployment across a growing range of products and applications. This engagement is helping us establish a stronger foundation for future business as customers gain experience with our technology and evaluate the opportunity for broader adoption. The progress we're making demonstrates the competitiveness of our technology and the position ACM for meaningful long-term growth outside mainland China. Now I'll provide an outlook for the full year, 2026. Please turn to slide 10. As a result, good execution by ourselves. An operation team, significant backlog, and several major product cycles, we are raising our outlook as follows. We now expect the 2026 revenue to be $1.24 billion to $1.28 billion, upper 38% to 42% year-over-year. This compares to our previous range of $1.125 billion to $1.175 billion. We continue to expect full-year shipment growth to outpace revenue growth. We believe our expanding differentiated product portfolio, global infrastructure, and global for customer relationships. Provision ACM to capture new market opportunity and advance toward our long-term revenue target of $4 billion. With that, let me turn the call over to Mark to review our financial results in more detail.",
+   "startSeconds": 133.84,
+   "endSeconds": 1117.6
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Mark McKechnie",
+   "speakerRole": "CFO",
+   "text": "Thank you, David. Good day, everyone. Please turn to slide 11. Unless I note otherwise, I will refer to non-GAAP financial measures, which exclude stock-based compensation and unrealized gain loss on short-term investments. A reconciliation of these non-GAAP measures to comparable GAAP measures is included in our earnings release. Also, unless otherwise noted, the following figures refer to the third quarter of 2026, and comparisons are with the third quarter of 2025. We'll now provide the financial highlights. Revenue was $367.7 million, up 36.6%. Revenue for single wafer cleaning, Tahoe, and semi-critical cleaning was $210.7 million, up 16.1%, and represented 57.3% of sales. Revenue for ECP, front-end packaging, furnace, and other technologies was $109.5 million, up 82.9%, and represented 29.8% of sales. Revenue for advanced packaging, excluding ECP, services and spares, was $47.5 million, up 71.2%, and represented 12.9% of sales. Total shipments for $343.5 million, up 30.6%. 2026, we continue to expect shipment growth to outpace revenue growth. Gross margin was 41.6% versus 42.1%. Gross margin was slightly below our long-term target model. This was due in part to product mix, foreign exchange, and the inventory provision for the quarter. We maintain our 42% to 48% long-term target range, and product mix can cause fluctuations on a quarterly basis. For the fourth quarter, we expect gross margin to improve modestly from the third quarter level. Operating expenses were $86.7 million, up 12.7%. R&D was 12.8% of sales, sales and marketing was 6.7%, and G&A was 4%. For 2026, we planned for R&D in the 15% to 70% range, sales and marketing in the 7% to 8% range, and G&A in the 5% range. Operating income was $66.2 million versus $36.5 million. Operating margin was 18.0 percent as compared to 13.6 percent. Income tax expense was $1.9 million versus $2.7 million. For 2026, we expect our effective tax rate in the 10 percent range. Net income attributable to ACM research was $40.5 million versus $28.4 million. Non-GAAP net income excluded $10.7 million in stock-based compensation expense and the unrealized loss on short-term investments, together with its effect on non-controlling interest. Net income for diluted share was $0.55 versus $0.41. Now, under the balance sheet and cash flow items. Cash, cash equivalents, restricted cash, and time deposits were $1.28 billion at the end of the third quarter. Net cash, which excludes short-term and long-term debt, was $0.9 billion. Total inventory net was $851.2 million. This consisted of raw materials net at $465.5 million, work in progress net at $122.7 million, finished goods inventory net at $263.1 million. This primarily consists of first tools under evaluation at our customer sites, along with finished goods located at ACM's facilities. Cash used by operations was $70.4 million. Capital expenditures were $25.2 million. For the full year 2026, we continue to expect capital expenditures of about $175 million. That concludes our prepared remarks. Now let's open the call for any questions that you may have. Operator, please go ahead.",
+   "startSeconds": 1119.28,
+   "endSeconds": 1349.7
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "As a reminder, to ask a question, you will need to press star 1 and 1 on your telephone and wait for your name to be announced. To withdraw your question, please press star 1 and 1 again. Please stand by as we compile a Q&A roster. Our first question comes from the line of Suji Desilva of Roth Capital. Please go ahead. Your line is open.",
+   "startSeconds": 1350.72,
+   "endSeconds": 1374.51
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Suji Desilva",
+   "speakerRole": "Analyst \u2014 ROTH Capital",
+   "text": "Hi, David. Hi, Mark, Lisa. Congratulations on the progress here. Very strong. Great job. Sure. So the new products seem to be growing nicely here. What do you think the mix of those will be a year or two out versus where they are now? Because I think that will help drive some of the growth and the margin opportunity for you guys.",
+   "startSeconds": 1375.73,
+   "endSeconds": 1395.67
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Mark McKechnie",
+   "speakerRole": "CFO",
+   "text": "Oh, David, you're muted. Hey, David, I think you're muted. Yeah.",
+   "startSeconds": 1401.09,
+   "endSeconds": 1404.61
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "David Wang",
+   "speakerRole": "CEO",
+   "text": "One second. Let me go there.",
+   "startSeconds": 1405.21,
+   "endSeconds": 1406.61
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Mark McKechnie",
+   "speakerRole": "CFO",
+   "text": "There we go. We can hear you now, David.",
+   "startSeconds": 1406.69,
+   "endSeconds": 1408.07
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "David Wang",
+   "speakerRole": "CEO",
+   "text": "We can hear you now. Well, actually, you mean the new product, right? Our tracker, PCVD, right? Yes, I think the, well, again, this new product will be also where we emphasize differential technology, and when it comes out, and will be also, you know, we think, you know, will be in a good margin for our product, especially this horizontal electroplating, right? Got a good recognition from the customer. And also our track system started getting into their pre-production together with the scanner. Also, PECBD made progress, too. So as this new product joined, or including a furnace, too, right, joined to our revenue stream. And we think we're still, you know, give us a maintain and even some product increase our growth margin.",
+   "startSeconds": 1408.19,
+   "endSeconds": 1462.84
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Mark McKechnie",
+   "speakerRole": "CFO",
+   "text": "Yeah. Hey, Suji, maybe I'll answer to that. I mean, the mix of the new products next year. One thing is in the backlog, I think David mentioned that the mix was stewed a bit towards some of our newer products. I mean, we've got a lot teed up for new products next year that, you know, they'll contribute in different, you know, shipments first, then to revenue. But our SPM product cycle is just starting to kick in pretty nicely. I think Furnace... We've got a lot of tools that are under evaluation, and so that's really small, and we expect that to kick in pretty nice next year. And then, of course, you know, TRAC, PECVD, and this panel-level plating tools are really early stage. So, you know, a lot of growth potential from all those starting next year.",
+   "startSeconds": 1464.06,
+   "endSeconds": 1511.87
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Suji Desilva",
+   "speakerRole": "Analyst \u2014 ROTH Capital",
+   "text": "Yeah, that sounds great. And then on the \u2013 A same question in terms of mix and how that trends next year or two for the global customers versus the China customers, because it seems both are growing, but it seems like you're landing in more regions and geographies globally. So curious how that the global customer mix increases over the next year or two.",
+   "startSeconds": 1513.09,
+   "endSeconds": 1534.75
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "David Wang",
+   "speakerRole": "CEO",
+   "text": "Yeah, actually, we see there are more of an international customer interest into our technology, right? And this year, we have more of an advanced packaging tool, you know, installed in the Singapore region. And also, we do have other customer interest to our, you know, our technology in the U.S., in Korea, and also in Taiwan region, right? So we see that there are also customers even in Europe. So, we are, you know, this year, by the end of this year, we have 20 tools being stored in the region outside mainland China, so I should say next year, we have a much better outcome, right, for the global customer.",
+   "startSeconds": 1536.06,
+   "endSeconds": 1581.6
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Mark McKechnie",
+   "speakerRole": "CFO",
+   "text": "Yeah. Hey, Suji, the one thing I'd add, we'll, of course, give our guidance like we always do in January of next year. But for the global customers to hit 10% of our revenue, at these levels, it's $120 million plus. And so we're not really ready to talk about the mix that'll hit. I guess the challenge is our business in China with our product cycles is growing at a pretty good clip, but we expect the global customers to really grow in terms of revenue this year, of course, next year, and for many years to come as we scale that up.",
+   "startSeconds": 1583.3,
+   "endSeconds": 1623.06
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Suji Desilva",
+   "speakerRole": "Analyst \u2014 ROTH Capital",
+   "text": "Yeah, and I understand China's growing strong as well. Last quick question. Supply chain, are you guys seeing any constraints? And then, what's the timing to Lingang's second building being up and running? How long do you think that will take?",
+   "startSeconds": 1624.15,
+   "endSeconds": 1634.37
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "David Wang",
+   "speakerRole": "CEO",
+   "text": "I think the second building already finished decoration, and we start moving the people and start using that right now. So, with that, the second building being put into their... Manufacturing our space almost double, right? Of course, we're going to hire more people, train the other, you know, technicians and workers, and to really get a double of the capacity. Next one is really, you know, I want to say, this supply chain constraint, right? And probably everybody has the same problem, since this is increasing too fast. We're still doing very well and to working with our vendor supplier, but basically we give them six months and even longer, one year forecast. Then we give those primary, I want to say their supplier forecast, you know, we want them to increase the capacity. But some people, some can do, maybe some cannot meet our requirements, therefore I was looking for a second source, you know, third source, and to meet those requirements. So our team, you know, with this, working very well. And again, you know, it's a lot of challenging, and our team made a lot of progress for this supply chain management and control.",
+   "startSeconds": 1635.41,
+   "endSeconds": 1720.29
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Mark McKechnie",
+   "speakerRole": "CFO",
+   "text": "Yeah, Dave, you don't mind having said a few things. I mean, our supply chain team is really critical, right? I mean, they've helped us, you know, drive the growth over the past years. We've been through some interesting market conditions. You know, in this case, we think we're doing, you know, ACM is not going to be the one to hold up our customers, right? And so, you know, David was pretty clear. Q3 shipments were pretty strong. We expect Q4 shipments to be even higher, right? And that's, you go back and look at some of our past years, a lot of times you have kind of a flat to down Q4, but I think the execution from the team, the Lingang facility is on, comes on at exactly the right time. We used our balance sheet to grow our raw materials this quarter, so we used a little bit of cash, but I think that was the right thing to do to scale up for our production.",
+   "startSeconds": 1722.34,
+   "endSeconds": 1779.2
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Suji Desilva",
+   "speakerRole": "Analyst \u2014 ROTH Capital",
+   "text": "Understood. Thanks. I'll pass it along, guys. Congrats to you. Thanks, Suji. Thank you, Suji.",
+   "startSeconds": 1780.51,
+   "endSeconds": 1785.17
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "We'll now take our next question. Please stand by. Our next question comes from the line of Bintuo Ni of Daiwa Securities. Please go ahead. Your line is open.",
+   "startSeconds": 1786.11,
+   "endSeconds": 1795.61
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Bintuo Ni",
+   "speakerRole": "Analyst \u2014 Daiwa Securities",
+   "text": "Great. Thank you, David, Mark. Thanks for letting me out. So the first question is that we had a pretty volatile gross margin. Now it's back to 41 in the quarter. You mentioned product mix and also the inventory provisions. Can I hear more about the inventory provisions? And also, is it also happening in fourth quarter as well?",
+   "startSeconds": 1796.77,
+   "endSeconds": 1817.93
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Mark McKechnie",
+   "speakerRole": "CFO",
+   "text": "Yeah, let me hit on that, and then I'll kind of hit that one and let David talk a little bit about our strategies here. But, you know, the inventory provision, it wasn't particularly high here in the third quarter. The second half of last year, we had some challenges there, but this time it was kind of within a normal range. So, you know, we feel like we've got that managed, and so it'll be, you know, it'll be in kind of similar levels next quarter, and even, you know, quarterly for next year, the provision. The bigger impact was really, I think, on the product mix and even the foreign exchange on the quarter. David, you might want to say something about, you know, kind of, you know, how we focus on world-class products, right? Kind of the longer-term strategy for our gross margins.",
+   "startSeconds": 1819.0,
+   "endSeconds": 1867.32
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "David Wang",
+   "speakerRole": "CEO",
+   "text": "Yeah, I would say that a real gross margin, long run, and it's really where we rely on our differential product, right? And with all our cleaning, cover plate, even also the furnace, we're developing PCVD, also track. We all rely on our differential technology. So our product, and with the market even in China, you know, sell a lot, we cannot see anybody can copy artificial technology with all well patterned and also, you know, treat the secret protection. So with our product, if we're, you know, succeeding become the number one performance, I mean, succeeding in the top tier of the global player, and that product would be really have a good margin in China market. If anybody, as I said, cannot copy ACM tool, even somehow similar to come out with the top-tier guy's tool, their performance is still below us. That's our confidence. We can maintain long-term and gross margin in the market in China. Of course, those differentiated pattern protect our technology also can sell outside mainland China, and also outside mainland China pricing is also good, too. So for that long-term consideration, we have confidence we can maintain our gross margin in 42% to 48%.",
+   "startSeconds": 1868.24,
+   "endSeconds": 1953.31
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Bintuo Ni",
+   "speakerRole": "Analyst \u2014 Daiwa Securities",
+   "text": "That's great. Thank you. My second question is about orders. You had, if I hear correctly, you had 147% order growth in nine months, 26. I think your first half order growth was 100%. So third quarter was very strong. So how much is driven by volume, and how much is driven by shared gains? Thank you.",
+   "startSeconds": 1955.6,
+   "endSeconds": 1980.76
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "David Wang",
+   "speakerRole": "CEO",
+   "text": "Mark, you want to touch on that?",
+   "startSeconds": 1983.27,
+   "endSeconds": 1984.71
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Mark McKechnie",
+   "speakerRole": "CFO",
+   "text": "Yeah, yeah, let me hit on that, and I think, David, I'll help you with that. So, you know, the market in China has been pretty solid, right? And we think it's still pretty kind of early in the investment days in China. You know, we don't, you know, growing our shipments 30% and the orders at the level we're growing, we think we're growing a lot faster than the market, both in terms of orders, revenue, and shipments. And so, I don't know how to break it out between the market, you know, the China WFE market, but, you know, it's always our goal to grow faster than the China WFE market.",
+   "startSeconds": 1985.17,
+   "endSeconds": 2023.51
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "David Wang",
+   "speakerRole": "CEO",
+   "text": "Yeah, I want to see that as, you know, China market still in their, I want to say their, you know, growing stage. A lot of logical fab and also the memory fab continue and increase that capacity. Also, I want to say that demand and also all this data center and automobile and all robotics will continue driving China market growth. So, also, I want to say that probably You want to say the building space and also the space is probably about two years, a few years, compared with the outside growth, right, in terms of also technology. So we see that even peak, you know, reach. So far, people are talking about global 2008, maybe the peak, or 2029 peak. We think China peak will be behind that year or two years. So that's why we have a real strong confidence to the revenue in the long run in the next five years for China's WFG market.",
+   "startSeconds": 2025.43,
+   "endSeconds": 2095.0
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Bintuo Ni",
+   "speakerRole": "Analyst \u2014 Daiwa Securities",
+   "text": "Great. Great. Thank you very much, and congratulations on the good development they play. Thanks a lot.",
+   "startSeconds": 2097.4,
+   "endSeconds": 2103.22
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Great. Thank you, sir. As a reminder, to ask a question, you will need to press star 1 and 1 on your telephone and wait for your name to be announced. Please stand by as we compile a Q&A roster. There are no further questions. Speakers, please continue.",
+   "startSeconds": 2104.1,
+   "endSeconds": 2129.37
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Stephen Pileo",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Okay, thanks, everyone. Before we conclude, I do want to give everyone a quick reminder of our upcoming investor conferences. On November 18th, we will participate in the 15th Annual Roth Technology Conference at the Hard Rock Hotel in New York City. On November 19th, we'll participate with the Daiwa Miami Corporate Day at the Mondrian South Beach in Miami. December 2nd and 3rd, we will present at the UBS Global Technology and AI Conference in Scottsdale, Arizona. And on December 15th, we'll present at the 15th Annual New York City Summit at Maestro's in New York City. Attendance at the conference is by invitation only. For interested investors, please contact your respective sales representatives to register and schedule one-on-one meetings with the management team. This concludes our call, and you may now disconnect.",
+   "startSeconds": 2132.23,
+   "endSeconds": 2178.14
+  }
+ ],
+ "corrections": []
+}

@@ -1,0 +1,449 @@
+{
+ "eventId": "e4fd1ec0-81c7-4181-a118-12c92be0352b",
+ "ticker": "HTFL",
+ "eventTitle": "Heartflow, Inc. Third Quarter 2026 Earnings Call",
+ "callDate": "2026-11-12T21:30:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 54,
+ "totalTurnCount": 54,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Good day, and thank you for standing by. Welcome to the HeartFlow, Inc. 3rd quarter, 2026 earnings conference call. At this time, all participants are in a listen-only mode. After the speaker's presentation, there will be a question and answer session. To ask a question during the session, you will need to press star 11 on your telephone. You will then hear an automated message advising your hand is raised. To withdraw your question, please press star 11 again. Please be advised that today's conference is being recorded. I would now like to hand the conference over to your speaker today, Nick Laudico, VP of Investor Relations. Please go ahead.",
+   "startSeconds": 0.14,
+   "endSeconds": 40.42
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Nick Laudico",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Good afternoon, everyone, and welcome to the HeartFlow Third Quarter 2026 Earnings Conference Call. Joining me today are John Farquhar, HeartFlow's President and Chief Executive Officer, and Vikram Verghese, our Chief Financial Officer. Today, we will walk you through our Q3 performance, share updates on our commercial momentum and clinical programs, and provide financial guidance. A live Q&A session will follow. The earnings release accompanying today's discussion is available on our Investor Relations website at ir.heartflow.com. During this call, we will refer to certain non-GAAP financial measures. Reconciliations to the most comparable GAAP figures can be found in today's earnings release. I'd like to remind everyone that certain statements made on this call are forward-looking within the meeting of federal securities laws. These statements are based on management's current expectations and beliefs, involve risks and uncertainties, and actual results may differ materially. Please note that both this live call and a digital replay will be available shortly after the call concludes. With that, I'll now turn the call over to John Farquhar, our CEO.",
+   "startSeconds": 42.38,
+   "endSeconds": 107.73
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John C.M. Farquhar",
+   "speakerRole": "CEO",
+   "text": "Thank you for joining us. Q3 was another outstanding quarter for HeartFlow. The momentum we built in the first half accelerated into the second, and I couldn't be more pleased with the performance of the business. We continue to make excellent progress on our mission, to advance the HeartFlow AI platform as the new standard of care for detecting, diagnosing, managing, and treating coronary artery disease. For the third consecutive quarter, our year-over-year revenue growth accelerated, and we finished ahead of our expectations. A credit to our expanding category leadership, the power of our platform, and a strong CCTA market. I again want to thank the HeartFlow team for their outstanding execution and dedication to the patients we serve. Our results are a direct reflection of their work. In the third quarter, total revenue was $72.9 million, up 57% year-over-year, with U.S. revenue up 60%, our fastest U.S. growth in 11 quarters. Four factors drove the quarter. First, plaque adoption continued to accelerate. Second, FFRCT utilization remained durable across our existing Third, new account additions were strong again, and the 340 accounts we added in 2025, which was our largest cohort ever, continued to ramp as planned. And finally, the CCTA market continued to grow rapidly, driven by guidelines, reimbursement, and physician demand. At only 11% penetrated of the non-invasive testing market, CCTA has a long runway ahead. The strength of our performance through the first nine months gives us the confidence to raise our full-year outlook again. We're raising our total revenue outlook to $262 million to $264 million, up 49% to 50% year over year. We're raising our Plaque revenue outlook to $36 million to $37 million, and we now expect approximately 1,300 Plaque activated accounts by year end. Moving down the P&L, we're raising our non-GAAP gross margin guidance to approximately 82.5%, driven by a greater mix of high-margin plaque revenue, volume leverage, and ongoing AI efficiencies. The midpoint of our revenue guidance implies non-GAAP gross profit growth of nearly 60% year-over-year, outpacing our revenue growth. We remain confident in our midterm non-GAAP gross margin target of 85%. Our accelerating top-line growth, expanding gross margins, and disciplined operational investment gives us even greater confidence in achieving our mid-term profitability goals. Let me share a few highlights from the quarter, starting with commercial adoption. First, our category-leading installed base continues to expand. We had another strong quarter of new account additions, and every new account expands the base from which we drive broader platform utilization. Given the strength of our funnel, we now expect new account activations in 2026 to exceed the 340 that we added in 2025. Now turning to plaque, we delivered another outstanding quarter with continued momentum across account activations, position utilization, and payer coverage. Account activations were strong, driven by the leverage of our installed base and high demand for our market-leading plaque analysis. Physician utilization is also expanding. Physicians are moving beyond FFRCT patients and using plaque across a wider share of their CCTAs, which is exactly what we expected. Broader plaque utilization is an important, durable tailwind for the business. Payor coverage continues to increase, with plaque now covered for approximately 82% of U.S. lives. Shifting now to FFRCT, I'm pleased to share that physician demand and utilization remain strong and durable. Our 2025 cohort continues to deliver, and utilization from our 2026 cohort is strong through the first nine months of the year. FFRCT remains a powerful driver of our business. It's backed by a wealth of clinical data, most notably four randomized control trials, uniquely differentiated with lesion-specific precision, and prospectively validated against the invasive gold standard of FFR. Our clinical evidence and product differentiation give me high confidence FFRCT's strong performance will continue. Next, we also made good progress on further strengthening our platform with the continued rollout of PCI Navigator, our unique solution to enable pre-procedural CT-guided PCI planning. Navigator is the first and only PCI planning tool built on prospectively validated FFRCT and plaque, giving interventional cardiologists the anatomy, plaque, and physiology they need to plan each procedure before entering the cath lab. In late October at TCT, in conjunction with the P4 RCT readout, we announced a collaboration with Boston Scientific to advance CT-guided PCI planning. We believe this is further validation of the CT-first plus heart flow pathway and will accelerate awareness of navigators' clinical benefits with interventional cardiologists. I'm highly confident Navigator will embed HeartFlow even further into our accounts and help establish interventional cardiologists as powerful advocates for a CT plus HeartFlow pathway. Our strong performance in plaque and FFRCT also reflects the unique power of the HeartFlow AI platform. Caring for a patient with CAD requires coordination, from the referring physician to the CT reader to the interventionist. Our physicians coordinate across the care pathway, and they demand the same from their technology. Disjointed point solutions won't work at scale. Our AA platform does. It's a complete solution to detect, diagnose, manage, and treat patients. On the front of our pathway, our roadmap analysis improves reading efficiency, reduces variability, and is delivered automatically into our customer's workstation on every patient that receives a CCTA scan. Because it's available on all scans, independent of stenosis or disease level, it serves as the launch plan for our reimbursed plaque and FFRCT analyses, which in turn provide distinct, complementary insights to diagnose and manage disease. And PCI Navigator now extends our AI precision into the cath lab, helping interventional cardiologists complete the care pathway with precision. From first scan to treatment planning, the HeartFlow AI platform provides a complete solution for CAD. Alongside our strong commercial momentum, our clinical evidence base continues to grow, with important new data strengthening the case for HeartFlow as the new standard of care. Let me highlight four recent readouts. First, at AHA in November, we presented our one-year outcomes from a propensity massed analysis of our prospective DECIDE registry of more than 6,000 patients. Patients managed with heart flow plaque analysis had 34% fewer major CVD events and half the rate of heart attack at one year compared to those managed with CCTA alone. 50% of patients reached target LDL-C by 90 days compared to just 35% with CCTA alone, and these improvements were sustained through one year. The one-year findings demonstrate that heart flow plaque analysis provides clinicians with the objective outcomes data needed to optimize preventative care earlier and with greater precision, while significantly reducing major CVD events and heart attacks compared to CCTA alone. The DECIDE one-year outcomes make heart flow plaque analysis the first and the only plaque tool with prospective outcomes data, another important differentiator and tailwind for plaque adoption. Also at TCT, the P4 study, the only randomized trial of CT-guided PCI planning, was presented, with the results published simultaneously in the New England Journal of Medicine. P4 compared CT-guided PCI planning enabled by HeartFlow with the gold standard IBIS-guided planning. P4 met its primary endpoint. CT-guided PCI matched gold standard IBIS on one-year target vessel failure rate. CT guidance also cut medium procedure time by 27%, used about 12% less contrast, and more than doubled the use of advanced calcium modification tools like IVL. Put simply, P4 showed CT-guided PCI planning can improve the efficiency and precision of PCI with no compromise on outcomes. We also released our Navigate PCI Registry data, TCT, which measured in real-world U.S. settings how PCI procedures changed when PCI Navigator was provided as compared to standard planning. CT-guided planning with Navigator changed the procedural plan in approximately 70% of Importantly, anatomy, plaque, and physiology each drove changes in the plan, and Navigate is the only tool that brings all three together. Together, both of these studies give PCI Navigator an unmatched clinical evidence base. We believe these results further establish the CT-first pathway and heart flow as a platform as an emerging standard of care, while setting the stage for Navigator's broader rollout in 2027. Lastly, our FFRCT evidence base got even stronger in the third quarter. Fusion, an independent, Dutch government-funded randomized control trial, read out at ESC in August and became the fourth randomized control trial supporting the use of FFRCT. Now, turning to our future, as we've discussed previously, expanding into the high-risk asymptomatic market represents our third wave of growth. A roughly $6 billion opportunity, bringing our total U.S. TAM to approximately $11 billion. We've designed three randomized control trials to generate the evidence needed to expand the use of plaque across three high-risk asymptomatic populations. Refine CAC, our trial for patients with coronary artery calcium, a $3 billion opportunity, and Rewrite CAD, our trial for patients with prior MI or PCI, a $1 billion opportunity, are both expected to begin enrolling in the fourth quarter of 2026. Evolve Plaque, our serial plaque study with Amgen in patients with known plaque, is a $2 billion opportunity, and it's expected to begin enrolling in the first quarter of 2027. The clinical goal is simple. Identify and measure coronary disease earlier and give physicians the information they need to intervene before a cardiac event. High-risk asymptomatic patients have substantial clinical needs and account for significant health care costs. We believe positive results on the trial's primary endpoint can support expanded coverage under the existing plaque LCD. With two of the three trials about to enroll and the Amgen study expected to follow early in 2027, we're making strong progress toward this next wave of growth. It's also worth noting that expansion into the high-risk asymptomatic market is highly synergistic. It uses our existing plaque technology, leverages our existing physician base, and will be commercialized to our existing sales channel. In closing, our third quarter results are another strong step forward in our journey to create a new standard of care and reinforce the power of our platform and ability to keep extending our leadership. We remain focused on our mission to transform the detection, diagnosis, management, and treatment of coronary artery disease. The future is bright, and I'm grateful to the HeartFlow team for everything they do for our patients. I'll now turn it over to Vikram to walk through our financial results and guidance.",
+   "startSeconds": 108.98,
+   "endSeconds": 862.59
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Vikram Verghese",
+   "speakerRole": "CFO",
+   "text": "Thanks, John, and good afternoon, everyone. Unless otherwise noted, my remarks reference the quarter ended September 30th, 2026. All financial metrics I refer to other than revenue will be non-GAAP, unless otherwise noted, and all growth rates will be year over year. Reconciliations to the Comparable Gap Measure are in today's earnings release. Our third quarter results demonstrated the continued strength of the hot flow financial model. Total revenue was $72.9 million, up 57.4%. U.S. revenue grew to $67.9 million, up 60%, including $11.8 million of plaque revenue. OUS and other revenue increased to $4.9 million. Total global revenue cases for the quarter reached 98,155, up 89.5%. Performance was broad-based, with strong activations, durable FFRCT utilization, ramping plaque utilization, and continued expansion of the CCTA market. FFRCT utilization remained durable across our existing accounts, while new accounts continue to ramp in line with historical patterns we have described previously. New accounts continue to take about a year to ramp to near-full FFRCT utilization. The relevant denominator for assessing FFRCT utilization is the eligible CCTA population. FFRCT is applicable to approximately 33% of CCTAs, establishing a mature utilization opportunity of roughly one-third of an account's total CCTA volume. Plaque volumes were strong during the quarter, driven by both new account activations and expanding utilization within accounts already live. If clinicians gained experience with the product, we're seeing broader physician engagement and adoption across a larger share of eligible CCTAs. Plaque is applicable to approximately 60% of CCTAs, providing a substantially broader utilization opportunity within each account. While Plaque remains early in its adoption curve, the breadth and progression of utilization during the quarter increased our confidence in its near- and long-term growth trajectory. Finally, we expanded our install base at a strong pace during the third quarter, driven by solid execution from our commercial organization. As a reminder, we provide install-based metrics on an annual basis only. Turning to gross margin. Third-quarter gross margin reached 83.8%, compared to 76.8% in the third quarter of 2025. The year-over-year improvement reflects volume leverage, increased Plaque revenue, and improved production efficiency, enabled by AI-driven automation. Operating expenses reflect disciplined investment behind our highest-priority growth initiatives. Third-quarter SG&A expenses were $39.3 million. Driven by targeted investments in our commercial team to further expand adoption of the hot flow platform. Research and development expenses were $26.8 million, as we continue to fund our innovation pipeline and the clinical evidence required to support new product adoption and expand our addressable market. Total non-GAAP operating expenses were $66.1 million, or 90.7% of revenue. Compared with 100.9% a year ago, non-GAAP operating loss narrowed by more than 50% to $5 million, from $11.1 million last year, as revenue growth continued to outpace investment. Non-GAAP net loss was $2.7 million, or $0.03 per share, compared to non-GAAP net loss of $13.2 million, or $0.27 per share in the third quarter of 2025. On a gap basis, net loss was $11.5 million, or $0.13 per share. Weighted average basic and diluted shares outstanding were $87.2 million in the quarter. Turning to the balance sheet, we ended the quarter with $253 million in cash, cash equivalents, and investments. We remain highly confident that our balance sheet provides capital to fund operations through profitability, while sustaining investment in R&D and commercial expansion. Turning to our updated outlook for 2026, the strength of our third quarter performance and the momentum across both FFRCT and Plaque support a meaningful increase in our full-year expectations. We now expect total revenue of $262 million to $264 million, representing 49% to 50% growth. This is a $15 million increase at the midpoint from our prior guidance of $246 million to $250 million. We're increasing our plaque-specific revenue outlook to $36 million to $37 million. Based on our 3Q performance, we're also raising our full-year non-GAAP gross margin guidance to approximately 82.5%, up 550 basis points year-over-year. From an operating expense perspective, we expect full-year non-GAAP operating expenses as a percentage of revenue to decline greater than 5 points year-over-year. We remain disciplined in allocating incremental investment towards initiatives with a direct line of sight to revenue growth, product innovation, and addressable market expansion. The midpoint of our revenue guidance implies approximately 60% gross profit growth in 2026. Finally, we remain committed to our midterm non-GAAP gross margin target of 85%. Given our continued financial performance, we have increased confidence in achieving cash flow profitability by mid-2028. The third quarter strengthened each of the core elements of our financial model, durable revenue growth, expanding gross margins, increasing operating leverage, and a well-capitalized balance sheet. We're looking forward to finishing 2026 with substantial momentum and a clear path towards sustained profitable growth. I would now like to turn it back to John for summary closing remarks.",
+   "startSeconds": 863.53,
+   "endSeconds": 1256.47
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John C.M. Farquhar",
+   "speakerRole": "CEO",
+   "text": "Thanks, Vikram, and thank you all for joining us today. We appreciate your continued interest and support as we advance the HeartFlow AI platform toward becoming the new standard of care for detecting, diagnosing, managing, and treating coronary artery disease. We're excited to finish 2026 strong, and with that, I'll turn the call over to the operator for Q&A.",
+   "startSeconds": 1257.57,
+   "endSeconds": 1278.67
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "As a reminder, to ask a question, please press star 11 on your telephone and wait for your name to be announced. To withdraw your question, please press star 11 again. Please stand by while we compile the Q&A roster. Our first question comes from Robbie Marcus with JPM. Your line is open.",
+   "startSeconds": 1280.23,
+   "endSeconds": 1300.12
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Robbie Marcus",
+   "speakerRole": "Analyst \u2014 JPM",
+   "text": "Thanks for taking the question. Congrats on another great quarter here. Two for me. First, I wanted to ask, the P4 data that you mentioned at TCT had a ton of positive reception in the room. I would love to hear, just sort of coming out of the conference, what's been the impact from the publication presentation on your conversations and awareness, especially with clinicians and hospitals coming out of the conference? And then I have a follow-up.",
+   "startSeconds": 1302.38,
+   "endSeconds": 1336.27
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John C.M. Farquhar",
+   "speakerRole": "CEO",
+   "text": "Yeah, sure. Thanks, Robbie. Good to hear your voice. So, listen, with P4, you know, first thing I'll say, you know, we really think the strength of our platform matters. And we've discussed this before, but CAD runs from the referring physician to the CT reader to the interventionist. And, you know, within this context, we don't believe that singular point solutions will work, and they certainly won't work at scale, but well-designed platforms will, and that's what we think we have here. We offer the only platform that covers the full continuum of care, and Navigator extends this platform now into the cath lab, so that really makes us stronger. So with P4 that came out, as well as the Navigate PCI data, Navigator is now the first and only PCI planning tool backed by prospectively validated accuracy and RCT-level data. And I was at PCI. If you attended the sessions, it was really clear that there's very high interest in the interventional cardiology community. So I think it's still a bit early to know what the ultimate takeaway will be, but coming out of TCT, really happy with the interest level. I should also say with that, our partnership with Boston Scientific will further extend our reach, and we think drive additional demand for a CT plus heart flow pathway. So we're really happy coming out of TCT.",
+   "startSeconds": 1337.71,
+   "endSeconds": 1438.07
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Robbie Marcus",
+   "speakerRole": "Analyst \u2014 JPM",
+   "text": "There's a lot to ask on, but I want to talk on FFRCT and a great quarter and a big step up from 2Q here. As you look at your accounts and you look at penetration, is it existing accounts using a lot more? Is it new accounts using a lot more than they used to? Is it across the board? Are there any areas where you're seeing better adoption? Because it's pretty impressive, especially just given the cadence of growth here throughout the year. Thanks a lot.",
+   "startSeconds": 1440.68,
+   "endSeconds": 1477.24
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John C.M. Farquhar",
+   "speakerRole": "CEO",
+   "text": "Yeah, sure. Well, listen, I mean, FFR continues to be a growth engine for us, right? And these are a lot of the same factors that we've discussed on prior quarters call. We had, you know, we've had another outstanding quarter relative to adding new accounts. We see really strong utilization, both within new accounts and how they ramp, as well as our existing accounts. So we feel really good across the board on what FFRCT is doing, and I think for the long term here, it's a very durable growth driver for us.",
+   "startSeconds": 1478.08,
+   "endSeconds": 1515.4
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Robbie Marcus",
+   "speakerRole": "Analyst \u2014 JPM",
+   "text": "Appreciate it. Thank you.",
+   "startSeconds": 1517.42,
+   "endSeconds": 1518.56
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question comes from Rick Wise with Stiefel. Your line is open.",
+   "startSeconds": 1521.23,
+   "endSeconds": 1525.95
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "John",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Hi, John and team. This is actually John on for Rick today. I think I'll start off focused just sort of as we look ahead here. I mean, clearly a strong quarter and Revenue stepping up by more than the beat. But just want to talk through any dynamics here. It does, I believe, imply a bit of a deceleration in the fourth quarter. Comp, I think, is a bit tougher. But just any kind of color on your expectations in the fourth quarter versus what you saw in the third quarter.",
+   "startSeconds": 1528.43,
+   "endSeconds": 1562.04
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Vikram Verghese",
+   "speakerRole": "CFO",
+   "text": "Yeah, thanks for the question, John. This is Ekram. You know, firstly, we feel very good about the momentum in both FFRCT and Plaque. On FFRCT, relative to Q4, our guide implies nearly 37% year-over-year volume growth. That's about 10 points about where consensus is at. So we're anticipating another strong quarter of demand. And despite the upside to volumes, we are not changing our ASP assumptions, given the more recent trends that we saw in 2Q and 3Q. 3Q ASPs came in a touch ahead of expectations, despite the sizable volume beat. On Plaque, we expect utilization to continue ramping. Pricing also contributed to revenue growth in both Q2 and Q3. We, as you've stated previously, The contractual price increases are largely behind us in 2026, so we expect flat pricing in Q4 to be roughly flat sequentially. Across both businesses, we've also incorporated usual holiday seasonality and underlying CCTA volumes. Finally, I think it's worth mentioning, we're following the same approach to guidance as we've used throughout the year. We want to set a baseline that leaves sufficient room for outperformance.",
+   "startSeconds": 1563.44,
+   "endSeconds": 1647.88
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "John",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Great. That's super helpful. I also wanted to ask about the DECIDE data as well. I mean, Very interesting propensity match study. I mean, there seems to be a signal from this that the plaque is influencing outcomes. It's influencing treatment decisions. I was just curious, I mean, what you're hearing from the physician community about the data and just beyond that, how it's sort of changing the conversations with doctors that might be unsure exactly how to use the plaque data that they have today.",
+   "startSeconds": 1649.16,
+   "endSeconds": 1683.0
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John C.M. Farquhar",
+   "speakerRole": "CEO",
+   "text": "Yeah, sure. Thanks, John. So I think, you know, I think the team agrees with me. I think that DECIDE data is very positive for the business. I think it's yet another strong tailwind behind plaque and adoption and what lies ahead. So the DECIDE registry is the largest prospective registry of its kind, over 22,000 patients. If you recall, you know, a year ago, a little over a year ago at SCCT, the primary endpoint that we shared is that plaque changes how physicians medically manage patients, and management changed in over 50% of patients, okay? Then the next question is, well, okay, what does that mean? And this year at AHA, we shared the one-year data, and that showed that plaque leads to both better targeted lipid levels. As well as better outcomes, right? So 50% of patients achieve their LDL goal by 90 days, and they sustain that through a year. And from an outcomes perspective, these patients have 34% fewer major CVD events in one year and 50 fewer MIs. So we're very pleased with this data. And again, like I mentioned, I think it's another tailwind. Now, we need to pull this through the market via medical education. You know, we're just on a couple days out of AHA here, but I think as the physicians become more aware of this, it's going to continue to drive winded our sails for plaque adoption.",
+   "startSeconds": 1685.26,
+   "endSeconds": 1775.8
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "John",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Appreciate that.",
+   "startSeconds": 1777.8,
+   "endSeconds": 1778.52
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thanks for taking the questions.",
+   "startSeconds": 1778.62,
+   "endSeconds": 1779.58
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question comes from Doug Schenkel with UBS. Your line is open.",
+   "startSeconds": 1782.69,
+   "endSeconds": 1787.43
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Doug Schenkel",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Good afternoon, and thank you for taking my questions. I wanted to start on something that you may tell me is not a great question because I may be thinking about things the wrong way, but in terms of attachment rates, I'm just wondering to what extent are physicians ordering plaque alongside FFRCT versus standalone? Last quarter, you had said you are starting to see. Penetration of the full menu more broadly across your, you know, so-called install base. So I'm just curious if you're seeing increasing adoption of both products within the same health systems, and what does that imply for revenue for the CCTA scan over time? Thank you.",
+   "startSeconds": 1790.35,
+   "endSeconds": 1839.5
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John C.M. Farquhar",
+   "speakerRole": "CEO",
+   "text": "Yeah, sure. So thank you. Thank you for the question. First thing I'll say, plaque adoption is going very well. I think the momentum is strong and significant, so we feel great on that front. We track a number of metrics internally. All the metrics we track are encouraging. New account activations are really strong. We're now on track to bring on 1,300 plaque accounts by the end of the year. Just as a frame of reference, it took us eight years to get to 1,000 on FFRCT. We'll get to 1,300 on plaque in two. I think that speaks to the demand in the market. You know, coverage continues to expand. We're now at about 82% covered lives. That's up from about 78% last quarter, so we feel good there. And both cohorts of customers, existing customers as well as new customers, we see utilization expanding in a very favorable way. But I think we're only scratching the surface. You know, as a reminder, plaque is covered. In about 60% of all patients. So in a perfect world, you could have a 60% utilization. We're nowhere near that. But what we do see is we see a study ramp month over month, quarter over quarter. And so we're very pleased in that. I think we do see higher utilization in the same patients that are also eligible for FFRCT. That's when stenoses are between 40 and 70. But we're also seeing really favorable utilization in kind of a lower disease burden cohort, you know, call it stenosis from 1 to 40. So both are looking very healthy, and I think as we just talked about, you know, the one-year data out on DECIDE I think is going to continue to help. The one thing I'll say is, as bullish as I am on the plaque picture, I just want to remind, you know, say it again, I don't believe anything in this business is a hockey stick. I think we're going to continue to see study utilization gains from here, but I wouldn't expect huge hockey stick type events moving forward.",
+   "startSeconds": 1840.88,
+   "endSeconds": 1974.22
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Doug Schenkel",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Okay, and if I could ask a related follow-up. I think it's related. You know, on one hand, you're getting very close to EBITDA break-even. You're doing that in spite of the fact that you're investing a lot in really advancing and improving the commercial platform. So as we think about 2027 and the opportunities ahead of you. The strong return on investment you're seeing in a growing and more efficient commercial sales force, but balancing that with, you know, the march towards profitability, I mean, adjusted EBITDA loss narrowed to under $4 million this quarter. How do we think, you know, maybe you can share how you're thinking about investment in channel, investment in growth versus the march towards the other side of the EBITDA line?",
+   "startSeconds": 1976.36,
+   "endSeconds": 2033.15
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Vikram Verghese",
+   "speakerRole": "CFO",
+   "text": "Yeah, thanks, Doug, for the question. I'll start with 27 framing. Again, it's early to talk about 27, but I can offer a few building blocks. We'll provide a more comprehensive outlook on our fourth quarter call. Now, relative to operating expenses and our investment posture as we approach 27, given the momentum we're seeing in our business, we really feel good about delivering more operating leverage in 2027. We expect OPEX as a percentage of revenue will come down year-over-year versus 26, and EBIT losses will narrow as well. We'll do this while maintaining those growth-oriented investments that we've talked about, principally in R&D, whether to fund those new trials to expand the total addressable market or new products to expand the platform, as well as in areas like sales and marketing. From a profitability standpoint, we're continuing to project cash flow profitability by the middle of 2028. The track record of late has increased our confidence, the confidence interval tightened, and we've got sufficient cash on the balance sheet to get there.",
+   "startSeconds": 2034.19,
+   "endSeconds": 2109.48
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you very much.",
+   "startSeconds": 2111.5,
+   "endSeconds": 2112.7
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question comes from Brandon Vasquez with William Boyer. Your line is open.",
+   "startSeconds": 2115.54,
+   "endSeconds": 2120.98
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Brandon Vasquez",
+   "speakerRole": "Analyst \u2014 William Boyer",
+   "text": "Hey, guys. Thanks for taking the question, and congrats on a nice quarter here. I wanted to first focus on Q3. John and Vikram, you guys had used a lot of kind of inflection words, accelerating records ahead of expectations in Q3. All of this came actually ahead of the robust data that you guys presented the past month or so. Can you guys just talk a little bit on Q3? Like, what are the inflections and you guys are seeing within the base business that's kind of leading to these better than expected results?",
+   "startSeconds": 2122.33,
+   "endSeconds": 2152.13
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John C.M. Farquhar",
+   "speakerRole": "CEO",
+   "text": "Yeah, sure. Thanks, Brendan. Appreciate the question. So, you know, again, we're really happy with third quarter performance, and we saw strength across the entire business, right? I think plaque continues to show really strong momentum and activations, utilizations, as I just spoke to, volumes. We're seeing physicians using it across a broader range, which we're pleased with. So FFRCT, like I mentioned, a strong growth engine, new accounts coming on, utilization in both new and existing accounts, very strong. So we think that's as durable as ever. And the other element that we're really pleased with is our platform. And I think that the market appreciates our platform. And I don't think our platform has ever been stronger than it is right now. We have a unique solution that provides value every step of the way with Roadmap on the front end, and now we've got PCI Navigator on the back end with P4 data behind it, and customers, as they scale their programs, really appreciate the completeness of this program. So we feel good in that regard. And the last thing I'll say is just the general CCTA market as a whole. We think that's healthy. It continues to grow at a good pace. And I think there's lots of nice multi-year tailwinds behind that.",
+   "startSeconds": 2153.68,
+   "endSeconds": 2239.82
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Brandon Vasquez",
+   "speakerRole": "Analyst \u2014 William Boyer",
+   "text": "Great. And then as my follow-up, maybe a quick one. Apologies if I missed this. Did you guys give an update on the number of covered lives in the United States on Plaque? And then also as a follow-up to that, you know, you guys have talked about that many of the Plaque time-based Contracts have already been renewed. Just give a sense of what percentage of contracts are left to be renewed either through the rest of this year or as you go to 2027 to adjust the pricing on the plaque side. Thanks, guys.",
+   "startSeconds": 2241.56,
+   "endSeconds": 2269.2
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John C.M. Farquhar",
+   "speakerRole": "CEO",
+   "text": "Sure. Covered lives were at 82% now, and that's up from 78% last quarter.",
+   "startSeconds": 2270.54,
+   "endSeconds": 2276.86
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Vikram Verghese",
+   "speakerRole": "CFO",
+   "text": "And then relative to pricing, my comments on price escalators were really confined to 2026. Most of those increases have already gone into effect. We've also communicated that the next big step up will come in Q1 of next year, and those have been contractually determined. And we're not breaking out publicly the percentage of contracts, but we do think there's upside to consensus plaque ASCs at this point.",
+   "startSeconds": 2277.28,
+   "endSeconds": 2304.14
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question comes from Matthew O'Brien with Piper Sandler.",
+   "startSeconds": 2310.74,
+   "endSeconds": 2314.94
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your line is open.",
+   "startSeconds": 2315.12,
+   "endSeconds": 2315.78
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Samantha",
+   "speakerRole": "Analyst \u2014 Piper Sandler",
+   "text": "Hi, it's Samantha on for Matt. Thanks for taking our question, and congrats on a great quarter. I start off, you've discussed the 2025 account cohort kind of ramping as expected, and that you've had strong additions so far in 2026. Have you observed any differences in the utilization ramp or revenue productivity of newer accounts compared with earlier cohorts, particularly as the platform now includes the plaque?",
+   "startSeconds": 2317.65,
+   "endSeconds": 2344.45
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John C.M. Farquhar",
+   "speakerRole": "CEO",
+   "text": "Yeah, what we see is when we bring a new account on, a pretty predictable ramp to get it to a full utilization rate, or close to full utilization rate. And we've spoken before, that takes about a year. We're very pleased with the cohort that we brought on last year, that 340 accounts. And the accounts we're bringing on this year, we're really pleased with how they looked. Now, Plaque, I think, sits within that or a subset of that, and I spoke to sort of the utilization gains that we're seeing there, and I think they're all very positive.",
+   "startSeconds": 2346.7,
+   "endSeconds": 2378.72
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question comes from Larry Biegelsen with Wells Fargo. You're lining up.",
+   "startSeconds": 2386.29,
+   "endSeconds": 2390.95
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Larry Biegelsen",
+   "speakerRole": "Analyst \u2014 Wells Fargo",
+   "text": "Good afternoon. Thanks for taking the question. Vikram, follow up to Doug's question earlier on 27. Just love any framing for the top line at 27. It looks like you expect to exit 26 at about 50% growth. You have a lot of positive new clinical data. Any color on how to think about sales, revenue growth next year, and the plaque price in 27 for ASP? How much higher than consensus? And I had a follow-up.",
+   "startSeconds": 2392.58,
+   "endSeconds": 2423.42
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Vikram Verghese",
+   "speakerRole": "CFO",
+   "text": "Yeah, sure. Sure thing, Larry. I'll start by saying, again, we'll provide a more formal view on 27 in our 4Q call. That said, across both SFRCT and Plaque, we believe the underlying momentum of the business is strong, and the setup into 27 is attractive. On FFRCT, we continue to see several durable growth drivers. Existing account utilization patterns are strong. We're on track for our strongest onboard year ever in 26, and those accounts continue to ramp predictably over time. We have substantial runway to expand FFRCT through new account onboarding. We're still just a bit shy of the 50% metric into the account market. And then, we continue to expect year-over-year pricing trends will moderate beginning in 27. On Plaque, we expect to be meaningfully most scaled as we enter 27. A much larger portion of the IB should be PLAC-enabled. As a reminder, we started 26 with about close to 500 accounts. We're going to start 27 with 1,300 accounts. And utilization, we expect, will continue to expand to a broader range of patients. And we think that the side one-year data should give us a nice list. And to answer your question on pricing, we do anticipate pricing upside in Q1, a little north of 10% versus consensus, where consensus is today.",
+   "startSeconds": 2425.2,
+   "endSeconds": 2526.62
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Larry Biegelsen",
+   "speakerRole": "Analyst \u2014 Wells Fargo",
+   "text": "That's helpful. John, I'd love kind of an update on the State of the Union on CT adoption and CCTA adoption, you know, and how you're thinking about photon counting CT. What are you seeing just in terms of new CCTA centers, and what are you seeing at centers that are adopting photon counting CT, you know, with regard to CCTA adoption and how it's impacting, you know, Heartflow. Thank you.",
+   "startSeconds": 2527.63,
+   "endSeconds": 2560.09
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John C.M. Farquhar",
+   "speakerRole": "CEO",
+   "text": "Yeah, sure, Larry. So I think the CCTA market and the growth within it is strong and durable. I think, you know, it's grown kind of consistently in this 20% neighborhood. I don't see any reason for that to change materially, but there's lots of nice, you know, tailwinds into it. You know, guidelines, which we've talked about, reimbursement is strong, you know, particularly in the hospital setting, there was an 11% increase in the payment going into 27. Plaque coming online. So those are all positives. You know, ultimately, we look very closely at CCTA as a penetration of the total non-invasive testing market, and there's a lot of room to grow there. It's only about 11% penetrated. And then, you know, we talked about previously our high-risk asymptomatic. We're going to bring more CCTAs into the category. So we think there's some good tailwinds there. You mentioned specifically around Photon. I think Photon's another reason to really like the CCTA market and everything that goes into it. And some of the earliest adopters and biggest adopters of CCTA programs are the first ones in line to bring Photon counting CTs into their franchise. So we're seeing that. And again, I think it's another positive. All right. Thank you.",
+   "startSeconds": 2561.68,
+   "endSeconds": 2644.99
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Our next question comes from John Young with Canaccord. Your line is open.",
+   "startSeconds": 2648.14,
+   "endSeconds": 2652.68
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Bill",
+   "speakerRole": "Analyst \u2014 Canaccord",
+   "text": "Yeah, actually, it's Bill on. Thanks for taking my question. So, I was wondering just as you look at the ramp of new accounts, when you bring the new accounts on today, are they onboarding both FFRCT and Plaque, or do you still stage those? And then, you know, you gave us some direction, at least. A robust new account growth in the FFRCT. I think, you know, last year you did 340. It sounds like you should be materially above that 340 this year. Just any commentary on that?",
+   "startSeconds": 2654.22,
+   "endSeconds": 2690.06
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John C.M. Farquhar",
+   "speakerRole": "CEO",
+   "text": "Yeah, I'll let Vikram speak to the guide on the new account ads. But the short answer is on when we bring on a new account, Bill, yes, we bring on both Plaque and FFRCT at the same time.",
+   "startSeconds": 2692.78,
+   "endSeconds": 2703.6
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Vikram Verghese",
+   "speakerRole": "CFO",
+   "text": "Yeah, and relative to IB, you know, we do see upside to the 340 number that we did last year. We provide install-based metrics on an annual basis only, but the trends are positive and the funnel is healthy as well.",
+   "startSeconds": 2704.48,
+   "endSeconds": 2718.66
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Bill",
+   "speakerRole": "Analyst \u2014 Canaccord",
+   "text": "And then if I could just ask on gross margin, you know, it's increasing quickly. You referenced the kind of shift to AI to, you know, getting better throughput and more efficiencies. How should we think about full implementation in that, and when does that kind of fully reach into the gross margin for you?",
+   "startSeconds": 2720.21,
+   "endSeconds": 2743.83
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Vikram Verghese",
+   "speakerRole": "CFO",
+   "text": "Yeah, so, you know, we've explained our gross margin architecture bill before. We've got three levers there. We've got, you know, plaque volumes, we've got volume leverage, and then this third component of AI-driven efficiencies and the autonomous spot processing initiative that we talked about. You know, with respect to, you know, 2027. I expect CLAC revenues and our autonomous processing initiative to pay dividends next year, but this inputs and takes will continue to invest in analysts' capacity and also grow our customer success teams, so that's going to be an offset. But that being said, I do feel a high degree of conviction that we're on this path to 85% gross margins in that 2028 timeframe. And then I'll ask John for comments on autonomous processing.",
+   "startSeconds": 2746.32,
+   "endSeconds": 2806.0
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John C.M. Farquhar",
+   "speakerRole": "CEO",
+   "text": "Yeah, sure. So just a comment on that. I mean, we announced this or discussed it on an earlier call. We started with our autonomous processing initiative early this year. Q1 was really a pilot. And we wanted to be really thoughtful as we rolled that out. But it's really delivered well. So some of the gains that you're seeing now in the gross margin expansion are a result of that. So from that standpoint, we're very pleased with the initiative.",
+   "startSeconds": 2807.5,
+   "endSeconds": 2833.67
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Bill",
+   "speakerRole": "Analyst \u2014 Canaccord",
+   "text": "Great. Thanks for taking my questions.",
+   "startSeconds": 2835.97,
+   "endSeconds": 2837.51
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. As a reminder, to ask a question, please press star 11 on your telephone. Again, please press star 11 to ask a question. Our next question comes from David Rescott with Bayard. Your line is open.",
+   "startSeconds": 2841.04,
+   "endSeconds": 2856.56
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "David Rescott",
+   "speakerRole": "Analyst \u2014 Baird",
+   "text": "Oh, great. Thanks for taking the question, and congrats on the results here. John, I wanted to ask a little bit more on Back analysis. I think you mentioned that. Or we know that, you know, 60% of CCTAs are eligible. I'm wondering if maybe you could unpack that a little bit more and help us understand, you know, what the difference maybe is or if there's any quantification you have in maybe the percent of the new accounts that are toward the upper end, you know, of that utilization range versus the lower end of that utilization range versus the lower end of that utilization range. You're just trying to get a sense for what that, you know, repeat customer looks like, you know, what some of those higher utilization accounts look like versus those that are still maybe earlier on in the ramping phases.",
+   "startSeconds": 2858.56,
+   "endSeconds": 2918.12
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John C.M. Farquhar",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think the easiest way to think about it is the most likely utilization you're going to see with a new plaque user is that overlap with FFRCT. That really, that stenosis range between 40 and 70, okay? And, you know, there's room to kind of grow within that 40 to 70 range in and of itself. As that physician becomes more comfortable using plaque, gets patients coming back with better outcomes, then what we see is they tend to go down into more of mild stenosis. You know, range, you know, anywhere from 1 to 40% stenosis and grow their utilization there. So, I think initially it was kind of as expected. The FFRCT range is kind of the beachhead. That's where you land the ship. And then over time, as outcomes come back and they get more comfortable with it, it expands from there.",
+   "startSeconds": 2919.86,
+   "endSeconds": 2969.91
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "David Rescott",
+   "speakerRole": "Analyst \u2014 Baird",
+   "text": "And then maybe on these, you know, the three high-risk asymptomatic. Clinical trials you have. I think we now have some more details on the size, the design, the endpoints, you know, and the timelines for each of those. You know, wondering if maybe you could provide some more color now that, you know, we've got some more insight into that, you know, where, you know, you think, just given the size of those opportunities, the timing of those opportunities, you know, where or when, or maybe stack ranking even, what the bigger opportunities in that bucket is and what we should kind of look forward to, you know, So on that front, as those data points start to start to read out.",
+   "startSeconds": 2972.55,
+   "endSeconds": 3023.02
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "John C.M. Farquhar",
+   "speakerRole": "CEO",
+   "text": "Yeah, sure. So just, you know, again, the three subpopulations for high-risk asymptomatic, these are patients with prior calcium, patients with prior plaque, and then patients with a prior MI or PCI, right? And in total, that's a $6 billion TAM, and that's on top of the $5 billion TAM that we're already penetrating. So, you know, as we enter these markets, it's a path that we know well, and it's really very analogous to the playbook, same playbook we used. With FFRCT and plaque in the symptomatic world, right? We generate high clinical evidence. We work with payers to expand coverage. And then we work with physicians and we help educate physicians to expand adoption, right? And so we like that playbook. We also like the fact that we see these entry into these markets is really synergistic and really efficient, right? We're going to use the same HeartFlow platform. We're going to use a call on our same call points. These are general cardiology call points. And these general cardiologists are already taking care of these patients. And then we're going to run it all through our existing installed base so we don't have to build a new channel. So we feel good on that front. From a timing standpoint, we're going to expect to begin reporting out data by the end of 2028, and we'll enter these markets before the end of the decade. So we're looking forward to it, and obviously as we continue to make progress, we'll share updates.",
+   "startSeconds": 3024.55,
+   "endSeconds": 3120.28
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. This concludes the question and answer session and today's conference call.",
+   "startSeconds": 3129.42,
+   "endSeconds": 3133.62
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you for participating. You may now disconnect.",
+   "startSeconds": 3133.94,
+   "endSeconds": 3136.6
+  }
+ ],
+ "corrections": []
+}

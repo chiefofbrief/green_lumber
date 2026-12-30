@@ -1,0 +1,553 @@
+{
+ "eventId": "b6ab7c47-af4b-4869-ba2f-2bfb9284239c",
+ "ticker": "FN",
+ "eventTitle": "Fabrinet's First Quarter 2027 Financial Results Conference Call",
+ "callDate": "2026-11-02T22:00:00+00:00",
+ "fiscalYear": 2027,
+ "fiscalQuarter": 1,
+ "turnCount": 67,
+ "totalTurnCount": 67,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Good afternoon, and welcome to Fabrinet's Financial Results Conference Call for the first quarter of fiscal year 2027. At this time, all participants are in a listen-only mode. Later, we'll conduct a question and answer session, and instructions on how to participate will be provided at that time. As a reminder, today's call is being recorded. I'll now turn the call over to your host, Garo Toomajanian, VP of Investor Relations.",
+   "startSeconds": 0.08,
+   "endSeconds": 28.08
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Garo Toomajanian",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, Operator, and good afternoon, everyone. Welcome to today's conference call to discuss Fabrinet's financial and operating results for the first quarter of fiscal year 2027, which ended September 25, 2026. With me on the call today are Seamus Grady, Chairman and Chief Executive Officer, and Chavez Farah, Chief Financial Officer. This call is being webcast, and a replay will be available at investor.fabernet.com. During this call, we will present both GAAP and non-GAAP financial measures. Please refer to the investor section of our website for important information, including our earnings press release and investor presentation, which include our GAAP to non-GAAP reconciliation, as well as additional details of our revenue breakdown. In addition, today's discussion will contain forward-looking statements about the future financial performance of the company. Forward-looking statements are subject to risks and uncertainties that could cause actual results to differ materially from management's current expectations. These statements reflect our opinions only as of the date of this call, and we undertake no obligation to revise them in light of new information or future events, except as required by law. For a description of the risk factors that may affect our results, please refer to our recent SEC filings, in particular, the section captioned Risk Factors in our Form 10-K, held on August 18, 2026. We will begin the call with remarks from Seamus and Chaba, followed by time for questions. I would now like to turn the call over to Fabrinet's Chairman and CEO, Seamus Grady. Seamus?",
+   "startSeconds": 28.86,
+   "endSeconds": 130.82
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "Thank you, Gero. Good afternoon, everyone, and thank you for joining our call today. We are off to an excellent start to fiscal 2027, with first quarter revenue that was well above our guidance range and represented another quarter of accelerating growth. First quarter revenue of $1.474 billion increased a remarkable 51% from a year ago and 12% from the fourth quarter, with strong year-over-year and sequential growth from all three of our key revenue categories. In addition to delivering our highest top-line growth in 10 years, our revenue performance helped generate record non-GAAP earnings per share of $4.34, also well above the high end of our guidance range. Our impressive results are being driven by broad-based demand across multiple product areas, including continued strong momentum for data center interconnect, growing demand for data center transceivers, and expansion in high-performance computing. Looking to the second quarter, we expect new program wins and rounds, in addition to growth from existing programs, to further enhance our growth profile, while also supporting our industry-leading margins. We have discussed some of the new programs that we expect to contribute to our growth this year, in particular, hyperscale direct transceivers and merchant transceivers for the data center market. We are installing capacity to meet demand for optical circuit switches and multi-rail systems. We are also working with a number of customers on NPO and CPO opportunities and expect contributions from these programs toward the end of fiscal 2027. We continue to be extremely enthusiastic about these opportunities and their role in further scaling our business. In order to support the rapidly increasing demand and new program wins across our business, we have taken a number of important steps. During the first quarter, we completed our purchase of a new site in Santa Clara, more than doubling our capacity in Silicon Valley. We're already in discussions with a handful of customers about leveraging this additional capacity. In Thailand, we have been expanding at multiple sites. We are just a few months away from completing Building 10, adding more than 50% to our global footprint. Having accelerated construction and qualification on portions of Building 10, we are already generating initial revenue from the facility. Our manufacturing expansion at Pinehurst and our new Navanakorn site, which is now up and running, are further helping us to stay ahead of increasing customer demand. However, even with this significant expansion, we foresee the need for additional space based on rapid growth from current engagements, combined with new programs that will be ramping in the quarters ahead. As such, we have made the decision to begin construction of Building 11 at our Chonburi campus as soon as Building 10 is completed in January. Building 11 will add approximately 1.5 million square feet with incremental revenue capacity of approximately $3 billion. Even as we begin executing plans for Building 11, we are already exploring potential new sites to further support the unprecedented levels of customer activity we are experiencing. In summary, we delivered an excellent first quarter for a strong start to the fiscal year. We are seeing growing demand across the markets we serve and remain focused on executing to meet the exacting needs of our customers. At the same time, we are rapidly scaling up our manufacturing capacity to meet anticipated demand from the pipeline of opportunities in front of us. All of this makes us more excited than ever about our prospects for continued profitable growth. Now, I'd like to turn the call over to Chaba for more details on our first quarter results and our outlook for the second quarter of fiscal 2027. Chaba.",
+   "startSeconds": 131.54,
+   "endSeconds": 391.68
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Csaba Sverha",
+   "speakerRole": "CFO",
+   "text": "Thank you, Seamus, and good afternoon, everyone. We are off to an excellent start to fiscal year 2027, the first quarter revenue that was well above our guidance range. Revenue of $1.474 billion grew 51% from a year ago for another quarter of accelerating revenue growth. This result flowed through the bottom line, producing record non-GAAP EPS of $4.34, which was also well above our guidance range. Looking at the details of the quarter, we had a very strong performance from data center products, which grew 78% from a year ago and 16% from Q4 to $777 million, or 53% of total revenue. Growth in data center revenue was broad-based, driven by strong demand across transceivers, data center interconnect, and high-performance computing, with continued momentum across all three categories. We continue to see growing demand and improving visibility from customers across the data center market, giving us strong confidence in our outlook for Q2. Looking ahead, the full year also looks very promising. Supported by continued growth in existing programs and additional contribution from new transceiver programs as they begin to run. Communications infrastructure revenue was $444 million, an increase of 35% from a year ago and 8% from Q4. Growth was broad-based across a diverse range of customer programs and applications, including telecom systems, components, and satellite communications. Automotive, industrial, and other revenue was $253 million, up 20% from a year ago, and 8% from before. In the first quarter, the laser market contributed the most to our sequential growth in this category, as we make headway with customers who have historically focused on in-house manufacturing. As I discuss the details of our P&L, all expense and profitability metrics will be presented on a non-gap basis, unless otherwise noted. Gross margin in the first quarter was 12.1%, a 10 basis point decline from Q4, primarily due to annual merit increases that take effect in Q1. Gross margin declined 20 basis points from a year ago, primarily due to FX headwinds. Operating expenses remained well controlled at 1.3% of revenue in the first quarter, consistent with Q4. As a result, operating margin was 10.8%, down 10 basis points sequentially, but up 20 basis points year-over-year. Our operating model continues to deliver leverage with operating margin increasing from a year ago, despite a slight decline in gross margin. Interest income was $6 million, and we had a relatively small foreign exchange evaluation loss of $220,000. Our non-GAAP tax expense was $6 million, excluding a $20 million non-cash Pillar 2 top-up tax provision, resulting in a non-GAAP effective tax rate of 4%. Tax credits intended to mitigate the impact of Pillar 2 are progressing in Thailand, but have not yet been implemented. As a result, we expect some variability in our reported tax expense over the coming quarters. In addition to the top-up tax provision, GAAP net income includes a $21 million non-cash unrealized loss related to our minority investment in Raytek, which is also excluded from our non-GAAP results. GAAP net income was $103 million for $2.86 per diluted share. Non-GAAP net income reached $157 million for $4.34 per diluted share, marking another all-time high for the company. Turning to our balance sheet, we ended the first quarter with cash and short-term investments of $757 million, down $119 million from the end of Q4. Operating cash flow for the quarter was $21 million. CapEx increased to $159 million, driven by investments in growth and capacity expansion. This included the $77 million acquisition of our second campus in Santa Clara, as well as continued construction costs associated with building 10 in Chonburi and another capacity expansion initiatives. As a result, free cash flow was an outflow of $137 million in the quarter. In the first quarter, we repurchased approximately 77,000 shares at an average price of approximately $380 per share for a total cash outlay of $29 million. Since the end of the quarter, our board authorized an additional $103 million for repurchases, bringing the total remaining authorization to $200 million. Turning to our guidance for the second quarter of fiscal 2027, we are encouraged by the increasing demand trends that we are seeing across our business. We expect that our growth will again be led by data center revenue with expansion from data center interconnect and transceiver programs, further bolstered by new program rents that we expect to continue increasingly Thank you. In summary, our impressive first quarter results represent a strong start to fiscal year 2027. With multiple significant programs ramping over the next few quarters, we are also very optimistic that we can deliver a terrific second quarter with momentum extending through the next quarter. the rest of the fiscal year. Operator, we are now ready to open the call for questions.",
+   "startSeconds": 392.36,
+   "endSeconds": 795.51
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. At this time, we'll conduct the question and answer session. As a reminder to ask a question, you'll need to press star 11 on your telephone and wait for your name to be announced. To withdraw your question, please press star 11 again. Please limit yourself to one question and a follow-up. Please stand by while we compile the Q&A roster. And our first question comes from the line of Christopher Rolland of Susquehanna. Your line is now open.",
+   "startSeconds": 797.93,
+   "endSeconds": 824.99
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Christopher Rolland",
+   "speakerRole": "Analyst \u2014 Susquehanna",
+   "text": "Hi, thank you so much for the questions. I guess my first one, like in your prepared remarks and also the press release, you talked about broad-based demand across multiple significant programs and then new product ramps for their supporting growth. I guess, first, the existing programs, were those specifically the hyperscale and merchant opportunity? And secondly, the new programs, was that OCS and multi-rail? And if you could, you know, provide any more color as to these new opportunities, the size, engagements, that would be great.",
+   "startSeconds": 826.29,
+   "endSeconds": 868.87
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "Hi, yeah. The growth, Christopher, the growth we're seeing is pretty broad-based. The heartening thing from our point of view is it's across really all of the industries that we serve and all of the customers. You know, the growth has been very strong in our data center business, in our communications infrastructure business, and even our automotive and industrial and other business has been growing nicely. And some of that growth is with the programs you mentioned. Our DCI business continues to be very strong, and we're just starting to get going with the two programs that you mentioned, Multirail and OCS. So the growth vectors, if you like, are multiple and across really all aspects of our business. You know, even though we've grown, as we said in the prepared remarks, you know, we were up 51% compared to the same quarter a year ago. We're looking at continued, very strong momentum as we go into Q2, and a lot of these newer programs are really just beginning to get going. So we're pretty excited about what's in front of us.",
+   "startSeconds": 870.27,
+   "endSeconds": 935.23
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Christopher Rolland",
+   "speakerRole": "Analyst \u2014 Susquehanna",
+   "text": "Thank you, Seamus, and maybe another one. Just the NPO-CPO opportunity, I think there's a lot more discussion about early programs starting in late 27. Maybe if you can talk about the parts of that opportunity you might be able to supply. Is it just NPO? Is it also HPC boards? And how big do you think this can be for you? Overall.",
+   "startSeconds": 937.07,
+   "endSeconds": 971.45
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "Yeah, we have a number of NPO programs that we're confident we will start to see revenue from those towards the latter half of this fiscal year, and also some CPO programs with several customers. You know, the nice thing, I suppose, about our business is it's not really either or. We've always said that NPO and CPO will be complementary to pluggables. So we see pluggables continuing for a long time. We probably see more immediate opportunities with NPO, CPO seems to be still a little bit further out. But, you know, we have several, we have several programs on both for both NPO and CPO. We're finding as the years go by, we're engaging much earlier with the customers. So we're getting involved right at the very early stage, in some cases at the concept stage with the customers, and really helping the customers figure out how to build these remarkable products that they design. So our manufacturing expertise is a real benefit to our customers in that we're able to help them figure out, you know, how to make the products manufacturable with a predictable deal. So that's really being a benefit to us and our customers in that we're involved very early and really getting to see those latest and greatest products, in many cases, years before they're being talked about. So we're very excited about that.",
+   "startSeconds": 971.45,
+   "endSeconds": 1054.37
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you, Seamus.",
+   "startSeconds": 1055.81,
+   "endSeconds": 1056.71
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "Thank you, Chris.",
+   "startSeconds": 1057.55,
+   "endSeconds": 1058.37
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you, Womit, for our next question. Our next question comes from the line of Karl Ackerman of PMB Paribas. Your line is now open.",
+   "startSeconds": 1059.51,
+   "endSeconds": 1069.16
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Karl Ackerman",
+   "speakerRole": "Analyst \u2014 BNP Paribas",
+   "text": "Yes, thank you. Seamus or Saba, could you speak to the main drivers of your December quarter outlook by segment? I guess in particular, you know, within data center, I think you've got a merchant transceiver program layering into your existing datacom, scale-out transceiver business, as well as a new customer ramping across coherent pluggables. So maybe you could discuss how you see the scale-out versus scale-across growth opportunity progressing. Thank you.",
+   "startSeconds": 1070.1,
+   "endSeconds": 1095.18
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "Yeah, we don't guide by segment. We obviously talk about the segments when we report the quarter just ended. We don't break out the guidance by segment for the quarter in front of us. But, you know, I would say that the growth is broad-based, and it's across really all the segments, including the programs that you just mentioned. The merchant programs are beginning to get going, as are the hyperscale direct. We're ramping those currently. So, you know, we have several programs. Again, I wouldn't want to call out or give specific guidance in any one segment or any one product, but we're on track, I would say, to deliver good, solid growth in Q2.",
+   "startSeconds": 1096.38,
+   "endSeconds": 1136.1
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Karl Ackerman",
+   "speakerRole": "Analyst \u2014 BNP Paribas",
+   "text": "Got it. Thank you. Maybe for Saba, if I could sneak one more in, please. I know your share repurchases are opportunistic, but does the expansion of your repurchase program suggest you'll be more aggressive, given where the stock is here? I guess, why the need to broaden the repurchase program today and give the capital requirements for building 1011, is there a minimum cash level you need to run and invest in the business? Thank you.",
+   "startSeconds": 1137.78,
+   "endSeconds": 1159.32
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Csaba Sverha",
+   "speakerRole": "CFO",
+   "text": "Hi, Carl. So let me give you some brief regarding our capital allocation. So our strategy hasn't changed. So our number one priority is to continue to invest in growth. As you pointed out, we are using cash and we are using our balance sheet to expand our capacity and working capital requirement as we are going through this staggering growth. Nevertheless, as we have always been opportunistic, we have always been strategic with our share buyback program that we continue to designate surplus cash flow to the 10b5 plan, as well as remain opportunistic on the market when we see fit and when we are in an open window. So last quarter purchases were mostly driven by our 10B5 plan, and it just happened to be in our first quarter when we review our capital allocation strategy and we launch our new 10B5 plan. So we believe that we will continue to adhere to our policy of, number one, financing growth, number two is designating surplus cash to the 10b5 plan, and number three, also being opportunistic with buyback. So those are the footings of our increased authorization as well. So our board have just increased the buyback to $200 million. So that will be deployed between 10b5 and an opportunistic program as well.",
+   "startSeconds": 1160.22,
+   "endSeconds": 1242.44
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Csaba Sverha",
+   "speakerRole": "CFO",
+   "text": "Thank you.",
+   "startSeconds": 1243.32,
+   "endSeconds": 1243.94
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Csaba Sverha",
+   "speakerRole": "CFO",
+   "text": "You're welcome.",
+   "startSeconds": 1244.48,
+   "endSeconds": 1245.12
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. One moment for our next question. Our next question comes from the line of Joseph Cardoso of JPMorgan. Your line is now open.",
+   "startSeconds": 1246.18,
+   "endSeconds": 1255.82
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Joseph Cardoso",
+   "speakerRole": "Analyst \u2014 JPMorgan",
+   "text": "Hey, good afternoon, and congrats on the results. Maybe for my first one, bigger picture question. You had some large players in the industry announce an acquisition this morning, and I believe there happen to be customers of yours. So maybe curious if you could opine on both whether this \u2013 how are you guys thinking about this relative to an opportunity for Fabrinet, as well as any bigger picture thoughts on the consolidation between Optos and Semis and what this means for the industry going forward more broadly. And then I do have a follow-up. Thank you.",
+   "startSeconds": 1258.2,
+   "endSeconds": 1290.56
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "Hi, Joe. Yeah, so we \u2013 you know, we're not familiar with the terms of the deal. It's obviously late-breaking news for all of us, and we haven't had a chance to speak with either company. I will say, you know, both companies are customers of Fabrinet. Lumentum has been a customer for a very long time, really since the foundation of our company. Lumentum has been a customer of Fabrinet and continues to be a really excellent customer for us. Marvell has become a customer more recently, and, you know, so we're excited about the opportunity in front of us. Historically, when there's been consolidation in the industry, it has tended to benefit Fabrinet. If you look back at some of the consolidations that happened over the last several years, I think at the time, there was maybe a thought that it might be some of those consolidations might be bad for Fabrinet, but in all cases, it turned out to be positive for Fabrinet, whether you look at the, let's say, the Lumentum acquisition of Neophotonics or when Infinera acquired Coriant or even the more recent one when Nokia has acquired Infinera. In all cases, we've seen our business subsequently grow with the combined entity. So we hope and expect that this will be the same. Obviously, our relationship with both companies is really excellent, and we look forward to learning more about the merger and understanding what that means for us and how we can continue to help and support both companies or the new company. As regards the overall, let's say, merger between electronics and photonics, you know, it's something that we've been, you know, really benefiting from and pointing to for a long time, really. There is this, you know, if you like, overarching migration from the electronics world to the photonics world. And, you know, it was originally, of course, over vast distances, subsea and the like, and now we're down to much closer distances. And when you get right down to, you know, co-packaged optics and near-packaged optics, you're down to very, very close connections, including products like optical circuit switching and the like, which are really exciting products. And really, we are seeing the convergence of, you know, solid state and photonics. And, you know, fortunately, Fabrinet, we're right in the middle of that. And we feel perfectly poised to benefit as that convergence unfolds and continues. So we're very excited about it. We're excited about the opportunity, not just with the Lumentum Marvell transaction, but in general, this convergence that's going on and has been going on for some time. And we're really just at the start of this. You know, this is really the very first innings, I would say, of this kind of overarching convergence that's going on.",
+   "startSeconds": 1291.6,
+   "endSeconds": 1460.22
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Joseph Cardoso",
+   "speakerRole": "Analyst \u2014 JPMorgan",
+   "text": "I appreciate the thoughts there, Seamus. And then maybe as my second one, I believe you guys are calling for 1Q to kind of be a trough here for gross margins and then sequential improvement in 2Q. But kind of wanted to take a step back and just can you maybe outline how you guys are thinking about the contribution between some of these ramping programs, FX, and then anything else maybe that I'm missing there and other drivers there? And then as we think about maybe the full year here, are those tailwinds likely to continue? And sorry, the last piece of this would just be, obviously, you guys are talking about some of these new opportunities around OCS, multi-rail, MPO, CPO. Could these programs be margin accretive to the model, or should we think about them kind of triangulating into the average that you guys have talked about in terms of that range? Thank you.",
+   "startSeconds": 1462.84,
+   "endSeconds": 1514.84
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Csaba Sverha",
+   "speakerRole": "CFO",
+   "text": "All right, Sammy. So, Joe, let me take this step by step. So if you look at historically, one thing we are very pleased is to see the consistency of our gross margins and incremental improvement of our operating margin as we continue to grow the top line. So we have been very disciplined with spending. So our operating leverage does show as the company grows and we are going through this huge phase of growth. Obviously, this comes with challenges as well. Sometimes our gross margin gets pressured from early ramp expenses. We want to make sure that we hire ahead of the ramp to support our customer needs. But those initial phases of headwinds tend to fade away after a short period of time. The biggest variable in our business model is and has been exchange rate, which we continue to hedge and try to take out that volatility as much as we can. So, for the rest of the year, exchange rates seem to be flattening out based on the hedges we foresee, so we don't anticipate any more headwinds from exchange rates going to the second half of fiscal 2027. With regards to leverage, obviously, we have a very resilient cost structure with fixed costs being about 5% of our costs. You don't get a lot of fixed-cost leverage at gross margin level. However, we do anticipate that our operating margin will continue to expand as we grow. With regards to new programs, again, new program wins and early stage of the life cycle tend to be beneficial from a gross margin perspective. And obviously, as the company goes through this transformation, as you also and Shames mentioned, this convergence between photonics and electronics, we provide a much greater level of value to our customers, which we do anticipate to accrete our margins. So if you look at strategically, we do anticipate our gross margins to improve over time as we continue to deliver higher level of value to our customers. I think we are doing a good job with managing and mitigating the exchange rate environment, and also being disciplined with our OPEX structure. We continue to expect operating margin to grow as we go through 2027 and years ahead. I hope it covers all your questions.",
+   "startSeconds": 1515.94,
+   "endSeconds": 1668.78
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Joseph Cardoso",
+   "speakerRole": "Analyst \u2014 JPMorgan",
+   "text": "You did. Thank you. Appreciate it.",
+   "startSeconds": 1669.98,
+   "endSeconds": 1671.92
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Csaba Sverha",
+   "speakerRole": "CFO",
+   "text": "Thank you.",
+   "startSeconds": 1672.5,
+   "endSeconds": 1673.06
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. One moment for our next question. Our next question comes from the line of Steven Fox of Fox Advisor. Your line is now open.",
+   "startSeconds": 1674.02,
+   "endSeconds": 1683.79
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Steven Fox",
+   "speakerRole": "Analyst \u2014 Fox Advisor",
+   "text": "Thanks. Good afternoon. I had two questions as well. First of all, maybe just to follow up on the last comment in terms of how convergence with electronics, you were able to add more value. Can you give a couple of examples of how that happens and what kind of impact it has on your profitability? And then I had a follow-up.",
+   "startSeconds": 1684.87,
+   "endSeconds": 1702.93
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "I think the main, you know, example is the several examples where we're able to help the customers bring the products to market. The customers tell us that we help them bring the products to market earlier than if they worked with, we call it a traditional country manufacturer. Our expertise in really figuring out early how to put these products together in a way that's cost effective, but also, you know, high yield and repeatable really helps the customer to get the time to market advantage. There are several examples. I wouldn't want to get too specific, but it's everything from the leading-edge transceivers to some of the high-performance compute products and these newer products, such as optical circuit switching, NPO and CPO. So I think, you know, having the knowledge on really how to put these photonics products together in a cost-effective way, in a high-yield way, gives our customers a big advantage that results in them continuing to reward us with more and more business.",
+   "startSeconds": 1704.29,
+   "endSeconds": 1764.23
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Steven Fox",
+   "speakerRole": "Analyst \u2014 Fox Advisor",
+   "text": "Got it. That's helpful. And then as a follow-up, just looking at this big revenue beat and raise, I'm not quite sure if I understand all the dynamics of it. You mentioned new programs, but you also mentioned demand. So were you seeing forecasts get upsided? Were you able to pull in production? Were you able to add capacity to better meet demand? I'm just not sure what happened here and what were the big, just sort of broad drivers, forgetting about the product segments for a second.",
+   "startSeconds": 1765.53,
+   "endSeconds": 1794.67
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "Well, I mean, what happened was our revenue accelerated significantly. You know, Q1 marked our 14th. It wasn't a kind of a one-time event. Q1 marked our 14th consecutive quarter of growth and our 7th consecutive quarter of accelerating year-over-year growth. In Q1, we grew pretty remarkable 51% year over year. That's an increase of 496 million versus the same quarter a year ago. It really is just extraordinary momentum, which we expect to continue into Q2. And the growth we are seeing is broad-based. It's across several customers and segments. It wasn't a one-time big upside from one customer. It's just significant increase in demand across all of our customers. In Q1, our data center business was up $340 million versus a year-on-year versus the same quarter year ago, or 78%. So data center business up 78%. Our communications infrastructure business was up 35% or $114 million versus Q1 of last year. And our industrial, automotive, and other business was up 20%, or 42 million. So overall, up 496 million versus the same quarter year, across all the industry segments. And then for Q2, we don't break out by segment for Q2, but for Q2 at the midpoint of our Q2 guidance, we would be up, again, versus Q2 of last year, we would be up 151 million at the midpoint, or 43%. So just remarkable growth, and we believe sustainable growth that's broad-based and continuing into Q2 and hopefully throughout fiscal 27.",
+   "startSeconds": 1794.67,
+   "endSeconds": 1902.79
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Steven Fox",
+   "speakerRole": "Analyst \u2014 Fox Advisor",
+   "text": "But just to be clear, this was mainly from existing programs where you were able to upside versus original expectations as opposed to new program ramps going faster than expected?",
+   "startSeconds": 1903.75,
+   "endSeconds": 1914.85
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "It's both. It's both existing programs. And I mean, new programs, as we ramp them, their immediate impact on revenue is not that significant because we're just beginning to ramp them. Obviously, new programs then become existing programs and they ramp rapidly, but it's a combination of both. We have a very healthy pipeline of new programs that we're ramping, but also, you know, programs that were new programs a couple of quarters ago that are now existing programs that we're ramping. So, let's say it's a combination of all of the above.",
+   "startSeconds": 1915.75,
+   "endSeconds": 1946.93
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Got it. Thank you very much.",
+   "startSeconds": 1948.01,
+   "endSeconds": 1949.23
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "You're welcome.",
+   "startSeconds": 1950.01,
+   "endSeconds": 1950.57
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. One moment for our next question. Our next question comes from the line of George Notter of Wolf Research. Your line is now open.",
+   "startSeconds": 1951.95,
+   "endSeconds": 1960.98
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "George Notter",
+   "speakerRole": "Analyst \u2014 Wolfe Research",
+   "text": "Hi, guys. Thanks very much. I wanted to ask about Building 11. It looks like you upsized the size of that building. Can you remind us how big the plan was for that building previously and then what it is now? And then also, just looking at the bigger supply chain environment, it feels like, you know, maybe componentry is becoming more readily available for you. I guess I'm inferring that based on the upside here and then the upside in terms of the guidance from December quarter, but maybe some comments on the supply chain environment would be great.",
+   "startSeconds": 1963.24,
+   "endSeconds": 1994.7
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "Thanks, George. So, first of all, on the capacity. So just to recap, our revenue capacity at the end of fiscal 2026 was about $5.8 billion. We have been aggressively increasing our capacity, and we expect our revenue capacity to be around $10 billion at the beginning of January, so in just a few months from now. But the biggest, you know, a significant increase in capacity. The biggest factor driving this will be the completion of Building 10 in Chonburi, which adds 2 million square feet or about $3.5 billion in revenue capacity. To put that in context, just in terms of the physical size, 2 million square feet is about the surface area taken up by 35 American football fields. So it's quite gigantic. And that revenue increase is, you know, about 75% of our actual FY26 revenue. We have commissioned our campus in NAVA, we call it NAVA1, the campus that we purchased recently, and that adds about $400 million of revenue capacity, as well as our expanded footprint in Santa Clara, which adds about $300 million. So all told, you know, we'll start the year at about 10 billion of capacity, and we continue to invest ahead of the demand. We're going to rapidly expand our manufacturing footprint to make sure we stay ahead of the demand we're seeing from our customers. To that end, you know, we're not stopping with building 10. We will be breaking ground on building 11 in Seanbury in January. We will probably, you know, coincide the ribbon-cutting for Building 10 with the groundbreaking for Building 11. Building 11 will add about 1.5 million square feet. You're right, that's maybe a little bit bigger than we originally thought. We tend to get a bit smarter as we go along. We learn a few things, and for Building 11, you know, we don't need much office space in Building 11 because we're more than covered with the other buildings on the campus. We don't need much warehousing space. So it's, you know, a lot of, let's say, as a percentage of the total space, a lot more of Building 11 will be manufacturing space. So about 1.5 million square feet or about $3 billion in revenue capacity. And it will take us about 18 months to build and should come online at the end of fiscal 2028. But based on the pipeline of business we see in front of us, we're already looking for potential new sites, both land but also buildings, to make sure we stay ahead of the demand. It's important to note, of course, that this expansion we funded with our own cash on our balance sheet. As you would have seen, our capex was significant last year as we purchased the Santa Clara operation. So we continue to fund this growth with our very strong balance sheet, and we continue to deliver ROIC north of 30%. So it's a very compelling business model that we have. All told, if you look at the total, let's say, capacity that we have, if you take Building 10, plus what we had before Building 10, plus NAVA, plus Santa Clara, plus Building 11, And if we build a building 12 in the future, which we can on the campus in Chonburi, you know, previously we had sized all of that at about $14 billion of capacity. We'd now revise that up to about 16. So building 11, we originally said it was about $2.1 billion of capacity. We now think that's closer to 3 billion as the revenue kind of per square foot continues to go in our favor. Smaller, denser, more revenue-dense products improve the revenue per square foot. So that revenue capacity that we're bringing on, you know, will be, like I say, about 10 billion in January. But when building 11 is completed, that will add another 3 to take us to 13. Building 12 will add another 3 to take us to 16. I mean, plus whatever we add in the meantime in terms of other capacity that we uncover as we continue to search for capacity. In terms of components, you know, we \u2013 I'm sorry, go ahead.",
+   "startSeconds": 1997.72,
+   "endSeconds": 2260.1
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "George Notter",
+   "speakerRole": "Analyst \u2014 Wolfe Research",
+   "text": "I was just going to ask about the follow-up question, the component supply chain question. Go ahead, please.",
+   "startSeconds": 2260.66,
+   "endSeconds": 2264.94
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "Yeah, I was going to say about the components. Yeah, we have been, you know, making good progress and getting our fair share, and thankfully in some cases our unfair share of the available components. You know, components are in tight supply across the board. Obviously, demand for everyone is very strong, but, you know, we've been fortunate. We've been able to keep ahead of that, and, you know, obviously, we could always ship more if we have more, but our approach is really to work with the customers and the suppliers to make sure we get what we need to meet the customer's demand and continue to add capacity to make sure that we're never capacity-gated in terms of our ability to grow. So, like I said, we'll continue to add capacity ahead of the demand, and we'll continue to work with the customers and the suppliers to make sure we keep the components supply lined up as well.",
+   "startSeconds": 2265.2,
+   "endSeconds": 2313.32
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you.",
+   "startSeconds": 2314.6,
+   "endSeconds": 2315.18
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "You're welcome.",
+   "startSeconds": 2315.84,
+   "endSeconds": 2316.38
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. One moment for our next question. Our next question comes from the line of Mike Genovese of Rosabla Securities. Your line is now open.",
+   "startSeconds": 2317.7,
+   "endSeconds": 2327.5
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Mike Genovese",
+   "speakerRole": "Analyst \u2014 Rosenblatt Securities",
+   "text": "Great. Thanks very much. First of all, On the transceiver OEMs that are coming in, how many, are we talking about one or are we talking about more than one transceiver OEM that's ramping with the company?",
+   "startSeconds": 2329.24,
+   "endSeconds": 2343.42
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "We have more than one.",
+   "startSeconds": 2344.9,
+   "endSeconds": 2346.84
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Mike Genovese",
+   "speakerRole": "Analyst \u2014 Rosenblatt Securities",
+   "text": "Is it more than two?",
+   "startSeconds": 2349.25,
+   "endSeconds": 2350.39
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "We're not going to say much more than that because, again, these are always, as always, Mike, they're confidential, sensitive conversations that are going on with the customers, and And we don't like to say too much, but we have more than one. Okay. Yeah, and we continue to ramp those nicely. They're becoming, as you can see, our growth in the data center business was up 78%, and we continue to see strong growth going into Q2.",
+   "startSeconds": 2351.75,
+   "endSeconds": 2381.57
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Mike Genovese",
+   "speakerRole": "Analyst \u2014 Rosenblatt Securities",
+   "text": "Perfect. And just most of my questions have been asked, so I'm going to ask about the CapEx and the financing. There was about 75 million of long-term borrowing in the quarter. What's the fiscal 27 CapEx plan, and why borrow rather than spun from cash?",
+   "startSeconds": 2383.21,
+   "endSeconds": 2400.77
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Csaba Sverha",
+   "speakerRole": "CFO",
+   "text": "So let me address the borrowing section first. So we have actually a favorable interest rate environment in Thailand",
+   "startSeconds": 2401.55,
+   "endSeconds": 2408.89
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Csaba Sverha",
+   "speakerRole": "CFO",
+   "text": "where the cost of borrowing is cheaper than breaking up our cash that is being invested in the U.S. So that's a simple financial decision. When we need cash for investment in Thailand, it's cheaper to borrow there than breaking the investment that it earns. So secondly, our capex plan, as you have seen, we had an outsized capex number in Q1 because of the Santa Clara campus purchase. Other than that, our capex is running at about 5% of revenue run rate, which has been somewhat consistent in the last fiscal year. Obviously, as building 10 comes online, it will be done by January, we will start building 11, so that we layer on the capex spending. As well as Seamus mentioned, we continue to search for additional capacity, so that should come through. We should see some even further increase in our capex spending for 2027. Having said that, if you take this large, chunky capacity addictions aside, our normal, I would say, capex run rate to support this outsized growth would be at about 5% of the revenue run rate for the year.",
+   "startSeconds": 2408.89,
+   "endSeconds": 2484.73
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Okay, thank you. You're welcome. Thank you. One moment for our next question. Our next question comes from the line of Tim Savageaux of Northland Capital Markets. Your line is now open.",
+   "startSeconds": 2486.25,
+   "endSeconds": 2501.12
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "Okay, good afternoon.",
+   "startSeconds": 2506.55,
+   "endSeconds": 2507.09
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Tim Savageaux",
+   "speakerRole": "Analyst \u2014 Northland Capital Markets",
+   "text": "Sorry about that. And congrats on the results and guidance. I kind of want to pick up where we left off last quarter, where you expressed some optimism of being able to accelerate revenue growth in fiscal 27 versus 26. I imagine you're feeling far more confident about that now, so I wanted to kind of follow up on that, which is, you You know, your first half growth rate was 47%, given where you guided. Talked about that growth being sustainable, and indeed, some new program ramps in the second half of the year. So, I guess a two-part question. You can get an update on your feelings about accelerating growth, and can you sustain something in that range that you're seeing in the first half for the second?",
+   "startSeconds": 2508.97,
+   "endSeconds": 2565.51
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "Thank you, Tim. You are nothing if not consistent. Yes, I think, you know, if you look at the growth we've been seeing, you know, it's pretty remarkable, really, to consider the growth, and it's across the industry segments, as I mentioned, the numbers I walked through a moment ago, you know, 51% in Q1, Q2, our guidance would have us at 43% growth. They're up 151 million year-on-year at the midpoint of the guidance, and we're continuing to add capacity as fast as we can. You know, Building 10, you know, we have a clear line of sight to what's going into Building 10 and when it's going into Building 10, hence our decision to pull the trigger on Building 11, but also to look for additional capacity that we can bring on, hopefully, before Building Building 11 is completed. Building 11 will take about 18 months from when we start, so somewhere around the middle of, you know, calendar 2028, so 18, 20 something months from now. That's when building 11 will come on stream, but we think we'll need capacity before that, so we're actively looking right now. Now, there's a few projects we're working on, but we're actively looking to bring on additional capacity. Again, both land, but also a factory space that we can get our hands on to bring on additional capacity. So, you know, I suppose my feelings about the accelerating growth are as positive as they were when we spoke approximately 90 days ago, if not a little bit more positive, I would say. Sustainability, certainly based on the signals we see from the customers who are really happy to show us the demand picture really as far as the eye can see, as far ahead as you can see. It appears to be very sustainable, but the nice thing, I suppose, about our business, Tim, as you know, is we tend to have an asset-like model, and our fixed cost is very low. So even in the doomsday scenario, if there is a downturn, we haven't added any real significant fixed costs. So we'll continue to grow and make sure we benefit from this upside environment that we're in, but also we're always mindful of, you know, being ready for if there is any kind of a downturn. So we're very optimistic about the future, but also we're pragmatic, and we're doing it in a way that we think is low risk and sustainable. So yeah, to answer the question, I think we're as optimistic as we were, if not a little bit more so than when we spoke 90 days ago, and we do believe that the growth continues to be sustainable. Again, because it's across all industry segments that we serve, and many, many customers.",
+   "startSeconds": 2568.52,
+   "endSeconds": 2743.56
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Tim Savageaux",
+   "speakerRole": "Analyst \u2014 Northland Capital Markets",
+   "text": "Okay, great. Appreciate that. Now, I wanted to follow up on the NPO-CPO front. Obviously, Lumentum talked about a $5 billion win here this morning, and they talked about similar type of numbers in OCS. Yes. I guess, how do you look at those two opportunities in terms of, you know, relative potential for Fabrinet, and, you know, it sounds like each of these could be, you know, multi-hundred million, if not billion-dollar businesses for you guys. Is that crazy to think about?",
+   "startSeconds": 2743.56,
+   "endSeconds": 2785.32
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "I think that's a fair way to think about it. And they're not even in the, if you like, the numbers yet. They're only just getting started. But they both look to be very, very, both look to have very strong demand. OCS, the demand forecast we see for OCS is very strong. And also for these various NPO programs that we're working on, looks to be very strong. So, yeah, either of these or both of these could be multi-hundred million dollar opportunities on their own. And as I said, they're just getting started. We haven't even really started to ship anything yet. But, yeah, they're very positive, we think, for our business.",
+   "startSeconds": 2785.88,
+   "endSeconds": 2826.54
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Tim Savageaux",
+   "speakerRole": "Analyst \u2014 Northland Capital Markets",
+   "text": "Great. Thanks very much.",
+   "startSeconds": 2829.07,
+   "endSeconds": 2830.09
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "Thank you, Jeff.",
+   "startSeconds": 2830.47,
+   "endSeconds": 2830.99
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. One moment for our next question. Our next question comes from the line of Ryan Koontz of Needham & Co. Your line is now open.",
+   "startSeconds": 2832.19,
+   "endSeconds": 2841.54
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Ryan Koontz",
+   "speakerRole": "Analyst \u2014 Needham and Co",
+   "text": "Great. Thanks for the question, and yeah, real nice numbers. I want to ask your view kind of at the macro level about the transceiver market in light of investor concerns that, you know, CPO and NPO are going to be, you know, highly candlestick. And maybe from your perspective, you have a little different view there from talking to your customers and your customers' customers about how you think about the durability of the datacom transceiver market and maybe how to fulfill models might be changing a bit. Obviously, you're seeing some real nice growth, some new screen shoots there. So anything you can share about the transceivers would be appreciated. Thank you.",
+   "startSeconds": 2843.84,
+   "endSeconds": 2884.26
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "Yeah. Yeah. Thanks. Thanks, Ryan. I think, you know, the idea that it's kind of either or or that CPO is just going to cannibalize the pluggable transceiver market is, I suppose, I'd be kind and call it reductive. I think it's a bit overly simplistic that you think that it's one or the other. We believe that pluggables will continue for a very long time, but that NPO and ultimately CPO will also continue to grow. So we don't really think it's one or the other for a long time to come. You know, if you saw the recent announcement from Cisco and NVIDIA, they announced a roadmap for ultra-dense small-form factor pluggables, this USFP product, you know, which which looks to, I guess, continue the pluggable architecture for many years to come. So, you know, we think we're ideally positioned to produce all the products in the space, pluggables, NPO, CPO. We're happy to work with the customers and really our mission is to just always be ready to produce the customers of the future, sorry, the products of the future for the customers, whatever that might entail, whether it's more dense pluggables or NPO or CPO or all of the above. So we don't see it as an either-or situation. We see it as an and and an also situation. Helpful.",
+   "startSeconds": 2884.26,
+   "endSeconds": 2970.96
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Ryan Koontz",
+   "speakerRole": "Analyst \u2014 Needham and Co",
+   "text": "Thanks for that. And maybe just a follow-up there with regards to your strength on the datacom side of the world as well as telecom side of the world. The middle ground there is coherent light. Have you announced any coherent light wins or is that a market you feel like you're well positioned for?",
+   "startSeconds": 2971.08,
+   "endSeconds": 2988.42
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "Yeah, I mean, we feel we're very well positioned. You know, those products fit perfectly into our kind of capabilities. We haven't announced anything specific in that market, but, yeah, they would fit very well with our capabilities.",
+   "startSeconds": 2989.26,
+   "endSeconds": 3003.82
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Ryan Koontz",
+   "speakerRole": "Analyst \u2014 Needham and Co",
+   "text": "Great. Thanks. That's all I have.",
+   "startSeconds": 3006.15,
+   "endSeconds": 3007.27
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "Thank you, Ryan.",
+   "startSeconds": 3008.07,
+   "endSeconds": 3008.71
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. I'm showing no further questions at this time. I'll now turn it back to Seamus Grady for closing remarks.",
+   "startSeconds": 3010.13,
+   "endSeconds": 3015.17
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Seamus Grady",
+   "speakerRole": "Chairman",
+   "text": "Thank you for joining our call today. We're off to an excellent start in fiscal 2027 with year-over-year top-line growth of nearly $500 million, or 51%, and strong momentum continuing into Q2. We are staying ahead of the incredible demand by aggressively expanding our capacity as we see contributions from existing programs and new program ramps driving our rapid growth. We look forward to speaking with you again next quarter. Thanks again, and goodbye.",
+   "startSeconds": 3016.67,
+   "endSeconds": 3044.49
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you for your participation in today's conference. To just conclude the program, you may now disconnect.",
+   "startSeconds": 3046.19,
+   "endSeconds": 3050.51
+  }
+ ],
+ "corrections": []
+}

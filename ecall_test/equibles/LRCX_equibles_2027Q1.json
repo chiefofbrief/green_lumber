@@ -1,0 +1,729 @@
+{
+ "eventId": "18aa3fb3-cbf6-47a0-a194-fb93fd5a8038",
+ "ticker": "LRCX",
+ "eventTitle": "Lam Research Corporation's September 2026 Earnings Conference Call",
+ "callDate": "2026-10-21T00:00:00+00:00",
+ "fiscalYear": 2027,
+ "fiscalQuarter": 1,
+ "turnCount": 89,
+ "totalTurnCount": 89,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Good day, and welcome to the Lam Research Corporation's September 2026 Earnings Conference Call. All participants will be in listen-only mode. Should you need assistance, please signal a conference specialist by pressing the star key followed by zero. After today's presentation, there will be an opportunity to ask questions. To ask a question, you may press star than 1 on your telephone keypad. To withdraw your question, please press star than 2. We ask that you please limit yourself to one question and a single follow-up. Please also note, today's event is being recorded. I would now like to turn the conference over to Ram Ganesh, Vice President, Investor Relations. Please go ahead.",
+   "startSeconds": 0.0,
+   "endSeconds": 40.88
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Ram Ganesh",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, and good afternoon, everyone. Welcome to the LAM Research Quarterly Earnings Conference Call. With me today are Tim Archer, President and Chief Executive Officer, and Doug Bettinger, Executive Vice President and Chief Financial Officer. During today's call, we will share our overview on the business environment, and we'll review our financial results for the September 2026 quarter and our outlook for the December 2026 quarter. The press release detailing our financial results was distributed a little after 1 p.m. Pacific time. The release and the accompanying presentation slides for today's call can be also found on the investor section of the company's website. Today's presentation and Q&A include forward-looking statements based on our current beliefs, expectations, and assumptions. These statements are subject to risks and uncertainties, and actual results could differ materially from those expressed or implied in such statements. For a discussion of factors that could cause actual results to differ materially, please refer to the risk factors in our most recently filed periodic reports on Form 10-K and Form 10-Q and subsequent filings with the SEC and the cautionary statement in the accompanying presentation slides. Today's discussion of our financial results will be presented on a non-GAAP financial basis Unless otherwise specified. A detailed reconciliation between GAAP and non-GAAP results can be found in the accompanying presentation slides. This call is scheduled to last until 3 p.m. Pacific time. A replay of this call will be made available later this afternoon on our website. And with that, I'll hand the call over to Tim.",
+   "startSeconds": 42.2,
+   "endSeconds": 141.48
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Timothy M. Archer",
+   "speakerRole": "CEO",
+   "text": "Thanks, Ram, and thank you to everyone joining us today. In the September quarter, LAM again delivered record revenue and profitability. Gross margin, operating margin, and EPS all reached new highs, with operating margin topping 40% for the first time. Our performance throughout the year reflects the broad strength of our product portfolio and a relentless focus on operational execution as AI continues to drive unprecedented semiconductor demand and increasing device complexity. Including the midpoint of our December quarter guidance, we expect calendar year 2026 systems revenue to grow well over 40% year-on-year. Rising deposition and etch intensity across all device types and advanced packaging solutions is continuing to drive greater opportunity for LAM. Over the past few years, increasing device complexity and a push towards greater 3D scaling have driven a four-point expansion of our served-available market, or SAM, as a percentage of WFE. When combined with share gains from products addressing this growing SAM, we expect 2026 to mark our third consecutive year of WFE outperformance. For calendar year 2026, we expect WFE in the mid-$150 billion range. Our preliminary 2027 WFE outlook is for more than $200 billion of spending, with percentage growth led by DRAM, followed by Leading Edge Foundry Logic and NAND. As we move into calendar year 2027, we see cleanroom space availability and supply chain constraints for certain components continuing to limit chipmakers and equipment companies' ability to fully meet end demand. We are actively working with our suppliers to accelerate their capacity expansion plans, and are confident LAM is well-positioned to deliver on the strong demand we see ahead. Underpinning our outlook for WFE growth is the continued rapid adoption of AI by enterprises and consumers. It is reported that average weekly token usage is up roughly 250-fold in the past 18 months. As AI moves increasingly towards autonomous agentic workflows, demand for compute, memory, and storage solutions continues to expand. For example, in NAND, AI performance and economics are driving demand for multiple tiers of storage, each optimized for different workloads. QLC today provides cost-effective storage for rapidly growing AI data volumes. TLC storage is used as a high-bandwidth tier for context memory and KV cache workloads. An SLC-class NAND is emerging for low-latency, high-speed access in agentic AI. We believe adoption of an SLC storage tier could become a meaningful driver of NAND wafer capacity. Converting from TLC to SLC-class devices reduces bits per device by roughly three times. Said differently, for each percentage point mixed shift of NAND bits to SLC-class devices, approximately 2% more installed wafer capacity will be needed to support the same bit demand. Incremental growth in BIT demand would further amplify wafer capacity requirements. We expect all three storage tiers to grow, increasing the value and strategic importance of NAND. We believe LAND is best positioned to benefit from this inflection. We have the industry's largest installed base of NAND systems and a comprehensive product portfolio spanning all critical deposition and etch steps. Any increase in NAND bit demand, whether satisfied through install-based upgrades or capacity additions, will generate additional need for LAM's tools and technology. FoundryLogic and DRAM are seeing a similar device-level evolution to satisfy AI's emerging performance requirements. From advanced patterning and backside power to next generation packaging, we see billions of dollars of potential SAM expansion and share gain opportunities for LAM in the years ahead. We are seeing the impact of our targeted investments in Foundry Logic and DRAM products in our calendar year 2026 results. These two market segments have accounted for approximately 80% of LAM's systems revenue growth year to date. A good example is our focus on advanced patterning requirements for Foundry Logic and DRAM. With each technology node bringing more stringent EUV pattern fidelity and defectivity requirements, LAM's Akara etch, Conductor etch, and Aether dry resist tools are being paired to deliver unprecedented scaling capability. Importantly, these tools are also helping improve the productivity of DRAM scaling at a time when maximizing fab output is a critical priority for our customers. Multiple chip makers are adopting Akara for its ability to etch very high aspect ratio features with exceptional profile control, while at the same time delivering up to a 50% reduction in wafer-to-wafer and lot-to-lot variability, and up to a 50% gain in wafer output per fab footprint. Similarly, LAM's Aether Dry Resist solution has demonstrated sub-10 nanometer resolution at the highest pattern density and fidelity with high NA EUV. It helps achieve this result while requiring 10% lower exposure dose, improving scanner productivity and reducing patterning cost per wafer. Aether solutions are already ramping in HBM high-volume manufacturing with low NA EUV, and we see additional insertion opportunities ahead across both DRAM and FoundryLogic customers. As a result, we now expect cumulative Ether-related revenue to reach approximately $2.5 billion by the end of the decade, roughly $1 billion above our prior expectations. Backside power is another example where LAM's strength in deposition and etch is evident. Separating power and signal routing allows for thicker backside metallization to reduce resistance and improve power efficiency. Implementation increases process complexity, driving the need for more deposition, plating, and etch steps. As customers ramp backside power at 2 nanometer and below, our production-proven Vector, Sabre, and Flex tools are well-suited to the task. Vector provides industry-leading footprint density and wafer-to-wafer repeatability with its unique quad architecture. Sabre is the global industry benchmark for electroplating due to its high productivity and superior on-wafer performance. Flex delivers high-throughput dielectric etch with low defect levels, leveraging its differentiated small-volume chamber design and confined plasma. New materials such as molybdenum are also being introduced to enable more efficient electrical connections between the backside and front side of the wafer. For this emerging application, our HALO tool is gaining traction by enabling both plasma and thermal processes within a single chamber while delivering industry-leading productivity. We are gaining share in this expanding backside power SAM opportunity and recently secured tool of record wins for all four products at a leading customer. In advanced packaging, our market-leading Syndion product is winning advanced logic and HBM TSV applications. Syndion's differentiated hardware design enables rapid process switching to deliver highly uniform TSV profiles, smooth sidewalls, and high-volume productivity. Recently, we attained four new positions across multiple customers. Our Stryker ALD product also achieved multiple TSV liner wins due to the film's superior step coverage and low etch rate. Beyond TSV applications, we secured additional Vector and Teos 3D wins for high-energy bonding films and inter-die gap fill applications by delivering lower defectivity for thick film deposition. With its high deposition and etch intensity, advanced packaging has become a major growth driver for LAM. For next-generation AI and high-performance computing devices, customers are increasingly turning their sights towards panel-level packaging to scale manufacturing. Our panel-level packaging portfolio continues to gain momentum across fan-out packaging, glass core substrates, and emerging substrate and interposer architectures. Today, we have shipped panel plating systems to more than 20 customers worldwide across panel sizes ranging from 300 by 300 millimeter to 600 by 600 millimeter. Customers continue to select our Callisto platform for its differentiated coplanarity and plating uniformity performance across bumps, pillars, and redistribution layers. Callisto is also well positioned to benefit from increasing adoption of glass core substrates through emerging through glass via applications. Given our customer engagement, install base growth, and technology leadership, we expect to achieve panel-level packaging market share that surpasses the strong position we already hold in current wafer-level packaging. And finally, turning to CSBG, we are set to exit calendar year 2026 with solid momentum, with annual revenue expected to grow more than 30% year over year. This is more than twice the rate of our long-term target set at our last analyst day. Growth is broad-based across upgrades, spares, and services, supported by high fab utilization and customers' continued focus on installed base efficiency. The value we are delivering with Equipment Intelligence and Dextro Cobots recently helped us secure performance-based service contracts with multiple memory manufacturers. We expect CSBG momentum to continue in calendar year 2027, with revenue growing over 15% year-over-year. So to wrap up... We believe the industry is in the early stages of a multi-year investment cycle, with customer visibility extending through 2028. Increasing manufacturing complexity, new materials integration, and advanced packaging are driving higher deposition and etch intensity across device segments. Our technology leadership, growing install base, and strategic investments in product innovation and manufacturing capacity position LAM to capitalize on these inflections and drive sustained outperformance. Thank you, and here's the comment.",
+   "startSeconds": 142.26,
+   "endSeconds": 816.56
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Great. Thank you, Tim. Good afternoon, everyone, and thank you for joining our call today during what I know is a very busy earnings season. We were pleased with our continued strong execution in the September quarter. Resulting in our fifth consecutive quarter of record revenue, as well as record gross margin, operating margin, and earnings per share. September quarter revenue was $8.22 billion, which was up 22% sequentially and up 54% from the same period in 2025. The deferred revenue balance at quarter end was $2.66 billion, which was an increase of $227 million from the June quarter. This grew primarily due to increased sales volume, and it was partially offset by a decrease in customer down payments. From a market segment perspective, September quarter systems revenue in memory was 46%. Which was consistent with the prior quarter. On a dollar basis, this represented a record level for memory, and it was up 120% from the same period in 2025. Within memory, non-volatile memory accounted for 26% of our system's revenue, up from the June quarter's level of 23%. On a dollar basis, NAND revenue increased approximately 40% sequentially as the industry continued spending on conversions to 256-layer and above-class devices. We are seeing initial spending on 384-layer class devices. DRAM revenue reached a record growing sequentially on a dollar basis, but down a little bit on a percentage basis from 23% of systems revenue in the June quarter to 20% in the September quarter. DRAM spending remained focused on technology additions and upgrades across the one alpha, one beta, and one gamma nodes that is enabling DDR5, LPDDR5, and more importantly, high bandwidth memory. Foundry also achieved record revenue. Its strength, or excuse me, its share of systems revenue increased to 46% from 44% in the June quarter. Strengthened quarter was driven by investment in leading-edge nodes, including advanced packaging, as well as mature node spending in China. And finally, logic and other were 8% of our systems revenue in the September quarter, slightly down from the prior quarter's level of 10%. Most of the spending here was targeted at leading-edge process nodes. Let me now discuss the regional composition of our total revenue. China contributed 35% of revenue, up from the June quarter level of 26%. We saw strong investments here by both domestic and multinational customers. In the December quarter, we expect China will represent a significantly lower percentage of our total revenue compared with the September quarter. Korea's contribution to revenue in the September quarter remained unchanged from the June quarter level at 20%. The Taiwan region contributed 18% of revenue, down from the June quarter at 27%. The Customer Support Business Group generated a fourth consecutive quarter of record revenues at nearly $2.5 billion in the September quarter. This was up slightly from the June quarter and 40% higher than the same period in 2025. Each component of CSBG remained strong with the prior quarter. Turning to the gross margin performance, the September quarter came in at an all-time record of 52.4%. Improving from the June quarter level of 52% due to favorable customer and product mix. Additionally, we continue to balance our cost and pricing postures. Operating expenses for the June quarter were $1 billion, up from the prior quarter amount of $916 billion. The increase was primarily driven by higher incentive compensation due to our increased profitability levels. We are also investing incremental resources to support growing programs like Akara, HALO, Panel Form Factors, and Dextro. R&D accounted for nearly, or excuse me, approximately two-thirds Thank you. Operating margin for the September quarter was another record at 40.2% compared to the June quarter level of 38.4%. This improvement reflected stronger gross margins and continuing operating leverage as our business scales. The non-GAAP tax rate was 16.5% for the quarter compared to 11% in the June quarter and in line with our expectations. The increase was primarily driven by a higher U.S. tax rate on foreign earnings, as well as expected shifts in the geographic mix of income. We expect the tax rate to remain in this range for the December quarter and likely beyond. I'd encourage everyone to make sure they have their earnings models updated to this higher tax rate. Other income expense for the September quarter was approximately $16 million in income compared with $19 million in expense in the June quarter. The improvement in OI&E was due to foreign exchange fluctuations, higher interest income, as well as favorability in our venture portfolio. And as we've talked about in the past, you should expect to see some variability in OI&E quarter to quarter dictated by market factors. For the September quarter, diluted earnings per share were a record at $2.20. The diluted share count was roughly 1.26 billion shares, which was relatively unchanged with the June quarter. Let me pivot to capital return. We allocated approximately $1 billion to share repurchases, and we paid $325 million in dividends in the September quarter. During the quarter, we entered into an accelerated share repurchase structure that will continue to execute in the December quarter. We returned approximately 41% of free cash flow in the quarter and 59% in the calendar year to date. I would point out that we also used $750 million to pay down maturing debt during the year. Our long-term plans remain to return 85% of free Good cash flow to shareholders. We have $3 billion remaining at our board-authorized share-for-purchase program. Our cash and short-term investments totaled $7.5 billion at the end of the September quarter, which was up from $5.6 billion at the end of the June quarter. The factors behind the increase were cash-from-operating activities, partly offset by our capital return activities as well as capital expenditure. The September quarter was also a record for our free cash flow, coming in at $3.24 billion in the quarter. And as I mentioned last quarter, we've been increasing our cash levels a little bit to support growing business volumes, as well as capital investments in this growing demand environment. The sales outstanding were 63 days in the September quarter, a decrease At least from 72 days in the June quarter. Inventory at the September quarter end totaled $4.6 billion, which was an increase of $274 million from the June quarter, as we're building inventory to meet the expected future demand for our products. Nonetheless, inventory turns continued to strengthen to 3.4 times versus three times in the prior quarter. I would just mention this was the highest level of inventory turns in nearly seven years. Our non-cash expenses for the September quarter included approximately $115 million in equity compensation, $106 million in depreciation, and $16 million for amortization. Capital expenditures in the September quarter were $258 million, which was up from the June quarter at $189 million. Capital spending grew as we continued to increase our lab infrastructure and expand our manufacturing facilities globally. We ended the September quarter with approximately 24,300 regular full-time employees, which was a growth of approximately 1,900 people from the prior quarter. Headcount increased primarily We are currently in our factory and field teams to support expanding manufacturing activities. And growing tool installations. We also added Headtown and R&D. Now, let's turn to our non-GAAP guidance for the December 2026 quarter. We're expecting revenue of $8.6 billion, plus or minus $400 million. I would mention that this revenue guide This revenue guide would have been a bit higher, if not for some near-term supply chain constraints that we are actively managing. We're expecting gross margin of 52.5% plus or minus one percentage point. This is improving a little bit in spite of headwinds related to customer mix. We're expecting an operating margin of 40.5% plus or minus 1 percentage point. And finally, earnings per share of $2.33 plus or minus 15 cents based on a share count of approximately 1.253 billion shares. So let me wrap up. We continue to execute our strategy for outperformance, delivering another quarter of record revenue and profitability. Operating margin exceeded 40% for the first time in our history, and we're guiding for this to expand slightly. We're increasing R&D investment to strengthen the already strong product portfolio that we have. We're also investing in the infrastructure needed to support the growing demand we expect in the future. These activities continue to deliver a return-uninvested capital level that is comfortably above the competition. Operator, that concludes our prepared remarks. Tim and I would now like to open up the call for questions.",
+   "startSeconds": 817.42,
+   "endSeconds": 1494.02
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. We will now begin the question-and-answer session. To ask a question, you may press star than 1 on your telephone keypad. If you're using the speakerphone, we ask that you please pick up your handset before pressing the keys. If at any time your question has been addressed and you'd like to withdraw your question, please press star than 2. And once again, we do ask that you please limit yourself to one question and a single follow-up. Today's first question comes from Timothy Arcuri at UBS. Please go ahead.",
+   "startSeconds": 1495.16,
+   "endSeconds": 1524.39
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Timothy Arcuri",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Thanks a lot. Doug, I don't think I've ever seen a quarter where you grew systems 35% Q1Q, so kudos on that. You did talk about the near-term constraints. I guess you can see that from payables. I think payables were up like $1.3 billion. So can you give us a sense? Is it fair to say this is costing you like $300 million to $400 million? Is that like a reasonable number to assume that that's costing you in the guidance for December? And do you get that back in March? So do you get back on this sort of 10% plus or minus systems growth in March? Do you actually get that back? Thanks.",
+   "startSeconds": 1526.04,
+   "endSeconds": 1559.76
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Yeah, Tim, that's a good question. I'm not going to put a specific number on it. In the script, I said it would have been a little bit higher. So it would have been a little bit higher. And yeah, Tim, to the extent that it's something we would have shipped in December, because of timing, we will ship that in the March quarter.",
+   "startSeconds": 1560.71,
+   "endSeconds": 1577.31
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Timothy Arcuri",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Okay, Doug. And then can you just talk about \u2013 there was a call hosted by a big memory company today, and they were talking about 4F squared. And they were saying that they're going to prioritize 3D DRAM rather than 4F squared. And your stock traded down, which was a bit odd to me. It seems that people don't really understand what your position is there. So, Tim, I wonder if maybe you can talk about that. Can you talk about how you do in a 3D world versus a 4Square world and what you're seeing in terms of your customers' DRAM roadmaps? Thanks, Tim.",
+   "startSeconds": 1579.47,
+   "endSeconds": 1611.59
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Timothy M. Archer",
+   "speakerRole": "CEO",
+   "text": "Sure. Obviously, we don't know exactly what the reaction was or why people would have reacted in that way, because we've said for a long time that as all device architectures go 3D, etch and deposition intensity rises. Now, I would say that in some ways, interestingly, The longer it takes to get there, the more we're seeing momentum for some of our other scaling activities. And so we focused on this, even in this call, advanced patterning. You know, if you want to extend the current architecture in which devices are getting, patterns are getting even smaller, that's why we're starting to see this uptick in processes like Aether, processes like Akara for Conductor Edge. You know, the processes that are needed to etch and create those smaller structures. So I would say in the short term, etch and depth intensity are rising, and if really we're making a leap right from 6F squared to 3D DRAM, then etch and depth intensity is going to rise even faster, even sooner than we would have thought, and that's a great thing. Okay, Tim, thank you. Yep, thanks, Tim.",
+   "startSeconds": 1613.6,
+   "endSeconds": 1681.53
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. And our next question today comes from Melissa Weathers at Deutsche Bank. Please go ahead.",
+   "startSeconds": 1682.57,
+   "endSeconds": 1686.95
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Melissa Weathers",
+   "speakerRole": "Analyst \u2014 Deutsche Bank",
+   "text": "Hi, thanks so much for the question. I wanted to also ask on the supply constraints. I think you said you're working with your supply chain to make sure some of those bottlenecks get resolved. Can you just give a little more color on what actions you're taking? Could you consider any co-investments or help on the capital side with those guys? Just what needs to happen to relax those constraints?",
+   "startSeconds": 1687.9,
+   "endSeconds": 1710.22
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Listen, Melissa, yeah, I mean, we're always working with our supply chain to make sure they're ready for the demand environment that we see. But given how strong things have been, we're seeing a little bit of tightness. I'm not going to get into specifically where it is, except I would tell you that we're managing it just like we always do. We'll continue to do that. But it just got a little bit tight in the corner. I have every expectation we'll effectively manage this as well as anybody in the industry will. And, yeah, if we needed to make some level of investments, we'd be open to that. But, frankly, a lot of our suppliers are well-capitalized and can manage this on their own from a financial standpoint. Tim, would you add anything?",
+   "startSeconds": 1711.77,
+   "endSeconds": 1750.55
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Timothy M. Archer",
+   "speakerRole": "CEO",
+   "text": "No, I think that's correct. I mean, for those of us who are around during the COVID shortages, this is nothing like that. We learned a lot of lessons during that period. And, in fact, just in the last two months, we've hosted a couple of big events with our global suppliers is to really lay out, you know, what we have in terms of expectations for growth into the next couple of years. And, you know, where you can run into problems is, you know, um, Within our own products, as we talk about etch and deposition intensity increasing in certain parts of our business, like we talked about advanced packaging, for instance, really being a major driver of growth for Lam, you can find certain suppliers that are seeing percentage growth of our demand of them rising even much faster than Lam itself is growing. And so, yeah, I think we have been very clearly communicating that to those suppliers and really asking for transparency to the help they need to keep up with the pace that we're dragging in the industry. And I think we'll be caught up very shortly.",
+   "startSeconds": 1750.75,
+   "endSeconds": 1807.72
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Melissa Weathers",
+   "speakerRole": "Analyst \u2014 Deutsche Bank",
+   "text": "Thanks for that. And then on the NAND spending cycle and that upgrade opportunity that you guys have been talking about, you pulled it in last quarter. And then it's nice to hear about the 384 layer devices that I think are starting to, you guys are shipping to. So can you update us on where you, like what inning you think we're at in that NAND upgrade cycle? What trends are you seeing? And yeah, maybe any forward looking. Comments on the SLC and some of those new opportunities.",
+   "startSeconds": 1809.64,
+   "endSeconds": 1840.43
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Timothy M. Archer",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think in turn, you know, there's still room to go on the upgrade cycle. In fact, you know, when you're in a period of the... So high demand actually taking tools offline to do the upgrade sometimes is also a scheduling challenge for customers and for us. But, you know, I'd say that we're working our way through that, and we said that we would be finishing that, you know, in 2027. And so, but we also pointed out that then you just roll to sort of the next upgrade cycle. And so remember, that upgrade was from the 128 layer to kind of into the 200 layer class devices. And as you just mentioned, people were already moving into the 300. 400 layer devices. We've been engaged on those in R&D for quite some time. But I think the real thing we wanted to point out today is that while we used to just talk about layer counts as the driver for LAM equipment demand and wafer capacity needs, now you're really seeing this separation of storage tiers and each of the devices within NAM starting to be more specialized to different workloads within AI. And that actually, just like it did in DRAM with HBM and the impact on\u2026 Bits that could be manufactured per wafer, you're starting to see the performance needs of AI start to create a need for higher performance, low latency devices. And I think we've just had a customer talk in some detail about that opportunity. I think that's going to drive NAND, wafer capacity demand, and intensity for LAMS equipment. Thanks, Melissa.",
+   "startSeconds": 1841.73,
+   "endSeconds": 1938.62
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "And our next question today comes from Krish Sankar with TD Cowan. Please go ahead.",
+   "startSeconds": 1940.3,
+   "endSeconds": 1944.7
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Krish Sankar",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Yeah, hi, thanks for taking my question. I have two of them. Doug or Tim, when I look at your Q4 guide, you know, I understand you're talking about mid-150 billion WFV, but the implied WFV for Q4 is like almost 180 billion or so. I'm just wondering, are there any episodic revenues in Q4, or is some of the price increases that the front-end semi-equipment companies are doing impacting Q4 and kind of, you know, making the WFV number larger? And then I have a quick follow-up.",
+   "startSeconds": 1945.48,
+   "endSeconds": 1972.3
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Yeah, Chris, no, there's nothing unique or one-off or episodic, to use your word, in the December quarter. It's just consistent with customer demand, frankly, and like I alluded to, it would have been a little bit higher if not for some of these supply chain constraints, but there's not anything one-off.",
+   "startSeconds": 1973.13,
+   "endSeconds": 1988.15
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Krish Sankar",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Got it. And then I guess a quick follow-up. I think in your prepared comments, you mentioned China would be significantly lower in December versus September. Kind of wondering, can you quantify that? How will the mix look like? Because it seems like September quarter was a surprise on the upside with both multinationals and domestics coming in.",
+   "startSeconds": 1989.59,
+   "endSeconds": 2007.57
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Yeah, Chris, to us it wasn't a surprise. It was exactly as expected. And yeah, I mean, the domestic customers in September were strong, but so were the global multinationals. Yeah, expected in December will be meaningfully down, driven by the domestic customers in China. I expect in the December quarter, the multinationals in China likely continue to be reasonably strong, but the percent of revenue in China will be meaningfully down in the December quarter.",
+   "startSeconds": 2008.62,
+   "endSeconds": 2036.72
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Krish Sankar",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Thanks a lot, Doug.",
+   "startSeconds": 2038.26,
+   "endSeconds": 2039.1
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Yeah, thanks, Chris.",
+   "startSeconds": 2040.12,
+   "endSeconds": 2040.88
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "All right, our next question today comes from Harlan Sir at J.P. Morgan. Please go ahead.",
+   "startSeconds": 2042.02,
+   "endSeconds": 2046.04
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Harlan Sir",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Yeah, good afternoon. Thanks for taking my question. On CSBG, 36% growth first nine months of this year, four-year outlook greater than 30%, very, very strong. The growth still wins, I assume, higher spares as customer utilizations are at record levels. Higher sales of higher dollar value upgrades for NAND and maybe strengthen reliance, right, as the mature sectors of the market start to come back. And of course, you have your intelligence services offerings. Can you guys just rank order these growth drivers? And more importantly, on a year-over-year basis, how much higher are CSBG operating margins? I'm just wondering if mix and volume dynamics within CSBG are contributing to the strong overall operating margin profile.",
+   "startSeconds": 2047.4,
+   "endSeconds": 2091.08
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Timothy M. Archer",
+   "speakerRole": "CEO",
+   "text": "Yeah, I'll let Doug talk about the rank order in terms of financial impact in the short term, but, you know, if I were to rank order them in terms of my excitement, clearly, as we've talked about, you know, we see equipment intelligence, the cobot-driven maintenance, the performance-based service contracts we talked about as really kind of the new part of our CSBG business that's really catching on. And, you know, we're in an environment right now where, you know, just as there was an earlier question about if people are trying to shrink devices even faster to get more bits or more performance out, you know, that creates an intolerance to variability in the process, whether that's in the process control or the maintenance. And that's exactly where equipment intelligence and co-bots come into play. So we're seeing strong pull for that element, and that's something new for our CSBG business. And so I'm very excited about that becoming a bigger growth driver for us than it has been in the past. And I'll let Doug talk about upgrades, spares, and everything else.",
+   "startSeconds": 2093.3,
+   "endSeconds": 2155.86
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Yeah, Harlan, you know, we don't specifically give you hard numbers on each of the individual subcomponents. What I would tell you relative to strength of each of them, though, given how strong utilization in the industry, spares and service are just humming along, as you would expect. I've always said SPIRS is the biggest individual component, and that continues to be true, but I'm not going to be specific on the other ones. But what you alluded to is right. Given where we add in the NAND conversion slash upgrade cycle, that portion of the business continues to be strong. And yes, Reliant did quite nicely last quarter, given the strength of investment at material node spending. And I expect you'll see all of these trends continue into next year.",
+   "startSeconds": 2155.98,
+   "endSeconds": 2199.47
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Harlan Sir",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "And I appreciate that. And then as a follow-up, you know, the supply tightness and leading-edge foundry logic is creating tightness in mature and specialty nodes, analog power, microcontrollers. Foundry supply here is tightening very rapidly, right? Looks like mature foundry suppliers, internal IDM factories, they're kind of all increasing capacity. You just said that this is reflected in your reliance business. But if I exclude China, Are you anticipating this segment of your customer base to grow this year?",
+   "startSeconds": 2200.72,
+   "endSeconds": 2231.52
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Probably not in a meaningful way this year, Harlan. I do expect as we get into next year that material spending outside of China will be strong because of the dynamics you were just referring to. I'm not sure that it's really sticking out quite yet in 2026.",
+   "startSeconds": 2235.58,
+   "endSeconds": 2251.28
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Harlan Sir",
+   "speakerRole": "Analyst \u2014 J.P. Morgan",
+   "text": "Got it. Thank you.",
+   "startSeconds": 2252.7,
+   "endSeconds": 2254.14
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Yeah, thanks, Harlan.",
+   "startSeconds": 2255.08,
+   "endSeconds": 2255.98
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. And our next question today comes from Shrini Pajuri with RBC Capital Markets. Please go ahead.",
+   "startSeconds": 2257.36,
+   "endSeconds": 2263.02
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Shrini Pajuri",
+   "speakerRole": "Analyst \u2014 RBC Capital Markets",
+   "text": "Thank you. Tim, I'm looking at your systems business growth. I think last year you were up 40%, and then this year you're probably going to grow 45%, you know, both well about the WFE growth. So looking out to next year, you know, given your $200 billion plus outlook, roughly 30%, let's say, you know, I suspect, you know, you expect to outgrow that market next year as well. Can you talk about what are the drivers? Is it driven by any particular end market like NAND or DRAM or any product line or anything else you can comment on? It will be helpful.",
+   "startSeconds": 2264.61,
+   "endSeconds": 2298.61
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Timothy M. Archer",
+   "speakerRole": "CEO",
+   "text": "Yeah, I guess I would, at a very general level, I would say it's driven by the increase in deposition and edge intensity across all devices. And, you know, if there were a few things I'd point out just as, you know, maybe obvious trends in the market, you know, LAM's exposure in the advanced packaging space is extremely high. And I think advanced packaging continues to, you know, play an even more vital role in just about every device that's feeding into AI today. And so that's, I think, a great position where we'll see outperformance. And we talked even about that extending in the panel level. But, you know, it really is in every device. I mean, you see NAND layers growing. You see new architectures coming to NAND. You see, you know, we talked a little bit about the emergence of SLC class NAND. You're starting to hear from our customers. Foundry Logic, we've talked about success in Gate all around. You know, we invested four or five years ago in an entire set of products focused on improving our position in Foundry Logic and VRAM. You know, and I commented on the fact that, you know, that today, Hey, those products are driving a significant portion of our growth here in the years in which FoundryLogic and DRAM are leading the charge on growth, and so we're extremely happy with that. NAND is yet to emerge to its full potential from our perspective, and I think you're starting to hear about it and the strategic role it can play in AI. And so, I don't know, it's hard to project exactly. We'd love to see all the devices grow, but I think the single greatest theme is... Regardless of which device we're talking about, deposition and etro play a greater role in 2027. And if you think about, we had this model, which was the $100 billion of AI CapEx being about $10 billion in WFE. But the important thing is that $10 billion next year, You know, LAM's opportunity in that $10 billion would be even greater than it is this year because of the device evolution. And so I think that's, that, that, that intensity is just the way to think about LAM's opportunity.",
+   "startSeconds": 2300.16,
+   "endSeconds": 2425.92
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Shrini Pajuri",
+   "speakerRole": "Analyst \u2014 RBC Capital Markets",
+   "text": "Right. And then maybe on the gross margins, Doug, your guiding actually slight increase despite, you know, you highlighted some customer mix headwinds. I'm suspecting that's related to China. So I guess on a normalized basis, as we look out to the next few quarters, you know, once China normalizes, how should we think about gross margins? I mean, you know, in the past, you did talk about some pricing actions, and of course, you have the cost and efficiency improvements as well. So, just curious as to how we should think about gross margins as we go into next year.",
+   "startSeconds": 2427.8,
+   "endSeconds": 2460.68
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Yeah, listen, in the near term, Sherini, I think you're going to be plus or minus the level that we're at. We did suggest over the next several years we see an opportunity to expand gross margin in the mid-50s, so you kind of triangulate yourself between these two points. But in the near term, it'll bounce around generally where it is. And yeah, the things that contributed to our very strong gross margin as well as our expectation of how we're going to drive improvement into the future are new product introductions, right? We've got some very nice technically differentiated new products like Akara and Aether. We're excited about where that's all going to trend from a profitability standpoint. We've talked about our close-to-customer strategy relative to how we're manufacturing closer to where the fabs are, and that's contributed and still has a little bit of juice left to squeeze there. And then we've also talked about the fact that we're working on pricing. All of those things have contributed to getting us to the all-time record level that we printed in the September quarter, and levers we're going to keep trying to pull as we go into the future to get to that mid-50s that we've said we were going to drive towards. Thanks, Mike. Thanks, Rainey.",
+   "startSeconds": 2461.86,
+   "endSeconds": 2534.29
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. And our next question today comes from Vivek Arya with Bank of America Securities. Please go ahead.",
+   "startSeconds": 2534.55,
+   "endSeconds": 2540.83
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Vivek Arya",
+   "speakerRole": "Analyst \u2014 Bank of America Securities",
+   "text": "Thanks for taking my question. For the first one, if I look at last year, you were able to kind of consistently expand your WSE expectations. I think you started the year at mid-130s. You know, now it's like mid-150s. So I'm curious, what helped you increase WSE expectations right last year? And then what are the constraints next year that you think can be resolved to help do better than this 30% or so industry growth? And I know you mentioned some, you know, constraints in the near term. I'm curious if they are the same constraints that limit industry growth for next year or are there different? So just what can help you do better than this 30% industry WFE growth?",
+   "startSeconds": 2542.32,
+   "endSeconds": 2584.66
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Yeah, Vivek, I'll start, and then I'll let Tim add, you know, as we've walked through this year, you're absolutely right. We started mid-130s, and then we went to a little bit more than 140, and then a little more than 150, and then we just took you to mid-150s. Basically, what we saw happening across all aspects of our customer base is everybody squeezed a little more out of the clean rooms that they had and or pulled projects in a little bit quicker than maybe they originally intended. That's generally what happened, and frankly, we did exactly the same thing. And with the more than 200 number, we're giving you our initial starting point, more than 200. We normally don't give you this much specificity this early in the year, and we'll give you a sharper pencil on that when we get to the earnings call next quarter.",
+   "startSeconds": 2585.49,
+   "endSeconds": 2631.94
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Vivek Arya",
+   "speakerRole": "Analyst \u2014 Bank of America Securities",
+   "text": "Gotcha. And for my follow-up, you mentioned something about an accelerated repurchase plan. I think you can all guess what that is due to, but would help to hear from you also, and if you could help give some sense of what the magnitude is, how long you plan to continue it. I know you mentioned you have $3 billion left in the buyback, but just how much is the ASR component, how long it continues? Thank you.",
+   "startSeconds": 2633.8,
+   "endSeconds": 2659.78
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Yeah, I mean, Vivek, the way these accelerated share repurchase structures work is you enter into them, you get some shares up front, and then they execute over time depending on where the share price is and volatility and things like that. I'm not going to disclose actually the start or end date because there's ranges around it. I don't like people to know what we do and how we do it, except I will reinforce for you, it's going to continue to execute in December. And then we will likely be doing other things in the market relative to the buyback, right? Our medium-long-term goals remain unchanged, which is to return 85% of free cash flow to shareholders. Thank you. Yep, thank you.",
+   "startSeconds": 2660.94,
+   "endSeconds": 2705.86
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. And our next question today comes from Latif Malik with Citi. Please go ahead.",
+   "startSeconds": 2706.78,
+   "endSeconds": 2711.6
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Latif Malik",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Hi, thank you for taking my question. The first one for Tim. Tim, I thought your panel-level packaging comments are extremely bullish. You're talking about a share that will exceed the wafer-level packaging. Can you just kind of double-click in terms of the industry ramp on panel-level packaging and your products? Are the products the same as wafer-level like Sabre that will drive this growth?",
+   "startSeconds": 2713.14,
+   "endSeconds": 2735.54
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Timothy M. Archer",
+   "speakerRole": "CEO",
+   "text": "Yeah, I mean, at a fundamental level, they're similar. I mean, I think part of our optimism in this space is, one, it makes sense. I mean, obviously, we talked on the last, I think on the last earnings call about, you know, how packages themselves are getting larger, which in many cases is, they're too big for wafer-level packaging, and so panels make sense as you try to assemble bigger and bigger system-level solutions. So, you know, we saw that quite a while ago, and we've been investing in panel for several years. And I would say we're still, though, in the very, very early stages. I mean, it's wafer-level packaging is the predominant method. But as we talked about the shipments to more than 20 customers, you can think of those as really the, you know, finding the seeds for an industry that I think is going to ultimately assume a fair bit of the packaging work for the industry. The processes that we talked about, we don't call it SABR in this case, but there is a plating aspect to this and some other processes that I think we'll do extremely well within panel level.",
+   "startSeconds": 2737.18,
+   "endSeconds": 2802.4
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Latif Malik",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Great. And then, Doug, on that $200 billion plus basis fab equipment outlook for next year, your rank order is DRAM, Foundry Logic, and NAND, which is the same as 90 days ago, but has the gap between DRAM and Foundry Logic expectations narrowed given some of the announcements on the new logic fabs from Foundry and TerraFab-like?",
+   "startSeconds": 2804.36,
+   "endSeconds": 2827.18
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "No, Tiff, they really haven't, and as you might expect, all of these projects, perhaps, that people are now publicly hearing about, we knew about in advance of that, so it really hasn't changed much. Thank you. Yeah, thanks, Tiff.",
+   "startSeconds": 2828.56,
+   "endSeconds": 2843.36
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you, and our next question today comes from Jim Schneider at Goldman Sachs. Please go ahead.",
+   "startSeconds": 2844.48,
+   "endSeconds": 2849.02
+  },
+  {
+   "speakerIndex": 17,
+   "speakerName": "Jim Schneider",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Good evening. Thanks for taking my question. I was wondering, as you look into 2027, can you maybe frame for us some of the moving pieces that could adjust the WFE outlook, you know, higher or lower? How much of it really is your customers' individual spending plans for the different technology or product areas versus just the general availability of cleanroom space overall?",
+   "startSeconds": 2851.73,
+   "endSeconds": 2874.93
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Yeah, Jim, I'll start, and then I'll let Tim add, you know, when we look into next year, we see 10 new Tier 1 fabs coming online between the beginning of the year and the end of the year, and they will layer in over time. So, obviously, that's a contributor. This year has been primarily clean room constrained. And then, again, you see, like we said, some emerging supply chain constraints that we're confident we're going to be able to work through effectively, but the whole industry is going to have to work through very similar things. And so all this, at the end of the day, has to get balanced. Every equipment company needs to be able to supply things. Clean rooms need to come on on schedule. People need to hire and train to make sure they're all ready. The industry is good at doing this, and we're great at doing it, but all of those things have to come into play when you're thinking about what the next year is going to look like.",
+   "startSeconds": 2877.12,
+   "endSeconds": 2927.14
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Timothy M. Archer",
+   "speakerRole": "CEO",
+   "text": "Yeah, and I think in my prepared remarks, I talked about the fact that we have visibility through 2028. You know, that's really from the demand side. And so I think that, you know, where we're saying it might just be a little bit early to give such a precise number on WFE is simply because we think by the January call, which is the normal time we would get that level of detail, we'll have a better view of clean room schedules, of supply chain constraints, and really be able to hone in on that. But it's... You know, those are the things we're looking at, and just as this year, you know, we were able to work through those, and I think as we get closer, we'll get a better sense for how the industry is responding.",
+   "startSeconds": 2927.81,
+   "endSeconds": 2969.6
+  },
+  {
+   "speakerIndex": 17,
+   "speakerName": "Jim Schneider",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Thank you.",
+   "startSeconds": 2971.66,
+   "endSeconds": 2972.3
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Timothy M. Archer",
+   "speakerRole": "CEO",
+   "text": "Thanks, Jim.",
+   "startSeconds": 2974.04,
+   "endSeconds": 2974.66
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "And our next question today comes from Stacy Rasgon with Bernstein Research. Please go ahead.",
+   "startSeconds": 2975.78,
+   "endSeconds": 2980.28
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Stacy Rasgon",
+   "speakerRole": "Analyst \u2014 Bernstein Research",
+   "text": "Hi, guys. Thanks for taking my questions. For the first one, I understand that this more than $200 billion WFDA next year is a constrained number. Do you guys have a point of view on what that number would be if it was not constrained, if clean rooms were available, if supply chain was not as tight as it is? Where do you think \u2013 I guess what I'm asking is, where do you think the demand for WFDA is in 2027 versus the supply number that you've given?",
+   "startSeconds": 2981.16,
+   "endSeconds": 3007.3
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Yeah, listen, Stacy, you always ask these interesting questions. You know what I'm going to ask. But I love the questions nonetheless. Listen, things are going to continue to be constrained, we think, in the next year by the things that we described. I'm not going to put a number on what the unconstrained demand would be. It probably \u2013 not probably. It would be higher, but I'm not going to give you a precise number. And like I said, we'll fine-tune what we think the number is and give you a little more specificity on the next quarter call also.",
+   "startSeconds": 3008.62,
+   "endSeconds": 3042.2
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Stacy Rasgon",
+   "speakerRole": "Analyst \u2014 Bernstein Research",
+   "text": "Okay, that's helpful. For my follow-up, I did fall on the NAND upgrades relative to the services. It sounded like upgrades were strong. I don't know if that meant that they grew sequenced or not. I assume they did because the NAND revenues grew a bunch, but the CSBG revenues were kind of flattish, and I thought the upgrades were in CSBG. So if that's the case, I guess what I'm asking is, did upgrades drive the NAND growth? And if they did, what else was going on in CSBG to absorb the growth such that the overall was flat?",
+   "startSeconds": 3043.35,
+   "endSeconds": 3071.73
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Yeah, listen, Stacy, upgrades are a part of NAND and also CSBG, but NAND also, when you go through these conversions, you need to buy new equipment also, so obviously there was a contribution in the NAND spending from new equipment also.",
+   "startSeconds": 3072.58,
+   "endSeconds": 3088.42
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Stacy Rasgon",
+   "speakerRole": "Analyst \u2014 Bernstein Research",
+   "text": "Was it bigger than the upgrade piece? Sounds like it was.",
+   "startSeconds": 3091.5,
+   "endSeconds": 3094.76
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Both were meaningful contributors.",
+   "startSeconds": 3096.82,
+   "endSeconds": 3098.4
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Stacy Rasgon",
+   "speakerRole": "Analyst \u2014 Bernstein Research",
+   "text": "Okay. Thank you, guys.",
+   "startSeconds": 3100.58,
+   "endSeconds": 3101.8
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Thanks, Jesse.",
+   "startSeconds": 3102.88,
+   "endSeconds": 3103.6
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "And our next question today comes from Blayne Curtis at Jefferies. Please go ahead.",
+   "startSeconds": 3104.64,
+   "endSeconds": 3108.9
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Blayne Curtis",
+   "speakerRole": "Analyst \u2014 Jefferies",
+   "text": "Hey, guys. Thanks for squeezing me in. I actually want to ask on the NAND side, you mentioned SLC. That could be a big transition. Is that something you're seeing from customers, or is that still a potential transition?",
+   "startSeconds": 3109.56,
+   "endSeconds": 3118.32
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Timothy M. Archer",
+   "speakerRole": "CEO",
+   "text": "I think it's something that you're starting to hear from customers talk about. I mean, fundamentally, this idea of customizing memory and storage hierarchy to the different workloads, I think, is now pretty well understood. And so I think that this is emerging as one of the potential solutions for low latency NAND access. And so, you know, I think if you go look just in the last... You know, recent days and weeks, there's been discussion of SLC plan, NAND emerging as part of that stack. A little bit longer, I mean, for a little bit longer time, there's been discussion also of things like high bandwidth flash and the role it can play. And so we're really starting to see NAND move from sort of a singular application we've always thought of to now one in which perhaps the device performances themselves will need to be customized. And that will have implications for... For us, but it will also, from a process perspective, really what we were highlighting here was the impact it would have on wafer capacity needs, and therefore perhaps an uptick in manned equipment demand.",
+   "startSeconds": 3119.5,
+   "endSeconds": 3188.47
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Blayne Curtis",
+   "speakerRole": "Analyst \u2014 Jefferies",
+   "text": "Thanks. And I want to ask on advanced packaging. I think you said last time it would grow over 70% for the calendar year. I'm curious what the update is. And then when you look at, you know, it's probably the smaller end, so you didn't mention it, but in terms of that $200 billion outlook, like, any thoughts on advanced packaging growth next year?",
+   "startSeconds": 3189.8,
+   "endSeconds": 3205.94
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Yeah, Blaine, 70% for this year is still the right number, and I would be stunned if advanced packaging didn't grow nicely next year.",
+   "startSeconds": 3206.98,
+   "endSeconds": 3215.44
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Blayne Curtis",
+   "speakerRole": "Analyst \u2014 Jefferies",
+   "text": "Okay. Thanks, guys.",
+   "startSeconds": 3217.2,
+   "endSeconds": 3218.3
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Our next question comes from Shane Brett at Morgan Stanley. Please go ahead.",
+   "startSeconds": 3220.82,
+   "endSeconds": 3225.14
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Shane Brett",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Great. Thank you for letting me ask a question. So my first question is on Foundry Logic. At your 2025 Investor Day, you talked about your Foundry Logic SAM per wafer increasing 2x. Just how far are we towards that 2x with the shift from 3 nanometer to nanometer? Or if I rephrase that, how high did our SAM grow from 3 nanometer to nanometer? And do you think your share gains would accelerate with the transition to 1.4? Thank you.",
+   "startSeconds": 3225.88,
+   "endSeconds": 3246.54
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Timothy M. Archer",
+   "speakerRole": "CEO",
+   "text": "Yeah, that 2x was a multi-generational shift, and so it's a little bit hard to put exactly where we are in that, maybe halfway through if I thought about that roadmap that we gave there. But really, as we've moved forward, though, we've seen just new emerging applications. I talked about a couple of them today. Clearly, advanced patterning itself is becoming ever more critical. We talked about the growth in Aether. We talked about the use of a car for Conductor Edge. Backside power really starting to get a lot more attention, being a very edge-in-depth position-intensive application. We just see a number of elements of that improvement. And then I commented about how excited I was about advanced packaging. I mean, advanced packaging is playing a huge role within Foundry Logic, and our exposure to the WFE there, and so I just think Foundry Logic is turning into a good story. The thing we've highlighted over the last couple of calls, though, just to remind you, is the role we play in GATE all around, our strength in ALD, our strength in surface treatment. Those are areas where I think even at the investor day, we might not have realized just how strong the uptake would be for things like the Argos surface treatment tool. So, you know, I feel like the story just kind of keeps getting better and better the more complex the devices get across all three device types, ThundryLogic, DRAM, and NAND.",
+   "startSeconds": 3249.63,
+   "endSeconds": 3342.97
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Shane Brett",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Got it. And for my follow-up, it'll be on advanced packaging. So at Semicon Westom, one of your colleagues had a great presentation on breaking the integration wall in advanced packaging for the AI era, with one of the highlights being key challenges to hybrid bonding adoption at scale. Just how does LAM enable hybrid bonding, and is more hybrid bonding better or worse for our advanced packaging share? Thank you.",
+   "startSeconds": 3344.24,
+   "endSeconds": 3363.96
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Timothy M. Archer",
+   "speakerRole": "CEO",
+   "text": "Well, I think that we participate in the elements of the process that help enable hybrid bonding. And so, obviously, as a deposition in X Company, we don't do the bonding ourselves, but we talked about a number of films, whether it's in the dielectric space or in the metal space, that ultimately play an important role in achieving successful hybrid bonding. And so there is an opportunity for LAM through that transition. But I think that overall, look, the reality is success in advanced packaging, whatever version it is. We'll lead to greater adoption of advanced packaging, and ultimately, given our very high share position, that's a good thing for us. Hybrid bonding or no, it's a very etching deposition-intensive process compared to other parts of the civic and manufacturing process itself. Thanks, Shane.",
+   "startSeconds": 3367.15,
+   "endSeconds": 3419.83
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Shane Brett",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Got it. Thank you very much.",
+   "startSeconds": 3419.87,
+   "endSeconds": 3420.69
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "And our next question today comes from Vijay Rakesh with Mizuho.",
+   "startSeconds": 3422.61,
+   "endSeconds": 3425.93
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Please go ahead. Vijay, are you there?",
+   "startSeconds": 3426.27,
+   "endSeconds": 3434.67
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Vijay, your line is open, or are you perhaps on mute?",
+   "startSeconds": 3436.73,
+   "endSeconds": 3438.59
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Vijay Rakesh",
+   "speakerRole": "Analyst \u2014 Mizuho",
+   "text": "Oh, I was on mute. Sorry about that. So Tim and Doug get some interesting comments on the NAND side. You mentioned every 1% move to SLC requires about 2% increase in wafer capacity. So as you look at next year with the move to SLC and potentially some HBF, any thoughts on how you think what percent of the market moves to SLC? Is it like 5% or how would you see that?",
+   "startSeconds": 3439.44,
+   "endSeconds": 3466.34
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Timothy M. Archer",
+   "speakerRole": "CEO",
+   "text": "I think it's too early for us to make any comment on that, and it would be probably something our customers should actually be commenting on. But what you can rest assured is that in that sense, the intensity of LAM equipment in manufacturing those devices and those wafers would go up.",
+   "startSeconds": 3467.07,
+   "endSeconds": 3486.27
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Vijay Rakesh",
+   "speakerRole": "Analyst \u2014 Mizuho",
+   "text": "Got it. And then a quick follow-up, you know, the advanced packaging side, you mentioned, obviously, you have, you know, there's a whole COPOS and EMIPT coming, and I guess LAM has huge opportunities on the metallization, pre-clean, PSV, etc. Just wondering if there's a way to size that opportunity as you've done before for every 100,000 wafers of EMIPT or COPOS. Like, how would you size that opportunity for LAM? Thanks.",
+   "startSeconds": 3487.57,
+   "endSeconds": 3513.63
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Timothy M. Archer",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think maybe we'll take that as an action for some work to still be done. We're not prepared to do that today.",
+   "startSeconds": 3514.76,
+   "endSeconds": 3521.52
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Vijay Rakesh",
+   "speakerRole": "Analyst \u2014 Mizuho",
+   "text": "Thank you. Thanks.",
+   "startSeconds": 3522.94,
+   "endSeconds": 3524.64
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Yeah, you bet. Operator, we're going to take one more question.",
+   "startSeconds": 3524.84,
+   "endSeconds": 3527.46
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Absolutely. And our final question today comes from Brian Chin at Stiefel. Please go ahead.",
+   "startSeconds": 3528.64,
+   "endSeconds": 3532.88
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Brian Chin",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Hi there. Good afternoon. Thanks for letting us ask a few quick questions here. So maybe, Doug, firstly, days of inventory kind of running a little bit over maybe a quarter at the moment clearly has drawn down. You said the turns have been really strong. Ideally, where would you want that to be?",
+   "startSeconds": 3534.2,
+   "endSeconds": 3550.52
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Yeah, listen, we're super comfortable where it is right now. You know, as the company scales up, you do get some level of efficiency. Offsetting that though right now, we are trying to build inventory in anticipation of the growing demand we see into the next year, but I think, you know, we collectively feel pretty good about where we're at at 3.4 times.",
+   "startSeconds": 3551.76,
+   "endSeconds": 3569.64
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Brian Chin",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Okay, great. Maybe just the last question here. Is the $1 billion increase in your DryResist revenue outlook reflective more of adding logic and DRAM customers in terms of the adoption of that platform, or is it more towards existing customers pulling forward introduction of the timing of DryResist?",
+   "startSeconds": 3571.48,
+   "endSeconds": 3592.78
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Timothy M. Archer",
+   "speakerRole": "CEO",
+   "text": "I think it's a little bit of both. I mean, there have been some additional customer adoptions, but really it is, as you really become PTOR for something like we mentioned, HBM manufacturing, and the volumes are growing there, a number of tools, and therefore the business just continues to expand. And so we feel like we're positioned in production for some of the fast-growing parts of the market, and that's why we're able to take the number up.",
+   "startSeconds": 3594.35,
+   "endSeconds": 3619.47
+  },
+  {
+   "speakerIndex": 16,
+   "speakerName": "Brian Chin",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Great. Thank you.",
+   "startSeconds": 3621.15,
+   "endSeconds": 3622.11
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Douglas R. Bettinger",
+   "speakerRole": "CFO",
+   "text": "Yeah, thanks, Brian. Listen, thanks, everybody, for joining the call today. You know, we're really excited about where the business is performing. We're really excited about what things look like into the next year, and I think we're probably the most excited about a third consecutive year of performance and an expectation that we're going to continue to drive those things into the next calendar year. So I know we'll see a lot of you guys in NDRs and conferences in the coming quarter, and we look forward to seeing you. Thanks for joining the call.",
+   "startSeconds": 3622.93,
+   "endSeconds": 3653.26
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. That concludes today's conference call. We thank you all for attending today's presentation. You may now disconnect your lines and have a wonderful day.",
+   "startSeconds": 3654.36,
+   "endSeconds": 3662.74
+  }
+ ],
+ "corrections": []
+}

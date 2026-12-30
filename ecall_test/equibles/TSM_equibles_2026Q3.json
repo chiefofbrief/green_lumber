@@ -1,0 +1,761 @@
+{
+ "eventId": "925bc7ab-616d-4800-b75e-164e23b34102",
+ "ticker": "TSM",
+ "eventTitle": "TSMC 3Q'26 Results - Earnings Conference and Conference Call",
+ "callDate": "2026-10-15T00:00:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 93,
+ "totalTurnCount": 93,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Good afternoon, everyone, and welcome to TSMC's third quarter, 2026 Earnings Conference Call. This is Jeff Su, TSMC's Director of Investor Relations, and your host for today. TSMC is hosting our earnings conference call via live audio webcast through the company's website at www.tsmc.com, where you can also download the earnings release materials. If you're joining us through the conference call, your dial-in lines are in listen-only mode. The format for today's event will be as follows. First, TSMC's Senior Vice President, third quarter, 2026, followed by our guidance for the fourth quarter, 2026. Then, Mr. Huang and TSMC's Chairman and CEO, Dr. C.C. Wei, will jointly provide the company's key messages. That will be followed. Then we will open the line for the Q&A session. As usual, I would like to remind everybody that today's discussions may contain forward-looking statements that are subject to significant risk and uncertainties, which could cause the actual results to differ materially from those contained in the forward-looking statements. Please refer to the safe harbor notice that appears in our press release. And now, I would like to turn the call over to TSMC CFO, Mr. Wendell Huang, for the summary of operations and the current quarter guidance.",
+   "startSeconds": 0.0,
+   "endSeconds": 86.93
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Wendell Huang",
+   "speakerRole": "CFO",
+   "text": "Thank you, Jeff. Good afternoon, everyone. Thank you for joining us today. My presentation will start with financial highlights for the third quarter of 2026. After that, I will provide the guidance for the fourth quarter of 2026. Third quarter revenue increased 17.6% sequentially in NT, supported by strong demand for our leading-edge process technologies. In U.S. dollar term, revenue increased 16.2% sequentially to $46.7 billion, above the high end of our third quarter guidance. Gross margin decreased by 1.3 percentage points sequentially to 66.4%, primarily due to margin dilution from 2nm ramp. Total operating expenses accounted for 7.8% of net revenue. Operating margin was 58.7%. Overall, our third quarter EPS reached 29.43 NT, and ROE was 45.5%. Now, let's move on to revenue by technology. 2nm process technology contributed 8% of wafer revenue in the third quarter, while 3nm, 5nm, and 7nm accounted for 33%, 28%, and 10% respectively. Advanced technologies, defined as 7nm and below, accounted for 79% of wafer revenue. Moving on to revenue contribution by platform. HPC increased 22% quarter over quarter to account for 68% of our third quarter revenue. Smartphone increased 10% to account for 21%. IoT increased 5% to account for 4%. Automotive increased 23% to account for 4%. While DCE declined 12% to account for 1%. Moving on to the balance sheet, we ended the third quarter with cash and marketable securities of $4 trillion NT, or US$126 billion. On the liability side, Current liabilities increased by $110 billion NT, quarter over quarter, mainly due to the increase of $46 billion in current portions of bond payable and bank loans and $26 billion in dividend payable. In terms of financial ratios, accounts receivable turnover days decreased by one day to 28 days. Inventory days decreased by five days to 82 days, primarily due to the increase in wafer shipment. Regarding cash flow and capex, during the third quarter, we generated about 920 billion NT dollars. In cash from operations, spent $443 billion in CAPEX and distributed $156 billion for Q4 2025 cash dividends. Overall, our cash balance increased $488 billion NT to $3.6 trillion at the end of the quarter. In U.S. dollar terms, our third-quarter capital expenditures total $13.8 billion. I have finished my financial summary. Now, let's turn to our current quarter guidance. Based on the current business outlook, we expect our fourth quarter revenue to be between 52.3 and 54.3 billion U.S. dollars, which represents a 14% sequential increase or a 58% year-over-year increase at the midpoint. Based on the exchange rate assumption of one U.S. dollar to 31.8 NT, Growth margin is expected to be between 65% and 67%. Operating margin between 56.5% and 58.5%. This concludes my financial presentation. Now, let me turn to our key messages. I will start by talking about our third quarter 26 and fourth quarter of 26 profitability. Compared to second quarter, our third quarter gross margin decreased by 130 basis points sequentially to 66.4%, primarily due to the margin dilution from the initial ramp-up of our 2nm technology. We have just guided our fourth quarter gross margin to decrease by 40 basis points to 66% at the midpoint, primarily due to the continued margin dilution from the steep ramp-up of our 2nm technology, as well as dilution from overseas fabs. These impacts are expected to be partially offset by cost-improvement efforts, including productivity gains and across-no-capacity optimization. While the costs of overseas fabs remain higher, Thanks to the company's overall larger scale and cost-improvement efforts, we now expect the gross margin dilution from the ramp-up of our overseas fabs to be closer to 2% more effort to support the strong structural demand from our customers. More fabs will be ramping up in the U.S. Thus, we expect the dilution from our overseas fabs to widen to 3% to 4% in the next few years. We will leverage our increasing size in Arizona and work on our operations to improve the cost structure. We will also continue to work closely with our customers and suppliers to manage the impact. Overall, with our fundamental competitive advantages of manufacturing technology leadership and large-scale production base, we are confident that TSMC continues to be the most cost-efficient manufacturer in every region that we operate. Next, let me make some comments on our 2026 capital budget. At TSMC, a higher level of capital expenditures is always correlated with higher growth opportunities in the following years. Given the continued robust multi-year demand from our customers, including the emerging agentic AI market, we reiterate our full year 2026 capital budget to be between 60 and 64 billion US dollars. We continue to expect our CAPEX dollars investment from 2026 to 2028 to be even more significantly higher than the past three years, as we continue to invest heavily to support our customers' growth. Additionally, while the tool supply is tight, we always collaborate closely with our tool suppliers well in advance to prepare the capacity. Just like our customers collaborate with us well in advance to plan our capacity. Even as we invest for the future growth with this level of CAPEX spending in the next few years, We remain committed to delivering profitable growth to our shareholders. We also remain committed to a sustainable and steadily increasing cash dividend per share on both an annual and quarterly basis. Now, let me turn the microphone over to C.C.",
+   "startSeconds": 87.63,
+   "endSeconds": 597.26
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Dr. C. C. Wei",
+   "speakerRole": "CEO",
+   "text": "Thank you, Windho. Good afternoon, everyone. First, let me start with our near-term demand outlook. We concluded our third quarter with a revenue of U.S. dollar $46.7 billion, higher than our guidance in U.S. dollar terms, driven by strong demand for our leading-edge process technologies. Moving into fourth quarter, 2026. We expect our business to be supported by continued strong demand for our leading-edge process technologies, including the steep ramp-up of our 2nm technology. Looking ahead, we continue to observe consumer and price-sensitive end-market segments are being challenged. Due to the impact of rising component prices and macroeconomic uncertainties, as such, we are being prudent in our business planning going into 2027, while focusing on the fundamentals of our business to further strengthen our competitive position. Having said that, Demand for our leading-edge technologies continue to be extremely robust, supported by our strong technology differentiation and broad customer base. Therefore, we now expect our full-year 2026 revenue growth to be around 44% year-over-year in U.S. dollar term. Next, let me talk about the AI-related demand outlook. The AI market continues to be very strong. Recent developments are very positive to AI's long-term demand outlook. We observe increasing AI demand fueled by the rising adoption of authentic AI as we transition from chatbot to AI assistance. In addition... We are observing great adoption of open-source AI models. This will drive greater efficiency and help lower the barrier to future AI usage and result in more and more demand for leading-edge silicon. Thus, AI-related demand is being supported by strong underlying demand for AI accelerators. In addition. The emergence of authentic AI CPUs and the continued demand for networking chips are driving further silicon demand. Therefore, semiconductors will remain essential in the AI mega chain. The value of semiconductors in the global supply chain is set to continue to increase in our view. This will create more value opportunities for our customers. To capture and more value opportunities for TSMC as well. No matter which approach is taken, it will require use of the most advanced semiconductor process technology. With our technology leadership, manufacturing excellence, global capacity expansion, and customer trust. We are well-positioned to capture the full multi-year structural AI-related demand. Therefore, all the AI players are working with TSMC. Next, let me talk about TSMC's capacity expansion strategy. Thank you. Our first responsibility is to provide our customers with the best technologies and effective capacity support to unleash their innovations. To address the structural increase in the long-term semiconductor market demand profile, TSMC collaborates closely with our customers, and our customers are customers to plan for our capacity. In addition, We are now going one step further and sending our own teams of people to check on the data center build-out process, progress, and power supply situation in the U.S. The feedback is so far so good, and the CSPs have been well prepared. Internally, TSMC employed A disciplined capacity planning system to assess the market demand from both a top-down and bottom-up approach. This is a continuous and ongoing process. Given the fundamental complexity of leading-edge technologies and the design and lead time involved, we already have a very good idea of customers' multi-year product roadmap and production plans. Thus, we continue to hold strong conviction in the AI mega trend. We are moving full speed ahead to increase our capacity to meet our assets demand and stepping Keeping up our KPX investment to support our customers' future growth. TSMC is expanding at an unprecedented pace with nearly 25 worldwide in progress. We are building 13 leading-edge and advanced packaging fabs in Taiwan over the next several years and another five to six fabs overseas. Please. Our new node, EN2. It has already entered high-volume manufacturing in the fourth quarter of 2025 with good year, and to its ramping successfully in multiple phases at both Shenzhou and Kaohsiung side. We expect our N2 family technologies' annual capacity to more than double in 2027, supported by strong demand from both smartphone and HPC-AI applications. We are also leveraging our manufacturing excellence to generate more N2 wafer output, further increasing our capacity support to customers. In addition, we have already begun Preparing the capacity for our A14 technology. Risk production is well on track for 2027, and volume production will start in 2028. Thus, TSMC's semiconductor technologies and manufacturing will continue to play a pivotal role in supporting the global semiconductor industry, while unleashing our customers' innovation. Now, let me talk about TSMC's Global N3 Capacity Expansion Update. As we said before, historically, we do not add additional capacity to a loan once it reaches its targeted capacity. However, based on our assessment, we are executing well on our Global Capacity Plan to add three new flaps. To support the robust multi-year pipeline or demand for 3nm technologies. In Taiwan, volume production for our new 3nm fab in Tainan Science Park is well on track to begin the first half of 2027. In addition, driven by the strong demand from our customer, we have decided to add one addition of three nanometer fives in Tainan. Volume production is scheduled for the first half of 2028. In Arizona, we have completed the construction of our second fives and are in the process of tour moving and installation. Volume production will begin in third quarter 27, slightly ahead of our previous schedule. In Japan, we are processing well to our plan to utilize 3 nanometers in our second file, and volume production is scheduled in 2028. In addition to all the new fabs, we continue to convert 5nm tool to support 3nm capacity in Taiwan. We are also leveraging our manufacturing excellence to greater productivity across our fab in all locations. To generate more wafer output, we are also focusing on capacity optimization across nodes which include flexible capacity support among N7, N5, and N3 nodes. Thus, we are using multiple levers to do everything we can. Whenever we can, as fast as we can to maximize the support to our customers. We have no intention to leave food on the table for others, and we want to capture every piece of business possible. This concludes our key message, and thank you for your attention.",
+   "startSeconds": 598.52,
+   "endSeconds": 1200.72
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, CC. This concludes our prepared statements. Before we begin the question-and-answer session, I would like to remind everybody to please limit your questions to two at a time to allow as many participants as possible the opportunity to ask their questions. Should you wish to raise your question in Chinese, I will translate it to English before our management answers your question. For those of you on the call, if you would like to ask a question, please press the star then 1 on your telephone keypad now. If at any time you'd like to remove yourself from the questioning queue, please press star 2. Now, let's begin the Q&A session. Operator, can we proceed with the first caller on the line, please?",
+   "startSeconds": 1202.2,
+   "endSeconds": 1247.94
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Yes. First one, Laura James.",
+   "startSeconds": 1249.52,
+   "endSeconds": 1251.86
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Laura James",
+   "speakerRole": "Analyst",
+   "text": "Thank you very much. Good afternoon, and I appreciate CC for sharing with the TSMC capacity expansion strategy. So may I follow up more on that? Given the increasing aggressive AI semiconductor demand, how does TSMC now see the AI revenue kicker growth, and how does TSMC reconcile customers' capacity requirements with some of the The potential concern on the data center power availability, and also maybe funding recently, and other critical components such as HBM, APS, advanced packaging, and also in the networking side, we see the tightness of laser as well. So, if these constraints create a mismatch between semiconductor supply and also actual AI development, how would CSMC adjust your capacity to minimize the potential overbuilding in the supply chain? Thank you. That's my first question.",
+   "startSeconds": 1254.7,
+   "endSeconds": 1318.77
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Okay, Laura. Laura has a very involved first question. I think she's asking, how do we see the AI demand outlook? The AI demand, you know, as Cece said, seems to be very strong, but she's worried or concerned. How do we reconcile the strong demand of chips, AI chips, versus, you know, risks related to whether it be power supply, you know, I think also like different bottlenecks within the supply chain, et cetera. How do we make our assessment of what is the appropriate capex and capacity we need to prepare? Is that correct, Laura?",
+   "startSeconds": 1319.19,
+   "endSeconds": 1357.07
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Laura James",
+   "speakerRole": "Analyst",
+   "text": "Yes, thank you.",
+   "startSeconds": 1358.26,
+   "endSeconds": 1359.3
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Dr. C. C. Wei",
+   "speakerRole": "CEO",
+   "text": "That's a long, long question. Laura, let me share with you. We have a very sophisticated capacity plan process. And we also have a very disciplined on our consideration. And let me share with you, we put every possibility. If we can, talking about the CSP's CAPEX, data centers built up, financial, power supply, and also other component of supply, et cetera, into our consideration. And so we make our own judgment, and then based on our assessor demand, we still think The demand is higher than the supply, and we are working very hard to narrow the gap. Did I answer your question, Laura?",
+   "startSeconds": 1360.06,
+   "endSeconds": 1429.72
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Laura James",
+   "speakerRole": "Analyst",
+   "text": "Sure. Thank you. Thank you very much. So, so far from our, like, comprehensive starting the supply chain, we are still quite positive on the demand in the longer term line. So, in that case, can you also give us, like, more color about that? But any update on your AI Kegel growth? I recall previously we talking about, like, I-50 percent.",
+   "startSeconds": 1431.05,
+   "endSeconds": 1455.67
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Oui. Sorry. Sorry. Yeah, so part of Laura's question is then, based on our assessment, we had previously guided our AI Kager, AI Accelerator Kager, which is a narrow definition to go mid to high 50s percentage from 2024 to 2029. So Laura wants to know, do we have any update to that number today?",
+   "startSeconds": 1456.83,
+   "endSeconds": 1478.83
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Dr. C. C. Wei",
+   "speakerRole": "CEO",
+   "text": "Uh, Laura, all I can say right now is the demand is a very, uh, It's extremely robust, okay, and we did not see any sign of slowdown. Whether it's a high 50 KG, it doesn't matter. It probably will be higher.",
+   "startSeconds": 1479.95,
+   "endSeconds": 1499.66
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Laura James",
+   "speakerRole": "Analyst",
+   "text": "Okay, yes, thank you very much. Yeah, and my second question is also about, like, the, given the very strong demand, the capex cycles, we see that definitely this round will be much higher than before, and TSMC also announced that earlier, you will adapt a high-end EUV around 2030. So should we think about that? That will be further improved productivity. That will be more meaningful for further accelerating revenue growth in the longer term. And also, given that the capex intensity are also getting much higher, so how should we think about the pricing power and also the long-term growth margin, the capital efficiency,",
+   "startSeconds": 1501.17,
+   "endSeconds": 1551.67
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Okay, that's actually two questions, but okay, we'll just very quickly, so Laura's part of it is on with the strong demand on our CAPEX cycle, how do we view the adoption of high NA, which we said we will, you know, in 2030, and then her question is on profitability, long-term outlook.",
+   "startSeconds": 1552.61,
+   "endSeconds": 1572.81
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Laura James",
+   "speakerRole": "Analyst",
+   "text": "Yeah, thank you.",
+   "startSeconds": 1574.48,
+   "endSeconds": 1575.44
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Dr. C. C. Wei",
+   "speakerRole": "CEO",
+   "text": "Oh, okay. Let me answer that question. Yes, for the long-term productivity, we continue to improve it, and high-end, it definitely is a very good tool, and so far, I think our plan is to use it in 2030. Again, our KPEX will be much higher than today. And so you're talking about the gross margin or the profitability can be increased or not, let me say that there's no ceiling for TSMC's profitability, but a dramatic increase will not happen overnight either. So our philosophy or our strategy always are working with our customer, and we want to make them be successful, and then we can gain our value.",
+   "startSeconds": 1576.22,
+   "endSeconds": 1636.99
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Laura James",
+   "speakerRole": "Analyst",
+   "text": "Thank you. Very, very helpful. Appreciate it. And congratulations for the great result. Thank you.",
+   "startSeconds": 1640.28,
+   "endSeconds": 1646.26
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you. Operator, can we move on to the next participant, please?",
+   "startSeconds": 1646.44,
+   "endSeconds": 1650.02
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Next one, Gokul Hariharan. JP Morgan. Go ahead, please.",
+   "startSeconds": 1651.74,
+   "endSeconds": 1655.1
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Gokul Hariharan",
+   "speakerRole": "Analyst \u2014 JPMorgan",
+   "text": "Hi. Good afternoon, J.T. Wendell and Jeff. My first question, again, on capacity addition. Looks like the short-takes Just wanted to hear, Sisi, your view on this. And I think it's been quite some time since we've seen TSMC add capacity at more than 10% every year. I think if you look at our annual report, I think it's been like about 10 years that you've added capacity at more than 10%. Given this accelerated build-out, can we start getting way for capacity growth closer to 10% or even higher than 10% in the next couple of years? Any comment on what is your plan for capacity growth in the next couple of years? That's my first question.",
+   "startSeconds": 1656.64,
+   "endSeconds": 1702.64
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Okay, so Gokul's first question is regarding the capacity addition and the demand. So his question first is, you know, the tightness in the wafer supply, do we think that will be even more or greater in 2027 than 2026? And then along with that, how do we see our overall capacity addition? Although you say 10%, I think every year we disclose in the annual report, it's been about mid to high single digit and sometimes even low work. But anyways, regardless, those are the two questions. So first on just the demand outlook and then the supply, will next year be even more tight than this year?",
+   "startSeconds": 1703.07,
+   "endSeconds": 1748.89
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Dr. C. C. Wei",
+   "speakerRole": "CEO",
+   "text": "I just mentioned the demand is extremely robust and getting higher and higher. Of course, we have our own judgment and we look at every angle. As I said, we talk to customers, customers are customers, and then we do our own one more step to check the data centers are built out. All the results we put into our judgment and our assessment, the result is that the demand is very, very high, and so the gap between demand and supply is still quite big, and that's why we put all our strength to increase the capacity, as I just mentioned. Thank you. Whether it's bigger or the gap becomes bigger or the gap becomes narrow, we are working very hard. I cannot answer this question right now because my customers continue to increase their demand.",
+   "startSeconds": 1750.35,
+   "endSeconds": 1818.07
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Wendell Huang",
+   "speakerRole": "CFO",
+   "text": "Okay. Goku, I think it's a bit too early to talk about capital capacity increase percentage going forward. But let me just remind you that the increase every year, although the number is, even though the number may be small, but the increase in advanced packaging, sorry, advanced nodes are really the main driver for the capacity increase. Okay?",
+   "startSeconds": 1821.53,
+   "endSeconds": 1850.13
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Gokul Hariharan",
+   "speakerRole": "Analyst \u2014 JPMorgan",
+   "text": "Fair enough. Okay. Thank you. Secondly, I think you alluded to more aggressive over these expansion plans. In the U.S. especially, and I think recently there's been a lot of discussion with potentially a new FAB cluster in Texas, as well as I think one of your customers also talked about discussions with TSMC as well. So, Sisi, could you talk a little bit about your overseas plan, like the more accelerated kind of capacity build-out, and also any engagement with SpaceX or Tesla, given your customer did call you out last week in terms of some engagements here. Like, what are the broad contours of this kind of engagement likely to be? Is it similar to what you've done with some of the customers in Japan and ESNC as well?",
+   "startSeconds": 1852.3,
+   "endSeconds": 1909.32
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Okay. Thank you, Gokul. So Gokul's second question, he knows that CC said we're expanding at an unprecedented place, doing everything we can as fast as we can to increase the capacity. So his question is particularly to the U.S. What is the status or update? There's been reports that we are looking to expand in Texas. There's been reports that one of our customers, we're engaging in discussions. He wants to know what kind of, you know, framework or parameters of any cooperation may be or any comment on either of those two things.",
+   "startSeconds": 1909.73,
+   "endSeconds": 1943.53
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Dr. C. C. Wei",
+   "speakerRole": "CEO",
+   "text": "Okay, Goku. We work very hard to expand our capacity in the U.S. This is necessary because of all our customers, most of our large customers in the U.S., and they request the TSMC to increase the capacity. And also, U.S. government are very helpful. So that's a place we want to expand. So recently, we did, you know, expand our capacities consideration to see outside Arizona whether we can get another chance to expand our capacity. And Texas is one. So we send the teams. To Texas to do all the evaluation, and we also talked to one of our customers who tried to build a fab, TerraFab, let me be more specific, and we discussed with them, see whether that we can be utilizing that actual capacity also. So we're still in discussion. If we have any solid conclusion, we'll share with you, but today, and that's it, yes, from Arizona to Texas, yes. Okay, but all of these are still going to be TSMC-runs apps, right?",
+   "startSeconds": 1944.27,
+   "endSeconds": 2043.02
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Gokul Hariharan",
+   "speakerRole": "Analyst \u2014 JPMorgan",
+   "text": "I think you're not becoming part of the TerraFab project or anything like that. Can you just help us understand what are the principles that you're using here? Is there a similar principle that you use for JSM or TSMC?",
+   "startSeconds": 2043.14,
+   "endSeconds": 2056.54
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Okay, so Goku's question is not, you know, in particular to the potential cooperation with this customer, would it be TSMC-owned? What's the principles that we have, if anything?",
+   "startSeconds": 2056.54,
+   "endSeconds": 2069.48
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Dr. C. C. Wei",
+   "speakerRole": "CEO",
+   "text": "We are still in discussion, let me say that. It's not, you know, either way it would be possible, but the FAB got to be run by TSMC.",
+   "startSeconds": 2069.94,
+   "endSeconds": 2084.12
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you. Operator, can we move on to the next participant, please?",
+   "startSeconds": 2085.36,
+   "endSeconds": 2089.5
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Yes. Next one, Krish Sankar, TD Cohen. Go ahead, please.",
+   "startSeconds": 2091.1,
+   "endSeconds": 2095.32
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Krish Sankar",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Yeah, thanks for taking my question. I have two of them. First one, Sisi, some customers talk about a secondary wafer market where one customer passes their wafer allocation to another. Is this like a very small portion of the business? Is it customer-specific, or do you see that as an emerging trend where customers whose demand is weak pass some of their allocation to stronger customers? I'm going to add a quick follow-up.",
+   "startSeconds": 2097.01,
+   "endSeconds": 2120.85
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "All right, Krish, thank you. So, Krish's first question is asking, you know, some of our customers are talking about a reseller, a secondary wafer market where they can pass their allocation on. So, is this, you know, a very small portion of our business, or is this more of a trend for us to do, and is this something that we allow our customers to do?",
+   "startSeconds": 2121.26,
+   "endSeconds": 2143.38
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Dr. C. C. Wei",
+   "speakerRole": "CEO",
+   "text": "Well, let me answer that. To say whether this is a new strategy, new methodology, the answer is no. The principle of TSMC is we do not allow our customer to sublet or auction off the capacity. But in certain cases... Customer can collaborate through a mask licensing agreement, but this is not our common practice. And the amount is very, very small. Chris, did I answer your question?",
+   "startSeconds": 2144.28,
+   "endSeconds": 2181.87
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Krish Sankar",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Yes, thank you very much for that. And then a quick follow-up. You did touch upon it, the INA agreement with ASML from 2030 onwards. I'm just curious, you know, historically, TSMC was more ahead of the curve with the EUV adoption. It looks like by the time you adopt INA EUV, it will be 2030, 2031, but some of your competitors have already been using it by then. So do you see that as a disadvantage, or are you not worried about competition getting ahead with INA EUV? Thank you.",
+   "startSeconds": 2183.52,
+   "endSeconds": 2213.08
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Okay, so Chris's second question is looking at high NA. He notes some of our competitors, you know, are both using already adopted or will adopt high NA earlier than TSMC. So his question, does this put us at a competitive disadvantage or risk compared to our competitors in terms of technology leadership?",
+   "startSeconds": 2213.38,
+   "endSeconds": 2237.02
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Dr. C. C. Wei",
+   "speakerRole": "CEO",
+   "text": "Chris, let me answer that. We always, you know, evaluate a new tool, and if we want to put it into the mass production, it got to be the best technology with a very reasonable cost, and most important is the best maturity. Okay, so we say in 2030, we'll start to use it because we also think at the time, high NA will be mature, and we're also working very closely with ASM to establish a 12-inch photo mask by 2031, and at the time. We think that the high-end cost will be reasonable for TSMC to make it into mass production, and this is a very good tool, let me emphasize that. And in the smaller geometry, it definitely has some advantages. Whether that our technology, because we are using it later than our competitors. So, disadvantage to TSMC, no, because we have confidence that we are still the best company to offer the most advanced technology to our customers.",
+   "startSeconds": 2237.84,
+   "endSeconds": 2323.44
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Krish, does that answer your question? Thank you very much.",
+   "startSeconds": 2326.0,
+   "endSeconds": 2328.46
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Krish Sankar",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Thank you very much, Priti. Thank you, sir.",
+   "startSeconds": 2329.52,
+   "endSeconds": 2331.14
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Operator, can we move on to the next participant, please?",
+   "startSeconds": 2332.7,
+   "endSeconds": 2335.22
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Yes. Charlie Chen, Morgan Stanley, go ahead, please.",
+   "startSeconds": 2336.44,
+   "endSeconds": 2340.01
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Charlie Chen",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Hi, gentlemen. Thanks for taking my question. And also, I think here is from AI semi-demand amid some recent stock market correction. So my first question is really about your in-edge capacity expansion strategy. As far as I know, one of your IDM customers is spending... Okay, pass very aggressively. So there are some concerns about this customer may insource more and outsource to you, right? So first of all, I'm not sure how you're going to deal with this other business opportunity. And secondly, I remember last time CCU mentioned about A14 could be a bigger node than N2. Whether that assume the big IBM company will outsource more CPU, like server CPU, at A14.",
+   "startSeconds": 2342.13,
+   "endSeconds": 2397.88
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Okay, so Charlie's first question is around IDM competitor. He wants to know very specifically if we see this competitor moving to in-source more. So his question is, then, our prior comment of A14 being a larger, bigger node than N2 has even been, does this include the server CPU from this IDM competitor? Thank you.",
+   "startSeconds": 2398.86,
+   "endSeconds": 2426.92
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Dr. C. C. Wei",
+   "speakerRole": "CEO",
+   "text": "Well, Charlie, we treat every customer fairly. So whether it's IDM or it's, you know, purely fabulous, we treat them the same. But of course, we take into consideration of their internal capacity. So we calculate our support, we calculate our capacity build-up according to our own judgment. Actually, in our A14, we have seen more and more customers actually higher than the 2nm activities so far, and we expect that the A14 will be a bigger node than our current N2 technologies.",
+   "startSeconds": 2427.92,
+   "endSeconds": 2480.8
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Charlie Chen",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Let's see. So it doesn't need to consider this idea. We're also all so small. We can still have A14 to be a bigger node then.",
+   "startSeconds": 2484.3,
+   "endSeconds": 2494.18
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Well, again, Charlie wants to know very specifically this customer's outsourcing plan, which you probably may need to ask them, but, you know.",
+   "startSeconds": 2498.73,
+   "endSeconds": 2505.69
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Dr. C. C. Wei",
+   "speakerRole": "CEO",
+   "text": "Well, Charlie, as I said, to be frank with you, I don't comment on a specific customer, but let me guarantee you that we take everything into consideration. Okay. Do you have a second question, Charlie?",
+   "startSeconds": 2506.33,
+   "endSeconds": 2523.53
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Charlie Chen",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Yes, I do. Thanks, Jeff. So... My question is a kind of follow-up about your advanced packaging. From what I've seen that the ratio size is getting much bigger. Sissy, you said last time or even two quarters ago about your response. So lots of the initiative is going on. So my question is that do you think those are kind of a corpus SOW 3.5D can really catch customers' very rapid developments of their larger radical size chip like 14 radical? And secondly, if some customer, they initially choose to use Intel's EMT, And for some reason cannot... Also, support customers for their cooperation.",
+   "startSeconds": 2524.89,
+   "endSeconds": 2586.36
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "All right, so Charlie's second question is focused on the advanced packaging. I guess, Charlie, if I understand your question, summarize it, it is, of course, customers are moving to larger and larger reticle size, 14X. So he wants to know TSMC's roadmap and solutions, and how competitive we can be against, I think he mentioned specifically, our competitors, EMIP-T. So how do we view our solution? Is it as competitive as our competitor? That's the first part of his question.",
+   "startSeconds": 2588.37,
+   "endSeconds": 2621.53
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Dr. C. C. Wei",
+   "speakerRole": "CEO",
+   "text": "All right, Charlie. Actually, I still think that TSMC's advanced assembly or packaging technology are very, very competitive. But the most important thing is we're using that to help our customers' products can be introduced in the market smoothly. That's our number one priority. And so we have to offer them the best technology with enough capacity. So far, let me share with you today's situation. We are in the real world production of 5X radical size. I don't believe that anybody can do that today except the TSMC. And the yield is excellent. So our customers are very... We are working on the 9X radical size and moving into the 14X radical size. Of course, we are also working on the call pass and to make sure that in the future we can offer a reasonable cost reduction. So far, the call pass is still the number one choice for our customer. As time goes by, yes, our competitors offer a very competitive solution. Still, I want to say that today's situation, we are the only one that, you know, make sure that the advanced packaging is a 5X radical size, and still, we are very competitive. I want to emphasize that.",
+   "startSeconds": 2623.47,
+   "endSeconds": 2739.34
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "And then Charlie's question, if the competitor cannot deliver on their solution, Charlie, I think you were saying, will it be willing to be something like a backup plan?",
+   "startSeconds": 2739.84,
+   "endSeconds": 2749.9
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Dr. C. C. Wei",
+   "speakerRole": "CEO",
+   "text": "I, uh... I tried to avoid the answer directly, but let me say that, yes, we will be the number one priority. I already indicate that TSMC's customers' product can be introduced into the market smoothly. That's the number one priority. And that gives you enough hint.",
+   "startSeconds": 2750.48,
+   "endSeconds": 2772.72
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Charlie Chen",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Yes, yes, indeed. So, thanks for all the answers. I hope you don't... Thank you. Thank you.",
+   "startSeconds": 2774.2,
+   "endSeconds": 2784.87
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you. All right, operator, let's move on to the next participant, please.",
+   "startSeconds": 2785.73,
+   "endSeconds": 2789.39
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Next one is on the lane. UBS. Go ahead, please.",
+   "startSeconds": 2790.77,
+   "endSeconds": 2793.89
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Sunny",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Good afternoon. Thank you very much for taking my question. So, my first question is to have a bit more color on how we should think about KPEX beyond 2026. Recall a few quarters ago, you mentioned if you are doing your job well, then you may be able to drive KPEX to grow a bit less than top line. But now, obviously, the overall call demand has further strengthened, and you're also willing to support your clients with more substantial expansion, and therefore, at this point, when you look at maybe the coming, maybe in line with sales or even a third factor, just like for 2026, and then meanwhile, obviously, the tool price is also increasing, given a very tight supply, and therefore, going to 2027, with a higher tool price,",
+   "startSeconds": 2796.11,
+   "endSeconds": 2847.45
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "What was the last part of your question, Sunny, higher tool price, higher what?",
+   "startSeconds": 2853.43,
+   "endSeconds": 2857.97
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Sunny",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "When we think about 2027, should we also consider tool price inflation to be a meaningful variable for a lot higher KPEC?",
+   "startSeconds": 2861.17,
+   "endSeconds": 2870.25
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Understood. Okay, sorry. Okay, thank you. Thank you. So, Sunny's first question is about our CAPEX beyond 26, really, she's asking 27, 28, the next two years. With the, you know, strong, extremely robust demand that CC indicated, the question is around our capital intensity the next two years. How do we see the capital intensity trend in revenue growth versus the CAPEX growth, part one, and then also the impact of tool inflation on the CAPEX outlook as well.",
+   "startSeconds": 2870.85,
+   "endSeconds": 2905.85
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Wendell Huang",
+   "speakerRole": "CFO",
+   "text": "Okay, Sonny, this is Wendell. It's a bit too early to share the CAPEX number beyond this year, but as we said in the prepared remarks, we have very strong conviction in the AI megatrend. Therefore, our CAPEX from 2026 to 2028 is expected to be significantly higher than the past three years, and this is a step up of our investment to support the customers. We have no intention to leave any food on the table for others. The tool price inflation is real. The tool price, material, labor costs, etc. However, the majority of the CAPEX is always related to the long-term demand. So that will be the composition going forward. And capital intensity-wise, as we always said, if we do our job right, the increase in revenue will outpace the increase in CAPEX. And that is still the case from what we are looking at.",
+   "startSeconds": 2906.64,
+   "endSeconds": 2976.51
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Sunny",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Thank you very much. If I may have a very quick follow-up on the KPEC side. Earlier, Wendell, you raised the margin dilution from overseas to, I think, 6% to 4% starting from 2027, given a faster overseas expansion. But for the U.S., you're still so far focused on Arizona. So does that imply for Arizona the expansion for the second phase will happen very quickly? Or you are actually accelerating the expansion for the third phase or even the other phases as well? Is there for the result for higher margin dilution for mixture?",
+   "startSeconds": 2979.03,
+   "endSeconds": 3017.01
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Okay, so Sunny's question is kind of about the puts and takes to next year's margin. She does note, as Wendell said in our prepared remarks, that the overseas fabs will widen a bit to 3 to 4% in the next few years. So she wonders what's driving that wider dilution. CC did say we are pulling in the schedule for the second fab for 3 nanometer. Her question is, you know, are we also pulling in third fab, what's leading to this wider dilution, and maybe, yeah.",
+   "startSeconds": 3018.14,
+   "endSeconds": 3048.74
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Wendell Huang",
+   "speakerRole": "CFO",
+   "text": "Okay, Sunny, as we mentioned, we are doing everything we can, wherever we can, to increase our capacity to meet the strong demand from the customers, and we are also accelerating everywhere, including in the U.S. We did mention before that the later part of the five-year period, the dilution, margin dilution from overseas fat will be 3 to 4 percentage points, and that still remains the case. So it's 3 to 4 percentage points in the second part of the five-year period.",
+   "startSeconds": 3049.36,
+   "endSeconds": 3089.58
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Sunny",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "I see. Thank you very much for the clarification. My second question, I want to follow up on the call.",
+   "startSeconds": 3091.89,
+   "endSeconds": 3099.31
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "That was two questions, Sunny. So, that's already two questions. Can we, sorry, but we probably just to accommodate as many as we can, we're going to move on.",
+   "startSeconds": 3099.31,
+   "endSeconds": 3107.61
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Sunny",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Sure.",
+   "startSeconds": 3109.83,
+   "endSeconds": 3110.27
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you for your understanding. Operator, can we move to the next participant, please?",
+   "startSeconds": 3110.83,
+   "endSeconds": 3115.25
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Next one, Has Liu, Bank of America. Go ahead, please.",
+   "startSeconds": 3116.73,
+   "endSeconds": 3120.03
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Hao Liu",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Yes, hi, CTE, Wendell, and Jeff. Thanks for taking my questions, and congrats on the great results. My first question would be on your view regarding the potential shift in AI demand mix. You mentioned in the prepared remarks that the AI accelerator chipset demand is proliferating into authentic AI demand, including CPUs and networking switches. We understand the overall AI investment is still pretty strong and even turning stronger across the board, but can we get more clarity that are you seeing your customers' demand shifting toward more efficient compute solutions, especially monetization gets more important, and how do we think about the incremental opportunity for your manufacturing and packaging business? Thank you.",
+   "startSeconds": 3121.45,
+   "endSeconds": 3159.72
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "So Haas' first question is on the AI-related demand. His question is, are we seeing a shift in the AI-related demand, more and more to CPU or networking switches and away from AI accelerators? Or any type of comment, yeah.",
+   "startSeconds": 3160.35,
+   "endSeconds": 3178.55
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Dr. C. C. Wei",
+   "speakerRole": "CEO",
+   "text": "All I can say is AI's demand is extremely robust. Whether it comes from an accelerator or more from the CPU side, it's not for me to make a comment. Although we did see the demand. From genetic AI CPUs, it continues to increase. Yes, that is a trend today. But other than that, everything is very robust. And I want to emphasize again, in our judgment, we consider all the parameters and the demand actually is still far Above our capability today to supply, and we are working very hard to narrow the gap, that's all I can say.",
+   "startSeconds": 3180.18,
+   "endSeconds": 3240.88
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Hao Liu",
+   "speakerRole": "Analyst \u2014 Bank of America",
+   "text": "Okay, thank you. That's very clear. And my second question is just regarding the yield learning curve going forward for your dual technology tracks strategy going forward. So historically, I think you have been ramping up the yield of a new node through producing the chipsets with smaller designs and simpler design to improve the learning curve of a new node. But for the future, no families are supporting both a conventional power delivery for the applications like mobile and consumer applications and super power rail technology for HPC and AI chipsets. Operating tool process architectures at the same time make the learning curve more challenging or increase the manufacturing complexity. And how should we think about the implication to your gross margins from the yield and also cost control perspective? Thank you.",
+   "startSeconds": 3244.08,
+   "endSeconds": 3292.74
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Okay, so Haas' second question is, his question is really about ramping a new node, the learning curve of yield and cost, and therefore the implication to gross margin, really, I think is what he's driving at. And his question is that in the past, a new node is mostly ramped, you know, with smaller die size and simpler design. But, you know, so, you know, today we have, you know, both the smartphone and also with the AI and HPC applications coming in. Does that increase the complexity of the node process architecture, make the learning curve more challenging or difficult, and therefore the implication to the margin?",
+   "startSeconds": 3292.74,
+   "endSeconds": 3336.62
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Dr. C. C. Wei",
+   "speakerRole": "CEO",
+   "text": "Well, today's situation actually is a little bit different from previous years. Yes, we now have a very strong demand from smartphone and also AI HPC applications. And so the smaller size per se or the big size in the accelerator, they happen at the same time. And this is two TSMC's advantage, let me say that, because we are good. We have been prepared for this kind of thing and happy to work with us. And so the learning curve, yes, but we are doing a reasonable job, and so the customers are very happy today. Okay, thank you so much.",
+   "startSeconds": 3339.23,
+   "endSeconds": 3391.58
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Okay, thank you. Operator, let's move on to the next participant,",
+   "startSeconds": 3391.84,
+   "endSeconds": 3397.28
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Arthur",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Hi, I really appreciate me taking my question. I have a question on the power as a getting vector. So I want to understand have a power grid constraint let you reduce your customer forecast in history? And also could this tighter and tighter power We'd be surprised to make your customer actually accelerating adoption of your SuperPowerRail products for the better performance store. Thank you.",
+   "startSeconds": 3403.87,
+   "endSeconds": 3441.86
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Okay, so Arthur's first question is about the power supply or electricity supply. Is it a gating factor, and have we seen that lead to a reduction in customers' forecasts? And with the tighter, on the other side, or on the other hand, with the tighter power electricity supply, have we seen more customers' adoption of superpower rail technologies?",
+   "startSeconds": 3442.58,
+   "endSeconds": 3469.26
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Dr. C. C. Wei",
+   "speakerRole": "CEO",
+   "text": "Well, let me update that. Definitely the power supply situation is one of the consideration factors that we are looking into, and that's why also we do one more step to double-check whether the power supply situation in the U.S. Thank you. You know, we have done all the study and so far so good, let me say that. And whether this kind of situation change our customers' behaviour and move more into the backside power rail, the answer is no. You know, whether you use the backside power, those kinds of metallisation schemes, it's based on your need for your product. Okay, so some of the accelerators might be using it. Some of the products like mobile phones, they don't use it. So it depends on the customer's product. Did I answer the question? Yes, thank you.",
+   "startSeconds": 3472.27,
+   "endSeconds": 3548.98
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Do you have a second question?",
+   "startSeconds": 3550.38,
+   "endSeconds": 3552.04
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Arthur",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "Oh, yeah. Thanks, Jess. So, just to recall the previous discussion on the authentic AI demand on the CPU. So, I wonder, you know, according to our previous framework, demand-focused framework, the mid-to-heighting safety rules, including... The CPU or not, and if we heard our clients increase the CPU forecast significantly, when is the next time we refresh our AI demand growth numbers?",
+   "startSeconds": 3554.45,
+   "endSeconds": 3594.49
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Okay, so Arthur's second question is on, his question is really on our, we already stated, but anyway, our AI accelerator definition. He wants to know with the emergence of agentic AI in CPU, does that AI accelerator definition include CPUs or not? And if, when, we will provide inclusion for him.",
+   "startSeconds": 3595.41,
+   "endSeconds": 3619.33
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Dr. C. C. Wei",
+   "speakerRole": "CEO",
+   "text": "Let me answer the question. It's not. It's not included in our AI demands calculation. The reason is very simple, because we cannot identify which CPU user in the conventional server CPU or AI server CPU. And also that it depends on our customer's application and their own location also. So far today, we stick to our initial very narrow definition on the AI's demand.",
+   "startSeconds": 3620.57,
+   "endSeconds": 3660.09
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Arthur",
+   "speakerRole": "Analyst \u2014 Citi",
+   "text": "I understand. And so if we have seen a very strong CQ-driven demand, when we will revise up the AI?",
+   "startSeconds": 3663.34,
+   "endSeconds": 3675.74
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Arthur, I think we already said very clearly it's not part of the AI accelerator definition. It's a narrow definition. But it is certainly part of our business. Okay? Yeah, sure. Operator, in the interest of time, can we take questions from the last participant on the line, please?",
+   "startSeconds": 3677.32,
+   "endSeconds": 3696.47
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Yes. Sehich Singh, Stifu Financial. Go ahead, please.",
+   "startSeconds": 3697.93,
+   "endSeconds": 3702.15
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Sahib Singh",
+   "speakerRole": "Analyst \u2014 Stifel Financial Corporation",
+   "text": "Thank you for the question. You know, into 2027, you have N3 turning accretive, and now that's crossed over. N2 is still in its dilutive ramp, and the overseas dilution is widening. So on the offset side, there have been reports of significant price increases across your mature and advanced nodes. Could you provide some color into perhaps some of that conversation? Where pricing does move, does it typically apply across the existing contracted book, or is it mainly being applied to incremental capacity above what customers have already committed to?",
+   "startSeconds": 3705.84,
+   "endSeconds": 3744.32
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Yeah, okay, so the first question is talking about, I guess you're asking about the potential puts and takes for next year, or you're asking specifically on pricing, sorry. Thank you. Okay, so it's a very specific question that there's reports that we are increasing the price. He wants to know, does it apply across the existing contracted commitments from customers, or is it mainly for the incremental capacity?",
+   "startSeconds": 3745.5,
+   "endSeconds": 3779.81
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Dr. C. C. Wei",
+   "speakerRole": "CEO",
+   "text": "Well, we have discussed this kind of thing before, that our pricing strategy is very strategic. It also depends on the market segment, depends on the location, and depends on the technology and something. Once we offer the flexibility of the physical location, like in the U.S., it will be a little bit different from the one we produce in Taiwan. So, no matter what, we try to get our value to be recognized, and we will give our shareholders the maximum value of our technology.",
+   "startSeconds": 3781.55,
+   "endSeconds": 3835.2
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Sahib Singh",
+   "speakerRole": "Analyst \u2014 Stifel Financial Corporation",
+   "text": "Understood. Thank you. For the second question, you know, something you said in your prepared remarks that stuck out to me was, we will not be leaving food on the table. And, you know, earlier, I think it was maybe one or two weeks ago, there was the announcement via Global Foundries that they would be providing silicon interposers to TSMC. And so we'd love some color into, you know, how are you thinking through these strategic decisions? In terms of procuring from some of the specialty foundries versus providing in-house.",
+   "startSeconds": 3838.42,
+   "endSeconds": 3874.88
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you. Okay. So his second question is, again, he notes that recently we had an announcement with Global Foundry on Interposer. So how do we view these partnerships and what is our approach strategically?",
+   "startSeconds": 3875.46,
+   "endSeconds": 3889.46
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Dr. C. C. Wei",
+   "speakerRole": "CEO",
+   "text": "Well, let me answer the question. We designed a deal with Global Foundry, and this is part of our overall strategy in the backend supply. Actually, our number one priority is to help our customers to be successful in their market. We want them to be fully supported by all of the... Supply, including the front-end and back-end, definitely we have a shortage on the back-end and we like to work with our so-called partner with Global Foundry so that we can both TSMC and Global Foundry can support TSMC's customer for their product to be introduced with enough support on the capacity.",
+   "startSeconds": 3890.7,
+   "endSeconds": 3951.85
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Sahib Singh",
+   "speakerRole": "Analyst \u2014 Stifel Financial Corporation",
+   "text": "Understood. Thank you very much for my questions.",
+   "startSeconds": 3956.69,
+   "endSeconds": 3958.59
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Jeff Su",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Okay, thank you for your questions. Thank you for all the participants. This does conclude our question and answer session. Before we conclude today's conference, please be advised that the replay of the conference will be accessible within 30 minutes from now. The transcript will become available 24 hours from now, and you can find both will be available through TSMC's website at www.tsmc.com. So again, thank you for joining us today. We hope everyone continues to stay well. Have a good autumn, and we hope you will join us again next quarter. Thank you, and have a good day.",
+   "startSeconds": 3959.06,
+   "endSeconds": 3993.14
+  }
+ ],
+ "corrections": []
+}

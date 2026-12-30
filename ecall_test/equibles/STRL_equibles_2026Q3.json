@@ -1,0 +1,545 @@
+{
+ "eventId": "e307ee6b-7dab-42d8-8f77-33b928305e09",
+ "ticker": "STRL",
+ "eventTitle": "Sterling Infrastructure, Inc. Q3 FY2026 Earnings Call",
+ "callDate": "2026-10-29T13:00:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 66,
+ "totalTurnCount": 66,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Good morning, ladies and gentlemen, and welcome to the Sterling Infrastructure third quarter webcast and conference call. At this time, online is in listen-only mode. Following the presentation, we will conduct a question-and-answer session. If at any time when this call requires immediate assistance, please press star zero for the operator. As a reminder, this call is being recorded on Thursday, October 29th, 2026. I would like to turn the conference over to Noelle Dilts, Vice President, Investor Relations and Corporate Strategy. Please go ahead.",
+   "startSeconds": 0.72,
+   "endSeconds": 31.7
+  },
+  {
+   "speakerIndex": 15,
+   "speakerName": "Noelle Dilts",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Good morning, and welcome to Sterling Infrastructure's Third Quarter 2026 Earnings Conference Call and Webcast. I'm pleased to be here today to discuss our results with Joe Cutillo, Sterling's Chief Executive Officer, Nick Grindstaff, Sterling's Chief Financial Officer, and Dan Govin, Sterling's Chief Operating Officer. As a reminder, accompanying slides are available in the Investor Relations section of our website and include additional information regarding our full-year 2026 financial guidance. Our discussion today may include forward-looking statements. Actual results could differ materially from the statements made today. Please refer to Sterling's most recent 10-K and 10-Q filings for a more complete description of risk factors that could affect these projections and assumptions. The company assumes no obligation to update forward-looking statements as a result of new information, future events, or otherwise. Please note that management may reference certain historical forward-looking and non-GAAP financial measures. Reconciliations of these non-GAAP financial measures to their most directly comparable GAAP financial measures are included in our earnings release and posted in the Investor Relations section of our website. Please refer to the press release for additional information regarding our forward-looking statements and non-GAAP financial measures. Throughout today's discussion, all third quarter 2026 comparisons are to the third quarter of 2025, unless otherwise noted. I'll now turn the call over to our CEO, Joe Cutillo.",
+   "startSeconds": 33.14,
+   "endSeconds": 124.14
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "Thanks, Noel, and good morning, everyone. Sterling delivered another outstanding quarter. His adjusted diluted EPS grew 118% to reach $7.58. Revenue increased 127%, and adjusted EBITDA more than doubled. On top of this, our visibility continues to expand. Our total scoped work, which includes signed backlog, unsigned awards, and the next phases being designed on our current projects, now totals nearly $8 billion, up approximately 90% year-over. These results demonstrate the strength of our market, the great execution of our teams, and the continued success of our strategy. While the quarterly performance was exceptional, what's even more important is what these results tell us about the opportunity ahead. Throughout 2026, it has become increasingly clear to us that we are in the early stages of significant multi-year investment in large-scale mission-critical infrastructure across the U.S. Data centers remain a powerful growth driver, but the opportunity is much broader, spanning semiconductors, advanced manufacturing, energy infrastructure, and the broader build-out supporting the next generation of U.S. industrial growth. The magnitude of this opportunity is driving us to think even bigger about how we position Sterling for long-term growth. We are focused on building the capacity, services, geographic reach, and customer relationships required to capture more share of this investment. Importantly, the $8 billion of scope work does not capture the full development potential of the campuses we are already working on today. Many of these projects span hundreds or even thousands of acres and are being developed in multiple phases over several years. These are tangible opportunities backed by land, permits, and power commitments, and is on top of what we already have scoped. In total, these opportunities provide more than five years of additional work. Sterling has never been in a better position. We have significant visibility into future growth, deep relationships with our customers, and the financial and operational resources to capitalize on the opportunities ahead. We are excited about Sterling's future and confident in our ability to compound strong, profitable growth for years to come. Now, I'd like to hand the call over to Dan to discuss our segment results in more detail. Dan?",
+   "startSeconds": 124.7,
+   "endSeconds": 315.28
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Daniel P. Govin",
+   "speakerRole": "COO",
+   "text": "Thanks, Joe. I'll begin with e-infrastructure solutions, where mission-critical demand, accelerating project activity, and outstanding execution drove another excellent quarter. Revenue increased 212% year-over-year, led by continued strength across data center and semiconductor campus projects. Within e-infrastructure, site development operations more than doubled revenue organically, with strong growth across each of our geographies. In the Southeast, customer demand remains robust, and projects continue to expand in acreage, number of phases, and complexity. This trend plays directly to our strengths, allowing us to leverage our broad, self-performed capabilities and proven execution model. In the Northeast, we continue to make excellent progress on our large semiconductor campus and remain ahead of schedule. Our execution on this large-scale project is strengthening our position and reputation in the semiconductor market. Momentum is building in the Rocky Mountain region, where accelerating activity on recently awarded large projects fueled another quarter of exceptional growth. Our teams are delivering strong execution and are successfully redeploying transportation resources to capitalize on the expanding mission-critical opportunities. Key customers are increasingly engaging us to support their capital plans in Texas, driving significant demand for our site development capabilities. Based on the opportunities we see today, we expect Texas to be a meaningful driver of growth over the next several years. Turning to CEC, the electrical business delivered $426 million of revenue in the quarter, more than quadrupling its pro-forma full-quarter revenue in the third quarter of 2025. Accelerating work on major hyperscaler and large co-location projects drove growth. CEC is scaling rapidly and maintaining strong execution. Year-to-date growth has significantly exceeded our initial expectations, and we now believe full-year revenue could exceed $1 billion. This momentum is extending beyond 2026 as CEC continues to build high-quality, longer-duration backlog with established customers positioning the business for continued growth in 2027. The strong demand and execution across both CEC and site development are translating to significant profit growth for the segment. In the quarter, e-infrastructure solutions adjusted operating income increased 171 percent, with adjusted operating margins of 23 percent. Margins declined year over year, reflecting the significantly higher revenue contribution from CEC, as it represented a third of the segment revenue in the quarter versus 10% in the prior year period. Within the segment, site development operating margins remain strong at first half 2026 levels, even though several of our large mission-critical projects are still in the early stages of construction. Margins typically expand as these multi-phase campuses move into later construction phases over the coming months and years. CEC operating margins improve both year over year and sequentially, and we are encouraged by the margin improvement we are seeing in the core business. As we have previously discussed, we are in the process of winding down some non-core business lines identified during diligence, a process we expect to complete by year-end 2027. We estimate that these non-core operations will be a drag of approximately 160 basis points on full-year 2026 CEC margins, masking the roughly equivalent improvement in the core business. At the time of the CEC acquisition, we committed to achieving 300 to 500 basis points of run rate margin improvement at CEC over 18 to 24 months. Progress in the core business and our planned exit from non-core work gives us confidence that we can deliver on this commitment. Looking ahead, the opportunity in front of e-infrastructure continues to strengthen. In aggregate, our scoped work now approaches $7 billion, an increase of more than 130% year-over-year. The vast majority of these opportunities are tied to mission-critical work, providing substantial visibility into continued growth. Turning to transportation solutions, revenue declined 3%, reflecting the redeployment of resources from transportation into higher-margin e-infrastructure work. This transition continues to accelerate as e-infrastructure activity builds in the Rocky Mountain and Texas regions. This was the second consecutive quarter in which our Rocky Mountain operations generate more revenue from e-infrastructure than transportation. Despite the lower revenue, Transportation Solutions' adjusted operating income grew 22 percent and adjusted operating margins reached 19.7 percent. This demonstrates the discipline we are applying to project selection. Transportation Solutions' backlog ended the quarter at $964 million. Up 31% year-over-year, largely driven by the conversion of unsigned backlog to signed. On the combined backlog basis, the segment declined 22%, again reflecting the shift in resource allocation. In building solutions, segment revenue declined 5% as home builder activity slowed and adjusted operating margin was 8%. We expect residential market conditions to remain under pressure through the balance of 2026 and into 2027. We are managing the business carefully through the current environment while positioning the business to capture more market share when conditions improve. Stepping back, the quarter provides clear evidence of sterling strategy and action. We are benefiting from exceptional demand in our highest return markets, becoming more selective about where we are deploying our resources, and building the foundation for multi-year growth. With that, I'd like to turn it over to Nick to give you more details on some of our financial metrics and 2026 guidance. Nick?",
+   "startSeconds": 316.14,
+   "endSeconds": 719.1
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Nicholas M. Grindstaff",
+   "speakerRole": "CFO",
+   "text": "Thanks, Dan, and good morning. I'll begin with our cash flow and balance sheet. For the first nine months of 2026, cash flow from operating activities was $427 million, an increase of 68% compared with the prior year period. One item to note is the increase in accounts receivable at the end of the quarter. Receivables were higher at the end of the quarter due to substantial growth in e-infrastructure activity combined with the timing of collections. However, we have already secured a major portion of these outstanding funds in early October, setting us up for robust operating cash flow in the fourth quarter. Investing activities resulted in a $276 million outflow, including $115 million of capital expenditures. We now anticipate full-year capex of approximately $140 million. Financing activities resulted in a $325 million outflow year-to-date. On July 2nd, we closed on the extension and expansion of our revolving credit facilities to $1.5 billion and extended the maturity to July 2031. We used this facility in cash on hand to pay off our existing term loan. The expanded facility further strengthens our financial flexibility and provides additional capacity to support both organic growth and M&A. Financing activities included share repurchases of $107 million. At quarter in, $267 million remained available under our existing repurchase authorization. We will continue to take an opportunistic and disciplined approach to share repurchases as part of our broader capital allocation strategy. Turning to the balance sheet, we ended the quarter with $217 million of cash and debt of $95 million for a cash net of debt balance of $122 million. Combined with our expanded revolving credit facility and strong cash generation, our balance sheet provides significant capacity to continue investing in the business and pursuing acquisitions. Moving to guidance, our performance through the first nine months and improved visibility into the fourth quarter give us greater confidence in our full-year outlook. We're raising our 2026 guidance ranges as follows. Revenue of $4.63 billion to $4.73 billion, diluted EPS of $19.16 to $19.42, adjusted diluted EPS of $21.70",
+   "startSeconds": 720.06,
+   "endSeconds": 901.84
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "Thanks, Nick. The trends we've highlighted over the past several quarters have not only As we continue, they have accelerated. Projects are becoming larger, more technically complex, and longer in duration. Our execution continues to build trust and loyalty with our customers, and that is creating opportunities for Sterling to enter new markets, take on more responsibility, and have greater participation in our customers' long-term capital planning. The opportunity in front of us is larger than ever. Increasingly, the question is not whether the opportunity is there, but how quickly we can add capacity to capture. We are investing in our people, equipment, and our capabilities while maintaining the execution discipline and focus on returns that have driven our success. As we look to the remainder of 2026, we are confident that we will deliver another record year. The midpoints of our revised guidance ranges would represent 88% revenue growth year-over-year, 101% adjusted EPS growth, and 94% adjusted EBITDA growth. Our guidance continues to assume a more pronounced weather impact in the fourth quarter than we experienced in 2025. Stepping back, our multi-year growth strategy is built around two complementary drivers, strong organic growth and disciplined strategic acquisitions. We are targeting annual organic profitability growth of 20% to 30% over the next several years, with M&A providing an additional opportunity to accelerate that growth. Together, these drivers support an aspiration to grow earnings by approximately 50% per year. We believe 2027 is shaping up to be another year that beats or exceeds this organic framework. On the acquisition front, we remain very active and encouraged by the quality of opportunities in the market. We will continue to pursue acquisitions that expand our capacity and geographic presence and enhance the value we can bring to our customers. Our strong balance sheet, significant cash generation, and disciplined approach to capital allocation give us the flexibility to fund organic growth and pursue strategic acquisitions, supporting our multi-year growth ambitions. We're confident in Sterling's ability to deliver sustained, profitable growth and long-term value to our shareholders. With that, I'd like to turn it over for questions.",
+   "startSeconds": 916.12,
+   "endSeconds": 1103.4
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you, sir. Ladies and gentlemen, we now begin the question and answer session. If you'd like to ask a question, please press star, follow number one, on your telephone keypad. If your question has been answered, you'd like to redrive from the queue, please press star, follow number two. And if you're using a speakerphone, please lift your hands up before pressing any keys. One moment, please, on the compiled roster. Your first question comes from Manish Sommeya with Cantor. Please go ahead.",
+   "startSeconds": 1104.9,
+   "endSeconds": 1127.98
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Manish Somayya",
+   "speakerRole": "Analyst \u2014 Cantor Fitzgerald",
+   "text": "Good morning, gentlemen. Good morning, Noel. Joe, when I look at the margin guidance for the full year, it implies 19% or so in the fourth quarter. And, you know, clearly that's down from 21.6% that you had in 3Q. So I was just hoping if you can just help us bridge that. I know you talked about the CEC shedding of non-core businesses. That's going to impact the margins. And then just staying on this topic more specifically, would fourth quarter represent the trough in margins? And how should we sort of think about 2027 as we enter 2027 with a strong backlog? And obviously, to your point, you know, 20 to 30% organic growth.",
+   "startSeconds": 1131.1,
+   "endSeconds": 1186.02
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "Yeah, appreciate it, Manish. Yeah, so we have in the fourth quarter, we have a couple dynamics. We have the natural seasonality that we go through. And we've done that every year. As we've said, we're being a little conservative on weather for the quarter compared to 2025. Just to remind everybody, 2025 was about the easiest, softest winter we've had since I've been here. We basically didn't shut down anything and were able to run through the entire winter. We don't anticipate that happening again. If it does happen again, that's good. We'll have upside. We'll all be happy. So we have margin erosion just from the seasonality and that. But we also have the growth of CEC, which I want to step back and talk about for a second here, because everybody's looking at this as a negative. And it's really baffling to me. And some people have called it mix. And I wouldn't call it mix. We have an electrical business, which is very different than our site civil business. It requires a heck of a lot less capital, and we've been able to grow it significantly faster than we ever imagined. That is a great thing. We've more than doubled the business, yet everybody is looking at it as a negative because it's bringing down the total margins. We have invested almost very little to zero capital in the business to double it. We've been much more successful at hiring electricians than we ever anticipated, which is a great sign. We've got the next phases and next levels of projects from our customers. So we've been successful in executing and delivering, yet we're beat up for it. It makes no sense to me. So as we grow that business, look, we've had great growth in our site civil business, but as we grow that at a much greater rate, the bottom line is those margins are less. They will always be less. A significant piece of their business is material, and you're not going to be able to get the margins on material that you get in executing the work. Now, another positive thing is we've made great progress in what we said early on is we were going to improve margins in that business 300 to 500 basis points in 18 to 24 months. I will tell you we're a long way on that path. We're ahead of schedule. And if you remove the legacy business, which we know we have until the end of 27, and hopefully we're able to do some things to get out of that a little quicker. If you remove that, we're on track, and we've seen over 150 basis points of improvement in CDC already. So that's, I just want to use this opportunity to talk a little bit about that, because I think people are really confusing kind of the goodness that's come out of this position, and as a result, are penalizing us for really no reason whatsoever.",
+   "startSeconds": 1188.04,
+   "endSeconds": 1365.46
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Manish Somayya",
+   "speakerRole": "Analyst \u2014 Cantor Fitzgerald",
+   "text": "The second question, can you keep that in the knee? Yeah, Joe, the second question I had was just on the trajectory of margins. Would 4Q sort of represent a trough in margins, and how should we sort of think about margin trajectory as we enter 2027? And I guess while I have the mic, if you could also just touch on, you know, backlog, how much of that unsigned backlog that you have, which is quite significant, can move into signed backlog? You know, what's sort of the cadence for that? Thank you.",
+   "startSeconds": 1366.04,
+   "endSeconds": 1402.08
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "Yeah, so let me start with the trough. We certainly have seasonality in our margins. That will continue. Now, as we grow the business and we grow in other regions, could that soften it a little bit or change it? Sure, but we will have seasonality, so we don't have a flat margin across four quarters. I will also say we have pretty high expectations for the site civil growth in 2027, but we also think electrical has the opportunity to continue some of these growth rates, and if that happens, again, the blended margin will be the blended margin. I can't predict it because I don't know what the revenue is going to be. But theoretically, and I say theoretically, in reality, the margins of site will continue to improve and the margins of electrical will continue to improve. Now, whatever those revenues come out will determine the end margin, but we're very positive on the margin trajectory in each piece of our infrastructure segment. On the backlog, I wish somehow we could get out of backlog altogether because it's really a meaningless number for us. We have to look at what we have in backlog. That's jobs that we're actively working on. We have what we call unsigned awarded contracts. That's predominantly in transportation and some in electrical. And what those are is those are jobs that we have been given. We're negotiating final pricing or negotiating final terms and contracts. So those will roll in the backlog. They could roll in the quarter. If there's some design work involved, it may take a couple quarters. But we have won those jobs. We're in the final negotiation. So those will happen. We have what we're calling the next phase or phases in design, I guess, is what we're calling it. I apologize. But that's work that's really in the site civil side. That is work that we are in the design phase or in the pricing phase to customers that we know is coming right after these existing phases end. But there's another piece that everybody's missing. And for those that were on the tour and they're on the call, we literally have thousands of acres of land that is permitted, powered, and ready to go. And when the existing phases end, they will design, build out those next phases. Those represent over five years of work for us. So when we talk about backlog, backlog represents a very small piece of work that we have sitting in front of us. And as we're talking about building capacity, I'm sure somebody's saying, well, your backlog's not growing at the rate that your capacity build needs are saying. It's because of that future land and that longevity of these projects that we know we're required to build this capacity to handle these new projects that are coming. I hope that that helps me.",
+   "startSeconds": 1402.08,
+   "endSeconds": 1590.1
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thanks, Joe. Thank you so much. Thank you. Your next question comes from Brent Thielman with Oppenheimer. Please go ahead.",
+   "startSeconds": 1591.85,
+   "endSeconds": 1600.58
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Brent Thielman",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "Hey, thanks. Good morning. Great quarter. Hey, Joe, maybe just to follow up on that last point on e-infrastructure, maybe to address some of the other concerns out there. I mean, you've got all these campuses with phases going on for years. Presumably those have power. When you look at everything else out there, I guess just in terms of new campuses that could be potentially in your pipeline to work on, do those have power connections figured out as well, just trying to address that concern?",
+   "startSeconds": 1602.86,
+   "endSeconds": 1633.42
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "Yeah, yeah. I'm not aware that we've ever started a campus that didn't already have power on it. So these are all permitted, all powered, all ready, ready to go. And, you know, as we're looking at the ones coming, they are obviously working on the permitting the power. And as soon as that's released, they generally turn it over to us and we start working. The incremental land that we're talking about is part of that package. And what we've seen in a lot of cases where they were able to get more power associated with a project, they're buying up incremental land around that area. So a lot of these jobs are actually continuing to get bigger than they originally started when we started on the project. So that's not uncommon at all.",
+   "startSeconds": 1634.42,
+   "endSeconds": 1685.78
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Brent Thielman",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "And then maybe on DEC, obviously massive growth here this year. You know, Joe, given some of the constraints up there, kind of help us think about how you get more out of this business, whether it's capacity investments, et cetera. You're right. I think ultimately what I'm trying to get to is, you know, what sort of a realistic growth assumption when you think about that 20 to 30 you threw out there for a business like this, just given the demand and supply-side constraints?",
+   "startSeconds": 1689.68,
+   "endSeconds": 1723.0
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "I'll tell you a couple things, Brent. We've been very happy with the ability of CEC to obtain whatever I saw. We were hiring roughly 80 a week just in the stuff.",
+   "startSeconds": 1724.14,
+   "endSeconds": 1740.26
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Brent Thielman",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "We think we can tell you we have some pretty \u2013 Last quick one, just on site development. I think you mentioned maybe you didn't see the step up in margin into 3Q from preceding quarters, just kind of given project timing, early stage projects. Could you talk about maybe the other elements like new geographies you're ramping up on? Are those a margin drag? Are they approaching kind of core legacy margins? And just talk through that.",
+   "startSeconds": 1741.98,
+   "endSeconds": 1842.13
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "Yeah, so the new geographies were certainly not near what I'll call our geographies margins, but we're seeing nice improvement in them. The other thing to keep in mind, in the margins or lower, that turns into a more traditional job. So that definitely, the margins, because we were able, even new geographies, to keep the site civil margins flat, because we're making a lot of progress in a lot.",
+   "startSeconds": 1842.13,
+   "endSeconds": 1913.25
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Brent Thielman",
+   "speakerRole": "Analyst \u2014 Oppenheimer",
+   "text": "Yeah.",
+   "startSeconds": 1923.97,
+   "endSeconds": 1924.47
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Okay. Very good. I'll pass it on. Thank you. Thank you. Your next question comes from Noah Levitz with William Laird. Go ahead.",
+   "startSeconds": 1924.99,
+   "endSeconds": 1934.07
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Noah Levitz",
+   "speakerRole": "Analyst \u2014 William Blair",
+   "text": "Great. Good morning, Joe, Dan, Nick, and Noelle. Thanks for taking my questions. To start off, last quarter, you alluded to the softness in Q3 bookings and then kind of a resurgence in Q4 in early 2027. And I'm sorry if I missed it, but can you give us some color on those potential bookings? Are they still expected to occur this quarter, early next year? And then given that different numbers, award phases, different sizes, are you confident that these potential expected bookings are going to be as large, or is it just more confidence that they will occur in this timeframe?",
+   "startSeconds": 1936.62,
+   "endSeconds": 1977.84
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "Well, here's what I'll tell you, and this is, again, why we don't like backlog. I could theoretically book a billion-dollar project and put $10 million in backlog, and you wouldn't see the $900 and whatever million left. Okay. What I can tell you is all the projects that we've talked about coming out in the fourth quarter and first quarter are still there. They're still coming out. We will see timing. I always hate timing because if something moves one week, it can miss a quarter and be in the next quarter. But those projects are still progressing and moving forward. Those projects are bigger than projects that we've seen in the past and will last longer than projects have in the past. We're extremely optimistic that they will be contributors in 2027. How fast they start and everything, it's the same typical thing, right? They're working through permits, they're working through all that, and as soon as they get everything done, they're going to pull the trigger and get us going as fast as possible. So, nothing's changed on the outlook there. Nothing changed on the project types or size, and we're still moving forward. So, we feel very good about the prospects that are in front of us and the impact that's going to have on 27.",
+   "startSeconds": 1979.88,
+   "endSeconds": 2059.78
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Noah Levitz",
+   "speakerRole": "Analyst \u2014 William Blair",
+   "text": "Great. Thanks. That makes a ton of sense. And can you give us just like drill down on the geographic expansion? Specifically, like how has your penetration of Texas been going in light of the ERCOT audit? And then like differentiate between West Texas exposure with your Rocky Mountains business, as well as I guess Stone Ridge has exposure there. And then your East Texas exposure with Plateau. And then also, like, have you already started to expand into the Pacific Northwest or is that more of a 2027 event? You've talked about customers dragging you into that geography as well as other geographies. So just an update on specifically Texas and then the Pacific Northwest and then other ancillary geographies. Thanks.",
+   "startSeconds": 2061.1,
+   "endSeconds": 2108.7
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "Yeah, well, you know, Texas is going to be the biggest data center state in the next five years. So the magnitude of projects coming out are huge. They're in what I'll call the early, early phases of a lot of these projects, and that's what we see coming out, essentially fourth quarter, first quarter next year, some of those, both in West Texas and what we call East Texas, which is really North Central Texas. And we've made great progress on the ones we're on. The CEC business has got the second phases. We continue with the site developments. We've got the total packages on those. And we continue to get asked by our customers to do more. So we're very bullish on Texas. Our bigger challenge right now is how do we grow capacity fast enough to capture as much of Texas as is being thrown at us, right? So we've got more, I guess, a simple way to put it is we got more opportunity than we have capacity right now. We're trying to figure out how to get more capacity to take that. The Upper Northwest or Pacific Northwest, you know, we're up there. We're doing work. You know, one of the first jobs we're doing work on happens to be a micron chip plant up there. We got pulled into the micron chip plant because of the work we've done in New York. We see that as the beginning. The data centers we're talking about haven't come out yet. We think that's going to be late 27 or 28 before we start seeing that activity. But the good news is we're positioned with Stone Ridge, positioned with our business and the work we're doing up in Idaho, and we'll be ready for that when it comes.",
+   "startSeconds": 2109.32,
+   "endSeconds": 2213.98
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Noah Levitz",
+   "speakerRole": "Analyst \u2014 William Blair",
+   "text": "Great. Thanks. And then just a final quick question. You guided to CapEx of $140 million for 2026, which implies $20 million sequential step down. Given we're having a lot of conversations today about capacity, and then in the past you've alluded to some of the heavy machinery providers having some supply tightness, is that kind of the contributor to why CapEx is stepping down sequentially? Or how are you kind of looking at growth CapEx and kind of your ability to build capacity to meet all of this tremendous demand? Thanks.",
+   "startSeconds": 2216.76,
+   "endSeconds": 2253.04
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "Yeah, I'll let Nick give you some color on it, but it's just timing. You know, I wouldn't look at it as stepping down, I think, because we go to next year, you know, we'll need more CapEx to help with our growth rates.",
+   "startSeconds": 2254.02,
+   "endSeconds": 2266.84
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Nicholas M. Grindstaff",
+   "speakerRole": "CFO",
+   "text": "But Nick, do you want to give us something? Yeah, so look, we have other things in our toolbox here, too, as far as procuring equipment. We've got a leasing program. Obviously, we've got rentals, too, but even, you know, so it's just not all capturing the CapEx number, and so we'll supplement that CapEx with our leasing program.",
+   "startSeconds": 2267.04,
+   "endSeconds": 2287.86
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Noah Levitz",
+   "speakerRole": "Analyst \u2014 William Blair",
+   "text": "Great. Thank you.",
+   "startSeconds": 2290.07,
+   "endSeconds": 2291.25
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Your next question comes from Kurt Yinger with DA Davidson.",
+   "startSeconds": 2293.51,
+   "endSeconds": 2297.99
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Please go ahead.",
+   "startSeconds": 2298.23,
+   "endSeconds": 2298.79
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Kurt Yinger",
+   "speakerRole": "Analyst \u2014 DA Davidson & Co.",
+   "text": "Great. Thank you, and good morning, everyone. Just quickly on CEC, I think kind of year-to-date, that's a little bit over $800 million in revenue. I know you have kind of that $1 billion number out there. I guess, is there any reason to believe that Q3 kind of burn is maybe something that couldn't be repeated, or is that maybe just a little bit of conservatism thinking about kind of the end of the year?",
+   "startSeconds": 2299.65,
+   "endSeconds": 2328.33
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "Yeah, as we said, no, there's no reason that we can't do Q3 and other quarters. We have factored in some conservativeness on weather. The other thing that people tend to forget is Q4. We have a couple big holidays called Thanksgiving and Christmas, and our guys work all year long and don't get vacation. And we try to force schedule vacations around those holidays. It's a lot easier for us to manage. So part of the seasonality is just labor management and resource.",
+   "startSeconds": 2329.37,
+   "endSeconds": 2372.07
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Kurt Yinger",
+   "speakerRole": "Analyst \u2014 DA Davidson & Co.",
+   "text": "And then second, on just kind of the competitive environment more broadly in the site development side, you know, you've talked about, you know, the desire to plant the flag on those projects, you know, that are longer in duration aligned with, I guess, is there any tradeoff you have to make from a margin perspective to extend that visibility and ensure you're partnered with those right customers? Or is the, you know, service, speed, execution, all of those things, you know, still showing up in terms of the margin profile of the work that, you know, you're bidding or new work, so to speak?",
+   "startSeconds": 2406.8,
+   "endSeconds": 2447.7
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "Well, a couple things to keep in mind. First of all, our first phase is always, and as these projects advance and we get further in phases, our margins go up over time, okay? In a lot of that, everybody thinks it's really about productivity and things we can do along the line in earlier phases, which either help us or eliminates things we have to do in future phases. That's one. The other piece of it is if we plant a flag in Texas where we're not 100% vertically integrated, those initial margins will be lower than in the southeast where we're vertically integrated and we perform everything. However, we've talked strategically that once we get enough critical mass and we're getting there very quickly, we will begin vertical integration in Texas or in new geographies that we are and continue to ramp up that margin profile. So you get a double ramp. You've got the natural progression of the phases over that five-year period or seven years, whatever that project takes. And then you've got an incremental ramp, which is around, as we continue to vertically integrate the other ancillary services and stuff required on that project, you get another pickup.",
+   "startSeconds": 2448.54,
+   "endSeconds": 2532.79
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Kurt Yinger",
+   "speakerRole": "Analyst \u2014 DA Davidson & Co.",
+   "text": "And maybe just one quick follow-up on that. I mean, you've talked about a lot of these new geographies in Texas in particular. When you think about the timeline for kind of vertically integrating some of those new areas, is that something that you would kind of think about as a 2027 type timing or probably think further out in terms of when that happens?",
+   "startSeconds": 2551.25,
+   "endSeconds": 2576.31
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "Yeah, unfortunately, it's not a toggle switch. It's kind of a duration time. It took us, well, I will tell you, we're still not finishing some of these words. We continue to look at other services we get, but it's really a 24 to 36-month kind of runway, if I was going to give kind of a ballpark average. What we have to do, just to kind of understand it, is we've got to have critical mass that when we buy a company, we can keep them busy 100% of the time on our projects. Otherwise, we'll have underutilization, negative productivity. And what we like to do, which makes, is we like to partner with subcontractors in test driving. And the ones that we think are the best, we then continue to grow until the point that they can't keep up with us, and then it's a logical time to buy them, right? And it's good for them, and it's good for us. And we have great success rate not only on acquiring them, but we double or triple them in 12 to 18 months by putting more revenue and volume on them. So as soon as we get enough critical mass, whether that's in blasting or soil stabilization or I can name 10 other things, in some cases, we may organically...",
+   "startSeconds": 2576.97,
+   "endSeconds": 2671.3
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Kurt Yinger",
+   "speakerRole": "Analyst \u2014 DA Davidson & Co.",
+   "text": "Thank you very much for the color.",
+   "startSeconds": 2677.96,
+   "endSeconds": 2679.16
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Your next question comes from Brian Brophy with Stiefel. Please go ahead.",
+   "startSeconds": 2681.69,
+   "endSeconds": 2685.89
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Quentin Helmer",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Hi, this is Quentin Helmer, on for Brian Brophy. So, StoneRidge outperformed quite meaningfully, it seems. You touched a bit on the drivers already. Is this kind of a one-off because of the large project that you mentioned earlier? What's kind of the trajectory you should be thinking about as you continue to execute and tuck-ins on the site development side? Like, what are some things you're seeing there? Any call would be appreciated.",
+   "startSeconds": 2687.69,
+   "endSeconds": 2711.21
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "I'm sorry, what was the question around StoneRidge you mentioned?",
+   "startSeconds": 2712.99,
+   "endSeconds": 2716.33
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Quentin Helmer",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Yeah, and just kind of how it outperformed. Obviously, the micron plan is part of it. I'm kind of trying to see what's the trajectory we should be thinking about. I should kind of continue to execute on these tuck-ins, and yeah, any call there would be appreciated.",
+   "startSeconds": 2717.23,
+   "endSeconds": 2731.47
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "Yeah, yeah. So, the Micron job really isn't related to Stone Ridge. The Micron job is related to the reason we got that, how we got that, is the performance that we have, and we delivered the January, February. So, we're several months ahead on that project. Not only was Micron impressed, but\u2026",
+   "startSeconds": 2732.35,
+   "endSeconds": 2758.8
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Quentin Helmer",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Thank you for the clarification. That's very helpful. I'll pass it on.",
+   "startSeconds": 2789.55,
+   "endSeconds": 2792.99
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "The important takeaway of that is exactly what we did in data centers. My conductor...",
+   "startSeconds": 2792.99,
+   "endSeconds": 2803.2
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from Sanjit Ajain with Kiba.",
+   "startSeconds": 2830.21,
+   "endSeconds": 2832.83
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Capital Markets, please go ahead.",
+   "startSeconds": 2833.33,
+   "endSeconds": 2834.71
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Sanjit Ajain",
+   "speakerRole": "Analyst \u2014 Kiba Capital's Markets",
+   "text": "Great. Thanks for taking my question. Joe, can I ask you a bigger picture question on the dynamics that you're seeing in the market right now with reference to the pushback to rural data center activity? And if that is changing in any way, how you manage risks as you consider terms and conditions for these large bookings?",
+   "startSeconds": 2836.01,
+   "endSeconds": 2855.17
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "Yeah, so a couple things. There is so much noise out there, and I can't wait for next week to be over, on permitting and everything else. And in fairness to our customers, you know, we've got these projects, they've got them sitting there, they're ready to get going. But they're trying to figure out, like, is something going to change, right? And my answer is, I don't know, and they don't know. Right now, in some instances, I'll give you a perfect example. In Texas, there is all the buzz around permitting and having to go back through everything, and one of the things that was happening is TCEQ, who hands out all the water permits for the state of Texas, has an automated process for permits. Well, guess what? Data centers were still submitting applications for permits through the automated system, and they were getting permits. Some group stepped in and said, wait a second, this isn't what the governor said. You have to manually review the permits. And TCEQ said, well, we don't really have a process to manually review. The customer said, I got permits. Are they valid or not valid? I will tell you, they're debating back and forth right now on whether they are, so it's a little bit of limbo. So are those projects going to go? Absolutely are they going to go. Is there confusion in the system right now for things like that? Absolutely, there is. I think after the election, a lot of this goes away, and it'll become very clear. But we're not seeing anybody backing off projects. We're not seeing anybody change strategies or anything else. But let's just say we're all wrong. Worst case scenario, something like that happens. Here's what's going to happen as a result. That thousand acres that I have left on the job that has power and permitting, they are going to figure out how to either build that out faster or buy more land around it until they get the other stuff worked out. So, we are sitting here looking at it with five-plus years of work in our grasp on projects we're working on, saying, could there be some noise? Probably. Do we hear anything about the work slowing down or getting smaller? The answer is absolutely not. So, we'll get through it, and it'll be fine.",
+   "startSeconds": 2856.09,
+   "endSeconds": 3009.39
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Sanjit Ajain",
+   "speakerRole": "Analyst \u2014 Kiba Capital's Markets",
+   "text": "Thanks. And then if I can ask one on the entire margin discussion that has happened so far, you spoke about site prep margins, the puts and takes, you know, you're in early stages on several jobs, and those stages tend to be a little bit margin dilutive. You're also moving into new geographies. So can you tell us how you're thinking about which one goes first, whether the existing jobs go into advanced stages and show more margin, or whether the geographic expansion takes over and we continue to see margins in this flattish range for a while?",
+   "startSeconds": 3011.33,
+   "endSeconds": 3048.09
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "Well, I'd have to do a pretty deep analysis on it. Here's what I would tell you, is in the quarter, you would have thought our margins would have gone down on site, and they didn't, which says the combination of the advancements in margins in the new geographic expansions are improving very nicely. We're in the early phases of a lot of projects. I would have thought that would have brought it down, and the Micron project, which is a unique one. We know that shifts into a different set of phases as we get into 2027, probably around the second quarter. We know we'll continue to make advancements. So I don't see us having site margins going backwards. The question is, how fast do they go forward, right? And as those kick in, they're all positive tailwinds, not negative tailwinds.",
+   "startSeconds": 3051.63,
+   "endSeconds": 3103.29
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Sanjit Ajain",
+   "speakerRole": "Analyst \u2014 Kiba Capital's Markets",
+   "text": "Understood. Thank you so much.",
+   "startSeconds": 3106.76,
+   "endSeconds": 3108.26
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you. Your next question comes from Adam Thalhimer with Thompson Davis. Please go ahead.",
+   "startSeconds": 3111.02,
+   "endSeconds": 3115.92
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Adam Thalhimer",
+   "speakerRole": "Analyst \u2014 Thompson Davis",
+   "text": "Hey, good morning, guys. Hey, Jay, you talked about growing earnings 50% plus with acquisitions. Was that a multi-year comment or a 2027 comment?",
+   "startSeconds": 3116.84,
+   "endSeconds": 3128.72
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "Well, Adam, over the last six years, we've grown at 48%. I don't like to go backwards, and I think we have a multi-year opportunity here to continue to grow based on what we're seeing coming out of the marketplace. Yeah, everybody talks about data centers. We feel very bullish on what we're seeing over the next three to five years coming out of data centers. We feel like we are positioning ourselves extremely well for the semiconductor wave that starts coming out around 2030. So, you start putting those together, plus all the, you know, nobody's talking about the one-off manufacturing plants here and there. We've got the Rivian plant. They just announced an Audi plant. They just announced, you know, four or five others. We don't have those, but we'll see where they fall and if we do them. We're passing on the pharma plants right now just because we don't have the capacity to go after them. So we have plenty of opportunity to do that. The biggest wild card is the acquisition. I feel very good about our organic side. The acquisitions are always a wild card. Can we find the right ones in the right place at the right price? Talk about the market today. You know, we've seen some high-quality businesses out there, both in site and electrical, and excited about 2027. So it's not 27. This is what we think we can do over a multi-year.",
+   "startSeconds": 3130.3,
+   "endSeconds": 3222.74
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Adam Thalhimer",
+   "speakerRole": "Analyst \u2014 Thompson Davis",
+   "text": "Good color. And then to what extent were margins negatively impacted in Q3 by diesel or other inflation?",
+   "startSeconds": 3225.87,
+   "endSeconds": 3234.59
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "Yeah, you know, it's really interesting. Nobody's heard us talk about diesel. Nobody's heard us talk about inflation. And the reality is, what we love about our contract structure and the way these things are phased is that really mitigates a big part of that risk. If we want a billion, you know, a seven-year, billion-dollar project, and we put that all in backlog, we'd be whining and crying at every one of these calls about diesel prices, about concrete prices, about something else. So it's a negative in the outside world because no one believes we have a billion dollars, but we know we do. It's a positive because the contract structure really mitigates the risk on that stuff. So I won't tell you that we've had zero impact. That would be false. But we're not going to talk about it because our job is to overcome it. And it's such a small impact.",
+   "startSeconds": 3235.71,
+   "endSeconds": 3291.45
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Adam Thalhimer",
+   "speakerRole": "Analyst \u2014 Thompson Davis",
+   "text": "We're moving forward. Perfect. Thanks, guys.",
+   "startSeconds": 3291.73,
+   "endSeconds": 3294.79
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from Julio Romero with TDT Company. Please go ahead.",
+   "startSeconds": 3298.78,
+   "endSeconds": 3302.3
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Julio Romero",
+   "speakerRole": "Analyst \u2014 TDT Company",
+   "text": "Hey, good morning. Thanks for taking my questions. Joe, Nick, Dan Noel. A lot of good questions about capacity today. Just over the next four to five years, how would you have us think about the pace of capacity ads and what kind of visibility you have to that pace? Joe, you said that you've been very successful at hiring and adding electricians. You said CEC is a great returns business. Relatively less fleet needed, more about adding headcounts. So clearly with the demand outlook being very strong and multi-year, it sounds more and more like the pace of capacity ads is increasingly important to the growth runway in, say, 28, 29 and the next decade. So if you could speak to the pace and visibility of that.",
+   "startSeconds": 3305.82,
+   "endSeconds": 3342.72
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "Yeah, yeah, really. It's a good question. You know, the question no one's asked, and I'm glad because it's kind of a delusional question, is, you know, we've grown at much \u2013 we've said over the next several years we can grow 20% to 30% organically and feel comfortable with that. We've grown a hell of a lot more than that organically over the last couple of years. Now, you can only keep that sort of pace for so long. We feel good on the 20% to 30% organic pace over the next several years. Certainly, internally, we're going to try to do a hell of a lot more than that, but you really start getting stretched on some of the internal resources, some of the capabilities. To beat that pace, it's really going to require us to do more on the acquisition front and really add more capacity, whether that's in new geographies or within geographies that we're in. For us to even come close to keeping up with the pace of stuff coming out in Texas, we're going to have to make those acquisitions. Now, as we talked about in the site tour a couple weeks ago, there are things we can do with acquisitions that are not even in Texas that can help us with capacity in Texas. And what I mean by that is we have two types of crews. We have traveling crews and we have local crews. And for us, a traveling crew, it doesn't matter if they're in Virginia or Texas or Ohio or wherever you want to pick. Okay? They travel and they do work. So one of the things we're looking at is if we have a concentration of either a traveling cruise that's on a mega project and is going to be there for a long period of time, or multiple traveling cruise in a geography, does it make sense for us to make an acquisition within that geography of which we can then lever to do the work of the traveling crew and grow that business quite substantially very quickly? And that then frees up the capacity of that traveling crew. So I can make an acquisition in an area, grow the business very rapidly, double it probably three years, free up a traveling crew that now frees up $500-plus million in capacity for me, and put them in a new geography. So those are some of the things we're looking at to increase the pace of growth beyond that 20% to 30%.",
+   "startSeconds": 3343.86,
+   "endSeconds": 3488.76
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Julio Romero",
+   "speakerRole": "Analyst \u2014 TDT Company",
+   "text": "Very helpful. Thank you. And then, have you seen any changes in how customers are financing or committing to future phases or negotiating payment terms? And just talk about more broadly how customer financial quality influences your customer selection process.",
+   "startSeconds": 3492.12,
+   "endSeconds": 3505.94
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "Yeah, no, we haven't seen anything. The lion's share of our customers are the top-tier guys. I know everybody panics when a Meta or Amazon or somebody goes and gets financing. That's more money they're going to spend on us to build more stuff that can happen every time. We have not seen anything along those lines. Really, it's more timing and starting. As you can imagine, you start a project, you get going. Even if you have a 30-day billing cycle, by the time you get everything done, build it in, it's 60 days minimum before you're going to get your first test. Unless you start those right at the beginning of the quarter, you're not going to see them. And we had a pretty strong first couple weeks in October, so it just got to wait.",
+   "startSeconds": 3506.82,
+   "endSeconds": 3574.62
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Thank you, Julio. There are enough of the questions on the phone line. I'll turn it back to Joe for some closing comments.",
+   "startSeconds": 3584.96,
+   "endSeconds": 3589.94
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Joe Cutillo",
+   "speakerRole": "CEO",
+   "text": "Great. Thanks, Bob. Thank you again for joining the call today. If you have any follow-up questions, please contact Noelle Dims. Her contact information is in the press release. I hope everybody has a great day.",
+   "startSeconds": 3591.16,
+   "endSeconds": 3606.39
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": null,
+   "speakerRole": null,
+   "text": "We'll be talking to a lot.",
+   "startSeconds": 3606.61,
+   "endSeconds": 3609.36
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Ladies and gentlemen, this concludes your conference call for today. May we thank you for participating and ask that you please disconnect your lines. Have a great day.",
+   "startSeconds": 3612.95,
+   "endSeconds": 3619.97
+  }
+ ],
+ "corrections": []
+}

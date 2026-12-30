@@ -1,0 +1,377 @@
+{
+ "eventId": "04efda45-7a83-459c-b4ca-1bbd3d5cb27c",
+ "ticker": "CRDO",
+ "eventTitle": "Q2 FY2027 Earnings Conference Call",
+ "callDate": "2026-12-01T22:00:00+00:00",
+ "fiscalYear": 2027,
+ "fiscalQuarter": 2,
+ "turnCount": 45,
+ "totalTurnCount": 45,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Ladies and gentlemen, thank you for standing by. At this time, all participants are in a listen-only mode. Later, we will conduct a question and answer session where we request that you please limit yourself to one question only at that time. If you have a question, you will need to press star followed by the number one on your telephone keypad. If at any point you would like to withdraw your question, please press star followed by one again. I will now hand the conference over to Dan O'Neil. Please go ahead, sir.",
+   "startSeconds": 5.18,
+   "endSeconds": 41.28
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Daniel O'Neil",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Good afternoon. Thank you all for joining our earnings call for the second quarter of fiscal 2027. Today, I am joined by Bill Brennan, Credo's Chief Executive Officer, and Dan Fleming, Credo's Chief Financial Officer. During this call, we will make certain forward-looking statements. These forward-looking statements are subject to risks and uncertainties discussed in detail in our documents filed with the SEC. These documents can be found in the Investor Relations portion of the company's website. It is not possible for the company's management to predict all risks, nor can the company assess the impact of all factors on its business, or the extent to which any factor or combination of factors may cause actual results to differ materially from those contained in any forward-looking statement. Given these risks, uncertainties, and assumptions, the forward-looking events discussed during this call may not occur, and actual results could differ materially and adversely from those anticipated, implied, or inferred. The company undertakes no obligation to publicly update forward-looking statements for any reason after the date of this call to conform these statements to changes in the company's expectations or to actual results, except as required by law. Also, during this call, we will refer to certain non-GAAP financial measures, which we consider to be important measures of the company's performance. These non-GAAP financial measures are provided in addition to, and not as a substitute for, or superior to, financial performance prepared in accordance with U.S. GAAP. A discussion of why we use non-GAAP financial measures and reconciliations between our GAAP and non-GAAP financial measures is available in the earnings release we issued today, which can be accessed using the Investor Relations portion of our website. I will now turn the call over to our CEO, Bill.",
+   "startSeconds": 42.1,
+   "endSeconds": 150.86
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Bill Brennan",
+   "speakerRole": "CEO",
+   "text": "Thanks, Dan, and thank you to everyone joining us today for Credo's fiscal 27 second quarter earnings call. Q2 was another excellent quarter for Credo. Revenue reached a record of approximately $540 million, growing 13% sequentially and more than 100% year-over-year. Non-GAAP gross margin was 67.6%, and non-GAAP net income was $271 million. AI infrastructure investment continues to expand, driven by more GPUs, higher bandwidth per GPU, and increasingly complex connectivity architectures. Our opportunity spans four connectivity markets, front-end, scale-out, scale-up, and scale-in. We're investing in three complementary technologies, copper, single-mode laser-based optics, and micro-emitter optics. Our full-spectrum strategy allows us to optimize each connection for the application rather than being constrained by a single physical medium. Reliability and energy efficiency remain our North Star. We help customers get to first token faster and then maximize GPU utilization while reducing power consumption and operating costs. I'll now provide an update on our product portfolio. I'll start with active electrical cables, where we achieved another record quarter, shipping approximately 1 million cables. As we've discussed in previous quarters, individual customers can have demand surges prior to large deployments. During Q2, one of our largest customers accelerated demand, representing approximately 50% of total revenue. Our operations team did an outstanding job supporting this demand. While individual customer growth is not linear, deployment cycles across our expanding customer base have enabled us to achieve strong overall sequential revenue growth over many quarters. We continue to expand within existing customers and win new programs. At the Open Compute Project Summit in October, we demonstrated our 1.6T ADCs, which were also featured in the AMD Helios rack. We expect a transition to 1.6T to begin late in fiscal 27, with a meaningful ramp in fiscal 28. For connections up to 7 meters, copper pluggable ADCs offer compelling reliability and power efficiency. We expect growth in both the number of connections and bandwidth per connection across front-end and scale-out networks. And the transition to higher network speeds represents another significant growth opportunity. Now, turning to optical products, we're making great progress across DSPs, silicon photonics picks, and zero-flap optics, and we remain on track to achieve our growth targets. First, our optical DSP business continues to grow strongly. We recognized our first 200 gig per lane DSP revenue in the first half of fiscal 27, and expect increasing demand for fully re-timed and linear receive optic solutions as the industry transitions to 1.6 T solutions. We expect 800 gig deployments to remain substantial for years, which creates multiple concurrent growth opportunities for our optical DSP business. Second, our silicon photonics picks are ramping in volume with multiple end customers. Our high-speed modulators and patented low-loss laser coupling technology enable an eight-lane DR8 module with just two lasers, a 75% reduction compared to a traditional EML-based architecture. This improves power efficiency, reduces manufacturing complexity and cost, and enables greater supply chain scalability. We expect our advantages to become even more pronounced in the 1.6T generation. Finally, zero-flap optics continue to gain momentum. In September, we introduced our 1.6T pluggable solution. Our portfolio addresses front-end and scale-out connections up to two kilometers. Since last quarter, we've completed qualifications at a major GPU provider, one major hyperscaler, and two neoclouds. We expect to complete qualifications at two additional hyperscalers and four additional neoclouds in the upcoming quarters. By co-optimizing the optical DSP, silicon photonics PIC, proprietary firmware, and the pilot software platform, we provide continuous real-time telemetry to enable the identification and mitigation of link instabilities, thus improving network reliability and performance. This helps customers accelerate time-to-first token and maximize long-term utilization. We believe ZeroFlap Optics will be Credo's second billion-dollar-scale franchise. Regarding active light cables, or ALCs, at OCP, we unveiled our 1.6T ZeroFlap ALC based on MicroVixel technology, addressing pluggable connections up to 50 meters, well beyond the practical reach of copper at these speeds. Our wide and slow architecture achieves high aggregate bandwidth through more optical channels operating at lower individual data rates. MicroVixel technology offers compelling advantages in power efficiency, bandwidth density, and cost, but most importantly, with a mean time between failure of 100 million hours, our MicroVixel technology brings copper class reliability to optical connectivity. ALCs expand our market where reach, cable weight, density, or power constraints favor optics. For scale-out and front-end networks, COPPA remains compelling at short distances, and conventional single-mode optics remain important at longer distances. With these three complementary technologies, we can optimize each connection based on customer requirements, rather than being constrained by a single physical medium. We continue to target our first ALC revenue in fiscal 28. Now moving to the scale-up connectivity opportunity. We expect scale-up to become our largest addressable connectivity market over time. Within the rack, copper remains compelling for reliability. The higher density of connections in scale-up architectures favors moving retiming functionality from an AEC onto the system board. Creating a substantial opportunity for retimers on both accelerator and switch platforms. Our first scale-up revenue and design wins have come from our Blue Heron retimer, supporting 200 gig per lane connectivity between GPUs and switches. We're actively engaged with several industry leaders across the hyperscale, accelerator, and networking ecosystems. For scale-up networks that move to row-scale architectures, we're developing near-package optical solutions, leveraging both our micro-vixel and single-mode laser-based optical technologies, allowing us to optimize connectivity based on requirements for reach, reliability, bandwidth density, and power. At OCP, we showcased a 6.4T micro-vixel-based NPO module as part of an optical backplane architecture. Compared to today's copperback planes, the demonstration illustrated the potential to achieve up to 30 times the connectivity density while addressing the reliability challenges with blind-made optical connectivity. For longer-reach connections and architectures that favor conventional single-mode optics, we're leveraging our leadership in optical DSPs and our differentiated silicon photonics technology to develop high-density, energy-efficient NPO solutions. Much like our strategy in scale-out optics, we intend to participate both as a merchant semiconductor supplier and as a provider of complete optical connectivity solutions. Across both optical technology platforms, our participation in the CPX MSA reflects our commitment to an open ecosystem that promotes interoperability, multiple sourcing, serviceability, and broad industry adoption. Our strategy is to address the full spectrum of scale-up connectivity. We are enabling customers to extend the use of copper within the rack and to adopt the optimal optical technology as their architectures extend beyond the rack. Our investments in high-speed retimers, optical DSPs, silicon photonics, and microvixel technologies position us to participate broadly in what can become our largest connectivity market. Scale-up can become a meaningful growth driver beginning in fiscal 28, with substantial growth opportunities in the years that follow. And now to discuss our progress on OmniConnect. OmniConnect extends our CERTE's leadership into scale-in connectivity. As inference and agentic AI grow, memory capacity and bandwidth are becoming critical constraints. There is a tremendous opportunity to rethink compute architectures specifically for inference. For example, compared to a traditional training-oriented architecture, an inference-optimized architecture with one-fifth the computational throughput and four times the memory can reduce the cost per token by more than 50%. For Frontier model inference, greater memory capacity can eliminate much of the idle GPU time associated with moving KVCache between memory tiers, significantly improving compute utilization and AI unit economics. Our OmniConnect Certes IP and Gearbox solutions give customers the architectural flexibility to independently optimize compute performance, memory capacity, and memory bandwidth. We announced Positron as our lead customer last year and remain on track for rapid growth in fiscal 28. Since that announcement, we've engaged several additional customers across a diverse set of applications, including compute and switching. OmniConnect is on track to reach a billion-dollar annualized revenue run rate during fiscal 28. Becoming our third billion-dollar scale franchise, following AECs and zero-flap optics. Increasingly heterogeneous compute architectures create a much broader opportunity for high-speed chip-to-chip connectivity. Our initial memory applications represent just the beginning of a much larger long-term opportunity in scale and connectivity. To conclude, we've delivered another excellent quarter, with record revenue and strong execution across our product portfolio. Looking ahead, three fundamental drivers underpin our long-term growth opportunity. First, our established AEC and merchant semiconductor businesses have significant growth runways, driven by an increasing number of GPUs, more connections per GPU, and higher bandwidth per connection. Second. We're expanding the value we capture per connection. Zero-flap optics and ALCs are great examples of how our investments in semiconductor technology, firmware, and software enable us to deliver differentiated system solutions that create greater economic value for our customers. Third, we are dramatically expanding our addressable market. While our historical growth has been driven primarily by front-end and scale-out connectivity, Scale-up and scale-in represent substantial new opportunities, some of which could ultimately exceed the markets we serve today. The combination of growth in our established businesses, greater value per connection, and significant market expansion creates a compelling path to building multiple billion-dollar-scale franchises and a company that is multiples of our current size. At the foundation of our strategy is our strong focus on reliability and energy efficiency. Our opportunity is not simply to connect more accelerators. It is to fundamentally improve the economics of AI. I've never been more excited about the opportunity I had for Credo. I'll now turn the call over to our CFO, Dan Fleming.",
+   "startSeconds": 151.49,
+   "endSeconds": 925.86
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Dan Fleming",
+   "speakerRole": "CFO",
+   "text": "Thank you, Bill, and good afternoon. I will first review our Q2 results and then discuss our outlook for Q3 of fiscal year 27. In Q2, we reported revenue of $540.2 million, up 13% sequentially and above the high end of our guidance range. Year-over-year, revenue grew 102%. Q2 marks yet another revenue record, driven by substantial year-over-year growth across three domestic customers, and marks our eighth consecutive quarter of triple-digit revenue growth year-over-year. Our top three end customers each came in at or greater than 10% of revenue in Q2. As a reminder, customer mix will vary from quarter to quarter. We expect that three to five customers will be greater than 10% of revenue in the coming quarters, and we continue to make progress in diversifying our revenue base across hyperscalers, neoclouds, and other customers. Our team delivered Q2 non-GAAP gross margin of 67.6% within our guidance range. Total non-GAAP operating expenses in the second quarter were $102.8 million. Slightly above the midpoint of our guidance range and up 8% sequentially. Our non-GAAP operating income was $262.4 million in Q2, compared to non-GAAP operating income of $230.6 million in Q1. Our non-GAAP operating margin was 48.6% in the quarter. Our bottom line once again demonstrated the substantial leverage we were delivering in the business, even with our continued heavy investment in R&D. Our non-GAAP net income was $271.1 million in the quarter, another record high, surpassing a $1 billion run rate, and a 15% sequential increase compared to non-GAAP net income of $236.3 million in Q1. Our Q2 non-GAAP net income, again, more than doubled year over year, clearly demonstrating the magnitude of our top-line growth, strong gross margins, and disciplined approach to managing operating expenses. Our non-GAAP net margin was 50.2% in the quarter. Cash flow from operations in the second quarter was $152.7 million, up $62.5 million sequentially, due primarily to changes in working capital. CapEx was $30.9 million in the quarter, and free cash flow was $121.8 million. We ended the quarter with cash and equivalents of $872.6 million. An increase of $108.3 million from the first quarter, driven by our strong free cash flow. We remain well capitalized to continue investing in our growth opportunities while maintaining a substantial cash buffer. Our Q2 ending inventory was $397.2 million, up $84.2 million sequentially as we prepare for our revenue ramp in the second half of fiscal 27. Now, turning to our guidance, we currently expect revenue in Q3 of fiscal 27 to be between $645 million and $655 million. We expect Q3 non-GAAP gross margin to be within a range of 65% to 67%. We expect Q3 non-GAAP operating expenses to be between $100 million and $105 million. And we expect Q3 diluted weighted average share count to be approximately 200 million shares. These expectations are based on the current tariff regime, which remains fluid. With the third quarter of fiscal 27 now underway, we are entering the second half inflection that we outlined last quarter, which we expect to drive full-year revenue growth of more than 85% year over year. And with that, I will open it up for questions.",
+   "startSeconds": 926.58,
+   "endSeconds": 1187.25
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "At this time, I would like to remind everyone that in order to ask a question, please press star, then the number one on your telephone keypad. As a reminder, we ask that you please limit yourself to one question only, so we may get to as many people as possible. We'll pause for just a moment to compile the Q&A roster. Your first question comes from the line of Quinn Bolton from Needham. Your line is open. Please go ahead.",
+   "startSeconds": 1189.23,
+   "endSeconds": 1220.5
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Quinn Bolton",
+   "speakerRole": "Analyst \u2014 Needham",
+   "text": "Hey, guys. Thanks for letting me ask a question, and congratulations on the results. Bill, I wanted to ask, there's been some concerns as we look forward to next generation GPU and accelerator architectures that pod sizes may be coming larger and connections may be reaching across multiple racks, which could extend beyond five to seven meters. And so if you look at your sort of current AEC customer base, are you at all concerned that some of those connections move to optical? And to the extent that they do move to optical, what's your opportunity to sell? The zero-flap optics and longer-term, the ALC product that you're developing. Thank you.",
+   "startSeconds": 1222.48,
+   "endSeconds": 1263.56
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Bill Brennan",
+   "speakerRole": "CEO",
+   "text": "Yeah, thanks. Thanks, Quinn. That's a great question to kick the call off with. The, you know, to answer your question directly, I'm not concerned, and I'm not concerned on, say, multiple levels. Thank you. Examples that we can point to, XAI being one of them, where there was a wholesale change from optics to AECs, from optics to copper. And really the reason for that was reliability, was network reliability for the cluster. And this concept of eliminating link flaps is really top of mind for all of our customers. And I will say that architectures can change, and connections can become longer, and that's why I'm so bullish about the portfolio that we've assembled, and that we will continue to assemble as it relates to scale out in particular. So I mentioned in the earlier comments that there's really three complementary technologies that we're investing in. And we're investing in those really across the different market opportunities we have. But to talk about scale out at first, zero flap optics effectively achieve the same thing as AECs. So the identification and mitigation of link flaps is really core to delivering fast time to revenue or time to first token and also maximizing utilization over time. This is, again, top of mind. And so now we're in a position where we can address the challenge with our customers with either AECs or zero flap optics. And then the third technology that we're bringing to market is also extremely promising for scale out in a sense that we're We're extending the reliability of copper, the 100 million hours MTBF, at a core. core technology level, we're standing up to 50 meters. And so I think that, you know, not only allows you to get the reliability, but it's also the most optimized from a power perspective, which is also top of mind at our customer base. So we see ADCs growing, but we see optics growing faster, and then as we bring micro-emitter technology On board as well, we think that, you know, we're looking at a very strong portfolio. And when we think about scale out as a market opportunity, I think we would all agree that the pluggable market is forecasted to grow, you know, extremely quickly over the next four to five years. And we're really the only company with a full spectrum of solutions that we're delivering best-of-class reliability with. So hopefully that gives you an idea. You know, of our confidence with the AEC market, but our real excitement about scale-out even beyond AECs. Thank you, Bill.",
+   "startSeconds": 1266.36,
+   "endSeconds": 1445.15
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Tom O'Malley from Barclays. Your line is open. Please go ahead.",
+   "startSeconds": 1447.01,
+   "endSeconds": 1453.99
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Tom O\u2019Malley",
+   "speakerRole": "Analyst \u2014 Barclays",
+   "text": "Hey, guys. Thanks for taking my question. So a two-parter here. So could you give us the percent of total revenue that's optical in both October and then January? And then when you look at January, you're seeing some sequential pressure on the gross margins. Is it the step up in optical that's causing that? Or could you just walk through what may be a headwind into the January quarter? I understand there's a long-term margin guide, but just want to understand what's causing it sequentially. Thank you.",
+   "startSeconds": 1455.81,
+   "endSeconds": 1480.93
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Dan Fleming",
+   "speakerRole": "CFO",
+   "text": "Yeah, so let me address that. We aren't disclosing the amount of optical in our revenue mix right now, but I can discuss gross margin and, you know, the guide that we did in the context of what's happening there. You know, historically, as you know, we've described this long-term gross margin model of 63 to 65 percent, and for Q3, we guided gross margin to 65 to 67. Which is at or above the top of that historic long-term gross margin. But ZF Optics, as it's ramping, mix does become a bigger factor in our gross margin. And like most new products, ZF Optics will start at a lower gross margin and improve with scale. And as ZF Optics become a larger share of revenue, we expect that mix to weigh on gross margin in the near term. So that's Q3 and into Q4. But most importantly, over time, as ZF Optics scale, we see an opportunity for margin expansion, just as we saw with AECs over the last number of years that you've all witnessed.",
+   "startSeconds": 1482.87,
+   "endSeconds": 1550.88
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Tore Svanberg from Stiefel. Your line is open. Please go ahead.",
+   "startSeconds": 1555.5,
+   "endSeconds": 1563.44
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Tore Svanberg",
+   "speakerRole": "Analyst \u2014 Stifel",
+   "text": "Yes, thank you, and congratulations on the results. Bill, I think when you talked about the EZF optics business, you mentioned, you know, working with some more hyperscalers and more neoclouds, and I'm just curious because when you talked in the past about optical revenue, you talked about that $600 million. And I do recognize some of that as components. But as we think about the CF optics part of that, is that driven by primarily the original customers? Or do these, you know, other ones that you're now, you know, working with part of that number as well?",
+   "startSeconds": 1564.74,
+   "endSeconds": 1603.44
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Bill Brennan",
+   "speakerRole": "CEO",
+   "text": "I think there's probably two parts to my answer. There's the near term, which is really, you know, the guide that we gave for fiscal 27. And then there's really beyond. And we're going to have contributions in this half, in the second half, for multiple customers. And of course, in the past, we've, you know, we've talked about being engaged with two hyperscalers and two neoclouds. And now You know, we're talking about that expanding with both hyperscalers as well as NeoClouds. So I'm really, really encouraged by the progress that our market-facing, customer-facing team is making. And it's clear that what we're bringing to market is quite compelling. But when we talk about ZF Optics being our second billion-dollar scale franchise, I think we see that happening in fourth quarter of 27, and then continuing in fiscal 28 with the several customers that we'll be going through qualifications with and ramping volumes.",
+   "startSeconds": 1605.52,
+   "endSeconds": 1673.49
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Sean O'Loughlin from TD Cowan. Your line is open. Please go ahead.",
+   "startSeconds": 1679.12,
+   "endSeconds": 1687.66
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Sean O'Loughlin",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Great. Thanks, guys. Let me hop on and ask a question here. I wanted to ask about the active light cables, you know, the sort of big reveal coming out of ECOC and OCP was that we were flipping from micro LEDs, or I guess not flipping from, but adding microvixels to their options. And a couple of times in the prepared remarks, you referred to the microvixel technology as your technology. I was wondering if you could just expand on what that supply chain looks like. Is that a product that you're going to be developing in-house and sort of having your own facilities and stuff like that? Or is there going to be an ecosystem of partners there? And when you're referring to the York technology, you're talking more about the overall system design. Thanks.",
+   "startSeconds": 1689.44,
+   "endSeconds": 1740.05
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Bill Brennan",
+   "speakerRole": "CEO",
+   "text": "Right. So first, regarding the change from micro-LED to micro-vixel, this, you know, really was a change that we decided to make. It was more than six months ago that we pivoted. And the reason that we pivoted was because of the length of connection that we could achieve. And just as Quinn alluded, we're seeing different increasing lengths on It was really the reason that we pivoted, but also from the standpoint of To achieve the reliability that we're designing into them. So it's really a combination of reliability, as well as power. With the approach we're taking right now, we're actually achieving better power at a system level. And so the, you know, from a supply chain perspective, we're going to, you know, basically follow the same. Playbook that we've had with AECs. So we're going to have a series of partners that we work with. We'll have partners that build the end system, assemble the cable, basically. And then we'll have partners that we engage with for other key parts, microvixel being one of them. We're not going to become vertically integrated with microvixels. So there's a series of players out there that we believe are going to give us the right kind of support and production. So we feel confident with the supply chain and the scaling of the supply chain, just as we've played out with AECs.",
+   "startSeconds": 1741.71,
+   "endSeconds": 1845.14
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": "Sean O'Loughlin",
+   "speakerRole": "Analyst \u2014 TD Cowen",
+   "text": "Great. Thank you guys.",
+   "startSeconds": 1848.46,
+   "endSeconds": 1849.18
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Blayne Curtis from Jefferies. Your line is open. Please go ahead.",
+   "startSeconds": 1850.86,
+   "endSeconds": 1858.42
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Blayne Curtis",
+   "speakerRole": "Analyst \u2014 Jefferies",
+   "text": "Hey, guys. Thanks for taking my question. I wanted to ask, when you gave last quarter the fiscal 27 guidance, it seemed like AACs would be kind of flattish. You saw this big upside from this one customer in the current quarter. How do you think about the lumpiness in this AAC business, and is that business looking better for you? Because if it's the right customer I'm thinking of, they're continuing to build quite a big clip. So I'm just kind of curious, has your outlook for overall AACs changed here?",
+   "startSeconds": 1859.32,
+   "endSeconds": 1888.38
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Bill Brennan",
+   "speakerRole": "CEO",
+   "text": "We did indicate that AECs were growing year over year. And the bottom line is optics is going through a much greater percentage growth because it's coming from a small base. So optics business will grow more than 10 times this year, where AECs is going to be, you know, somewhere in the 50 to 60% range as we look at it, which is still extremely fast growth. The bottom line on the call is that the call is that the call is that the call is that the You know, on the swings with our 10% customers quarter to quarter, this is not something that's new. This is something that, you know, as you look back, we've had, we've had. You know, customers that accelerate demand because they're trying to make a large-scale deployment happen within a given window. And so the real challenge there is it really falls on our operations team, and they've done a tremendous job responding, not just with XAI, the customer that you saw surge this quarter, but also with others as they've done the same. And so we're not surprised by it. I think that we have had confidence with AECs coming into the year. We still have confidence in the growth of that market. Again, we tend to think more long-term, and we think about the opportunity for scale out being tremendous because it combines all of the technologies that we're bringing to market. And so AECs is always going to be favored for short connections, but for those architectures that go with longer connections. We're going to have very high reliability solutions. And so we expect scale-out in general to continue to grow very quickly as a business for us. And then we can also talk about scale-up and the different technologies that we're bringing to bear there as well, which are, again, across the board from copper to single-mode optics and even micro-vixel long-term. I think so.",
+   "startSeconds": 1892.09,
+   "endSeconds": 2016.88
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Joseph Cardoso from JP Morgan. Your line is open. Please go ahead.",
+   "startSeconds": 2018.88,
+   "endSeconds": 2027.12
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Joseph Cardoso",
+   "speakerRole": "Analyst \u2014 JP Morgan",
+   "text": "Hey, good afternoon, and thanks for the questions here. Just wanted to follow up and double click on the ZF optics opportunity. I think you talked about six pending customers now on top of the initial four that you qualified. Just wondering if you could provide any details on the use cases here across the 10 customers. Are the designs all NIC to TOR connections, or are you actually penetrating elsewhere in the network? And then are these all largely 800 gig wins? Are you starting to see traction or opportunities at 1.60 as well?",
+   "startSeconds": 2028.72,
+   "endSeconds": 2058.62
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Bill Brennan",
+   "speakerRole": "CEO",
+   "text": "So we're actually quite pleased with where in the network we're being qualified for. We expected this to be a nicked to our solution, but we're seeing our solution is being used more broadly. So that's really encouraging. The second part of your question was, yes, the first ramp will be 800 gig, but you'll see a very strong ramp with 1.6T in our fiscal 28. We're very, very encouraged about the interest that we've got and the intent to qualify for that next generation solution.",
+   "startSeconds": 2063.97,
+   "endSeconds": 2098.99
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Jim Schneider from Goldman Sachs. Your line is open. Please go ahead.",
+   "startSeconds": 2104.33,
+   "endSeconds": 2111.97
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Jim Schneider",
+   "speakerRole": "Analyst \u2014 Goldman Sachs",
+   "text": "Good afternoon. Thanks for taking my question. Relative to the AEC business and following up on the earlier question, can maybe kind of frame for us how you think about the potential for AEC revenue to grow relative to hyperscale or CapEx, realizing that this is a very, very imperfect measure, but it appears that hyperscale or CapEx is probably growing a little bit faster than your AEC revenue this fiscal year. So I'm kind of curious whether you see potential for AEC to re-accelerate as you go into fiscal 28, or is it likely to more track the similar levels of growth you've experienced this year? Thank you.",
+   "startSeconds": 2113.9,
+   "endSeconds": 2150.76
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Bill Brennan",
+   "speakerRole": "CEO",
+   "text": "So I think as it relates to next year, I think from a 1.6T perspective, we're really pleased with our positioning. We demonstrated our 1.6T AECs at OCP, both with the AMD Helios rack, but several other pod configurations that are going to be popular with NVIDIA deployments. So I think that that We're encouraged around AECs for the next generation. We've never been able to draw a direct line between overall CapEx and, say, the growth in CapEx compared to the growth in AECs. Many times we've outgrown. Other times we don't grow as fast. And it really is because this business is driven customer by customer. And so we've... Seeing, you know, different development timeframes for different customers, working with a customer sometimes more than a year before they go into production, and then sometimes it's a much-accelerated schedule from there. So we're not fully penetrated by any means, and so it really is based on every customer that we're engaged with and where in the network they're deploying AECs. But I have to reiterate, again, that Along with my confidence with the 1.6T generation for AECs for these short connections and how meaningful they'll be, I'm also extremely excited about the ZF Optics and the 1.6T transceivers that we're building there. So we're giving our customers a real opportunity to\u2026 To be fluid with the architecture decisions, if they're looking for bulletproof reliability, we're the company that can deliver both copper and optics. And then, you know, out in time a year from now, we'll be able to talk about MicroVixel as well, being a really nice complementary third part of our portfolio for scale out.",
+   "startSeconds": 2153.3,
+   "endSeconds": 2276.3
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Karl Ackerman from BNP Paribas. Your line is open. Please go ahead.",
+   "startSeconds": 2280.12,
+   "endSeconds": 2288.54
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Karl Ackerman",
+   "speakerRole": "Analyst \u2014 BNP Paribas",
+   "text": "Yes, thank you. Bill, your interconnect outlook continues to improve, but could you speak to the level of order visibility and engagements you have with your customers that gives you the confidence customers are not adding significant safety stock and instead actively installing and utilizing your components as a stand-up AI infrastructure across new and existing data centers? Thank you.",
+   "startSeconds": 2289.9,
+   "endSeconds": 2311.26
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Bill Brennan",
+   "speakerRole": "CEO",
+   "text": "Sure. I would say on the question just regarding the actual deployments, we're very close with all of the customers that we work with. We get 12-month forecasts from every one of them, even though within 12 months things change, especially with some of the fast-moving players in the market. And so along with that 12-month visibility, we also have visibility into their Deployment, and everybody is a little bit different. All of our customers are a bit different in the way that they bring in inventory and then deploy equipment. A lot of them use a third-party logistics company to do that, and we've got direct visibility into that inventory on a weekly basis, so we know exactly what's being consumed. We're not seeing any kind of signs of people sitting on inventory, quite the opposite right now. So I think we're encouraged about our visibility, and I think we're encouraged about the fact that everything we're shipping is being deployed.",
+   "startSeconds": 2315.27,
+   "endSeconds": 2385.73
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Karl Ackerman",
+   "speakerRole": "Analyst \u2014 BNP Paribas",
+   "text": "Clear, thank you.",
+   "startSeconds": 2388.72,
+   "endSeconds": 2389.6
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Vijay Rakesh from Mizuho. Your line is open. Please go ahead.",
+   "startSeconds": 2391.54,
+   "endSeconds": 2399.58
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Vijay Rakesh",
+   "speakerRole": "Analyst \u2014 Mizuho",
+   "text": "Hey, Bill. Thanks for that color on the AC and the optical side, growing 50-60% this year and 10X on the optical side. But just wondering as you look at fiscal 28, you know, your major customers. Growing the gigawatts in a quadrupling next year, how should we think about that AEC growth in fiscal 28 and the optical side in fiscal 28? Thanks.",
+   "startSeconds": 2401.38,
+   "endSeconds": 2427.0
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Bill Brennan",
+   "speakerRole": "CEO",
+   "text": "I'm not able to give specific guidance for fiscal 28. We'll do that on the way when we get closer. But I'm highly encouraged when our customers talk about deploying the kind of gigawatts that we've heard about recently. That'd be a very, very good thing for our business. And again, I'll reiterate that it would be very good for AECs, but it's also very good for optics as well. And so it's not just that one customer that we're talking about, but it's really across the board. You know, we see these announcements that people are making as being very encouraging.",
+   "startSeconds": 2429.58,
+   "endSeconds": 2465.42
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Vijay Rakesh",
+   "speakerRole": "Analyst \u2014 Mizuho",
+   "text": "Thanks.",
+   "startSeconds": 2468.33,
+   "endSeconds": 2468.95
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Christopher Rolland from Sesquana. Your line is open. Please go ahead.",
+   "startSeconds": 2471.09,
+   "endSeconds": 2478.93
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Christopher Rolland",
+   "speakerRole": "Analyst \u2014 Sesquana",
+   "text": "Thanks for the question, guys. I guess this one's for you, Bill, on OmniConnect and the belief that it will be your third billion-dollar product for the company. Just talking about the ramp in that product, should we literally be thinking of $250 million in a quarter early in 2028, or does this ramp meaningfully before that? And if you can talk maybe a little bit more about some of the engagements you talked about in your prepared remarks, are these large hyperscalers, and any other details there on how meaningful they could be, that would be great.",
+   "startSeconds": 2480.73,
+   "endSeconds": 2522.53
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Bill Brennan",
+   "speakerRole": "CEO",
+   "text": "Sure, sure, absolutely. So I think there's a couple of things that are coming together. First, we continue to make good progress with our lead customer, Positron. They're doing really fantastic things. And really, second, over the past year, we've seen a much broader recognition across the industry that there's an ability to optimize compute and memory architectures, specifically for inference. I'm not going to be specific with other customers that we've engaged with, but we have signed multiple contracts, so we're at the point where we've gone into an actual structured engagement with more customers, and we've got even more that we're having conversations with that will lead up to a potential engagement. When I think about the opportunity, you know, I think that we attach, as we've talked about in the past, the attach per GPU. It's really more than $1,000. And depending on the exact size of the memory deployment, by the way, first step here is memory. But over time, you'll see us add other gearboxes to the family that focus more on connectivity, both on scale up and also that can be copper, but also could be micropixel. So there's a great growth. Roadmap for OmniConnect in general. But this first opportunity is really with memory. And so we talked about, you know, the opportunity, if it represents more than a thousand or even thousands of dollars of Credo content per accelerator, you don't need a whole lot of deployments to reach that billion-dollar scale. And we're not going to be specific about exactly which quarter we expect to cross the $250 million mark, but within fiscal 28. And so you can say that there's an outside bound to that being fourth quarter, but I think it will contribute in a meaningful way even before that. You know, it is a lot of that revenue will be driven by our first customer, but it's not 100%. We'll have other customers that will ramp in that same kind of timeframe. And to give you an idea, it's not just on the inference compute, but we're also seeing activity and switching as well.",
+   "startSeconds": 2524.82,
+   "endSeconds": 2674.55
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Christopher Rolland",
+   "speakerRole": "Analyst \u2014 Sesquana",
+   "text": "Fantastic. Thank you, Bill.",
+   "startSeconds": 2677.31,
+   "endSeconds": 2678.53
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Sebastien Naji from William Blair. Your line is open. Please go ahead.",
+   "startSeconds": 2680.66,
+   "endSeconds": 2688.36
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Sebastien Naji",
+   "speakerRole": "Analyst \u2014 William Blair",
+   "text": "Good afternoon. Thanks for taking the question. Bill, I wanted to get your view on the Marvell acquisition of Lumentum. The ecosystem could see a major supplier of optical DSPs combined with a major laser provider. Does this create opportunities for Credo at all to maybe capture additional DSP sockets at the optical module manufacturers? And are you seeing any changes in the customer engagement following the announcement?",
+   "startSeconds": 2691.18,
+   "endSeconds": 2715.58
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Bill Brennan",
+   "speakerRole": "CEO",
+   "text": "Well, I think that it's a really interesting combination of two companies, for sure. I look at that consolidation, and I do feel like there's a strategic value that we bring to the market being an independent connectivity provider. I think that, in a way, the transaction almost validates our strategy of going more to the system level. The You know, I would say that you're right in the way that we think about it. We think this is going to create more opportunity for us. And we think it's going to create more opportunity for us really at a components level, at a DSP and PIC level, but also at a ZF Optics level as well. So I, you know, I know both of those companies well, and a big bet they're making. And I think as a result, If they're successful with it, it should yield great results. But for us, either way, we feel like it's going to be a good thing for Credo.",
+   "startSeconds": 2719.63,
+   "endSeconds": 2784.6
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": "Sebastien Naji",
+   "speakerRole": "Analyst \u2014 William Blair",
+   "text": "Thank you.",
+   "startSeconds": 2787.34,
+   "endSeconds": 2787.94
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "There are no further questions at this time. Bill Brennan, I turn the call back over to you.",
+   "startSeconds": 2789.24,
+   "endSeconds": 2794.98
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Bill Brennan",
+   "speakerRole": "CEO",
+   "text": "Well, thanks, everybody, for attending the call. I want to reiterate my excitement about where we are. As we look at the markets that we're serving, I feel like there's going to be tremendous growth that we see in scale-out. We're going to see scale-in bring a new billion-dollar franchise to the company. And then ultimately, for scale-up, I think that might be the largest opportunity. So I think our strategy of Really being full spectrum in a sense of leveraging copper, leveraging single-mode laser-based optics, and then also microvixel technology. I think this puts us in a unique position to continue the aggressive growth that we've seen over the past couple of years, and I feel quite optimistic right now. So thanks to everybody for attending the call.",
+   "startSeconds": 2798.5,
+   "endSeconds": 2848.58
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "This concludes today's call. Thank you for attending. You may now disconnect.",
+   "startSeconds": 2850.63,
+   "endSeconds": 2854.71
+  }
+ ],
+ "corrections": []
+}

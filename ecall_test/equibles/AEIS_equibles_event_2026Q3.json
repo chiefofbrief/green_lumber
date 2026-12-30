@@ -1,0 +1,44 @@
+{
+ "ticker": "AEIS",
+ "companyName": "Advanced Energy Industries Inc",
+ "guidance": [],
+ "guidanceStatus": "notExtracted",
+ "corrections": [],
+ "id": "8c8adde6-8ac4-4319-85b8-f6a24ddcef75",
+ "eventType": "EarningsCall",
+ "eventTypeName": "Earnings Call",
+ "title": "Advanced Energy Industries Inc Q3 FY2026 Earnings Call",
+ "callDate": "2026-11-02T21:30:00+00:00",
+ "callDateIsPeriodEnd": false,
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "status": "Concluded",
+ "statusName": "Concluded",
+ "webcastUrl": "https://www.webcast-eqs.com/advancedenergyq3_26",
+ "transcriptDocumentId": "ee9ec948-23c1-47bf-99c1-8548f876f1fb",
+ "earningsReleaseDocumentId": "9ddb43ac-12a6-4143-90c0-c2a1d5c7ef95",
+ "hasAudio": true,
+ "audioUrl": "/v1/investor-events/8c8adde6-8ac4-4319-85b8-f6a24ddcef75/audio",
+ "hasSlides": true,
+ "hasTranscript": true,
+ "materials": {
+  "transcript": {
+   "status": "available",
+   "reason": "Transcript on file",
+   "lastAttemptAt": null,
+   "nextAttemptAt": null
+  },
+  "audio": {
+   "status": "available",
+   "reason": "Recording captured",
+   "lastAttemptAt": "2026-11-02T23:33:59.584691+00:00",
+   "nextAttemptAt": null
+  },
+  "slides": {
+   "status": "available",
+   "reason": "Slide deck captured",
+   "lastAttemptAt": "2026-11-02T21:31:27.742228+00:00",
+   "nextAttemptAt": null
+  }
+ }
+}
