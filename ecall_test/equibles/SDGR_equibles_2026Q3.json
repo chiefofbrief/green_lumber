@@ -1,0 +1,393 @@
+{
+ "eventId": "3c9e4996-0f76-4182-9bda-4f75c4476c64",
+ "ticker": "SDGR",
+ "eventTitle": "Schr\u00f6dinger Third Quarter 2026 Financial Results Conference Call",
+ "callDate": "2026-11-04T21:30:00+00:00",
+ "fiscalYear": 2026,
+ "fiscalQuarter": 3,
+ "turnCount": 47,
+ "totalTurnCount": 47,
+ "offset": 0,
+ "hasMore": false,
+ "isFiledRecord": false,
+ "hasSpeakerLabels": true,
+ "data": [
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Hello, everyone. Thank you for joining us and welcome to Schrodinger's conference call to review third quarter 2026 financial results. After today's prepared remarks, we will host a question and answer session. If you would like to ask a question, please press star one to raise your hand. To withdraw your question, please press star one again. Please be advised that this call is being recorded at the company's request. Now, I would like to introduce your host for today's conference, Ms. Jaren Madden, Chief Corporate Affairs Officer and Head of Investor Relations. Please go ahead.",
+   "startSeconds": 1.04,
+   "endSeconds": 33.56
+  },
+  {
+   "speakerIndex": 6,
+   "speakerName": "Jaren Madden",
+   "speakerRole": "Head of Investor Relations",
+   "text": "Thank you, and good afternoon, everyone. Welcome to today's call, during which we will provide an update on the company and review our third quarter 2026 financial results. Earlier today, we issued a press release summarizing our financial results and progress across the company, which is available on our website at schrodinger.com. During today's call, management will make statements that are forward-looking and made pursuant to the safe harbor provisions of the Private Securities Litigation Reform Act of 1995, including, without limitation, statements related to our outlook for the full year 2026, our plans to accelerate the growth of our software business and advance our therapeutics portfolio, the capability and potential advantages of Bunsen, our agentic AI co-scientist, The clinical potential and properties of our compounds and those of our collaborators, the use of our cash resources, as well as our future expenses. These forward-looking statements reflect our current views about our plans, intentions, expectations, strategies, and prospects, which are based on the information currently available to us and on the assumptions we have made. Actual results may differ materially due to a number of important factors, including the considerations described in the risk factors section and elsewhere in the filings we make with the SEC, including our Form 10-Q for the quarter ended September 30, 2026. These forward-looking statements represent our views only as of today, and we caution you that, except as required by law, we may not update them in the future, whether as a result of new information, future events, or otherwise. Also included in today's call are certain non-GAAP financial measures. These non-GAAP financial measures are not prepared in accordance with generally accepted accounting principles and should be considered only an addition to and not a substitute for or superior to GAAP measures. Please refer to the tables at the end of our press release, which is available on our website for reconciliations of these non-GAAP measures to the most directly comparable GAAP measures. This afternoon, Ramy Farid, our CEO, will review our recent progress. Then Richie Jain, Chief Financial Officer, will discuss our financial results and 2026 guidance. Karen Akinsanya, President, Head of Therapeutics R&D and Chief Strategy Officer, Partnerships, will provide an update on our therapeutics portfolio. Pat Lorton, our Chief Technology and Chief Operating Officer, will join us for the Q&A. And with that, I will turn the call over to Rami.",
+   "startSeconds": 34.18,
+   "endSeconds": 172.4
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Ramy Farid",
+   "speakerRole": "CEO",
+   "text": "Thanks, Sharon, and thank you, everyone, for joining us today. Our third quarter results reflect sustained commercial momentum and strong progress toward the long-range goals we outlined earlier this year. ACV grew 17%, or 24%, excluding contribution ACV. The key drivers of this growth were broader adoption within large pharmaceutical accounts, the introduction of new products, including Bunsen, our Argentic AI co-scientist, growth among biotech and material science customers, and addition of new customers. Our discovery team continues to generate and contribute to high value programs, which our partners and co-founded companies will advance through clinical development. During the quarter, we received a milestone payment associated with the clinical progress of Structure Therapeutic's oral small molecule amylin program. On the strength of this performance, we are raising our full year guidance for both ACV and drug discovery revenue. Looking across the molecular discovery landscape, biopharma and materials organizations are increasingly shifting toward a predict-first computational approach to increase the probability of success and shorten discovery timelines. As industries prioritize spending on the most high-impact solutions, our platform remains critical to molecular discovery, enabling us to deliver durable growth. While the promise of AI and molecular discovery is immense, models remain fundamentally constrained by the quality of their training data. Our competitive advantage lies in first principles, physics simulations that generate the accurate ground truth data needed to train truly predictive AI models. With the introduction of Bunsen, we are now deploying agentic AI to orchestrate our computational platform to increase efficiency and broaden user adoption across life sciences and materials science. Customer interest has been very strong, and the feedback from our early access program has been enthusiastically positive with multiple customers in the process of evaluating the solution. Within Schrodinger, Bunsen has rapidly become the primary interface for discovery workflows and now handles approximately 80% of our high throughput calculations on our internal compute cluster. Our predictive toxicology solution also continues to be an important part of our strategy to expand the capabilities of our platform. Moving from traditional safety testing to computational screening represents a significant paradigm shift that can save time and increase the probability of success. We are continuing to scale the scope of our predictive toxicology solution and can now evaluate more than 80 potential off-target proteins computationally. Commercial evaluations are progressing well. We expect the adoption curve to follow the path of our foundational tools like FEP+, where thorough customer benchmarking requires diligence up front, but ultimately establishes deeply integrated, highly entrenched software adoption that endures as the industry standard. We are very pleased with the progress we are making in material science. Customers across a broad range of industries, including chemicals, energy storage, semiconductors, and electronics, are increasing their use of our platform. By using our platform, scientists can accurately predict critical properties such as stability, conductivity, and mechanical performance prior to physical testing. Material science is an important long-term growth driver that significantly expands our software market beyond drug discovery. We continue to make scientific advancements in this area. Last month, we published breakthrough research in Nature that revealed critical insights in the fundamental chemistry of lithium batteries. Using our machine learning force fields, our team simulated battery electrolytes at unprecedented accuracy, paving the way for the computational design of higher capacity, faster charging, and longer-lasting batteries. Additionally, our researchers recently published a novel method for accurately predicting the stability of organic electronic materials for OLED displays. These advancements highlight how our platform enables materials innovators to replace experimental trial and error with rapid, predictive computational design. We are pleased to see continued success across our collaborative portfolio as partnered assets reach important clinical and regulatory milestones. Takeda's new drug application for Zasocitinib, a TIK2 inhibitor we co-invented with Nimbus, was accepted under priority review. Approval is expected early next year, further reinforcing our track record of success. During the quarter, we launched Tectora, a discovery-stage company funded with $55 million for NEA and RA capital and anchored by two programs originated by our therapeutics team. Tectora is the latest company built through our co-founding strategy, which has already produced a number of clinical successes and allows us to share in long-term value through equity, milestones, and royalties. We feel confident about the direction of the company and our momentum heading into the end of the year. Tackling complex computational challenges takes immense dedication, and I want to thank our entire team for their hard work. I'll now turn the call over to Richie to review our financial results.",
+   "startSeconds": 172.4,
+   "endSeconds": 512.47
+  },
+  {
+   "speakerIndex": 13,
+   "speakerName": "Richie Jain",
+   "speakerRole": "CFO",
+   "text": "Thank you, Rami, and good afternoon. Our third quarter results highlight the ongoing momentum across our business. Marked by strong ACV growth, continued transition to hosted licenses. Progress in our drug discovery business and disciplined expense management. Third quarter ACV was $44.7 million, which represents 17% growth year-over-year and $214 million on a trailing four-quarter basis. Third quarter growth excluding contribution ACV was 24%. ACV growth was broad-based, driven by our top 20 pharma customers, as well as biotech and materials science customers. Total revenue for the third quarter of 2026 was $64.5 million, a 19% increase. Software revenue was $38.2 million, of which hosted revenue was $17.2 million, a 49% increase. Hosted revenue represented 45% of the software total compared to 32% in the third quarter of 2025. On a trailing four-quarter basis, hosted revenue increased to 32% of the software total from 23% in Q3 2025. We are pleased with our progress in transitioning customers to hosted licensing. As a reminder on revenue recognition, transitioning customers from on-premise to hosted licensing temporarily moderates our reported software revenue because hosted contracts are recognized rateably over the life of the contract. Every 1% increase in hosted revenue results in an approximate 2 to 3 million reduction in reported revenue, depending on contract length and renewal timing. Software gross margin was 75% for the quarter compared to 77% in Q3 2025, reflecting our ongoing transition to hosted software licensing. Drug discovery revenue was $24.2 million, compared to $13 million in Q3 2025. The increase was primarily driven by a milestone payment associated with Structure's oral amylin program. Total operating expenses for Q3 were $64 million, a decrease of 13% compared to $74 million in Q3 2025. The decrease was primarily driven by lower clinical CRO costs and headcount-related expenses. Total Other Expense was $11.4 million, primarily due to changes in the mark-to-market value of our public equity positions. Net loss for the quarter was $38 million, compared to $33 million in the third quarter of 2025. We ended the quarter with $373 million in cash and marketable securities. The fully diluted share count was $74.9 million. Turning to our full-year 2026 guidance. We now expect full-year 2026 ACV to be in the range of $222 to $232 million, representing 12% to 17% growth over 2025, and reflecting our year-to-date performance and outlook for the remainder of the year. We now expect drug discovery revenue to be in the range of $75 to $85 million, compared to our prior expectation of $65 to $75 million, due to the recognition of a milestone payment from structure. Our operating expenses are still expected to be less than 2025. In summary, our third quarter results show that software demand is strong, our integrated business model is working, and our spending remains disciplined. With our excellent year-to-date progress and visibility into our fourth quarter, we have raised expectations for the full year and remain confident in our financial trajectory. I would now like to hand the call over to Karen to provide an update on our therapeutics portfolio.",
+   "startSeconds": 513.19,
+   "endSeconds": 741.77
+  },
+  {
+   "speakerIndex": 0,
+   "speakerName": "Karen Akinsanya",
+   "speakerRole": "President, Head of Therapeutics R&D and Chief Strategy Officer, Partnerships",
+   "text": "Thank you, Richie. Our experienced team of drug discovery scientists leverages our computational platform at scale to design development candidates for high-value targets with a goal of advancing programs through co-founded companies and collaborations. Through previously co-founded companies like Nimbus, Morphic, Structure, and Ajax, we have demonstrated a clear track record of translating computational drug discovery into successful clinical programs and generating substantial value. In September, we co-founded Tectora Therapeutics alongside NEA and RE Capital, marking the first time we have built a new company directly around assets discovered in our internal pipeline. We contributed two early-stage immunology and inflammation programs, SDGR 4594 and SDGR 8139. In exchange, we received an equity stake in Tectora and are eligible for future development and commercial milestones, as well as royalties on sales. Our team will continue to work closely with Tectora, deploying our computational platform and dog discovery expertise to advance both programs towards the clinic. The collaboration with Tectora enables these promising programs to move forward with dedicated capital while allowing us to retain significant upside. Across our maturing collaboration portfolio, we are seeing significant progress of clinical stage programs. In September, Takeda announced that the FDA accepted its new drug application for Zasocitinib under priority review. We co-invented Zasocitinib with Nimbus and remain eligible for sales-based milestones. Zasocitinib was acquired by Takeda from Nimbus in 2023. We also received a milestone payment from Structure Therapeutics, a company we co-founded, following initial dosing in the multiple ascending dose portion of the Phase I2A study of ACCG2671, an oral amylin molecule, in development as a potential treatment for obesity. Zotemtegrast, formerly known as LY4268989 or MORPH057, which was discovered during our collaboration with Morphic, is currently in multiple Phase II studies. This includes a combination study, TopazUC, with Lilly's mirakizumab in patients with ulcerative colitis. Dose escalation in the Phase I study for our Malt-1 inhibitor, Xylenmaltib, or SGR1505, is now complete, and our abstract was accepted as an oral presentation at the upcoming American Society of Hematology annual meeting. The presentation will detail the favorable safety profile and clinical activity observed in patients with relapsed refractory B-cell malignancies. We look forward to presenting these results in December. In summary, we are seeing strong progress across our entire Therapeutics portfolio, from our early-stage discovery programs to our partnered and co-founded company assets. We enter the final quarter of the year with excellent momentum and look forward to keeping you updated on our progress. I will now turn the call back to Rami.",
+   "startSeconds": 742.93,
+   "endSeconds": 955.38
+  },
+  {
+   "speakerIndex": 2,
+   "speakerName": "Ramy Farid",
+   "speakerRole": "CEO",
+   "text": "Thank you, Karen. With strong commercial demand for our software, continuous platform innovation, and excellent progress across our therapeutics portfolio, we head into year-end with immense confidence in our trajectory. At this time, we are happy to take your questions.",
+   "startSeconds": 955.87,
+   "endSeconds": 972.45
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "We will now begin the question and answer session. Please limit yourself to one question and one follow-up. If you would like to ask a question, please press star 1 to raise your hand. To withdraw your question, please press star 1 again. We ask that you pick up your handset when asking a question to allow for optimum sound quality. If you are muted locally, please remember to unmute your device. Please stand by while we compile the Q&A roster. Your first question comes from the line of Craig Hettenbach with Morgan Stanley. Your line is open. Please go ahead.",
+   "startSeconds": 974.67,
+   "endSeconds": 1010.13
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Craig Hettenbach",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Yes, thank you. Regarding the Q4 sales pipeline and activity, you know, beyond what looks like a healthier backdrop across pharma and biotech, what are some of the company-specific things that are resonating most with your clients?",
+   "startSeconds": 1011.63,
+   "endSeconds": 1025.69
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Ramy Farid",
+   "speakerRole": "CEO",
+   "text": "Yeah, thanks for the question. I think... One of the most important things that's resonating with customers is that the technology is actually working. This is a field that has been around for a long time. People have been trying to use computation to replace experiments, and it turned out to be a very hard problem. It took a long time to get the technology to work, and it took a long time to get companies and users to accept the results of a calculation. And that's something that has been really transformative in this field. And now there's this confidence. That when they run a calculation and they get a result, that there's a very, very, very high probability that the result will be correct. I think they're finding that out or they're discovering that from their own use of the technology, but also our track record is becoming quite compelling. Our track record of success in some of the companies we've mentioned today in the prepared remarks. And in a number of the collaborations that we have with pharma has really been overwhelming and it's sort of further validation of the quality of the science. Anything, Pat, you think to add to that and your interactions?",
+   "startSeconds": 1028.53,
+   "endSeconds": 1113.16
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Pat Lorton",
+   "speakerRole": "COO",
+   "text": "Yeah, I mean, the only thing that's kind of doubling down on what you're saying in terms of now that the platform is fully validated, and I think there's an environment where speed matters more than ever, there's a lot of pressure coming from AI, a new international market center in the space, them embracing the fully validated platform to attempt to accelerate their programs is more important than ever to our customers.",
+   "startSeconds": 1114.39,
+   "endSeconds": 1137.43
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Craig Hettenbach",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "That's helpful. And then maybe just a quick follow-up for Richie. The company's done a good job at kind of raining expenses here. As you begin the budget planning process for 27, how are you thinking about OpEx in terms of maybe some areas where you're looking to invest versus areas that drive additional cuts or efficiencies?",
+   "startSeconds": 1139.9,
+   "endSeconds": 1157.92
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Richie Jain",
+   "speakerRole": "CFO",
+   "text": "Yeah, thanks. Thanks for the question, Craig. You know, we're kind of early for 27 thinking at this point, but one thing that we've said pretty consistently is that we are building out the platform and building out our capabilities to grow and bring new products to customers. So we'll continue to look for those opportunities. Our team, you know, I say we're basically at scale at this point. We have a team here that can deliver on our on our three-year objectives, but we will continue to look for opportunities to invest to facilitate top-line growth.",
+   "startSeconds": 1159.64,
+   "endSeconds": 1195.28
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Craig Hettenbach",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Got it. Thank you.",
+   "startSeconds": 1198.02,
+   "endSeconds": 1199.1
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes in the line of Matt Hewitt with Craig Hallam. Your line is open. Please go ahead.",
+   "startSeconds": 1200.08,
+   "endSeconds": 1206.48
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Matt Hewitt",
+   "speakerRole": "Analyst \u2014 Craig-Hallum",
+   "text": "Good afternoon, and congratulations on all the progress. Maybe first up, a lot has been mentioned over the past quarter or two regarding the funding environment and how especially the smaller pharma and biotech companies have been able to garner better funding and therefore hopefully starting to invest. I guess the first question is, are you starting to see some of that, or at this stage of the game is it still the large pharma that's primarily coming in with new orders and new contracts?",
+   "startSeconds": 1207.57,
+   "endSeconds": 1238.47
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Ramy Farid",
+   "speakerRole": "CEO",
+   "text": "Yeah, we're definitely seeing that. Great question. One of the things that's so obvious this year compared to last year, that's a reflection of what you're saying is that we're just not seeing the sort of difficulty that biotech companies were having last year in raising money. Investing in their research, you know, efforts. That's very different this year. Very, very few companies running into that sort of problem that they were running into before, which is obviously the result of them being able to raise money and continue to focus on their pipeline, not just, you know, on the one clinical asset that they might have. So we're definitely seeing it, and it is a major contributor to the results that we presented today.",
+   "startSeconds": 1239.57,
+   "endSeconds": 1292.0
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Matt Hewitt",
+   "speakerRole": "Analyst \u2014 Craig-Hallum",
+   "text": "Got it. And then maybe a follow-up question, a little bit different angle, but you mentioned the material science business a couple times in your prepared remarks. You obviously had the nice press release here recently regarding the Nature article. I'm just curious, how big of a contributor is that market today for you, and how should we be thinking about that over the medium and longer term? Do you see that becoming a much bigger driver?",
+   "startSeconds": 1293.36,
+   "endSeconds": 1318.46
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Ramy Farid",
+   "speakerRole": "CEO",
+   "text": "You mean all of material science, not just the sector that's covered by the Nature paper, correct?",
+   "startSeconds": 1319.98,
+   "endSeconds": 1327.34
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Matt Hewitt",
+   "speakerRole": "Analyst \u2014 Craig-Hallum",
+   "text": "Correct, yes. Just beyond pharma and biotech, yep.",
+   "startSeconds": 1327.84,
+   "endSeconds": 1331.34
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Ramy Farid",
+   "speakerRole": "CEO",
+   "text": "Good. Yeah, yeah, yeah. So, I think you know we reported at the end of, well, at the end of 25, we reported what fraction of our revenue was material science already, but we see... Material science, we're still, material science companies are a little bit behind pharma biotech companies with regard to adoption of computation, but that's changing. That's definitely changing. We can clearly see \u2013 I think it's possible, by the way, that material science companies are seeing the success of deploying computation in drug discovery, and they're increasingly adopting the sort of predict-first, calculate-first mindset, and we're seeing that. So, we believe that the TAM for the business is quite large, and we're still sort of in the early days of fully realizing that TAM. Pat, you want to add something?",
+   "startSeconds": 1331.7,
+   "endSeconds": 1389.19
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Pat Lorton",
+   "speakerRole": "COO",
+   "text": "Yeah, I think it's also really important to note that because they're earlier in the technological adaptation, we spend a lot more time early on in services, helping them predict the exact properties they want. It's not quite as cookie cutter as life science. But this is a place actually where Bunsen can be really transformative because They'll potentially be able to get more done with off-the-shelf solutions, whereas in the past, to predict a novel property, you know, in the giant world of materials, you might have to have spent months with us on services. And now Bunsen might be able to help you put together a workflow to build that property very quickly.",
+   "startSeconds": 1389.41,
+   "endSeconds": 1426.4
+  },
+  {
+   "speakerIndex": 10,
+   "speakerName": "Matt Hewitt",
+   "speakerRole": "Analyst \u2014 Craig-Hallum",
+   "text": "That makes a lot of sense. Thank you.",
+   "startSeconds": 1427.98,
+   "endSeconds": 1429.72
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Pat Lorton",
+   "speakerRole": "COO",
+   "text": "Great.",
+   "startSeconds": 1430.78,
+   "endSeconds": 1431.22
+  },
+  {
+   "speakerIndex": 9,
+   "speakerName": "Craig Hettenbach",
+   "speakerRole": "Analyst \u2014 Morgan Stanley",
+   "text": "Thanks.",
+   "startSeconds": 1431.38,
+   "endSeconds": 1431.54
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Evan Seigerman with BMO Capital Markets. Your line is open. Please go ahead.",
+   "startSeconds": 1432.02,
+   "endSeconds": 1439.42
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Evan Seigerman",
+   "speakerRole": "Analyst \u2014 BMO Capital Markets",
+   "text": "Hi, this is Hav and Andra Evan. Thanks for taking our question. Just one from us. So, you've described Bunsen as initially including a set number of tokens and customers potentially having to purchase additional tokens as they launch more programs. As the beta progresses, what are you learning about token consumption and customers' willingness to pay and the potential revenue opportunity relative to the traditional software model? Thank you.",
+   "startSeconds": 1441.26,
+   "endSeconds": 1465.93
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Richie Jain",
+   "speakerRole": "CFO",
+   "text": "I've missed a few of those questions are on Bunsen engagement with customers and the monetization.",
+   "startSeconds": 1468.44,
+   "endSeconds": 1476.76
+  },
+  {
+   "speakerIndex": 5,
+   "speakerName": "Pat Lorton",
+   "speakerRole": "COO",
+   "text": "Yeah, I mean, I can say that the engagement is going great so far, but I don't think we have anything we're comfortable disclosing in terms of increased token utilization or their comfort for paying more tokens or anything like that. It's just not something we can disclose.",
+   "startSeconds": 1476.86,
+   "endSeconds": 1490.9
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Richie Jain",
+   "speakerRole": "CFO",
+   "text": "But just to repeat how we're thinking about it is Bunsen will allow the customers to have more throughput, and because we have throughput-based pricing, it will lead to more users of our platform and our licenses. Exactly. Did we answer your question?",
+   "startSeconds": 1492.18,
+   "endSeconds": 1508.2
+  },
+  {
+   "speakerIndex": 7,
+   "speakerName": "Evan Seigerman",
+   "speakerRole": "Analyst \u2014 BMO Capital Markets",
+   "text": "Yeah, that's fine. Thank you.",
+   "startSeconds": 1510.88,
+   "endSeconds": 1512.3
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Ramy Farid",
+   "speakerRole": "CEO",
+   "text": "Okay. Very good.",
+   "startSeconds": 1514.26,
+   "endSeconds": 1515.54
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Brendan Smith with TD Cohen. Your line is open. Please go ahead.",
+   "startSeconds": 1515.95,
+   "endSeconds": 1522.65
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Brendan Smith",
+   "speakerRole": "Analyst \u2014 TD Cohen",
+   "text": "Great. Thanks for taking the questions, guys, and congrats on the quarter here. Appreciate all the color on the customer and market breakdown between drug development and material science in particular. So maybe as just kind of a follow-up to one of the earlier questions here, even maybe qualitatively, how much of that kind of 10% to 15% growth over the next couple of years would you expect, at least at this point, to come from material science customers versus drug development if we kind of just draw some of those bigger buckets? And can you also, as kind of a second question related to this, but you mentioned pretty solid growth from biotech and material science, but can you speak a bit more to any trends you're seeing kind of within that top 20 pharma bucket specifically, and just if there's any notable differences in the order patterns from those guys versus the other customers? Thanks.",
+   "startSeconds": 1524.46,
+   "endSeconds": 1567.99
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Ramy Farid",
+   "speakerRole": "CEO",
+   "text": "Yeah, I think you're hearing from us, of course, optimism about the Future growth of material science. We see this as a huge opportunity in front of us. As we said, we're sort of still relatively early days with regard to the whole, you know, industry's adoption of computation, but we're very optimistic about what we're seeing. But we're not prepared right now to guide to what fraction of the growth will come from material science or life science. So, let me answer your question about the top 20 customers. We are, even though we're talking about here. Growth from material science and growth from biotech companies who are in a better funding environment. There's certainly still significant enthusiasm among the top 20 pharma companies in broader adoption, sort of bigger deployment of the technology. Bunsen has played a big, big role. There's a lot of excitement around Bunsen among the top 20 pharma customers. And as we talked about before, there's still a fair discrepancy between the spend of annual spend among the 20 pharma customers. So we still see big opportunities to. To get pharma companies that are maybe on the sort of lower half of that spend up to where our top handful or 10 pharma customers are. Would you have anything to add to that?",
+   "startSeconds": 1567.99,
+   "endSeconds": 1669.32
+  },
+  {
+   "speakerIndex": 12,
+   "speakerName": "Brendan Smith",
+   "speakerRole": "Analyst \u2014 TD Cohen",
+   "text": "Okay, great, guys.",
+   "startSeconds": 1675.49,
+   "endSeconds": 1676.61
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "Your next question comes from the line of Scott Schoenhaus with KeyBank Capital Markets. Your line is open. Please go ahead.",
+   "startSeconds": 1677.51,
+   "endSeconds": 1686.87
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": null,
+   "speakerRole": "Analyst",
+   "text": "Hey, guys. This is Steve on for Scott. Just maybe a little bit more color on where you are in the ramp, number of users for both Predictive Talks and Bunsen. Thanks.",
+   "startSeconds": 1688.35,
+   "endSeconds": 1697.29
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Ramy Farid",
+   "speakerRole": "CEO",
+   "text": "Oh, sure. Yeah, I mean, we can't disclose the exact number, but we can tell you is that, first of all, Bunsen, remember that we're still in the early access program. We expect to have the open data this year. So, as we said, that's going really well. A lot of enthusiasm, maybe more enthusiasm than we've seen for a really long time with the new technology. With regard to predictive tasks, We've had quite a number of companies evaluating the technology. It has contributed already to ACD this year, Predictive Talks. One of the things that we're really excited about is the advancements of the method itself. As we reported today, we've increased the number of off-targets to 80, which is approaching the goal that we actually had for this time period. We think that there is a sort of critical mass of off-targets that are required in the sort of off-target tox panel where we see. Where we see that once you have a certain, you know, you have enough, you have enough, then there's a much higher chance that the target that's a potential issue, you know, will be in our panel and that we've enabled enough targets to have a sort of complete solution. So, yeah, so that's great to see, you know, the improvements to the technology and the quality of the results that customers are getting when they're testing it and that it's already contributing to ACB. But that's as much as I think we can say at this time.",
+   "startSeconds": 1698.47,
+   "endSeconds": 1796.35
+  },
+  {
+   "speakerIndex": 14,
+   "speakerName": null,
+   "speakerRole": "Analyst",
+   "text": "All right. Thank you.",
+   "startSeconds": 1798.86,
+   "endSeconds": 1799.98
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "As a reminder, if you would like to ask a question, please press star one to raise your hand. To withdraw your question, please press star one again. We ask that you pick up your handset when asking a question to allow for optimum sound quality. Your next question comes from the line of Kevin Calendio with UBS. Your line is open. Please go ahead.",
+   "startSeconds": 1801.44,
+   "endSeconds": 1823.68
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Tucker Emerson",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Hello, this is Tucker Emerson for Kevin Calliando. I first wanted to ask about drug discovery revenues, and I think you've had a couple of guidance raises because of some milestone payments through the year, the most recent one being from Structure. But my question is really, you know, how can we model the drug discovery upside more effectively on a go-forward basis? And maybe you can point to some programs that you can see on the horizon where you maybe have some upside drivers to your current expectation.",
+   "startSeconds": 1825.75,
+   "endSeconds": 1855.33
+  },
+  {
+   "speakerIndex": 4,
+   "speakerName": "Richie Jain",
+   "speakerRole": "CFO",
+   "text": "Yeah, thanks for the question. We, you know, we outlined a three-year view on this, which is, you know, $150 million of revenue over the next three years. Obviously, there's a, you know, baseline there of kind of roughly $50 million a year. Some of this year's performance, as you noted, has been driven by some milestones. We had a milestone associated with the Ajax sale and a milestone associated with structures. Advancement of the AMLEN program. So that is kind of the way that we think about it. We are executing across our collaborations. That creates a baseline revenue expectation for us. The milestones are harder for us to have visibility into, but we obviously have a track record of our equity positions and our milestones kind of contributing to drug discovery. So that is the way that we filled it out in our minds. It's worth noting that You know, business development activity is a contributor to our overall drug discovery revenue outlook. Tectora is not only a company that we form, but is also contributing to drug discovery revenue because we are collaborating with Tectora to advance the programs there. So that's kind of how we think about the building blocks around that.",
+   "startSeconds": 1857.1,
+   "endSeconds": 1931.47
+  },
+  {
+   "speakerIndex": 1,
+   "speakerName": "Karen Akinsanya",
+   "speakerRole": "President, Head of Therapeutics R&D and Chief Strategy Officer, Partnerships",
+   "text": "Yeah, nothing to add. I mean, I think that on slide 15 and 16, you can see the portfolio and, you know, there's a bunch of pre-clinical programs and clinical programs, and it's really hard for us to say when those milestone events are going to be stuck.",
+   "startSeconds": 1933.16,
+   "endSeconds": 1946.42
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Tucker Emerson",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Yeah, fair enough. Thanks for that. And then my other question would just be on the predictive toxicology. So when I think about your solution in the broader context of, like, think of, like, a Charles River, that's a big... Safety assessment, toxicology player. I mean, is the roadmap really that you can take a large, you know, swath of that market away from the in-animal, in-model testing? How far away are you from that? Or is it, is your solution more of, hey, we're going to kind of nibble on bits and pieces of that market?",
+   "startSeconds": 1948.64,
+   "endSeconds": 1980.87
+  },
+  {
+   "speakerIndex": 3,
+   "speakerName": "Ramy Farid",
+   "speakerRole": "CEO",
+   "text": "Oh, yeah, that's a really good question. No, we don't see this. We don't see the solution in that way. Um, this is a, um, A solution that's meant to be used way earlier in drug discovery programs than what's typically done using experiment and what's done Charles River. What happens now is that drug discovery projects, because it's very expensive to be testing the toxicity of every molecule, sort of progress through lead optimization to a point where the molecule is potent enough and has all the properties that are good enough to start testing it. And you get pretty far in a project, years, actually, into a project. And then the toxicity is tested. And if it's discovered to be toxic, that's it. You know, go back to the starting point. The idea of this technology is to use it way earlier in drug discovery as part of the optimization of a molecule so that when you get to the end, when you get close to a development candidate or a development candidate, you're much, much more likely to have a molecule that's actually safe when it goes into the experimental testing that Charles River and other companies perform. So this is really creating a new market for a solution that didn't exist before. There was no way to, on a very large scale, test the potential toxicity of molecules early in discovery. That's what is exciting the industry around our solution. Hope that makes sense.",
+   "startSeconds": 1983.21,
+   "endSeconds": 2077.84
+  },
+  {
+   "speakerIndex": 11,
+   "speakerName": "Tucker Emerson",
+   "speakerRole": "Analyst \u2014 UBS",
+   "text": "Yeah, understood. That's very helpful. Thanks for taking the questions.",
+   "startSeconds": 2079.02,
+   "endSeconds": 2081.98
+  },
+  {
+   "speakerIndex": 8,
+   "speakerName": null,
+   "speakerRole": "Operator",
+   "text": "There are no further questions at this time. This concludes today's call. Thank you for attending. You may now disconnect.",
+   "startSeconds": 2083.56,
+   "endSeconds": 2091.1
+  }
+ ],
+ "corrections": []
+}
