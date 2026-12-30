@@ -1,0 +1,45 @@
+symbol,company_name,outcome,rule,deals_counted,deal_total_musd,company_value_musd,share_of_value,latest_quarter_end,reason
+LITE,Lumentum Holdings Inc.,set aside,being acquired or merged,"Marvell Technology, Inc., pending",,"57,388",,2026-09-26,"Being acquired or merged: Marvell Technology, Inc., signed 2026-11-01, pending."
+VIAV,Viavi Solutions Inc.,kept,,,,"8,026",,2026-10-03,"No pending deal, and none completed after the latest quarter ended."
+ETN,Eaton Corporation plc,kept,,"Eaton Mobility Group (combined with Dana Incorporated), pending","5,100","128,720",4.0%,2026-09-30,"Deals counted total 4.0% of its value, under a third."
+VRT,Vertiv Holdings Co,kept,,"Utility Innovation Holdings, Inc. (UtilityInnovation Group), completed 2026-10-27","1,450","69,534",2.1%,2026-09-30,"Deals counted total 2.1% of its value, under a third."
+ECG,"Everus Construction Group, Inc.",kept,,,,"4,726",,2026-09-30,"No pending deal, and none completed after the latest quarter ended."
+IESC,"IES Holdings, Inc.",kept,,"DBM Global, Inc. (from INNOVATE Corp.), completed 2026-10-05",650,"6,842",9.5%,2026-09-30,"Deals counted total 9.5% of its value, under a third."
+APH,Amphenol Corporation,kept,,,,"191,886",,2026-09-30,"No pending deal, and none completed after the latest quarter ended."
+BELFB,Bel Fuse Inc.,kept,,,,"2,861",,2026-09-30,No deal.
+SANM,Sanmina Corporation,kept,,,,"9,213",,2026-10-03,"No pending deal, and none completed after the latest quarter ended."
+TTMI,"TTM Technologies, Inc.",kept,,"ILFA GmbH, completed 2026-11-04; EDS Intermediate Holding, LLC (Epiq Solutions), completed 2026-09-30; Ophir Optics business (from MKS Inc.), pending",,"7,080",,2026-09-28,Not tested: no deal value for ILFA GmbH.
+GNRC,Generac Holdings Inc.,kept,,,,"14,084",,2026-09-30,No deal.
+TT,Trane Technologies plc,kept,,"Baltimore Aircoil Company, Inc. (from Amsted Industries), pending","6,750","86,304",7.8%,2026-09-30,"Deals counted total 7.8% of its value, under a third."
+GDS,GDS Holdings Limited,kept,,,,"2,508",,2026-09-30,No deal.
+GENI,Genius Sports Limited,kept,,,,"1,855",,2026-09-30,"No pending deal, and none completed after the latest quarter ended."
+TEM,"Tempus AI, Inc.",kept,,"Personalis, Inc., completed 2026-12-01","1,500","12,414",12.1%,2026-09-30,"Deals counted total 12.1% of its value, under a third."
+WAY,Waystar Holding Corp.,kept,,,,"5,276",,2026-09-30,"No pending deal, and none completed after the latest quarter ended."
+BKV,BKV Corporation,set aside,large deal pending,"SM Energy's Eagle Ford assets (Dimmit, Webb and Maverick Counties, Texas), pending","2,000","1,161",172.3%,2026-09-30,"Deals counted total 172.3% of its value, at least a third."
+D,"Dominion Energy, Inc.",set aside,being acquired or merged,"NextEra Energy, Inc., pending",,"58,271",,2026-09-30,"Being acquired or merged: NextEra Energy, Inc., signed 2026-05-15, pending."
+ASX,"ASE Technology Holding Co., Ltd.",kept,,,,"67,445",,2026-09-30,No deal.
+ASMIY,ASM International N.V.,kept,,,,"32,218",,2026-09-30,"No pending deal, and none completed after the latest quarter ended."
+ASML,ASML Holding N.V.,kept,,,,"527,125",,2026-09-30,No deal.
+AMD,"Advanced Micro Devices, Inc.",kept,,,,"775,845",,2026-09-26,"No pending deal, and none completed after the latest quarter ended."
+ALAB,"Astera Labs, Inc. Common Stock",kept,,,,"34,088",,2026-09-30,No deal.
+AVGO,Broadcom Inc.,kept,,,,"1,883,404",,2026-11-01,No deal.
+CAMT,Camtek Ltd.,kept,,,,"3,637",,2026-09-30,"No pending deal, and none completed after the latest quarter ended."
+IFNNY,Infineon Technologies AG,kept,,"C2i Semiconductors, completed 2026-10-05",,"68,103",,2026-09-30,Not tested: no deal value for C2i Semiconductors.
+MRVL,"Marvell Technology, Inc.",set aside,large deal pending,"Lumentum Holdings Inc., pending","115,000","141,974",81.0%,2026-10-31,"Deals counted total 81.0% of its value, at least a third."
+NVMI,Nova Ltd.,kept,,,,"9,030",,2026-09-30,No deal.
+ONTO,Onto Innovation Inc.,kept,,,,"8,279",,2026-09-30,"No pending deal, and none completed after the latest quarter ended."
+PENG,"Penguin Solutions, Inc.",kept,,,,"2,251",,2026-08-28,No deal.
+SKHY,SK hynix Inc.,kept,,,,"837,849",,2026-09-30,No deal.
+SITM,SiTime Corporation,kept,,,,"13,703",,2026-09-30,"No pending deal, and none completed after the latest quarter ended."
+TSEM,Tower Semiconductor Ltd.,kept,,,,"14,511",,2026-09-30,No deal.
+VECO,Veeco Instruments Inc.,set aside,being acquired or merged,"Axcelis Technologies, Inc., pending",,"2,227",,2026-09-30,"Being acquired or merged: Axcelis Technologies, Inc., signed 2025-09-30, pending."
+APP,AppLovin Corporation,kept,,"Criteo S.A. (to become Criteo Holdings, Inc.), pending","1,500","165,283",0.9%,2026-09-30,"Deals counted total 0.9% of its value, under a third."
+CDNS,"Cadence Design Systems, Inc.",kept,,,,"74,672",,2026-09-30,"No pending deal, and none completed after the latest quarter ended."
+KC,Kingsoft Cloud Holdings Limited,kept,,,,"1,946",,2026-09-30,No deal.
+NOW,"ServiceNow, Inc.",kept,,,,"84,092",,2026-09-30,"No pending deal, and none completed after the latest quarter ended."
+WIX,Wix.com Ltd.,kept,,,,"2,429",,2026-09-30,No deal.
+ZETA,Zeta Global Holdings Corp.,kept,,,,"9,655",,2026-09-30,"No pending deal, and none completed after the latest quarter ended."
+DOCN,"DigitalOcean Holdings, Inc.",kept,,,,"9,381",,2026-09-30,No deal.
+VRNS,"Varonis Systems, Inc.",set aside,being acquired or merged,"Proofpoint, Inc. (Thoma Bravo), completed",,"5,734",,2026-09-30,"Being acquired or merged: Proofpoint, Inc. (Thoma Bravo), signed 2026-10-15, completed 2026-12-28."
+ZS,"Zscaler, Inc.",set aside,being acquired or merged,"CrowdStrike Holdings, Inc., pending",,"49,959",,2026-10-31,"Being acquired or merged: CrowdStrike Holdings, Inc., signed 2026-11-22, pending."
+AMZN,"Amazon.com, Inc.",kept,,"Globalstar, Inc., pending","11,600","2,939,433",0.4%,2026-09-30,"Deals counted total 0.4% of its value, under a third."

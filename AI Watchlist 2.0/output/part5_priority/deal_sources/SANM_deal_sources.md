@@ -1,0 +1,10 @@
+# SANM: Sanmina Corporation
+
+Value: $9.21B (price as of 2026-12-30) · Latest quarter ended: 2026-10-03 · Filings searched: 2025-06-30 to 2026-12-30
+
+## Passages with deal language
+
+### 8-K 2025-10-31 (items 1.01,1.02,2.01,2.03,3.02,9.01)
+https://www.sec.gov/Archives/edgar/data/897723/000110465925104927/0001104659-25-104927.txt
+> Item 1.01 of this Current Report on Form 8-K is incorporated by reference into this Item 1.02. ITEM 2.01 Completion of Acquisition or Disposition of Assets On October 27, 2025 (the Closing Date ), Sanmina completed the acquisition of all of the issued and outstanding equity interests of ZT Group Int l, Inc. ( ZT Systems ) and its subsidiaries from AMD Design, LLC pursuant to that certain Equity Purchase Agreement, dated May 18, 2025 (the Purchase Agreement, and such transactions the Acquisition ). ZT Systems is a provider of AI and general-purpose compute infrastructure for hyperscale computing companies. The seller is AMD Design, LLC (the Seller ), a wholly owned subsidiary of Advanced Micro Devices, Inc ( AMD ). Other tha…
+> …nd outstanding equity interests of ZT Group Int l, Inc. ( ZT Systems ) and its subsidiaries from AMD Design, LLC pursuant to that certain Equity Purchase Agreement, dated May 18, 2025 (the Purchase Agreement, and such transactions the Acquisition ). ZT Systems is a provider of AI and general-purpose compute infrastructure for hyperscale computing companies. The seller is AMD Design, LLC (the Seller ), a wholly owned subsidiary of Advanced Micro Devices, Inc ( AMD ). Other than in respect of the Purchase Agreement and certain commercial agreements entered into in connection with the Acquisition, there are no material relationships between Sanmina and the Seller or its affiliates. The aggregate consideration payable at closing consisted of (i) cash consideration of $2.4 billion, subject to adjustments for closing cash, closing indebtedness, closing expenses and net working capital relative to a target amount as provided in the Purchase Agreement and (ii) 1,151,052 shares of Sanmina common stock, representing an aggregate value of $150 million, determined based on per share price…
