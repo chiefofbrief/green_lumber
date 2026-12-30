@@ -55,9 +55,15 @@ Valuation asks what the gap is between the company's price and its growth. A gre
 19. Funding and valuation judges (a prompt for each, one session per batch, run at the same time)
 20. Investable AI companies (script) → `investable_ai_companies.csv`
 
+**Part 5: Priority.** *To be written.*
+
+21. Deal sources (script)
+22. Deal facts (prompt, one session)
+23. Deal check (script)
+
 ## Running it
 - Run the steps in order. Each step's How to run says when it can start. Where a step has more than one piece, the pieces can run at the same time.
-- Run scripts from the repository root, as `python3 "AI Watchlist 2.0/{script}"`. The scripts that fetch data need the `FMP_API_KEY` environment variable: those in the **AI market screen**, **AI role sources**, **Growth sources**, and **Funding and valuation sources** steps.
+- Run scripts from the repository root, as `python3 "AI Watchlist 2.0/{script}"`. The scripts that fetch data need the `FMP_API_KEY` environment variable: those in the **AI market screen**, **AI role sources**, **Growth sources**, **Funding and valuation sources**, and **Deal sources** steps.
 - For prompt steps, give the prompt file to the model. It also runs its commands from the repository root.
 - `AI Sub-Sectors.md`, at the repository root, is read by the **AI description pass**, **AI role read**, **AI role judge** and **Potential growth read** steps.
 - Everything is written to `AI Watchlist 2.0/output/`. Every script takes `--out DIR` to write somewhere else.
@@ -96,6 +102,10 @@ Valuation asks what the gap is between the company's price and its growth. A gre
   - `funding_judge/`
   - `valuation_judge/`
   - `investable_ai_companies/`
+- **`part5_priority/`**
+  - `deal_sources/`
+  - `deal_facts/`
+  - `deal_check/`
 
 Each step's Output section lists its files.
 
@@ -1122,3 +1132,146 @@ None.
 - `funding_judged_all.md` and `valuation_judged_all.md`, in the same folder: every company's judge file for each judge, in industry order. For reference only.
 
 It prints the number judged and the number kept, and for each of the three new columns, how many got each answer.
+
+## Part 5: Priority
+
+*To be written.*
+
+### Step 21: Deal sources
+
+#### What it's for
+For each investable AI company, finds the SEC filings that announce or complete a deal, and the two figures the deals rule needs: the company's value and its latest quarter end. Each company with deal filings gets its own file, and every company goes in one summary.
+
+#### How to run
+```bash
+python3 "AI Watchlist 2.0/deal_sources.py"
+```
+- Run it after the **Investable AI companies** step, on the day the check should hold. It reads `investable_ai_companies.csv`. Needs `FMP_API_KEY`.
+- To refetch specific companies, name them: `python3 "AI Watchlist 2.0/deal_sources.py" MRVL TT`. Named companies don't rewrite the summary.
+
+#### What it does
+1. **Gets each company's value and latest quarter end from FMP.** The value is today's price × the larger of FMP's current share count and the latest quarter's shares (the smaller of basic and diluted), as in the **Valuation sources**. If the two share counts differ by more than 20%, it notes that the value may be wrong.
+2. **Lists the company's SEC filings from the last 18 months** (`LOOKBACK_DAYS` in the script). A company with none is marked as having no SEC filings.
+3. **Flags three kinds of filing:**
+   - **Deal forms:** merger proxies, tender offer filings, 425s, S-4s and F-4s, with who filed each and which company it is about.
+   - **8-Ks reporting item 1.01 (a material agreement) or 2.01 (a completed purchase or sale):** it searches the first 4,000 characters of that item's section for merger or purchase-agreement wording.
+   - **6-Ks, the reports foreign companies file:** it searches the filing for deal wording.
+
+   For each 8-K or 6-K with a match, it keeps up to two passages, with 500 characters on either side of the wording.
+4. **Writes a file for each flagged company, and the summary for every company.** A company is to read if it was flagged or has no SEC filings.
+
+#### API calls
+- **FMP:**
+  - `income-statement` (quarterly, the latest quarter): one call per company.
+  - `quote`: one call per company.
+- **SEC EDGAR:**
+  - `sec.gov/files/company_tickers.json`: ticker to SEC ID.
+  - `data.sec.gov/submissions/CIK{id}.json`: the filing list.
+  - `sec.gov/Archives/edgar/data/...`: each 8-K reporting item 1.01 or 2.01, each 6-K, and the headers of the deal forms.
+
+#### Known limitations
+- It finds deals only in filings. A deal reported only under another 8-K item, such as 7.01 or 8.01, or only in the news, is missed. Large deals usually have deal forms, or are reported under item 1.01 or 2.01.
+- Most flags are false alarms: loans, note indentures, warrants and buybacks use the same wording as deals. The **Deal facts** step clears them.
+- The value uses today's price, so it moves every day. A deal near a third of the company's value can pass one day and fail the next.
+- Companies with no SEC filings, such as some foreign companies traded over the counter, are checked by the **Deal facts** step's web search instead.
+
+#### Output
+In `output/part5_priority/deal_sources/`:
+- `{SYMBOL}_deal_sources.md`: one per flagged company, the file the **Deal facts** step reads.
+- `deal_sources_summary.csv`: one row per company, with these columns:
+  - `symbol`, `company_name`, `industry`: from `investable_ai_companies.csv`;
+  - `to_read`: `yes` if the **Deal facts** step reads it;
+  - `sec_filings`: `no` if SEC lists no filings for it in the last 18 months;
+  - `flagged`, `deal_forms`, `filings_with_deal_language`, `download_failures`: what was found;
+  - `value_usd`, `price_date`, `latest_quarter_end`, `value_note`: the figures the deals rule uses.
+
+It prints each company's result, then the number checked, flagged, with no SEC filings, and to read.
+
+### Step 22: Deal facts
+
+#### What it's for
+For each company to read, the model records the facts of every merger, acquisition, sale or spin-off it has agreed. It records facts only; the **Deal check** step applies the rule.
+
+#### How to run
+Give `Deal Facts Prompt.md` to the model. One session does every company.
+- If the session stops before the end, start another. It carries on from the first company without a row.
+- Run it after the **Deal sources** step.
+
+#### What it does
+1. Reads `deal_sources_summary.csv` to find the companies to read, and `deal_facts.md`, if it exists, to skip those already done.
+2. For each company, in order: reads its `{SYMBOL}_deal_sources.md` in full, or, if it has no SEC filings, searches the web for deals in the last 18 months. Then it records and saves its deals before moving on. It answers this question: *"What mergers, acquisitions, sales or spin-offs has the company agreed?"*
+   - **A deal** is a signed, definitive agreement in which the company is acquired or merged, or buys, merges in, sells or spins off a business. Rumours, talks, non-binding offers, bids its board hasn't recommended, buybacks, loans, commercial agreements and minority stakes aren't deals.
+   - **Where the file doesn't give a deal's value or its current status,** it opens the filing links, then searches the web.
+
+#### Known limitations
+- It sees only the deals its sources show: the company's file and the filings it links to, or the web for companies with no SEC filings.
+- Some deals have no announced value, and some closings give only a month. The prompt says how to fill these in, and the Note says so, but the figures can be estimates.
+- The model can misread a role or a status. The prompt lists the common mistakes.
+
+#### Output
+In `output/part5_priority/deal_facts/`:
+- `deal_facts.md`: one table, one row per deal, and one `none` row for a company with no deal. Its columns:
+  - `Symbol`;
+  - `Role`: `being acquired or merged`, `buying or merging`, `selling or spinning off`, or `none`;
+  - `Counterparty`: the other company, or the business bought or sold;
+  - `Status`: `pending`, `completed` or `called off`;
+  - `Signed` and `Completed`: dates, as `YYYY-MM-DD`;
+  - `Deal value ($M)`: the value announced at signing, or else the market value of the business, in millions of US dollars;
+  - `Value source`: the filing or article the value comes from;
+  - `Note`: anything that affects the deal's facts, or, for `none`, what the flagged filings were instead.
+
+The model's reply gives the number of companies read, the number of deals by role and status, and any company whose facts it couldn't confirm.
+
+### Step 23: Deal check
+
+#### What it's for
+Checks the deal facts, applies the deals rule, and writes the record of which companies are set aside and why.
+
+#### How to run
+```bash
+python3 "AI Watchlist 2.0/deal_check.py"
+```
+- Run it after the **Deal facts** step. It reads `investable_ai_companies.csv`, `deal_sources_summary.csv` and `deal_facts.md`.
+
+#### What it does
+1. Checks the facts (see Checks).
+2. For each company the **Deal facts** step read, applies the deals rule. A company is set aside if, on the run date:
+   - it is being acquired or merged, and the deal is pending or has completed;
+   - its pending deals total at least a third of its own value (`SHARE` in the script); or
+   - its deals completed after its latest quarter end total at least a third of its own value.
+
+   The pending deals and those completed after the quarter end are added together. Deals completed on or before the latest quarter end are already in the company's results, and deals called off are ignored.
+3. A company with a counted deal that has no value, or with no value of its own, can't be size-tested. It is kept, with a warning.
+4. Writes the record.
+
+#### Checks
+It stops, listing every problem, and writes nothing if:
+- a company in `investable_ai_companies.csv` isn't in `deal_sources_summary.csv`;
+- the table in `deal_facts.md` doesn't have the nine columns;
+- a company marked to read has no row, or a company not marked to read has rows;
+- a Role or Status isn't one of the allowed answers;
+- a Signed or Completed date isn't a `YYYY-MM-DD` date;
+- a completed deal has no Completed date;
+- a deal value isn't a number.
+
+#### API calls
+None.
+
+#### Known limitations
+- It checks the facts' form, not their accuracy.
+- A company with a counted deal of unknown value is kept, even if its other deals come close to a third. The warning names it, so check it by hand.
+- The value and the latest quarter end come from the summary. If the **Deal sources** step is rerun, rerun the **Deal facts** step too, or the facts may not match the filings.
+- It can't tell facts from an earlier run from new ones, so a full rerun must start with an empty `output/` folder.
+
+#### Output
+In `output/part5_priority/deal_check/`:
+- `deal_check.csv`: one row per company the **Deal facts** step read, with these columns:
+  - `symbol`, `company_name`;
+  - `outcome`: `kept` or `set aside`;
+  - `rule`: the rule that set it aside: `being acquired or merged`, `large deal pending`, or `large deal completed after the latest quarter`;
+  - `deals_counted`: the deals the size test counted;
+  - `deal_total_musd`, `company_value_musd`, `share_of_value`: the size test, in millions of US dollars;
+  - `latest_quarter_end`;
+  - `reason`: one sentence.
+
+It prints the number checked, kept and set aside, with each set-aside company's rule, then any warnings.
