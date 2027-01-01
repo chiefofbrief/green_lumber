@@ -1,6 +1,6 @@
-# Priority Lens Prompt
+# Investment Case Judge Prompt
 
-**Priority lens** asks one question about each company: how strong an investment case does the company's `{LENS}` sales growth make, taking into account the price being paid for that growth and its ability to fund it?
+**Investment case judge** asks one question about each company: how strong an investment case does the company's `{LENS}` sales growth make, taking into account the price being paid for that growth and its ability to fund it?
 
 You answer it through your lens's section below, with `strong`, `moderate` or `weak`.
 
@@ -36,9 +36,9 @@ The price and the funding matter for what they say about the potential sales gro
 
 ## Inputs
 - **The lens and the rung:** the lens is `current` or `potential`, and the rung is 1, 2 or 3. If either is not given, ask before starting. They are `{LENS}` and `{RUNG}` in the rest of this prompt. Use only your lens's information, and everything up to and including your rung.
-- **`{LENS}_lens_batches.md`:** the companies to judge, one line per batch of up to 10, e.g. `Batch 3: ANET, CSCO, ...`. A finished batch ends with ` — done`. Do the first batch not marked done. If you were given a batch number, do that batch instead, even if it is marked done.
+- **`{LENS}_case_judge_batches.md`:** the companies to judge, one line per batch of up to 10, e.g. `Batch 3: ANET, CSCO, ...`. A finished batch ends with ` — done`. Do the first batch not marked done. If you were given a batch number, do that batch instead, even if it is marked done.
 - **Each company's information, by rung:**
-  - **Rung 1, `{LENS}_lens_table.csv`:** one row per company, with its name, industry, sub-sectors, your lens's growth answer, the price against that growth, and its funding answer.
+  - **Rung 1, `{LENS}_case_table.csv`:** one row per company, with its name, industry, sub-sectors, your lens's growth answer, the price against that growth, and its funding answer.
   - **Rung 2, the judges' answers and reasons:**
     - `{SYMBOL}_{LENS}_growth_judge.md`: your lens's growth answer and its reason;
     - `{SYMBOL}_valuation_judge.md`: the price against current growth and against potential growth, each with its reason. Use the one for your lens's growth;
@@ -59,18 +59,18 @@ The price and the funding matter for what they say about the potential sales gro
 ## Steps
 
 ### 1. Find the batch
-Read `{LENS}_lens_batches.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-`python3 - "AI Watchlist 2.0/output/part5_priority/rung_{RUNG}/{LENS}_lens_batches.md" <chunk number> <<'PY'`
+Read `{LENS}_case_judge_batches.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
+`python3 - "AI Watchlist 2.0/output/part5_priority/rung_{RUNG}/{LENS}_case_judge_batches.md" <chunk number> <<'PY'`
 
 Do the first batch not marked done. If you were given a batch number, do that batch instead. Note the batch's symbols and the total number of batches. If you were not given a number and every batch is marked done, say so and stop.
 
 ### 2. Judge each company
-First read `{LENS}_lens_table.csv` in full with the **`Reader Script`**, run as:
-`python3 - "AI Watchlist 2.0/output/part5_priority/rung_{RUNG}/{LENS}_lens_table.csv" <chunk number> <<'PY'`
+First read `{LENS}_case_table.csv` in full with the **`Reader Script`**, run as:
+`python3 - "AI Watchlist 2.0/output/part5_priority/rung_{RUNG}/{LENS}_case_table.csv" <chunk number> <<'PY'`
 and find the rows for your batch's symbols.
 
 Then, for each symbol in the batch, in order:
-1. Use the company's row from `{LENS}_lens_table.csv`. If your rung is 2 or 3, also read each of the company's files for your rung in full with the **`Reader Script`**, in the order listed in the **Inputs** section, run as:
+1. Use the company's row from `{LENS}_case_table.csv`. If your rung is 2 or 3, also read each of the company's files for your rung in full with the **`Reader Script`**, in the order listed in the **Inputs** section, run as:
    - `python3 - "AI Watchlist 2.0/output/part3_growth/{LENS}_growth_judge/{SYMBOL}_{LENS}_growth_judge.md" <chunk number> <<'PY'`
    - `python3 - "AI Watchlist 2.0/output/part4_funding_valuation/valuation_judge/{SYMBOL}_valuation_judge.md" <chunk number> <<'PY'`
    - `python3 - "AI Watchlist 2.0/output/part4_funding_valuation/funding_judge/{SYMBOL}_funding_judge.md" <chunk number> <<'PY'`
@@ -80,14 +80,14 @@ Then, for each symbol in the batch, in order:
      - `python3 - "AI Watchlist 2.0/output/part4_funding_valuation/valuation_read/{SYMBOL}_valuation_read.md" <chunk number> <<'PY'`
      - `python3 - "AI Watchlist 2.0/output/part4_funding_valuation/funding_read/{SYMBOL}_funding_read.md" <chunk number> <<'PY'`
 2. Decide the **Decision**, and write the **Reason**, as defined in the **Output** section.
-3. Save the file with the Write tool at `AI Watchlist 2.0/output/part5_priority/rung_{RUNG}/{LENS}_lens/{SYMBOL}_{LENS}_lens.md`, in the format shown in the **Output** section.
+3. Save the file with the Write tool at `AI Watchlist 2.0/output/part5_priority/rung_{RUNG}/{LENS}_case_judge/{SYMBOL}_{LENS}_case_judge.md`, in the format shown in the **Output** section.
 4. Move to the next company.
 
 ### 3. Mark the batch done
-After the last company's file is saved, use the Edit tool to make the batch's line in `{LENS}_lens_batches.md` end with ` — done`. Change nothing else in the file.
+After the last company's file is saved, use the Edit tool to make the batch's line in `{LENS}_case_judge_batches.md` end with ` — done`. Change nothing else in the file.
 
 ## Output
-- **Each lens file,** with the heading `# SYMBOL: Company Name`, taken from the company's row in `{LENS}_lens_table.csv`:
+- **Each case judge file,** with the heading `# SYMBOL: Company Name`, taken from the company's row in `{LENS}_case_table.csv`:
   ```
   # SYMBOL: Company Name
 
@@ -111,8 +111,8 @@ After the last company's file is saved, use the Edit tool to make the batch's li
 ## Rules
 - Use only the files this prompt names. Do not look anything up.
 - Where a read marks a point as background knowledge, keep the marking when you use it.
-- If your context has been compacted, reread this prompt, `AI Watchlist 2.0/Priority Lens Prompt.md`, in full, then every document it tells you to read, before doing anything else. Carry on from the first company in your batch without a lens file.
-- Never alter the table, judge or read files. Write only the lens files and the done mark in `{LENS}_lens_batches.md`.
+- If your context has been compacted, reread this prompt, `AI Watchlist 2.0/Investment Case Judge Prompt.md`, in full, then every document it tells you to read, before doing anything else. Carry on from the first company in your batch without a case judge file.
+- Never alter the table, judge or read files. Write only the case judge files and the done mark in `{LENS}_case_judge_batches.md`.
 - Run every command from the repository root.
 
 ## Reader Script
