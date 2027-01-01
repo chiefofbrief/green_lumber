@@ -60,13 +60,13 @@ The price and the funding matter for what they say about the potential sales gro
 
 ### 1. Find the batch
 Read `{LENS}_case_judge_batches.md` in full with the **`Reader Script`** (at the end of this prompt), run as:
-`python3 - "AI Watchlist 2.0/output/part5_priority/rung_{RUNG}/{LENS}_case_judge_batches.md" <chunk number> <<'PY'`
+`python3 - "AI Watchlist 2.0/output/part5_priority/priority_batches/rung_{RUNG}/{LENS}_case_judge_batches.md" <chunk number> <<'PY'`
 
 Do the first batch not marked done. If you were given a batch number, do that batch instead. Note the batch's symbols and the total number of batches. If you were not given a number and every batch is marked done, say so and stop.
 
 ### 2. Judge each company
 First read `{LENS}_case_table.csv` in full with the **`Reader Script`**, run as:
-`python3 - "AI Watchlist 2.0/output/part5_priority/rung_{RUNG}/{LENS}_case_table.csv" <chunk number> <<'PY'`
+`python3 - "AI Watchlist 2.0/output/part5_priority/priority_batches/{LENS}_case_table.csv" <chunk number> <<'PY'`
 and find the rows for your batch's symbols.
 
 Then, for each symbol in the batch, in order:
@@ -80,7 +80,7 @@ Then, for each symbol in the batch, in order:
      - `python3 - "AI Watchlist 2.0/output/part4_funding_valuation/valuation_read/{SYMBOL}_valuation_read.md" <chunk number> <<'PY'`
      - `python3 - "AI Watchlist 2.0/output/part4_funding_valuation/funding_read/{SYMBOL}_funding_read.md" <chunk number> <<'PY'`
 2. Decide the **Decision**, and write the **Reason**, as defined in the **Output** section.
-3. Save the file with the Write tool at `AI Watchlist 2.0/output/part5_priority/rung_{RUNG}/{LENS}_case_judge/{SYMBOL}_{LENS}_case_judge.md`, in the format shown in the **Output** section.
+3. Save the file with the Write tool at `AI Watchlist 2.0/output/part5_priority/{LENS}_case_judge/rung_{RUNG}/{SYMBOL}_{LENS}_case_judge.md`, in the format shown in the **Output** section.
 4. Move to the next company.
 
 ### 3. Mark the batch done
