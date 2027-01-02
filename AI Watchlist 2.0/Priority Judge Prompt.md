@@ -6,7 +6,7 @@ You answer it from the company's two investment case judgments, with `high`, `me
 - **Current growth case:** how strong an investment case does the company's current sales growth make, taking into account the price being paid for that growth and its ability to fund it?
 - **Potential growth case:** how strong an investment case does the company's potential sales growth make, taking into account the price being paid for that growth and its ability to fund it?
 
-A company can be worth a deep dive on either case. Where only one is strong, consider why the other is weak: whether that weakens the strong case, or leaves it standing.
+A company can be worth a deep dive on either case alone, or on the two together. Where only one is strong, consider why the other is weak: whether that weakens the strong case, or leaves it standing.
 
 - **`high`:** worth a deep dive now.
 - **`medium`:** may be worth a deep dive, once the `high` companies are done.
